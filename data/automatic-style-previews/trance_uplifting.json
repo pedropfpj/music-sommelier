@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "trance_uplifting",
-  "checkedAt": "2026-12-18T03:24:59.101Z",
+  "checkedAt": "2026-12-18T05:13:50.848Z",
   "records": [
     {
       "row": {
@@ -7066,6 +7066,471 @@
           "observedAt": "2026-12-18T03:20:32.111Z",
           "sha256": "00d274afc4be3c2b94df856759949aad78a1259fa20c79830643be078ac5b3f1"
         }
+      }
+    },
+    {
+      "row": {
+        "style": "trance_uplifting",
+        "artist": "Bernis",
+        "song": "Hyperdrive",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3d/fb/5f/3dfb5feb-3c10-8e52-7f97-d7cf76a8f73d/mzaf_1153786699114098914.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0e/fe/7c/0efe7c94-361e-7660-7ec2-8741d50083f4/4550755702422_cover.jpg/600x600bb.jpg",
+        "release_date": "2026-04-27",
+        "duration_sec": "431.143",
+        "artist_genre": "trance uplifting",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/awakening/1895029579?i=6762823551&uo=4",
+        "source_url": "https://music.apple.com/us/album/hyperdrive/1895029579?i=6762823562&uo=4",
+        "recording_id": "apple_music:6762823562",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "trance_uplifting",
+        "artist": "Bernis",
+        "song": "Hyperdrive",
+        "recordingUrl": "https://music.apple.com/us/album/hyperdrive/1895029579?i=6762823562&uo=4",
+        "recordingId": "apple_music:6762823562",
+        "provider": "apple_music",
+        "appleTrackId": "6762823562",
+        "releaseTitle": "Epistle to the Earthlings",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3d/fb/5f/3dfb5feb-3c10-8e52-7f97-d7cf76a8f73d/mzaf_1153786699114098914.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/awakening/1895029579?i=6762823551&uo=4",
+        "evidenceLabel": "Epistle to the Earthlings",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1895029579",
+        "appleArtistId": "970923638",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/hyperdrive/1895029579",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Bernis"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:17.025Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3d/fb/5f/3dfb5feb-3c10-8e52-7f97-d7cf76a8f73d/mzaf_1153786699114098914.plus.aac.p.m4a",
+          "sha256": "478fdc974e4020d99e48a64d5f39298b43f6a0c8626424ba673f299685fee72c",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c156936a99b20b78318bfc8b7fd2a0d3f85f0fe04888abaae7ee6d4af76f747e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3539394760218477,
+          "checkedAt": "2026-12-18T04:59:17.025Z",
+          "recordingId": "apple_music:6762823562",
+          "artist": "Bernis",
+          "song": "Hyperdrive",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3d/fb/5f/3dfb5feb-3c10-8e52-7f97-d7cf76a8f73d/mzaf_1153786699114098914.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "dc5c5348127358f596dbcbe65e5b16cf826b708249d05cb451a40cf67b0e3514",
+          "playbackRate": 3
+        },
+        "metadataSha256": "bae78da0680442d721915d42f8457df96a23292d075bd4da508a2da07c4bfd2e",
+        "anchorRecordingId": "apple_music:6762823551",
+        "anchorArtistName": "Bernis",
+        "anchorTrackName": "Awakening"
+      }
+    },
+    {
+      "row": {
+        "style": "trance_uplifting",
+        "artist": "Bernis",
+        "song": "Pulsar",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/27/75/e5/2775e5e6-6f1f-02a2-673d-1340e2a0f09f/mzaf_11943515038448120263.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0e/fe/7c/0efe7c94-361e-7660-7ec2-8741d50083f4/4550755702422_cover.jpg/600x600bb.jpg",
+        "release_date": "2026-04-27",
+        "duration_sec": "444.0",
+        "artist_genre": "trance uplifting",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/awakening/1895029579?i=6762823551&uo=4",
+        "source_url": "https://music.apple.com/us/album/pulsar/1895029579?i=6762823564&uo=4",
+        "recording_id": "apple_music:6762823564",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "trance_uplifting",
+        "artist": "Bernis",
+        "song": "Pulsar",
+        "recordingUrl": "https://music.apple.com/us/album/pulsar/1895029579?i=6762823564&uo=4",
+        "recordingId": "apple_music:6762823564",
+        "provider": "apple_music",
+        "appleTrackId": "6762823564",
+        "releaseTitle": "Epistle to the Earthlings",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/27/75/e5/2775e5e6-6f1f-02a2-673d-1340e2a0f09f/mzaf_11943515038448120263.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/awakening/1895029579?i=6762823551&uo=4",
+        "evidenceLabel": "Epistle to the Earthlings",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1895029579",
+        "appleArtistId": "970923638",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/pulsar/1895029579",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Bernis"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:03:02.001Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/27/75/e5/2775e5e6-6f1f-02a2-673d-1340e2a0f09f/mzaf_11943515038448120263.plus.aac.p.m4a",
+          "sha256": "8055ca9d71f89355a2a84a439805777aa51b84712065c1d23e93e395caa5a1b7",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c156936a99b20b78318bfc8b7fd2a0d3f85f0fe04888abaae7ee6d4af76f747e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.172250707989088,
+          "checkedAt": "2026-12-18T05:03:02.001Z",
+          "recordingId": "apple_music:6762823564",
+          "artist": "Bernis",
+          "song": "Pulsar",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/27/75/e5/2775e5e6-6f1f-02a2-673d-1340e2a0f09f/mzaf_11943515038448120263.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7d08a3d9c9d3c779c4d3c762721e1bff0ddbbd876fd3a2980c6690be9841fa0d",
+          "playbackRate": 3
+        },
+        "metadataSha256": "bae78da0680442d721915d42f8457df96a23292d075bd4da508a2da07c4bfd2e",
+        "anchorRecordingId": "apple_music:6762823551",
+        "anchorArtistName": "Bernis",
+        "anchorTrackName": "Awakening"
+      }
+    },
+    {
+      "row": {
+        "style": "trance_uplifting",
+        "artist": "Bernis",
+        "song": "Orbit",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/94/b7/e5/94b7e5fb-6328-8289-5d61-e7d3949703d5/mzaf_6012118140243056604.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0e/fe/7c/0efe7c94-361e-7660-7ec2-8741d50083f4/4550755702422_cover.jpg/600x600bb.jpg",
+        "release_date": "2026-04-27",
+        "duration_sec": "421.714",
+        "artist_genre": "trance uplifting",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/awakening/1895029579?i=6762823551&uo=4",
+        "source_url": "https://music.apple.com/us/album/orbit/1895029579?i=6762823570&uo=4",
+        "recording_id": "apple_music:6762823570",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "trance_uplifting",
+        "artist": "Bernis",
+        "song": "Orbit",
+        "recordingUrl": "https://music.apple.com/us/album/orbit/1895029579?i=6762823570&uo=4",
+        "recordingId": "apple_music:6762823570",
+        "provider": "apple_music",
+        "appleTrackId": "6762823570",
+        "releaseTitle": "Epistle to the Earthlings",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/94/b7/e5/94b7e5fb-6328-8289-5d61-e7d3949703d5/mzaf_6012118140243056604.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/awakening/1895029579?i=6762823551&uo=4",
+        "evidenceLabel": "Epistle to the Earthlings",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1895029579",
+        "appleArtistId": "970923638",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/orbit/1895029579",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Bernis"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:06:56.528Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/94/b7/e5/94b7e5fb-6328-8289-5d61-e7d3949703d5/mzaf_6012118140243056604.plus.aac.p.m4a",
+          "sha256": "be1a2ef10a474c98667af20bf5b63730bd795991bdac35c866b127f33c163e77",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c156936a99b20b78318bfc8b7fd2a0d3f85f0fe04888abaae7ee6d4af76f747e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2758013509961703,
+          "checkedAt": "2026-12-18T05:06:56.528Z",
+          "recordingId": "apple_music:6762823570",
+          "artist": "Bernis",
+          "song": "Orbit",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/94/b7/e5/94b7e5fb-6328-8289-5d61-e7d3949703d5/mzaf_6012118140243056604.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b86cbbe3a522192e3558cadf82a80636d260b3b1e2230a5bc0fe36891003830f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "bae78da0680442d721915d42f8457df96a23292d075bd4da508a2da07c4bfd2e",
+        "anchorRecordingId": "apple_music:6762823551",
+        "anchorArtistName": "Bernis",
+        "anchorTrackName": "Awakening"
+      }
+    },
+    {
+      "row": {
+        "style": "trance_uplifting",
+        "artist": "Bernis",
+        "song": "Elsewhen Elsewhere",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/79/ff/c8/79ffc8fc-3c75-0e84-4c60-36ecb75b49c7/mzaf_17878521415642035347.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0e/fe/7c/0efe7c94-361e-7660-7ec2-8741d50083f4/4550755702422_cover.jpg/600x600bb.jpg",
+        "release_date": "2026-04-27",
+        "duration_sec": "447.429",
+        "artist_genre": "trance uplifting",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/awakening/1895029579?i=6762823551&uo=4",
+        "source_url": "https://music.apple.com/us/album/elsewhen-elsewhere/1895029579?i=6762823842&uo=4",
+        "recording_id": "apple_music:6762823842",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "trance_uplifting",
+        "artist": "Bernis",
+        "song": "Elsewhen Elsewhere",
+        "recordingUrl": "https://music.apple.com/us/album/elsewhen-elsewhere/1895029579?i=6762823842&uo=4",
+        "recordingId": "apple_music:6762823842",
+        "provider": "apple_music",
+        "appleTrackId": "6762823842",
+        "releaseTitle": "Epistle to the Earthlings",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/79/ff/c8/79ffc8fc-3c75-0e84-4c60-36ecb75b49c7/mzaf_17878521415642035347.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/awakening/1895029579?i=6762823551&uo=4",
+        "evidenceLabel": "Epistle to the Earthlings",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1895029579",
+        "appleArtistId": "970923638",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/elsewhen-elsewhere/1895029579",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Bernis"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:11:25.838Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/79/ff/c8/79ffc8fc-3c75-0e84-4c60-36ecb75b49c7/mzaf_17878521415642035347.plus.aac.p.m4a",
+          "sha256": "128428c0f5ceee4c84b5a055f1a8d9a1af389de81047be99fd8ced3c164d2a77",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c156936a99b20b78318bfc8b7fd2a0d3f85f0fe04888abaae7ee6d4af76f747e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3587299169813365,
+          "checkedAt": "2026-12-18T05:11:25.838Z",
+          "recordingId": "apple_music:6762823842",
+          "artist": "Bernis",
+          "song": "Elsewhen Elsewhere",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/79/ff/c8/79ffc8fc-3c75-0e84-4c60-36ecb75b49c7/mzaf_17878521415642035347.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c2ff6e2877ca53309946ba01c89f3e3d36ccdf268b78afa7582df55d7335156c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "bae78da0680442d721915d42f8457df96a23292d075bd4da508a2da07c4bfd2e",
+        "anchorRecordingId": "apple_music:6762823551",
+        "anchorArtistName": "Bernis",
+        "anchorTrackName": "Awakening"
+      }
+    },
+    {
+      "row": {
+        "style": "trance_uplifting",
+        "artist": "Bernis",
+        "song": "Pale Blue Dot",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e7/b8/64/e7b86440-3d34-1925-e433-f4e02c8829a7/mzaf_5715042602626005535.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0e/fe/7c/0efe7c94-361e-7660-7ec2-8741d50083f4/4550755702422_cover.jpg/600x600bb.jpg",
+        "release_date": "2026-04-27",
+        "duration_sec": "391.714",
+        "artist_genre": "trance uplifting",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/awakening/1895029579?i=6762823551&uo=4",
+        "source_url": "https://music.apple.com/us/album/pale-blue-dot/1895029579?i=6762823844&uo=4",
+        "recording_id": "apple_music:6762823844",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "trance_uplifting",
+        "artist": "Bernis",
+        "song": "Pale Blue Dot",
+        "recordingUrl": "https://music.apple.com/us/album/pale-blue-dot/1895029579?i=6762823844&uo=4",
+        "recordingId": "apple_music:6762823844",
+        "provider": "apple_music",
+        "appleTrackId": "6762823844",
+        "releaseTitle": "Epistle to the Earthlings",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e7/b8/64/e7b86440-3d34-1925-e433-f4e02c8829a7/mzaf_5715042602626005535.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/awakening/1895029579?i=6762823551&uo=4",
+        "evidenceLabel": "Epistle to the Earthlings",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1895029579",
+        "appleArtistId": "970923638",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/pale-blue-dot/1895029579",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Bernis"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:50.848Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e7/b8/64/e7b86440-3d34-1925-e433-f4e02c8829a7/mzaf_5715042602626005535.plus.aac.p.m4a",
+          "sha256": "8944a1351c0cc9764f0e9736c12deaaa3314c7197f52ec62d104c92d4aa1428b",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c156936a99b20b78318bfc8b7fd2a0d3f85f0fe04888abaae7ee6d4af76f747e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.106975829027323,
+          "checkedAt": "2026-12-18T05:13:50.848Z",
+          "recordingId": "apple_music:6762823844",
+          "artist": "Bernis",
+          "song": "Pale Blue Dot",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e7/b8/64/e7b86440-3d34-1925-e433-f4e02c8829a7/mzaf_5715042602626005535.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "cfb6193640bbaad083d849fe617cf51c3a56cc555b18dcb012774cb5315a81ce",
+          "playbackRate": 3
+        },
+        "metadataSha256": "bae78da0680442d721915d42f8457df96a23292d075bd4da508a2da07c4bfd2e",
+        "anchorRecordingId": "apple_music:6762823551",
+        "anchorArtistName": "Bernis",
+        "anchorTrackName": "Awakening"
       }
     }
   ],

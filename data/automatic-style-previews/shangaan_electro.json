@@ -1477,12 +1477,1377 @@
         "anchorArtistName": "Nozinja",
         "anchorTrackName": "Xihukwani"
       }
+    },
+    {
+      "row": {
+        "style": "shangaan_electro",
+        "artist": "Mark Ernestus",
+        "song": "Mark Ernestus Meets BBC",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ae/2f/5d/ae2f5d89-3230-168b-3d76-f58ed7aaa6f4/mzaf_2558267957493693697.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/e3/ab/19/mzi.mndlxwom.jpg/600x600bb.jpg",
+        "release_date": "2012-02-24",
+        "duration_sec": "560.0",
+        "artist_genre": "shangaan electro",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/mark-ernestus-meets-bbc/500090543",
+        "source_url": "https://music.apple.com/us/album/mark-ernestus-meets-bbc/500090543?i=500090544&uo=4",
+        "recording_id": "apple_music:500090544",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "shangaan_electro",
+        "artist": "Mark Ernestus",
+        "song": "Mark Ernestus Meets BBC",
+        "recordingUrl": "https://music.apple.com/us/album/mark-ernestus-meets-bbc/500090543?i=500090544&uo=4",
+        "recordingId": "apple_music:500090544",
+        "provider": "apple_music",
+        "appleTrackId": "500090544",
+        "releaseTitle": "Shangaan Shake",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ae/2f/5d/ae2f5d89-3230-168b-3d76-f58ed7aaa6f4/mzaf_2558267957493693697.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/mark-ernestus-meets-bbc/500090543",
+        "evidenceLabel": "Apple Music · Shangaan Shake",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "500090543",
+        "appleArtistId": "274129063",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/mark-ernestus-meets-bbc/500090543",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Mark Ernestus"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:00:16.275Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ae/2f/5d/ae2f5d89-3230-168b-3d76-f58ed7aaa6f4/mzaf_2558267957493693697.plus.aac.p.m4a",
+          "sha256": "5933bd4709dde604e08ff77cc0190542a93f0dfd9f2f8709a156e4e4bb5c3026",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b0384165cafbda23ff297eb371349f50d89b690ee36544297a57151661aa4947",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.10882093602536,
+          "checkedAt": "2026-12-18T05:00:16.275Z",
+          "recordingId": "apple_music:500090544",
+          "artist": "Mark Ernestus",
+          "song": "Mark Ernestus Meets BBC",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ae/2f/5d/ae2f5d89-3230-168b-3d76-f58ed7aaa6f4/mzaf_2558267957493693697.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a96a306a50e3271aeac943bc5c36b55abca22e44bcdedb396ffeaeec5974f1b3",
+          "playbackRate": 3
+        },
+        "metadataSha256": "65ba7e63189d21b6cff7ba54a5a64211134bc1e43a50908b1d3dcf7e35d53bd2"
+      }
+    },
+    {
+      "row": {
+        "style": "shangaan_electro",
+        "artist": "Oni Ayhun",
+        "song": "Oni Ayhun Meets Shangaan Electro",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b0/77/0e/b0770ebd-5475-82e3-2ee2-e7c18f583920/mzaf_8985485291589721974.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/e3/ab/19/mzi.mndlxwom.jpg/600x600bb.jpg",
+        "release_date": "2011-09-02",
+        "duration_sec": "395.773",
+        "artist_genre": "shangaan electro",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/oni-ayhun-meets-shangaan-electro/500090543",
+        "source_url": "https://music.apple.com/us/album/oni-ayhun-meets-shangaan-electro/500090543?i=500090545&uo=4",
+        "recording_id": "apple_music:500090545",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "shangaan_electro",
+        "artist": "Oni Ayhun",
+        "song": "Oni Ayhun Meets Shangaan Electro",
+        "recordingUrl": "https://music.apple.com/us/album/oni-ayhun-meets-shangaan-electro/500090543?i=500090545&uo=4",
+        "recordingId": "apple_music:500090545",
+        "provider": "apple_music",
+        "appleTrackId": "500090545",
+        "releaseTitle": "Shangaan Shake",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b0/77/0e/b0770ebd-5475-82e3-2ee2-e7c18f583920/mzaf_8985485291589721974.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/oni-ayhun-meets-shangaan-electro/500090543",
+        "evidenceLabel": "Apple Music · Shangaan Shake",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "500090543",
+        "appleArtistId": "333912212",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/oni-ayhun-meets-shangaan-electro/500090543",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Oni Ayhun"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:00:19.454Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b0/77/0e/b0770ebd-5475-82e3-2ee2-e7c18f583920/mzaf_8985485291589721974.plus.aac.p.m4a",
+          "sha256": "355890101678d804a9b326e53038b70032e6fc2aa4c0508b124151866ce066c4",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b0384165cafbda23ff297eb371349f50d89b690ee36544297a57151661aa4947",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.187176061008236,
+          "checkedAt": "2026-12-18T05:00:19.454Z",
+          "recordingId": "apple_music:500090545",
+          "artist": "Oni Ayhun",
+          "song": "Oni Ayhun Meets Shangaan Electro",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b0/77/0e/b0770ebd-5475-82e3-2ee2-e7c18f583920/mzaf_8985485291589721974.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "862bcbeb8004413ccef4dd2a1185f5364a41cb6dafc70b96428ebeafa1a84ebd",
+          "playbackRate": 3
+        },
+        "metadataSha256": "65ba7e63189d21b6cff7ba54a5a64211134bc1e43a50908b1d3dcf7e35d53bd2"
+      }
+    },
+    {
+      "row": {
+        "style": "shangaan_electro",
+        "artist": "Actress",
+        "song": "Actress Meets Shangaan Electro",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/66/06/af/6606af9c-517e-1602-00f0-02eed67e6b04/mzaf_7113923702270305470.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/e3/ab/19/mzi.mndlxwom.jpg/600x600bb.jpg",
+        "release_date": "2012-02-24",
+        "duration_sec": "384.24",
+        "artist_genre": "shangaan electro",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/actress-meets-shangaan-electro/500090543",
+        "source_url": "https://music.apple.com/us/album/actress-meets-shangaan-electro/500090543?i=500090713&uo=4",
+        "recording_id": "apple_music:500090713",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "shangaan_electro",
+        "artist": "Actress",
+        "song": "Actress Meets Shangaan Electro",
+        "recordingUrl": "https://music.apple.com/us/album/actress-meets-shangaan-electro/500090543?i=500090713&uo=4",
+        "recordingId": "apple_music:500090713",
+        "provider": "apple_music",
+        "appleTrackId": "500090713",
+        "releaseTitle": "Shangaan Shake",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/66/06/af/6606af9c-517e-1602-00f0-02eed67e6b04/mzaf_7113923702270305470.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/actress-meets-shangaan-electro/500090543",
+        "evidenceLabel": "Apple Music · Shangaan Shake",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "500090543",
+        "appleArtistId": "274498441",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/actress-meets-shangaan-electro/500090543",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Actress"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:00:19.672Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/66/06/af/6606af9c-517e-1602-00f0-02eed67e6b04/mzaf_7113923702270305470.plus.aac.p.m4a",
+          "sha256": "a9af02d461d8eda5a0693d9f62b85d6ca985a881c8106906a89d6c8efcaf6f1f",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b0384165cafbda23ff297eb371349f50d89b690ee36544297a57151661aa4947",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3225827209850283,
+          "checkedAt": "2026-12-18T05:00:19.672Z",
+          "recordingId": "apple_music:500090713",
+          "artist": "Actress",
+          "song": "Actress Meets Shangaan Electro",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/66/06/af/6606af9c-517e-1602-00f0-02eed67e6b04/mzaf_7113923702270305470.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "519996327f2a988fb4ee0466d658d8ff998a065fc5bfc6bb0fe3c95f0a0c9e81",
+          "playbackRate": 3
+        },
+        "metadataSha256": "65ba7e63189d21b6cff7ba54a5a64211134bc1e43a50908b1d3dcf7e35d53bd2"
+      }
+    },
+    {
+      "row": {
+        "style": "shangaan_electro",
+        "artist": "Old Apparatus",
+        "song": "Old Apparatus Meets Shangaan Electro",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/38/12/a9/3812a97b-c9e6-22b7-c7e1-34970e9a193e/mzaf_2154877063866754896.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/e3/ab/19/mzi.mndlxwom.jpg/600x600bb.jpg",
+        "release_date": "2012-02-24",
+        "duration_sec": "238.613",
+        "artist_genre": "shangaan electro",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/old-apparatus-meets-shangaan-electro/500090543",
+        "source_url": "https://music.apple.com/us/album/old-apparatus-meets-shangaan-electro/500090543?i=500090714&uo=4",
+        "recording_id": "apple_music:500090714",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "shangaan_electro",
+        "artist": "Old Apparatus",
+        "song": "Old Apparatus Meets Shangaan Electro",
+        "recordingUrl": "https://music.apple.com/us/album/old-apparatus-meets-shangaan-electro/500090543?i=500090714&uo=4",
+        "recordingId": "apple_music:500090714",
+        "provider": "apple_music",
+        "appleTrackId": "500090714",
+        "releaseTitle": "Shangaan Shake",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/38/12/a9/3812a97b-c9e6-22b7-c7e1-34970e9a193e/mzaf_2154877063866754896.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/old-apparatus-meets-shangaan-electro/500090543",
+        "evidenceLabel": "Apple Music · Shangaan Shake",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "500090543",
+        "appleArtistId": "500090715",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/old-apparatus-meets-shangaan-electro/500090543",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Old Apparatus"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:00:21.227Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/38/12/a9/3812a97b-c9e6-22b7-c7e1-34970e9a193e/mzaf_2154877063866754896.plus.aac.p.m4a",
+          "sha256": "286c6254e90787317b2519ec30737c9b653fa2585ed56898eda2a1d1e6390d72",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b0384165cafbda23ff297eb371349f50d89b690ee36544297a57151661aa4947",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.219203727036006,
+          "checkedAt": "2026-12-18T05:00:21.227Z",
+          "recordingId": "apple_music:500090714",
+          "artist": "Old Apparatus",
+          "song": "Old Apparatus Meets Shangaan Electro",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/38/12/a9/3812a97b-c9e6-22b7-c7e1-34970e9a193e/mzaf_2154877063866754896.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f41cb7a6143ea01adb1ad0046b9a74a522e7fe2b5e81fef3de45f15e6f8c8ecc",
+          "playbackRate": 3
+        },
+        "metadataSha256": "65ba7e63189d21b6cff7ba54a5a64211134bc1e43a50908b1d3dcf7e35d53bd2"
+      }
+    },
+    {
+      "row": {
+        "style": "shangaan_electro",
+        "artist": "Theo Parrish",
+        "song": "Theo Parrish Meets Mancingelani",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/d6/eb/7c/d6eb7c24-14d8-4191-72f3-97a7972d681c/mzaf_577203304310711091.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/e3/ab/19/mzi.mndlxwom.jpg/600x600bb.jpg",
+        "release_date": "2011-10-28",
+        "duration_sec": "765.173",
+        "artist_genre": "shangaan electro",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/theo-parrish-meets-mancingelani/500090543",
+        "source_url": "https://music.apple.com/us/album/theo-parrish-meets-mancingelani/500090543?i=500090719&uo=4",
+        "recording_id": "apple_music:500090719",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "shangaan_electro",
+        "artist": "Theo Parrish",
+        "song": "Theo Parrish Meets Mancingelani",
+        "recordingUrl": "https://music.apple.com/us/album/theo-parrish-meets-mancingelani/500090543?i=500090719&uo=4",
+        "recordingId": "apple_music:500090719",
+        "provider": "apple_music",
+        "appleTrackId": "500090719",
+        "releaseTitle": "Shangaan Shake",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/d6/eb/7c/d6eb7c24-14d8-4191-72f3-97a7972d681c/mzaf_577203304310711091.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/theo-parrish-meets-mancingelani/500090543",
+        "evidenceLabel": "Apple Music · Shangaan Shake",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "500090543",
+        "appleArtistId": "7249675",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/theo-parrish-meets-mancingelani/500090543",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Theo Parrish"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:00:23.132Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/d6/eb/7c/d6eb7c24-14d8-4191-72f3-97a7972d681c/mzaf_577203304310711091.plus.aac.p.m4a",
+          "sha256": "4d1eb305d5a7fb3770cba256b0fef00dda1b90709156a3cb8d1273635a3bacfe",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b0384165cafbda23ff297eb371349f50d89b690ee36544297a57151661aa4947",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.301228047997535,
+          "checkedAt": "2026-12-18T05:00:23.132Z",
+          "recordingId": "apple_music:500090719",
+          "artist": "Theo Parrish",
+          "song": "Theo Parrish Meets Mancingelani",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/d6/eb/7c/d6eb7c24-14d8-4191-72f3-97a7972d681c/mzaf_577203304310711091.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "35f6ac9a799452f78d4b91d199398339ac173a5a141b63b27a8a67ea813f4ce4",
+          "playbackRate": 3
+        },
+        "metadataSha256": "65ba7e63189d21b6cff7ba54a5a64211134bc1e43a50908b1d3dcf7e35d53bd2"
+      }
+    },
+    {
+      "row": {
+        "style": "shangaan_electro",
+        "artist": "Demdike Stare",
+        "song": "Demdike Stare Meets Shangaan Electro",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/d3/c1/e1/d3c1e10f-fc30-074d-7fca-01d234764cf7/mzaf_11711229194220889668.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/e3/ab/19/mzi.mndlxwom.jpg/600x600bb.jpg",
+        "release_date": "2012-02-24",
+        "duration_sec": "349.173",
+        "artist_genre": "shangaan electro",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/demdike-stare-meets-shangaan-electro/500090543",
+        "source_url": "https://music.apple.com/us/album/demdike-stare-meets-shangaan-electro/500090543?i=500090720&uo=4",
+        "recording_id": "apple_music:500090720",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "shangaan_electro",
+        "artist": "Demdike Stare",
+        "song": "Demdike Stare Meets Shangaan Electro",
+        "recordingUrl": "https://music.apple.com/us/album/demdike-stare-meets-shangaan-electro/500090543?i=500090720&uo=4",
+        "recordingId": "apple_music:500090720",
+        "provider": "apple_music",
+        "appleTrackId": "500090720",
+        "releaseTitle": "Shangaan Shake",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/d3/c1/e1/d3c1e10f-fc30-074d-7fca-01d234764cf7/mzaf_11711229194220889668.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/demdike-stare-meets-shangaan-electro/500090543",
+        "evidenceLabel": "Apple Music · Shangaan Shake",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "500090543",
+        "appleArtistId": "425298406",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/demdike-stare-meets-shangaan-electro/500090543",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Demdike Stare"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:00:23.440Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/d3/c1/e1/d3c1e10f-fc30-074d-7fca-01d234764cf7/mzaf_11711229194220889668.plus.aac.p.m4a",
+          "sha256": "6f58d8e81485a3deedd287f978658be1dd418aab9f31214e326df9d6ef7a3875",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b0384165cafbda23ff297eb371349f50d89b690ee36544297a57151661aa4947",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.244362638025038,
+          "checkedAt": "2026-12-18T05:00:23.440Z",
+          "recordingId": "apple_music:500090720",
+          "artist": "Demdike Stare",
+          "song": "Demdike Stare Meets Shangaan Electro",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/d3/c1/e1/d3c1e10f-fc30-074d-7fca-01d234764cf7/mzaf_11711229194220889668.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0ebb55e6cb601d7412066df51a678a0f249eff192a1c9e3c820a009b960f7570",
+          "playbackRate": 3
+        },
+        "metadataSha256": "65ba7e63189d21b6cff7ba54a5a64211134bc1e43a50908b1d3dcf7e35d53bd2"
+      }
+    },
+    {
+      "row": {
+        "style": "shangaan_electro",
+        "artist": "Anthony Shake Shakir",
+        "song": "Anthony Shake Shakir Meets BBC",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/aa/e9/06/aae9065a-b5e6-779c-166b-0e3d2523898c/mzaf_5534610183274849254.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/e3/ab/19/mzi.mndlxwom.jpg/600x600bb.jpg",
+        "release_date": "2011-09-02",
+        "duration_sec": "304.613",
+        "artist_genre": "shangaan electro",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/anthony-shake-shakir-meets-bbc/500090543",
+        "source_url": "https://music.apple.com/us/album/anthony-shake-shakir-meets-bbc/500090543?i=500090728&uo=4",
+        "recording_id": "apple_music:500090728",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "shangaan_electro",
+        "artist": "Anthony Shake Shakir",
+        "song": "Anthony Shake Shakir Meets BBC",
+        "recordingUrl": "https://music.apple.com/us/album/anthony-shake-shakir-meets-bbc/500090543?i=500090728&uo=4",
+        "recordingId": "apple_music:500090728",
+        "provider": "apple_music",
+        "appleTrackId": "500090728",
+        "releaseTitle": "Shangaan Shake",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/aa/e9/06/aae9065a-b5e6-779c-166b-0e3d2523898c/mzaf_5534610183274849254.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/anthony-shake-shakir-meets-bbc/500090543",
+        "evidenceLabel": "Apple Music · Shangaan Shake",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "500090543",
+        "appleArtistId": "158549477",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/anthony-shake-shakir-meets-bbc/500090543",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Anthony Shake Shakir"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:00:23.486Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/aa/e9/06/aae9065a-b5e6-779c-166b-0e3d2523898c/mzaf_5534610183274849254.plus.aac.p.m4a",
+          "sha256": "5a57b13410f54a461e5f878be827a6dc55442d2d53b789eb2488d05443157ad9",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b0384165cafbda23ff297eb371349f50d89b690ee36544297a57151661aa4947",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2552571149871703,
+          "checkedAt": "2026-12-18T05:00:23.486Z",
+          "recordingId": "apple_music:500090728",
+          "artist": "Anthony Shake Shakir",
+          "song": "Anthony Shake Shakir Meets BBC",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/aa/e9/06/aae9065a-b5e6-779c-166b-0e3d2523898c/mzaf_5534610183274849254.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e7baf3d1274d8519cf2cbd9ce50d73ce733dbfe4157260f15ab2683d8158d44f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "65ba7e63189d21b6cff7ba54a5a64211134bc1e43a50908b1d3dcf7e35d53bd2"
+      }
+    },
+    {
+      "row": {
+        "style": "shangaan_electro",
+        "artist": "Burnt Friedman",
+        "song": "Burnt Friedman Meets Zinja Hlungwani",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a8/81/c1/a881c165-7d6f-5c06-387b-344baac7574a/mzaf_13917123198633304486.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/e3/ab/19/mzi.mndlxwom.jpg/600x600bb.jpg",
+        "release_date": "2011-10-21",
+        "duration_sec": "344.893",
+        "artist_genre": "shangaan electro",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/burnt-friedman-meets-zinja-hlungwani/500090543",
+        "source_url": "https://music.apple.com/us/album/burnt-friedman-meets-zinja-hlungwani/500090543?i=500090932&uo=4",
+        "recording_id": "apple_music:500090932",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "shangaan_electro",
+        "artist": "Burnt Friedman",
+        "song": "Burnt Friedman Meets Zinja Hlungwani",
+        "recordingUrl": "https://music.apple.com/us/album/burnt-friedman-meets-zinja-hlungwani/500090543?i=500090932&uo=4",
+        "recordingId": "apple_music:500090932",
+        "provider": "apple_music",
+        "appleTrackId": "500090932",
+        "releaseTitle": "Shangaan Shake",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a8/81/c1/a881c165-7d6f-5c06-387b-344baac7574a/mzaf_13917123198633304486.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/burnt-friedman-meets-zinja-hlungwani/500090543",
+        "evidenceLabel": "Apple Music · Shangaan Shake",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "500090543",
+        "appleArtistId": "23879696",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/burnt-friedman-meets-zinja-hlungwani/500090543",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Burnt Friedman"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:00:27.510Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a8/81/c1/a881c165-7d6f-5c06-387b-344baac7574a/mzaf_13917123198633304486.plus.aac.p.m4a",
+          "sha256": "66beaa646ed99b0945c540b5f226a59f1db0c07fb254b4703e5e852829c7de87",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b0384165cafbda23ff297eb371349f50d89b690ee36544297a57151661aa4947",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3994951409699423,
+          "checkedAt": "2026-12-18T05:00:27.510Z",
+          "recordingId": "apple_music:500090932",
+          "artist": "Burnt Friedman",
+          "song": "Burnt Friedman Meets Zinja Hlungwani",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a8/81/c1/a881c165-7d6f-5c06-387b-344baac7574a/mzaf_13917123198633304486.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6a5eb1c248b1878b575fd9fb70ed9126e303da51fd3fa4c4cca7aed41dc24a8a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "65ba7e63189d21b6cff7ba54a5a64211134bc1e43a50908b1d3dcf7e35d53bd2"
+      }
+    },
+    {
+      "row": {
+        "style": "shangaan_electro",
+        "artist": "RP Boo",
+        "song": "RP Boo Meets Shangaan Electro",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/dd/bc/64/ddbc642c-4b10-442a-e14e-3d68609031ec/mzaf_16060208515886022807.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/e3/ab/19/mzi.mndlxwom.jpg/600x600bb.jpg",
+        "release_date": "2012-02-24",
+        "duration_sec": "182.133",
+        "artist_genre": "shangaan electro",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/rp-boo-meets-shangaan-electro/500090543",
+        "source_url": "https://music.apple.com/us/album/rp-boo-meets-shangaan-electro/500090543?i=500090938&uo=4",
+        "recording_id": "apple_music:500090938",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "shangaan_electro",
+        "artist": "RP Boo",
+        "song": "RP Boo Meets Shangaan Electro",
+        "recordingUrl": "https://music.apple.com/us/album/rp-boo-meets-shangaan-electro/500090543?i=500090938&uo=4",
+        "recordingId": "apple_music:500090938",
+        "provider": "apple_music",
+        "appleTrackId": "500090938",
+        "releaseTitle": "Shangaan Shake",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/dd/bc/64/ddbc642c-4b10-442a-e14e-3d68609031ec/mzaf_16060208515886022807.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/rp-boo-meets-shangaan-electro/500090543",
+        "evidenceLabel": "Apple Music · Shangaan Shake",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "500090543",
+        "appleArtistId": "404956999",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/rp-boo-meets-shangaan-electro/500090543",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "RP Boo"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:00:27.559Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/dd/bc/64/ddbc642c-4b10-442a-e14e-3d68609031ec/mzaf_16060208515886022807.plus.aac.p.m4a",
+          "sha256": "7cf153196ef971aa0bcdbc54148bcb66cd9cdaf4e32b8776d08567dd4d362f20",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b0384165cafbda23ff297eb371349f50d89b690ee36544297a57151661aa4947",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.199883148012894,
+          "checkedAt": "2026-12-18T05:00:27.559Z",
+          "recordingId": "apple_music:500090938",
+          "artist": "RP Boo",
+          "song": "RP Boo Meets Shangaan Electro",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/dd/bc/64/ddbc642c-4b10-442a-e14e-3d68609031ec/mzaf_16060208515886022807.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e27067305d3d1f21ed1bce1901c29e90909eda0c4881eab87467b58d17b3f2c6",
+          "playbackRate": 3
+        },
+        "metadataSha256": "65ba7e63189d21b6cff7ba54a5a64211134bc1e43a50908b1d3dcf7e35d53bd2"
+      }
+    },
+    {
+      "row": {
+        "style": "shangaan_electro",
+        "artist": "Hype Williams",
+        "song": "Hype Williams Meets Shangaan Electro",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/17/8a/b9/178ab931-5b0d-fbe3-117e-35f73d5948b0/mzaf_14060563283546830150.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/e3/ab/19/mzi.mndlxwom.jpg/600x600bb.jpg",
+        "release_date": "2012-02-24",
+        "duration_sec": "310.587",
+        "artist_genre": "shangaan electro",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/hype-williams-meets-shangaan-electro/500090543",
+        "source_url": "https://music.apple.com/us/album/hype-williams-meets-shangaan-electro/500090543?i=500091155&uo=4",
+        "recording_id": "apple_music:500091155",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "shangaan_electro",
+        "artist": "Hype Williams",
+        "song": "Hype Williams Meets Shangaan Electro",
+        "recordingUrl": "https://music.apple.com/us/album/hype-williams-meets-shangaan-electro/500090543?i=500091155&uo=4",
+        "recordingId": "apple_music:500091155",
+        "provider": "apple_music",
+        "appleTrackId": "500091155",
+        "releaseTitle": "Shangaan Shake",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/17/8a/b9/178ab931-5b0d-fbe3-117e-35f73d5948b0/mzaf_14060563283546830150.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/hype-williams-meets-shangaan-electro/500090543",
+        "evidenceLabel": "Apple Music · Shangaan Shake",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "500090543",
+        "appleArtistId": "81455367",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/hype-williams-meets-shangaan-electro/500090543",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Hype Williams"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:00:27.583Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/17/8a/b9/178ab931-5b0d-fbe3-117e-35f73d5948b0/mzaf_14060563283546830150.plus.aac.p.m4a",
+          "sha256": "984390a5314cc4c8dae82838f7b0fb60bc8937dcccaef38ed96485bb404cfc2f",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b0384165cafbda23ff297eb371349f50d89b690ee36544297a57151661aa4947",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3202560120070186,
+          "checkedAt": "2026-12-18T05:00:27.583Z",
+          "recordingId": "apple_music:500091155",
+          "artist": "Hype Williams",
+          "song": "Hype Williams Meets Shangaan Electro",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/17/8a/b9/178ab931-5b0d-fbe3-117e-35f73d5948b0/mzaf_14060563283546830150.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "19ce1fea1dcd2160b22535bb232c0ae856d2cd2e0fa9fdf9c749531bde4ab49f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "65ba7e63189d21b6cff7ba54a5a64211134bc1e43a50908b1d3dcf7e35d53bd2"
+      }
+    },
+    {
+      "row": {
+        "style": "shangaan_electro",
+        "artist": "Nozinja",
+        "song": "Vamaseve Vatswelani",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a5/f1/ab/a5f1abdd-09c5-b16e-4f2d-92e882815808/mzaf_7378233146105507854.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/bb/81/8e/bb818e8a-93db-1b35-a421-2f309951d75b/WARP252_Packshot_1400.jpg/600x600bb.jpg",
+        "release_date": "2015-06-01",
+        "duration_sec": "311.845",
+        "artist_genre": "shangaan electro",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/xihukwani/978757392?i=978757411&uo=4",
+        "source_url": "https://music.apple.com/us/album/vamaseve-vatswelani/978757392?i=978759581&uo=4",
+        "recording_id": "apple_music:978759581",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "shangaan_electro",
+        "artist": "Nozinja",
+        "song": "Vamaseve Vatswelani",
+        "recordingUrl": "https://music.apple.com/us/album/vamaseve-vatswelani/978757392?i=978759581&uo=4",
+        "recordingId": "apple_music:978759581",
+        "provider": "apple_music",
+        "appleTrackId": "978759581",
+        "releaseTitle": "Nozinja Lodge",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a5/f1/ab/a5f1abdd-09c5-b16e-4f2d-92e882815808/mzaf_7378233146105507854.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/xihukwani/978757392?i=978757411&uo=4",
+        "evidenceLabel": "Nozinja Lodge",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "978757392",
+        "appleArtistId": "393564888",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/vamaseve-vatswelani/978757392",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Nozinja"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:28:42.613Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a5/f1/ab/a5f1abdd-09c5-b16e-4f2d-92e882815808/mzaf_7378233146105507854.plus.aac.p.m4a",
+          "sha256": "382bdab866c9b0bc136626e210ed6f3c1cb5a8b668a61bc3da767e6207a89d74",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3cb5ccc11739053963cf42535d6c8957ba97aa75799a8b06fdb1b35b70ad1c7b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.235052202011006,
+          "checkedAt": "2026-12-18T04:28:42.613Z",
+          "recordingId": "apple_music:978759581",
+          "artist": "Nozinja",
+          "song": "Vamaseve Vatswelani",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a5/f1/ab/a5f1abdd-09c5-b16e-4f2d-92e882815808/mzaf_7378233146105507854.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0855c3b7342da998d1d9870d208441c9102b20b5a7d916116f9753b98f626559",
+          "playbackRate": 2
+        },
+        "metadataSha256": "d2e9f16c7129443856603e242a55fa0f6a1359bf1ad4f9ae60ca6b53f3cc94d8",
+        "anchorRecordingId": "apple_music:978757411",
+        "anchorArtistName": "Nozinja",
+        "anchorTrackName": "Xihukwani"
+      }
+    },
+    {
+      "row": {
+        "style": "shangaan_electro",
+        "artist": "Nozinja",
+        "song": "Nyamsoro",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/23/77/20/23772002-04f1-0928-09f3-28a27fb5ae8b/mzaf_7234848506617814283.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/bb/81/8e/bb818e8a-93db-1b35-a421-2f309951d75b/WARP252_Packshot_1400.jpg/600x600bb.jpg",
+        "release_date": "2015-06-01",
+        "duration_sec": "219.716",
+        "artist_genre": "shangaan electro",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/xihukwani/978757392?i=978757411&uo=4",
+        "source_url": "https://music.apple.com/us/album/nyamsoro/978757392?i=978759582&uo=4",
+        "recording_id": "apple_music:978759582",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "shangaan_electro",
+        "artist": "Nozinja",
+        "song": "Nyamsoro",
+        "recordingUrl": "https://music.apple.com/us/album/nyamsoro/978757392?i=978759582&uo=4",
+        "recordingId": "apple_music:978759582",
+        "provider": "apple_music",
+        "appleTrackId": "978759582",
+        "releaseTitle": "Nozinja Lodge",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/23/77/20/23772002-04f1-0928-09f3-28a27fb5ae8b/mzaf_7234848506617814283.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/xihukwani/978757392?i=978757411&uo=4",
+        "evidenceLabel": "Nozinja Lodge",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "978757392",
+        "appleArtistId": "393564888",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/nyamsoro/978757392",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Nozinja"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:57.454Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/23/77/20/23772002-04f1-0928-09f3-28a27fb5ae8b/mzaf_7234848506617814283.plus.aac.p.m4a",
+          "sha256": "ebb0ee85a22b9a822314214480b9bc25f2f213e66a0c9abe8c9b64fe47e5b87d",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3cb5ccc11739053963cf42535d6c8957ba97aa75799a8b06fdb1b35b70ad1c7b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2983978000063217,
+          "checkedAt": "2026-12-18T04:59:57.454Z",
+          "recordingId": "apple_music:978759582",
+          "artist": "Nozinja",
+          "song": "Nyamsoro",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/23/77/20/23772002-04f1-0928-09f3-28a27fb5ae8b/mzaf_7234848506617814283.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "fba539a85853c684183e95afc3b5857102cdc7cb64ecbff8719590ba26148473",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d2e9f16c7129443856603e242a55fa0f6a1359bf1ad4f9ae60ca6b53f3cc94d8",
+        "anchorRecordingId": "apple_music:978757411",
+        "anchorArtistName": "Nozinja",
+        "anchorTrackName": "Xihukwani"
+      }
+    },
+    {
+      "row": {
+        "style": "shangaan_electro",
+        "artist": "Nozinja",
+        "song": "N'wanga I Jesu",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/49/de/37/49de370c-b12e-c39a-b08a-4456c1ee0259/mzaf_9237819520904186509.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/bb/81/8e/bb818e8a-93db-1b35-a421-2f309951d75b/WARP252_Packshot_1400.jpg/600x600bb.jpg",
+        "release_date": "2015-06-01",
+        "duration_sec": "214.603",
+        "artist_genre": "shangaan electro",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/xihukwani/978757392?i=978757411&uo=4",
+        "source_url": "https://music.apple.com/us/album/nwanga-i-jesu/978757392?i=978759584&uo=4",
+        "recording_id": "apple_music:978759584",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "shangaan_electro",
+        "artist": "Nozinja",
+        "song": "N'wanga I Jesu",
+        "recordingUrl": "https://music.apple.com/us/album/nwanga-i-jesu/978757392?i=978759584&uo=4",
+        "recordingId": "apple_music:978759584",
+        "provider": "apple_music",
+        "appleTrackId": "978759584",
+        "releaseTitle": "Nozinja Lodge",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/49/de/37/49de370c-b12e-c39a-b08a-4456c1ee0259/mzaf_9237819520904186509.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/xihukwani/978757392?i=978757411&uo=4",
+        "evidenceLabel": "Nozinja Lodge",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "978757392",
+        "appleArtistId": "393564888",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/nwanga-i-jesu/978757392",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Nozinja"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:03:42.209Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/49/de/37/49de370c-b12e-c39a-b08a-4456c1ee0259/mzaf_9237819520904186509.plus.aac.p.m4a",
+          "sha256": "b1cfb95f626682d47e6de1e45f8d1682c2a3b343e9a87bc9492cc5a53e784305",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3cb5ccc11739053963cf42535d6c8957ba97aa75799a8b06fdb1b35b70ad1c7b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2597989430110146,
+          "checkedAt": "2026-12-18T05:03:42.209Z",
+          "recordingId": "apple_music:978759584",
+          "artist": "Nozinja",
+          "song": "N'wanga I Jesu",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/49/de/37/49de370c-b12e-c39a-b08a-4456c1ee0259/mzaf_9237819520904186509.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b447963c1e31cca938eae1b925404f723d3f7f61406cdfa692c664d18af63035",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d2e9f16c7129443856603e242a55fa0f6a1359bf1ad4f9ae60ca6b53f3cc94d8",
+        "anchorRecordingId": "apple_music:978757411",
+        "anchorArtistName": "Nozinja",
+        "anchorTrackName": "Xihukwani"
+      }
+    },
+    {
+      "row": {
+        "style": "shangaan_electro",
+        "artist": "Nozinja",
+        "song": "Vomaseve Hina",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4f/d5/b7/4fd5b782-968a-1e58-745f-70551336bff9/mzaf_9786313637791938088.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/bb/81/8e/bb818e8a-93db-1b35-a421-2f309951d75b/WARP252_Packshot_1400.jpg/600x600bb.jpg",
+        "release_date": "2015-06-01",
+        "duration_sec": "270.467",
+        "artist_genre": "shangaan electro",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/xihukwani/978757392?i=978757411&uo=4",
+        "source_url": "https://music.apple.com/us/album/vomaseve-hina/978757392?i=978759590&uo=4",
+        "recording_id": "apple_music:978759590",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "shangaan_electro",
+        "artist": "Nozinja",
+        "song": "Vomaseve Hina",
+        "recordingUrl": "https://music.apple.com/us/album/vomaseve-hina/978757392?i=978759590&uo=4",
+        "recordingId": "apple_music:978759590",
+        "provider": "apple_music",
+        "appleTrackId": "978759590",
+        "releaseTitle": "Nozinja Lodge",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4f/d5/b7/4fd5b782-968a-1e58-745f-70551336bff9/mzaf_9786313637791938088.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/xihukwani/978757392?i=978757411&uo=4",
+        "evidenceLabel": "Nozinja Lodge",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "978757392",
+        "appleArtistId": "393564888",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/vomaseve-hina/978757392",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Nozinja"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:07:36.922Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4f/d5/b7/4fd5b782-968a-1e58-745f-70551336bff9/mzaf_9786313637791938088.plus.aac.p.m4a",
+          "sha256": "ccee6d1a066f44fe6c76365ab25f7475c6c24a6df14608662ba541995256e33e",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3cb5ccc11739053963cf42535d6c8957ba97aa75799a8b06fdb1b35b70ad1c7b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.103924388982739,
+          "checkedAt": "2026-12-18T05:07:36.922Z",
+          "recordingId": "apple_music:978759590",
+          "artist": "Nozinja",
+          "song": "Vomaseve Hina",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4f/d5/b7/4fd5b782-968a-1e58-745f-70551336bff9/mzaf_9786313637791938088.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "51faec8fcd91e5557a75dd49f6042b274352b18022f3a65ae2b23db8006c0674",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d2e9f16c7129443856603e242a55fa0f6a1359bf1ad4f9ae60ca6b53f3cc94d8",
+        "anchorRecordingId": "apple_music:978757411",
+        "anchorArtistName": "Nozinja",
+        "anchorTrackName": "Xihukwani"
+      }
+    },
+    {
+      "row": {
+        "style": "shangaan_electro",
+        "artist": "Nozinja",
+        "song": "Wo Va Jaha",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a7/ba/7b/a7ba7ba9-7fbe-dec5-0939-fd2729c9601e/mzaf_4589554991833054237.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/bb/81/8e/bb818e8a-93db-1b35-a421-2f309951d75b/WARP252_Packshot_1400.jpg/600x600bb.jpg",
+        "release_date": "2015-06-01",
+        "duration_sec": "318.663",
+        "artist_genre": "shangaan electro",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/xihukwani/978757392?i=978757411&uo=4",
+        "source_url": "https://music.apple.com/us/album/wo-va-jaha/978757392?i=978759592&uo=4",
+        "recording_id": "apple_music:978759592",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "shangaan_electro",
+        "artist": "Nozinja",
+        "song": "Wo Va Jaha",
+        "recordingUrl": "https://music.apple.com/us/album/wo-va-jaha/978757392?i=978759592&uo=4",
+        "recordingId": "apple_music:978759592",
+        "provider": "apple_music",
+        "appleTrackId": "978759592",
+        "releaseTitle": "Nozinja Lodge",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a7/ba/7b/a7ba7ba9-7fbe-dec5-0939-fd2729c9601e/mzaf_4589554991833054237.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/xihukwani/978757392?i=978757411&uo=4",
+        "evidenceLabel": "Nozinja Lodge",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "978757392",
+        "appleArtistId": "393564888",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/wo-va-jaha/978757392",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Nozinja"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:12:01.905Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a7/ba/7b/a7ba7ba9-7fbe-dec5-0939-fd2729c9601e/mzaf_4589554991833054237.plus.aac.p.m4a",
+          "sha256": "07f319793b0be816d000e9ee4f62d24c47842948d3cdceb57024207ab8eb44a1",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3cb5ccc11739053963cf42535d6c8957ba97aa75799a8b06fdb1b35b70ad1c7b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.25662524598583,
+          "checkedAt": "2026-12-18T05:12:01.905Z",
+          "recordingId": "apple_music:978759592",
+          "artist": "Nozinja",
+          "song": "Wo Va Jaha",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a7/ba/7b/a7ba7ba9-7fbe-dec5-0939-fd2729c9601e/mzaf_4589554991833054237.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "74a3fb57cdd078185594eb64926b7e9adcb2783332644ac75e9da4feee2b9169",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d2e9f16c7129443856603e242a55fa0f6a1359bf1ad4f9ae60ca6b53f3cc94d8",
+        "anchorRecordingId": "apple_music:978757411",
+        "anchorArtistName": "Nozinja",
+        "anchorTrackName": "Xihukwani"
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-18T03:24:20.343Z",
+  "checkedAt": "2026-12-18T05:12:01.905Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:6842479766",

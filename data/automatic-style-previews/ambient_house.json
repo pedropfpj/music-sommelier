@@ -1729,12 +1729,846 @@
         "anchorArtistName": "Martin Roth",
         "anchorTrackName": "Java"
       }
+    },
+    {
+      "row": {
+        "style": "ambient_house",
+        "artist": "808 State",
+        "song": "Empire",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0c/e8/51/0ce8518a-3a49-4851-87b7-e0060c683ee0/mzaf_1994293178876243030.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a7/e0/3a/a7e03a05-9794-92ef-56a3-7da1a9e9230b/20UMGIM87799.rgb.jpg/600x600bb.jpg",
+        "release_date": "1991-03-04",
+        "duration_sec": "260.947",
+        "artist_genre": "ambient house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/ooops-feat-bj%C3%B6rk/1535210729?i=1535210981&uo=4",
+        "source_url": "https://music.apple.com/us/album/empire/1535210729?i=1535210982&uo=4",
+        "recording_id": "apple_music:1535210982",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_house",
+        "artist": "808 State",
+        "song": "Empire",
+        "recordingUrl": "https://music.apple.com/us/album/empire/1535210729?i=1535210982&uo=4",
+        "recordingId": "apple_music:1535210982",
+        "provider": "apple_music",
+        "appleTrackId": "1535210982",
+        "releaseTitle": "ex:el",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0c/e8/51/0ce8518a-3a49-4851-87b7-e0060c683ee0/mzaf_1994293178876243030.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/ooops-feat-bj%C3%B6rk/1535210729?i=1535210981&uo=4",
+        "evidenceLabel": "ex:el",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1535210729",
+        "appleArtistId": "1290740",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/empire/1535210729",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "808 State"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:31:19.646Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0c/e8/51/0ce8518a-3a49-4851-87b7-e0060c683ee0/mzaf_1994293178876243030.plus.aac.p.m4a",
+          "sha256": "3fbca9eb20b2fae8ed76acf4019d60d74a731698feda2b1c57786a36eefa7e01",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "827198d435c8dfd380a73ff9404762b91bc20e68a0a0363978c4ac4ff887af8b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.13997817201539,
+          "checkedAt": "2026-12-18T04:31:19.646Z",
+          "recordingId": "apple_music:1535210982",
+          "artist": "808 State",
+          "song": "Empire",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0c/e8/51/0ce8518a-3a49-4851-87b7-e0060c683ee0/mzaf_1994293178876243030.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4ed8c3f6a0de7d3a152816da5593526057f11bbfeebeec8f516ba6360a0e16f9",
+          "playbackRate": 3
+        },
+        "metadataSha256": "085347b056687750ec96bd4e3336cf6a79217316b2cf5c2a6e59ed02edf5bdb1",
+        "anchorRecordingId": "apple_music:1535210981",
+        "anchorArtistName": "808 State",
+        "anchorTrackName": "Ooops"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_house",
+        "artist": "808 State",
+        "song": "In Yer Face",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3f/f1/70/3ff170d4-097a-ec06-a2fb-c5a6366c6c02/mzaf_9852421576796835459.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a7/e0/3a/a7e03a05-9794-92ef-56a3-7da1a9e9230b/20UMGIM87799.rgb.jpg/600x600bb.jpg",
+        "release_date": "1991-03-04",
+        "duration_sec": "294.8",
+        "artist_genre": "ambient house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/ooops-feat-bj%C3%B6rk/1535210729?i=1535210981&uo=4",
+        "source_url": "https://music.apple.com/de/album/in-yer-face/1535210729?i=1535210983&uo=4",
+        "recording_id": "apple_music:1535210983",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_house",
+        "artist": "808 State",
+        "song": "In Yer Face",
+        "recordingUrl": "https://music.apple.com/de/album/in-yer-face/1535210729?i=1535210983&uo=4",
+        "recordingId": "apple_music:1535210983",
+        "provider": "apple_music",
+        "appleTrackId": "1535210983",
+        "releaseTitle": "ex:el",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3f/f1/70/3ff170d4-097a-ec06-a2fb-c5a6366c6c02/mzaf_9852421576796835459.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/ooops-feat-bj%C3%B6rk/1535210729?i=1535210981&uo=4",
+        "evidenceLabel": "ex:el",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1535210729",
+        "appleArtistId": "1290740",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/de/album/in-yer-face/1535210729",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "808 State"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:00:17.853Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3f/f1/70/3ff170d4-097a-ec06-a2fb-c5a6366c6c02/mzaf_9852421576796835459.plus.aac.p.m4a",
+          "sha256": "5d3672d7b5f2c67fbd1be628a4e5702a1fa37b193f2d2cb4fd719f832f747377",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "827198d435c8dfd380a73ff9404762b91bc20e68a0a0363978c4ac4ff887af8b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3009573689949736,
+          "checkedAt": "2026-12-18T05:00:17.853Z",
+          "recordingId": "apple_music:1535210983",
+          "artist": "808 State",
+          "song": "In Yer Face",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3f/f1/70/3ff170d4-097a-ec06-a2fb-c5a6366c6c02/mzaf_9852421576796835459.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6c564eacf774c46e00fbd38443b46f90e0e400ea2cce88f812dd1f374277bb04",
+          "playbackRate": 3
+        },
+        "metadataSha256": "e0c69e56b2fe6e405ec7baad228b7d5070303893c50e8fed3bf92db87b331962",
+        "anchorRecordingId": "apple_music:1535210981",
+        "anchorArtistName": "808 State",
+        "anchorTrackName": "Ooops"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_house",
+        "artist": "808 State",
+        "song": "Lambrusco Cowboy",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/da/5f/e3/da5fe327-ad48-f9c8-d3c5-f0912b69cdfa/mzaf_277230459200012206.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a7/e0/3a/a7e03a05-9794-92ef-56a3-7da1a9e9230b/20UMGIM87799.rgb.jpg/600x600bb.jpg",
+        "release_date": "1991-03-04",
+        "duration_sec": "237.813",
+        "artist_genre": "ambient house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/ooops-feat-bj%C3%B6rk/1535210729?i=1535210981&uo=4",
+        "source_url": "https://music.apple.com/us/album/lambrusco-cowboy/1535210729?i=1535210985&uo=4",
+        "recording_id": "apple_music:1535210985",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_house",
+        "artist": "808 State",
+        "song": "Lambrusco Cowboy",
+        "recordingUrl": "https://music.apple.com/us/album/lambrusco-cowboy/1535210729?i=1535210985&uo=4",
+        "recordingId": "apple_music:1535210985",
+        "provider": "apple_music",
+        "appleTrackId": "1535210985",
+        "releaseTitle": "ex:el",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/da/5f/e3/da5fe327-ad48-f9c8-d3c5-f0912b69cdfa/mzaf_277230459200012206.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/ooops-feat-bj%C3%B6rk/1535210729?i=1535210981&uo=4",
+        "evidenceLabel": "ex:el",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1535210729",
+        "appleArtistId": "1290740",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/lambrusco-cowboy/1535210729",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "808 State"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:04:12.771Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/da/5f/e3/da5fe327-ad48-f9c8-d3c5-f0912b69cdfa/mzaf_277230459200012206.plus.aac.p.m4a",
+          "sha256": "d3c4f64dd22027a9d0c84b1f6693524fec0f9f1c181a5af66906ee7e7fd884ce",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "827198d435c8dfd380a73ff9404762b91bc20e68a0a0363978c4ac4ff887af8b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 4.5372863030306565,
+          "checkedAt": "2026-12-18T05:04:12.771Z",
+          "recordingId": "apple_music:1535210985",
+          "artist": "808 State",
+          "song": "Lambrusco Cowboy",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/da/5f/e3/da5fe327-ad48-f9c8-d3c5-f0912b69cdfa/mzaf_277230459200012206.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f25a498970969a749e8cc3415ba884d2f76f0f80198729045171da7916caca1f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "085347b056687750ec96bd4e3336cf6a79217316b2cf5c2a6e59ed02edf5bdb1",
+        "anchorRecordingId": "apple_music:1535210981",
+        "anchorArtistName": "808 State",
+        "anchorTrackName": "Ooops"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_house",
+        "artist": "808 State",
+        "song": "Techno Bell",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3b/87/8a/3b878af8-91c3-1914-0e38-5a5b14816afc/mzaf_2913406506880467684.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a7/e0/3a/a7e03a05-9794-92ef-56a3-7da1a9e9230b/20UMGIM87799.rgb.jpg/600x600bb.jpg",
+        "release_date": "1991-03-04",
+        "duration_sec": "296.227",
+        "artist_genre": "ambient house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/ooops-feat-bj%C3%B6rk/1535210729?i=1535210981&uo=4",
+        "source_url": "https://music.apple.com/us/album/techno-bell/1535210729?i=1535210988&uo=4",
+        "recording_id": "apple_music:1535210988",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_house",
+        "artist": "808 State",
+        "song": "Techno Bell",
+        "recordingUrl": "https://music.apple.com/us/album/techno-bell/1535210729?i=1535210988&uo=4",
+        "recordingId": "apple_music:1535210988",
+        "provider": "apple_music",
+        "appleTrackId": "1535210988",
+        "releaseTitle": "ex:el",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3b/87/8a/3b878af8-91c3-1914-0e38-5a5b14816afc/mzaf_2913406506880467684.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/ooops-feat-bj%C3%B6rk/1535210729?i=1535210981&uo=4",
+        "evidenceLabel": "ex:el",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1535210729",
+        "appleArtistId": "1290740",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/techno-bell/1535210729",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "808 State"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:07:54.376Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3b/87/8a/3b878af8-91c3-1914-0e38-5a5b14816afc/mzaf_2913406506880467684.plus.aac.p.m4a",
+          "sha256": "5df5b7d5415280d73f73259c6cd6cb5706c6d280e90cdaf31fdefe4e948ab9cf",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "827198d435c8dfd380a73ff9404762b91bc20e68a0a0363978c4ac4ff887af8b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.4066488760080986,
+          "checkedAt": "2026-12-18T05:07:54.376Z",
+          "recordingId": "apple_music:1535210988",
+          "artist": "808 State",
+          "song": "Techno Bell",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3b/87/8a/3b878af8-91c3-1914-0e38-5a5b14816afc/mzaf_2913406506880467684.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7a10e00aeeba51f573b82b31cda739d3c61a89e1fe8a4e90535cfb02e287ff58",
+          "playbackRate": 3
+        },
+        "metadataSha256": "085347b056687750ec96bd4e3336cf6a79217316b2cf5c2a6e59ed02edf5bdb1",
+        "anchorRecordingId": "apple_music:1535210981",
+        "anchorArtistName": "808 State",
+        "anchorTrackName": "Ooops"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_house",
+        "artist": "808 State",
+        "song": "Olympic",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/41/8c/37/418c3740-6cfc-b2c3-443e-0c14c036b22b/mzaf_20233168745080146.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a7/e0/3a/a7e03a05-9794-92ef-56a3-7da1a9e9230b/20UMGIM87799.rgb.jpg/600x600bb.jpg",
+        "release_date": "1991-03-04",
+        "duration_sec": "264.347",
+        "artist_genre": "ambient house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/ooops-feat-bj%C3%B6rk/1535210729?i=1535210981&uo=4",
+        "source_url": "https://music.apple.com/us/album/olympic/1535210729?i=1535210989&uo=4",
+        "recording_id": "apple_music:1535210989",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_house",
+        "artist": "808 State",
+        "song": "Olympic",
+        "recordingUrl": "https://music.apple.com/us/album/olympic/1535210729?i=1535210989&uo=4",
+        "recordingId": "apple_music:1535210989",
+        "provider": "apple_music",
+        "appleTrackId": "1535210989",
+        "releaseTitle": "ex:el",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/41/8c/37/418c3740-6cfc-b2c3-443e-0c14c036b22b/mzaf_20233168745080146.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/ooops-feat-bj%C3%B6rk/1535210729?i=1535210981&uo=4",
+        "evidenceLabel": "ex:el",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1535210729",
+        "appleArtistId": "1290740",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/olympic/1535210729",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "808 State"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:12:22.143Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/41/8c/37/418c3740-6cfc-b2c3-443e-0c14c036b22b/mzaf_20233168745080146.plus.aac.p.m4a",
+          "sha256": "960bc97ce9af07cb5ab3c55f9a446d51613714096de3393943704ab15afc9941",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "827198d435c8dfd380a73ff9404762b91bc20e68a0a0363978c4ac4ff887af8b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 4.6011697259637145,
+          "checkedAt": "2026-12-18T05:12:22.143Z",
+          "recordingId": "apple_music:1535210989",
+          "artist": "808 State",
+          "song": "Olympic",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/41/8c/37/418c3740-6cfc-b2c3-443e-0c14c036b22b/mzaf_20233168745080146.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "435d5742753d89aeb23d04369cd3e38152664a7ed4c777ea3d0e3b7a55993981",
+          "playbackRate": 3
+        },
+        "metadataSha256": "085347b056687750ec96bd4e3336cf6a79217316b2cf5c2a6e59ed02edf5bdb1",
+        "anchorRecordingId": "apple_music:1535210981",
+        "anchorArtistName": "808 State",
+        "anchorTrackName": "Ooops"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_house",
+        "artist": "Nick Barber",
+        "song": "Epic Spirit Acid",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/96/48/5c/96485c2c-4d30-7c35-dc9d-3629d5d985ce/mzaf_6123797221846510351.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d9/f5/d8/d9f5d801-1f75-1904-4a67-bbb0c5e9cc1a/198500538694.jpg/600x600bb.jpg",
+        "release_date": "2022-11-17",
+        "duration_sec": "567.8",
+        "artist_genre": "ambient house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/a-new-church-of-acid/1738361978?i=1738361979&uo=4",
+        "source_url": "https://music.apple.com/us/album/epic-spirit-acid/1738361978?i=1738361982&uo=4",
+        "recording_id": "apple_music:1738361982",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_house",
+        "artist": "Nick Barber",
+        "song": "Epic Spirit Acid",
+        "recordingUrl": "https://music.apple.com/us/album/epic-spirit-acid/1738361978?i=1738361982&uo=4",
+        "recordingId": "apple_music:1738361982",
+        "provider": "apple_music",
+        "appleTrackId": "1738361982",
+        "releaseTitle": "Nick-Doof-Barber Presents: A.N.C.O.A Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/96/48/5c/96485c2c-4d30-7c35-dc9d-3629d5d985ce/mzaf_6123797221846510351.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/a-new-church-of-acid/1738361978?i=1738361979&uo=4",
+        "evidenceLabel": "Nick-Doof-Barber Presents: A.N.C.O.A Vol. 1",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1738361978",
+        "appleArtistId": "287205094",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/epic-spirit-acid/1738361978",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Nick Barber"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:31:15.414Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/96/48/5c/96485c2c-4d30-7c35-dc9d-3629d5d985ce/mzaf_6123797221846510351.plus.aac.p.m4a",
+          "sha256": "c80ae4ac18a4be98d20d33326840445d6caa05c7cafcb9a41e6ce4f5f59f2727",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "cdd66b85011c6eb976fe30ff12e9e9d97db89de2696dcc3a2ec1a316c0631760",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2407776210321724,
+          "checkedAt": "2026-12-18T04:31:15.414Z",
+          "recordingId": "apple_music:1738361982",
+          "artist": "Nick Barber",
+          "song": "Epic Spirit Acid",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/96/48/5c/96485c2c-4d30-7c35-dc9d-3629d5d985ce/mzaf_6123797221846510351.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b7d1f660de97602d3b735fea33464118e3360667e8e5c51f5b2e7b244825649c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "daa7886c1e3f8c95926e2a53855c6a4c4ef99b7dd87b882992720870bcf7573c",
+        "anchorRecordingId": "apple_music:1738361979",
+        "anchorArtistName": "Nick Barber",
+        "anchorTrackName": "A New Church of Acid"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_house",
+        "artist": "Nick Barber",
+        "song": "Sqacid",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c5/51/09/c5510927-e248-919c-8acb-aa4fbe764b93/mzaf_535312268625973290.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d9/f5/d8/d9f5d801-1f75-1904-4a67-bbb0c5e9cc1a/198500538694.jpg/600x600bb.jpg",
+        "release_date": "2022-11-17",
+        "duration_sec": "543.029",
+        "artist_genre": "ambient house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/a-new-church-of-acid/1738361978?i=1738361979&uo=4",
+        "source_url": "https://music.apple.com/us/album/sqacid/1738361978?i=1738361983&uo=4",
+        "recording_id": "apple_music:1738361983",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_house",
+        "artist": "Nick Barber",
+        "song": "Sqacid",
+        "recordingUrl": "https://music.apple.com/us/album/sqacid/1738361978?i=1738361983&uo=4",
+        "recordingId": "apple_music:1738361983",
+        "provider": "apple_music",
+        "appleTrackId": "1738361983",
+        "releaseTitle": "Nick-Doof-Barber Presents: A.N.C.O.A Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c5/51/09/c5510927-e248-919c-8acb-aa4fbe764b93/mzaf_535312268625973290.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/a-new-church-of-acid/1738361978?i=1738361979&uo=4",
+        "evidenceLabel": "Nick-Doof-Barber Presents: A.N.C.O.A Vol. 1",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1738361978",
+        "appleArtistId": "287205094",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/sqacid/1738361978",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Nick Barber"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:00:15.521Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c5/51/09/c5510927-e248-919c-8acb-aa4fbe764b93/mzaf_535312268625973290.plus.aac.p.m4a",
+          "sha256": "8731c5b783a2ae337d3ec44436b4225b5b2b0316c16f3c73e96887eebacb2646",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "cdd66b85011c6eb976fe30ff12e9e9d97db89de2696dcc3a2ec1a316c0631760",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2482220109824333,
+          "checkedAt": "2026-12-18T05:00:15.521Z",
+          "recordingId": "apple_music:1738361983",
+          "artist": "Nick Barber",
+          "song": "Sqacid",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c5/51/09/c5510927-e248-919c-8acb-aa4fbe764b93/mzaf_535312268625973290.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "973cba5345d94cf64f2cbcaaf63077e13bfc4d3fdb0a14af6d207a644e49c85b",
+          "playbackRate": 3
+        },
+        "metadataSha256": "daa7886c1e3f8c95926e2a53855c6a4c4ef99b7dd87b882992720870bcf7573c",
+        "anchorRecordingId": "apple_music:1738361979",
+        "anchorArtistName": "Nick Barber",
+        "anchorTrackName": "A New Church of Acid"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_house",
+        "artist": "Nick Barber",
+        "song": "Modu Acid",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/61/23/a5/6123a5e4-208b-6dc4-89ae-fd3a8395461c/mzaf_7634238260235980512.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d9/f5/d8/d9f5d801-1f75-1904-4a67-bbb0c5e9cc1a/198500538694.jpg/600x600bb.jpg",
+        "release_date": "2022-11-17",
+        "duration_sec": "492.0",
+        "artist_genre": "ambient house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/a-new-church-of-acid/1738361978?i=1738361979&uo=4",
+        "source_url": "https://music.apple.com/us/album/modu-acid/1738361978?i=1738361984&uo=4",
+        "recording_id": "apple_music:1738361984",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_house",
+        "artist": "Nick Barber",
+        "song": "Modu Acid",
+        "recordingUrl": "https://music.apple.com/us/album/modu-acid/1738361978?i=1738361984&uo=4",
+        "recordingId": "apple_music:1738361984",
+        "provider": "apple_music",
+        "appleTrackId": "1738361984",
+        "releaseTitle": "Nick-Doof-Barber Presents: A.N.C.O.A Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/61/23/a5/6123a5e4-208b-6dc4-89ae-fd3a8395461c/mzaf_7634238260235980512.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/a-new-church-of-acid/1738361978?i=1738361979&uo=4",
+        "evidenceLabel": "Nick-Doof-Barber Presents: A.N.C.O.A Vol. 1",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1738361978",
+        "appleArtistId": "287205094",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/modu-acid/1738361978",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Nick Barber"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:04:09.299Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/61/23/a5/6123a5e4-208b-6dc4-89ae-fd3a8395461c/mzaf_7634238260235980512.plus.aac.p.m4a",
+          "sha256": "78a54ab5e025906952baba8023c4c8f8b18e919f09ae67d9d547ad043c376658",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "cdd66b85011c6eb976fe30ff12e9e9d97db89de2696dcc3a2ec1a316c0631760",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3670971600028388,
+          "checkedAt": "2026-12-18T05:04:09.299Z",
+          "recordingId": "apple_music:1738361984",
+          "artist": "Nick Barber",
+          "song": "Modu Acid",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/61/23/a5/6123a5e4-208b-6dc4-89ae-fd3a8395461c/mzaf_7634238260235980512.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2ef6ef1e1eb68f72dc94e59725ed361a92b9553c800740e4033a6bc5bbae8b25",
+          "playbackRate": 3
+        },
+        "metadataSha256": "daa7886c1e3f8c95926e2a53855c6a4c4ef99b7dd87b882992720870bcf7573c",
+        "anchorRecordingId": "apple_music:1738361979",
+        "anchorArtistName": "Nick Barber",
+        "anchorTrackName": "A New Church of Acid"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_house",
+        "artist": "Anton Shumakov",
+        "song": "Ambient House",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c7/32/65/c732658f-b53f-a79a-a895-a1dca541bae5/mzaf_929111601011768556.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3d/80/57/3d8057e9-b67b-8df4-9124-663e88ba5bc3/4680961376916_cover.jpg/600x600bb.jpg",
+        "release_date": "2022-08-19",
+        "duration_sec": "184.0",
+        "artist_genre": "ambient house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/ambient-house/1803599639",
+        "source_url": "https://music.apple.com/us/album/ambient-house/1803599639?i=1803599640&uo=4",
+        "recording_id": "apple_music:1803599640",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_house",
+        "artist": "Anton Shumakov",
+        "song": "Ambient House",
+        "recordingUrl": "https://music.apple.com/us/album/ambient-house/1803599639?i=1803599640&uo=4",
+        "recordingId": "apple_music:1803599640",
+        "provider": "apple_music",
+        "appleTrackId": "1803599640",
+        "releaseTitle": "Ambient House - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c7/32/65/c732658f-b53f-a79a-a895-a1dca541bae5/mzaf_929111601011768556.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/ambient-house/1803599639",
+        "evidenceLabel": "Apple Music · Ambient House - EP",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1803599639",
+        "appleArtistId": "1499843070",
+        "applePrimaryGenre": "Downtempo",
+        "metadataUrl": "https://music.apple.com/us/album/ambient-house/1803599639",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Anton Shumakov"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:00:17.446Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c7/32/65/c732658f-b53f-a79a-a895-a1dca541bae5/mzaf_929111601011768556.plus.aac.p.m4a",
+          "sha256": "d85b9eb319e7c744b66e079e84af99979a74ab66b7f17aa4eec74d2881a1843c",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ca8f72428aab2e296efe8299e7816dce9a564054c0125d8dc9de7ac9b155b858",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.249478575021237,
+          "checkedAt": "2026-12-18T05:00:17.446Z",
+          "recordingId": "apple_music:1803599640",
+          "artist": "Anton Shumakov",
+          "song": "Ambient House",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c7/32/65/c732658f-b53f-a79a-a895-a1dca541bae5/mzaf_929111601011768556.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "226613d4abc7c9d894a1e6ffc68906b05fa905cc346ffe528fecfe35c6360b1c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "1116c6e7934d5aee609c65370a908ff5f9b2c92c58bdfa2180286161541ae0e9"
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-18T03:23:13.126Z",
+  "checkedAt": "2026-12-18T05:12:22.143Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:267756358",

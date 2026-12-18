@@ -1799,12 +1799,2199 @@
         "anchorArtistName": "DJ Xeltor",
         "anchorTrackName": "Luminary Drift"
       }
+    },
+    {
+      "row": {
+        "style": "dream_trance",
+        "artist": "RONEeS",
+        "song": "TeleTrain",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/dd/e3/5c/dde35cc0-ce5a-9b55-88a2-bf60317ef5ed/mzaf_3762189417352344864.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/e9/80/06/e98006f2-8a2f-c0e1-7d1f-a160e6cbab0b/cover.jpg/600x600bb.jpg",
+        "release_date": "2021-06-05",
+        "duration_sec": "260.361",
+        "artist_genre": "dream trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/teletrain/1602793203",
+        "source_url": "https://music.apple.com/us/album/teletrain/1602793203?i=1602793204&uo=4",
+        "recording_id": "apple_music:1602793204",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dream_trance",
+        "artist": "RONEeS",
+        "song": "TeleTrain",
+        "recordingUrl": "https://music.apple.com/us/album/teletrain/1602793203?i=1602793204&uo=4",
+        "recordingId": "apple_music:1602793204",
+        "provider": "apple_music",
+        "appleTrackId": "1602793204",
+        "releaseTitle": "Dream Trance 2022",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/dd/e3/5c/dde35cc0-ce5a-9b55-88a2-bf60317ef5ed/mzaf_3762189417352344864.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/teletrain/1602793203",
+        "evidenceLabel": "Apple Music · Dream Trance 2022",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1602793203",
+        "appleArtistId": "1473355587",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/teletrain/1602793203",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "RONEeS"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:04:40.542Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/dd/e3/5c/dde35cc0-ce5a-9b55-88a2-bf60317ef5ed/mzaf_3762189417352344864.plus.aac.p.m4a",
+          "sha256": "624c16731e53a6d94654578316e127c8e242ed3a468248f82299258884ba98e1",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "90d3763544069b62232524e6aac9fbd6f11ad41976d3f2f5b29374ca1863ccdb",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.412493053018576,
+          "checkedAt": "2026-12-18T05:04:40.542Z",
+          "recordingId": "apple_music:1602793204",
+          "artist": "RONEeS",
+          "song": "TeleTrain",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/dd/e3/5c/dde35cc0-ce5a-9b55-88a2-bf60317ef5ed/mzaf_3762189417352344864.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c0d3bde73b782f53e836c82c107814322fdaa6420c5ae1f2cd069470c5690bcc",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f99486a8866269a59059cf62876c53461b97a125ddf06fa4b3ac87dad073489c"
+      }
+    },
+    {
+      "row": {
+        "style": "dream_trance",
+        "artist": "Cj Stereogun",
+        "song": "Singing Jellyfish",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/c3/86/82/c3868264-a284-2567-9ae5-26a2b082d512/mzaf_18234078662963455861.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/e9/80/06/e98006f2-8a2f-c0e1-7d1f-a160e6cbab0b/cover.jpg/600x600bb.jpg",
+        "release_date": "2016-06-30",
+        "duration_sec": "481.768",
+        "artist_genre": "dream trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/singing-jellyfish/1602793203",
+        "source_url": "https://music.apple.com/us/album/singing-jellyfish/1602793203?i=1602793205&uo=4",
+        "recording_id": "apple_music:1602793205",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dream_trance",
+        "artist": "Cj Stereogun",
+        "song": "Singing Jellyfish",
+        "recordingUrl": "https://music.apple.com/us/album/singing-jellyfish/1602793203?i=1602793205&uo=4",
+        "recordingId": "apple_music:1602793205",
+        "provider": "apple_music",
+        "appleTrackId": "1602793205",
+        "releaseTitle": "Dream Trance 2022",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/c3/86/82/c3868264-a284-2567-9ae5-26a2b082d512/mzaf_18234078662963455861.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/singing-jellyfish/1602793203",
+        "evidenceLabel": "Apple Music · Dream Trance 2022",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1602793203",
+        "appleArtistId": "892028574",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/singing-jellyfish/1602793203",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Cj Stereogun"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:04:41.672Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/c3/86/82/c3868264-a284-2567-9ae5-26a2b082d512/mzaf_18234078662963455861.plus.aac.p.m4a",
+          "sha256": "8494b6d4797a1017ef3497b64498f0ff4c0b0cb5d3e9fcd4b75db2a488a6d45e",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "90d3763544069b62232524e6aac9fbd6f11ad41976d3f2f5b29374ca1863ccdb",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.246214702993284,
+          "checkedAt": "2026-12-18T05:04:41.672Z",
+          "recordingId": "apple_music:1602793205",
+          "artist": "Cj Stereogun",
+          "song": "Singing Jellyfish",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/c3/86/82/c3868264-a284-2567-9ae5-26a2b082d512/mzaf_18234078662963455861.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d23fdf8f4cf4a632ed1c4af60dd0178b89a3929d9b2d62019b1e3f7b95eb6b7a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f99486a8866269a59059cf62876c53461b97a125ddf06fa4b3ac87dad073489c"
+      }
+    },
+    {
+      "row": {
+        "style": "dream_trance",
+        "artist": "Aiotto",
+        "song": "Love Story",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/6f/f3/0d/6ff30d72-8116-e8fd-566a-6f6a3e12895c/mzaf_15303647825748453499.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/e9/80/06/e98006f2-8a2f-c0e1-7d1f-a160e6cbab0b/cover.jpg/600x600bb.jpg",
+        "release_date": "2016-08-17",
+        "duration_sec": "213.558",
+        "artist_genre": "dream trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/love-story/1602793203",
+        "source_url": "https://music.apple.com/us/album/love-story/1602793203?i=1602793626&uo=4",
+        "recording_id": "apple_music:1602793626",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dream_trance",
+        "artist": "Aiotto",
+        "song": "Love Story",
+        "recordingUrl": "https://music.apple.com/us/album/love-story/1602793203?i=1602793626&uo=4",
+        "recordingId": "apple_music:1602793626",
+        "provider": "apple_music",
+        "appleTrackId": "1602793626",
+        "releaseTitle": "Dream Trance 2022",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/6f/f3/0d/6ff30d72-8116-e8fd-566a-6f6a3e12895c/mzaf_15303647825748453499.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/love-story/1602793203",
+        "evidenceLabel": "Apple Music · Dream Trance 2022",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1602793203",
+        "appleArtistId": "665544610",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/love-story/1602793203",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Aiotto"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:04:40.707Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/6f/f3/0d/6ff30d72-8116-e8fd-566a-6f6a3e12895c/mzaf_15303647825748453499.plus.aac.p.m4a",
+          "sha256": "199129685d82c82ede60b8482763619078e97f2fe8036307ac454913d988c56f",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "90d3763544069b62232524e6aac9fbd6f11ad41976d3f2f5b29374ca1863ccdb",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2424835049796656,
+          "checkedAt": "2026-12-18T05:04:40.707Z",
+          "recordingId": "apple_music:1602793626",
+          "artist": "Aiotto",
+          "song": "Love Story",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/6f/f3/0d/6ff30d72-8116-e8fd-566a-6f6a3e12895c/mzaf_15303647825748453499.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9166df09aa9f8735d129ad0e83951a4a4d6400a828d3fa4b78b5e4bb17e6ed7a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f99486a8866269a59059cf62876c53461b97a125ddf06fa4b3ac87dad073489c"
+      }
+    },
+    {
+      "row": {
+        "style": "dream_trance",
+        "artist": "ALex Leader",
+        "song": "Valhalla",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/9f/91/19/9f911985-96e2-e04f-57c3-e2ca3b56d735/mzaf_15540770010806222103.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/e9/80/06/e98006f2-8a2f-c0e1-7d1f-a160e6cbab0b/cover.jpg/600x600bb.jpg",
+        "release_date": "2015-07-06",
+        "duration_sec": "262.568",
+        "artist_genre": "dream trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/valhalla/1602793203",
+        "source_url": "https://music.apple.com/us/album/valhalla/1602793203?i=1602793627&uo=4",
+        "recording_id": "apple_music:1602793627",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dream_trance",
+        "artist": "ALex Leader",
+        "song": "Valhalla",
+        "recordingUrl": "https://music.apple.com/us/album/valhalla/1602793203?i=1602793627&uo=4",
+        "recordingId": "apple_music:1602793627",
+        "provider": "apple_music",
+        "appleTrackId": "1602793627",
+        "releaseTitle": "Dream Trance 2022",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/9f/91/19/9f911985-96e2-e04f-57c3-e2ca3b56d735/mzaf_15540770010806222103.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/valhalla/1602793203",
+        "evidenceLabel": "Apple Music · Dream Trance 2022",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1602793203",
+        "appleArtistId": "666287403",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/valhalla/1602793203",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "ALex Leader"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:04:44.190Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/9f/91/19/9f911985-96e2-e04f-57c3-e2ca3b56d735/mzaf_15540770010806222103.plus.aac.p.m4a",
+          "sha256": "01b0092ce5ca121de67b3f0b6e7779d4e7aabbeacfe428476e76e2e09485db9f",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "90d3763544069b62232524e6aac9fbd6f11ad41976d3f2f5b29374ca1863ccdb",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.327114414001872,
+          "checkedAt": "2026-12-18T05:04:44.190Z",
+          "recordingId": "apple_music:1602793627",
+          "artist": "ALex Leader",
+          "song": "Valhalla",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/9f/91/19/9f911985-96e2-e04f-57c3-e2ca3b56d735/mzaf_15540770010806222103.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f660fc22372c378ef1d870e834ae3af093d530bac6473daf78ba6bd117c2ff57",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f99486a8866269a59059cf62876c53461b97a125ddf06fa4b3ac87dad073489c"
+      }
+    },
+    {
+      "row": {
+        "style": "dream_trance",
+        "artist": "Alex Numark",
+        "song": "Freedom",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/dd/43/99/dd4399ab-ac5a-c861-4b38-081b56f66750/mzaf_3243736682545985168.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/e9/80/06/e98006f2-8a2f-c0e1-7d1f-a160e6cbab0b/cover.jpg/600x600bb.jpg",
+        "release_date": "2015-07-24",
+        "duration_sec": "300.812",
+        "artist_genre": "dream trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/freedom/1602793203",
+        "source_url": "https://music.apple.com/us/album/freedom/1602793203?i=1602793628&uo=4",
+        "recording_id": "apple_music:1602793628",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dream_trance",
+        "artist": "Alex Numark",
+        "song": "Freedom",
+        "recordingUrl": "https://music.apple.com/us/album/freedom/1602793203?i=1602793628&uo=4",
+        "recordingId": "apple_music:1602793628",
+        "provider": "apple_music",
+        "appleTrackId": "1602793628",
+        "releaseTitle": "Dream Trance 2022",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/dd/43/99/dd4399ab-ac5a-c861-4b38-081b56f66750/mzaf_3243736682545985168.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/freedom/1602793203",
+        "evidenceLabel": "Apple Music · Dream Trance 2022",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1602793203",
+        "appleArtistId": "975013579",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/freedom/1602793203",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Alex Numark"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:04:44.625Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/dd/43/99/dd4399ab-ac5a-c861-4b38-081b56f66750/mzaf_3243736682545985168.plus.aac.p.m4a",
+          "sha256": "396107eb830dd01a11153c333cce29ea070337bfa7b0c342833b8576e6a07dec",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "90d3763544069b62232524e6aac9fbd6f11ad41976d3f2f5b29374ca1863ccdb",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2091984209977786,
+          "checkedAt": "2026-12-18T05:04:44.625Z",
+          "recordingId": "apple_music:1602793628",
+          "artist": "Alex Numark",
+          "song": "Freedom",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/dd/43/99/dd4399ab-ac5a-c861-4b38-081b56f66750/mzaf_3243736682545985168.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2ae42d6d6b7607ad2f8794600b29dda9552a009e825bcd9bf04908859d446f9e",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f99486a8866269a59059cf62876c53461b97a125ddf06fa4b3ac87dad073489c"
+      }
+    },
+    {
+      "row": {
+        "style": "dream_trance",
+        "artist": "Andrew Modens",
+        "song": "Ispiration",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/f9/04/39/f904392b-6824-979c-9cef-8473114d615b/mzaf_3457573804214976520.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/e9/80/06/e98006f2-8a2f-c0e1-7d1f-a160e6cbab0b/cover.jpg/600x600bb.jpg",
+        "release_date": "2018-11-06",
+        "duration_sec": "242.875",
+        "artist_genre": "dream trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/ispiration/1602793203",
+        "source_url": "https://music.apple.com/us/album/ispiration/1602793203?i=1602793629&uo=4",
+        "recording_id": "apple_music:1602793629",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dream_trance",
+        "artist": "Andrew Modens",
+        "song": "Ispiration",
+        "recordingUrl": "https://music.apple.com/us/album/ispiration/1602793203?i=1602793629&uo=4",
+        "recordingId": "apple_music:1602793629",
+        "provider": "apple_music",
+        "appleTrackId": "1602793629",
+        "releaseTitle": "Dream Trance 2022",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/f9/04/39/f904392b-6824-979c-9cef-8473114d615b/mzaf_3457573804214976520.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/ispiration/1602793203",
+        "evidenceLabel": "Apple Music · Dream Trance 2022",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1602793203",
+        "appleArtistId": "1061745219",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/ispiration/1602793203",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Andrew Modens"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:04:46.561Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/f9/04/39/f904392b-6824-979c-9cef-8473114d615b/mzaf_3457573804214976520.plus.aac.p.m4a",
+          "sha256": "8f2c678659559204adef3f7c3a16f0be2a255e0b5251f3296e8c13ee9011bf4f",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "90d3763544069b62232524e6aac9fbd6f11ad41976d3f2f5b29374ca1863ccdb",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.307549185019024,
+          "checkedAt": "2026-12-18T05:04:46.561Z",
+          "recordingId": "apple_music:1602793629",
+          "artist": "Andrew Modens",
+          "song": "Ispiration",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/f9/04/39/f904392b-6824-979c-9cef-8473114d615b/mzaf_3457573804214976520.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1c185aefd599965d007f5cd0115f66137ea276def13f61bf2ad7e53a1d206c36",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f99486a8866269a59059cf62876c53461b97a125ddf06fa4b3ac87dad073489c"
+      }
+    },
+    {
+      "row": {
+        "style": "dream_trance",
+        "artist": "DJ Goman",
+        "song": "Nature Is Beautiful",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/17/5c/12/175c12e0-a18e-1841-9c9e-8921e0bbf302/mzaf_17101150038812408372.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/e9/80/06/e98006f2-8a2f-c0e1-7d1f-a160e6cbab0b/cover.jpg/600x600bb.jpg",
+        "release_date": "2019-06-01",
+        "duration_sec": "184.762",
+        "artist_genre": "dream trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/nature-is-beautiful/1602793203",
+        "source_url": "https://music.apple.com/us/album/nature-is-beautiful/1602793203?i=1602793631&uo=4",
+        "recording_id": "apple_music:1602793631",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dream_trance",
+        "artist": "DJ Goman",
+        "song": "Nature Is Beautiful",
+        "recordingUrl": "https://music.apple.com/us/album/nature-is-beautiful/1602793203?i=1602793631&uo=4",
+        "recordingId": "apple_music:1602793631",
+        "provider": "apple_music",
+        "appleTrackId": "1602793631",
+        "releaseTitle": "Dream Trance 2022",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/17/5c/12/175c12e0-a18e-1841-9c9e-8921e0bbf302/mzaf_17101150038812408372.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/nature-is-beautiful/1602793203",
+        "evidenceLabel": "Apple Music · Dream Trance 2022",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1602793203",
+        "appleArtistId": "486764488",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/nature-is-beautiful/1602793203",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Goman"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:04:47.685Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/17/5c/12/175c12e0-a18e-1841-9c9e-8921e0bbf302/mzaf_17101150038812408372.plus.aac.p.m4a",
+          "sha256": "30acec631aa65349443c15c40a0a71b10f15acdbd9e1347a5b2de2a1505702e3",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "90d3763544069b62232524e6aac9fbd6f11ad41976d3f2f5b29374ca1863ccdb",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3535377490004152,
+          "checkedAt": "2026-12-18T05:04:47.685Z",
+          "recordingId": "apple_music:1602793631",
+          "artist": "DJ Goman",
+          "song": "Nature Is Beautiful",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/17/5c/12/175c12e0-a18e-1841-9c9e-8921e0bbf302/mzaf_17101150038812408372.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a371c6a9ec7eb1591eb48e181a3a39cefa782fbc304b2dc6eb21ec272344e3aa",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f99486a8866269a59059cf62876c53461b97a125ddf06fa4b3ac87dad073489c"
+      }
+    },
+    {
+      "row": {
+        "style": "dream_trance",
+        "artist": "DJ Xeltor",
+        "song": "Crystalized Dawnwave",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/58/16/77/58167712-5171-ecaf-5a06-a49688b712d7/mzaf_13286192594071233330.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6b/b7/de/6bb7de82-c809-c9bf-bf27-d703a40f6de0/artwork.jpg/600x600bb.jpg",
+        "release_date": "2026-01-13",
+        "duration_sec": "209.04",
+        "artist_genre": "dream trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/luminary-drift/1868805955?i=1868805960&uo=4",
+        "source_url": "https://music.apple.com/us/album/crystalized-dawnwave/1868805955?i=1868805958&uo=4",
+        "recording_id": "apple_music:1868805958",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dream_trance",
+        "artist": "DJ Xeltor",
+        "song": "Crystalized Dawnwave",
+        "recordingUrl": "https://music.apple.com/us/album/crystalized-dawnwave/1868805955?i=1868805958&uo=4",
+        "recordingId": "apple_music:1868805958",
+        "provider": "apple_music",
+        "appleTrackId": "1868805958",
+        "releaseTitle": "Dream Trance",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/58/16/77/58167712-5171-ecaf-5a06-a49688b712d7/mzaf_13286192594071233330.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/luminary-drift/1868805955?i=1868805960&uo=4",
+        "evidenceLabel": "Dream Trance",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1868805955",
+        "appleArtistId": "1824881705",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/crystalized-dawnwave/1868805955",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Xeltor"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:33:05.229Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/58/16/77/58167712-5171-ecaf-5a06-a49688b712d7/mzaf_13286192594071233330.plus.aac.p.m4a",
+          "sha256": "51a018b1475f76c26d969e21ffb0a867db171cb1c2d4a5f1840365db4955e3c5",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bed40c14ee2570934d684ba92538d2a3b189a467015723836246a82037cf2f22",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.294765271020934,
+          "checkedAt": "2026-12-18T04:33:05.229Z",
+          "recordingId": "apple_music:1868805958",
+          "artist": "DJ Xeltor",
+          "song": "Crystalized Dawnwave",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/58/16/77/58167712-5171-ecaf-5a06-a49688b712d7/mzaf_13286192594071233330.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e6f470b7456c97808f54c494db4d8dafb82f59d9f8320d8cc5253a41d291b86e",
+          "playbackRate": 3
+        },
+        "metadataSha256": "a4e53077611acdc4dddb471e0974d9974c439dce8960831ed2b0c55c171217bf",
+        "anchorRecordingId": "apple_music:1868805960",
+        "anchorArtistName": "DJ Xeltor",
+        "anchorTrackName": "Luminary Drift"
+      }
+    },
+    {
+      "row": {
+        "style": "dream_trance",
+        "artist": "DJ Xeltor",
+        "song": "The Dreaming Expanse",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/21/94/78/21947844-7a00-6520-a99b-ac1a2168a7bf/mzaf_1760950272822584986.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6b/b7/de/6bb7de82-c809-c9bf-bf27-d703a40f6de0/artwork.jpg/600x600bb.jpg",
+        "release_date": "2026-01-13",
+        "duration_sec": "296.0",
+        "artist_genre": "dream trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/luminary-drift/1868805955?i=1868805960&uo=4",
+        "source_url": "https://music.apple.com/us/album/the-dreaming-expanse/1868805955?i=1868805959&uo=4",
+        "recording_id": "apple_music:1868805959",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dream_trance",
+        "artist": "DJ Xeltor",
+        "song": "The Dreaming Expanse",
+        "recordingUrl": "https://music.apple.com/us/album/the-dreaming-expanse/1868805955?i=1868805959&uo=4",
+        "recordingId": "apple_music:1868805959",
+        "provider": "apple_music",
+        "appleTrackId": "1868805959",
+        "releaseTitle": "Dream Trance",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/21/94/78/21947844-7a00-6520-a99b-ac1a2168a7bf/mzaf_1760950272822584986.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/luminary-drift/1868805955?i=1868805960&uo=4",
+        "evidenceLabel": "Dream Trance",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1868805955",
+        "appleArtistId": "1824881705",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/the-dreaming-expanse/1868805955",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Xeltor"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:00:58.546Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/21/94/78/21947844-7a00-6520-a99b-ac1a2168a7bf/mzaf_1760950272822584986.plus.aac.p.m4a",
+          "sha256": "db8291a12f6ad6d122925d2245f04566b2ab7656ed27a0d08452d1b723823630",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bed40c14ee2570934d684ba92538d2a3b189a467015723836246a82037cf2f22",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.4126452270135172,
+          "checkedAt": "2026-12-18T05:00:58.546Z",
+          "recordingId": "apple_music:1868805959",
+          "artist": "DJ Xeltor",
+          "song": "The Dreaming Expanse",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/21/94/78/21947844-7a00-6520-a99b-ac1a2168a7bf/mzaf_1760950272822584986.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "cc74cfef317fc4704554b3ef9b5dfc1bb1549f4353a1654cec3787868aacc6f4",
+          "playbackRate": 3
+        },
+        "metadataSha256": "a4e53077611acdc4dddb471e0974d9974c439dce8960831ed2b0c55c171217bf",
+        "anchorRecordingId": "apple_music:1868805960",
+        "anchorArtistName": "DJ Xeltor",
+        "anchorTrackName": "Luminary Drift"
+      }
+    },
+    {
+      "row": {
+        "style": "dream_trance",
+        "artist": "DJ Xeltor",
+        "song": "Midnight above forever",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/66/62/90/666290fc-46bc-42f6-4574-a468ecd50f61/mzaf_13061080013221744380.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6b/b7/de/6bb7de82-c809-c9bf-bf27-d703a40f6de0/artwork.jpg/600x600bb.jpg",
+        "release_date": "2026-01-13",
+        "duration_sec": "221.52",
+        "artist_genre": "dream trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/luminary-drift/1868805955?i=1868805960&uo=4",
+        "source_url": "https://music.apple.com/us/album/midnight-above-forever/1868805955?i=1868805961&uo=4",
+        "recording_id": "apple_music:1868805961",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dream_trance",
+        "artist": "DJ Xeltor",
+        "song": "Midnight above forever",
+        "recordingUrl": "https://music.apple.com/us/album/midnight-above-forever/1868805955?i=1868805961&uo=4",
+        "recordingId": "apple_music:1868805961",
+        "provider": "apple_music",
+        "appleTrackId": "1868805961",
+        "releaseTitle": "Dream Trance",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/66/62/90/666290fc-46bc-42f6-4574-a468ecd50f61/mzaf_13061080013221744380.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/luminary-drift/1868805955?i=1868805960&uo=4",
+        "evidenceLabel": "Dream Trance",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1868805955",
+        "appleArtistId": "1824881705",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/midnight-above-forever/1868805955",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Xeltor"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:02.024Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/66/62/90/666290fc-46bc-42f6-4574-a468ecd50f61/mzaf_13061080013221744380.plus.aac.p.m4a",
+          "sha256": "b6d762725e5d8677a44e2f1478a2d58ef0cb345e3e27f84dc022bd707a255b6d",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bed40c14ee2570934d684ba92538d2a3b189a467015723836246a82037cf2f22",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.237348400967778,
+          "checkedAt": "2026-12-18T05:05:02.024Z",
+          "recordingId": "apple_music:1868805961",
+          "artist": "DJ Xeltor",
+          "song": "Midnight above forever",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/66/62/90/666290fc-46bc-42f6-4574-a468ecd50f61/mzaf_13061080013221744380.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7f6006841185340592c8e3780f8a3b8d8757da5ff2364666d3dd14784bbd5f22",
+          "playbackRate": 3
+        },
+        "metadataSha256": "a4e53077611acdc4dddb471e0974d9974c439dce8960831ed2b0c55c171217bf",
+        "anchorRecordingId": "apple_music:1868805960",
+        "anchorArtistName": "DJ Xeltor",
+        "anchorTrackName": "Luminary Drift"
+      }
+    },
+    {
+      "row": {
+        "style": "dream_trance",
+        "artist": "DJ Xeltor",
+        "song": "A Sky that Remembers",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2c/ca/b4/2ccab4a1-036e-f16b-0c8c-2cccba9e0d72/mzaf_6833538164019187616.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6b/b7/de/6bb7de82-c809-c9bf-bf27-d703a40f6de0/artwork.jpg/600x600bb.jpg",
+        "release_date": "2026-01-13",
+        "duration_sec": "234.96",
+        "artist_genre": "dream trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/luminary-drift/1868805955?i=1868805960&uo=4",
+        "source_url": "https://music.apple.com/us/album/a-sky-that-remembers/1868805955?i=1868805962&uo=4",
+        "recording_id": "apple_music:1868805962",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dream_trance",
+        "artist": "DJ Xeltor",
+        "song": "A Sky that Remembers",
+        "recordingUrl": "https://music.apple.com/us/album/a-sky-that-remembers/1868805955?i=1868805962&uo=4",
+        "recordingId": "apple_music:1868805962",
+        "provider": "apple_music",
+        "appleTrackId": "1868805962",
+        "releaseTitle": "Dream Trance",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2c/ca/b4/2ccab4a1-036e-f16b-0c8c-2cccba9e0d72/mzaf_6833538164019187616.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/luminary-drift/1868805955?i=1868805960&uo=4",
+        "evidenceLabel": "Dream Trance",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1868805955",
+        "appleArtistId": "1824881705",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/a-sky-that-remembers/1868805955",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Xeltor"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:08:37.747Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2c/ca/b4/2ccab4a1-036e-f16b-0c8c-2cccba9e0d72/mzaf_6833538164019187616.plus.aac.p.m4a",
+          "sha256": "eff211d058f49880297cdca8a9a0e57077ac906baeb3a51d028170dd548a1ef7",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bed40c14ee2570934d684ba92538d2a3b189a467015723836246a82037cf2f22",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.338925743986094,
+          "checkedAt": "2026-12-18T05:08:37.747Z",
+          "recordingId": "apple_music:1868805962",
+          "artist": "DJ Xeltor",
+          "song": "A Sky that Remembers",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2c/ca/b4/2ccab4a1-036e-f16b-0c8c-2cccba9e0d72/mzaf_6833538164019187616.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7173d26a0462f308ac0b0c4266eb37cb1f169f173a80148cae8a0c0cadec27ca",
+          "playbackRate": 3
+        },
+        "metadataSha256": "a4e53077611acdc4dddb471e0974d9974c439dce8960831ed2b0c55c171217bf",
+        "anchorRecordingId": "apple_music:1868805960",
+        "anchorArtistName": "DJ Xeltor",
+        "anchorTrackName": "Luminary Drift"
+      }
+    },
+    {
+      "row": {
+        "style": "dream_trance",
+        "artist": "DJ Xeltor",
+        "song": "Radiant after Silence",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9c/cf/2f/9ccf2f94-5ff6-27aa-410f-bf8151502cd4/mzaf_6269656548834930272.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6b/b7/de/6bb7de82-c809-c9bf-bf27-d703a40f6de0/artwork.jpg/600x600bb.jpg",
+        "release_date": "2026-01-13",
+        "duration_sec": "168.0",
+        "artist_genre": "dream trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/luminary-drift/1868805955?i=1868805960&uo=4",
+        "source_url": "https://music.apple.com/us/album/radiant-after-silence/1868805955?i=1868805964&uo=4",
+        "recording_id": "apple_music:1868805964",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dream_trance",
+        "artist": "DJ Xeltor",
+        "song": "Radiant after Silence",
+        "recordingUrl": "https://music.apple.com/us/album/radiant-after-silence/1868805955?i=1868805964&uo=4",
+        "recordingId": "apple_music:1868805964",
+        "provider": "apple_music",
+        "appleTrackId": "1868805964",
+        "releaseTitle": "Dream Trance",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9c/cf/2f/9ccf2f94-5ff6-27aa-410f-bf8151502cd4/mzaf_6269656548834930272.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/luminary-drift/1868805955?i=1868805960&uo=4",
+        "evidenceLabel": "Dream Trance",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1868805955",
+        "appleArtistId": "1824881705",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/radiant-after-silence/1868805955",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Xeltor"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:12:55.250Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9c/cf/2f/9ccf2f94-5ff6-27aa-410f-bf8151502cd4/mzaf_6269656548834930272.plus.aac.p.m4a",
+          "sha256": "44c4d58bc41d0eb7df5c304ec8e79a474ef0e74ab16102e72d6a22456e69bbff",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bed40c14ee2570934d684ba92538d2a3b189a467015723836246a82037cf2f22",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.212811216032033,
+          "checkedAt": "2026-12-18T05:12:55.250Z",
+          "recordingId": "apple_music:1868805964",
+          "artist": "DJ Xeltor",
+          "song": "Radiant after Silence",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9c/cf/2f/9ccf2f94-5ff6-27aa-410f-bf8151502cd4/mzaf_6269656548834930272.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ed2a05c354bd00ff5b1bfa86d22459b535e9654a95204ccd332b4353df9212fc",
+          "playbackRate": 3
+        },
+        "metadataSha256": "a4e53077611acdc4dddb471e0974d9974c439dce8960831ed2b0c55c171217bf",
+        "anchorRecordingId": "apple_music:1868805960",
+        "anchorArtistName": "DJ Xeltor",
+        "anchorTrackName": "Luminary Drift"
+      }
+    },
+    {
+      "row": {
+        "style": "dream_trance",
+        "artist": "DJ Xeltor",
+        "song": "Haloes in the Void",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/77/7f/27/777f2741-386f-6d56-f879-79a683869f11/mzaf_13181738934865765484.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6b/b7/de/6bb7de82-c809-c9bf-bf27-d703a40f6de0/artwork.jpg/600x600bb.jpg",
+        "release_date": "2026-01-13",
+        "duration_sec": "284.96",
+        "artist_genre": "dream trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/luminary-drift/1868805955?i=1868805960&uo=4",
+        "source_url": "https://music.apple.com/us/album/haloes-in-the-void/1868805955?i=1868805965&uo=4",
+        "recording_id": "apple_music:1868805965",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dream_trance",
+        "artist": "DJ Xeltor",
+        "song": "Haloes in the Void",
+        "recordingUrl": "https://music.apple.com/us/album/haloes-in-the-void/1868805955?i=1868805965&uo=4",
+        "recordingId": "apple_music:1868805965",
+        "provider": "apple_music",
+        "appleTrackId": "1868805965",
+        "releaseTitle": "Dream Trance",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/77/7f/27/777f2741-386f-6d56-f879-79a683869f11/mzaf_13181738934865765484.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/luminary-drift/1868805955?i=1868805960&uo=4",
+        "evidenceLabel": "Dream Trance",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1868805955",
+        "appleArtistId": "1824881705",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/haloes-in-the-void/1868805955",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Xeltor"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:14:48.461Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/77/7f/27/777f2741-386f-6d56-f879-79a683869f11/mzaf_13181738934865765484.plus.aac.p.m4a",
+          "sha256": "683e17a81a03ddf0931bb663cb49d393879400e16ef0e573b268ad458e9e2dfa",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bed40c14ee2570934d684ba92538d2a3b189a467015723836246a82037cf2f22",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.402400232007989,
+          "checkedAt": "2026-12-18T05:14:48.461Z",
+          "recordingId": "apple_music:1868805965",
+          "artist": "DJ Xeltor",
+          "song": "Haloes in the Void",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/77/7f/27/777f2741-386f-6d56-f879-79a683869f11/mzaf_13181738934865765484.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "342961f311fae54e229654f2d6809c8bfd2cc119e8336811aab10b5d1de159af",
+          "playbackRate": 3
+        },
+        "metadataSha256": "a4e53077611acdc4dddb471e0974d9974c439dce8960831ed2b0c55c171217bf",
+        "anchorRecordingId": "apple_music:1868805960",
+        "anchorArtistName": "DJ Xeltor",
+        "anchorTrackName": "Luminary Drift"
+      }
+    },
+    {
+      "row": {
+        "style": "dream_trance",
+        "artist": "DJ Xeltor",
+        "song": "Falling through Light",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cb/87/74/cb877416-f488-266b-823e-dca6e780c297/mzaf_15041694981181138356.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6b/b7/de/6bb7de82-c809-c9bf-bf27-d703a40f6de0/artwork.jpg/600x600bb.jpg",
+        "release_date": "2026-01-13",
+        "duration_sec": "234.96",
+        "artist_genre": "dream trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/luminary-drift/1868805955?i=1868805960&uo=4",
+        "source_url": "https://music.apple.com/us/album/falling-through-light/1868805955?i=1868805966&uo=4",
+        "recording_id": "apple_music:1868805966",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dream_trance",
+        "artist": "DJ Xeltor",
+        "song": "Falling through Light",
+        "recordingUrl": "https://music.apple.com/us/album/falling-through-light/1868805955?i=1868805966&uo=4",
+        "recordingId": "apple_music:1868805966",
+        "provider": "apple_music",
+        "appleTrackId": "1868805966",
+        "releaseTitle": "Dream Trance",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cb/87/74/cb877416-f488-266b-823e-dca6e780c297/mzaf_15041694981181138356.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/luminary-drift/1868805955?i=1868805960&uo=4",
+        "evidenceLabel": "Dream Trance",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1868805955",
+        "appleArtistId": "1824881705",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/falling-through-light/1868805955",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Xeltor"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:16:22.064Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cb/87/74/cb877416-f488-266b-823e-dca6e780c297/mzaf_15041694981181138356.plus.aac.p.m4a",
+          "sha256": "a9834c8711982a5e03d524a46f234ccdaa1221c22cf050e64dd25e5e757f3084",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bed40c14ee2570934d684ba92538d2a3b189a467015723836246a82037cf2f22",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.343245943984173,
+          "checkedAt": "2026-12-18T05:16:22.064Z",
+          "recordingId": "apple_music:1868805966",
+          "artist": "DJ Xeltor",
+          "song": "Falling through Light",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cb/87/74/cb877416-f488-266b-823e-dca6e780c297/mzaf_15041694981181138356.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a4d802e76850da15a7d50c7fe1398d8ce4bc2be2112a539a37ae36c618b57352",
+          "playbackRate": 3
+        },
+        "metadataSha256": "a4e53077611acdc4dddb471e0974d9974c439dce8960831ed2b0c55c171217bf",
+        "anchorRecordingId": "apple_music:1868805960",
+        "anchorArtistName": "DJ Xeltor",
+        "anchorTrackName": "Luminary Drift"
+      }
+    },
+    {
+      "row": {
+        "style": "dream_trance",
+        "artist": "DJ Xeltor",
+        "song": "Blueprints of the Infinite",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/26/fb/6a/26fb6a4b-9e1e-f083-c0d8-d70f66d8a520/mzaf_14713043974130642432.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6b/b7/de/6bb7de82-c809-c9bf-bf27-d703a40f6de0/artwork.jpg/600x600bb.jpg",
+        "release_date": "2026-01-13",
+        "duration_sec": "318.76",
+        "artist_genre": "dream trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/luminary-drift/1868805955?i=1868805960&uo=4",
+        "source_url": "https://music.apple.com/us/album/blueprints-of-the-infinite/1868805955?i=1868805967&uo=4",
+        "recording_id": "apple_music:1868805967",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dream_trance",
+        "artist": "DJ Xeltor",
+        "song": "Blueprints of the Infinite",
+        "recordingUrl": "https://music.apple.com/us/album/blueprints-of-the-infinite/1868805955?i=1868805967&uo=4",
+        "recordingId": "apple_music:1868805967",
+        "provider": "apple_music",
+        "appleTrackId": "1868805967",
+        "releaseTitle": "Dream Trance",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/26/fb/6a/26fb6a4b-9e1e-f083-c0d8-d70f66d8a520/mzaf_14713043974130642432.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/luminary-drift/1868805955?i=1868805960&uo=4",
+        "evidenceLabel": "Dream Trance",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1868805955",
+        "appleArtistId": "1824881705",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/blueprints-of-the-infinite/1868805955",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Xeltor"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:17:55.838Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/26/fb/6a/26fb6a4b-9e1e-f083-c0d8-d70f66d8a520/mzaf_14713043974130642432.plus.aac.p.m4a",
+          "sha256": "93df02126e4c5413439b1b1e62b1620f6cfbe68ce1c5c15e7ba6dcefb5c7c774",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bed40c14ee2570934d684ba92538d2a3b189a467015723836246a82037cf2f22",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.187458483999577,
+          "checkedAt": "2026-12-18T05:17:55.838Z",
+          "recordingId": "apple_music:1868805967",
+          "artist": "DJ Xeltor",
+          "song": "Blueprints of the Infinite",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/26/fb/6a/26fb6a4b-9e1e-f083-c0d8-d70f66d8a520/mzaf_14713043974130642432.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "acff217736ce5c2d42057d64b8fc21c7bc39923e5e5f1c0e65824ec6d72415f7",
+          "playbackRate": 3
+        },
+        "metadataSha256": "a4e53077611acdc4dddb471e0974d9974c439dce8960831ed2b0c55c171217bf",
+        "anchorRecordingId": "apple_music:1868805960",
+        "anchorArtistName": "DJ Xeltor",
+        "anchorTrackName": "Luminary Drift"
+      }
+    },
+    {
+      "row": {
+        "style": "dream_trance",
+        "artist": "DJ Xeltor",
+        "song": "When Stars Breathe",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ce/fa/6d/cefa6d59-8e45-b824-a421-107ceee76db3/mzaf_5149566738525300189.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6b/b7/de/6bb7de82-c809-c9bf-bf27-d703a40f6de0/artwork.jpg/600x600bb.jpg",
+        "release_date": "2026-01-13",
+        "duration_sec": "345.88",
+        "artist_genre": "dream trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/luminary-drift/1868805955?i=1868805960&uo=4",
+        "source_url": "https://music.apple.com/us/album/when-stars-breathe/1868805955?i=1868805968&uo=4",
+        "recording_id": "apple_music:1868805968",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dream_trance",
+        "artist": "DJ Xeltor",
+        "song": "When Stars Breathe",
+        "recordingUrl": "https://music.apple.com/us/album/when-stars-breathe/1868805955?i=1868805968&uo=4",
+        "recordingId": "apple_music:1868805968",
+        "provider": "apple_music",
+        "appleTrackId": "1868805968",
+        "releaseTitle": "Dream Trance",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ce/fa/6d/cefa6d59-8e45-b824-a421-107ceee76db3/mzaf_5149566738525300189.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/luminary-drift/1868805955?i=1868805960&uo=4",
+        "evidenceLabel": "Dream Trance",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1868805955",
+        "appleArtistId": "1824881705",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/when-stars-breathe/1868805955",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Xeltor"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:18:51.687Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ce/fa/6d/cefa6d59-8e45-b824-a421-107ceee76db3/mzaf_5149566738525300189.plus.aac.p.m4a",
+          "sha256": "4381fdaec4fa9af8d6ab7a4fa83caa3282b3497ffcab21b3a7c71c04ac289741",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bed40c14ee2570934d684ba92538d2a3b189a467015723836246a82037cf2f22",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.352302211996553,
+          "checkedAt": "2026-12-18T05:18:51.687Z",
+          "recordingId": "apple_music:1868805968",
+          "artist": "DJ Xeltor",
+          "song": "When Stars Breathe",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ce/fa/6d/cefa6d59-8e45-b824-a421-107ceee76db3/mzaf_5149566738525300189.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b2348c02601971ac77e4f4aa51de7c83645f1a743cbf486d7bef1ebc33ec54bc",
+          "playbackRate": 3
+        },
+        "metadataSha256": "a4e53077611acdc4dddb471e0974d9974c439dce8960831ed2b0c55c171217bf",
+        "anchorRecordingId": "apple_music:1868805960",
+        "anchorArtistName": "DJ Xeltor",
+        "anchorTrackName": "Luminary Drift"
+      }
+    },
+    {
+      "row": {
+        "style": "dream_trance",
+        "artist": "Michael de Kooker",
+        "song": "Coconuts",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c6/25/22/c6252248-a4b0-a230-f85d-10ebfeae435d/mzaf_17693083788710078861.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Features/79/7b/56/dj.denxteos.jpg/600x600bb.jpg",
+        "release_date": "2008-05-26",
+        "duration_sec": "456.368",
+        "artist_genre": "dream trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/coconuts/280319820",
+        "source_url": "https://music.apple.com/us/album/coconuts/280319820?i=280319823&uo=4",
+        "recording_id": "apple_music:280319823",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dream_trance",
+        "artist": "Michael de Kooker",
+        "song": "Coconuts",
+        "recordingUrl": "https://music.apple.com/us/album/coconuts/280319820?i=280319823&uo=4",
+        "recordingId": "apple_music:280319823",
+        "provider": "apple_music",
+        "appleTrackId": "280319823",
+        "releaseTitle": "Dream Trance, Vol. 3",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c6/25/22/c6252248-a4b0-a230-f85d-10ebfeae435d/mzaf_17693083788710078861.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/coconuts/280319820",
+        "evidenceLabel": "Apple Music · Dream Trance, Vol. 3",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "280319820",
+        "appleArtistId": "253724781",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/coconuts/280319820",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Michael de Kooker"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:04:26.237Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c6/25/22/c6252248-a4b0-a230-f85d-10ebfeae435d/mzaf_17693083788710078861.plus.aac.p.m4a",
+          "sha256": "0e130b3595d064b4868f4b1bbfcc2129dd9ed97ac2dce6b932fc05d14f3e7277",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.001633,
+            "pcmBytes": 10584576
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "11e4dd02da514ed2683f748c600ed3b54d3a79a4c8b3065266ffe8b419c53148",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.5988190400015685,
+          "checkedAt": "2026-12-18T05:04:26.237Z",
+          "recordingId": "apple_music:280319823",
+          "artist": "Michael de Kooker",
+          "song": "Coconuts",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c6/25/22/c6252248-a4b0-a230-f85d-10ebfeae435d/mzaf_17693083788710078861.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "529df7e97eb7ade07bd6a7ca3c484c0a0b4db989c7bc0f59a57e6d3093b45f99",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f99486a8866269a59059cf62876c53461b97a125ddf06fa4b3ac87dad073489c"
+      }
+    },
+    {
+      "row": {
+        "style": "dream_trance",
+        "artist": "Audiophox",
+        "song": "Tsitsikamma",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/02/9c/65/029c6515-9e33-fb85-9ab9-b40274746e4e/mzaf_3007436595247911657.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Features/79/7b/56/dj.denxteos.jpg/600x600bb.jpg",
+        "release_date": "2008-05-26",
+        "duration_sec": "458.447",
+        "artist_genre": "dream trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/tsitsikamma/280319820",
+        "source_url": "https://music.apple.com/us/album/tsitsikamma/280319820?i=280319829&uo=4",
+        "recording_id": "apple_music:280319829",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dream_trance",
+        "artist": "Audiophox",
+        "song": "Tsitsikamma",
+        "recordingUrl": "https://music.apple.com/us/album/tsitsikamma/280319820?i=280319829&uo=4",
+        "recordingId": "apple_music:280319829",
+        "provider": "apple_music",
+        "appleTrackId": "280319829",
+        "releaseTitle": "Dream Trance, Vol. 3",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/02/9c/65/029c6515-9e33-fb85-9ab9-b40274746e4e/mzaf_3007436595247911657.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/tsitsikamma/280319820",
+        "evidenceLabel": "Apple Music · Dream Trance, Vol. 3",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "280319820",
+        "appleArtistId": "272616664",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/tsitsikamma/280319820",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Audiophox"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:04:26.105Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/02/9c/65/029c6515-9e33-fb85-9ab9-b40274746e4e/mzaf_3007436595247911657.plus.aac.p.m4a",
+          "sha256": "f78dff1a01195cd1eadce1c74ff5c8d2e87152c20f5d222b64c08c545e21c13b",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000998,
+            "pcmBytes": 10584352
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "11e4dd02da514ed2683f748c600ed3b54d3a79a4c8b3065266ffe8b419c53148",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.223155008018634,
+          "checkedAt": "2026-12-18T05:04:26.105Z",
+          "recordingId": "apple_music:280319829",
+          "artist": "Audiophox",
+          "song": "Tsitsikamma",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/02/9c/65/029c6515-9e33-fb85-9ab9-b40274746e4e/mzaf_3007436595247911657.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3a13433b3eaff5a544f65ffe9a8f61a45b5d8ae8eb3d967edfefa131b5292f64",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f99486a8866269a59059cf62876c53461b97a125ddf06fa4b3ac87dad073489c"
+      }
+    },
+    {
+      "row": {
+        "style": "dream_trance",
+        "artist": "Vincent de Moor",
+        "song": "Trinity",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5b/14/cf/5b14cf24-b33d-283a-2f9e-5c08a6cd688a/mzaf_10876394339195428858.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Features/79/7b/56/dj.denxteos.jpg/600x600bb.jpg",
+        "release_date": "1996-03-01",
+        "duration_sec": "432.267",
+        "artist_genre": "dream trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/trinity/280319820",
+        "source_url": "https://music.apple.com/us/album/trinity/280319820?i=280319850&uo=4",
+        "recording_id": "apple_music:280319850",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dream_trance",
+        "artist": "Vincent de Moor",
+        "song": "Trinity",
+        "recordingUrl": "https://music.apple.com/us/album/trinity/280319820?i=280319850&uo=4",
+        "recordingId": "apple_music:280319850",
+        "provider": "apple_music",
+        "appleTrackId": "280319850",
+        "releaseTitle": "Dream Trance, Vol. 3",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5b/14/cf/5b14cf24-b33d-283a-2f9e-5c08a6cd688a/mzaf_10876394339195428858.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/trinity/280319820",
+        "evidenceLabel": "Apple Music · Dream Trance, Vol. 3",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "280319820",
+        "appleArtistId": "127763040",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/trinity/280319820",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Vincent de Moor"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:04:26.369Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5b/14/cf/5b14cf24-b33d-283a-2f9e-5c08a6cd688a/mzaf_10876394339195428858.plus.aac.p.m4a",
+          "sha256": "ff19539cb75b9e1e71296962baa78cf79148ea4551e664d992cbca982c8b3203",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.001451,
+            "pcmBytes": 10584512
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "11e4dd02da514ed2683f748c600ed3b54d3a79a4c8b3065266ffe8b419c53148",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3620209369711085,
+          "checkedAt": "2026-12-18T05:04:26.369Z",
+          "recordingId": "apple_music:280319850",
+          "artist": "Vincent de Moor",
+          "song": "Trinity",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5b/14/cf/5b14cf24-b33d-283a-2f9e-5c08a6cd688a/mzaf_10876394339195428858.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d7465057f11cf3211f7482cc0fbfd036f445756b595b856b3f1e6db986bee2d2",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f99486a8866269a59059cf62876c53461b97a125ddf06fa4b3ac87dad073489c"
+      }
+    },
+    {
+      "row": {
+        "style": "dream_trance",
+        "artist": "Mike Mikhjian",
+        "song": "Mirage",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6a/ff/9c/6aff9c5c-cc5b-d181-ebf8-2a2b6e9410d5/mzaf_2403056335199015809.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Features/79/7b/56/dj.denxteos.jpg/600x600bb.jpg",
+        "release_date": "2007-12-10",
+        "duration_sec": "443.077",
+        "artist_genre": "dream trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/mirage/280319820",
+        "source_url": "https://music.apple.com/us/album/mirage/280319820?i=280319862&uo=4",
+        "recording_id": "apple_music:280319862",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dream_trance",
+        "artist": "Mike Mikhjian",
+        "song": "Mirage",
+        "recordingUrl": "https://music.apple.com/us/album/mirage/280319820?i=280319862&uo=4",
+        "recordingId": "apple_music:280319862",
+        "provider": "apple_music",
+        "appleTrackId": "280319862",
+        "releaseTitle": "Dream Trance, Vol. 3",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6a/ff/9c/6aff9c5c-cc5b-d181-ebf8-2a2b6e9410d5/mzaf_2403056335199015809.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/mirage/280319820",
+        "evidenceLabel": "Apple Music · Dream Trance, Vol. 3",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "280319820",
+        "appleArtistId": "268132676",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/mirage/280319820",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Mike Mikhjian"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:04:33.055Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6a/ff/9c/6aff9c5c-cc5b-d181-ebf8-2a2b6e9410d5/mzaf_2403056335199015809.plus.aac.p.m4a",
+          "sha256": "9075a399d0f39e52c8a25dad8b7a81463e4cf961d7cd4db9b15214d0b04e99a4",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.016984,
+            "pcmBytes": 10589992
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "11e4dd02da514ed2683f748c600ed3b54d3a79a4c8b3065266ffe8b419c53148",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1062993110194412,
+          "checkedAt": "2026-12-18T05:04:33.055Z",
+          "recordingId": "apple_music:280319862",
+          "artist": "Mike Mikhjian",
+          "song": "Mirage",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6a/ff/9c/6aff9c5c-cc5b-d181-ebf8-2a2b6e9410d5/mzaf_2403056335199015809.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "43779c8b2de0fb63f987f816ae77b2b997953e83269f9f25e9de1f9a7ee500ab",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f99486a8866269a59059cf62876c53461b97a125ddf06fa4b3ac87dad073489c"
+      }
+    },
+    {
+      "row": {
+        "style": "dream_trance",
+        "artist": "UCast Presents Ceximo",
+        "song": "Lost Summer",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b7/3b/21/b73b2184-d2a9-6752-ee2f-e10c0c382cbf/mzaf_9506998856724107514.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Features/79/7b/56/dj.denxteos.jpg/600x600bb.jpg",
+        "release_date": "2008-04-28",
+        "duration_sec": "458.182",
+        "artist_genre": "dream trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/lost-summer/280319820",
+        "source_url": "https://music.apple.com/us/album/lost-summer/280319820?i=280319866&uo=4",
+        "recording_id": "apple_music:280319866",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dream_trance",
+        "artist": "UCast Presents Ceximo",
+        "song": "Lost Summer",
+        "recordingUrl": "https://music.apple.com/us/album/lost-summer/280319820?i=280319866&uo=4",
+        "recordingId": "apple_music:280319866",
+        "provider": "apple_music",
+        "appleTrackId": "280319866",
+        "releaseTitle": "Dream Trance, Vol. 3",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b7/3b/21/b73b2184-d2a9-6752-ee2f-e10c0c382cbf/mzaf_9506998856724107514.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/lost-summer/280319820",
+        "evidenceLabel": "Apple Music · Dream Trance, Vol. 3",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "280319820",
+        "appleArtistId": "277791572",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/lost-summer/280319820",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "UCast Presents Ceximo"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:04:32.959Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b7/3b/21/b73b2184-d2a9-6752-ee2f-e10c0c382cbf/mzaf_9506998856724107514.plus.aac.p.m4a",
+          "sha256": "93d9dc0517d66c3da6c5cec2a4264d699193c34461ea20b5d14ba904232299aa",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.001633,
+            "pcmBytes": 10584576
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "11e4dd02da514ed2683f748c600ed3b54d3a79a4c8b3065266ffe8b419c53148",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1852477129992494,
+          "checkedAt": "2026-12-18T05:04:32.959Z",
+          "recordingId": "apple_music:280319866",
+          "artist": "UCast Presents Ceximo",
+          "song": "Lost Summer",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b7/3b/21/b73b2184-d2a9-6752-ee2f-e10c0c382cbf/mzaf_9506998856724107514.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d56e2e4cac9ca90fba872e8cc41b83f59a7a863777bfe6142b51c3a6a5f53c1f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f99486a8866269a59059cf62876c53461b97a125ddf06fa4b3ac87dad073489c"
+      }
+    },
+    {
+      "row": {
+        "style": "dream_trance",
+        "artist": "Tommy Nash",
+        "song": "Vibrations of Life",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2d/8b/8d/2d8b8dab-a382-3da8-59b7-d3a7eec25582/mzaf_9690947013597477547.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Features/79/7b/56/dj.denxteos.jpg/600x600bb.jpg",
+        "release_date": "2008-01-07",
+        "duration_sec": "465.0",
+        "artist_genre": "dream trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/vibrations-of-life/280319820",
+        "source_url": "https://music.apple.com/us/album/vibrations-of-life/280319820?i=280319869&uo=4",
+        "recording_id": "apple_music:280319869",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dream_trance",
+        "artist": "Tommy Nash",
+        "song": "Vibrations of Life",
+        "recordingUrl": "https://music.apple.com/us/album/vibrations-of-life/280319820?i=280319869&uo=4",
+        "recordingId": "apple_music:280319869",
+        "provider": "apple_music",
+        "appleTrackId": "280319869",
+        "releaseTitle": "Dream Trance, Vol. 3",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2d/8b/8d/2d8b8dab-a382-3da8-59b7-d3a7eec25582/mzaf_9690947013597477547.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/vibrations-of-life/280319820",
+        "evidenceLabel": "Apple Music · Dream Trance, Vol. 3",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "280319820",
+        "appleArtistId": "270226637",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/vibrations-of-life/280319820",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Tommy Nash"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:04:33.364Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2d/8b/8d/2d8b8dab-a382-3da8-59b7-d3a7eec25582/mzaf_9690947013597477547.plus.aac.p.m4a",
+          "sha256": "777c51076474da26d16c6ef45d998333b41729dd9544ddeaff902b1885d70cb1",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.001451,
+            "pcmBytes": 10584512
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "11e4dd02da514ed2683f748c600ed3b54d3a79a4c8b3065266ffe8b419c53148",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1611496669783756,
+          "checkedAt": "2026-12-18T05:04:33.364Z",
+          "recordingId": "apple_music:280319869",
+          "artist": "Tommy Nash",
+          "song": "Vibrations of Life",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2d/8b/8d/2d8b8dab-a382-3da8-59b7-d3a7eec25582/mzaf_9690947013597477547.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4c4218a80154e4d78a57aec87a09b59f2d95316a37d262838a613bd534ac12aa",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f99486a8866269a59059cf62876c53461b97a125ddf06fa4b3ac87dad073489c"
+      }
+    },
+    {
+      "row": {
+        "style": "dream_trance",
+        "artist": "Romi",
+        "song": "Fading",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c8/64/be/c864be47-cda4-d46b-8c0a-f6e74cb9ccbb/mzaf_7660019639379842981.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Features/79/7b/56/dj.denxteos.jpg/600x600bb.jpg",
+        "release_date": "2005-05-19",
+        "duration_sec": "503.339",
+        "artist_genre": "dream trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/fading/280319820",
+        "source_url": "https://music.apple.com/us/album/fading/280319820?i=280319870&uo=4",
+        "recording_id": "apple_music:280319870",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dream_trance",
+        "artist": "Romi",
+        "song": "Fading",
+        "recordingUrl": "https://music.apple.com/us/album/fading/280319820?i=280319870&uo=4",
+        "recordingId": "apple_music:280319870",
+        "provider": "apple_music",
+        "appleTrackId": "280319870",
+        "releaseTitle": "Dream Trance, Vol. 3",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c8/64/be/c864be47-cda4-d46b-8c0a-f6e74cb9ccbb/mzaf_7660019639379842981.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/fading/280319820",
+        "evidenceLabel": "Apple Music · Dream Trance, Vol. 3",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "280319820",
+        "appleArtistId": "1702012324",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/fading/280319820",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Romi"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:04:37.635Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c8/64/be/c864be47-cda4-d46b-8c0a-f6e74cb9ccbb/mzaf_7660019639379842981.plus.aac.p.m4a",
+          "sha256": "6dfab27adaeb337c552b72f4f950881e451def629dcdbb61e2c6b6621074eb99",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.013991,
+            "pcmBytes": 10588936
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "11e4dd02da514ed2683f748c600ed3b54d3a79a4c8b3065266ffe8b419c53148",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2934724029974958,
+          "checkedAt": "2026-12-18T05:04:37.635Z",
+          "recordingId": "apple_music:280319870",
+          "artist": "Romi",
+          "song": "Fading",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c8/64/be/c864be47-cda4-d46b-8c0a-f6e74cb9ccbb/mzaf_7660019639379842981.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ce100ce72cb6c14faf49862c5672a85067473605a28e10151d93ac4388508e3d",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f99486a8866269a59059cf62876c53461b97a125ddf06fa4b3ac87dad073489c"
+      }
+    },
+    {
+      "row": {
+        "style": "dream_trance",
+        "artist": "Matt Pincer Presents Soyana Project",
+        "song": "Creatures In the Moonlight",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d6/b5/fa/d6b5fa2a-8418-47cb-7c6e-3e7e052bd15b/mzaf_12233266571111123287.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Features/79/7b/56/dj.denxteos.jpg/600x600bb.jpg",
+        "release_date": "2008-05-05",
+        "duration_sec": "525.0",
+        "artist_genre": "dream trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/creatures-in-the-moonlight/280319820",
+        "source_url": "https://music.apple.com/us/album/creatures-in-the-moonlight/280319820?i=280319871&uo=4",
+        "recording_id": "apple_music:280319871",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dream_trance",
+        "artist": "Matt Pincer Presents Soyana Project",
+        "song": "Creatures In the Moonlight",
+        "recordingUrl": "https://music.apple.com/us/album/creatures-in-the-moonlight/280319820?i=280319871&uo=4",
+        "recordingId": "apple_music:280319871",
+        "provider": "apple_music",
+        "appleTrackId": "280319871",
+        "releaseTitle": "Dream Trance, Vol. 3",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d6/b5/fa/d6b5fa2a-8418-47cb-7c6e-3e7e052bd15b/mzaf_12233266571111123287.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/creatures-in-the-moonlight/280319820",
+        "evidenceLabel": "Apple Music · Dream Trance, Vol. 3",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "280319820",
+        "appleArtistId": "271365012",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/creatures-in-the-moonlight/280319820",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Matt Pincer Presents Soyana Project"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:04:37.502Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d6/b5/fa/d6b5fa2a-8418-47cb-7c6e-3e7e052bd15b/mzaf_12233266571111123287.plus.aac.p.m4a",
+          "sha256": "3a559ba0c8d8394004ad9610fe0b6865d32733cac546a18f9e48b64315ab3534",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.003447,
+            "pcmBytes": 10585216
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "11e4dd02da514ed2683f748c600ed3b54d3a79a4c8b3065266ffe8b419c53148",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.159433227985873,
+          "checkedAt": "2026-12-18T05:04:37.502Z",
+          "recordingId": "apple_music:280319871",
+          "artist": "Matt Pincer Presents Soyana Project",
+          "song": "Creatures In the Moonlight",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d6/b5/fa/d6b5fa2a-8418-47cb-7c6e-3e7e052bd15b/mzaf_12233266571111123287.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f94974181c0d67bf32da40727e967f02346b7d0cc92620830cb6d85394ef3cb3",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f99486a8866269a59059cf62876c53461b97a125ddf06fa4b3ac87dad073489c"
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-18T03:25:26.761Z",
+  "checkedAt": "2026-12-18T05:18:51.687Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:1458083099",

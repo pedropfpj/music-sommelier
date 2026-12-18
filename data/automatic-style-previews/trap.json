@@ -1550,12 +1550,966 @@
         "anchorArtistName": "Baauer",
         "anchorTrackName": "One Touch (feat. AlunaGeorge and Rae Sremmurd)"
       }
+    },
+    {
+      "row": {
+        "style": "trap",
+        "artist": "NGHTMRE & SLANDER",
+        "song": "GUD VIBRATIONS",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3e/fa/3a/3efa3ae4-1e89-067b-9915-3b1e6112be64/mzaf_14320275162025147826.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b0/87/17/b0871713-cfb4-a2c3-8f02-96f82cb0d516/591.jpg/600x600bb.jpg",
+        "release_date": "2016-10-26",
+        "duration_sec": "224.211",
+        "artist_genre": "trap",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/trap-essentials/pl.02be033a86a145b79db0f97be00a9d8e",
+        "source_url": "https://music.apple.com/us/album/gud-vibrations/1166391765?i=1166391894&uo=4",
+        "recording_id": "apple_music:1166391894",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "trap",
+        "artist": "NGHTMRE & SLANDER",
+        "song": "GUD VIBRATIONS",
+        "recordingUrl": "https://music.apple.com/us/album/gud-vibrations/1166391765?i=1166391894&uo=4",
+        "recordingId": "apple_music:1166391894",
+        "provider": "apple_music",
+        "appleTrackId": "1166391894",
+        "releaseTitle": "GUD VIBRATIONS - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3e/fa/3a/3efa3ae4-1e89-067b-9915-3b1e6112be64/mzaf_14320275162025147826.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/trap-essentials/pl.02be033a86a145b79db0f97be00a9d8e",
+        "evidenceLabel": "Apple Music Dance · Trap Essentials · GUD VIBRATIONS",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1166391765",
+        "appleArtistId": "910641213",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/gud-vibrations/1166391765",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "NGHTMRE & SLANDER"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:18:08.084Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3e/fa/3a/3efa3ae4-1e89-067b-9915-3b1e6112be64/mzaf_14320275162025147826.plus.aac.p.m4a",
+          "sha256": "ccc9f5b7c73a7e179026478c5fb76d9e37b37571ce4167a71d64bbc239db4238",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "267961de7fc31569a1921dcd3d8a65c809b7caa4405d155f9f366e35468f7ca1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.411643556012979,
+          "checkedAt": "2026-12-18T05:18:08.084Z",
+          "recordingId": "apple_music:1166391894",
+          "artist": "NGHTMRE & SLANDER",
+          "song": "GUD VIBRATIONS",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3e/fa/3a/3efa3ae4-1e89-067b-9915-3b1e6112be64/mzaf_14320275162025147826.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ee8cec8cd736db27b682a6fb743ab5f080ed419caaed4d84d5b787696edd1d9e",
+          "playbackRate": 3
+        },
+        "metadataSha256": "cd6cf3c10f2963cc7b2819800a988918c25869d61bfe97274e91f1551de0d236",
+        "playlist": {
+          "name": "Trap Essentials",
+          "position": 19,
+          "url": "https://music.apple.com/us/song/gud-vibrations/1166391894",
+          "observedAt": "2026-12-18T05:07:06.642Z",
+          "sha256": "086152d3f7223c736c4dc4ad19d84f80085cf35b9a42ab93603c2a3b9c66a293"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "trap",
+        "artist": "Keys N Krates",
+        "song": "Are We Faded",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4b/c5/65/4bc565ef-abfb-e95e-0f71-702629f5d8ec/mzaf_607306201672160084.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/f7/e9/5c/f7e95c5f-87fa-f831-75b1-c914a050f9d3/812339020709.png/600x600bb.jpg",
+        "release_date": "2014-08-22",
+        "duration_sec": "173.791",
+        "artist_genre": "trap",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/trap-essentials/pl.02be033a86a145b79db0f97be00a9d8e",
+        "source_url": "https://music.apple.com/us/album/are-we-faded/1439640076?i=1439640077&uo=4",
+        "recording_id": "apple_music:1439640077",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "trap",
+        "artist": "Keys N Krates",
+        "song": "Are We Faded",
+        "recordingUrl": "https://music.apple.com/us/album/are-we-faded/1439640076?i=1439640077&uo=4",
+        "recordingId": "apple_music:1439640077",
+        "provider": "apple_music",
+        "appleTrackId": "1439640077",
+        "releaseTitle": "Are We Faded - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4b/c5/65/4bc565ef-abfb-e95e-0f71-702629f5d8ec/mzaf_607306201672160084.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/trap-essentials/pl.02be033a86a145b79db0f97be00a9d8e",
+        "evidenceLabel": "Apple Music Dance · Trap Essentials · Are We Faded",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1439640076",
+        "appleArtistId": "414581461",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/are-we-faded/1439640076",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Keys N Krates"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:18:05.297Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4b/c5/65/4bc565ef-abfb-e95e-0f71-702629f5d8ec/mzaf_607306201672160084.plus.aac.p.m4a",
+          "sha256": "a1399ffe5ee59743f1d8116127e9f7a24e2f6ad6e2363581a08709734a1dac94",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6aba5a824c37eac635553464197c0be73c1c97d0012d919fde42a72979e75dd2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.240113166992665,
+          "checkedAt": "2026-12-18T05:18:05.297Z",
+          "recordingId": "apple_music:1439640077",
+          "artist": "Keys N Krates",
+          "song": "Are We Faded",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4b/c5/65/4bc565ef-abfb-e95e-0f71-702629f5d8ec/mzaf_607306201672160084.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a8515ade984662e4c1642135b7a569ce8cac2074c7e7adc011ee27b95a591aae",
+          "playbackRate": 3
+        },
+        "metadataSha256": "cd6cf3c10f2963cc7b2819800a988918c25869d61bfe97274e91f1551de0d236",
+        "playlist": {
+          "name": "Trap Essentials",
+          "position": 36,
+          "url": "https://music.apple.com/us/song/are-we-faded/1439640077",
+          "observedAt": "2026-12-18T05:07:06.642Z",
+          "sha256": "086152d3f7223c736c4dc4ad19d84f80085cf35b9a42ab93603c2a3b9c66a293"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "trap",
+        "artist": "Darkness Before Dawn",
+        "song": "Bomb Trap",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/01/92/db/0192dbc6-c6f2-38ed-f83e-a48b05e1b411/mzaf_10046996357446454603.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/0f/a0/2b/0fa02b76-c592-451b-f79e-2bcc46d08a1d/cover.jpg/600x600bb.jpg",
+        "release_date": "2024-01-25",
+        "duration_sec": "210.581",
+        "artist_genre": "trap",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/our-solitude/1724386882?i=1724386885&uo=4",
+        "source_url": "https://music.apple.com/us/album/bomb-trap/1724386882?i=1724387297&uo=4",
+        "recording_id": "apple_music:1724387297",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "trap",
+        "artist": "Darkness Before Dawn",
+        "song": "Bomb Trap",
+        "recordingUrl": "https://music.apple.com/us/album/bomb-trap/1724386882?i=1724387297&uo=4",
+        "recordingId": "apple_music:1724387297",
+        "provider": "apple_music",
+        "appleTrackId": "1724387297",
+        "releaseTitle": "Festival Trap - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/01/92/db/0192dbc6-c6f2-38ed-f83e-a48b05e1b411/mzaf_10046996357446454603.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/our-solitude/1724386882?i=1724386885&uo=4",
+        "evidenceLabel": "Festival Trap - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1724386882",
+        "appleArtistId": "328562335",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/bomb-trap/1724386882",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Darkness Before Dawn"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:27:51.880Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/01/92/db/0192dbc6-c6f2-38ed-f83e-a48b05e1b411/mzaf_10046996357446454603.plus.aac.p.m4a",
+          "sha256": "f63b1193bfd45852d3cf6964ae421cd5d16498c844dc77b949f2a830efb4c00b",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000544,
+            "pcmBytes": 5296192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "60014787d43e68191b6be6ea990dc962b29c5200890e124490c193f1bd5beea1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.253157996673353,
+          "checkedAt": "2026-12-18T04:27:51.880Z",
+          "recordingId": "apple_music:1724387297",
+          "artist": "Darkness Before Dawn",
+          "song": "Bomb Trap",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/01/92/db/0192dbc6-c6f2-38ed-f83e-a48b05e1b411/mzaf_10046996357446454603.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "dc9ec5b017d55051d7e3a0bf853276ea0a005e19832be771169e4a14e31b588c",
+          "playbackRate": 2
+        },
+        "metadataSha256": "50495a747eb1d2429e403f88dbce65edf4d93146b697badaacfa59d2207ffe4a",
+        "anchorRecordingId": "apple_music:1724386885",
+        "anchorArtistName": "Darkness Before Dawn",
+        "anchorTrackName": "Our Solitude"
+      }
+    },
+    {
+      "row": {
+        "style": "trap",
+        "artist": "Darkness Before Dawn",
+        "song": "Phenomena",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/7f/29/ac/7f29acaa-75b4-9bd7-e20a-ac3ae6cc205b/mzaf_1494769153970287132.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/0f/a0/2b/0fa02b76-c592-451b-f79e-2bcc46d08a1d/cover.jpg/600x600bb.jpg",
+        "release_date": "2024-01-25",
+        "duration_sec": "182.479",
+        "artist_genre": "trap",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/our-solitude/1724386882?i=1724386885&uo=4",
+        "source_url": "https://music.apple.com/us/album/phenomena/1724386882?i=1724387324&uo=4",
+        "recording_id": "apple_music:1724387324",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "trap",
+        "artist": "Darkness Before Dawn",
+        "song": "Phenomena",
+        "recordingUrl": "https://music.apple.com/us/album/phenomena/1724386882?i=1724387324&uo=4",
+        "recordingId": "apple_music:1724387324",
+        "provider": "apple_music",
+        "appleTrackId": "1724387324",
+        "releaseTitle": "Festival Trap - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/7f/29/ac/7f29acaa-75b4-9bd7-e20a-ac3ae6cc205b/mzaf_1494769153970287132.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/our-solitude/1724386882?i=1724386885&uo=4",
+        "evidenceLabel": "Festival Trap - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1724386882",
+        "appleArtistId": "328562335",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/phenomena/1724386882",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Darkness Before Dawn"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:31.438Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/7f/29/ac/7f29acaa-75b4-9bd7-e20a-ac3ae6cc205b/mzaf_1494769153970287132.plus.aac.p.m4a",
+          "sha256": "bcbd18947996d4aec8f2585b31c3b2c04aa80ad4f8e4d6372a954579cdc3079f",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "60014787d43e68191b6be6ea990dc962b29c5200890e124490c193f1bd5beea1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.32386086203409,
+          "checkedAt": "2026-12-18T04:59:31.438Z",
+          "recordingId": "apple_music:1724387324",
+          "artist": "Darkness Before Dawn",
+          "song": "Phenomena",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/7f/29/ac/7f29acaa-75b4-9bd7-e20a-ac3ae6cc205b/mzaf_1494769153970287132.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f8b06e1fd77b5303a1d51d324fe4011a1cfb682411f46a31e12896c0c705c45d",
+          "playbackRate": 3
+        },
+        "metadataSha256": "50495a747eb1d2429e403f88dbce65edf4d93146b697badaacfa59d2207ffe4a",
+        "anchorRecordingId": "apple_music:1724386885",
+        "anchorArtistName": "Darkness Before Dawn",
+        "anchorTrackName": "Our Solitude"
+      }
+    },
+    {
+      "row": {
+        "style": "trap",
+        "artist": "Stooki Sound & Mr. Carmack",
+        "song": "Uppers",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/84/d2/f5/84d2f5ab-c2ba-786b-5a64-0a384a6c6000/mzaf_2091797451686711682.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Features124/v4/6b/4b/15/6b4b1586-a2a1-d5d3-585b-2ee7220e878a/dj.icwwchky.jpg/600x600bb.jpg",
+        "release_date": "2013-04-21",
+        "duration_sec": "217.538",
+        "artist_genre": "trap",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/trap-essentials/pl.02be033a86a145b79db0f97be00a9d8e",
+        "source_url": "https://music.apple.com/us/album/uppers/632728312?i=632728664&uo=4",
+        "recording_id": "apple_music:632728664",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "trap",
+        "artist": "Stooki Sound & Mr. Carmack",
+        "song": "Uppers",
+        "recordingUrl": "https://music.apple.com/us/album/uppers/632728312?i=632728664&uo=4",
+        "recordingId": "apple_music:632728664",
+        "provider": "apple_music",
+        "appleTrackId": "632728664",
+        "releaseTitle": "Hot Damn, Vol. 1 - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/84/d2/f5/84d2f5ab-c2ba-786b-5a64-0a384a6c6000/mzaf_2091797451686711682.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/trap-essentials/pl.02be033a86a145b79db0f97be00a9d8e",
+        "evidenceLabel": "Apple Music Dance · Trap Essentials · Uppers",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "632728312",
+        "appleArtistId": "587955486",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/uppers/632728312",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Stooki Sound & Mr. Carmack"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:18:09.543Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/84/d2/f5/84d2f5ab-c2ba-786b-5a64-0a384a6c6000/mzaf_2091797451686711682.plus.aac.p.m4a",
+          "sha256": "f660c3488e5e41af480511ac571abfe6d3d4ea5ef28b2a2ced89909688d6cdcf",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1de8373425fa25c749d58acb6383660f6e809420a8427f0d34b5ea55ce520eda",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.17839086000684,
+          "checkedAt": "2026-12-18T05:18:09.543Z",
+          "recordingId": "apple_music:632728664",
+          "artist": "Stooki Sound & Mr. Carmack",
+          "song": "Uppers",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/84/d2/f5/84d2f5ab-c2ba-786b-5a64-0a384a6c6000/mzaf_2091797451686711682.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "83df0b09f30337a2730a171db2b2beb9503625340634cd3569b8705097fb9fe0",
+          "playbackRate": 3
+        },
+        "metadataSha256": "cd6cf3c10f2963cc7b2819800a988918c25869d61bfe97274e91f1551de0d236",
+        "playlist": {
+          "name": "Trap Essentials",
+          "position": 50,
+          "url": "https://music.apple.com/us/song/uppers/632728664",
+          "observedAt": "2026-12-18T05:07:06.642Z",
+          "sha256": "086152d3f7223c736c4dc4ad19d84f80085cf35b9a42ab93603c2a3b9c66a293"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "trap",
+        "artist": "TroyBoi",
+        "song": "O.G",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/09/d8/b8/09d8b8ee-9806-1b13-cb39-7e2319eb43bb/mzaf_12953088849182283818.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/57/c5/e8/57c5e893-52f3-83b9-730b-f03c1ef8e0e7/808391027176.jpg/600x600bb.jpg",
+        "release_date": "2015-10-02",
+        "duration_sec": "219.0",
+        "artist_genre": "trap",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/trap-essentials/pl.02be033a86a145b79db0f97be00a9d8e",
+        "source_url": "https://music.apple.com/us/album/o-g/6834191147?i=6834191840&uo=4",
+        "recording_id": "apple_music:6834191840",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "trap",
+        "artist": "TroyBoi",
+        "song": "O.G",
+        "recordingUrl": "https://music.apple.com/us/album/o-g/6834191147?i=6834191840&uo=4",
+        "recordingId": "apple_music:6834191840",
+        "provider": "apple_music",
+        "appleTrackId": "6834191840",
+        "releaseTitle": "Left Is Right",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/09/d8/b8/09d8b8ee-9806-1b13-cb39-7e2319eb43bb/mzaf_12953088849182283818.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/trap-essentials/pl.02be033a86a145b79db0f97be00a9d8e",
+        "evidenceLabel": "Apple Music Dance · Trap Essentials · O.G",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6834191147",
+        "appleArtistId": "688290482",
+        "applePrimaryGenre": "Hip-Hop",
+        "metadataUrl": "https://music.apple.com/us/album/o-g/6834191147",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "TroyBoi"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:18:05.195Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/09/d8/b8/09d8b8ee-9806-1b13-cb39-7e2319eb43bb/mzaf_12953088849182283818.plus.aac.p.m4a",
+          "sha256": "4c8b286e21a13bc3ce806be18ef9a07b7c32b903687744a46a84b8a026ab0ae7",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "75ae98508002ab4c6245fa2cb555582cd01d075ccc400b7d3de0512c6ef980a8",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1166739499896323,
+          "checkedAt": "2026-12-18T05:18:05.195Z",
+          "recordingId": "apple_music:6834191840",
+          "artist": "TroyBoi",
+          "song": "O.G",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/09/d8/b8/09d8b8ee-9806-1b13-cb39-7e2319eb43bb/mzaf_12953088849182283818.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "785a8d979e48de1b58f0c637f00efd6d7132ec57788da5caa64a12af682fd1b5",
+          "playbackRate": 3
+        },
+        "metadataSha256": "cd6cf3c10f2963cc7b2819800a988918c25869d61bfe97274e91f1551de0d236",
+        "playlist": {
+          "name": "Trap Essentials",
+          "position": 31,
+          "url": "https://music.apple.com/us/song/o-g/6834191840",
+          "observedAt": "2026-12-18T05:07:06.642Z",
+          "sha256": "086152d3f7223c736c4dc4ad19d84f80085cf35b9a42ab93603c2a3b9c66a293"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "trap",
+        "artist": "Diplo & Good Times Ahead",
+        "song": "Boy Oh Boy",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/2d/de/32/2dde32f5-1a97-de8a-488c-69f4b88426a5/mzaf_9405613169393541544.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/24/89/9f/24899fb6-f829-28f6-21ec-2ba6f4a8174b/cover_hires_web2RGB.jpg/600x600bb.jpg",
+        "release_date": "2013-10-07",
+        "duration_sec": "174.399",
+        "artist_genre": "trap",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/trap-essentials/pl.02be033a86a145b79db0f97be00a9d8e",
+        "source_url": "https://music.apple.com/us/album/boy-oh-boy/720270103?i=720270349&uo=4",
+        "recording_id": "apple_music:720270349",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "trap",
+        "artist": "Diplo & Good Times Ahead",
+        "song": "Boy Oh Boy",
+        "recordingUrl": "https://music.apple.com/us/album/boy-oh-boy/720270103?i=720270349&uo=4",
+        "recordingId": "apple_music:720270349",
+        "provider": "apple_music",
+        "appleTrackId": "720270349",
+        "releaseTitle": "Boy Oh Boy - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/2d/de/32/2dde32f5-1a97-de8a-488c-69f4b88426a5/mzaf_9405613169393541544.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/trap-essentials/pl.02be033a86a145b79db0f97be00a9d8e",
+        "evidenceLabel": "Apple Music Dance · Trap Essentials · Boy Oh Boy",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "720270103",
+        "appleArtistId": "1468290871",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/boy-oh-boy/720270103",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Diplo & Good Times Ahead"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:18:07.675Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/2d/de/32/2dde32f5-1a97-de8a-488c-69f4b88426a5/mzaf_9405613169393541544.plus.aac.p.m4a",
+          "sha256": "34ac1c1c31c824788f914cb0805f8aa4e467469f85950e5872681a70c16f9a7e",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a78de59fc68062088d2da2eadec8440c961cf03bb18ec0cd885f9c5ae95bae5d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2063889699816035,
+          "checkedAt": "2026-12-18T05:18:07.675Z",
+          "recordingId": "apple_music:720270349",
+          "artist": "Diplo & Good Times Ahead",
+          "song": "Boy Oh Boy",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/2d/de/32/2dde32f5-1a97-de8a-488c-69f4b88426a5/mzaf_9405613169393541544.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ca1ba37fd0a60de373dbf6c07e231ae1fa7dfe3de271f84f8c9dd6a190b59124",
+          "playbackRate": 3
+        },
+        "metadataSha256": "cd6cf3c10f2963cc7b2819800a988918c25869d61bfe97274e91f1551de0d236",
+        "playlist": {
+          "name": "Trap Essentials",
+          "position": 48,
+          "url": "https://music.apple.com/us/song/boy-oh-boy/720270349",
+          "observedAt": "2026-12-18T05:07:06.642Z",
+          "sha256": "086152d3f7223c736c4dc4ad19d84f80085cf35b9a42ab93603c2a3b9c66a293"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "trap",
+        "artist": "Yellow Claw",
+        "song": "4 In the Morning",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6c/f8/b3/6cf8b32b-4245-3ab1-81ed-77f84db61b99/mzaf_7438689160470333347.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cd/39/3b/cd393bcb-6313-207f-a6c1-dbc08f8ea967/303.jpg/600x600bb.jpg",
+        "release_date": "2013-04-23",
+        "duration_sec": "189.293",
+        "artist_genre": "trap",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/kaolo/741670978?i=741674317&uo=4",
+        "source_url": "https://music.apple.com/us/album/4-in-the-morning/741670978?i=741674444&uo=4",
+        "recording_id": "apple_music:741674444",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "trap",
+        "artist": "Yellow Claw",
+        "song": "4 In the Morning",
+        "recordingUrl": "https://music.apple.com/us/album/4-in-the-morning/741670978?i=741674444&uo=4",
+        "recordingId": "apple_music:741674444",
+        "provider": "apple_music",
+        "appleTrackId": "741674444",
+        "releaseTitle": "Amsterdam Trap Music - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6c/f8/b3/6cf8b32b-4245-3ab1-81ed-77f84db61b99/mzaf_7438689160470333347.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/kaolo/741670978?i=741674317&uo=4",
+        "evidenceLabel": "Amsterdam Trap Music - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "741670978",
+        "appleArtistId": "503862382",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/4-in-the-morning/741670978",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Yellow Claw"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:27:36.327Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6c/f8/b3/6cf8b32b-4245-3ab1-81ed-77f84db61b99/mzaf_7438689160470333347.plus.aac.p.m4a",
+          "sha256": "0226987e15db9d94a9e7a2bbbb18bee8f346a731f5ba72a0027d688d2e59d215",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.009615,
+            "pcmBytes": 5297792
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "75fb03fce0102d1f222202bdae31757276069ffc5c7eb94d52ded75f6aa4eaef",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2219823446681097,
+          "checkedAt": "2026-12-18T04:27:36.327Z",
+          "recordingId": "apple_music:741674444",
+          "artist": "Yellow Claw",
+          "song": "4 In the Morning",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6c/f8/b3/6cf8b32b-4245-3ab1-81ed-77f84db61b99/mzaf_7438689160470333347.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ed04f44d8b447eb338397eaf5a70e5873dd3fe0de9dbbf40870fb228c984959d",
+          "playbackRate": 2
+        },
+        "metadataSha256": "edc8d456f9af775f7ce394a1cb449256580b523b28bf4175cc401d1e07c1e305",
+        "anchorRecordingId": "apple_music:741674317",
+        "anchorArtistName": "Yellow Claw",
+        "anchorTrackName": "Kaolo"
+      }
+    },
+    {
+      "row": {
+        "style": "trap",
+        "artist": "Party Favor",
+        "song": "Bap U",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b1/61/f6/b161f692-2d2f-bd3a-1322-4d3af8239ad4/mzaf_16722395135386375978.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/27/49/59/274959c1-8267-2fd3-c7c9-a07691020059/456.jpg/600x600bb.jpg",
+        "release_date": "2014-10-07",
+        "duration_sec": "172.8",
+        "artist_genre": "trap",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/trap-essentials/pl.02be033a86a145b79db0f97be00a9d8e",
+        "source_url": "https://music.apple.com/us/album/bap-u/918259349?i=918259363&uo=4",
+        "recording_id": "apple_music:918259363",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "trap",
+        "artist": "Party Favor",
+        "song": "Bap U",
+        "recordingUrl": "https://music.apple.com/us/album/bap-u/918259349?i=918259363&uo=4",
+        "recordingId": "apple_music:918259363",
+        "provider": "apple_music",
+        "appleTrackId": "918259363",
+        "releaseTitle": "Bap U - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b1/61/f6/b161f692-2d2f-bd3a-1322-4d3af8239ad4/mzaf_16722395135386375978.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/trap-essentials/pl.02be033a86a145b79db0f97be00a9d8e",
+        "evidenceLabel": "Apple Music Dance · Trap Essentials · Bap U",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "918259349",
+        "appleArtistId": "646638705",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/bap-u/918259349",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Party Favor"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:18:05.527Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b1/61/f6/b161f692-2d2f-bd3a-1322-4d3af8239ad4/mzaf_16722395135386375978.plus.aac.p.m4a",
+          "sha256": "761bfccc618fb4831abcb05e53dd777bd1dba63a4cd7b50a899f832d413dd25f",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.006531,
+            "pcmBytes": 10586304
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "660a97999f7c9d3f57b06b10221fb71d3e9c48676ad2d11d57bc67b2f706233b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1643900920093895,
+          "checkedAt": "2026-12-18T05:18:05.527Z",
+          "recordingId": "apple_music:918259363",
+          "artist": "Party Favor",
+          "song": "Bap U",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b1/61/f6/b161f692-2d2f-bd3a-1322-4d3af8239ad4/mzaf_16722395135386375978.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "14d681ff070d9f7630903a3890c1fef32205b735ee3c483d5a9b909390cb47d2",
+          "playbackRate": 3
+        },
+        "metadataSha256": "cd6cf3c10f2963cc7b2819800a988918c25869d61bfe97274e91f1551de0d236",
+        "playlist": {
+          "name": "Trap Essentials",
+          "position": 20,
+          "url": "https://music.apple.com/us/song/bap-u/918259363",
+          "observedAt": "2026-12-18T05:07:06.642Z",
+          "sha256": "086152d3f7223c736c4dc4ad19d84f80085cf35b9a42ab93603c2a3b9c66a293"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "trap",
+        "artist": "Baauer",
+        "song": "Swoopin",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4b/6f/b4/4b6fb41e-bac3-acd3-4e28-3b8ef5a437f8/mzaf_12029717317727280748.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e8/cb/bb/e8cbbbdd-8321-c45f-54e4-0d62f5cc3b51/iTunes_2400_-_BAAUER_EP.jpg/600x600bb.jpg",
+        "release_date": "2014-10-27",
+        "duration_sec": "192.784",
+        "artist_genre": "trap",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/one-touch-feat-alunageorge-and-rae-sremmurd/929688083?i=929688127&uo=4",
+        "source_url": "https://music.apple.com/br/album/swoopin/929688083?i=929688133&uo=4",
+        "recording_id": "apple_music:929688133",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "trap",
+        "artist": "Baauer",
+        "song": "Swoopin",
+        "recordingUrl": "https://music.apple.com/br/album/swoopin/929688083?i=929688133&uo=4",
+        "recordingId": "apple_music:929688133",
+        "provider": "apple_music",
+        "appleTrackId": "929688133",
+        "releaseTitle": "ß - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4b/6f/b4/4b6fb41e-bac3-acd3-4e28-3b8ef5a437f8/mzaf_12029717317727280748.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/one-touch-feat-alunageorge-and-rae-sremmurd/929688083?i=929688127&uo=4",
+        "evidenceLabel": "ß - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "929688083",
+        "appleArtistId": "526199085",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/br/album/swoopin/929688083",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Baauer"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:28:04.296Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4b/6f/b4/4b6fb41e-bac3-acd3-4e28-3b8ef5a437f8/mzaf_12029717317727280748.plus.aac.p.m4a",
+          "sha256": "4437d15a8cdfd6aa3c7be73673042a35375c558c71cdf014c1008ce300c72151",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1b92efe87ea11729c91361cc05d1f93f88738aeec843fd0e6afdc1f4986f647a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.188128184672172,
+          "checkedAt": "2026-12-18T04:28:04.296Z",
+          "recordingId": "apple_music:929688133",
+          "artist": "Baauer",
+          "song": "Swoopin",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4b/6f/b4/4b6fb41e-bac3-acd3-4e28-3b8ef5a437f8/mzaf_12029717317727280748.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b61a417008255d8b17b835e66e75628e0ad5097591d10a507ec107a9b7c915bd",
+          "playbackRate": 2
+        },
+        "metadataSha256": "d74a194ddfcdb7a81367ce8e17da60d9d20c429a9bb17cd93726e45f14be1b03",
+        "anchorRecordingId": "apple_music:929688127",
+        "anchorArtistName": "Baauer",
+        "anchorTrackName": "One Touch (feat. AlunaGeorge and Rae Sremmurd)"
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-18T03:30:46.206Z",
+  "checkedAt": "2026-12-18T05:18:09.543Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:731824188",

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "detroit_techno",
-  "checkedAt": "2026-12-18T03:31:24.536Z",
+  "checkedAt": "2026-12-18T05:19:47.488Z",
   "records": [
     {
       "row": {
@@ -2209,6 +2209,3766 @@
           "muted": true,
           "extraPlayCalls": 0,
           "receiptSha256": "e8310cbdbbfa9e006f398378c2297a64312583c93881e6d8d5f107473a7166f1"
+        },
+        "metadataSha256": "d094414a1ca18637dd5b5ec8b60f77d70f21bbf2786da135c5087e49c33ceff7",
+        "anchorRecordingId": "apple_music:724914318",
+        "anchorArtistName": "Inner City",
+        "anchorTrackName": "Good Life"
+      }
+    },
+    {
+      "row": {
+        "style": "detroit_techno",
+        "artist": "69",
+        "song": "Jam the Box",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/49/16/32/4916329c-cfe4-e94e-e3db-d5f1be2e1365/mzaf_1549089901950921724.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/ca/d4/36/cad4363d-ec37-e437-ea15-811aaa2b69d7/0754091530730_1448.jpg/600x600bb.jpg",
+        "release_date": "2009-08-25",
+        "duration_sec": "486.771",
+        "artist_genre": "detroit techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/detroit-techno-essentials/pl.63fda901eac446a6b7d028edc6fb3eec",
+        "source_url": "https://music.apple.com/us/album/jam-the-box/1220019432?i=1220019447&uo=4",
+        "recording_id": "apple_music:1220019447",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "detroit_techno",
+        "artist": "69",
+        "song": "Jam the Box",
+        "recordingUrl": "https://music.apple.com/us/album/jam-the-box/1220019432?i=1220019447&uo=4",
+        "recordingId": "apple_music:1220019447",
+        "provider": "apple_music",
+        "appleTrackId": "1220019447",
+        "releaseTitle": "The Legendary Adventures of a Filter King",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/49/16/32/4916329c-cfe4-e94e-e3db-d5f1be2e1365/mzaf_1549089901950921724.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/detroit-techno-essentials/pl.63fda901eac446a6b7d028edc6fb3eec",
+        "evidenceLabel": "Apple Music Electronic · Detroit Techno Essentials · Jam the Box",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1220019432",
+        "appleArtistId": "1491254439",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/jam-the-box/1220019432",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "69"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:53:49.319Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/49/16/32/4916329c-cfe4-e94e-e3db-d5f1be2e1365/mzaf_1549089901950921724.plus.aac.p.m4a",
+          "sha256": "683b753fe16c8189b684dac8fed3c43b605e7fd3c5c9ee70ad3b1887ece19f43",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "eb9d719efb61e6f6b3bfe889b27721c2d27e93906917d99cb6994a522747157a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.192599042985952,
+          "checkedAt": "2026-12-18T04:53:49.319Z",
+          "recordingId": "apple_music:1220019447",
+          "artist": "69",
+          "song": "Jam the Box",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/49/16/32/4916329c-cfe4-e94e-e3db-d5f1be2e1365/mzaf_1549089901950921724.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "389f55b2d90e0301792a1ac2d4cf8ac89ee528f34b1005e94315b22ab4a366b9",
+          "playbackRate": 3
+        },
+        "metadataSha256": "30b074fcd3460d6af2a752516519c03df083354f882a90951a0ebbfdc86565a7",
+        "playlist": {
+          "name": "Detroit Techno Essentials",
+          "position": 43,
+          "url": "https://music.apple.com/us/song/jam-the-box/1220019447",
+          "observedAt": "2026-12-18T04:29:32.814Z",
+          "sha256": "19101eda00209b3da6be5ec71ca2d0f03a80f754e4cf4a45ba3908a54985e65e"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "detroit_techno",
+        "artist": "Kenny Larkin",
+        "song": "Keys, Strings, Tambourines",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f7/61/e8/f761e81c-a4e2-6cb4-c1f8-7c63fb5e7c46/mzaf_10047275986968479407.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/2f/6b/1f/2f6b1faa-2373-8ed1-8d32-9a95c3fc6cd5/0754091530334_1448.jpg/600x600bb.jpg",
+        "release_date": "2008-08-26",
+        "duration_sec": "378.64",
+        "artist_genre": "detroit techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/cirque-de-soul/1220308685?i=1220309299&uo=4",
+        "source_url": "https://music.apple.com/gb/album/keys-strings-tambourines/1220308685?i=1220309108&uo=4",
+        "recording_id": "apple_music:1220309108",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "detroit_techno",
+        "artist": "Kenny Larkin",
+        "song": "Keys, Strings, Tambourines",
+        "recordingUrl": "https://music.apple.com/gb/album/keys-strings-tambourines/1220308685?i=1220309108&uo=4",
+        "recordingId": "apple_music:1220309108",
+        "provider": "apple_music",
+        "appleTrackId": "1220309108",
+        "releaseTitle": "Keys, Strings, Tambourines",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f7/61/e8/f761e81c-a4e2-6cb4-c1f8-7c63fb5e7c46/mzaf_10047275986968479407.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/cirque-de-soul/1220308685?i=1220309299&uo=4",
+        "evidenceLabel": "Keys, Strings, Tambourines",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1220308685",
+        "appleArtistId": "42004411",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/gb/album/keys-strings-tambourines/1220308685",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kenny Larkin"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:57:12.654Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f7/61/e8/f761e81c-a4e2-6cb4-c1f8-7c63fb5e7c46/mzaf_10047275986968479407.plus.aac.p.m4a",
+          "sha256": "578218925ac75e768fed4cc67dff7adefd5c64502e75c51b567a953633299baa",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.007982,
+            "pcmBytes": 10586816
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7f027ecc077b00608a1899dc3fe285734e48c740cc473666f840e1286c6e97b4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.23389023697974,
+          "checkedAt": "2026-12-18T04:57:12.654Z",
+          "recordingId": "apple_music:1220309108",
+          "artist": "Kenny Larkin",
+          "song": "Keys, Strings, Tambourines",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f7/61/e8/f761e81c-a4e2-6cb4-c1f8-7c63fb5e7c46/mzaf_10047275986968479407.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d95968dbd3886798dc21ade0ddd80e1b43e3e800484fa11cafbda0828447392b",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f114bed3abbd6c1c76705565650ea5b62ebccbb28a8bc4bcf92fac3d81382207",
+        "anchorRecordingId": "apple_music:1220309299",
+        "anchorArtistName": "Kenny Larkin",
+        "anchorTrackName": "Cirque de Soul"
+      }
+    },
+    {
+      "row": {
+        "style": "detroit_techno",
+        "artist": "Kenny Larkin",
+        "song": "Wake Me",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/12/7e/07/127e072b-7c6b-eb63-757a-f8b740e7fb32/mzaf_5577873002209947598.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/2f/6b/1f/2f6b1faa-2373-8ed1-8d32-9a95c3fc6cd5/0754091530334_1448.jpg/600x600bb.jpg",
+        "release_date": "2008-08-26",
+        "duration_sec": "477.627",
+        "artist_genre": "detroit techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/cirque-de-soul/1220308685?i=1220309299&uo=4",
+        "source_url": "https://music.apple.com/gb/album/wake-me/1220308685?i=1220309109&uo=4",
+        "recording_id": "apple_music:1220309109",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "detroit_techno",
+        "artist": "Kenny Larkin",
+        "song": "Wake Me",
+        "recordingUrl": "https://music.apple.com/gb/album/wake-me/1220308685?i=1220309109&uo=4",
+        "recordingId": "apple_music:1220309109",
+        "provider": "apple_music",
+        "appleTrackId": "1220309109",
+        "releaseTitle": "Keys, Strings, Tambourines",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/12/7e/07/127e072b-7c6b-eb63-757a-f8b740e7fb32/mzaf_5577873002209947598.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/cirque-de-soul/1220308685?i=1220309299&uo=4",
+        "evidenceLabel": "Keys, Strings, Tambourines",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1220308685",
+        "appleArtistId": "42004411",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/gb/album/wake-me/1220308685",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kenny Larkin"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:02:01.101Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/12/7e/07/127e072b-7c6b-eb63-757a-f8b740e7fb32/mzaf_5577873002209947598.plus.aac.p.m4a",
+          "sha256": "904e44e8f780fe6707e9a5d226c12dc703f9aefbd63cde62a952796e10c59159",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.007982,
+            "pcmBytes": 10586816
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7f027ecc077b00608a1899dc3fe285734e48c740cc473666f840e1286c6e97b4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2222288219978736,
+          "checkedAt": "2026-12-18T05:02:01.101Z",
+          "recordingId": "apple_music:1220309109",
+          "artist": "Kenny Larkin",
+          "song": "Wake Me",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/12/7e/07/127e072b-7c6b-eb63-757a-f8b740e7fb32/mzaf_5577873002209947598.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4a71673ce38e24da894ec75fe537c1654b3eeb9cb920f7b1d5fe944ee110845a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f114bed3abbd6c1c76705565650ea5b62ebccbb28a8bc4bcf92fac3d81382207",
+        "anchorRecordingId": "apple_music:1220309299",
+        "anchorArtistName": "Kenny Larkin",
+        "anchorTrackName": "Cirque de Soul"
+      }
+    },
+    {
+      "row": {
+        "style": "detroit_techno",
+        "artist": "Kenny Larkin",
+        "song": "You Are...Light",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/63/77/bd/6377bd77-a4f6-cadf-e2e4-329ed4f6299e/mzaf_3079353228990881191.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/2f/6b/1f/2f6b1faa-2373-8ed1-8d32-9a95c3fc6cd5/0754091530334_1448.jpg/600x600bb.jpg",
+        "release_date": "2008-08-26",
+        "duration_sec": "409.947",
+        "artist_genre": "detroit techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/cirque-de-soul/1220308685?i=1220309299&uo=4",
+        "source_url": "https://music.apple.com/gb/album/you-are-light/1220308685?i=1220309110&uo=4",
+        "recording_id": "apple_music:1220309110",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "detroit_techno",
+        "artist": "Kenny Larkin",
+        "song": "You Are...Light",
+        "recordingUrl": "https://music.apple.com/gb/album/you-are-light/1220308685?i=1220309110&uo=4",
+        "recordingId": "apple_music:1220309110",
+        "provider": "apple_music",
+        "appleTrackId": "1220309110",
+        "releaseTitle": "Keys, Strings, Tambourines",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/63/77/bd/6377bd77-a4f6-cadf-e2e4-329ed4f6299e/mzaf_3079353228990881191.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/cirque-de-soul/1220308685?i=1220309299&uo=4",
+        "evidenceLabel": "Keys, Strings, Tambourines",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1220308685",
+        "appleArtistId": "42004411",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/gb/album/you-are-light/1220308685",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kenny Larkin"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:06:05.448Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/63/77/bd/6377bd77-a4f6-cadf-e2e4-329ed4f6299e/mzaf_3079353228990881191.plus.aac.p.m4a",
+          "sha256": "ae3448d8bdcfaba4e7c2bbc2c56febe5c6f02af2c0af05c275daf89a5878b777",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.007982,
+            "pcmBytes": 10586816
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7f027ecc077b00608a1899dc3fe285734e48c740cc473666f840e1286c6e97b4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.569860375001086,
+          "checkedAt": "2026-12-18T05:06:05.448Z",
+          "recordingId": "apple_music:1220309110",
+          "artist": "Kenny Larkin",
+          "song": "You Are...Light",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/63/77/bd/6377bd77-a4f6-cadf-e2e4-329ed4f6299e/mzaf_3079353228990881191.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "32b22441eea47c39efe1556945d7a1c3436ae009302cb12e9c8d2e1775a75ddf",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f114bed3abbd6c1c76705565650ea5b62ebccbb28a8bc4bcf92fac3d81382207",
+        "anchorRecordingId": "apple_music:1220309299",
+        "anchorArtistName": "Kenny Larkin",
+        "anchorTrackName": "Cirque de Soul"
+      }
+    },
+    {
+      "row": {
+        "style": "detroit_techno",
+        "artist": "Kenny Larkin",
+        "song": "Drone",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e6/48/3c/e6483c24-8587-4c6b-376d-7d687d9e065d/mzaf_3969752781742910459.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/2f/6b/1f/2f6b1faa-2373-8ed1-8d32-9a95c3fc6cd5/0754091530334_1448.jpg/600x600bb.jpg",
+        "release_date": "2008-08-26",
+        "duration_sec": "370.133",
+        "artist_genre": "detroit techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/cirque-de-soul/1220308685?i=1220309299&uo=4",
+        "source_url": "https://music.apple.com/gb/album/drone/1220308685?i=1220309291&uo=4",
+        "recording_id": "apple_music:1220309291",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "detroit_techno",
+        "artist": "Kenny Larkin",
+        "song": "Drone",
+        "recordingUrl": "https://music.apple.com/gb/album/drone/1220308685?i=1220309291&uo=4",
+        "recordingId": "apple_music:1220309291",
+        "provider": "apple_music",
+        "appleTrackId": "1220309291",
+        "releaseTitle": "Keys, Strings, Tambourines",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e6/48/3c/e6483c24-8587-4c6b-376d-7d687d9e065d/mzaf_3969752781742910459.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/cirque-de-soul/1220308685?i=1220309299&uo=4",
+        "evidenceLabel": "Keys, Strings, Tambourines",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1220308685",
+        "appleArtistId": "42004411",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/gb/album/drone/1220308685",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kenny Larkin"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:09:58.329Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e6/48/3c/e6483c24-8587-4c6b-376d-7d687d9e065d/mzaf_3969752781742910459.plus.aac.p.m4a",
+          "sha256": "b894ba38a8b5e3538640e3e8c3a7e15f5c5e3f159f1b031a8ce6d7f8b780b02a",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.007982,
+            "pcmBytes": 10586816
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7f027ecc077b00608a1899dc3fe285734e48c740cc473666f840e1286c6e97b4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.383896813018026,
+          "checkedAt": "2026-12-18T05:09:58.329Z",
+          "recordingId": "apple_music:1220309291",
+          "artist": "Kenny Larkin",
+          "song": "Drone",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e6/48/3c/e6483c24-8587-4c6b-376d-7d687d9e065d/mzaf_3969752781742910459.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "88f4433fc0da3a26f928229e0e050f10bbd164f54badcbbba9f80e9d7d34fc6b",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f114bed3abbd6c1c76705565650ea5b62ebccbb28a8bc4bcf92fac3d81382207",
+        "anchorRecordingId": "apple_music:1220309299",
+        "anchorArtistName": "Kenny Larkin",
+        "anchorTrackName": "Cirque de Soul"
+      }
+    },
+    {
+      "row": {
+        "style": "detroit_techno",
+        "artist": "Kenny Larkin",
+        "song": "Vibin'",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1e/cb/26/1ecb2697-cef0-1dca-22ad-c3b549ce37ab/mzaf_15433277364179696219.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/2f/6b/1f/2f6b1faa-2373-8ed1-8d32-9a95c3fc6cd5/0754091530334_1448.jpg/600x600bb.jpg",
+        "release_date": "2008-08-26",
+        "duration_sec": "392.4",
+        "artist_genre": "detroit techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/cirque-de-soul/1220308685?i=1220309299&uo=4",
+        "source_url": "https://music.apple.com/gb/album/vibin/1220308685?i=1220309293&uo=4",
+        "recording_id": "apple_music:1220309293",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "detroit_techno",
+        "artist": "Kenny Larkin",
+        "song": "Vibin'",
+        "recordingUrl": "https://music.apple.com/gb/album/vibin/1220308685?i=1220309293&uo=4",
+        "recordingId": "apple_music:1220309293",
+        "provider": "apple_music",
+        "appleTrackId": "1220309293",
+        "releaseTitle": "Keys, Strings, Tambourines",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1e/cb/26/1ecb2697-cef0-1dca-22ad-c3b549ce37ab/mzaf_15433277364179696219.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/cirque-de-soul/1220308685?i=1220309299&uo=4",
+        "evidenceLabel": "Keys, Strings, Tambourines",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1220308685",
+        "appleArtistId": "42004411",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/gb/album/vibin/1220308685",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kenny Larkin"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:31.927Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1e/cb/26/1ecb2697-cef0-1dca-22ad-c3b549ce37ab/mzaf_15433277364179696219.plus.aac.p.m4a",
+          "sha256": "24a0b066ff72c28701bc5f5a0accbed42cd94cdaff22f8dbb79d88de26d5ac1f",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.007982,
+            "pcmBytes": 10586816
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7f027ecc077b00608a1899dc3fe285734e48c740cc473666f840e1286c6e97b4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.151337433997166,
+          "checkedAt": "2026-12-18T05:13:31.927Z",
+          "recordingId": "apple_music:1220309293",
+          "artist": "Kenny Larkin",
+          "song": "Vibin'",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1e/cb/26/1ecb2697-cef0-1dca-22ad-c3b549ce37ab/mzaf_15433277364179696219.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "84ff52c301df245ea17a2dfb0c722e0d2046732c38fd717370d105f10e052367",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f114bed3abbd6c1c76705565650ea5b62ebccbb28a8bc4bcf92fac3d81382207",
+        "anchorRecordingId": "apple_music:1220309299",
+        "anchorArtistName": "Kenny Larkin",
+        "anchorTrackName": "Cirque de Soul"
+      }
+    },
+    {
+      "row": {
+        "style": "detroit_techno",
+        "artist": "Kenny Larkin",
+        "song": "Bass Mode",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7b/64/d1/7b64d1d7-405a-95d0-f869-f44413c4d54b/mzaf_11193849341085876510.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/2f/6b/1f/2f6b1faa-2373-8ed1-8d32-9a95c3fc6cd5/0754091530334_1448.jpg/600x600bb.jpg",
+        "release_date": "2008-08-26",
+        "duration_sec": "334.64",
+        "artist_genre": "detroit techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/cirque-de-soul/1220308685?i=1220309299&uo=4",
+        "source_url": "https://music.apple.com/gb/album/bass-mode/1220308685?i=1220309294&uo=4",
+        "recording_id": "apple_music:1220309294",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "detroit_techno",
+        "artist": "Kenny Larkin",
+        "song": "Bass Mode",
+        "recordingUrl": "https://music.apple.com/gb/album/bass-mode/1220308685?i=1220309294&uo=4",
+        "recordingId": "apple_music:1220309294",
+        "provider": "apple_music",
+        "appleTrackId": "1220309294",
+        "releaseTitle": "Keys, Strings, Tambourines",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7b/64/d1/7b64d1d7-405a-95d0-f869-f44413c4d54b/mzaf_11193849341085876510.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/cirque-de-soul/1220308685?i=1220309299&uo=4",
+        "evidenceLabel": "Keys, Strings, Tambourines",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1220308685",
+        "appleArtistId": "42004411",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/gb/album/bass-mode/1220308685",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kenny Larkin"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:15:18.243Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7b/64/d1/7b64d1d7-405a-95d0-f869-f44413c4d54b/mzaf_11193849341085876510.plus.aac.p.m4a",
+          "sha256": "db97b61b6d3797590235518d08d3e54c043bbb554923de5d628cd5c05a38cb37",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.007982,
+            "pcmBytes": 10586816
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7f027ecc077b00608a1899dc3fe285734e48c740cc473666f840e1286c6e97b4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.400364615988433,
+          "checkedAt": "2026-12-18T05:15:18.243Z",
+          "recordingId": "apple_music:1220309294",
+          "artist": "Kenny Larkin",
+          "song": "Bass Mode",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7b/64/d1/7b64d1d7-405a-95d0-f869-f44413c4d54b/mzaf_11193849341085876510.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "efaee34b4efddfbc48f3a6c0f0ca7f78d54822db12ebad364af23f6c09d9920b",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f114bed3abbd6c1c76705565650ea5b62ebccbb28a8bc4bcf92fac3d81382207",
+        "anchorRecordingId": "apple_music:1220309299",
+        "anchorArtistName": "Kenny Larkin",
+        "anchorTrackName": "Cirque de Soul"
+      }
+    },
+    {
+      "row": {
+        "style": "detroit_techno",
+        "artist": "Kenny Larkin",
+        "song": "Gimmie",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2e/18/07/2e180745-8fbd-c47f-78fb-b50618e2e306/mzaf_11224761993933539332.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/2f/6b/1f/2f6b1faa-2373-8ed1-8d32-9a95c3fc6cd5/0754091530334_1448.jpg/600x600bb.jpg",
+        "release_date": "2008-08-26",
+        "duration_sec": "252.6",
+        "artist_genre": "detroit techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/cirque-de-soul/1220308685?i=1220309299&uo=4",
+        "source_url": "https://music.apple.com/gb/album/gimmie/1220308685?i=1220309298&uo=4",
+        "recording_id": "apple_music:1220309298",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "detroit_techno",
+        "artist": "Kenny Larkin",
+        "song": "Gimmie",
+        "recordingUrl": "https://music.apple.com/gb/album/gimmie/1220308685?i=1220309298&uo=4",
+        "recordingId": "apple_music:1220309298",
+        "provider": "apple_music",
+        "appleTrackId": "1220309298",
+        "releaseTitle": "Keys, Strings, Tambourines",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2e/18/07/2e180745-8fbd-c47f-78fb-b50618e2e306/mzaf_11224761993933539332.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/cirque-de-soul/1220308685?i=1220309299&uo=4",
+        "evidenceLabel": "Keys, Strings, Tambourines",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1220308685",
+        "appleArtistId": "42004411",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/gb/album/gimmie/1220308685",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kenny Larkin"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:16:53.167Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2e/18/07/2e180745-8fbd-c47f-78fb-b50618e2e306/mzaf_11224761993933539332.plus.aac.p.m4a",
+          "sha256": "0ae2ddad2b7a026115f234c1a28d09b72eb9f71114d238e1de763d231547eb35",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.007982,
+            "pcmBytes": 10586816
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7f027ecc077b00608a1899dc3fe285734e48c740cc473666f840e1286c6e97b4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.377355760990437,
+          "checkedAt": "2026-12-18T05:16:53.167Z",
+          "recordingId": "apple_music:1220309298",
+          "artist": "Kenny Larkin",
+          "song": "Gimmie",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2e/18/07/2e180745-8fbd-c47f-78fb-b50618e2e306/mzaf_11224761993933539332.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9ec52ddfc572c2c8b0ed6953aaaa085be16f2424027535f2019e386af30523b6",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f114bed3abbd6c1c76705565650ea5b62ebccbb28a8bc4bcf92fac3d81382207",
+        "anchorRecordingId": "apple_music:1220309299",
+        "anchorArtistName": "Kenny Larkin",
+        "anchorTrackName": "Cirque de Soul"
+      }
+    },
+    {
+      "row": {
+        "style": "detroit_techno",
+        "artist": "Kenny Larkin",
+        "song": "Deja Vu",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f9/55/43/f95543c4-17a5-c4d8-5eaa-995034ac7698/mzaf_4172772742516183887.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/2f/6b/1f/2f6b1faa-2373-8ed1-8d32-9a95c3fc6cd5/0754091530334_1448.jpg/600x600bb.jpg",
+        "release_date": "2008-08-26",
+        "duration_sec": "222.24",
+        "artist_genre": "detroit techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/cirque-de-soul/1220308685?i=1220309299&uo=4",
+        "source_url": "https://music.apple.com/gb/album/deja-vu/1220308685?i=1220309300&uo=4",
+        "recording_id": "apple_music:1220309300",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "detroit_techno",
+        "artist": "Kenny Larkin",
+        "song": "Deja Vu",
+        "recordingUrl": "https://music.apple.com/gb/album/deja-vu/1220308685?i=1220309300&uo=4",
+        "recordingId": "apple_music:1220309300",
+        "provider": "apple_music",
+        "appleTrackId": "1220309300",
+        "releaseTitle": "Keys, Strings, Tambourines",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f9/55/43/f95543c4-17a5-c4d8-5eaa-995034ac7698/mzaf_4172772742516183887.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/cirque-de-soul/1220308685?i=1220309299&uo=4",
+        "evidenceLabel": "Keys, Strings, Tambourines",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1220308685",
+        "appleArtistId": "42004411",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/gb/album/deja-vu/1220308685",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kenny Larkin"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:18:15.017Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f9/55/43/f95543c4-17a5-c4d8-5eaa-995034ac7698/mzaf_4172772742516183887.plus.aac.p.m4a",
+          "sha256": "48c14b9e698134197b78afb0121515fbb06fb09ae6b4f827cd5f3e8b187bf6d6",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.007982,
+            "pcmBytes": 10586816
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7f027ecc077b00608a1899dc3fe285734e48c740cc473666f840e1286c6e97b4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2062376719924375,
+          "checkedAt": "2026-12-18T05:18:15.017Z",
+          "recordingId": "apple_music:1220309300",
+          "artist": "Kenny Larkin",
+          "song": "Deja Vu",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f9/55/43/f95543c4-17a5-c4d8-5eaa-995034ac7698/mzaf_4172772742516183887.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "bf35def3f11731aeeab4168509cbc4c59d2ae9319ef070848cc7d936cefaf813",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f114bed3abbd6c1c76705565650ea5b62ebccbb28a8bc4bcf92fac3d81382207",
+        "anchorRecordingId": "apple_music:1220309299",
+        "anchorArtistName": "Kenny Larkin",
+        "anchorTrackName": "Cirque de Soul"
+      }
+    },
+    {
+      "row": {
+        "style": "detroit_techno",
+        "artist": "Urban Tribe",
+        "song": "Micro Manager",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/db/dd/b7/dbddb780-2116-fff8-fca5-ea112569c2e9/mzaf_14727472157107130842.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/84/a6/09/84a60911-4bc4-2d59-93c4-a5970fdd98e9/0754091531935_1448.jpg/600x600bb.jpg",
+        "release_date": "2010-05-25",
+        "duration_sec": "312.424",
+        "artist_genre": "detroit techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/detroit-techno-essentials/pl.63fda901eac446a6b7d028edc6fb3eec",
+        "source_url": "https://music.apple.com/us/album/micro-manager/1220650666?i=1220650668&uo=4",
+        "recording_id": "apple_music:1220650668",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "detroit_techno",
+        "artist": "Urban Tribe",
+        "song": "Micro Manager",
+        "recordingUrl": "https://music.apple.com/us/album/micro-manager/1220650666?i=1220650668&uo=4",
+        "recordingId": "apple_music:1220650668",
+        "provider": "apple_music",
+        "appleTrackId": "1220650668",
+        "releaseTitle": "Loyal Opposition - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/db/dd/b7/dbddb780-2116-fff8-fca5-ea112569c2e9/mzaf_14727472157107130842.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/detroit-techno-essentials/pl.63fda901eac446a6b7d028edc6fb3eec",
+        "evidenceLabel": "Apple Music Electronic · Detroit Techno Essentials · Micro Manager",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1220650666",
+        "appleArtistId": "199257489",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/micro-manager/1220650666",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Urban Tribe"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:53:49.375Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/db/dd/b7/dbddb780-2116-fff8-fca5-ea112569c2e9/mzaf_14727472157107130842.plus.aac.p.m4a",
+          "sha256": "ab05f185c39f1f3cf85fa4afee251fb75ccdff07486f1e97a509773c5dd65c6b",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d1311fd00d4ef2388aa0af1e9a4e7def68b4ae5f3f223c38f6a7f088316309c6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.248990913984585,
+          "checkedAt": "2026-12-18T04:53:49.375Z",
+          "recordingId": "apple_music:1220650668",
+          "artist": "Urban Tribe",
+          "song": "Micro Manager",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/db/dd/b7/dbddb780-2116-fff8-fca5-ea112569c2e9/mzaf_14727472157107130842.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "80509e84a0106d35ea6612ebd2d8df8167228e312872fb199649b74bf2e061f8",
+          "playbackRate": 3
+        },
+        "metadataSha256": "30b074fcd3460d6af2a752516519c03df083354f882a90951a0ebbfdc86565a7",
+        "playlist": {
+          "name": "Detroit Techno Essentials",
+          "position": 42,
+          "url": "https://music.apple.com/us/song/micro-manager/1220650668",
+          "observedAt": "2026-12-18T04:29:32.814Z",
+          "sha256": "19101eda00209b3da6be5ec71ca2d0f03a80f754e4cf4a45ba3908a54985e65e"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "detroit_techno",
+        "artist": "Dwele & Recloose",
+        "song": "Can't Take It",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/eb/04/77/eb04773f-e312-d962-f7d1-da89663bb992/mzaf_6596873075164710643.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/bb/ac/34/bbac344c-9461-bdbf-d26d-922d554b4eb7/0754091532536_1448.jpg/600x600bb.jpg",
+        "release_date": "2000-05-16",
+        "duration_sec": "474.315",
+        "artist_genre": "detroit techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/detroit-techno-essentials/pl.63fda901eac446a6b7d028edc6fb3eec",
+        "source_url": "https://music.apple.com/us/album/cant-take-it/1220653668?i=1220653673&uo=4",
+        "recording_id": "apple_music:1220653673",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "detroit_techno",
+        "artist": "Dwele & Recloose",
+        "song": "Can't Take It",
+        "recordingUrl": "https://music.apple.com/us/album/cant-take-it/1220653668?i=1220653673&uo=4",
+        "recordingId": "apple_music:1220653673",
+        "provider": "apple_music",
+        "appleTrackId": "1220653673",
+        "releaseTitle": "20 Fucking Years of Planet E: We Ain't Dead Yet",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/eb/04/77/eb04773f-e312-d962-f7d1-da89663bb992/mzaf_6596873075164710643.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/detroit-techno-essentials/pl.63fda901eac446a6b7d028edc6fb3eec",
+        "evidenceLabel": "Apple Music Electronic · Detroit Techno Essentials · Can't Take It",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1220653668",
+        "appleArtistId": "570507",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/cant-take-it/1220653668",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dwele & Recloose"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:53:54.335Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/eb/04/77/eb04773f-e312-d962-f7d1-da89663bb992/mzaf_6596873075164710643.plus.aac.p.m4a",
+          "sha256": "cfe3ac87ae8735d4122aa95139ef00ede2ca4263ded867be6e579b8169561636",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "dbe9bb6933912a42b9859ea3c669be2126053ad4ca2761da6a9d820f3666cf0c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3493743080048985,
+          "checkedAt": "2026-12-18T04:53:54.335Z",
+          "recordingId": "apple_music:1220653673",
+          "artist": "Dwele & Recloose",
+          "song": "Can't Take It",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/eb/04/77/eb04773f-e312-d962-f7d1-da89663bb992/mzaf_6596873075164710643.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7c76b565d1c3b5c3f952eb5f64028d0073e591bbc7075c9dda34d9e18c37ccb3",
+          "playbackRate": 3
+        },
+        "metadataSha256": "30b074fcd3460d6af2a752516519c03df083354f882a90951a0ebbfdc86565a7",
+        "playlist": {
+          "name": "Detroit Techno Essentials",
+          "position": 22,
+          "url": "https://music.apple.com/us/song/cant-take-it/1220653673",
+          "observedAt": "2026-12-18T04:29:32.814Z",
+          "sha256": "19101eda00209b3da6be5ec71ca2d0f03a80f754e4cf4a45ba3908a54985e65e"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "detroit_techno",
+        "artist": "Omar S",
+        "song": "Thank U 4 Letting Me Be Myself",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/76/03/d0/7603d039-a67b-4869-28ee-5eaf51a3adda/mzaf_15478492458060022241.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/48/2d/ef/482def2a-27fc-293d-5b38-6617e1cd9cf4/191773572969.jpg/600x600bb.jpg",
+        "release_date": "2017-08-02",
+        "duration_sec": "459.964",
+        "artist_genre": "detroit techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/detroit-techno-essentials/pl.63fda901eac446a6b7d028edc6fb3eec",
+        "source_url": "https://music.apple.com/us/album/thank-u-4-letting-me-be-myself/1268732766?i=1268733776&uo=4",
+        "recording_id": "apple_music:1268733776",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "detroit_techno",
+        "artist": "Omar S",
+        "song": "Thank U 4 Letting Me Be Myself",
+        "recordingUrl": "https://music.apple.com/us/album/thank-u-4-letting-me-be-myself/1268732766?i=1268733776&uo=4",
+        "recordingId": "apple_music:1268733776",
+        "provider": "apple_music",
+        "appleTrackId": "1268733776",
+        "releaseTitle": "Thank You for Letting Me Be Myself",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/76/03/d0/7603d039-a67b-4869-28ee-5eaf51a3adda/mzaf_15478492458060022241.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/detroit-techno-essentials/pl.63fda901eac446a6b7d028edc6fb3eec",
+        "evidenceLabel": "Apple Music Electronic · Detroit Techno Essentials · Thank U 4 Letting Me Be Myself",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1268732766",
+        "appleArtistId": "422138850",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/thank-u-4-letting-me-be-myself/1268732766",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Omar S"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:53:49.282Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/76/03/d0/7603d039-a67b-4869-28ee-5eaf51a3adda/mzaf_15478492458060022241.plus.aac.p.m4a",
+          "sha256": "cec0eaa83fff7a09b1f8571d6e52837f6fe2d40a2fcf4a314135f24dfbf293db",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "19a9baec09e5d47b25e969a46f300e505cd89f905032b84074dbdffbdb206c62",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3948730480122506,
+          "checkedAt": "2026-12-18T04:53:49.282Z",
+          "recordingId": "apple_music:1268733776",
+          "artist": "Omar S",
+          "song": "Thank U 4 Letting Me Be Myself",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/76/03/d0/7603d039-a67b-4869-28ee-5eaf51a3adda/mzaf_15478492458060022241.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "56c2a5be7bb37865bd9c7166ed6d90dd43f82f62eb91c4fb38c5dd9d77c376a5",
+          "playbackRate": 3
+        },
+        "metadataSha256": "30b074fcd3460d6af2a752516519c03df083354f882a90951a0ebbfdc86565a7",
+        "playlist": {
+          "name": "Detroit Techno Essentials",
+          "position": 28,
+          "url": "https://music.apple.com/us/song/thank-u-4-letting-me-be-myself/1268733776",
+          "observedAt": "2026-12-18T04:29:32.814Z",
+          "sha256": "19101eda00209b3da6be5ec71ca2d0f03a80f754e4cf4a45ba3908a54985e65e"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "detroit_techno",
+        "artist": "Cybotron",
+        "song": "Cosmic Cars",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2b/b5/9f/2bb59f9c-9e8e-add1-6054-695f558eb04b/mzaf_3565575329161588851.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/9e/1b/24/9e1b24ef-1261-b384-412c-a1215be22bbc/20CRGIM24055.rgb.jpg/600x600bb.jpg",
+        "release_date": "1983-01-01",
+        "duration_sec": "267.8",
+        "artist_genre": "detroit techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/clear/1533732258?i=1533732263&uo=4",
+        "source_url": "https://music.apple.com/gb/album/cosmic-cars/1533732258?i=1533732271&uo=4",
+        "recording_id": "apple_music:1533732271",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "detroit_techno",
+        "artist": "Cybotron",
+        "song": "Cosmic Cars",
+        "recordingUrl": "https://music.apple.com/gb/album/cosmic-cars/1533732258?i=1533732271&uo=4",
+        "recordingId": "apple_music:1533732271",
+        "provider": "apple_music",
+        "appleTrackId": "1533732271",
+        "releaseTitle": "Clear",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2b/b5/9f/2bb59f9c-9e8e-add1-6054-695f558eb04b/mzaf_3565575329161588851.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/clear/1533732258?i=1533732263&uo=4",
+        "evidenceLabel": "Clear",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1533732258",
+        "appleArtistId": "2699438",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/cosmic-cars/1533732258",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Cybotron"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:57:04.532Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2b/b5/9f/2bb59f9c-9e8e-add1-6054-695f558eb04b/mzaf_3565575329161588851.plus.aac.p.m4a",
+          "sha256": "56d05e076daa01cc23a601d73b1ec67f21ed7c4886afa518b0bc5ba103a52c91",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.020998,
+            "pcmBytes": 10591408
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a6bb96756fe6c1a272cfded0716993134e5219c1559168180db39b6b6f25fb66",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2042991940059085,
+          "checkedAt": "2026-12-18T04:57:04.532Z",
+          "recordingId": "apple_music:1533732271",
+          "artist": "Cybotron",
+          "song": "Cosmic Cars",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2b/b5/9f/2bb59f9c-9e8e-add1-6054-695f558eb04b/mzaf_3565575329161588851.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d23966227be90bf77576951a15fd6081e044e0e64636ede5c375d179771fbbcf",
+          "playbackRate": 3
+        },
+        "metadataSha256": "0cd8c46c6e390923e938e8937f26d8798079acbe2e5d2e4ff189d083efcd06e8",
+        "anchorRecordingId": "apple_music:1533732263",
+        "anchorArtistName": "Cybotron",
+        "anchorTrackName": "Clear"
+      }
+    },
+    {
+      "row": {
+        "style": "detroit_techno",
+        "artist": "Cybotron",
+        "song": "Enter",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/78/d5/b3/78d5b3ec-df8c-df97-7459-56123dfbfb18/mzaf_9050158134942166420.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/9e/1b/24/9e1b24ef-1261-b384-412c-a1215be22bbc/20CRGIM24055.rgb.jpg/600x600bb.jpg",
+        "release_date": "1983-01-01",
+        "duration_sec": "338.973",
+        "artist_genre": "detroit techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/clear/1533732258?i=1533732263&uo=4",
+        "source_url": "https://music.apple.com/gb/album/enter/1533732258?i=1533732273&uo=4",
+        "recording_id": "apple_music:1533732273",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "detroit_techno",
+        "artist": "Cybotron",
+        "song": "Enter",
+        "recordingUrl": "https://music.apple.com/gb/album/enter/1533732258?i=1533732273&uo=4",
+        "recordingId": "apple_music:1533732273",
+        "provider": "apple_music",
+        "appleTrackId": "1533732273",
+        "releaseTitle": "Clear",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/78/d5/b3/78d5b3ec-df8c-df97-7459-56123dfbfb18/mzaf_9050158134942166420.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/clear/1533732258?i=1533732263&uo=4",
+        "evidenceLabel": "Clear",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1533732258",
+        "appleArtistId": "2699438",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/enter/1533732258",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Cybotron"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:55.594Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/78/d5/b3/78d5b3ec-df8c-df97-7459-56123dfbfb18/mzaf_9050158134942166420.plus.aac.p.m4a",
+          "sha256": "811bf6250c0a46ed1b964010477d6434d09eb8ca55296cdc09695c20a03f0788",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.014422,
+            "pcmBytes": 10589088
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a6bb96756fe6c1a272cfded0716993134e5219c1559168180db39b6b6f25fb66",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.401200762999065,
+          "checkedAt": "2026-12-18T05:01:55.594Z",
+          "recordingId": "apple_music:1533732273",
+          "artist": "Cybotron",
+          "song": "Enter",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/78/d5/b3/78d5b3ec-df8c-df97-7459-56123dfbfb18/mzaf_9050158134942166420.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ba6ca6d8d977a5e373b096e9862e5d4e948d502d2adb987b6eae8df3db02a80b",
+          "playbackRate": 3
+        },
+        "metadataSha256": "0cd8c46c6e390923e938e8937f26d8798079acbe2e5d2e4ff189d083efcd06e8",
+        "anchorRecordingId": "apple_music:1533732263",
+        "anchorArtistName": "Cybotron",
+        "anchorTrackName": "Clear"
+      }
+    },
+    {
+      "row": {
+        "style": "detroit_techno",
+        "artist": "Cybotron",
+        "song": "The Line",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cd/8f/67/cd8f67ef-a622-bb23-45ef-cfd96d83bfdd/mzaf_16434213513821389002.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/9e/1b/24/9e1b24ef-1261-b384-412c-a1215be22bbc/20CRGIM24055.rgb.jpg/600x600bb.jpg",
+        "release_date": "1983-01-01",
+        "duration_sec": "301.44",
+        "artist_genre": "detroit techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/clear/1533732258?i=1533732263&uo=4",
+        "source_url": "https://music.apple.com/gb/album/the-line/1533732258?i=1533732466&uo=4",
+        "recording_id": "apple_music:1533732466",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "detroit_techno",
+        "artist": "Cybotron",
+        "song": "The Line",
+        "recordingUrl": "https://music.apple.com/gb/album/the-line/1533732258?i=1533732466&uo=4",
+        "recordingId": "apple_music:1533732466",
+        "provider": "apple_music",
+        "appleTrackId": "1533732466",
+        "releaseTitle": "Clear",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cd/8f/67/cd8f67ef-a622-bb23-45ef-cfd96d83bfdd/mzaf_16434213513821389002.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/clear/1533732258?i=1533732263&uo=4",
+        "evidenceLabel": "Clear",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1533732258",
+        "appleArtistId": "2699438",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/the-line/1533732258",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Cybotron"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:06:01.454Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cd/8f/67/cd8f67ef-a622-bb23-45ef-cfd96d83bfdd/mzaf_16434213513821389002.plus.aac.p.m4a",
+          "sha256": "d3396625bbf38dc6387a296d9d074fd647c52438336bce40c4964849c8b554c9",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.021995,
+            "pcmBytes": 10591760
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a6bb96756fe6c1a272cfded0716993134e5219c1559168180db39b6b6f25fb66",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2035774240151396,
+          "checkedAt": "2026-12-18T05:06:01.454Z",
+          "recordingId": "apple_music:1533732466",
+          "artist": "Cybotron",
+          "song": "The Line",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cd/8f/67/cd8f67ef-a622-bb23-45ef-cfd96d83bfdd/mzaf_16434213513821389002.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d441472f9733095eb2f8e1a024fec8233b3e4d289c2a051321d78e89c368929f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "0cd8c46c6e390923e938e8937f26d8798079acbe2e5d2e4ff189d083efcd06e8",
+        "anchorRecordingId": "apple_music:1533732263",
+        "anchorArtistName": "Cybotron",
+        "anchorTrackName": "Clear"
+      }
+    },
+    {
+      "row": {
+        "style": "detroit_techno",
+        "artist": "Cybotron",
+        "song": "Cosmic Raindance",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4f/c9/0c/4fc90c13-d32e-cef8-00f4-0056a5debed3/mzaf_4232819455488174521.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/9e/1b/24/9e1b24ef-1261-b384-412c-a1215be22bbc/20CRGIM24055.rgb.jpg/600x600bb.jpg",
+        "release_date": "1983-01-01",
+        "duration_sec": "240.667",
+        "artist_genre": "detroit techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/clear/1533732258?i=1533732263&uo=4",
+        "source_url": "https://music.apple.com/gb/album/cosmic-raindance/1533732258?i=1533732467&uo=4",
+        "recording_id": "apple_music:1533732467",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "detroit_techno",
+        "artist": "Cybotron",
+        "song": "Cosmic Raindance",
+        "recordingUrl": "https://music.apple.com/gb/album/cosmic-raindance/1533732258?i=1533732467&uo=4",
+        "recordingId": "apple_music:1533732467",
+        "provider": "apple_music",
+        "appleTrackId": "1533732467",
+        "releaseTitle": "Clear",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4f/c9/0c/4fc90c13-d32e-cef8-00f4-0056a5debed3/mzaf_4232819455488174521.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/clear/1533732258?i=1533732263&uo=4",
+        "evidenceLabel": "Clear",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1533732258",
+        "appleArtistId": "2699438",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/cosmic-raindance/1533732258",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Cybotron"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:09:49.265Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4f/c9/0c/4fc90c13-d32e-cef8-00f4-0056a5debed3/mzaf_4232819455488174521.plus.aac.p.m4a",
+          "sha256": "339322b4460eb321b8d366b2fef4fd7ace0282e23e3ae98c1167e22ed3c6d102",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.011429,
+            "pcmBytes": 10588032
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a6bb96756fe6c1a272cfded0716993134e5219c1559168180db39b6b6f25fb66",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.606334528003349,
+          "checkedAt": "2026-12-18T05:09:49.265Z",
+          "recordingId": "apple_music:1533732467",
+          "artist": "Cybotron",
+          "song": "Cosmic Raindance",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4f/c9/0c/4fc90c13-d32e-cef8-00f4-0056a5debed3/mzaf_4232819455488174521.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c97dcb50b5f2792f43256a3e96a5452f0fda6aa090cfc1f9460d83373af1bebc",
+          "playbackRate": 3
+        },
+        "metadataSha256": "0cd8c46c6e390923e938e8937f26d8798079acbe2e5d2e4ff189d083efcd06e8",
+        "anchorRecordingId": "apple_music:1533732263",
+        "anchorArtistName": "Cybotron",
+        "anchorTrackName": "Clear"
+      }
+    },
+    {
+      "row": {
+        "style": "detroit_techno",
+        "artist": "Cybotron",
+        "song": "El Salvador",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a9/9b/8d/a99b8d9a-c6ba-0948-d2ce-10d3acf76a9d/mzaf_16425951864065831798.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/9e/1b/24/9e1b24ef-1261-b384-412c-a1215be22bbc/20CRGIM24055.rgb.jpg/600x600bb.jpg",
+        "release_date": "1983-01-01",
+        "duration_sec": "287.2",
+        "artist_genre": "detroit techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/clear/1533732258?i=1533732263&uo=4",
+        "source_url": "https://music.apple.com/gb/album/el-salvador/1533732258?i=1533732469&uo=4",
+        "recording_id": "apple_music:1533732469",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "detroit_techno",
+        "artist": "Cybotron",
+        "song": "El Salvador",
+        "recordingUrl": "https://music.apple.com/gb/album/el-salvador/1533732258?i=1533732469&uo=4",
+        "recordingId": "apple_music:1533732469",
+        "provider": "apple_music",
+        "appleTrackId": "1533732469",
+        "releaseTitle": "Clear",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a9/9b/8d/a99b8d9a-c6ba-0948-d2ce-10d3acf76a9d/mzaf_16425951864065831798.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/clear/1533732258?i=1533732263&uo=4",
+        "evidenceLabel": "Clear",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1533732258",
+        "appleArtistId": "2699438",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/el-salvador/1533732258",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Cybotron"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:27.590Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a9/9b/8d/a99b8d9a-c6ba-0948-d2ce-10d3acf76a9d/mzaf_16425951864065831798.plus.aac.p.m4a",
+          "sha256": "36e42e937c4370c644426fa4d90723ef9c6ef7e56ecd736c1ebfef5f6515aa85",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.014422,
+            "pcmBytes": 10589088
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a6bb96756fe6c1a272cfded0716993134e5219c1559168180db39b6b6f25fb66",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.4566088640006996,
+          "checkedAt": "2026-12-18T05:13:27.590Z",
+          "recordingId": "apple_music:1533732469",
+          "artist": "Cybotron",
+          "song": "El Salvador",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a9/9b/8d/a99b8d9a-c6ba-0948-d2ce-10d3acf76a9d/mzaf_16425951864065831798.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "cbe1160a38363c2eb7f5cc2068b4a9805656c2d5cdc646bfdcad9e5130e77750",
+          "playbackRate": 3
+        },
+        "metadataSha256": "0cd8c46c6e390923e938e8937f26d8798079acbe2e5d2e4ff189d083efcd06e8",
+        "anchorRecordingId": "apple_music:1533732263",
+        "anchorArtistName": "Cybotron",
+        "anchorTrackName": "Clear"
+      }
+    },
+    {
+      "row": {
+        "style": "detroit_techno",
+        "artist": "Robert Hood",
+        "song": "Alpha Key",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/bb/71/b8/bb71b8ce-b961-b0f7-89a0-a689ffa9dcc9/mzaf_2681829489784377971.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/a0/35/73/a03573d4-cae8-dbb2-7a6a-8d444add4e1e/8718723252942.jpg/600x600bb.jpg",
+        "release_date": "2024-04-12",
+        "duration_sec": "367.074",
+        "artist_genre": "detroit techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/outsider/1735302983?i=1735302989&uo=4",
+        "source_url": "https://music.apple.com/gb/album/alpha-key/1735302983?i=1735302984&uo=4",
+        "recording_id": "apple_music:1735302984",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "detroit_techno",
+        "artist": "Robert Hood",
+        "song": "Alpha Key",
+        "recordingUrl": "https://music.apple.com/gb/album/alpha-key/1735302983?i=1735302984&uo=4",
+        "recordingId": "apple_music:1735302984",
+        "provider": "apple_music",
+        "appleTrackId": "1735302984",
+        "releaseTitle": "Alpha Key - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/bb/71/b8/bb71b8ce-b961-b0f7-89a0-a689ffa9dcc9/mzaf_2681829489784377971.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/outsider/1735302983?i=1735302989&uo=4",
+        "evidenceLabel": "Alpha Key - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1735302983",
+        "appleArtistId": "202614687",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/alpha-key/1735302983",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Robert Hood"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:15:19.910Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/bb/71/b8/bb71b8ce-b961-b0f7-89a0-a689ffa9dcc9/mzaf_2681829489784377971.plus.aac.p.m4a",
+          "sha256": "9c4c5499b1d95e67d689a5bc68b95dfc6535db6fa1c797e507b73b10e34bacf4",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.016689,
+            "pcmBytes": 10589888
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c8236f33887fd34a9ba8070941290607d2a5741a8ddb21fc410c1084ef888934",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2257075089934752,
+          "checkedAt": "2026-12-18T05:15:19.910Z",
+          "recordingId": "apple_music:1735302984",
+          "artist": "Robert Hood",
+          "song": "Alpha Key",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/bb/71/b8/bb71b8ce-b961-b0f7-89a0-a689ffa9dcc9/mzaf_2681829489784377971.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8c98019f947e8e6a0383b702006558ed640f7b73de324a568788f69c2d6609dc",
+          "playbackRate": 3
+        },
+        "metadataSha256": "5827e09ee7efedaaf8c2968605eb17bf23a06d61951d959db82c441e50da39cd",
+        "anchorRecordingId": "apple_music:1735302989",
+        "anchorArtistName": "Robert Hood",
+        "anchorTrackName": "Outsider"
+      }
+    },
+    {
+      "row": {
+        "style": "detroit_techno",
+        "artist": "Robert Hood",
+        "song": "Future Remedy",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/84/ab/cc/84abcc6f-b519-37b8-8cec-48e19e37a2e8/mzaf_13487387741082765181.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/a0/35/73/a03573d4-cae8-dbb2-7a6a-8d444add4e1e/8718723252942.jpg/600x600bb.jpg",
+        "release_date": "2024-04-12",
+        "duration_sec": "348.36",
+        "artist_genre": "detroit techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/outsider/1735302983?i=1735302989&uo=4",
+        "source_url": "https://music.apple.com/gb/album/future-remedy/1735302983?i=1735302986&uo=4",
+        "recording_id": "apple_music:1735302986",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "detroit_techno",
+        "artist": "Robert Hood",
+        "song": "Future Remedy",
+        "recordingUrl": "https://music.apple.com/gb/album/future-remedy/1735302983?i=1735302986&uo=4",
+        "recordingId": "apple_music:1735302986",
+        "provider": "apple_music",
+        "appleTrackId": "1735302986",
+        "releaseTitle": "Alpha Key - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/84/ab/cc/84abcc6f-b519-37b8-8cec-48e19e37a2e8/mzaf_13487387741082765181.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/outsider/1735302983?i=1735302989&uo=4",
+        "evidenceLabel": "Alpha Key - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1735302983",
+        "appleArtistId": "202614687",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/future-remedy/1735302983",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Robert Hood"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:18:14.932Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/84/ab/cc/84abcc6f-b519-37b8-8cec-48e19e37a2e8/mzaf_13487387741082765181.plus.aac.p.m4a",
+          "sha256": "2a81a3d2a75a3562386ecf7e531727d7c3adede143540a1695e8924e2d3026ba",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.00898,
+            "pcmBytes": 10587168
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c8236f33887fd34a9ba8070941290607d2a5741a8ddb21fc410c1084ef888934",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.198956459008827,
+          "checkedAt": "2026-12-18T05:18:14.932Z",
+          "recordingId": "apple_music:1735302986",
+          "artist": "Robert Hood",
+          "song": "Future Remedy",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/84/ab/cc/84abcc6f-b519-37b8-8cec-48e19e37a2e8/mzaf_13487387741082765181.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8960fcbdcf5a6e0e7562c6f4de64f18919cdc45a48ac9538af2f4594dcaaac42",
+          "playbackRate": 3
+        },
+        "metadataSha256": "5827e09ee7efedaaf8c2968605eb17bf23a06d61951d959db82c441e50da39cd",
+        "anchorRecordingId": "apple_music:1735302989",
+        "anchorArtistName": "Robert Hood",
+        "anchorTrackName": "Outsider"
+      }
+    },
+    {
+      "row": {
+        "style": "detroit_techno",
+        "artist": "Robert Hood",
+        "song": "Pathetic",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/a3/84/2b/a3842bdb-6568-257f-a12c-667ca231dbbd/mzaf_3387114714402695239.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/a0/35/73/a03573d4-cae8-dbb2-7a6a-8d444add4e1e/8718723252942.jpg/600x600bb.jpg",
+        "release_date": "2024-04-12",
+        "duration_sec": "343.074",
+        "artist_genre": "detroit techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/outsider/1735302983?i=1735302989&uo=4",
+        "source_url": "https://music.apple.com/us/album/pathetic/1735302983?i=1735302988&uo=4",
+        "recording_id": "apple_music:1735302988",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "detroit_techno",
+        "artist": "Robert Hood",
+        "song": "Pathetic",
+        "recordingUrl": "https://music.apple.com/us/album/pathetic/1735302983?i=1735302988&uo=4",
+        "recordingId": "apple_music:1735302988",
+        "provider": "apple_music",
+        "appleTrackId": "1735302988",
+        "releaseTitle": "Alpha Key - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/a3/84/2b/a3842bdb-6568-257f-a12c-667ca231dbbd/mzaf_3387114714402695239.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/outsider/1735302983?i=1735302989&uo=4",
+        "evidenceLabel": "Alpha Key - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1735302983",
+        "appleArtistId": "202614687",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/pathetic/1735302983",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Robert Hood"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:19:47.488Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/a3/84/2b/a3842bdb-6568-257f-a12c-667ca231dbbd/mzaf_3387114714402695239.plus.aac.p.m4a",
+          "sha256": "7361857eac7105edf18f1978cf1dbe16c9f0d78d524286c078a9b0993e93ba2d",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.016961,
+            "pcmBytes": 10589984
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c8236f33887fd34a9ba8070941290607d2a5741a8ddb21fc410c1084ef888934",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.4239899469982946,
+          "checkedAt": "2026-12-18T05:19:47.488Z",
+          "recordingId": "apple_music:1735302988",
+          "artist": "Robert Hood",
+          "song": "Pathetic",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/a3/84/2b/a3842bdb-6568-257f-a12c-667ca231dbbd/mzaf_3387114714402695239.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "868daa16fc2124a4344fc332d5d95e31e8470e2497acff2c0c7bac0431f700cd",
+          "playbackRate": 3
+        },
+        "metadataSha256": "cdace6355f60655f2d6e1da00f3d795224cbfa90c64e2cedf5dd594c873d2ba2",
+        "anchorRecordingId": "apple_music:1735302989",
+        "anchorArtistName": "Robert Hood",
+        "anchorTrackName": "Outsider"
+      }
+    },
+    {
+      "row": {
+        "style": "detroit_techno",
+        "artist": "Robert Hood",
+        "song": "Art Class",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6c/6a/4e/6c6a4e7b-c7dc-2da2-6594-03af51b95118/mzaf_7545770250661559249.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7a/58/d9/7a58d9f9-5640-51ee-eb96-096c611b7ee3/8718723282031.jpg/600x600bb.jpg",
+        "release_date": "2025-04-25",
+        "duration_sec": "305.245",
+        "artist_genre": "detroit techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/art-school/1799405795?i=1799405797&uo=4",
+        "source_url": "https://music.apple.com/gb/album/art-class/1799405795?i=1799405796&uo=4",
+        "recording_id": "apple_music:1799405796",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "detroit_techno",
+        "artist": "Robert Hood",
+        "song": "Art Class",
+        "recordingUrl": "https://music.apple.com/gb/album/art-class/1799405795?i=1799405796&uo=4",
+        "recordingId": "apple_music:1799405796",
+        "provider": "apple_music",
+        "appleTrackId": "1799405796",
+        "releaseTitle": "Art Class / Art School - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6c/6a/4e/6c6a4e7b-c7dc-2da2-6594-03af51b95118/mzaf_7545770250661559249.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/art-school/1799405795?i=1799405797&uo=4",
+        "evidenceLabel": "Art Class / Art School - Single",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1799405795",
+        "appleArtistId": "202614687",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/art-class/1799405795",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Robert Hood"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:33.917Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6c/6a/4e/6c6a4e7b-c7dc-2da2-6594-03af51b95118/mzaf_7545770250661559249.plus.aac.p.m4a",
+          "sha256": "f3b1d44ea8e9b07126168ba029400c8316b9d82935a4376df91ce3d4d01c9ba0",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.007528,
+            "pcmBytes": 10586656
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "266e97c6a9490e368e6060333b244150a9c65e9a76f1a094ce1e14bedfbcf421",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.236341218019787,
+          "checkedAt": "2026-12-18T05:13:33.917Z",
+          "recordingId": "apple_music:1799405796",
+          "artist": "Robert Hood",
+          "song": "Art Class",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6c/6a/4e/6c6a4e7b-c7dc-2da2-6594-03af51b95118/mzaf_7545770250661559249.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d83480f97770fb35850c2cd8b08e02d31a77cb239eb055da6e809f7ac2bdabfd",
+          "playbackRate": 3
+        },
+        "metadataSha256": "5827e09ee7efedaaf8c2968605eb17bf23a06d61951d959db82c441e50da39cd",
+        "anchorRecordingId": "apple_music:1799405797",
+        "anchorArtistName": "Robert Hood",
+        "anchorTrackName": "Art School"
+      }
+    },
+    {
+      "row": {
+        "style": "detroit_techno",
+        "artist": "Anthony Shakir",
+        "song": "Arise",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5a/99/9c/5a999cbc-54e7-0931-7fbd-572073ca22ee/mzaf_16669076796256132973.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9e/2a/14/9e2a14a8-1b0b-6f20-69dc-87d4efb0d198/cover.jpg/600x600bb.jpg",
+        "release_date": "1998-01-01",
+        "duration_sec": "482.467",
+        "artist_genre": "detroit techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/detroit-techno-essentials/pl.63fda901eac446a6b7d028edc6fb3eec",
+        "source_url": "https://music.apple.com/us/album/arise/1851273689?i=1851273690&uo=4",
+        "recording_id": "apple_music:1851273690",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "detroit_techno",
+        "artist": "Anthony Shakir",
+        "song": "Arise",
+        "recordingUrl": "https://music.apple.com/us/album/arise/1851273689?i=1851273690&uo=4",
+        "recordingId": "apple_music:1851273690",
+        "provider": "apple_music",
+        "appleTrackId": "1851273690",
+        "releaseTitle": "Arise - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5a/99/9c/5a999cbc-54e7-0931-7fbd-572073ca22ee/mzaf_16669076796256132973.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/detroit-techno-essentials/pl.63fda901eac446a6b7d028edc6fb3eec",
+        "evidenceLabel": "Apple Music Electronic · Detroit Techno Essentials · Arise",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1851273689",
+        "appleArtistId": "126278388",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/arise/1851273689",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Anthony Shakir"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:53:54.847Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5a/99/9c/5a999cbc-54e7-0931-7fbd-572073ca22ee/mzaf_16669076796256132973.plus.aac.p.m4a",
+          "sha256": "264528dd86a9822a792ad52406a79dd3f4024208706ec99ca905763efc643741",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.022993,
+            "pcmBytes": 10592112
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2cd62fa97907755237e068144fad48c1ff49f5b97996f3d231b41f250d92ef9a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1229381990047647,
+          "checkedAt": "2026-12-18T04:53:54.847Z",
+          "recordingId": "apple_music:1851273690",
+          "artist": "Anthony Shakir",
+          "song": "Arise",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5a/99/9c/5a999cbc-54e7-0931-7fbd-572073ca22ee/mzaf_16669076796256132973.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b0f5570472b581cddca9ed30f4dc8aa679c845b968047d5f32712080fdd72107",
+          "playbackRate": 3
+        },
+        "metadataSha256": "30b074fcd3460d6af2a752516519c03df083354f882a90951a0ebbfdc86565a7",
+        "playlist": {
+          "name": "Detroit Techno Essentials",
+          "position": 46,
+          "url": "https://music.apple.com/us/song/arise/1851273690",
+          "observedAt": "2026-12-18T04:29:32.814Z",
+          "sha256": "19101eda00209b3da6be5ec71ca2d0f03a80f754e4cf4a45ba3908a54985e65e"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "detroit_techno",
+        "artist": "Underground Resistance",
+        "song": "Mi Raza",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/4a/cd/36/4acd3606-6fee-6b48-f452-1403bef2aa7e/mzaf_9105261211788911961.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/8e/e4/42/mzi.yyajmqfc.jpg/600x600bb.jpg",
+        "release_date": "2001-12-31",
+        "duration_sec": "362.267",
+        "artist_genre": "detroit techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/nannytown/212911294?i=212911502&uo=4",
+        "source_url": "https://music.apple.com/us/album/mi-raza/212911294?i=212911574&uo=4",
+        "recording_id": "apple_music:212911574",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "detroit_techno",
+        "artist": "Underground Resistance",
+        "song": "Mi Raza",
+        "recordingUrl": "https://music.apple.com/us/album/mi-raza/212911294?i=212911574&uo=4",
+        "recordingId": "apple_music:212911574",
+        "provider": "apple_music",
+        "appleTrackId": "212911574",
+        "releaseTitle": "Intersteller Fugitives",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/4a/cd/36/4acd3606-6fee-6b48-f452-1403bef2aa7e/mzaf_9105261211788911961.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/nannytown/212911294?i=212911502&uo=4",
+        "evidenceLabel": "Intersteller Fugitives",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "212911294",
+        "appleArtistId": "202860333",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/mi-raza/212911294",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Underground Resistance"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:57:05.310Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/4a/cd/36/4acd3606-6fee-6b48-f452-1403bef2aa7e/mzaf_9105261211788911961.plus.aac.p.m4a",
+          "sha256": "98c3064c2eb140099f85a23c6223ccfabeadf34b88295c584bc27281f7d5bc30",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "cc43b1d9a041f2db455d70b26f5704b4119f0bbd682686a2b5d825f34bcf470e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.226454482969988,
+          "checkedAt": "2026-12-18T04:57:05.310Z",
+          "recordingId": "apple_music:212911574",
+          "artist": "Underground Resistance",
+          "song": "Mi Raza",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/4a/cd/36/4acd3606-6fee-6b48-f452-1403bef2aa7e/mzaf_9105261211788911961.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "adc4306651314fb7b51fd4d3a733068a58aa1d3005a52d5a6ae4a8a48d731b43",
+          "playbackRate": 3
+        },
+        "metadataSha256": "83fe036cf1a32c3338ff936174388497a053a3e2d54e7cad79852880ff3fbb60",
+        "anchorRecordingId": "apple_music:212911502",
+        "anchorArtistName": "Underground Resistance",
+        "anchorTrackName": "Nannytown"
+      }
+    },
+    {
+      "row": {
+        "style": "detroit_techno",
+        "artist": "Underground Resistance",
+        "song": "Something Happened On Dollis Hill",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/f0/b9/1c/f0b91cd2-92c4-fdb2-b63d-88f2bcd2d79c/mzaf_7355080613122056732.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/8e/e4/42/mzi.yyajmqfc.jpg/600x600bb.jpg",
+        "release_date": "2001-12-31",
+        "duration_sec": "263.107",
+        "artist_genre": "detroit techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/nannytown/212911294?i=212911502&uo=4",
+        "source_url": "https://music.apple.com/us/album/something-happened-on-dollis-hill/212911294?i=212911658&uo=4",
+        "recording_id": "apple_music:212911658",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "detroit_techno",
+        "artist": "Underground Resistance",
+        "song": "Something Happened On Dollis Hill",
+        "recordingUrl": "https://music.apple.com/us/album/something-happened-on-dollis-hill/212911294?i=212911658&uo=4",
+        "recordingId": "apple_music:212911658",
+        "provider": "apple_music",
+        "appleTrackId": "212911658",
+        "releaseTitle": "Intersteller Fugitives",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/f0/b9/1c/f0b91cd2-92c4-fdb2-b63d-88f2bcd2d79c/mzaf_7355080613122056732.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/nannytown/212911294?i=212911502&uo=4",
+        "evidenceLabel": "Intersteller Fugitives",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "212911294",
+        "appleArtistId": "202860333",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/something-happened-on-dollis-hill/212911294",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Underground Resistance"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:57.694Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/f0/b9/1c/f0b91cd2-92c4-fdb2-b63d-88f2bcd2d79c/mzaf_7355080613122056732.plus.aac.p.m4a",
+          "sha256": "34e4b4a12e5ad6da9716c5505da0df794d2dfce47bcd13db4e649f928243a99c",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "cc43b1d9a041f2db455d70b26f5704b4119f0bbd682686a2b5d825f34bcf470e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.290563623008108,
+          "checkedAt": "2026-12-18T05:01:57.694Z",
+          "recordingId": "apple_music:212911658",
+          "artist": "Underground Resistance",
+          "song": "Something Happened On Dollis Hill",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/f0/b9/1c/f0b91cd2-92c4-fdb2-b63d-88f2bcd2d79c/mzaf_7355080613122056732.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ef5733e8630b53ee69c95a205e7580b1171f82c9594cc87126a1e99db52f4229",
+          "playbackRate": 3
+        },
+        "metadataSha256": "83fe036cf1a32c3338ff936174388497a053a3e2d54e7cad79852880ff3fbb60",
+        "anchorRecordingId": "apple_music:212911502",
+        "anchorArtistName": "Underground Resistance",
+        "anchorTrackName": "Nannytown"
+      }
+    },
+    {
+      "row": {
+        "style": "detroit_techno",
+        "artist": "Underground Resistance",
+        "song": "Afro-Germanic",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/fc/ce/68/fcce686b-9477-3ca1-1aed-c435d37bffea/mzaf_7850270838562769055.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/8e/e4/42/mzi.yyajmqfc.jpg/600x600bb.jpg",
+        "release_date": "2001-12-31",
+        "duration_sec": "199.173",
+        "artist_genre": "detroit techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/nannytown/212911294?i=212911502&uo=4",
+        "source_url": "https://music.apple.com/us/album/afro-germanic/212911294?i=212911788&uo=4",
+        "recording_id": "apple_music:212911788",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "detroit_techno",
+        "artist": "Underground Resistance",
+        "song": "Afro-Germanic",
+        "recordingUrl": "https://music.apple.com/us/album/afro-germanic/212911294?i=212911788&uo=4",
+        "recordingId": "apple_music:212911788",
+        "provider": "apple_music",
+        "appleTrackId": "212911788",
+        "releaseTitle": "Intersteller Fugitives",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/fc/ce/68/fcce686b-9477-3ca1-1aed-c435d37bffea/mzaf_7850270838562769055.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/nannytown/212911294?i=212911502&uo=4",
+        "evidenceLabel": "Intersteller Fugitives",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "212911294",
+        "appleArtistId": "202860333",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/afro-germanic/212911294",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Underground Resistance"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:06:01.449Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/fc/ce/68/fcce686b-9477-3ca1-1aed-c435d37bffea/mzaf_7850270838562769055.plus.aac.p.m4a",
+          "sha256": "dafc4c43fd03aadd89683c5ba74477575b3afafdacb2c4bd8e3ab6ca0d9d8038",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "cc43b1d9a041f2db455d70b26f5704b4119f0bbd682686a2b5d825f34bcf470e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.458718646000094,
+          "checkedAt": "2026-12-18T05:06:01.449Z",
+          "recordingId": "apple_music:212911788",
+          "artist": "Underground Resistance",
+          "song": "Afro-Germanic",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/fc/ce/68/fcce686b-9477-3ca1-1aed-c435d37bffea/mzaf_7850270838562769055.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ed7d389c68fe4c8830ec255b0eff6bb635919dee0eaac33796623633af9fc9b3",
+          "playbackRate": 3
+        },
+        "metadataSha256": "83fe036cf1a32c3338ff936174388497a053a3e2d54e7cad79852880ff3fbb60",
+        "anchorRecordingId": "apple_music:212911502",
+        "anchorArtistName": "Underground Resistance",
+        "anchorTrackName": "Nannytown"
+      }
+    },
+    {
+      "row": {
+        "style": "detroit_techno",
+        "artist": "Underground Resistance",
+        "song": "Interstellar Crime Report",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/81/9e/0a/819e0ad4-6c8c-ca66-40ff-1cb75b2de8e0/mzaf_408214203724167114.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/8e/e4/42/mzi.yyajmqfc.jpg/600x600bb.jpg",
+        "release_date": "2001-12-31",
+        "duration_sec": "246.72",
+        "artist_genre": "detroit techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/nannytown/212911294?i=212911502&uo=4",
+        "source_url": "https://music.apple.com/us/album/interstellar-crime-report/212911294?i=212911824&uo=4",
+        "recording_id": "apple_music:212911824",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "detroit_techno",
+        "artist": "Underground Resistance",
+        "song": "Interstellar Crime Report",
+        "recordingUrl": "https://music.apple.com/us/album/interstellar-crime-report/212911294?i=212911824&uo=4",
+        "recordingId": "apple_music:212911824",
+        "provider": "apple_music",
+        "appleTrackId": "212911824",
+        "releaseTitle": "Intersteller Fugitives",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/81/9e/0a/819e0ad4-6c8c-ca66-40ff-1cb75b2de8e0/mzaf_408214203724167114.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/nannytown/212911294?i=212911502&uo=4",
+        "evidenceLabel": "Intersteller Fugitives",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "212911294",
+        "appleArtistId": "202860333",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/interstellar-crime-report/212911294",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Underground Resistance"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:09:48.869Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/81/9e/0a/819e0ad4-6c8c-ca66-40ff-1cb75b2de8e0/mzaf_408214203724167114.plus.aac.p.m4a",
+          "sha256": "5d541f72956f77c9a4b5b650fb8092296cae86d3f5e2606489a7b3802554b209",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "cc43b1d9a041f2db455d70b26f5704b4119f0bbd682686a2b5d825f34bcf470e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.7888695060346813,
+          "checkedAt": "2026-12-18T05:09:48.869Z",
+          "recordingId": "apple_music:212911824",
+          "artist": "Underground Resistance",
+          "song": "Interstellar Crime Report",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/81/9e/0a/819e0ad4-6c8c-ca66-40ff-1cb75b2de8e0/mzaf_408214203724167114.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7a0ca54550d56a29bb4c5eb559cc8009dec68be5ca354b3cd824a6a009e49848",
+          "playbackRate": 3
+        },
+        "metadataSha256": "83fe036cf1a32c3338ff936174388497a053a3e2d54e7cad79852880ff3fbb60",
+        "anchorRecordingId": "apple_music:212911502",
+        "anchorArtistName": "Underground Resistance",
+        "anchorTrackName": "Nannytown"
+      }
+    },
+    {
+      "row": {
+        "style": "detroit_techno",
+        "artist": "Underground Resistance",
+        "song": "Aquatacizem",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/21/b2/89/21b289d9-cd66-f7b7-dc15-e005150a8ca4/mzaf_7846370760882100871.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/8e/e4/42/mzi.yyajmqfc.jpg/600x600bb.jpg",
+        "release_date": "2001-12-31",
+        "duration_sec": "376.787",
+        "artist_genre": "detroit techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/nannytown/212911294?i=212911502&uo=4",
+        "source_url": "https://music.apple.com/us/album/aquatacizem/212911294?i=212911956&uo=4",
+        "recording_id": "apple_music:212911956",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "detroit_techno",
+        "artist": "Underground Resistance",
+        "song": "Aquatacizem",
+        "recordingUrl": "https://music.apple.com/us/album/aquatacizem/212911294?i=212911956&uo=4",
+        "recordingId": "apple_music:212911956",
+        "provider": "apple_music",
+        "appleTrackId": "212911956",
+        "releaseTitle": "Intersteller Fugitives",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/21/b2/89/21b289d9-cd66-f7b7-dc15-e005150a8ca4/mzaf_7846370760882100871.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/nannytown/212911294?i=212911502&uo=4",
+        "evidenceLabel": "Intersteller Fugitives",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "212911294",
+        "appleArtistId": "202860333",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/aquatacizem/212911294",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Underground Resistance"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:27.893Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/21/b2/89/21b289d9-cd66-f7b7-dc15-e005150a8ca4/mzaf_7846370760882100871.plus.aac.p.m4a",
+          "sha256": "c2b59ecd635526087ffb3b4a38c3e5afc545846cecd39a0c4e82671506294cd8",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "cc43b1d9a041f2db455d70b26f5704b4119f0bbd682686a2b5d825f34bcf470e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3613121750085195,
+          "checkedAt": "2026-12-18T05:13:27.893Z",
+          "recordingId": "apple_music:212911956",
+          "artist": "Underground Resistance",
+          "song": "Aquatacizem",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/21/b2/89/21b289d9-cd66-f7b7-dc15-e005150a8ca4/mzaf_7846370760882100871.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "eb2438849105454e6cd0c719b1c421effe1c0fbfc2cd6ed3a50518c0efac3e44",
+          "playbackRate": 3
+        },
+        "metadataSha256": "83fe036cf1a32c3338ff936174388497a053a3e2d54e7cad79852880ff3fbb60",
+        "anchorRecordingId": "apple_music:212911502",
+        "anchorArtistName": "Underground Resistance",
+        "anchorTrackName": "Nannytown"
+      }
+    },
+    {
+      "row": {
+        "style": "detroit_techno",
+        "artist": "Underground Resistance",
+        "song": "Thought 1",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/ff/f8/ca/fff8ca2d-50dc-9e1b-7913-f82aae83fb60/mzaf_4028659461679797132.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/8e/e4/42/mzi.yyajmqfc.jpg/600x600bb.jpg",
+        "release_date": "2001-12-31",
+        "duration_sec": "136.267",
+        "artist_genre": "detroit techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/nannytown/212911294?i=212911502&uo=4",
+        "source_url": "https://music.apple.com/us/album/thought-1/212911294?i=212912127&uo=4",
+        "recording_id": "apple_music:212912127",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "detroit_techno",
+        "artist": "Underground Resistance",
+        "song": "Thought 1",
+        "recordingUrl": "https://music.apple.com/us/album/thought-1/212911294?i=212912127&uo=4",
+        "recordingId": "apple_music:212912127",
+        "provider": "apple_music",
+        "appleTrackId": "212912127",
+        "releaseTitle": "Intersteller Fugitives",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/ff/f8/ca/fff8ca2d-50dc-9e1b-7913-f82aae83fb60/mzaf_4028659461679797132.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/nannytown/212911294?i=212911502&uo=4",
+        "evidenceLabel": "Intersteller Fugitives",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "212911294",
+        "appleArtistId": "202860333",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/thought-1/212911294",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Underground Resistance"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:15:15.455Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/ff/f8/ca/fff8ca2d-50dc-9e1b-7913-f82aae83fb60/mzaf_4028659461679797132.plus.aac.p.m4a",
+          "sha256": "5155587e1b61b21c2ede6f17033b2b4972c112f84fcef1d3b51935fcb929c52d",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "cc43b1d9a041f2db455d70b26f5704b4119f0bbd682686a2b5d825f34bcf470e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.23152250700057,
+          "checkedAt": "2026-12-18T05:15:15.455Z",
+          "recordingId": "apple_music:212912127",
+          "artist": "Underground Resistance",
+          "song": "Thought 1",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/ff/f8/ca/fff8ca2d-50dc-9e1b-7913-f82aae83fb60/mzaf_4028659461679797132.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "585f6a7cacebf0408edcbe43c8fd67f1ef766c8850bd09234a69f0648afc359b",
+          "playbackRate": 3
+        },
+        "metadataSha256": "83fe036cf1a32c3338ff936174388497a053a3e2d54e7cad79852880ff3fbb60",
+        "anchorRecordingId": "apple_music:212911502",
+        "anchorArtistName": "Underground Resistance",
+        "anchorTrackName": "Nannytown"
+      }
+    },
+    {
+      "row": {
+        "style": "detroit_techno",
+        "artist": "Underground Resistance",
+        "song": "Moor Horseman On Bolarus 5",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/5a/b4/e7/5ab4e7ec-0d99-3990-dded-3e58acf14f06/mzaf_2054508816176191936.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/8e/e4/42/mzi.yyajmqfc.jpg/600x600bb.jpg",
+        "release_date": "2001-12-31",
+        "duration_sec": "259.6",
+        "artist_genre": "detroit techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/nannytown/212911294?i=212911502&uo=4",
+        "source_url": "https://music.apple.com/us/album/moor-horseman-on-bolarus-5/212911294?i=212912143&uo=4",
+        "recording_id": "apple_music:212912143",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "detroit_techno",
+        "artist": "Underground Resistance",
+        "song": "Moor Horseman On Bolarus 5",
+        "recordingUrl": "https://music.apple.com/us/album/moor-horseman-on-bolarus-5/212911294?i=212912143&uo=4",
+        "recordingId": "apple_music:212912143",
+        "provider": "apple_music",
+        "appleTrackId": "212912143",
+        "releaseTitle": "Intersteller Fugitives",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/5a/b4/e7/5ab4e7ec-0d99-3990-dded-3e58acf14f06/mzaf_2054508816176191936.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/nannytown/212911294?i=212911502&uo=4",
+        "evidenceLabel": "Intersteller Fugitives",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "212911294",
+        "appleArtistId": "202860333",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/moor-horseman-on-bolarus-5/212911294",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Underground Resistance"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:16:48.238Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/5a/b4/e7/5ab4e7ec-0d99-3990-dded-3e58acf14f06/mzaf_2054508816176191936.plus.aac.p.m4a",
+          "sha256": "841a79edba8e47bf214a45c5ad7b6c3bd078707f04b7dc4d8be5610459fad019",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "cc43b1d9a041f2db455d70b26f5704b4119f0bbd682686a2b5d825f34bcf470e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.368448265003933,
+          "checkedAt": "2026-12-18T05:16:48.238Z",
+          "recordingId": "apple_music:212912143",
+          "artist": "Underground Resistance",
+          "song": "Moor Horseman On Bolarus 5",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/5a/b4/e7/5ab4e7ec-0d99-3990-dded-3e58acf14f06/mzaf_2054508816176191936.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a244883b19650e7fc853e3d4e823a3755f5520f01948f3934a243bd714b347ac",
+          "playbackRate": 3
+        },
+        "metadataSha256": "83fe036cf1a32c3338ff936174388497a053a3e2d54e7cad79852880ff3fbb60",
+        "anchorRecordingId": "apple_music:212911502",
+        "anchorArtistName": "Underground Resistance",
+        "anchorTrackName": "Nannytown"
+      }
+    },
+    {
+      "row": {
+        "style": "detroit_techno",
+        "artist": "Underground Resistance",
+        "song": "Thought 2",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/00/39/a8/0039a86e-afe1-b800-6d48-f9db6d2c1cf0/mzaf_4425072807349138556.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/8e/e4/42/mzi.yyajmqfc.jpg/600x600bb.jpg",
+        "release_date": "2001-12-31",
+        "duration_sec": "285.293",
+        "artist_genre": "detroit techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/nannytown/212911294?i=212911502&uo=4",
+        "source_url": "https://music.apple.com/us/album/thought-2/212911294?i=212912208&uo=4",
+        "recording_id": "apple_music:212912208",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "detroit_techno",
+        "artist": "Underground Resistance",
+        "song": "Thought 2",
+        "recordingUrl": "https://music.apple.com/us/album/thought-2/212911294?i=212912208&uo=4",
+        "recordingId": "apple_music:212912208",
+        "provider": "apple_music",
+        "appleTrackId": "212912208",
+        "releaseTitle": "Intersteller Fugitives",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/00/39/a8/0039a86e-afe1-b800-6d48-f9db6d2c1cf0/mzaf_4425072807349138556.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/nannytown/212911294?i=212911502&uo=4",
+        "evidenceLabel": "Intersteller Fugitives",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "212911294",
+        "appleArtistId": "202860333",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/thought-2/212911294",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Underground Resistance"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:18:13.077Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/00/39/a8/0039a86e-afe1-b800-6d48-f9db6d2c1cf0/mzaf_4425072807349138556.plus.aac.p.m4a",
+          "sha256": "1761a5a46cb32ce9a48dabd09fb9fa76bca578e0e25f9f06d6194aa66c51d0a0",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "cc43b1d9a041f2db455d70b26f5704b4119f0bbd682686a2b5d825f34bcf470e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2276966840077628,
+          "checkedAt": "2026-12-18T05:18:13.077Z",
+          "recordingId": "apple_music:212912208",
+          "artist": "Underground Resistance",
+          "song": "Thought 2",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/00/39/a8/0039a86e-afe1-b800-6d48-f9db6d2c1cf0/mzaf_4425072807349138556.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d0352849ed3d80a4fd6d7f9d27b83b3831cb5d2b2a16e5ca7f4cc4d55c152237",
+          "playbackRate": 3
+        },
+        "metadataSha256": "83fe036cf1a32c3338ff936174388497a053a3e2d54e7cad79852880ff3fbb60",
+        "anchorRecordingId": "apple_music:212911502",
+        "anchorArtistName": "Underground Resistance",
+        "anchorTrackName": "Nannytown"
+      }
+    },
+    {
+      "row": {
+        "style": "detroit_techno",
+        "artist": "Underground Resistance",
+        "song": "Unabomber",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/99/3f/b2/993fb2d9-daf2-2e22-9daf-e7a3a47129af/mzaf_7344916426248548991.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/8e/e4/42/mzi.yyajmqfc.jpg/600x600bb.jpg",
+        "release_date": "2001-12-31",
+        "duration_sec": "319.147",
+        "artist_genre": "detroit techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/nannytown/212911294?i=212911502&uo=4",
+        "source_url": "https://music.apple.com/us/album/unabomber/212911294?i=212912279&uo=4",
+        "recording_id": "apple_music:212912279",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "detroit_techno",
+        "artist": "Underground Resistance",
+        "song": "Unabomber",
+        "recordingUrl": "https://music.apple.com/us/album/unabomber/212911294?i=212912279&uo=4",
+        "recordingId": "apple_music:212912279",
+        "provider": "apple_music",
+        "appleTrackId": "212912279",
+        "releaseTitle": "Intersteller Fugitives",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/99/3f/b2/993fb2d9-daf2-2e22-9daf-e7a3a47129af/mzaf_7344916426248548991.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/nannytown/212911294?i=212911502&uo=4",
+        "evidenceLabel": "Intersteller Fugitives",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "212911294",
+        "appleArtistId": "202860333",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/unabomber/212911294",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Underground Resistance"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:19:07.937Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/99/3f/b2/993fb2d9-daf2-2e22-9daf-e7a3a47129af/mzaf_7344916426248548991.plus.aac.p.m4a",
+          "sha256": "0111d0a1286a4788a86c8c57c6f142145674c6a0bb6297dfc91f7a3817cd0086",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "cc43b1d9a041f2db455d70b26f5704b4119f0bbd682686a2b5d825f34bcf470e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2272444280234507,
+          "checkedAt": "2026-12-18T05:19:07.937Z",
+          "recordingId": "apple_music:212912279",
+          "artist": "Underground Resistance",
+          "song": "Unabomber",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/99/3f/b2/993fb2d9-daf2-2e22-9daf-e7a3a47129af/mzaf_7344916426248548991.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b8a65fda78a6a86649b8a93394496e3f8a4830882d498a94fc9d184ebfc21259",
+          "playbackRate": 3
+        },
+        "metadataSha256": "83fe036cf1a32c3338ff936174388497a053a3e2d54e7cad79852880ff3fbb60",
+        "anchorRecordingId": "apple_music:212911502",
+        "anchorArtistName": "Underground Resistance",
+        "anchorTrackName": "Nannytown"
+      }
+    },
+    {
+      "row": {
+        "style": "detroit_techno",
+        "artist": "Mike 'Agent X' Clark",
+        "song": "The Creeper",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/15/c7/1c/15c71c9d-229c-8112-adbb-eadc2857c448/mzaf_7673405213468868069.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/1f/9c/19/mzi.pbrwzngt.jpg/600x600bb.jpg",
+        "release_date": "2002-09-01",
+        "duration_sec": "389.8",
+        "artist_genre": "detroit techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/detroit-techno-essentials/pl.63fda901eac446a6b7d028edc6fb3eec",
+        "source_url": "https://music.apple.com/us/album/the-creeper/218880626?i=218881021&uo=4",
+        "recording_id": "apple_music:218881021",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "detroit_techno",
+        "artist": "Mike 'Agent X' Clark",
+        "song": "The Creeper",
+        "recordingUrl": "https://music.apple.com/us/album/the-creeper/218880626?i=218881021&uo=4",
+        "recordingId": "apple_music:218881021",
+        "provider": "apple_music",
+        "appleTrackId": "218881021",
+        "releaseTitle": "Detroit Beatdown, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/15/c7/1c/15c71c9d-229c-8112-adbb-eadc2857c448/mzaf_7673405213468868069.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/detroit-techno-essentials/pl.63fda901eac446a6b7d028edc6fb3eec",
+        "evidenceLabel": "Apple Music Electronic · Detroit Techno Essentials · The Creeper",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "218880626",
+        "appleArtistId": "218878925",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/the-creeper/218880626",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Mike 'Agent X' Clark"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:53:49.292Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/15/c7/1c/15c71c9d-229c-8112-adbb-eadc2857c448/mzaf_7673405213468868069.plus.aac.p.m4a",
+          "sha256": "a44d00aaae3e360dfba201650ad30054c011f2b97ada1d05fa133cfdf27c56a6",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "799af135f43de82bd4711ecd5e02f9dd92823224e8698f0a308c96450ccdaff5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1409579859666756,
+          "checkedAt": "2026-12-18T04:53:49.292Z",
+          "recordingId": "apple_music:218881021",
+          "artist": "Mike 'Agent X' Clark",
+          "song": "The Creeper",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/15/c7/1c/15c71c9d-229c-8112-adbb-eadc2857c448/mzaf_7673405213468868069.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "918ebaec5bcda5e714f3498bb048cc14d6bdfcba5c034fd3eb22d8aa6f424919",
+          "playbackRate": 3
+        },
+        "metadataSha256": "30b074fcd3460d6af2a752516519c03df083354f882a90951a0ebbfdc86565a7",
+        "playlist": {
+          "name": "Detroit Techno Essentials",
+          "position": 39,
+          "url": "https://music.apple.com/us/song/the-creeper/218881021",
+          "observedAt": "2026-12-18T04:29:32.814Z",
+          "sha256": "19101eda00209b3da6be5ec71ca2d0f03a80f754e4cf4a45ba3908a54985e65e"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "detroit_techno",
+        "artist": "Kelli Hand",
+        "song": "Escape In Detroit",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/fc/33/72/fc33726d-d3a7-f790-b14e-f472254267e1/mzaf_17075120996536049654.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/c3/a3/d4/mzi.vuufzlbx.jpg/600x600bb.jpg",
+        "release_date": "1997-01-01",
+        "duration_sec": "546.133",
+        "artist_genre": "detroit techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/detroit-techno-essentials/pl.63fda901eac446a6b7d028edc6fb3eec",
+        "source_url": "https://music.apple.com/us/album/escape-in-detroit/269512078?i=269512085&uo=4",
+        "recording_id": "apple_music:269512085",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "detroit_techno",
+        "artist": "Kelli Hand",
+        "song": "Escape In Detroit",
+        "recordingUrl": "https://music.apple.com/us/album/escape-in-detroit/269512078?i=269512085&uo=4",
+        "recordingId": "apple_music:269512085",
+        "provider": "apple_music",
+        "appleTrackId": "269512085",
+        "releaseTitle": "Detroit Beatdown Volume Two - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/fc/33/72/fc33726d-d3a7-f790-b14e-f472254267e1/mzaf_17075120996536049654.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/detroit-techno-essentials/pl.63fda901eac446a6b7d028edc6fb3eec",
+        "evidenceLabel": "Apple Music Electronic · Detroit Techno Essentials · Escape In Detroit",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "269512078",
+        "appleArtistId": "218878039",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/escape-in-detroit/269512078",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kelli Hand"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:53:39.319Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/fc/33/72/fc33726d-d3a7-f790-b14e-f472254267e1/mzaf_17075120996536049654.plus.aac.p.m4a",
+          "sha256": "d4fc83331c638026175a2636d09662a0a77eea719c0defd055bb78c9106e15e1",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7a7bb4771610b65d8703e23dbdbf6e193da7ca9f904700f2484219d965a1b4dc",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.213001159998738,
+          "checkedAt": "2026-12-18T04:53:39.319Z",
+          "recordingId": "apple_music:269512085",
+          "artist": "Kelli Hand",
+          "song": "Escape In Detroit",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/fc/33/72/fc33726d-d3a7-f790-b14e-f472254267e1/mzaf_17075120996536049654.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a29f5a92598618b03af5fd1e5402a4574dd8d38af30e55f3538327111ca7211c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "30b074fcd3460d6af2a752516519c03df083354f882a90951a0ebbfdc86565a7",
+        "playlist": {
+          "name": "Detroit Techno Essentials",
+          "position": 15,
+          "url": "https://music.apple.com/us/song/escape-in-detroit/269512085",
+          "observedAt": "2026-12-18T04:29:32.814Z",
+          "sha256": "19101eda00209b3da6be5ec71ca2d0f03a80f754e4cf4a45ba3908a54985e65e"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "detroit_techno",
+        "artist": "Jay Denham",
+        "song": "Dopamine",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/29/a9/cf/29a9cfd0-7ea4-ab1d-bf40-9ac800bec6c1/mzaf_6981656631375970272.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/6c/f3/99/mzi.feorkftb.jpg/600x600bb.jpg",
+        "release_date": "2000-10-24",
+        "duration_sec": "181.507",
+        "artist_genre": "detroit techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/detroit-techno-essentials/pl.63fda901eac446a6b7d028edc6fb3eec",
+        "source_url": "https://music.apple.com/us/album/dopamine/291311721?i=291311841&uo=4",
+        "recording_id": "apple_music:291311841",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "detroit_techno",
+        "artist": "Jay Denham",
+        "song": "Dopamine",
+        "recordingUrl": "https://music.apple.com/us/album/dopamine/291311721?i=291311841&uo=4",
+        "recordingId": "apple_music:291311841",
+        "provider": "apple_music",
+        "appleTrackId": "291311841",
+        "releaseTitle": "Techno > Funk (The DJMix Series)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/29/a9/cf/29a9cfd0-7ea4-ab1d-bf40-9ac800bec6c1/mzaf_6981656631375970272.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/detroit-techno-essentials/pl.63fda901eac446a6b7d028edc6fb3eec",
+        "evidenceLabel": "Apple Music Electronic · Detroit Techno Essentials · Dopamine",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "291311721",
+        "appleArtistId": "46878144",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/dopamine/291311721",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Jay Denham"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:53:54.787Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/29/a9/cf/29a9cfd0-7ea4-ab1d-bf40-9ac800bec6c1/mzaf_6981656631375970272.plus.aac.p.m4a",
+          "sha256": "fba0babef280f346062592d9a8bb959f55fbdcecb35ebf185f1a97cc001264c3",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "589a56281d1018aa17803b2b3c55e54957c4b6403270d6b750448ab2c45bfa29",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3778449199686276,
+          "checkedAt": "2026-12-18T04:53:54.787Z",
+          "recordingId": "apple_music:291311841",
+          "artist": "Jay Denham",
+          "song": "Dopamine",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/29/a9/cf/29a9cfd0-7ea4-ab1d-bf40-9ac800bec6c1/mzaf_6981656631375970272.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6308ddd40cc3243390571d0606ff0a5ccd220dffa71ed360064aeb3d7dbea93f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "30b074fcd3460d6af2a752516519c03df083354f882a90951a0ebbfdc86565a7",
+        "playlist": {
+          "name": "Detroit Techno Essentials",
+          "position": 45,
+          "url": "https://music.apple.com/us/song/dopamine/291311841",
+          "observedAt": "2026-12-18T04:29:32.814Z",
+          "sha256": "19101eda00209b3da6be5ec71ca2d0f03a80f754e4cf4a45ba3908a54985e65e"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "detroit_techno",
+        "artist": "Suburban Knight",
+        "song": "Nocturbulous",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/00/35/bc/0035bca7-dc0a-856a-8f6a-4b173c086af6/mzaf_7592907616486748890.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/bc/92/ba/mzi.kzkotonw.jpg/600x600bb.jpg",
+        "release_date": "2003-04-28",
+        "duration_sec": "314.04",
+        "artist_genre": "detroit techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/best-of-second-wave-detroit-techno/pl.539e3d61b24b498cacc514091f05a7e3",
+        "source_url": "https://music.apple.com/us/album/nocturbulous/304990188?i=304990502&uo=4",
+        "recording_id": "apple_music:304990502",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "detroit_techno",
+        "artist": "Suburban Knight",
+        "song": "Nocturbulous",
+        "recordingUrl": "https://music.apple.com/us/album/nocturbulous/304990188?i=304990502&uo=4",
+        "recordingId": "apple_music:304990502",
+        "provider": "apple_music",
+        "appleTrackId": "304990502",
+        "releaseTitle": "Submerge, Vol. 3: Detroit Techno",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/00/35/bc/0035bca7-dc0a-856a-8f6a-4b173c086af6/mzaf_7592907616486748890.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/best-of-second-wave-detroit-techno/pl.539e3d61b24b498cacc514091f05a7e3",
+        "evidenceLabel": "Apple Music · Best of Second Wave Detroit Techno · Nocturbulous",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "304990188",
+        "appleArtistId": "212907057",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/nocturbulous/304990188",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Suburban Knight"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:53:38.698Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/00/35/bc/0035bca7-dc0a-856a-8f6a-4b173c086af6/mzaf_7592907616486748890.plus.aac.p.m4a",
+          "sha256": "cbb95d7864bb1db7cd87b401b5bd7ccd17ae93dd937ed850c63dd441cde1dc93",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b79e1d9cdaeb8b4bd1a8607ee584a8f390693424513f154c2b2e7f9314571ba3",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3242124559626762,
+          "checkedAt": "2026-12-18T04:53:38.698Z",
+          "recordingId": "apple_music:304990502",
+          "artist": "Suburban Knight",
+          "song": "Nocturbulous",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/00/35/bc/0035bca7-dc0a-856a-8f6a-4b173c086af6/mzaf_7592907616486748890.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4cd56e2b283061a60199f0a7c0443d9a762ff677781871f9b2941f3c232e10f1",
+          "playbackRate": 3
+        },
+        "metadataSha256": "30b074fcd3460d6af2a752516519c03df083354f882a90951a0ebbfdc86565a7",
+        "playlist": {
+          "name": "Best of Second Wave Detroit Techno",
+          "position": 6,
+          "url": "https://music.apple.com/us/song/nocturbulous/304990502",
+          "observedAt": "2026-12-18T04:29:33.882Z",
+          "sha256": "4cdffe3881d5f615db471c924f5988bbbc8833288081628d0031e91ce4d57691"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "detroit_techno",
+        "artist": "Robert Hood",
+        "song": "Bells At Dusk",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/5c/4f/11/5c4f1106-5e72-a921-1c13-5201378cd42e/mzaf_13936733778223013381.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/b1/65/12/mzi.uemgjwry.jpg/600x600bb.jpg",
+        "release_date": "2011-06-20",
+        "duration_sec": "640.168",
+        "artist_genre": "detroit techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/run/441463757?i=441463763&uo=4",
+        "source_url": "https://music.apple.com/us/album/bells-at-dusk/441463757?i=441463758&uo=4",
+        "recording_id": "apple_music:441463758",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "detroit_techno",
+        "artist": "Robert Hood",
+        "song": "Bells At Dusk",
+        "recordingUrl": "https://music.apple.com/us/album/bells-at-dusk/441463757?i=441463758&uo=4",
+        "recordingId": "apple_music:441463758",
+        "provider": "apple_music",
+        "appleTrackId": "441463758",
+        "releaseTitle": "Omega: Alive",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/5c/4f/11/5c4f1106-5e72-a921-1c13-5201378cd42e/mzaf_13936733778223013381.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/run/441463757?i=441463763&uo=4",
+        "evidenceLabel": "Omega: Alive",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "441463757",
+        "appleArtistId": "202614687",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/bells-at-dusk/441463757",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Robert Hood"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:16:53.279Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/5c/4f/11/5c4f1106-5e72-a921-1c13-5201378cd42e/mzaf_13936733778223013381.plus.aac.p.m4a",
+          "sha256": "7b966ac8a2e5bb7dc883e6a585a5f62ca719134c6c2ef1b1fc8f7f6dd6409efc",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b12e11fa65d5a95abb8a4e0197b135eee4f731038b1a3afb5f5c422bc78fb58a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3351068049730066,
+          "checkedAt": "2026-12-18T05:16:53.279Z",
+          "recordingId": "apple_music:441463758",
+          "artist": "Robert Hood",
+          "song": "Bells At Dusk",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/5c/4f/11/5c4f1106-5e72-a921-1c13-5201378cd42e/mzaf_13936733778223013381.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3a33196ff77574bb4f357f2a1568efe1a5d48df53bc0d809516bb4ab08a6d719",
+          "playbackRate": 3
+        },
+        "metadataSha256": "cdace6355f60655f2d6e1da00f3d795224cbfa90c64e2cedf5dd594c873d2ba2",
+        "anchorRecordingId": "apple_music:441463763",
+        "anchorArtistName": "Robert Hood",
+        "anchorTrackName": "Run"
+      }
+    },
+    {
+      "row": {
+        "style": "detroit_techno",
+        "artist": "Robert Hood",
+        "song": "Alpha: Alive",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/5d/7a/ec/5d7aec1d-cb62-d6d7-ceb2-144da02e576a/mzaf_9392028171423132234.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/b1/65/12/mzi.uemgjwry.jpg/600x600bb.jpg",
+        "release_date": "2011-06-20",
+        "duration_sec": "446.29",
+        "artist_genre": "detroit techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/run/441463757?i=441463763&uo=4",
+        "source_url": "https://music.apple.com/gb/album/alpha-alive/441463757?i=441463764&uo=4",
+        "recording_id": "apple_music:441463764",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "detroit_techno",
+        "artist": "Robert Hood",
+        "song": "Alpha: Alive",
+        "recordingUrl": "https://music.apple.com/gb/album/alpha-alive/441463757?i=441463764&uo=4",
+        "recordingId": "apple_music:441463764",
+        "provider": "apple_music",
+        "appleTrackId": "441463764",
+        "releaseTitle": "Omega: Alive",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/5d/7a/ec/5d7aec1d-cb62-d6d7-ceb2-144da02e576a/mzaf_9392028171423132234.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/run/441463757?i=441463763&uo=4",
+        "evidenceLabel": "Omega: Alive",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "441463757",
+        "appleArtistId": "202614687",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/alpha-alive/441463757",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Robert Hood"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:19:11.569Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/5d/7a/ec/5d7aec1d-cb62-d6d7-ceb2-144da02e576a/mzaf_9392028171423132234.plus.aac.p.m4a",
+          "sha256": "727bf91f85de233d66ab844b64c467028a19400cd03fe477f839f591e6238489",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b12e11fa65d5a95abb8a4e0197b135eee4f731038b1a3afb5f5c422bc78fb58a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1892353989959727,
+          "checkedAt": "2026-12-18T05:19:11.569Z",
+          "recordingId": "apple_music:441463764",
+          "artist": "Robert Hood",
+          "song": "Alpha: Alive",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/5d/7a/ec/5d7aec1d-cb62-d6d7-ceb2-144da02e576a/mzaf_9392028171423132234.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f3609461b7d88a2f5263b0e44b71def0eefa0f9abd5c20509ea10fb3bab30952",
+          "playbackRate": 3
+        },
+        "metadataSha256": "5827e09ee7efedaaf8c2968605eb17bf23a06d61951d959db82c441e50da39cd",
+        "anchorRecordingId": "apple_music:441463763",
+        "anchorArtistName": "Robert Hood",
+        "anchorTrackName": "Run"
+      }
+    },
+    {
+      "row": {
+        "style": "detroit_techno",
+        "artist": "Infiniti",
+        "song": "Game One",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/8f/7e/ed/8f7eed48-432f-03fb-f1ec-1095a04a9493/mzaf_6077085057559635315.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/22/2a/e6/222ae648-8c1d-6dc7-724a-6a2c26cadae8/7071245104252.jpg/600x600bb.jpg",
+        "release_date": "1996-02-20",
+        "duration_sec": "340.381",
+        "artist_genre": "detroit techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/detroit-techno-essentials/pl.63fda901eac446a6b7d028edc6fb3eec",
+        "source_url": "https://music.apple.com/us/album/game-one/722330240?i=722330518&uo=4",
+        "recording_id": "apple_music:722330518",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "detroit_techno",
+        "artist": "Infiniti",
+        "song": "Game One",
+        "recordingUrl": "https://music.apple.com/us/album/game-one/722330240?i=722330518&uo=4",
+        "recordingId": "apple_music:722330518",
+        "provider": "apple_music",
+        "appleTrackId": "722330518",
+        "releaseTitle": "Game One (The Cult Revisions)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/8f/7e/ed/8f7eed48-432f-03fb-f1ec-1095a04a9493/mzaf_6077085057559635315.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/detroit-techno-essentials/pl.63fda901eac446a6b7d028edc6fb3eec",
+        "evidenceLabel": "Apple Music Electronic · Detroit Techno Essentials · Game One",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "722330240",
+        "appleArtistId": "5429186",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/game-one/722330240",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Infiniti"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:53:48.991Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/8f/7e/ed/8f7eed48-432f-03fb-f1ec-1095a04a9493/mzaf_6077085057559635315.plus.aac.p.m4a",
+          "sha256": "9f94bfb093cd84b531755c64fec3e97b194fcc84b3fad68dfe65cdecd4b2f51d",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bf3c01c23d54e32e151a36f0c410ea7714a90e809dcf38d69f4203ea52aa5e28",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1746092900018756,
+          "checkedAt": "2026-12-18T04:53:48.991Z",
+          "recordingId": "apple_music:722330518",
+          "artist": "Infiniti",
+          "song": "Game One",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/8f/7e/ed/8f7eed48-432f-03fb-f1ec-1095a04a9493/mzaf_6077085057559635315.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ab881902c72d4b5220079e71e618fac9dc5204b33edced725dbcf7b5a3035bbf",
+          "playbackRate": 3
+        },
+        "metadataSha256": "30b074fcd3460d6af2a752516519c03df083354f882a90951a0ebbfdc86565a7",
+        "playlist": {
+          "name": "Detroit Techno Essentials",
+          "position": 41,
+          "url": "https://music.apple.com/us/song/game-one/722330518",
+          "observedAt": "2026-12-18T04:29:32.814Z",
+          "sha256": "19101eda00209b3da6be5ec71ca2d0f03a80f754e4cf4a45ba3908a54985e65e"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "detroit_techno",
+        "artist": "Inner City",
+        "song": "And I Do",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/63/1a/87/631a87e1-e5f1-f6cf-2372-3868b09eb201/mzaf_11638247560343006930.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e9/f5/dd/e9f5dda8-612e-e398-5a1f-9393a4edbfe0/00724384245658.jpg/600x600bb.jpg",
+        "release_date": "1989-01-01",
+        "duration_sec": "249.04",
+        "artist_genre": "detroit techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/good-life/724913797?i=724914318&uo=4",
+        "source_url": "https://music.apple.com/gb/album/and-i-do/724913797?i=724914508&uo=4",
+        "recording_id": "apple_music:724914508",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "detroit_techno",
+        "artist": "Inner City",
+        "song": "And I Do",
+        "recordingUrl": "https://music.apple.com/gb/album/and-i-do/724913797?i=724914508&uo=4",
+        "recordingId": "apple_music:724914508",
+        "provider": "apple_music",
+        "appleTrackId": "724914508",
+        "releaseTitle": "Paradise",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/63/1a/87/631a87e1-e5f1-f6cf-2372-3868b09eb201/mzaf_11638247560343006930.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/good-life/724913797?i=724914318&uo=4",
+        "evidenceLabel": "Paradise",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "724913797",
+        "appleArtistId": "14570295",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/and-i-do/724913797",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Inner City"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:57:07.719Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/63/1a/87/631a87e1-e5f1-f6cf-2372-3868b09eb201/mzaf_11638247560343006930.plus.aac.p.m4a",
+          "sha256": "af876da7b664b96cca3e6d327fb58a2211bca7fee6180e28cf8e4f7c9e070429",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "675245ebe3b61e7f7203457702e775ca11417d29b44447832c881953b3fa21b9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.401398938003509,
+          "checkedAt": "2026-12-18T04:57:07.719Z",
+          "recordingId": "apple_music:724914508",
+          "artist": "Inner City",
+          "song": "And I Do",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/63/1a/87/631a87e1-e5f1-f6cf-2372-3868b09eb201/mzaf_11638247560343006930.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "03ff9d119bc19819294094c9076e84aa00a30d5c7b6d2f143d0c71f143199c3f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d094414a1ca18637dd5b5ec8b60f77d70f21bbf2786da135c5087e49c33ceff7",
+        "anchorRecordingId": "apple_music:724914318",
+        "anchorArtistName": "Inner City",
+        "anchorTrackName": "Good Life"
+      }
+    },
+    {
+      "row": {
+        "style": "detroit_techno",
+        "artist": "Inner City",
+        "song": "Secrets of the Mind",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/99/9e/1b/999e1bf9-a749-d6af-2799-dc7e9a8850c0/mzaf_5418287460959523789.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e9/f5/dd/e9f5dda8-612e-e398-5a1f-9393a4edbfe0/00724384245658.jpg/600x600bb.jpg",
+        "release_date": "1989-01-01",
+        "duration_sec": "298.493",
+        "artist_genre": "detroit techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/good-life/724913797?i=724914318&uo=4",
+        "source_url": "https://music.apple.com/gb/album/secrets-of-the-mind/724913797?i=724914521&uo=4",
+        "recording_id": "apple_music:724914521",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "detroit_techno",
+        "artist": "Inner City",
+        "song": "Secrets of the Mind",
+        "recordingUrl": "https://music.apple.com/gb/album/secrets-of-the-mind/724913797?i=724914521&uo=4",
+        "recordingId": "apple_music:724914521",
+        "provider": "apple_music",
+        "appleTrackId": "724914521",
+        "releaseTitle": "Paradise",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/99/9e/1b/999e1bf9-a749-d6af-2799-dc7e9a8850c0/mzaf_5418287460959523789.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/good-life/724913797?i=724914318&uo=4",
+        "evidenceLabel": "Paradise",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "724913797",
+        "appleArtistId": "14570295",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/secrets-of-the-mind/724913797",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Inner City"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:57.830Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/99/9e/1b/999e1bf9-a749-d6af-2799-dc7e9a8850c0/mzaf_5418287460959523789.plus.aac.p.m4a",
+          "sha256": "a358e1162eb15b30dce04992788e44bea35c7f720abbdfa65e83660ad2b23d39",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "675245ebe3b61e7f7203457702e775ca11417d29b44447832c881953b3fa21b9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1973273970088485,
+          "checkedAt": "2026-12-18T05:01:57.830Z",
+          "recordingId": "apple_music:724914521",
+          "artist": "Inner City",
+          "song": "Secrets of the Mind",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/99/9e/1b/999e1bf9-a749-d6af-2799-dc7e9a8850c0/mzaf_5418287460959523789.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3323984b27a67353f2f9440e9ad3b5f615d10168b34570a3fec55c72968b97fd",
+          "playbackRate": 3
         },
         "metadataSha256": "d094414a1ca18637dd5b5ec8b60f77d70f21bbf2786da135c5087e49c33ceff7",
         "anchorRecordingId": "apple_music:724914318",

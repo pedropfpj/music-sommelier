@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "dark_experimental",
-  "checkedAt": "2026-12-18T03:23:02.705Z",
+  "checkedAt": "2026-12-18T05:16:00.602Z",
   "records": [
     {
       "row": {
@@ -3693,6 +3693,936 @@
           "muted": true,
           "extraPlayCalls": 0,
           "receiptSha256": "069ef641639bf624432a90651474fc300cbe6bb43c655f4aa3e904911812675e"
+        },
+        "metadataSha256": "09b54222189563a8acfdc1febabb9dcbe515aecb0c568ca76e0ee4407a841286",
+        "anchorRecordingId": "apple_music:1852640069",
+        "anchorArtistName": "Hyperekplexia",
+        "anchorTrackName": "The Past Will Haunt Us"
+      }
+    },
+    {
+      "row": {
+        "style": "dark_experimental",
+        "artist": "Sectio Aurea",
+        "song": "Pluto",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/06/93/07/0693076a-095f-aced-f2bd-ce5af19beba6/mzaf_6719611486646766426.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/29/99/45/299945a8-15f4-cd16-8fb3-73600cfb8386/artwork.jpg/600x600bb.jpg",
+        "release_date": "2019-03-20",
+        "duration_sec": "645.6",
+        "artist_genre": "dark experimental",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/sparks/1466156747?i=1466156755&uo=4",
+        "source_url": "https://music.apple.com/us/album/pluto/1466156747?i=1466156754&uo=4",
+        "recording_id": "apple_music:1466156754",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_experimental",
+        "artist": "Sectio Aurea",
+        "song": "Pluto",
+        "recordingUrl": "https://music.apple.com/us/album/pluto/1466156747?i=1466156754&uo=4",
+        "recordingId": "apple_music:1466156754",
+        "provider": "apple_music",
+        "appleTrackId": "1466156754",
+        "releaseTitle": "The Essence",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/06/93/07/0693076a-095f-aced-f2bd-ce5af19beba6/mzaf_6719611486646766426.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/sparks/1466156747?i=1466156755&uo=4",
+        "evidenceLabel": "The Essence",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1466156747",
+        "appleArtistId": "272370021",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/pluto/1466156747",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sectio Aurea"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:00:04.633Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/06/93/07/0693076a-095f-aced-f2bd-ce5af19beba6/mzaf_6719611486646766426.plus.aac.p.m4a",
+          "sha256": "4f9318e971354e81fbeadf28bbab2a10ada32530258cc3ff676a951c5c908fb9",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "082076696206125b3d8c60bbd919a71e44ab6b02f4500ae82b4a1ef0335999a0",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3299482650239054,
+          "checkedAt": "2026-12-18T05:00:04.633Z",
+          "recordingId": "apple_music:1466156754",
+          "artist": "Sectio Aurea",
+          "song": "Pluto",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/06/93/07/0693076a-095f-aced-f2bd-ce5af19beba6/mzaf_6719611486646766426.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5e32e34acc567154cc77cee9cec6947bc1e7be705bfde5b5abd4dae270e3b402",
+          "playbackRate": 3
+        },
+        "metadataSha256": "a8814355398ac0a92facab4cbb97cd44a0506b2c64b9fd73fe52fa965385bca8",
+        "anchorRecordingId": "apple_music:1466156755",
+        "anchorArtistName": "Sectio Aurea",
+        "anchorTrackName": "Sparks"
+      }
+    },
+    {
+      "row": {
+        "style": "dark_experimental",
+        "artist": "Sectio Aurea",
+        "song": "Kreisteilung",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/5c/45/d5/5c45d52e-0508-1c93-c938-2e400d8743d6/mzaf_7857344089694529757.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/88/b6/df/88b6dff9-6dec-8490-e392-1b377dced59e/artwork.jpg/600x600bb.jpg",
+        "release_date": "2015-05-15",
+        "duration_sec": "672.0",
+        "artist_genre": "dark experimental",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/aurora/1469028857?i=1469028859&uo=4",
+        "source_url": "https://music.apple.com/us/album/kreisteilung/1469028857?i=1469028860&uo=4",
+        "recording_id": "apple_music:1469028860",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_experimental",
+        "artist": "Sectio Aurea",
+        "song": "Kreisteilung",
+        "recordingUrl": "https://music.apple.com/us/album/kreisteilung/1469028857?i=1469028860&uo=4",
+        "recordingId": "apple_music:1469028860",
+        "provider": "apple_music",
+        "appleTrackId": "1469028860",
+        "releaseTitle": "Tritono",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/5c/45/d5/5c45d52e-0508-1c93-c938-2e400d8743d6/mzaf_7857344089694529757.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/aurora/1469028857?i=1469028859&uo=4",
+        "evidenceLabel": "Tritono",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1469028857",
+        "appleArtistId": "272370021",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/kreisteilung/1469028857",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sectio Aurea"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:03:49.985Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/5c/45/d5/5c45d52e-0508-1c93-c938-2e400d8743d6/mzaf_7857344089694529757.plus.aac.p.m4a",
+          "sha256": "1c60cb7fc65945804cde5b239fc898c7066798b8ca8043e644cf9477966b5913",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "61a6544247d15a6fd0a49ac834500bb8061db5cfaf32dc63b35f362b845c02ff",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3937203060365313,
+          "checkedAt": "2026-12-18T05:03:49.985Z",
+          "recordingId": "apple_music:1469028860",
+          "artist": "Sectio Aurea",
+          "song": "Kreisteilung",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/5c/45/d5/5c45d52e-0508-1c93-c938-2e400d8743d6/mzaf_7857344089694529757.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "66ecae537e71bfea99106e5673d562825728c47b6bebad71dc3c6ac9a6cbd69f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "a8814355398ac0a92facab4cbb97cd44a0506b2c64b9fd73fe52fa965385bca8",
+        "anchorRecordingId": "apple_music:1469028859",
+        "anchorArtistName": "Sectio Aurea",
+        "anchorTrackName": "Aurora"
+      }
+    },
+    {
+      "row": {
+        "style": "dark_experimental",
+        "artist": "Sectio Aurea",
+        "song": "Firma Mentis",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/4f/d2/3d/4fd23d09-5b15-dc48-cea6-866a1052b14a/mzaf_11726284706842882913.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/07/11/83/07118309-c19b-137a-f012-beb3f59c47ad/artwork.jpg/600x600bb.jpg",
+        "release_date": "2013-07-01",
+        "duration_sec": "526.187",
+        "artist_genre": "dark experimental",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/e-il-cielo-dei-cieli/1469421369?i=1469421376&uo=4",
+        "source_url": "https://music.apple.com/us/album/firma-mentis/1469421369?i=1469421371&uo=4",
+        "recording_id": "apple_music:1469421371",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_experimental",
+        "artist": "Sectio Aurea",
+        "song": "Firma Mentis",
+        "recordingUrl": "https://music.apple.com/us/album/firma-mentis/1469421369?i=1469421371&uo=4",
+        "recordingId": "apple_music:1469421371",
+        "provider": "apple_music",
+        "appleTrackId": "1469421371",
+        "releaseTitle": "Ecco, Il Cielo!",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/4f/d2/3d/4fd23d09-5b15-dc48-cea6-866a1052b14a/mzaf_11726284706842882913.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/e-il-cielo-dei-cieli/1469421369?i=1469421376&uo=4",
+        "evidenceLabel": "Ecco, Il Cielo!",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1469421369",
+        "appleArtistId": "272370021",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/firma-mentis/1469421369",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sectio Aurea"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:29:44.475Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/4f/d2/3d/4fd23d09-5b15-dc48-cea6-866a1052b14a/mzaf_11726284706842882913.plus.aac.p.m4a",
+          "sha256": "5f74441833a88bc2490a468a4f75b007d97c008b10eb437a61d2c601bd2f7d1c",
+          "decode": {
+            "succeeded": true,
+            "method": "WebKit OfflineAudioContext",
+            "durationSec": 29.92907029478458,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b00cee03a476625d5506c7ec0a61102400dcc23f5c7c402bf74197b5d94874a7",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2962230410168205,
+          "checkedAt": "2026-12-18T04:29:44.475Z",
+          "recordingId": "apple_music:1469421371",
+          "artist": "Sectio Aurea",
+          "song": "Firma Mentis",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/4f/d2/3d/4fd23d09-5b15-dc48-cea6-866a1052b14a/mzaf_11726284706842882913.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5b3a27428ddffa3081eed8acf1cc5cdbbf36a3ac368dc8102f14614c873f9769",
+          "playbackRate": 3
+        },
+        "metadataSha256": "a8814355398ac0a92facab4cbb97cd44a0506b2c64b9fd73fe52fa965385bca8",
+        "anchorRecordingId": "apple_music:1469421376",
+        "anchorArtistName": "Sectio Aurea",
+        "anchorTrackName": "E Il Cielo Dei Cieli"
+      }
+    },
+    {
+      "row": {
+        "style": "dark_experimental",
+        "artist": "Sectio Aurea",
+        "song": "Ognjena Marija",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/e7/e6/6e/e7e66e31-3545-2d2c-8074-465f9707fa2e/mzaf_5244204950247195546.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/07/11/83/07118309-c19b-137a-f012-beb3f59c47ad/artwork.jpg/600x600bb.jpg",
+        "release_date": "2013-07-01",
+        "duration_sec": "810.573",
+        "artist_genre": "dark experimental",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/e-il-cielo-dei-cieli/1469421369?i=1469421376&uo=4",
+        "source_url": "https://music.apple.com/us/album/ognjena-marija/1469421369?i=1469421373&uo=4",
+        "recording_id": "apple_music:1469421373",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_experimental",
+        "artist": "Sectio Aurea",
+        "song": "Ognjena Marija",
+        "recordingUrl": "https://music.apple.com/us/album/ognjena-marija/1469421369?i=1469421373&uo=4",
+        "recordingId": "apple_music:1469421373",
+        "provider": "apple_music",
+        "appleTrackId": "1469421373",
+        "releaseTitle": "Ecco, Il Cielo!",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/e7/e6/6e/e7e66e31-3545-2d2c-8074-465f9707fa2e/mzaf_5244204950247195546.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/e-il-cielo-dei-cieli/1469421369?i=1469421376&uo=4",
+        "evidenceLabel": "Ecco, Il Cielo!",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1469421369",
+        "appleArtistId": "272370021",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/ognjena-marija/1469421369",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sectio Aurea"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:07:44.913Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/e7/e6/6e/e7e66e31-3545-2d2c-8074-465f9707fa2e/mzaf_5244204950247195546.plus.aac.p.m4a",
+          "sha256": "d93647e4ab36e021948c18f937b95261d949ed8cfb73b7f8b3310d3df551c1e3",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b00cee03a476625d5506c7ec0a61102400dcc23f5c7c402bf74197b5d94874a7",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1649215280121044,
+          "checkedAt": "2026-12-18T05:07:44.913Z",
+          "recordingId": "apple_music:1469421373",
+          "artist": "Sectio Aurea",
+          "song": "Ognjena Marija",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/e7/e6/6e/e7e66e31-3545-2d2c-8074-465f9707fa2e/mzaf_5244204950247195546.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2b0a92c90e186399eb94fcf931e38f3dcdb548a954fa187e15424c405257b1f6",
+          "playbackRate": 3
+        },
+        "metadataSha256": "a8814355398ac0a92facab4cbb97cd44a0506b2c64b9fd73fe52fa965385bca8",
+        "anchorRecordingId": "apple_music:1469421376",
+        "anchorArtistName": "Sectio Aurea",
+        "anchorTrackName": "E Il Cielo Dei Cieli"
+      }
+    },
+    {
+      "row": {
+        "style": "dark_experimental",
+        "artist": "Sectio Aurea",
+        "song": "Amor",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/92/c4/88/92c488ec-b796-8f29-18ad-84a88842454b/mzaf_13382204422407285038.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/07/11/83/07118309-c19b-137a-f012-beb3f59c47ad/artwork.jpg/600x600bb.jpg",
+        "release_date": "2013-07-01",
+        "duration_sec": "638.747",
+        "artist_genre": "dark experimental",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/e-il-cielo-dei-cieli/1469421369?i=1469421376&uo=4",
+        "source_url": "https://music.apple.com/us/album/amor/1469421369?i=1469421374&uo=4",
+        "recording_id": "apple_music:1469421374",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_experimental",
+        "artist": "Sectio Aurea",
+        "song": "Amor",
+        "recordingUrl": "https://music.apple.com/us/album/amor/1469421369?i=1469421374&uo=4",
+        "recordingId": "apple_music:1469421374",
+        "provider": "apple_music",
+        "appleTrackId": "1469421374",
+        "releaseTitle": "Ecco, Il Cielo!",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/92/c4/88/92c488ec-b796-8f29-18ad-84a88842454b/mzaf_13382204422407285038.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/e-il-cielo-dei-cieli/1469421369?i=1469421376&uo=4",
+        "evidenceLabel": "Ecco, Il Cielo!",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1469421369",
+        "appleArtistId": "272370021",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/amor/1469421369",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sectio Aurea"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:12:09.828Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/92/c4/88/92c488ec-b796-8f29-18ad-84a88842454b/mzaf_13382204422407285038.plus.aac.p.m4a",
+          "sha256": "7efcd4a0e3519376c04f88d1f81e7624f76012c7fec44db551696ffdaeb3011a",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b00cee03a476625d5506c7ec0a61102400dcc23f5c7c402bf74197b5d94874a7",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1888594929829894,
+          "checkedAt": "2026-12-18T05:12:09.828Z",
+          "recordingId": "apple_music:1469421374",
+          "artist": "Sectio Aurea",
+          "song": "Amor",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/92/c4/88/92c488ec-b796-8f29-18ad-84a88842454b/mzaf_13382204422407285038.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "91afe97536c6560a9376efacd113a341378d126d28caad9d6122d6aca4254cb2",
+          "playbackRate": 3
+        },
+        "metadataSha256": "a8814355398ac0a92facab4cbb97cd44a0506b2c64b9fd73fe52fa965385bca8",
+        "anchorRecordingId": "apple_music:1469421376",
+        "anchorArtistName": "Sectio Aurea",
+        "anchorTrackName": "E Il Cielo Dei Cieli"
+      }
+    },
+    {
+      "row": {
+        "style": "dark_experimental",
+        "artist": "Sectio Aurea",
+        "song": "Virgo Lactans",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a5/b3/91/a5b3914a-a4f7-a537-5525-fdbc6e2100ea/mzaf_14917995405061076207.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/07/11/83/07118309-c19b-137a-f012-beb3f59c47ad/artwork.jpg/600x600bb.jpg",
+        "release_date": "2013-07-01",
+        "duration_sec": "696.44",
+        "artist_genre": "dark experimental",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/e-il-cielo-dei-cieli/1469421369?i=1469421376&uo=4",
+        "source_url": "https://music.apple.com/us/album/virgo-lactans/1469421369?i=1469421375&uo=4",
+        "recording_id": "apple_music:1469421375",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_experimental",
+        "artist": "Sectio Aurea",
+        "song": "Virgo Lactans",
+        "recordingUrl": "https://music.apple.com/us/album/virgo-lactans/1469421369?i=1469421375&uo=4",
+        "recordingId": "apple_music:1469421375",
+        "provider": "apple_music",
+        "appleTrackId": "1469421375",
+        "releaseTitle": "Ecco, Il Cielo!",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a5/b3/91/a5b3914a-a4f7-a537-5525-fdbc6e2100ea/mzaf_14917995405061076207.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/e-il-cielo-dei-cieli/1469421369?i=1469421376&uo=4",
+        "evidenceLabel": "Ecco, Il Cielo!",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1469421369",
+        "appleArtistId": "272370021",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/virgo-lactans/1469421369",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sectio Aurea"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:14:20.645Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a5/b3/91/a5b3914a-a4f7-a537-5525-fdbc6e2100ea/mzaf_14917995405061076207.plus.aac.p.m4a",
+          "sha256": "c704947329d0b1b4220ebf41894faeb2fed852379d1294f6bbf324b0d95fa8dd",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b00cee03a476625d5506c7ec0a61102400dcc23f5c7c402bf74197b5d94874a7",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3911040050341628,
+          "checkedAt": "2026-12-18T05:14:20.645Z",
+          "recordingId": "apple_music:1469421375",
+          "artist": "Sectio Aurea",
+          "song": "Virgo Lactans",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a5/b3/91/a5b3914a-a4f7-a537-5525-fdbc6e2100ea/mzaf_14917995405061076207.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "df4f01d05cc72189ffacc12d645e78bdc3d479e02c17cdca62c02abb6ba2aaf6",
+          "playbackRate": 3
+        },
+        "metadataSha256": "a8814355398ac0a92facab4cbb97cd44a0506b2c64b9fd73fe52fa965385bca8",
+        "anchorRecordingId": "apple_music:1469421376",
+        "anchorArtistName": "Sectio Aurea",
+        "anchorTrackName": "E Il Cielo Dei Cieli"
+      }
+    },
+    {
+      "row": {
+        "style": "dark_experimental",
+        "artist": "Sectio Aurea",
+        "song": "Umbra Trinitatis",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/70/52/78/70527838-e41a-4f12-b251-9e84184324bd/mzaf_17537040311653100946.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/07/11/83/07118309-c19b-137a-f012-beb3f59c47ad/artwork.jpg/600x600bb.jpg",
+        "release_date": "2013-07-01",
+        "duration_sec": "854.747",
+        "artist_genre": "dark experimental",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/e-il-cielo-dei-cieli/1469421369?i=1469421376&uo=4",
+        "source_url": "https://music.apple.com/us/album/umbra-trinitatis/1469421369?i=1469421377&uo=4",
+        "recording_id": "apple_music:1469421377",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_experimental",
+        "artist": "Sectio Aurea",
+        "song": "Umbra Trinitatis",
+        "recordingUrl": "https://music.apple.com/us/album/umbra-trinitatis/1469421369?i=1469421377&uo=4",
+        "recordingId": "apple_music:1469421377",
+        "provider": "apple_music",
+        "appleTrackId": "1469421377",
+        "releaseTitle": "Ecco, Il Cielo!",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/70/52/78/70527838-e41a-4f12-b251-9e84184324bd/mzaf_17537040311653100946.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/e-il-cielo-dei-cieli/1469421369?i=1469421376&uo=4",
+        "evidenceLabel": "Ecco, Il Cielo!",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1469421369",
+        "appleArtistId": "272370021",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/umbra-trinitatis/1469421369",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sectio Aurea"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:16:00.602Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/70/52/78/70527838-e41a-4f12-b251-9e84184324bd/mzaf_17537040311653100946.plus.aac.p.m4a",
+          "sha256": "a0b42df18cfd0f9eb4f1b923c7b52c49051df04d10168f0ede2ece3e89a0f2f7",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b00cee03a476625d5506c7ec0a61102400dcc23f5c7c402bf74197b5d94874a7",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.12811531999731,
+          "checkedAt": "2026-12-18T05:16:00.602Z",
+          "recordingId": "apple_music:1469421377",
+          "artist": "Sectio Aurea",
+          "song": "Umbra Trinitatis",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/70/52/78/70527838-e41a-4f12-b251-9e84184324bd/mzaf_17537040311653100946.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "31c04aab8f918a5dc837249c24d3e3091c034dbc5c373787ae48bf80127396c0",
+          "playbackRate": 3
+        },
+        "metadataSha256": "a8814355398ac0a92facab4cbb97cd44a0506b2c64b9fd73fe52fa965385bca8",
+        "anchorRecordingId": "apple_music:1469421376",
+        "anchorArtistName": "Sectio Aurea",
+        "anchorTrackName": "E Il Cielo Dei Cieli"
+      }
+    },
+    {
+      "row": {
+        "style": "dark_experimental",
+        "artist": "Hyperekplexia",
+        "song": "Better Living Through Catastrophe",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/07/ad/17/07ad177e-a074-65c9-e405-c3975bd3d753/mzaf_11836295244634327440.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/43/2b/8b/432b8b3d-cc86-32e7-8a89-d3e01f62db0c/artwork.jpg/600x600bb.jpg",
+        "release_date": "2025-11-08",
+        "duration_sec": "437.333",
+        "artist_genre": "dark experimental",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/the-past-will-haunt-us/1852640067?i=1852640069&uo=4",
+        "source_url": "https://music.apple.com/us/album/better-living-through-catastrophe/1852640067?i=1852640072&uo=4",
+        "recording_id": "apple_music:1852640072",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_experimental",
+        "artist": "Hyperekplexia",
+        "song": "Better Living Through Catastrophe",
+        "recordingUrl": "https://music.apple.com/us/album/better-living-through-catastrophe/1852640067?i=1852640072&uo=4",
+        "recordingId": "apple_music:1852640072",
+        "provider": "apple_music",
+        "appleTrackId": "1852640072",
+        "releaseTitle": "There Is Nothing Left",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/07/ad/17/07ad177e-a074-65c9-e405-c3975bd3d753/mzaf_11836295244634327440.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/the-past-will-haunt-us/1852640067?i=1852640069&uo=4",
+        "evidenceLabel": "There Is Nothing Left",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1852640067",
+        "appleArtistId": "1779509336",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/better-living-through-catastrophe/1852640067",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Hyperekplexia"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:31:08.937Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/07/ad/17/07ad177e-a074-65c9-e405-c3975bd3d753/mzaf_11836295244634327440.plus.aac.p.m4a",
+          "sha256": "0a6940de089620199d58d7b0872d5dd29f2f9a37f90899ab929428b64ba9fbf0",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "fc0ff785b67b542d0912e095088d7df83945871d7b7dcf085ae7a54d62486c56",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.4057993800312563,
+          "checkedAt": "2026-12-18T04:31:08.937Z",
+          "recordingId": "apple_music:1852640072",
+          "artist": "Hyperekplexia",
+          "song": "Better Living Through Catastrophe",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/07/ad/17/07ad177e-a074-65c9-e405-c3975bd3d753/mzaf_11836295244634327440.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b3eeb2417d7f57a7703d0e7560efd7d9ab6dd5a287dd0902652add1339eafd6b",
+          "playbackRate": 3
+        },
+        "metadataSha256": "09b54222189563a8acfdc1febabb9dcbe515aecb0c568ca76e0ee4407a841286",
+        "anchorRecordingId": "apple_music:1852640069",
+        "anchorArtistName": "Hyperekplexia",
+        "anchorTrackName": "The Past Will Haunt Us"
+      }
+    },
+    {
+      "row": {
+        "style": "dark_experimental",
+        "artist": "Hyperekplexia",
+        "song": "Awaken The Dreamers",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/34/ba/7a/34ba7a23-aa40-406e-0f12-988274900e4a/mzaf_2839781780541976935.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/43/2b/8b/432b8b3d-cc86-32e7-8a89-d3e01f62db0c/artwork.jpg/600x600bb.jpg",
+        "release_date": "2025-11-08",
+        "duration_sec": "513.103",
+        "artist_genre": "dark experimental",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/the-past-will-haunt-us/1852640067?i=1852640069&uo=4",
+        "source_url": "https://music.apple.com/us/album/awaken-the-dreamers/1852640067?i=1852640073&uo=4",
+        "recording_id": "apple_music:1852640073",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_experimental",
+        "artist": "Hyperekplexia",
+        "song": "Awaken The Dreamers",
+        "recordingUrl": "https://music.apple.com/us/album/awaken-the-dreamers/1852640067?i=1852640073&uo=4",
+        "recordingId": "apple_music:1852640073",
+        "provider": "apple_music",
+        "appleTrackId": "1852640073",
+        "releaseTitle": "There Is Nothing Left",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/34/ba/7a/34ba7a23-aa40-406e-0f12-988274900e4a/mzaf_2839781780541976935.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/the-past-will-haunt-us/1852640067?i=1852640069&uo=4",
+        "evidenceLabel": "There Is Nothing Left",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1852640067",
+        "appleArtistId": "1779509336",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/awaken-the-dreamers/1852640067",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Hyperekplexia"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:00:10.435Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/34/ba/7a/34ba7a23-aa40-406e-0f12-988274900e4a/mzaf_2839781780541976935.plus.aac.p.m4a",
+          "sha256": "0e5ed4202ae127096f8e34798ce4a25dcb56b46760f523da01cc2206243b3449",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "fc0ff785b67b542d0912e095088d7df83945871d7b7dcf085ae7a54d62486c56",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.260787062004396,
+          "checkedAt": "2026-12-18T05:00:10.435Z",
+          "recordingId": "apple_music:1852640073",
+          "artist": "Hyperekplexia",
+          "song": "Awaken The Dreamers",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/34/ba/7a/34ba7a23-aa40-406e-0f12-988274900e4a/mzaf_2839781780541976935.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "14af0fed3d2d34776b783c6c1a0dc9c3bd000edb95a2c52065e8dcc95e44e7da",
+          "playbackRate": 3
+        },
+        "metadataSha256": "09b54222189563a8acfdc1febabb9dcbe515aecb0c568ca76e0ee4407a841286",
+        "anchorRecordingId": "apple_music:1852640069",
+        "anchorArtistName": "Hyperekplexia",
+        "anchorTrackName": "The Past Will Haunt Us"
+      }
+    },
+    {
+      "row": {
+        "style": "dark_experimental",
+        "artist": "Hyperekplexia",
+        "song": "When Life Meant More",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a2/14/2e/a2142ed5-c563-b10d-daca-d9cea4f1196c/mzaf_12531635141844471013.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/43/2b/8b/432b8b3d-cc86-32e7-8a89-d3e01f62db0c/artwork.jpg/600x600bb.jpg",
+        "release_date": "2025-11-08",
+        "duration_sec": "441.081",
+        "artist_genre": "dark experimental",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/the-past-will-haunt-us/1852640067?i=1852640069&uo=4",
+        "source_url": "https://music.apple.com/us/album/when-life-meant-more/1852640067?i=1852640074&uo=4",
+        "recording_id": "apple_music:1852640074",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_experimental",
+        "artist": "Hyperekplexia",
+        "song": "When Life Meant More",
+        "recordingUrl": "https://music.apple.com/us/album/when-life-meant-more/1852640067?i=1852640074&uo=4",
+        "recordingId": "apple_music:1852640074",
+        "provider": "apple_music",
+        "appleTrackId": "1852640074",
+        "releaseTitle": "There Is Nothing Left",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a2/14/2e/a2142ed5-c563-b10d-daca-d9cea4f1196c/mzaf_12531635141844471013.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/the-past-will-haunt-us/1852640067?i=1852640069&uo=4",
+        "evidenceLabel": "There Is Nothing Left",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1852640067",
+        "appleArtistId": "1779509336",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/when-life-meant-more/1852640067",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Hyperekplexia"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:03:57.650Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a2/14/2e/a2142ed5-c563-b10d-daca-d9cea4f1196c/mzaf_12531635141844471013.plus.aac.p.m4a",
+          "sha256": "6823b5a81d846327363d2f7f48c1f643bee231d45e503277be66631e9af529c0",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "fc0ff785b67b542d0912e095088d7df83945871d7b7dcf085ae7a54d62486c56",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2905043999919172,
+          "checkedAt": "2026-12-18T05:03:57.650Z",
+          "recordingId": "apple_music:1852640074",
+          "artist": "Hyperekplexia",
+          "song": "When Life Meant More",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a2/14/2e/a2142ed5-c563-b10d-daca-d9cea4f1196c/mzaf_12531635141844471013.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "cfc1cd45b75221cd434a9003a49aace9f1aec04a4e87ca448b4d669aa025538f",
+          "playbackRate": 3
         },
         "metadataSha256": "09b54222189563a8acfdc1febabb9dcbe515aecb0c568ca76e0ee4407a841286",
         "anchorRecordingId": "apple_music:1852640069",

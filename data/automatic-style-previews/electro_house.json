@@ -1757,12 +1757,924 @@
         "anchorArtistName": "Felguk",
         "anchorTrackName": "WashEm And GiveEm Food"
       }
+    },
+    {
+      "row": {
+        "style": "electro_house",
+        "artist": "Zedd",
+        "song": "Shave It Up",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6e/36/d3/6e36d3d9-c395-8529-ccba-86cd7f87e688/mzaf_2514991723522621253.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/d9/f2/2b/d9f22b74-8ef3-73d8-5da1-e5268c42f114/12UMGIM52120.rgb.jpg/600x600bb.jpg",
+        "release_date": "2011-10-04",
+        "duration_sec": "190.6",
+        "artist_genre": "electro house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/clarity-feat-foxes/1440861402?i=1440861976&uo=4",
+        "source_url": "https://music.apple.com/us/album/shave-it-up/1440861402?i=1440861820&uo=4",
+        "recording_id": "apple_music:1440861820",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electro_house",
+        "artist": "Zedd",
+        "song": "Shave It Up",
+        "recordingUrl": "https://music.apple.com/us/album/shave-it-up/1440861402?i=1440861820&uo=4",
+        "recordingId": "apple_music:1440861820",
+        "provider": "apple_music",
+        "appleTrackId": "1440861820",
+        "releaseTitle": "Clarity",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6e/36/d3/6e36d3d9-c395-8529-ccba-86cd7f87e688/mzaf_2514991723522621253.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/clarity-feat-foxes/1440861402?i=1440861976&uo=4",
+        "evidenceLabel": "Clarity",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1440861402",
+        "appleArtistId": "368433979",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/shave-it-up/1440861402",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Zedd"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:04:50.317Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6e/36/d3/6e36d3d9-c395-8529-ccba-86cd7f87e688/mzaf_2514991723522621253.plus.aac.p.m4a",
+          "sha256": "3f64643213fab22e76940ba18f05abbb2dbdb75e65bcf96ea160a271bc7abcb2",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ae4fcc2aca47e37c83c7da1e42082b3a870041a84b0d9fb9eb965da85777faaf",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3251610659867317,
+          "checkedAt": "2026-12-18T05:04:50.317Z",
+          "recordingId": "apple_music:1440861820",
+          "artist": "Zedd",
+          "song": "Shave It Up",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6e/36/d3/6e36d3d9-c395-8529-ccba-86cd7f87e688/mzaf_2514991723522621253.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "80e6475b8c4574e99ae43ee104c2d81805879ba90788dc74d685b5a341d6b526",
+          "playbackRate": 3
+        },
+        "metadataSha256": "5721e6bcab1e95bbf62628f66e7723aaff3c6f5a0d2dc87a6f20ca20ec1738f1",
+        "anchorRecordingId": "apple_music:1440861976",
+        "anchorArtistName": "Zedd",
+        "anchorTrackName": "Clarity"
+      }
+    },
+    {
+      "row": {
+        "style": "electro_house",
+        "artist": "Zedd",
+        "song": "Codec",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2b/f8/f6/2bf8f60e-8cb6-6a66-09c8-0dcf768c910e/mzaf_1126016216006674704.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/d9/f2/2b/d9f22b74-8ef3-73d8-5da1-e5268c42f114/12UMGIM52120.rgb.jpg/600x600bb.jpg",
+        "release_date": "2012-10-02",
+        "duration_sec": "361.453",
+        "artist_genre": "electro house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/clarity-feat-foxes/1440861402?i=1440861976&uo=4",
+        "source_url": "https://music.apple.com/us/album/codec/1440861402?i=1440861977&uo=4",
+        "recording_id": "apple_music:1440861977",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electro_house",
+        "artist": "Zedd",
+        "song": "Codec",
+        "recordingUrl": "https://music.apple.com/us/album/codec/1440861402?i=1440861977&uo=4",
+        "recordingId": "apple_music:1440861977",
+        "provider": "apple_music",
+        "appleTrackId": "1440861977",
+        "releaseTitle": "Clarity",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2b/f8/f6/2bf8f60e-8cb6-6a66-09c8-0dcf768c910e/mzaf_1126016216006674704.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/clarity-feat-foxes/1440861402?i=1440861976&uo=4",
+        "evidenceLabel": "Clarity",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1440861402",
+        "appleArtistId": "368433979",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/codec/1440861402",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Zedd"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:08:29.034Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2b/f8/f6/2bf8f60e-8cb6-6a66-09c8-0dcf768c910e/mzaf_1126016216006674704.plus.aac.p.m4a",
+          "sha256": "ef35b44709d01770b6a5b73ca66e602a15ceb32296b3411e78b4c6f677313ffd",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ae4fcc2aca47e37c83c7da1e42082b3a870041a84b0d9fb9eb965da85777faaf",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.33240974799295,
+          "checkedAt": "2026-12-18T05:08:29.034Z",
+          "recordingId": "apple_music:1440861977",
+          "artist": "Zedd",
+          "song": "Codec",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2b/f8/f6/2bf8f60e-8cb6-6a66-09c8-0dcf768c910e/mzaf_1126016216006674704.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6237971ea966cd7ed0399ed24ce7f0c66a465b9f96de0f8e19b16be407a79622",
+          "playbackRate": 3
+        },
+        "metadataSha256": "5721e6bcab1e95bbf62628f66e7723aaff3c6f5a0d2dc87a6f20ca20ec1738f1",
+        "anchorRecordingId": "apple_music:1440861976",
+        "anchorArtistName": "Zedd",
+        "anchorTrackName": "Clarity"
+      }
+    },
+    {
+      "row": {
+        "style": "electro_house",
+        "artist": "Zedd",
+        "song": "Stache",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/df/3b/fe/df3bfee7-f72f-22ab-e46a-7d065dedc14d/mzaf_3190461645547610917.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/d9/f2/2b/d9f22b74-8ef3-73d8-5da1-e5268c42f114/12UMGIM52120.rgb.jpg/600x600bb.jpg",
+        "release_date": "2012-10-02",
+        "duration_sec": "244.613",
+        "artist_genre": "electro house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/clarity-feat-foxes/1440861402?i=1440861976&uo=4",
+        "source_url": "https://music.apple.com/us/album/stache/1440861402?i=1440861979&uo=4",
+        "recording_id": "apple_music:1440861979",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electro_house",
+        "artist": "Zedd",
+        "song": "Stache",
+        "recordingUrl": "https://music.apple.com/us/album/stache/1440861402?i=1440861979&uo=4",
+        "recordingId": "apple_music:1440861979",
+        "provider": "apple_music",
+        "appleTrackId": "1440861979",
+        "releaseTitle": "Clarity",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/df/3b/fe/df3bfee7-f72f-22ab-e46a-7d065dedc14d/mzaf_3190461645547610917.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/clarity-feat-foxes/1440861402?i=1440861976&uo=4",
+        "evidenceLabel": "Clarity",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1440861402",
+        "appleArtistId": "368433979",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/stache/1440861402",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Zedd"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:12:48.103Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/df/3b/fe/df3bfee7-f72f-22ab-e46a-7d065dedc14d/mzaf_3190461645547610917.plus.aac.p.m4a",
+          "sha256": "b62877084936cbd687fe8737fa8eecab4455d8823e3ff7e54be76d1199d56b0b",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ae4fcc2aca47e37c83c7da1e42082b3a870041a84b0d9fb9eb965da85777faaf",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.268757275990071,
+          "checkedAt": "2026-12-18T05:12:48.103Z",
+          "recordingId": "apple_music:1440861979",
+          "artist": "Zedd",
+          "song": "Stache",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/df/3b/fe/df3bfee7-f72f-22ab-e46a-7d065dedc14d/mzaf_3190461645547610917.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "fecdc374649fbb2a62af619f72737a7eeba9e74a005f5577f88e3b5287f39b3a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "5721e6bcab1e95bbf62628f66e7723aaff3c6f5a0d2dc87a6f20ca20ec1738f1",
+        "anchorRecordingId": "apple_music:1440861976",
+        "anchorArtistName": "Zedd",
+        "anchorTrackName": "Clarity"
+      }
+    },
+    {
+      "row": {
+        "style": "electro_house",
+        "artist": "Zedd",
+        "song": "Epos",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/97/ab/3e/97ab3e62-d169-3cb3-fef1-8ccd833d6201/mzaf_8741134830832759864.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/d9/f2/2b/d9f22b74-8ef3-73d8-5da1-e5268c42f114/12UMGIM52120.rgb.jpg/600x600bb.jpg",
+        "release_date": "2012-10-02",
+        "duration_sec": "336.04",
+        "artist_genre": "electro house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/clarity-feat-foxes/1440861402?i=1440861976&uo=4",
+        "source_url": "https://music.apple.com/us/album/epos/1440861402?i=1440861988&uo=4",
+        "recording_id": "apple_music:1440861988",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electro_house",
+        "artist": "Zedd",
+        "song": "Epos",
+        "recordingUrl": "https://music.apple.com/us/album/epos/1440861402?i=1440861988&uo=4",
+        "recordingId": "apple_music:1440861988",
+        "provider": "apple_music",
+        "appleTrackId": "1440861988",
+        "releaseTitle": "Clarity",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/97/ab/3e/97ab3e62-d169-3cb3-fef1-8ccd833d6201/mzaf_8741134830832759864.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/clarity-feat-foxes/1440861402?i=1440861976&uo=4",
+        "evidenceLabel": "Clarity",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1440861402",
+        "appleArtistId": "368433979",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/epos/1440861402",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Zedd"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:14:43.982Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/97/ab/3e/97ab3e62-d169-3cb3-fef1-8ccd833d6201/mzaf_8741134830832759864.plus.aac.p.m4a",
+          "sha256": "b0c91bf26b6d7a90ef770bed612d0ddc1b1e8913f3f4860332eed2b3983e76f1",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ae4fcc2aca47e37c83c7da1e42082b3a870041a84b0d9fb9eb965da85777faaf",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.274547418012355,
+          "checkedAt": "2026-12-18T05:14:43.982Z",
+          "recordingId": "apple_music:1440861988",
+          "artist": "Zedd",
+          "song": "Epos",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/97/ab/3e/97ab3e62-d169-3cb3-fef1-8ccd833d6201/mzaf_8741134830832759864.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "10fabe3f7df52ee5c3dd424648f015891d96c4845f6b8f3107394eedc50ed20d",
+          "playbackRate": 3
+        },
+        "metadataSha256": "5721e6bcab1e95bbf62628f66e7723aaff3c6f5a0d2dc87a6f20ca20ec1738f1",
+        "anchorRecordingId": "apple_music:1440861976",
+        "anchorArtistName": "Zedd",
+        "anchorTrackName": "Clarity"
+      }
+    },
+    {
+      "row": {
+        "style": "electro_house",
+        "artist": "Dlobo",
+        "song": "Zephonite Got Spyci",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c0/19/16/c019164d-8cd3-9f99-ceb0-83ae5f3100c9/mzaf_14929427976869557089.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/d5/62/3f/mzi.hyohxmnj.jpg/600x600bb.jpg",
+        "release_date": "2007-09-01",
+        "duration_sec": "391.726",
+        "artist_genre": "electro house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/zephonite-got-spyci/353924018",
+        "source_url": "https://music.apple.com/us/album/zephonite-got-spyci/353924018?i=353926237&uo=4",
+        "recording_id": "apple_music:353926237",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electro_house",
+        "artist": "Dlobo",
+        "song": "Zephonite Got Spyci",
+        "recordingUrl": "https://music.apple.com/us/album/zephonite-got-spyci/353924018?i=353926237&uo=4",
+        "recordingId": "apple_music:353926237",
+        "provider": "apple_music",
+        "appleTrackId": "353926237",
+        "releaseTitle": "Electro House",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c0/19/16/c019164d-8cd3-9f99-ceb0-83ae5f3100c9/mzaf_14929427976869557089.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/zephonite-got-spyci/353924018",
+        "evidenceLabel": "Apple Music · Electro House",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "353924018",
+        "appleArtistId": "266480605",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/zephonite-got-spyci/353924018",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dlobo"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:04:49.191Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c0/19/16/c019164d-8cd3-9f99-ceb0-83ae5f3100c9/mzaf_14929427976869557089.plus.aac.p.m4a",
+          "sha256": "40b2ff50013c69d5307baceb31bde74f298a2eccecb2a1a3b5c115663d6cdd9e",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "cee8453001344a5912732ba632acbafdc300976e6285b2ab909e46a8a4a2feba",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1585231789843378,
+          "checkedAt": "2026-12-18T05:04:49.191Z",
+          "recordingId": "apple_music:353926237",
+          "artist": "Dlobo",
+          "song": "Zephonite Got Spyci",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c0/19/16/c019164d-8cd3-9f99-ceb0-83ae5f3100c9/mzaf_14929427976869557089.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9d837a8a480cd0fbcb34f7e6e168fe3e6a96e16cf97d253b7ea3b18afa082345",
+          "playbackRate": 3
+        },
+        "metadataSha256": "8afb0ba9ef9ad84ed2db2f9748f605568eaba2e6729f42a6ded67379c4a61620"
+      }
+    },
+    {
+      "row": {
+        "style": "electro_house",
+        "artist": "Pierandrea the Professor",
+        "song": "Back to Discoteque",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/99/d4/da/99d4dad8-0aef-efda-8fba-9e33b12bbe6d/mzaf_3291958101721568932.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/3a/f7/26/mzi.magtgblq.jpg/600x600bb.jpg",
+        "release_date": "2006-05-05",
+        "duration_sec": "299.333",
+        "artist_genre": "electro house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/back-to-discoteque/392569504",
+        "source_url": "https://music.apple.com/us/album/back-to-discoteque/392569504?i=392569547&uo=4",
+        "recording_id": "apple_music:392569547",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electro_house",
+        "artist": "Pierandrea the Professor",
+        "song": "Back to Discoteque",
+        "recordingUrl": "https://music.apple.com/us/album/back-to-discoteque/392569504?i=392569547&uo=4",
+        "recordingId": "apple_music:392569547",
+        "provider": "apple_music",
+        "appleTrackId": "392569547",
+        "releaseTitle": "Electro House (Vol.1)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/99/d4/da/99d4dad8-0aef-efda-8fba-9e33b12bbe6d/mzaf_3291958101721568932.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/back-to-discoteque/392569504",
+        "evidenceLabel": "Apple Music · Electro House (Vol.1)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "392569504",
+        "appleArtistId": "44974906",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/back-to-discoteque/392569504",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Pierandrea the Professor"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:04:54.375Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/99/d4/da/99d4dad8-0aef-efda-8fba-9e33b12bbe6d/mzaf_3291958101721568932.plus.aac.p.m4a",
+          "sha256": "50ff5a6a33fb1e9afde3cdfb5fd89e4376fc3e2ddb000c816c40f9c185a33bd5",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ab7ebbdfa9f57333e3bf914ff1cf74e148c03f33fa6f7819b71318ea4b3c3715",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.286899197003144,
+          "checkedAt": "2026-12-18T05:04:54.375Z",
+          "recordingId": "apple_music:392569547",
+          "artist": "Pierandrea the Professor",
+          "song": "Back to Discoteque",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/99/d4/da/99d4dad8-0aef-efda-8fba-9e33b12bbe6d/mzaf_3291958101721568932.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d94d0816767143d4201d1a12cfe9b12c749b0d30421cd07e17b68113d2d1e451",
+          "playbackRate": 3
+        },
+        "metadataSha256": "fd220c069b71b3588b77c69b8ba2ecf8ed1d38967d9e9c1e9bb639e89fd835c7"
+      }
+    },
+    {
+      "row": {
+        "style": "electro_house",
+        "artist": "Costin 105",
+        "song": "Super Luigi",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c3/22/35/c32235b1-732e-21f1-8cfe-632607d49109/mzaf_1924889318539894998.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/96/7d/04/mzi.ysrulnwe.jpg/600x600bb.jpg",
+        "release_date": "2010-08-25",
+        "duration_sec": "514.025",
+        "artist_genre": "electro house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/super-luigi/478287146",
+        "source_url": "https://music.apple.com/us/album/super-luigi/478287146?i=478287316&uo=4",
+        "recording_id": "apple_music:478287316",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electro_house",
+        "artist": "Costin 105",
+        "song": "Super Luigi",
+        "recordingUrl": "https://music.apple.com/us/album/super-luigi/478287146?i=478287316&uo=4",
+        "recordingId": "apple_music:478287316",
+        "provider": "apple_music",
+        "appleTrackId": "478287316",
+        "releaseTitle": "Electro House (11)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c3/22/35/c32235b1-732e-21f1-8cfe-632607d49109/mzaf_1924889318539894998.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/super-luigi/478287146",
+        "evidenceLabel": "Apple Music · Electro House (11)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "478287146",
+        "appleArtistId": "387584640",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/super-luigi/478287146",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Costin 105"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:04:52.559Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c3/22/35/c32235b1-732e-21f1-8cfe-632607d49109/mzaf_1924889318539894998.plus.aac.p.m4a",
+          "sha256": "36095f185ec92da4958e733fc3755b5f599303ad36a309cacfaf7b640fb12958",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "50705fedb98a954686141288ed924dace4a14d542762c8249625abd99aae3b40",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2536831699845195,
+          "checkedAt": "2026-12-18T05:04:52.559Z",
+          "recordingId": "apple_music:478287316",
+          "artist": "Costin 105",
+          "song": "Super Luigi",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c3/22/35/c32235b1-732e-21f1-8cfe-632607d49109/mzaf_1924889318539894998.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "78db78359d18db032ffc9e72e4ec92b91705593ba0682f0fe8ac6f5bdd76b386",
+          "playbackRate": 3
+        },
+        "metadataSha256": "fd220c069b71b3588b77c69b8ba2ecf8ed1d38967d9e9c1e9bb639e89fd835c7"
+      }
+    },
+    {
+      "row": {
+        "style": "electro_house",
+        "artist": "DJ Royce",
+        "song": "Scified",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/fe/c1/64/fec164ea-6216-cbba-83a6-a862f623670f/mzaf_9398243416077596838.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/96/7d/04/mzi.ysrulnwe.jpg/600x600bb.jpg",
+        "release_date": "2010-02-16",
+        "duration_sec": "457.0",
+        "artist_genre": "electro house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/scified/478287146",
+        "source_url": "https://music.apple.com/us/album/scified/478287146?i=478287318&uo=4",
+        "recording_id": "apple_music:478287318",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electro_house",
+        "artist": "DJ Royce",
+        "song": "Scified",
+        "recordingUrl": "https://music.apple.com/us/album/scified/478287146?i=478287318&uo=4",
+        "recordingId": "apple_music:478287318",
+        "provider": "apple_music",
+        "appleTrackId": "478287318",
+        "releaseTitle": "Electro House (11)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/fe/c1/64/fec164ea-6216-cbba-83a6-a862f623670f/mzaf_9398243416077596838.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/scified/478287146",
+        "evidenceLabel": "Apple Music · Electro House (11)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "478287146",
+        "appleArtistId": "253243087",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/scified/478287146",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Royce"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:04:49.839Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/fe/c1/64/fec164ea-6216-cbba-83a6-a862f623670f/mzaf_9398243416077596838.plus.aac.p.m4a",
+          "sha256": "32b9b189acaa49a5f15951c1c4bb7150d932bb1aa060ad7d8f3480610d1e4a50",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "50705fedb98a954686141288ed924dace4a14d542762c8249625abd99aae3b40",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2801927270310753,
+          "checkedAt": "2026-12-18T05:04:49.839Z",
+          "recordingId": "apple_music:478287318",
+          "artist": "DJ Royce",
+          "song": "Scified",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/fe/c1/64/fec164ea-6216-cbba-83a6-a862f623670f/mzaf_9398243416077596838.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5ea71354cfb5238fa4e494ece8e9d580a2b590d23e69a554d945430f2f046e03",
+          "playbackRate": 3
+        },
+        "metadataSha256": "fd220c069b71b3588b77c69b8ba2ecf8ed1d38967d9e9c1e9bb639e89fd835c7"
+      }
+    },
+    {
+      "row": {
+        "style": "electro_house",
+        "artist": "DJ Farouche",
+        "song": "Tribia",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/43/31/50/433150b0-891c-3a86-2cf7-80bb702d1655/mzaf_4159236327065851569.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/96/7d/04/mzi.ysrulnwe.jpg/600x600bb.jpg",
+        "release_date": "2010-03-29",
+        "duration_sec": "461.395",
+        "artist_genre": "electro house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/tribia/478287146",
+        "source_url": "https://music.apple.com/us/album/tribia/478287146?i=478287319&uo=4",
+        "recording_id": "apple_music:478287319",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electro_house",
+        "artist": "DJ Farouche",
+        "song": "Tribia",
+        "recordingUrl": "https://music.apple.com/us/album/tribia/478287146?i=478287319&uo=4",
+        "recordingId": "apple_music:478287319",
+        "provider": "apple_music",
+        "appleTrackId": "478287319",
+        "releaseTitle": "Electro House (11)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/43/31/50/433150b0-891c-3a86-2cf7-80bb702d1655/mzaf_4159236327065851569.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/tribia/478287146",
+        "evidenceLabel": "Apple Music · Electro House (11)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "478287146",
+        "appleArtistId": "330161872",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/tribia/478287146",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Farouche"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:04:50.173Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/43/31/50/433150b0-891c-3a86-2cf7-80bb702d1655/mzaf_4159236327065851569.plus.aac.p.m4a",
+          "sha256": "e964ed382bee4474d1f19589245ed67ab92c39f5ba10d407aa88e0f434ddc29c",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "50705fedb98a954686141288ed924dace4a14d542762c8249625abd99aae3b40",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.160985233004221,
+          "checkedAt": "2026-12-18T05:04:50.173Z",
+          "recordingId": "apple_music:478287319",
+          "artist": "DJ Farouche",
+          "song": "Tribia",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/43/31/50/433150b0-891c-3a86-2cf7-80bb702d1655/mzaf_4159236327065851569.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "32c5bf233ce52af61405245b07a0c91e8cfac588d2a44e9e834255bcdb100422",
+          "playbackRate": 3
+        },
+        "metadataSha256": "fd220c069b71b3588b77c69b8ba2ecf8ed1d38967d9e9c1e9bb639e89fd835c7"
+      }
+    },
+    {
+      "row": {
+        "style": "electro_house",
+        "artist": "Total Sound",
+        "song": "How Good is Love",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/0b/ae/a5/0baea589-0495-2075-258a-329c7e0f3798/mzaf_13565672358079780466.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/96/7d/04/mzi.ysrulnwe.jpg/600x600bb.jpg",
+        "release_date": "2010-03-15",
+        "duration_sec": "420.0",
+        "artist_genre": "electro house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/how-good-is-love/478287146",
+        "source_url": "https://music.apple.com/us/album/how-good-is-love/478287146?i=478287321&uo=4",
+        "recording_id": "apple_music:478287321",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electro_house",
+        "artist": "Total Sound",
+        "song": "How Good is Love",
+        "recordingUrl": "https://music.apple.com/us/album/how-good-is-love/478287146?i=478287321&uo=4",
+        "recordingId": "apple_music:478287321",
+        "provider": "apple_music",
+        "appleTrackId": "478287321",
+        "releaseTitle": "Electro House (11)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/0b/ae/a5/0baea589-0495-2075-258a-329c7e0f3798/mzaf_13565672358079780466.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/how-good-is-love/478287146",
+        "evidenceLabel": "Apple Music · Electro House (11)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "478287146",
+        "appleArtistId": "334098284",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/how-good-is-love/478287146",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Total Sound"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:04:52.654Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/0b/ae/a5/0baea589-0495-2075-258a-329c7e0f3798/mzaf_13565672358079780466.plus.aac.p.m4a",
+          "sha256": "7c0e4c4a1261b5d2744a926ea419a3e4a63d4878b6226488212f0637ed9a3e1a",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "50705fedb98a954686141288ed924dace4a14d542762c8249625abd99aae3b40",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.288369832021616,
+          "checkedAt": "2026-12-18T05:04:52.654Z",
+          "recordingId": "apple_music:478287321",
+          "artist": "Total Sound",
+          "song": "How Good is Love",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/0b/ae/a5/0baea589-0495-2075-258a-329c7e0f3798/mzaf_13565672358079780466.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4c8920d1f49682f853fea7598ffb8ab71df1ada018c65877a1b017059ff5c632",
+          "playbackRate": 3
+        },
+        "metadataSha256": "fd220c069b71b3588b77c69b8ba2ecf8ed1d38967d9e9c1e9bb639e89fd835c7"
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-18T03:30:59.289Z",
+  "checkedAt": "2026-12-18T05:14:43.982Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:590419082",

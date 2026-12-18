@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "uk_garage",
-  "checkedAt": "2026-12-18T03:26:51.749Z",
+  "checkedAt": "2026-12-18T04:58:49.112Z",
   "records": [
     {
       "row": {
@@ -4421,6 +4421,99 @@
           "observedAt": "2026-12-18T03:19:01.547Z",
           "sha256": "db96f7151001e36cbba06fb8822c794f94e2002678f86c34588d525c31b1fb4f"
         }
+      }
+    },
+    {
+      "row": {
+        "style": "uk_garage",
+        "artist": "MPH",
+        "song": "California",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/50/a2/8d/50a28db9-5e97-ef10-c16e-4dbf2cdc4e5f/mzaf_8377350975093166245.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/31/54/17/315417f4-c533-21f9-7257-ed65f29c16ad/cover.jpg/600x600bb.jpg",
+        "release_date": "2023-02-03",
+        "duration_sec": "187.765",
+        "artist_genre": "uk garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/doubt/1691425431?i=1691425442&uo=4",
+        "source_url": "https://music.apple.com/us/album/california/1691425431?i=1691425554&uo=4",
+        "recording_id": "apple_music:1691425554",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "uk_garage",
+        "artist": "MPH",
+        "song": "California",
+        "recordingUrl": "https://music.apple.com/us/album/california/1691425431?i=1691425554&uo=4",
+        "recordingId": "apple_music:1691425554",
+        "provider": "apple_music",
+        "appleTrackId": "1691425554",
+        "releaseTitle": "132.00Fm",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/50/a2/8d/50a28db9-5e97-ef10-c16e-4dbf2cdc4e5f/mzaf_8377350975093166245.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/doubt/1691425431?i=1691425442&uo=4",
+        "evidenceLabel": "132.00Fm",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1691425431",
+        "appleArtistId": "465495678",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/california/1691425431",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "MPH"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:49.112Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/50/a2/8d/50a28db9-5e97-ef10-c16e-4dbf2cdc4e5f/mzaf_8377350975093166245.plus.aac.p.m4a",
+          "sha256": "e4119d506b68ebc65ac2048f61fe4152172dbb8ed11d12d0f6268bf1844884c4",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4ea090b95316b6172dc1682b74e8321e0f782fd137666e47c7ab12a41990af6c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3300421459916723,
+          "checkedAt": "2026-12-18T04:58:49.112Z",
+          "recordingId": "apple_music:1691425554",
+          "artist": "MPH",
+          "song": "California",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/50/a2/8d/50a28db9-5e97-ef10-c16e-4dbf2cdc4e5f/mzaf_8377350975093166245.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1eb95267e565367c4f8c823386276f873c9e79d616698656ff43453cfcaf58bb",
+          "playbackRate": 3
+        },
+        "metadataSha256": "8430e72a79b74063f1a13978b82d12a9d02d046a13474014d80ce8f935c012f8",
+        "anchorRecordingId": "apple_music:1691425442",
+        "anchorArtistName": "MPH",
+        "anchorTrackName": "Doubt"
       }
     }
   ],

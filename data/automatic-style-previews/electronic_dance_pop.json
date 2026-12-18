@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "electronic_dance_pop",
-  "checkedAt": "2026-12-18T03:24:39.499Z",
+  "checkedAt": "2026-12-18T04:59:48.804Z",
   "records": [
     {
       "row": {
@@ -1470,6 +1470,871 @@
         "anchorRecordingId": "apple_music:922876189",
         "anchorArtistName": "Calvin Harris",
         "anchorTrackName": "Summer"
+      }
+    },
+    {
+      "row": {
+        "style": "electronic_dance_pop",
+        "artist": "Jax Jones & RAYE",
+        "song": "You Don't Know Me",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c8/64/95/c86495cf-1976-f75b-5fbf-72dd6bb92ca7/mzaf_13628301921850110116.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/19/36/e8/1936e800-9df0-22e8-15e9-633f5a72e67f/16UMGIM78919.rgb.jpg/600x600bb.jpg",
+        "release_date": "2016-12-09",
+        "duration_sec": "213.947",
+        "artist_genre": "electronic dance pop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/dance-pop-essentials/pl.76388080f1ea43959c8a4282fd44392f",
+        "source_url": "https://music.apple.com/us/album/you-dont-know-me/1445027410?i=1445027580&uo=4",
+        "recording_id": "apple_music:1445027580",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electronic_dance_pop",
+        "artist": "Jax Jones & RAYE",
+        "song": "You Don't Know Me",
+        "recordingUrl": "https://music.apple.com/us/album/you-dont-know-me/1445027410?i=1445027580&uo=4",
+        "recordingId": "apple_music:1445027580",
+        "provider": "apple_music",
+        "appleTrackId": "1445027580",
+        "releaseTitle": "You Don't Know Me - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c8/64/95/c86495cf-1976-f75b-5fbf-72dd6bb92ca7/mzaf_13628301921850110116.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/dance-pop-essentials/pl.76388080f1ea43959c8a4282fd44392f",
+        "evidenceLabel": "Apple Music Dance · Dance Pop Essentials · You Don't Know Me",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1445027410",
+        "appleArtistId": "1201228278",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/you-dont-know-me/1445027410",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Jax Jones & RAYE"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:56:08.849Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c8/64/95/c86495cf-1976-f75b-5fbf-72dd6bb92ca7/mzaf_13628301921850110116.plus.aac.p.m4a",
+          "sha256": "7ab24f99cbaefa7368fc5b9eba50e156c564efbf67938a1021c67ac72ab728af",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "524e8f65f7da33dfde7bf8486a67a36d442195ea8c625509655a9bc86f9f0dc6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3562173849822656,
+          "checkedAt": "2026-12-18T04:56:08.849Z",
+          "recordingId": "apple_music:1445027580",
+          "artist": "Jax Jones & RAYE",
+          "song": "You Don't Know Me",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c8/64/95/c86495cf-1976-f75b-5fbf-72dd6bb92ca7/mzaf_13628301921850110116.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9ec260491f9f0d47b8b436c637dbc273eb07ea72206221e81b7ad690aa520159",
+          "playbackRate": 3
+        },
+        "metadataSha256": "6e818974142d6add568c291bad2076a469f67c433fbae1c30c0c3be7d6f6c665",
+        "playlist": {
+          "name": "Dance Pop Essentials",
+          "position": 19,
+          "url": "https://music.apple.com/us/song/you-dont-know-me/1445027580",
+          "observedAt": "2026-12-18T04:27:59.793Z",
+          "sha256": "06f6dca4d863d03682193c4424fe48f3f651f6d61b6aea8d58ba9c34abbd4534"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "electronic_dance_pop",
+        "artist": "MEDUZA & Goodboys",
+        "song": "Piece Of Your Heart",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ea/0d/66/ea0d6676-fc6c-ec92-2c70-80757bbb6f04/mzaf_3503388881503089278.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/73/91/91/73919124-0dc7-df05-e978-c1481d0ef44e/18UMGIM85201.rgb.jpg/600x600bb.jpg",
+        "release_date": "2019-02-01",
+        "duration_sec": "152.913",
+        "artist_genre": "electronic dance pop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/dance-pop-essentials/pl.76388080f1ea43959c8a4282fd44392f",
+        "source_url": "https://music.apple.com/us/album/piece-of-your-heart/1449911562?i=1449911564&uo=4",
+        "recording_id": "apple_music:1449911564",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electronic_dance_pop",
+        "artist": "MEDUZA & Goodboys",
+        "song": "Piece Of Your Heart",
+        "recordingUrl": "https://music.apple.com/us/album/piece-of-your-heart/1449911562?i=1449911564&uo=4",
+        "recordingId": "apple_music:1449911564",
+        "provider": "apple_music",
+        "appleTrackId": "1449911564",
+        "releaseTitle": "Piece Of Your Heart - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ea/0d/66/ea0d6676-fc6c-ec92-2c70-80757bbb6f04/mzaf_3503388881503089278.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/dance-pop-essentials/pl.76388080f1ea43959c8a4282fd44392f",
+        "evidenceLabel": "Apple Music Dance · Dance Pop Essentials · Piece Of Your Heart",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1449911562",
+        "appleArtistId": "1449138676",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/piece-of-your-heart/1449911562",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "MEDUZA & Goodboys"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:56:14.443Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ea/0d/66/ea0d6676-fc6c-ec92-2c70-80757bbb6f04/mzaf_3503388881503089278.plus.aac.p.m4a",
+          "sha256": "3a6cba096fc1c80d398033b3b8370028df227d8cd08f6032dc6c526e62196c93",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a354b94744c1306832c02ddf93b20188325de7e558b65c3e88e4bd664ea5a40c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2421447849953835,
+          "checkedAt": "2026-12-18T04:56:14.443Z",
+          "recordingId": "apple_music:1449911564",
+          "artist": "MEDUZA & Goodboys",
+          "song": "Piece Of Your Heart",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ea/0d/66/ea0d6676-fc6c-ec92-2c70-80757bbb6f04/mzaf_3503388881503089278.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9be68dc32ff622870c0b62362ffe0ae29156c25f74053e3bb4a9ae2c56159756",
+          "playbackRate": 3
+        },
+        "metadataSha256": "6e818974142d6add568c291bad2076a469f67c433fbae1c30c0c3be7d6f6c665",
+        "playlist": {
+          "name": "Dance Pop Essentials",
+          "position": 41,
+          "url": "https://music.apple.com/us/song/piece-of-your-heart/1449911564",
+          "observedAt": "2026-12-18T04:27:59.793Z",
+          "sha256": "06f6dca4d863d03682193c4424fe48f3f651f6d61b6aea8d58ba9c34abbd4534"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "electronic_dance_pop",
+        "artist": "Zedd",
+        "song": "Straight Into The Fire",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/15/bb/e3/15bbe300-ffe5-eefd-2692-dc95900d063e/mzaf_17369373223876967841.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/2d/b6/57/2db6571e-c770-ee80-7567-f8cb94a6f370/15UMGIM20773.rgb.jpg/600x600bb.jpg",
+        "release_date": "2015-05-18",
+        "duration_sec": "221.533",
+        "artist_genre": "electronic dance pop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/br/album/i-want-you-to-know-feat-selena-gomez/1470706630?i=1470706637&uo=4",
+        "source_url": "https://music.apple.com/de/album/straight-into-the-fire/1470706630?i=1470706913&uo=4",
+        "recording_id": "apple_music:1470706913",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electronic_dance_pop",
+        "artist": "Zedd",
+        "song": "Straight Into The Fire",
+        "recordingUrl": "https://music.apple.com/de/album/straight-into-the-fire/1470706630?i=1470706913&uo=4",
+        "recordingId": "apple_music:1470706913",
+        "provider": "apple_music",
+        "appleTrackId": "1470706913",
+        "releaseTitle": "True Colors",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/15/bb/e3/15bbe300-ffe5-eefd-2692-dc95900d063e/mzaf_17369373223876967841.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/br/album/i-want-you-to-know-feat-selena-gomez/1470706630?i=1470706637&uo=4",
+        "evidenceLabel": "True Colors",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1470706630",
+        "appleArtistId": "368433979",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/de/album/straight-into-the-fire/1470706630",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Zedd"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:28:26.824Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/15/bb/e3/15bbe300-ffe5-eefd-2692-dc95900d063e/mzaf_17369373223876967841.plus.aac.p.m4a",
+          "sha256": "03baf93d3e3a62ce012862d8e020cfcb5a18de691fcc897a5c07283a9d0a30ac",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9763bce820b4bfc37ea59daabb81e209f4c80dd6bce0ec6db0abcf61a05cd5b1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.24952427866295,
+          "checkedAt": "2026-12-18T04:28:26.824Z",
+          "recordingId": "apple_music:1470706913",
+          "artist": "Zedd",
+          "song": "Straight Into The Fire",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/15/bb/e3/15bbe300-ffe5-eefd-2692-dc95900d063e/mzaf_17369373223876967841.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7a290bb4204190497376a5fdb192d00f68e4475fb834f2d96c2699308c6121b9",
+          "playbackRate": 2
+        },
+        "metadataSha256": "c719b452990e9660703c70eb7d5525a77063b3d44a9880959ddf7e7e8293e61b",
+        "anchorRecordingId": "apple_music:1470706637",
+        "anchorArtistName": "Zedd",
+        "anchorTrackName": "I Want You To Know"
+      }
+    },
+    {
+      "row": {
+        "style": "electronic_dance_pop",
+        "artist": "Zedd",
+        "song": "Daisy",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9b/cc/bd/9bccbd5b-a23e-aec2-225a-a2894fcbd54e/mzaf_12828742036812435825.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/2d/b6/57/2db6571e-c770-ee80-7567-f8cb94a6f370/15UMGIM20773.rgb.jpg/600x600bb.jpg",
+        "release_date": "2015-05-18",
+        "duration_sec": "174.413",
+        "artist_genre": "electronic dance pop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/br/album/i-want-you-to-know-feat-selena-gomez/1470706630?i=1470706637&uo=4",
+        "source_url": "https://music.apple.com/de/album/daisy/1470706630?i=1470706948&uo=4",
+        "recording_id": "apple_music:1470706948",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electronic_dance_pop",
+        "artist": "Zedd",
+        "song": "Daisy",
+        "recordingUrl": "https://music.apple.com/de/album/daisy/1470706630?i=1470706948&uo=4",
+        "recordingId": "apple_music:1470706948",
+        "provider": "apple_music",
+        "appleTrackId": "1470706948",
+        "releaseTitle": "True Colors",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9b/cc/bd/9bccbd5b-a23e-aec2-225a-a2894fcbd54e/mzaf_12828742036812435825.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/br/album/i-want-you-to-know-feat-selena-gomez/1470706630?i=1470706637&uo=4",
+        "evidenceLabel": "True Colors",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1470706630",
+        "appleArtistId": "368433979",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/de/album/daisy/1470706630",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Zedd"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:48.804Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9b/cc/bd/9bccbd5b-a23e-aec2-225a-a2894fcbd54e/mzaf_12828742036812435825.plus.aac.p.m4a",
+          "sha256": "fa69a05594096179ec5e1710ec9d962c530f18951b016c13591fe9616ef7aba3",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9763bce820b4bfc37ea59daabb81e209f4c80dd6bce0ec6db0abcf61a05cd5b1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1927468509965204,
+          "checkedAt": "2026-12-18T04:59:48.804Z",
+          "recordingId": "apple_music:1470706948",
+          "artist": "Zedd",
+          "song": "Daisy",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9b/cc/bd/9bccbd5b-a23e-aec2-225a-a2894fcbd54e/mzaf_12828742036812435825.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4063600a3ba4d91cf5f6105b19ae8dd2cbc59a04e8494abce1a7b7bd77919a4c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "c719b452990e9660703c70eb7d5525a77063b3d44a9880959ddf7e7e8293e61b",
+        "anchorRecordingId": "apple_music:1470706637",
+        "anchorArtistName": "Zedd",
+        "anchorTrackName": "I Want You To Know"
+      }
+    },
+    {
+      "row": {
+        "style": "electronic_dance_pop",
+        "artist": "The Weeknd",
+        "song": "Blinding Lights",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/17/b4/8f/17b48f9a-0b93-6bb8-fe1d-3a16623c2cfb/mzaf_9560252727299052414.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a6/6e/bf/a66ebf79-5008-8948-b352-a790fc87446b/19UM1IM04638.rgb.jpg/600x600bb.jpg",
+        "release_date": "2019-11-29",
+        "duration_sec": "201.57",
+        "artist_genre": "electronic dance pop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/dance-pop-essentials/pl.76388080f1ea43959c8a4282fd44392f",
+        "source_url": "https://music.apple.com/us/album/blinding-lights/1488408555?i=1488408568&uo=4",
+        "recording_id": "apple_music:1488408568",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electronic_dance_pop",
+        "artist": "The Weeknd",
+        "song": "Blinding Lights",
+        "recordingUrl": "https://music.apple.com/us/album/blinding-lights/1488408555?i=1488408568&uo=4",
+        "recordingId": "apple_music:1488408568",
+        "provider": "apple_music",
+        "appleTrackId": "1488408568",
+        "releaseTitle": "Blinding Lights - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/17/b4/8f/17b48f9a-0b93-6bb8-fe1d-3a16623c2cfb/mzaf_9560252727299052414.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/dance-pop-essentials/pl.76388080f1ea43959c8a4282fd44392f",
+        "evidenceLabel": "Apple Music Dance · Dance Pop Essentials · Blinding Lights",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1488408555",
+        "appleArtistId": "479756766",
+        "applePrimaryGenre": "R&B/Soul",
+        "metadataUrl": "https://music.apple.com/us/album/blinding-lights/1488408555",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "The Weeknd"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:56:08.232Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/17/b4/8f/17b48f9a-0b93-6bb8-fe1d-3a16623c2cfb/mzaf_9560252727299052414.plus.aac.p.m4a",
+          "sha256": "32ce1088dca74d383b3ebba5023471137477bd9e6fe719bf38a388d7113e5742",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "419cbb9867e700f9dc11cc0c96ce2c2d15418b628b9ee55c2aa389b51d2e0900",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.302272744012382,
+          "checkedAt": "2026-12-18T04:56:08.232Z",
+          "recordingId": "apple_music:1488408568",
+          "artist": "The Weeknd",
+          "song": "Blinding Lights",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/17/b4/8f/17b48f9a-0b93-6bb8-fe1d-3a16623c2cfb/mzaf_9560252727299052414.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9a9b8fac6708381bc4b2749420ca16f3110ede43a0ec58771260a56309fb947e",
+          "playbackRate": 3
+        },
+        "metadataSha256": "6e818974142d6add568c291bad2076a469f67c433fbae1c30c0c3be7d6f6c665",
+        "playlist": {
+          "name": "Dance Pop Essentials",
+          "position": 3,
+          "url": "https://music.apple.com/us/song/blinding-lights/1488408568",
+          "observedAt": "2026-12-18T04:27:59.793Z",
+          "sha256": "06f6dca4d863d03682193c4424fe48f3f651f6d61b6aea8d58ba9c34abbd4534"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "electronic_dance_pop",
+        "artist": "Lady Gaga & Ariana Grande",
+        "song": "Rain On Me",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/52/63/c4/5263c44d-04c6-a6b8-dbe2-3cebdb7f4445/mzaf_16942108133093318443.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/5d/4d/f9/5d4df96a-e95e-2fe9-404a-5d570513762d/20UMGIM15390.rgb.jpg/600x600bb.jpg",
+        "release_date": "2020-05-22",
+        "duration_sec": "182.203",
+        "artist_genre": "electronic dance pop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/dance-pop-essentials/pl.76388080f1ea43959c8a4282fd44392f",
+        "source_url": "https://music.apple.com/us/album/rain-on-me/1500951604?i=1500952424&uo=4",
+        "recording_id": "apple_music:1500952424",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electronic_dance_pop",
+        "artist": "Lady Gaga & Ariana Grande",
+        "song": "Rain On Me",
+        "recordingUrl": "https://music.apple.com/us/album/rain-on-me/1500951604?i=1500952424&uo=4",
+        "recordingId": "apple_music:1500952424",
+        "provider": "apple_music",
+        "appleTrackId": "1500952424",
+        "releaseTitle": "Chromatica",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/52/63/c4/5263c44d-04c6-a6b8-dbe2-3cebdb7f4445/mzaf_16942108133093318443.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/dance-pop-essentials/pl.76388080f1ea43959c8a4282fd44392f",
+        "evidenceLabel": "Apple Music Dance · Dance Pop Essentials · Rain On Me",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1500951604",
+        "appleArtistId": "277293880",
+        "applePrimaryGenre": "Pop",
+        "metadataUrl": "https://music.apple.com/us/album/rain-on-me/1500951604",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Lady Gaga & Ariana Grande"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:56:12.871Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/52/63/c4/5263c44d-04c6-a6b8-dbe2-3cebdb7f4445/mzaf_16942108133093318443.plus.aac.p.m4a",
+          "sha256": "bc0abf33f8b4d678f7408546cd8fb2a92a25523236694834316b26330c4cc721",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.016508,
+            "pcmBytes": 10589824
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4c05c04b2c8f523ee558faef70287a64940c4eda48379e1dffd5538bc3ff17e9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.300928084972075,
+          "checkedAt": "2026-12-18T04:56:12.871Z",
+          "recordingId": "apple_music:1500952424",
+          "artist": "Lady Gaga & Ariana Grande",
+          "song": "Rain On Me",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/52/63/c4/5263c44d-04c6-a6b8-dbe2-3cebdb7f4445/mzaf_16942108133093318443.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3fa437e1936f0f940697746f2bb703edbdd2ff832294a5c0c7b2c9d1bf5c1f50",
+          "playbackRate": 3
+        },
+        "metadataSha256": "6e818974142d6add568c291bad2076a469f67c433fbae1c30c0c3be7d6f6c665",
+        "playlist": {
+          "name": "Dance Pop Essentials",
+          "position": 39,
+          "url": "https://music.apple.com/us/song/rain-on-me/1500952424",
+          "observedAt": "2026-12-18T04:27:59.793Z",
+          "sha256": "06f6dca4d863d03682193c4424fe48f3f651f6d61b6aea8d58ba9c34abbd4534"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "electronic_dance_pop",
+        "artist": "Beyoncé",
+        "song": "BREAK MY SOUL",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fa/60/b4/fa60b48b-5906-0a64-6853-92b5c648c953/mzaf_1241862116086704234.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/05/05/f3/0505f338-9873-feb4-af7f-27a470405e5f/196589246974.jpg/600x600bb.jpg",
+        "release_date": "2022-06-21",
+        "duration_sec": "278.282",
+        "artist_genre": "electronic dance pop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/dance-pop-essentials/pl.76388080f1ea43959c8a4282fd44392f",
+        "source_url": "https://music.apple.com/us/album/break-my-soul/1630005298?i=1630005854&uo=4",
+        "recording_id": "apple_music:1630005854",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electronic_dance_pop",
+        "artist": "Beyoncé",
+        "song": "BREAK MY SOUL",
+        "recordingUrl": "https://music.apple.com/us/album/break-my-soul/1630005298?i=1630005854&uo=4",
+        "recordingId": "apple_music:1630005854",
+        "provider": "apple_music",
+        "appleTrackId": "1630005854",
+        "releaseTitle": "RENAISSANCE",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fa/60/b4/fa60b48b-5906-0a64-6853-92b5c648c953/mzaf_1241862116086704234.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/dance-pop-essentials/pl.76388080f1ea43959c8a4282fd44392f",
+        "evidenceLabel": "Apple Music Dance · Dance Pop Essentials · BREAK MY SOUL",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1630005298",
+        "appleArtistId": "1419227",
+        "applePrimaryGenre": "Pop",
+        "metadataUrl": "https://music.apple.com/us/album/break-my-soul/1630005298",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Beyoncé"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:56:11.157Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fa/60/b4/fa60b48b-5906-0a64-6853-92b5c648c953/mzaf_1241862116086704234.plus.aac.p.m4a",
+          "sha256": "9ddd540edcb36746bcc69496977935eda1786264244066ae9f43886a5b90c1c0",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.016984,
+            "pcmBytes": 10589992
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "50efe8d7ed7847802f6a752768811fe8da60f890dbdbed683b5ceb46d5923cf8",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3812380069669206,
+          "checkedAt": "2026-12-18T04:56:11.157Z",
+          "recordingId": "apple_music:1630005854",
+          "artist": "Beyoncé",
+          "song": "BREAK MY SOUL",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fa/60/b4/fa60b48b-5906-0a64-6853-92b5c648c953/mzaf_1241862116086704234.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e635329fe78abe632670caa1cd5042f2a40bad723062ea7e702476d43e89f799",
+          "playbackRate": 3
+        },
+        "metadataSha256": "6e818974142d6add568c291bad2076a469f67c433fbae1c30c0c3be7d6f6c665",
+        "playlist": {
+          "name": "Dance Pop Essentials",
+          "position": 12,
+          "url": "https://music.apple.com/us/song/break-my-soul/1630005854",
+          "observedAt": "2026-12-18T04:27:59.793Z",
+          "sha256": "06f6dca4d863d03682193c4424fe48f3f651f6d61b6aea8d58ba9c34abbd4534"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "electronic_dance_pop",
+        "artist": "Cher",
+        "song": "Believe",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bf/6f/65/bf6f6594-062b-ac87-64eb-d7e47222dd1a/mzaf_14068287102206560712.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/3e/95/6a/3e956a6c-e821-078b-c02b-1ce5ee0db373/5054197881749.jpg/600x600bb.jpg",
+        "release_date": "1998-10-19",
+        "duration_sec": "239.027",
+        "artist_genre": "electronic dance pop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/dance-pop-essentials/pl.76388080f1ea43959c8a4282fd44392f",
+        "source_url": "https://music.apple.com/us/album/believe/1713271608?i=1713271616&uo=4",
+        "recording_id": "apple_music:1713271616",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electronic_dance_pop",
+        "artist": "Cher",
+        "song": "Believe",
+        "recordingUrl": "https://music.apple.com/us/album/believe/1713271608?i=1713271616&uo=4",
+        "recordingId": "apple_music:1713271616",
+        "provider": "apple_music",
+        "appleTrackId": "1713271616",
+        "releaseTitle": "Believe (25th Anniversary Deluxe Edition)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bf/6f/65/bf6f6594-062b-ac87-64eb-d7e47222dd1a/mzaf_14068287102206560712.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/dance-pop-essentials/pl.76388080f1ea43959c8a4282fd44392f",
+        "evidenceLabel": "Apple Music Dance · Dance Pop Essentials · Believe",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1713271608",
+        "appleArtistId": "106158",
+        "applePrimaryGenre": "Pop",
+        "metadataUrl": "https://music.apple.com/us/album/believe/1713271608",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Cher"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:55:49.803Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bf/6f/65/bf6f6594-062b-ac87-64eb-d7e47222dd1a/mzaf_14068287102206560712.plus.aac.p.m4a",
+          "sha256": "b04da1aeddef3c5edf63c05f0d1b4470aa42efb451c913631787c26f1908e973",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.003537,
+            "pcmBytes": 10585248
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "73a4bb43adc0ed8b53174f2aa3eabd604543fa554912c912adb4fbb549015e22",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.284590182021972,
+          "checkedAt": "2026-12-18T04:55:49.803Z",
+          "recordingId": "apple_music:1713271616",
+          "artist": "Cher",
+          "song": "Believe",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bf/6f/65/bf6f6594-062b-ac87-64eb-d7e47222dd1a/mzaf_14068287102206560712.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5d295d307a9eee80850e78bf6c6437025c0c054d4f4f0fd5bbe52e42c2a2fa15",
+          "playbackRate": 3
+        },
+        "metadataSha256": "6e818974142d6add568c291bad2076a469f67c433fbae1c30c0c3be7d6f6c665",
+        "playlist": {
+          "name": "Dance Pop Essentials",
+          "position": 15,
+          "url": "https://music.apple.com/us/song/believe/1713271616",
+          "observedAt": "2026-12-18T04:27:59.793Z",
+          "sha256": "06f6dca4d863d03682193c4424fe48f3f651f6d61b6aea8d58ba9c34abbd4534"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "electronic_dance_pop",
+        "artist": "Daft Punk, Pharrell Williams & Nile Rodgers",
+        "song": "Get Lucky",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/57/a5/85/57a585aa-f1bc-7619-881b-f8a04a5541d5/mzaf_6906185026678279401.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e8/43/5f/e8435ffa-b6b9-b171-40ab-4ff3959ab661/886443919266.jpg/600x600bb.jpg",
+        "release_date": "2013-04-19",
+        "duration_sec": "369.629",
+        "artist_genre": "electronic dance pop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/dance-pop-essentials/pl.76388080f1ea43959c8a4282fd44392f",
+        "source_url": "https://music.apple.com/us/album/get-lucky/617154241?i=617154366&uo=4",
+        "recording_id": "apple_music:617154366",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electronic_dance_pop",
+        "artist": "Daft Punk, Pharrell Williams & Nile Rodgers",
+        "song": "Get Lucky",
+        "recordingUrl": "https://music.apple.com/us/album/get-lucky/617154241?i=617154366&uo=4",
+        "recordingId": "apple_music:617154366",
+        "provider": "apple_music",
+        "appleTrackId": "617154366",
+        "releaseTitle": "Random Access Memories",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/57/a5/85/57a585aa-f1bc-7619-881b-f8a04a5541d5/mzaf_6906185026678279401.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/dance-pop-essentials/pl.76388080f1ea43959c8a4282fd44392f",
+        "evidenceLabel": "Apple Music Dance · Dance Pop Essentials · Get Lucky",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "617154241",
+        "appleArtistId": "5468295",
+        "applePrimaryGenre": "Pop",
+        "metadataUrl": "https://music.apple.com/us/album/get-lucky/617154241",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Daft Punk, Pharrell Williams & Nile Rodgers"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:56:15.674Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/57/a5/85/57a585aa-f1bc-7619-881b-f8a04a5541d5/mzaf_6906185026678279401.plus.aac.p.m4a",
+          "sha256": "ade5ff8f40a7a3c8aef6fc5b6b4cfd008faf2ca1df0c3abfa71792875f5ae947",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.01898,
+            "pcmBytes": 10590696
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "858d30ad66b22d178f45cb0a2a59ed93a8a8ab393eeeab0ec93b3e764052dfe7",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.300494107003388,
+          "checkedAt": "2026-12-18T04:56:15.674Z",
+          "recordingId": "apple_music:617154366",
+          "artist": "Daft Punk, Pharrell Williams & Nile Rodgers",
+          "song": "Get Lucky",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/57/a5/85/57a585aa-f1bc-7619-881b-f8a04a5541d5/mzaf_6906185026678279401.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5b17537770148038076897ea065619a1a28436fe4160ee12cab3e8d709972181",
+          "playbackRate": 3
+        },
+        "metadataSha256": "6e818974142d6add568c291bad2076a469f67c433fbae1c30c0c3be7d6f6c665",
+        "playlist": {
+          "name": "Dance Pop Essentials",
+          "position": 42,
+          "url": "https://music.apple.com/us/song/get-lucky/617154366",
+          "observedAt": "2026-12-18T04:27:59.793Z",
+          "sha256": "06f6dca4d863d03682193c4424fe48f3f651f6d61b6aea8d58ba9c34abbd4534"
+        }
       }
     }
   ],

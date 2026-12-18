@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "drumfunk",
-  "checkedAt": "2026-12-18T03:24:37.739Z",
+  "checkedAt": "2026-12-18T05:12:25.995Z",
   "records": [
     {
       "row": {
@@ -1385,6 +1385,186 @@
         "anchorRecordingId": "apple_music:81485715",
         "anchorArtistName": "E-Z Rollers",
         "anchorTrackName": "Brass Function"
+      }
+    },
+    {
+      "row": {
+        "style": "drumfunk",
+        "artist": "Disco Ball'z",
+        "song": "Drum Funk",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/bd/ce/ec/bdceec0e-eacb-7cba-a2bc-a0fe7d9f12d7/mzaf_8146488435921113922.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/bb/6a/5e/bb6a5e11-f104-b510-3606-700fe280d519/cover.jpg/600x600bb.jpg",
+        "release_date": "2018-02-19",
+        "duration_sec": "332.969",
+        "artist_genre": "drumfunk",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/drum-funk/1330449715",
+        "source_url": "https://music.apple.com/us/album/drum-funk/1330449715?i=1330449716&uo=4",
+        "recording_id": "apple_music:1330449716",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "drumfunk",
+        "artist": "Disco Ball'z",
+        "song": "Drum Funk",
+        "recordingUrl": "https://music.apple.com/us/album/drum-funk/1330449715?i=1330449716&uo=4",
+        "recordingId": "apple_music:1330449716",
+        "provider": "apple_music",
+        "appleTrackId": "1330449716",
+        "releaseTitle": "Drum Funk - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/bd/ce/ec/bdceec0e-eacb-7cba-a2bc-a0fe7d9f12d7/mzaf_8146488435921113922.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/drum-funk/1330449715",
+        "evidenceLabel": "Apple Music · Drum Funk - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1330449715",
+        "appleArtistId": "486444807",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/drum-funk/1330449715",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Disco Ball'z"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:12:25.995Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/bd/ce/ec/bdceec0e-eacb-7cba-a2bc-a0fe7d9f12d7/mzaf_8146488435921113922.plus.aac.p.m4a",
+          "sha256": "d5e3a64d16d8aec66f9c529331254615455f3c7f41354eef820ff003fd9ab419",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "535b2ebd2a4c68bab81dd913c87446b3f2a97e15879ce6d0bebfcb8729ffdb3e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3108911070307,
+          "checkedAt": "2026-12-18T05:12:25.995Z",
+          "recordingId": "apple_music:1330449716",
+          "artist": "Disco Ball'z",
+          "song": "Drum Funk",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/bd/ce/ec/bdceec0e-eacb-7cba-a2bc-a0fe7d9f12d7/mzaf_8146488435921113922.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4883ce2a659251c07ce9c048b1d7bd830e69c50072e24a7b3207d95f8c330cf9",
+          "playbackRate": 3
+        },
+        "metadataSha256": "952b61d8d9729fff383e6a765a59320305a7e0ced7e87d24b074581563feeaaf"
+      }
+    },
+    {
+      "row": {
+        "style": "drumfunk",
+        "artist": "Howard Herrick",
+        "song": "Tickle It Up 127bpm Edmpoprunway Drums",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/af/ac/07/afac07b5-5786-65c0-57a3-f703bea77175/mzaf_8421885833291180159.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/26/e2/4f/26e24fe0-36fa-1d82-43d8-907d7ee4ef22/1077962.jpg/600x600bb.jpg",
+        "release_date": "2026-05-08",
+        "duration_sec": "113.236",
+        "artist_genre": "drumfunk",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/tickle-it-up-127bpm-edmpoprunway-drums/6767809190",
+        "source_url": "https://music.apple.com/us/album/tickle-it-up-127bpm-edmpoprunway-drums/6767809190?i=6767809194&uo=4",
+        "recording_id": "apple_music:6767809194",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "drumfunk",
+        "artist": "Howard Herrick",
+        "song": "Tickle It Up 127bpm Edmpoprunway Drums",
+        "recordingUrl": "https://music.apple.com/us/album/tickle-it-up-127bpm-edmpoprunway-drums/6767809190?i=6767809194&uo=4",
+        "recordingId": "apple_music:6767809194",
+        "provider": "apple_music",
+        "appleTrackId": "6767809194",
+        "releaseTitle": "Drumfunk Mirage",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/af/ac/07/afac07b5-5786-65c0-57a3-f703bea77175/mzaf_8421885833291180159.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/tickle-it-up-127bpm-edmpoprunway-drums/6767809190",
+        "evidenceLabel": "Apple Music · Drumfunk Mirage",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6767809190",
+        "appleArtistId": "337556567",
+        "applePrimaryGenre": "Blues",
+        "metadataUrl": "https://music.apple.com/us/album/tickle-it-up-127bpm-edmpoprunway-drums/6767809190",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Howard Herrick"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:00:16.680Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/af/ac/07/afac07b5-5786-65c0-57a3-f703bea77175/mzaf_8421885833291180159.plus.aac.p.m4a",
+          "sha256": "fade5b73f4d5400d1173e82dfd7333ed4dcd1c3b2d5d386c99833fee890b7668",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d27abcd6c6c6a037ec5f2e7794f90fc14e79a01873e43678723d1f7d76ec5838",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3003885560407733,
+          "checkedAt": "2026-12-18T05:00:16.680Z",
+          "recordingId": "apple_music:6767809194",
+          "artist": "Howard Herrick",
+          "song": "Tickle It Up 127bpm Edmpoprunway Drums",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/af/ac/07/afac07b5-5786-65c0-57a3-f703bea77175/mzaf_8421885833291180159.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "76fdd87a5057dee7bc78ff5cf59ea78c47f36371d44be4d4bb9bd385359a63a5",
+          "playbackRate": 3
+        },
+        "metadataSha256": "952b61d8d9729fff383e6a765a59320305a7e0ced7e87d24b074581563feeaaf"
       }
     }
   ],

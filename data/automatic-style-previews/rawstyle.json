@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "rawstyle",
-  "checkedAt": "2026-12-18T03:30:02.793Z",
+  "checkedAt": "2026-12-18T05:15:09.883Z",
   "records": [
     {
       "row": {
@@ -1546,6 +1546,1650 @@
         "anchorRecordingId": "apple_music:1817174874",
         "anchorArtistName": "Ducal",
         "anchorTrackName": "Metamorphosis"
+      }
+    },
+    {
+      "row": {
+        "style": "rawstyle",
+        "artist": "Ngoma Quake",
+        "song": "Rawstyle Life",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/a7/a3/3d/a7a33da2-2027-3f00-0bb4-d60299693aea/mzaf_8178839586116179140.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/af/fa/cc/affaccac-8190-19ba-ba79-e126a2b9edab/5054960985087_cover.jpg/600x600bb.jpg",
+        "release_date": "2018-10-16",
+        "duration_sec": "257.176",
+        "artist_genre": "rawstyle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/rawstyle-life/1439088821",
+        "source_url": "https://music.apple.com/us/album/rawstyle-life/1439088821?i=1439088825&uo=4",
+        "recording_id": "apple_music:1439088825",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "rawstyle",
+        "artist": "Ngoma Quake",
+        "song": "Rawstyle Life",
+        "recordingUrl": "https://music.apple.com/us/album/rawstyle-life/1439088821?i=1439088825&uo=4",
+        "recordingId": "apple_music:1439088825",
+        "provider": "apple_music",
+        "appleTrackId": "1439088825",
+        "releaseTitle": "Rawstyle Life - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/a7/a3/3d/a7a33da2-2027-3f00-0bb4-d60299693aea/mzaf_8178839586116179140.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/rawstyle-life/1439088821",
+        "evidenceLabel": "Apple Music · Rawstyle Life - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1439088821",
+        "appleArtistId": "1433853830",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/rawstyle-life/1439088821",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ngoma Quake"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:12:59.698Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/a7/a3/3d/a7a33da2-2027-3f00-0bb4-d60299693aea/mzaf_8178839586116179140.plus.aac.p.m4a",
+          "sha256": "db7e0edb0521fe513de6ce2291db1898dcee56d4af81416afac2e52bf4888fa9",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e9a3e428f714acb73ace9aa359c60c34919319aa1a93141dc89a9609ae8abe81",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2336882799938382,
+          "checkedAt": "2026-12-18T05:12:59.698Z",
+          "recordingId": "apple_music:1439088825",
+          "artist": "Ngoma Quake",
+          "song": "Rawstyle Life",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/a7/a3/3d/a7a33da2-2027-3f00-0bb4-d60299693aea/mzaf_8178839586116179140.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1be280d5603b6e0bea9ca9af0f31a5efba487e13713c11054172a0ee879f8b28",
+          "playbackRate": 3
+        },
+        "metadataSha256": "645b9fb65695ac4fa59a62402f2c92c9df2aba9a39445e3d012cf281fe03f908"
+      }
+    },
+    {
+      "row": {
+        "style": "rawstyle",
+        "artist": "Dxtroc",
+        "song": "Rawstyle 1.0",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/55/03/cf/5503cfe9-0999-bbb1-26c0-c0a58af452f8/mzaf_8708745678393295664.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/da/41/41/da41413f-f7cb-9cb1-5546-d6f851c2643e/198002359193.jpg/600x600bb.jpg",
+        "release_date": "2021-11-05",
+        "duration_sec": "282.528",
+        "artist_genre": "rawstyle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/rawstyle-1-0/1589489223",
+        "source_url": "https://music.apple.com/us/album/rawstyle-1-0/1589489223?i=1589489224&uo=4",
+        "recording_id": "apple_music:1589489224",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "rawstyle",
+        "artist": "Dxtroc",
+        "song": "Rawstyle 1.0",
+        "recordingUrl": "https://music.apple.com/us/album/rawstyle-1-0/1589489223?i=1589489224&uo=4",
+        "recordingId": "apple_music:1589489224",
+        "provider": "apple_music",
+        "appleTrackId": "1589489224",
+        "releaseTitle": "Rawstyle 1.0 - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/55/03/cf/5503cfe9-0999-bbb1-26c0-c0a58af452f8/mzaf_8708745678393295664.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/rawstyle-1-0/1589489223",
+        "evidenceLabel": "Apple Music · Rawstyle 1.0 - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1589489223",
+        "appleArtistId": "1589488603",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/rawstyle-1-0/1589489223",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dxtroc"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:12:59.589Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/55/03/cf/5503cfe9-0999-bbb1-26c0-c0a58af452f8/mzaf_8708745678393295664.plus.aac.p.m4a",
+          "sha256": "3acddfca54c935b878c71f064c69893c1234be6e4a841c88d9b053d8a13c4d14",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "75d3374fda78fec4cf8ef21ebe4b701f84ab177aa8cf2b4431fed6369e6297ff",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3517655629725,
+          "checkedAt": "2026-12-18T05:12:59.589Z",
+          "recordingId": "apple_music:1589489224",
+          "artist": "Dxtroc",
+          "song": "Rawstyle 1.0",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/55/03/cf/5503cfe9-0999-bbb1-26c0-c0a58af452f8/mzaf_8708745678393295664.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1fe646ee74de859e6a45898ce99908b54a0a1903b195d2e8567af22e413edee3",
+          "playbackRate": 3
+        },
+        "metadataSha256": "645b9fb65695ac4fa59a62402f2c92c9df2aba9a39445e3d012cf281fe03f908"
+      }
+    },
+    {
+      "row": {
+        "style": "rawstyle",
+        "artist": "Warface",
+        "song": "Fiyah",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/42/87/76/428776a5-8880-c51d-04aa-64b0fc351fb9/mzaf_17756734763236173898.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c9/a3/58/c9a358b4-3b89-50b1-545e-b93cbf3b31c8/8720174728884.png/600x600bb.jpg",
+        "release_date": "2021-05-28",
+        "duration_sec": "243.0",
+        "artist_genre": "rawstyle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/br/album/i-need-you/1591931194?i=1591931340&uo=4",
+        "source_url": "https://music.apple.com/br/album/fiyah/1591931194?i=1591931342&uo=4",
+        "recording_id": "apple_music:1591931342",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "rawstyle",
+        "artist": "Warface",
+        "song": "Fiyah",
+        "recordingUrl": "https://music.apple.com/br/album/fiyah/1591931194?i=1591931342&uo=4",
+        "recordingId": "apple_music:1591931342",
+        "provider": "apple_music",
+        "appleTrackId": "1591931342",
+        "releaseTitle": "Forgotten Future",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/42/87/76/428776a5-8880-c51d-04aa-64b0fc351fb9/mzaf_17756734763236173898.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/br/album/i-need-you/1591931194?i=1591931340&uo=4",
+        "evidenceLabel": "Forgotten Future",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1591931194",
+        "appleArtistId": "9625391",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/br/album/fiyah/1591931194",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Warface"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:56:30.800Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/42/87/76/428776a5-8880-c51d-04aa-64b0fc351fb9/mzaf_17756734763236173898.plus.aac.p.m4a",
+          "sha256": "7bf42fea8431472b878a50395baa73659fbb8edb7c8453839eeef6abd12f4aec",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c96d6ba4d6d1db50392b0deadff19dcde0e62f2dbfb98e6e3931c6a23848078f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.5147349019766994,
+          "checkedAt": "2026-12-18T04:56:30.800Z",
+          "recordingId": "apple_music:1591931342",
+          "artist": "Warface",
+          "song": "Fiyah",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/42/87/76/428776a5-8880-c51d-04aa-64b0fc351fb9/mzaf_17756734763236173898.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3f6c17ea44bfe262ba40dbb30b46e1360969a514d378c1a1d564803735bc073e",
+          "playbackRate": 3
+        },
+        "metadataSha256": "0ff910ec143fec0da88874a9047221694d28f3a9fd141ddddbd72f9ce0955de2",
+        "anchorRecordingId": "apple_music:1591931340",
+        "anchorArtistName": "Warface",
+        "anchorTrackName": "I Need You"
+      }
+    },
+    {
+      "row": {
+        "style": "rawstyle",
+        "artist": "Warface",
+        "song": "Face Rocker",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/16/59/86/16598694-f222-bb31-2e1c-5c5e8ec63abf/mzaf_9536491266534728040.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c9/a3/58/c9a358b4-3b89-50b1-545e-b93cbf3b31c8/8720174728884.png/600x600bb.jpg",
+        "release_date": "2020-12-29",
+        "duration_sec": "225.0",
+        "artist_genre": "rawstyle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/br/album/i-need-you/1591931194?i=1591931340&uo=4",
+        "source_url": "https://music.apple.com/br/album/face-rocker/1591931194?i=1591931349&uo=4",
+        "recording_id": "apple_music:1591931349",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "rawstyle",
+        "artist": "Warface",
+        "song": "Face Rocker",
+        "recordingUrl": "https://music.apple.com/br/album/face-rocker/1591931194?i=1591931349&uo=4",
+        "recordingId": "apple_music:1591931349",
+        "provider": "apple_music",
+        "appleTrackId": "1591931349",
+        "releaseTitle": "Forgotten Future",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/16/59/86/16598694-f222-bb31-2e1c-5c5e8ec63abf/mzaf_9536491266534728040.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/br/album/i-need-you/1591931194?i=1591931340&uo=4",
+        "evidenceLabel": "Forgotten Future",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1591931194",
+        "appleArtistId": "9625391",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/br/album/face-rocker/1591931194",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Warface"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:42.309Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/16/59/86/16598694-f222-bb31-2e1c-5c5e8ec63abf/mzaf_9536491266534728040.plus.aac.p.m4a",
+          "sha256": "c399f42d1d243cc9b36246b85ad45e3c97e2217de4c02318399f310bdb41a3c9",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c96d6ba4d6d1db50392b0deadff19dcde0e62f2dbfb98e6e3931c6a23848078f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2306679219979455,
+          "checkedAt": "2026-12-18T05:01:42.309Z",
+          "recordingId": "apple_music:1591931349",
+          "artist": "Warface",
+          "song": "Face Rocker",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/16/59/86/16598694-f222-bb31-2e1c-5c5e8ec63abf/mzaf_9536491266534728040.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a7f1ce5b842a204ee277891020428f0029274a960480808598644b69b7da1461",
+          "playbackRate": 3
+        },
+        "metadataSha256": "0ff910ec143fec0da88874a9047221694d28f3a9fd141ddddbd72f9ce0955de2",
+        "anchorRecordingId": "apple_music:1591931340",
+        "anchorArtistName": "Warface",
+        "anchorTrackName": "I Need You"
+      }
+    },
+    {
+      "row": {
+        "style": "rawstyle",
+        "artist": "Cybershock",
+        "song": "Rawstyle Dealer",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/77/f2/47/77f24740-811c-bf10-dafa-27e73b328f42/mzaf_2341464728847543285.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/e7/b7/0a/e7b70a66-e632-814f-52fa-0aa2d1f46eb7/cover.jpg/600x600bb.jpg",
+        "release_date": "2022-10-14",
+        "duration_sec": "205.97",
+        "artist_genre": "rawstyle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/rawstyle-dealer/1648503681",
+        "source_url": "https://music.apple.com/us/album/rawstyle-dealer/1648503681?i=1648503682&uo=4",
+        "recording_id": "apple_music:1648503682",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "rawstyle",
+        "artist": "Cybershock",
+        "song": "Rawstyle Dealer",
+        "recordingUrl": "https://music.apple.com/us/album/rawstyle-dealer/1648503681?i=1648503682&uo=4",
+        "recordingId": "apple_music:1648503682",
+        "provider": "apple_music",
+        "appleTrackId": "1648503682",
+        "releaseTitle": "Rawstyle Dealer - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/77/f2/47/77f24740-811c-bf10-dafa-27e73b328f42/mzaf_2341464728847543285.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/rawstyle-dealer/1648503681",
+        "evidenceLabel": "Apple Music · Rawstyle Dealer - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1648503681",
+        "appleArtistId": "1543708967",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/us/album/rawstyle-dealer/1648503681",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Cybershock"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:02.229Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/77/f2/47/77f24740-811c-bf10-dafa-27e73b328f42/mzaf_2341464728847543285.plus.aac.p.m4a",
+          "sha256": "e3a7b371066d02eb7a3dd8844f7937270611b3d41ed53dceeb513ebdcbad8017",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "65dfda045503d4cb58938cbef1cc696e647aca123610793caee9ab4d71ab29e6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1868474970349356,
+          "checkedAt": "2026-12-18T05:13:02.229Z",
+          "recordingId": "apple_music:1648503682",
+          "artist": "Cybershock",
+          "song": "Rawstyle Dealer",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/77/f2/47/77f24740-811c-bf10-dafa-27e73b328f42/mzaf_2341464728847543285.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4bd3850d3d26ed31a7a73945880610530e174a9f03275f7a1e4865d87938eea4",
+          "playbackRate": 3
+        },
+        "metadataSha256": "645b9fb65695ac4fa59a62402f2c92c9df2aba9a39445e3d012cf281fe03f908"
+      }
+    },
+    {
+      "row": {
+        "style": "rawstyle",
+        "artist": "Rankaisija",
+        "song": "Euphoric Rawstyle",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/cf/f4/d7/cff4d748-c243-77f2-599e-f7b59ecb2ea2/mzaf_9225894213570580858.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/31/ab/76/31ab76dd-ec1b-6c1d-0e95-7401e2d737b0/732138019738_cover.jpg/600x600bb.jpg",
+        "release_date": "2023-02-24",
+        "duration_sec": "146.573",
+        "artist_genre": "rawstyle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/euphoric-rawstyle/1674349020",
+        "source_url": "https://music.apple.com/us/album/euphoric-rawstyle/1674349020?i=1674349021&uo=4",
+        "recording_id": "apple_music:1674349021",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "rawstyle",
+        "artist": "Rankaisija",
+        "song": "Euphoric Rawstyle",
+        "recordingUrl": "https://music.apple.com/us/album/euphoric-rawstyle/1674349020?i=1674349021&uo=4",
+        "recordingId": "apple_music:1674349021",
+        "provider": "apple_music",
+        "appleTrackId": "1674349021",
+        "releaseTitle": "Euphoric Rawstyle - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/cf/f4/d7/cff4d748-c243-77f2-599e-f7b59ecb2ea2/mzaf_9225894213570580858.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/euphoric-rawstyle/1674349020",
+        "evidenceLabel": "Apple Music · Euphoric Rawstyle - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1674349020",
+        "appleArtistId": "1674349189",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/euphoric-rawstyle/1674349020",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Rankaisija"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:05.603Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/cf/f4/d7/cff4d748-c243-77f2-599e-f7b59ecb2ea2/mzaf_9225894213570580858.plus.aac.p.m4a",
+          "sha256": "f42e1df2009a03b93966166bb65b2cbd98f667c143a2d0c73f854cd29c8d72cf",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e8f1c1687844d64e76d60874be10e26f13158ba9df40b78dbb07a8eba83479da",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2564161940021075,
+          "checkedAt": "2026-12-18T05:13:05.603Z",
+          "recordingId": "apple_music:1674349021",
+          "artist": "Rankaisija",
+          "song": "Euphoric Rawstyle",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/cf/f4/d7/cff4d748-c243-77f2-599e-f7b59ecb2ea2/mzaf_9225894213570580858.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a242134df53006b539318e279444b0ed989cb7095cacdd8972419c9a7c96635f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "645b9fb65695ac4fa59a62402f2c92c9df2aba9a39445e3d012cf281fe03f908"
+      }
+    },
+    {
+      "row": {
+        "style": "rawstyle",
+        "artist": "JCB Blaker",
+        "song": "Not Survive",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/b5/15/87/b5158711-6d95-6a1e-00f7-73c9636433b4/mzaf_13435520195016042859.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d8/95/04/d8950481-8792-3f1c-d79a-ae2462fba1ea/720851044397.png/600x600bb.jpg",
+        "release_date": "2023-12-01",
+        "duration_sec": "219.17",
+        "artist_genre": "rawstyle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/not-survive/1720927955",
+        "source_url": "https://music.apple.com/us/album/not-survive/1720927955?i=1720927957&uo=4",
+        "recording_id": "apple_music:1720927957",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "rawstyle",
+        "artist": "JCB Blaker",
+        "song": "Not Survive",
+        "recordingUrl": "https://music.apple.com/us/album/not-survive/1720927955?i=1720927957&uo=4",
+        "recordingId": "apple_music:1720927957",
+        "provider": "apple_music",
+        "appleTrackId": "1720927957",
+        "releaseTitle": "Rawstyle - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/b5/15/87/b5158711-6d95-6a1e-00f7-73c9636433b4/mzaf_13435520195016042859.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/not-survive/1720927955",
+        "evidenceLabel": "Apple Music · Rawstyle - EP",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1720927955",
+        "appleArtistId": "1477010916",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/not-survive/1720927955",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "JCB Blaker"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:12:29.711Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/b5/15/87/b5158711-6d95-6a1e-00f7-73c9636433b4/mzaf_13435520195016042859.plus.aac.p.m4a",
+          "sha256": "f5fe38d20b83bf61f04b8a6900936c62e6a0c2925169b9e2124a5731995d2d31",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "eed9bc90293fc05ccc4db89a61208fa98cc36e3420af02ccb77749fd19185707",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.382053917971239,
+          "checkedAt": "2026-12-18T05:12:29.711Z",
+          "recordingId": "apple_music:1720927957",
+          "artist": "JCB Blaker",
+          "song": "Not Survive",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/b5/15/87/b5158711-6d95-6a1e-00f7-73c9636433b4/mzaf_13435520195016042859.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "14614c48450ca8512074a2242bd63394deff2e6b32087eab6c6c6b6214597e6c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "645b9fb65695ac4fa59a62402f2c92c9df2aba9a39445e3d012cf281fe03f908"
+      }
+    },
+    {
+      "row": {
+        "style": "rawstyle",
+        "artist": "Chris Tempo",
+        "song": "RaWsTyLe Master",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/14/94/8b/14948b26-f769-1ce6-aa78-6502b043eff3/mzaf_4547841093817152961.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/64/fd/4e/64fd4e44-c452-dc74-07ca-b6d820e28e72/cover_10305042.jpg/600x600bb.jpg",
+        "release_date": "2024-05-03",
+        "duration_sec": "150.0",
+        "artist_genre": "rawstyle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/rawstyle-master/1744962830",
+        "source_url": "https://music.apple.com/us/album/rawstyle-master/1744962830?i=1744962831&uo=4",
+        "recording_id": "apple_music:1744962831",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "rawstyle",
+        "artist": "Chris Tempo",
+        "song": "RaWsTyLe Master",
+        "recordingUrl": "https://music.apple.com/us/album/rawstyle-master/1744962830?i=1744962831&uo=4",
+        "recordingId": "apple_music:1744962831",
+        "provider": "apple_music",
+        "appleTrackId": "1744962831",
+        "releaseTitle": "RaWsTyLe Master - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/14/94/8b/14948b26-f769-1ce6-aa78-6502b043eff3/mzaf_4547841093817152961.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/rawstyle-master/1744962830",
+        "evidenceLabel": "Apple Music · RaWsTyLe Master - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1744962830",
+        "appleArtistId": "1082385516",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/rawstyle-master/1744962830",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Chris Tempo"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:02.643Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/14/94/8b/14948b26-f769-1ce6-aa78-6502b043eff3/mzaf_4547841093817152961.plus.aac.p.m4a",
+          "sha256": "84e524d847915e49ffeabf82ee1486513b823b229aab2fd5e19c4ff153dd8b58",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2b314b13a83b8b37b0f03b46df346887d83c27348d189da40fe47f85020fcf28",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.362486845989068,
+          "checkedAt": "2026-12-18T05:13:02.643Z",
+          "recordingId": "apple_music:1744962831",
+          "artist": "Chris Tempo",
+          "song": "RaWsTyLe Master",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/14/94/8b/14948b26-f769-1ce6-aa78-6502b043eff3/mzaf_4547841093817152961.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a9b62184fe75f7201632e1de69694d4d231c0c222d93e90154c7d3260ee46143",
+          "playbackRate": 3
+        },
+        "metadataSha256": "645b9fb65695ac4fa59a62402f2c92c9df2aba9a39445e3d012cf281fe03f908"
+      }
+    },
+    {
+      "row": {
+        "style": "rawstyle",
+        "artist": "thedolarbil",
+        "song": "Rawstyle for Life",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5c/ec/6a/5cec6a7c-992d-6770-8bad-2e0586fba58e/mzaf_4149996230639923051.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/79/7f/2f/797f2f28-30a2-f6cf-2472-72633e598610/5063549024147_cover.jpg/600x600bb.jpg",
+        "release_date": "2024-06-12",
+        "duration_sec": "200.785",
+        "artist_genre": "rawstyle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/rawstyle-for-life/1754800182",
+        "source_url": "https://music.apple.com/us/album/rawstyle-for-life/1754800182?i=1754800187&uo=4",
+        "recording_id": "apple_music:1754800187",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "rawstyle",
+        "artist": "thedolarbil",
+        "song": "Rawstyle for Life",
+        "recordingUrl": "https://music.apple.com/us/album/rawstyle-for-life/1754800182?i=1754800187&uo=4",
+        "recordingId": "apple_music:1754800187",
+        "provider": "apple_music",
+        "appleTrackId": "1754800187",
+        "releaseTitle": "Rawstyle for Life - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5c/ec/6a/5cec6a7c-992d-6770-8bad-2e0586fba58e/mzaf_4149996230639923051.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/rawstyle-for-life/1754800182",
+        "evidenceLabel": "Apple Music · Rawstyle for Life - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1754800182",
+        "appleArtistId": "1661671677",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/rawstyle-for-life/1754800182",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "thedolarbil"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:05.921Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5c/ec/6a/5cec6a7c-992d-6770-8bad-2e0586fba58e/mzaf_4149996230639923051.plus.aac.p.m4a",
+          "sha256": "d126ac6c2abcf8df151d9e4a8a6aa2ab4d3d44024860599372d013c3c924f803",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e62c47aa37bb234318344d8908e0adf1fe8bfbafd43474ff21455b45ad080ea5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.214658001000014,
+          "checkedAt": "2026-12-18T05:13:05.921Z",
+          "recordingId": "apple_music:1754800187",
+          "artist": "thedolarbil",
+          "song": "Rawstyle for Life",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5c/ec/6a/5cec6a7c-992d-6770-8bad-2e0586fba58e/mzaf_4149996230639923051.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3aca9c273694d9bd1f875d98319eea3c51603a18141d02becba9eab0cb6bf3e8",
+          "playbackRate": 3
+        },
+        "metadataSha256": "645b9fb65695ac4fa59a62402f2c92c9df2aba9a39445e3d012cf281fe03f908"
+      }
+    },
+    {
+      "row": {
+        "style": "rawstyle",
+        "artist": "Ducal",
+        "song": "Shiver",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/43/c3/ba/43c3ba74-f39b-5660-edcb-765051910c05/mzaf_9572332292847321811.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f8/eb/01/f8eb01fd-f957-e836-f37b-fa8f667328c0/5063766670103_cover.jpg/600x600bb.jpg",
+        "release_date": "2025-04-18",
+        "duration_sec": "243.871",
+        "artist_genre": "rawstyle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/metamorphosis/1817174453?i=1817174874&uo=4",
+        "source_url": "https://music.apple.com/us/album/shiver/1817174453?i=1817174880&uo=4",
+        "recording_id": "apple_music:1817174880",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "rawstyle",
+        "artist": "Ducal",
+        "song": "Shiver",
+        "recordingUrl": "https://music.apple.com/us/album/shiver/1817174453?i=1817174880&uo=4",
+        "recordingId": "apple_music:1817174880",
+        "provider": "apple_music",
+        "appleTrackId": "1817174880",
+        "releaseTitle": "Ducal pres. Cinematic Rawstyle",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/43/c3/ba/43c3ba74-f39b-5660-edcb-765051910c05/mzaf_9572332292847321811.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/metamorphosis/1817174453?i=1817174874&uo=4",
+        "evidenceLabel": "Ducal pres. Cinematic Rawstyle",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1817174453",
+        "appleArtistId": "1561620457",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/shiver/1817174453",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ducal"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:56:29.954Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/43/c3/ba/43c3ba74-f39b-5660-edcb-765051910c05/mzaf_9572332292847321811.plus.aac.p.m4a",
+          "sha256": "848b6bfb0126f3c4b51d4f3d4f1136017ba38c751af916490d9dc41a113d960d",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "91d1b3170410fa70671e9f1e8d0189f25fdebc92a509236a6ebb2fe7ed6d55b1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.37820537500899,
+          "checkedAt": "2026-12-18T04:56:29.954Z",
+          "recordingId": "apple_music:1817174880",
+          "artist": "Ducal",
+          "song": "Shiver",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/43/c3/ba/43c3ba74-f39b-5660-edcb-765051910c05/mzaf_9572332292847321811.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0407dac97db2cc81e0a78518f6087e820dd1c80531d37791e2e4bad5e90c55fe",
+          "playbackRate": 3
+        },
+        "metadataSha256": "ad6edf9ea8db86b48b9f2adfc809a5ec9997312e93f3fb8fda3b9f9d428a7375",
+        "anchorRecordingId": "apple_music:1817174874",
+        "anchorArtistName": "Ducal",
+        "anchorTrackName": "Metamorphosis"
+      }
+    },
+    {
+      "row": {
+        "style": "rawstyle",
+        "artist": "Ducal",
+        "song": "Skylines",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a5/05/3d/a5053dad-1137-6c67-416c-eb5708651945/mzaf_6592159463762418493.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f8/eb/01/f8eb01fd-f957-e836-f37b-fa8f667328c0/5063766670103_cover.jpg/600x600bb.jpg",
+        "release_date": "2024-10-24",
+        "duration_sec": "176.613",
+        "artist_genre": "rawstyle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/metamorphosis/1817174453?i=1817174874&uo=4",
+        "source_url": "https://music.apple.com/us/album/skylines/1817174453?i=1817174881&uo=4",
+        "recording_id": "apple_music:1817174881",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "rawstyle",
+        "artist": "Ducal",
+        "song": "Skylines",
+        "recordingUrl": "https://music.apple.com/us/album/skylines/1817174453?i=1817174881&uo=4",
+        "recordingId": "apple_music:1817174881",
+        "provider": "apple_music",
+        "appleTrackId": "1817174881",
+        "releaseTitle": "Ducal pres. Cinematic Rawstyle",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a5/05/3d/a5053dad-1137-6c67-416c-eb5708651945/mzaf_6592159463762418493.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/metamorphosis/1817174453?i=1817174874&uo=4",
+        "evidenceLabel": "Ducal pres. Cinematic Rawstyle",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1817174453",
+        "appleArtistId": "1561620457",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/skylines/1817174453",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ducal"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:39.835Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a5/05/3d/a5053dad-1137-6c67-416c-eb5708651945/mzaf_6592159463762418493.plus.aac.p.m4a",
+          "sha256": "b36103cccd94e64ebbd8cbf5a2d47b79bc5f654091a5c0b16acf81fea94d1714",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "91d1b3170410fa70671e9f1e8d0189f25fdebc92a509236a6ebb2fe7ed6d55b1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2128225520182845,
+          "checkedAt": "2026-12-18T05:01:39.835Z",
+          "recordingId": "apple_music:1817174881",
+          "artist": "Ducal",
+          "song": "Skylines",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a5/05/3d/a5053dad-1137-6c67-416c-eb5708651945/mzaf_6592159463762418493.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "bab314ba975dc0940264131113498617dfdfb7a2e95f5b4ab30f342736a04766",
+          "playbackRate": 3
+        },
+        "metadataSha256": "ad6edf9ea8db86b48b9f2adfc809a5ec9997312e93f3fb8fda3b9f9d428a7375",
+        "anchorRecordingId": "apple_music:1817174874",
+        "anchorArtistName": "Ducal",
+        "anchorTrackName": "Metamorphosis"
+      }
+    },
+    {
+      "row": {
+        "style": "rawstyle",
+        "artist": "Ducal",
+        "song": "Want You",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7d/04/b6/7d04b60d-3071-edb6-658b-54f1e67ba46c/mzaf_8775094650179651854.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f8/eb/01/f8eb01fd-f957-e836-f37b-fa8f667328c0/5063766670103_cover.jpg/600x600bb.jpg",
+        "release_date": "2025-05-02",
+        "duration_sec": "180.75",
+        "artist_genre": "rawstyle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/metamorphosis/1817174453?i=1817174874&uo=4",
+        "source_url": "https://music.apple.com/us/album/want-you/1817174453?i=1817174882&uo=4",
+        "recording_id": "apple_music:1817174882",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "rawstyle",
+        "artist": "Ducal",
+        "song": "Want You",
+        "recordingUrl": "https://music.apple.com/us/album/want-you/1817174453?i=1817174882&uo=4",
+        "recordingId": "apple_music:1817174882",
+        "provider": "apple_music",
+        "appleTrackId": "1817174882",
+        "releaseTitle": "Ducal pres. Cinematic Rawstyle",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7d/04/b6/7d04b60d-3071-edb6-658b-54f1e67ba46c/mzaf_8775094650179651854.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/metamorphosis/1817174453?i=1817174874&uo=4",
+        "evidenceLabel": "Ducal pres. Cinematic Rawstyle",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1817174453",
+        "appleArtistId": "1561620457",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/want-you/1817174453",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ducal"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:46.551Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7d/04/b6/7d04b60d-3071-edb6-658b-54f1e67ba46c/mzaf_8775094650179651854.plus.aac.p.m4a",
+          "sha256": "1317b3149393eceb9ebaacc3476f5e5ea2c10ba3f0a622dcb8a341cbeade32d3",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "91d1b3170410fa70671e9f1e8d0189f25fdebc92a509236a6ebb2fe7ed6d55b1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.214295227984028,
+          "checkedAt": "2026-12-18T05:05:46.551Z",
+          "recordingId": "apple_music:1817174882",
+          "artist": "Ducal",
+          "song": "Want You",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7d/04/b6/7d04b60d-3071-edb6-658b-54f1e67ba46c/mzaf_8775094650179651854.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "170fd7dcd9ba862a6283a3769954fe951b699b6c9b7f237ecee8de3d87cad9ff",
+          "playbackRate": 3
+        },
+        "metadataSha256": "ad6edf9ea8db86b48b9f2adfc809a5ec9997312e93f3fb8fda3b9f9d428a7375",
+        "anchorRecordingId": "apple_music:1817174874",
+        "anchorArtistName": "Ducal",
+        "anchorTrackName": "Metamorphosis"
+      }
+    },
+    {
+      "row": {
+        "style": "rawstyle",
+        "artist": "Ducal",
+        "song": "Angel Of Darkness",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/88/11/16/881116d6-644d-a1f6-b5d0-2831aabcad6d/mzaf_4285010959367300324.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f8/eb/01/f8eb01fd-f957-e836-f37b-fa8f667328c0/5063766670103_cover.jpg/600x600bb.jpg",
+        "release_date": "2025-05-16",
+        "duration_sec": "213.75",
+        "artist_genre": "rawstyle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/metamorphosis/1817174453?i=1817174874&uo=4",
+        "source_url": "https://music.apple.com/us/album/angel-of-darkness/1817174453?i=1817174884&uo=4",
+        "recording_id": "apple_music:1817174884",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "rawstyle",
+        "artist": "Ducal",
+        "song": "Angel Of Darkness",
+        "recordingUrl": "https://music.apple.com/us/album/angel-of-darkness/1817174453?i=1817174884&uo=4",
+        "recordingId": "apple_music:1817174884",
+        "provider": "apple_music",
+        "appleTrackId": "1817174884",
+        "releaseTitle": "Ducal pres. Cinematic Rawstyle",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/88/11/16/881116d6-644d-a1f6-b5d0-2831aabcad6d/mzaf_4285010959367300324.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/metamorphosis/1817174453?i=1817174874&uo=4",
+        "evidenceLabel": "Ducal pres. Cinematic Rawstyle",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1817174453",
+        "appleArtistId": "1561620457",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/angel-of-darkness/1817174453",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ducal"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:09:32.745Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/88/11/16/881116d6-644d-a1f6-b5d0-2831aabcad6d/mzaf_4285010959367300324.plus.aac.p.m4a",
+          "sha256": "988c34e26f0a59c4e83be737a4fafeb98884aa8d9c24d0d5356544511be224ea",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "91d1b3170410fa70671e9f1e8d0189f25fdebc92a509236a6ebb2fe7ed6d55b1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.535599046994818,
+          "checkedAt": "2026-12-18T05:09:32.745Z",
+          "recordingId": "apple_music:1817174884",
+          "artist": "Ducal",
+          "song": "Angel Of Darkness",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/88/11/16/881116d6-644d-a1f6-b5d0-2831aabcad6d/mzaf_4285010959367300324.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "040be564dd275e92458630e4833d8703eb6ccda9da66325342cc23b92792fc74",
+          "playbackRate": 3
+        },
+        "metadataSha256": "ad6edf9ea8db86b48b9f2adfc809a5ec9997312e93f3fb8fda3b9f9d428a7375",
+        "anchorRecordingId": "apple_music:1817174874",
+        "anchorArtistName": "Ducal",
+        "anchorTrackName": "Metamorphosis"
+      }
+    },
+    {
+      "row": {
+        "style": "rawstyle",
+        "artist": "Ducal",
+        "song": "All I Knew",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/75/04/44/750444bb-f917-0b43-c2b4-e74f8219bdf3/mzaf_17966448508516484317.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f8/eb/01/f8eb01fd-f957-e836-f37b-fa8f667328c0/5063766670103_cover.jpg/600x600bb.jpg",
+        "release_date": "2025-05-30",
+        "duration_sec": "283.5",
+        "artist_genre": "rawstyle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/metamorphosis/1817174453?i=1817174874&uo=4",
+        "source_url": "https://music.apple.com/us/album/all-i-knew/1817174453?i=1817174886&uo=4",
+        "recording_id": "apple_music:1817174886",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "rawstyle",
+        "artist": "Ducal",
+        "song": "All I Knew",
+        "recordingUrl": "https://music.apple.com/us/album/all-i-knew/1817174453?i=1817174886&uo=4",
+        "recordingId": "apple_music:1817174886",
+        "provider": "apple_music",
+        "appleTrackId": "1817174886",
+        "releaseTitle": "Ducal pres. Cinematic Rawstyle",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/75/04/44/750444bb-f917-0b43-c2b4-e74f8219bdf3/mzaf_17966448508516484317.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/metamorphosis/1817174453?i=1817174874&uo=4",
+        "evidenceLabel": "Ducal pres. Cinematic Rawstyle",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1817174453",
+        "appleArtistId": "1561620457",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/all-i-knew/1817174453",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ducal"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:21.404Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/75/04/44/750444bb-f917-0b43-c2b4-e74f8219bdf3/mzaf_17966448508516484317.plus.aac.p.m4a",
+          "sha256": "2a52ee7048f95d4d0e903c311d29c3e7fe63dba21bcbbc98211e777d53f21419",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "91d1b3170410fa70671e9f1e8d0189f25fdebc92a509236a6ebb2fe7ed6d55b1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3422617970112745,
+          "checkedAt": "2026-12-18T05:13:21.404Z",
+          "recordingId": "apple_music:1817174886",
+          "artist": "Ducal",
+          "song": "All I Knew",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/75/04/44/750444bb-f917-0b43-c2b4-e74f8219bdf3/mzaf_17966448508516484317.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0ce673dfc05a71834a5df0b86757e363dc8dd62ba393aabff117064ff86cb7c9",
+          "playbackRate": 3
+        },
+        "metadataSha256": "ad6edf9ea8db86b48b9f2adfc809a5ec9997312e93f3fb8fda3b9f9d428a7375",
+        "anchorRecordingId": "apple_music:1817174874",
+        "anchorArtistName": "Ducal",
+        "anchorTrackName": "Metamorphosis"
+      }
+    },
+    {
+      "row": {
+        "style": "rawstyle",
+        "artist": "Ducal",
+        "song": "Goodbye",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f7/b2/d5/f7b2d5fb-021d-2886-5655-744e2b1586ec/mzaf_10393263468060098414.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f8/eb/01/f8eb01fd-f957-e836-f37b-fa8f667328c0/5063766670103_cover.jpg/600x600bb.jpg",
+        "release_date": "2025-06-13",
+        "duration_sec": "250.667",
+        "artist_genre": "rawstyle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/metamorphosis/1817174453?i=1817174874&uo=4",
+        "source_url": "https://music.apple.com/us/album/goodbye/1817174453?i=1817174887&uo=4",
+        "recording_id": "apple_music:1817174887",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "rawstyle",
+        "artist": "Ducal",
+        "song": "Goodbye",
+        "recordingUrl": "https://music.apple.com/us/album/goodbye/1817174453?i=1817174887&uo=4",
+        "recordingId": "apple_music:1817174887",
+        "provider": "apple_music",
+        "appleTrackId": "1817174887",
+        "releaseTitle": "Ducal pres. Cinematic Rawstyle",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f7/b2/d5/f7b2d5fb-021d-2886-5655-744e2b1586ec/mzaf_10393263468060098414.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/metamorphosis/1817174453?i=1817174874&uo=4",
+        "evidenceLabel": "Ducal pres. Cinematic Rawstyle",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1817174453",
+        "appleArtistId": "1561620457",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/goodbye/1817174453",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ducal"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:15:09.883Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f7/b2/d5/f7b2d5fb-021d-2886-5655-744e2b1586ec/mzaf_10393263468060098414.plus.aac.p.m4a",
+          "sha256": "9f5f348fa3c0550922144a6bce29798d2498c0c790605c6d076ebdfbbbd4564d",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "91d1b3170410fa70671e9f1e8d0189f25fdebc92a509236a6ebb2fe7ed6d55b1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.395445775981167,
+          "checkedAt": "2026-12-18T05:15:09.883Z",
+          "recordingId": "apple_music:1817174887",
+          "artist": "Ducal",
+          "song": "Goodbye",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f7/b2/d5/f7b2d5fb-021d-2886-5655-744e2b1586ec/mzaf_10393263468060098414.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "30377afb5023451d843f55dfb433bd6aedddad2158821add10dc306c0ca8aaca",
+          "playbackRate": 3
+        },
+        "metadataSha256": "ad6edf9ea8db86b48b9f2adfc809a5ec9997312e93f3fb8fda3b9f9d428a7375",
+        "anchorRecordingId": "apple_music:1817174874",
+        "anchorArtistName": "Ducal",
+        "anchorTrackName": "Metamorphosis"
+      }
+    },
+    {
+      "row": {
+        "style": "rawstyle",
+        "artist": "Bassphemie",
+        "song": "Rawstyle de Cafe",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7d/1f/bf/7d1fbf53-8777-0b47-d589-942d262b4e22/mzaf_2547710453416905056.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/26/d3/be/26d3be50-fa64-90c4-b781-88ae39d7f63c/artwork.jpg/600x600bb.jpg",
+        "release_date": "2025-07-31",
+        "duration_sec": "384.786",
+        "artist_genre": "rawstyle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/rawstyle-de-cafe/1823209709",
+        "source_url": "https://music.apple.com/us/album/rawstyle-de-cafe/1823209709?i=1823209710&uo=4",
+        "recording_id": "apple_music:1823209710",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "rawstyle",
+        "artist": "Bassphemie",
+        "song": "Rawstyle de Cafe",
+        "recordingUrl": "https://music.apple.com/us/album/rawstyle-de-cafe/1823209709?i=1823209710&uo=4",
+        "recordingId": "apple_music:1823209710",
+        "provider": "apple_music",
+        "appleTrackId": "1823209710",
+        "releaseTitle": "Rawstyle de Cafe - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7d/1f/bf/7d1fbf53-8777-0b47-d589-942d262b4e22/mzaf_2547710453416905056.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/rawstyle-de-cafe/1823209709",
+        "evidenceLabel": "Apple Music · Rawstyle de Cafe - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1823209709",
+        "appleArtistId": "1822805122",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/rawstyle-de-cafe/1823209709",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Bassphemie"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:04.657Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7d/1f/bf/7d1fbf53-8777-0b47-d589-942d262b4e22/mzaf_2547710453416905056.plus.aac.p.m4a",
+          "sha256": "49401ae0c063455e3e01c3105b6406ef52ace12430259c131e9a02d584247af6",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "56210a0a5ae85db347684821c68b68c58881a8451f9574e3d7b81f12f5565134",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2315627230174084,
+          "checkedAt": "2026-12-18T05:13:04.657Z",
+          "recordingId": "apple_music:1823209710",
+          "artist": "Bassphemie",
+          "song": "Rawstyle de Cafe",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7d/1f/bf/7d1fbf53-8777-0b47-d589-942d262b4e22/mzaf_2547710453416905056.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "61aee908d99754da38de69c514a5d025ae661016beecc06bb45d7005f8642dfe",
+          "playbackRate": 3
+        },
+        "metadataSha256": "645b9fb65695ac4fa59a62402f2c92c9df2aba9a39445e3d012cf281fe03f908"
+      }
+    },
+    {
+      "row": {
+        "style": "rawstyle",
+        "artist": "Dj lans officiel",
+        "song": "Temple Of Rawstyle",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/87/e0/d1/87e0d1bb-8e8c-2c6a-2c1c-4b951e4fde95/mzaf_700260130801561988.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fd/95/3d/fd953d95-b804-6fc2-a06f-5aa5ea1f09c8/artwork.jpg/600x600bb.jpg",
+        "release_date": "2026-01-07",
+        "duration_sec": "355.6",
+        "artist_genre": "rawstyle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/temple-of-rawstyle/1867322362",
+        "source_url": "https://music.apple.com/us/album/temple-of-rawstyle/1867322362?i=1867322363&uo=4",
+        "recording_id": "apple_music:1867322363",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "rawstyle",
+        "artist": "Dj lans officiel",
+        "song": "Temple Of Rawstyle",
+        "recordingUrl": "https://music.apple.com/us/album/temple-of-rawstyle/1867322362?i=1867322363&uo=4",
+        "recordingId": "apple_music:1867322363",
+        "provider": "apple_music",
+        "appleTrackId": "1867322363",
+        "releaseTitle": "Temple of Rawstyle",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/87/e0/d1/87e0d1bb-8e8c-2c6a-2c1c-4b951e4fde95/mzaf_700260130801561988.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/temple-of-rawstyle/1867322362",
+        "evidenceLabel": "Apple Music · Temple of Rawstyle",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1867322362",
+        "appleArtistId": "1851921969",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/temple-of-rawstyle/1867322362",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dj lans officiel"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:12:45.445Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/87/e0/d1/87e0d1bb-8e8c-2c6a-2c1c-4b951e4fde95/mzaf_700260130801561988.plus.aac.p.m4a",
+          "sha256": "e5582f2c66d60bd6276cb869af1c37e7dfdbf1672085ebda2fb9f9fedc7cae4a",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bba451e94f37fc07429d013a62e1bdda49142475b3f1f2793f0b1eb44feb36c2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2298787859675033,
+          "checkedAt": "2026-12-18T05:12:45.445Z",
+          "recordingId": "apple_music:1867322363",
+          "artist": "Dj lans officiel",
+          "song": "Temple Of Rawstyle",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/87/e0/d1/87e0d1bb-8e8c-2c6a-2c1c-4b951e4fde95/mzaf_700260130801561988.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2cb4f86ca511f8c4c5a2846fd7aaaaa39963410eb484b619b2924defc82fad6b",
+          "playbackRate": 3
+        },
+        "metadataSha256": "645b9fb65695ac4fa59a62402f2c92c9df2aba9a39445e3d012cf281fe03f908"
+      }
+    },
+    {
+      "row": {
+        "style": "rawstyle",
+        "artist": "Karmic",
+        "song": "Rawstyle Riot",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e7/7d/59/e77d5993-1596-f727-12d3-8f43b0235210/mzaf_3248852471246221479.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d2/09/28/d2092859-553a-b328-a9b3-8b195804d3ca/cover.jpg/600x600bb.jpg",
+        "release_date": "2026-10-09",
+        "duration_sec": "132.48",
+        "artist_genre": "rawstyle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/rawstyle-riot/6821988358",
+        "source_url": "https://music.apple.com/us/album/rawstyle-riot/6821988358?i=6821988359&uo=4",
+        "recording_id": "apple_music:6821988359",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "rawstyle",
+        "artist": "Karmic",
+        "song": "Rawstyle Riot",
+        "recordingUrl": "https://music.apple.com/us/album/rawstyle-riot/6821988358?i=6821988359&uo=4",
+        "recordingId": "apple_music:6821988359",
+        "provider": "apple_music",
+        "appleTrackId": "6821988359",
+        "releaseTitle": "Rawstyle Riot - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e7/7d/59/e77d5993-1596-f727-12d3-8f43b0235210/mzaf_3248852471246221479.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/rawstyle-riot/6821988358",
+        "evidenceLabel": "Apple Music · Rawstyle Riot - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6821988358",
+        "appleArtistId": "6825832759",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/rawstyle-riot/6821988358",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Karmic"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:00.062Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e7/7d/59/e77d5993-1596-f727-12d3-8f43b0235210/mzaf_3248852471246221479.plus.aac.p.m4a",
+          "sha256": "21eebe52d002ae71ce0eb6becb8de71270001c04ae9849c71ab56c224cae7d5a",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.007982,
+            "pcmBytes": 10586816
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4d60ee1f12599cae5877dd37404e377a60586903dc5692555da3c27e090159ea",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3007819059936763,
+          "checkedAt": "2026-12-18T05:13:00.062Z",
+          "recordingId": "apple_music:6821988359",
+          "artist": "Karmic",
+          "song": "Rawstyle Riot",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e7/7d/59/e77d5993-1596-f727-12d3-8f43b0235210/mzaf_3248852471246221479.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7fb548cbb38b69a1c75326fc211abff2fa79ce5c246bf5fa0e4efbb462cfec0a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "645b9fb65695ac4fa59a62402f2c92c9df2aba9a39445e3d012cf281fe03f908"
       }
     }
   ],

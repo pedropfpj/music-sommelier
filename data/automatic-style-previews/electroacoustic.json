@@ -3004,12 +3004,1575 @@
         },
         "metadataSha256": "70d540100d43c4143caf36afff324f85313678555bd15bc252213b0fbdf0004f"
       }
+    },
+    {
+      "row": {
+        "style": "electroacoustic",
+        "artist": "Orlando Cela",
+        "song": "Erhu-Flute: Movement IV",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/31/a4/89/31a4894b-2f5a-af06-d43d-0dc4c738adf6/mzaf_11027321021038696737.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f3/8d/f7/f38df7eb-34f8-b90b-a99a-b938f36e8757/34061171027.jpg/600x600bb.jpg",
+        "release_date": "2018-04-01",
+        "duration_sec": "155.413",
+        "artist_genre": "electroacoustic",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/erhu-flute-movement-iv/1360794477",
+        "source_url": "https://music.apple.com/us/album/erhu-flute-movement-iv/1360794477?i=1360795129&uo=4",
+        "recording_id": "apple_music:1360795129",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electroacoustic",
+        "artist": "Orlando Cela",
+        "song": "Erhu-Flute: Movement IV",
+        "recordingUrl": "https://music.apple.com/us/album/erhu-flute-movement-iv/1360794477?i=1360795129&uo=4",
+        "recordingId": "apple_music:1360795129",
+        "provider": "apple_music",
+        "appleTrackId": "1360795129",
+        "releaseTitle": "Anthony Paul De Ritis: Electroacoustic Music",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/31/a4/89/31a4894b-2f5a-af06-d43d-0dc4c738adf6/mzaf_11027321021038696737.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/erhu-flute-movement-iv/1360794477",
+        "evidenceLabel": "Apple Music · Anthony Paul De Ritis: Electroacoustic Music",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1360794477",
+        "appleArtistId": "433559652",
+        "applePrimaryGenre": "Classical",
+        "metadataUrl": "https://music.apple.com/us/album/erhu-flute-movement-iv/1360794477",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Orlando Cela"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:22.354Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/31/a4/89/31a4894b-2f5a-af06-d43d-0dc4c738adf6/mzaf_11027321021038696737.plus.aac.p.m4a",
+          "sha256": "54a7862e903846432b46a688daaca2ace769d5ab5b891b5f8f0e3cda1b181cde",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "21094e0cbaa6e2e27d8816755778ba5f7123e455eebb8ae75bd4678a3c5e0b87",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3074031980043346,
+          "checkedAt": "2026-12-18T05:01:22.354Z",
+          "recordingId": "apple_music:1360795129",
+          "artist": "Orlando Cela",
+          "song": "Erhu-Flute: Movement IV",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/31/a4/89/31a4894b-2f5a-af06-d43d-0dc4c738adf6/mzaf_11027321021038696737.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d613a8ac024655c6da8b313e2b92828336842c260ecee4612aa96f7746aa3bbb",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f9b91423165b96ae9380581d81e9030e78f9bf96147fafe7a622850ff5de2495"
+      }
+    },
+    {
+      "row": {
+        "style": "electroacoustic",
+        "artist": "Demetrius Spaneas",
+        "song": "Filters: Movement I",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/83/8a/55/838a5574-b585-c15f-8a39-f486113e719b/mzaf_8566089728767308518.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f3/8d/f7/f38df7eb-34f8-b90b-a99a-b938f36e8757/34061171027.jpg/600x600bb.jpg",
+        "release_date": "2018-04-01",
+        "duration_sec": "247.987",
+        "artist_genre": "electroacoustic",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/filters-movement-i/1360794477",
+        "source_url": "https://music.apple.com/us/album/filters-movement-i/1360794477?i=1360795802&uo=4",
+        "recording_id": "apple_music:1360795802",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electroacoustic",
+        "artist": "Demetrius Spaneas",
+        "song": "Filters: Movement I",
+        "recordingUrl": "https://music.apple.com/us/album/filters-movement-i/1360794477?i=1360795802&uo=4",
+        "recordingId": "apple_music:1360795802",
+        "provider": "apple_music",
+        "appleTrackId": "1360795802",
+        "releaseTitle": "Anthony Paul De Ritis: Electroacoustic Music",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/83/8a/55/838a5574-b585-c15f-8a39-f486113e719b/mzaf_8566089728767308518.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/filters-movement-i/1360794477",
+        "evidenceLabel": "Apple Music · Anthony Paul De Ritis: Electroacoustic Music",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1360794477",
+        "appleArtistId": "398102802",
+        "applePrimaryGenre": "Classical",
+        "metadataUrl": "https://music.apple.com/us/album/filters-movement-i/1360794477",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Demetrius Spaneas"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:23.340Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/83/8a/55/838a5574-b585-c15f-8a39-f486113e719b/mzaf_8566089728767308518.plus.aac.p.m4a",
+          "sha256": "3d35791f17f703eb810ca932d4a8c35519f281ebed86dd54d2fee0cf241712d4",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "21094e0cbaa6e2e27d8816755778ba5f7123e455eebb8ae75bd4678a3c5e0b87",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.187202738967791,
+          "checkedAt": "2026-12-18T05:01:23.340Z",
+          "recordingId": "apple_music:1360795802",
+          "artist": "Demetrius Spaneas",
+          "song": "Filters: Movement I",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/83/8a/55/838a5574-b585-c15f-8a39-f486113e719b/mzaf_8566089728767308518.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5df7047543b5cb2fa5023569ecf76ded4a04d903b34c493d7e8d9e0c219b9f42",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f9b91423165b96ae9380581d81e9030e78f9bf96147fafe7a622850ff5de2495"
+      }
+    },
+    {
+      "row": {
+        "style": "electroacoustic",
+        "artist": "Emre Malikler",
+        "song": "Centre Without Walls",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/75/29/5f/75295f86-e21b-77ec-3dbe-e7f26ce1e5f3/mzaf_14605819885733872509.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/6e/de/41/6ede416b-31ca-5660-468b-bb90b9cfb6a5/cover.jpg/600x600bb.jpg",
+        "release_date": "2019-12-13",
+        "duration_sec": "224.173",
+        "artist_genre": "electroacoustic",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/centre-without-walls/1499622310",
+        "source_url": "https://music.apple.com/us/album/centre-without-walls/1499622310?i=1499622312&uo=4",
+        "recording_id": "apple_music:1499622312",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electroacoustic",
+        "artist": "Emre Malikler",
+        "song": "Centre Without Walls",
+        "recordingUrl": "https://music.apple.com/us/album/centre-without-walls/1499622310?i=1499622312&uo=4",
+        "recordingId": "apple_music:1499622312",
+        "provider": "apple_music",
+        "appleTrackId": "1499622312",
+        "releaseTitle": "Miam Electroacoustic",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/75/29/5f/75295f86-e21b-77ec-3dbe-e7f26ce1e5f3/mzaf_14605819885733872509.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/centre-without-walls/1499622310",
+        "evidenceLabel": "Apple Music · Miam Electroacoustic",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1499622310",
+        "appleArtistId": "1014315782",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/centre-without-walls/1499622310",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Emre Malikler"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:15:08.190Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/75/29/5f/75295f86-e21b-77ec-3dbe-e7f26ce1e5f3/mzaf_14605819885733872509.plus.aac.p.m4a",
+          "sha256": "dbe3b8634e07ff56d8f80730b8dd6c54501aac2332ab044e11ff4a72df0f73fb",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a5ac0269656e43cec0a438d21196d4f9559f7f592a865ddcc90960e426c42baa",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3074136719922356,
+          "checkedAt": "2026-12-18T05:15:08.190Z",
+          "recordingId": "apple_music:1499622312",
+          "artist": "Emre Malikler",
+          "song": "Centre Without Walls",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/75/29/5f/75295f86-e21b-77ec-3dbe-e7f26ce1e5f3/mzaf_14605819885733872509.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b851abacf8be1a47993e381bdb7619089b33a9d92217b3bf5818f6dc0d2eabaa",
+          "playbackRate": 3
+        },
+        "metadataSha256": "4d604d4ffb66a9c47d5f3b24b2092cf0704304aab00a021945cec5c7b2ba4852"
+      }
+    },
+    {
+      "row": {
+        "style": "electroacoustic",
+        "artist": "Ekin Cengizkan",
+        "song": "Ordered. Processed. Delivered",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/68/c0/88/68c0882f-c50d-5bce-def2-25e4f0efcbba/mzaf_1777591712285360316.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/6e/de/41/6ede416b-31ca-5660-468b-bb90b9cfb6a5/cover.jpg/600x600bb.jpg",
+        "release_date": "2019-12-13",
+        "duration_sec": "268.747",
+        "artist_genre": "electroacoustic",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/ordered-processed-delivered/1499622310",
+        "source_url": "https://music.apple.com/us/album/ordered-processed-delivered/1499622310?i=1499622314&uo=4",
+        "recording_id": "apple_music:1499622314",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electroacoustic",
+        "artist": "Ekin Cengizkan",
+        "song": "Ordered. Processed. Delivered",
+        "recordingUrl": "https://music.apple.com/us/album/ordered-processed-delivered/1499622310?i=1499622314&uo=4",
+        "recordingId": "apple_music:1499622314",
+        "provider": "apple_music",
+        "appleTrackId": "1499622314",
+        "releaseTitle": "Miam Electroacoustic",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/68/c0/88/68c0882f-c50d-5bce-def2-25e4f0efcbba/mzaf_1777591712285360316.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/ordered-processed-delivered/1499622310",
+        "evidenceLabel": "Apple Music · Miam Electroacoustic",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1499622310",
+        "appleArtistId": "1487810840",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/ordered-processed-delivered/1499622310",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ekin Cengizkan"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:15:08.719Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/68/c0/88/68c0882f-c50d-5bce-def2-25e4f0efcbba/mzaf_1777591712285360316.plus.aac.p.m4a",
+          "sha256": "2a25618cdcc1fd461739de50a6a35d8efda2438932ba33503e803dbc8c7987aa",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a5ac0269656e43cec0a438d21196d4f9559f7f592a865ddcc90960e426c42baa",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3600373399972097,
+          "checkedAt": "2026-12-18T05:15:08.719Z",
+          "recordingId": "apple_music:1499622314",
+          "artist": "Ekin Cengizkan",
+          "song": "Ordered. Processed. Delivered",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/68/c0/88/68c0882f-c50d-5bce-def2-25e4f0efcbba/mzaf_1777591712285360316.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "682842454ea1373e95f2e5b400378ba62df64857afc747ffbf9395bb1b104134",
+          "playbackRate": 3
+        },
+        "metadataSha256": "4d604d4ffb66a9c47d5f3b24b2092cf0704304aab00a021945cec5c7b2ba4852"
+      }
+    },
+    {
+      "row": {
+        "style": "electroacoustic",
+        "artist": "Zeynep Özcan",
+        "song": "Connotation",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/68/36/0e/68360e90-7189-9dcf-bb88-ac91f67d8d5b/mzaf_17855028799368125455.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/6e/de/41/6ede416b-31ca-5660-468b-bb90b9cfb6a5/cover.jpg/600x600bb.jpg",
+        "release_date": "2019-12-13",
+        "duration_sec": "290.36",
+        "artist_genre": "electroacoustic",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/connotation/1499622310",
+        "source_url": "https://music.apple.com/us/album/connotation/1499622310?i=1499622316&uo=4",
+        "recording_id": "apple_music:1499622316",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electroacoustic",
+        "artist": "Zeynep Özcan",
+        "song": "Connotation",
+        "recordingUrl": "https://music.apple.com/us/album/connotation/1499622310?i=1499622316&uo=4",
+        "recordingId": "apple_music:1499622316",
+        "provider": "apple_music",
+        "appleTrackId": "1499622316",
+        "releaseTitle": "Miam Electroacoustic",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/68/36/0e/68360e90-7189-9dcf-bb88-ac91f67d8d5b/mzaf_17855028799368125455.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/connotation/1499622310",
+        "evidenceLabel": "Apple Music · Miam Electroacoustic",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1499622310",
+        "appleArtistId": "1441562329",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/connotation/1499622310",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Zeynep Özcan"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:15:10.960Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/68/36/0e/68360e90-7189-9dcf-bb88-ac91f67d8d5b/mzaf_17855028799368125455.plus.aac.p.m4a",
+          "sha256": "938979aadf0b08acafd01e8a70066f9b866cb0a6c74ced413ef31e7162167a2d",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a5ac0269656e43cec0a438d21196d4f9559f7f592a865ddcc90960e426c42baa",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.192629481002702,
+          "checkedAt": "2026-12-18T05:15:10.960Z",
+          "recordingId": "apple_music:1499622316",
+          "artist": "Zeynep Özcan",
+          "song": "Connotation",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/68/36/0e/68360e90-7189-9dcf-bb88-ac91f67d8d5b/mzaf_17855028799368125455.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3b0932450c092295989cc72cce780c18c88ac9e58133b17d384bc43346c9612b",
+          "playbackRate": 3
+        },
+        "metadataSha256": "4d604d4ffb66a9c47d5f3b24b2092cf0704304aab00a021945cec5c7b2ba4852"
+      }
+    },
+    {
+      "row": {
+        "style": "electroacoustic",
+        "artist": "Sabina Khujaeva",
+        "song": "Ardent Meditation",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/43/e7/ff/43e7ffaf-15d6-4511-9b3b-ca3ee51a5b21/mzaf_15963944311908393560.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/6e/de/41/6ede416b-31ca-5660-468b-bb90b9cfb6a5/cover.jpg/600x600bb.jpg",
+        "release_date": "2019-12-13",
+        "duration_sec": "282.08",
+        "artist_genre": "electroacoustic",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/ardent-meditation/1499622310",
+        "source_url": "https://music.apple.com/us/album/ardent-meditation/1499622310?i=1499622318&uo=4",
+        "recording_id": "apple_music:1499622318",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electroacoustic",
+        "artist": "Sabina Khujaeva",
+        "song": "Ardent Meditation",
+        "recordingUrl": "https://music.apple.com/us/album/ardent-meditation/1499622310?i=1499622318&uo=4",
+        "recordingId": "apple_music:1499622318",
+        "provider": "apple_music",
+        "appleTrackId": "1499622318",
+        "releaseTitle": "Miam Electroacoustic",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/43/e7/ff/43e7ffaf-15d6-4511-9b3b-ca3ee51a5b21/mzaf_15963944311908393560.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/ardent-meditation/1499622310",
+        "evidenceLabel": "Apple Music · Miam Electroacoustic",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1499622310",
+        "appleArtistId": "1499622319",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/ardent-meditation/1499622310",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sabina Khujaeva"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:15:10.926Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/43/e7/ff/43e7ffaf-15d6-4511-9b3b-ca3ee51a5b21/mzaf_15963944311908393560.plus.aac.p.m4a",
+          "sha256": "89b154cc52da87159f90d9dc834bef7fbfde82fca51e2ca5f58a174eb6257cb1",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a5ac0269656e43cec0a438d21196d4f9559f7f592a865ddcc90960e426c42baa",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1479269430231422,
+          "checkedAt": "2026-12-18T05:15:10.926Z",
+          "recordingId": "apple_music:1499622318",
+          "artist": "Sabina Khujaeva",
+          "song": "Ardent Meditation",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/43/e7/ff/43e7ffaf-15d6-4511-9b3b-ca3ee51a5b21/mzaf_15963944311908393560.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f82ea9789e186a0dbeb6a33755a730eef3ddb84c6d895cabfdafdfc0f822d218",
+          "playbackRate": 3
+        },
+        "metadataSha256": "4d604d4ffb66a9c47d5f3b24b2092cf0704304aab00a021945cec5c7b2ba4852"
+      }
+    },
+    {
+      "row": {
+        "style": "electroacoustic",
+        "artist": "Bernard Parmegiani",
+        "song": "LA VILLE EN HAUT DE LA COLLINE I",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/38/3f/30/383f306a-40b8-be4d-efc2-5e98d20110aa/mzaf_5447179310129494636.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/77/d5/b4/77d5b4b1-60e1-3f18-6e29-169fc656b648/3760179358377.jpg/600x600bb.jpg",
+        "release_date": "2025-11-07",
+        "duration_sec": "174.173",
+        "artist_genre": "electroacoustic",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/laraigne-le-phant-i/1838662602?i=1838662614&uo=4",
+        "source_url": "https://music.apple.com/us/album/la-ville-en-haut-de-la-colline-i/1838662602?i=1838662877&uo=4",
+        "recording_id": "apple_music:1838662877",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electroacoustic",
+        "artist": "Bernard Parmegiani",
+        "song": "LA VILLE EN HAUT DE LA COLLINE I",
+        "recordingUrl": "https://music.apple.com/us/album/la-ville-en-haut-de-la-colline-i/1838662602?i=1838662877&uo=4",
+        "recordingId": "apple_music:1838662877",
+        "provider": "apple_music",
+        "appleTrackId": "1838662877",
+        "releaseTitle": "Mémoire Magnétique, Vol.3 (1967-1971) [Album]",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/38/3f/30/383f306a-40b8-be4d-efc2-5e98d20110aa/mzaf_5447179310129494636.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/laraigne-le-phant-i/1838662602?i=1838662614&uo=4",
+        "evidenceLabel": "Mémoire Magnétique, Vol.3 (1967-1971) [Album]",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1838662602",
+        "appleArtistId": "214539079",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/la-ville-en-haut-de-la-colline-i/1838662602",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Bernard Parmegiani"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:56:52.677Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/38/3f/30/383f306a-40b8-be4d-efc2-5e98d20110aa/mzaf_5447179310129494636.plus.aac.p.m4a",
+          "sha256": "37e501c5874f84ec06bd5fe88468db13e28cbd9e65acdce8dfd4ae5593738b95",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "297693f54269521d25655b4d073d5b19aa3bae9ee4c2c082ec627369847c8029",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.182700543996529,
+          "checkedAt": "2026-12-18T04:56:52.677Z",
+          "recordingId": "apple_music:1838662877",
+          "artist": "Bernard Parmegiani",
+          "song": "LA VILLE EN HAUT DE LA COLLINE I",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/38/3f/30/383f306a-40b8-be4d-efc2-5e98d20110aa/mzaf_5447179310129494636.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f068cb4d9efb682775d233c0ec8fc91b7ee400913d3df356b108857f7d251bb3",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d747f5e6162fe2508b8b536d1f49749e46c3dd8ac3572ca1eb64af3561a00b0e",
+        "anchorRecordingId": "apple_music:1838662614",
+        "anchorArtistName": "Bernard Parmegiani",
+        "anchorTrackName": "L'ARAIGNÉLÉPHANT I"
+      }
+    },
+    {
+      "row": {
+        "style": "electroacoustic",
+        "artist": "Bernard Parmegiani",
+        "song": "L'ARAIGNÉLÉPHANT II",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7f/ee/12/7fee12af-999d-5635-fd46-9480e5af9388/mzaf_3014480203253115937.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/77/d5/b4/77d5b4b1-60e1-3f18-6e29-169fc656b648/3760179358377.jpg/600x600bb.jpg",
+        "release_date": "2025-11-07",
+        "duration_sec": "250.046",
+        "artist_genre": "electroacoustic",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/laraigne-le-phant-i/1838662602?i=1838662614&uo=4",
+        "source_url": "https://music.apple.com/us/album/laraigne-le-phant-ii/1838662602?i=1838662885&uo=4",
+        "recording_id": "apple_music:1838662885",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electroacoustic",
+        "artist": "Bernard Parmegiani",
+        "song": "L'ARAIGNÉLÉPHANT II",
+        "recordingUrl": "https://music.apple.com/us/album/laraigne-le-phant-ii/1838662602?i=1838662885&uo=4",
+        "recordingId": "apple_music:1838662885",
+        "provider": "apple_music",
+        "appleTrackId": "1838662885",
+        "releaseTitle": "Mémoire Magnétique, Vol.3 (1967-1971) [Album]",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7f/ee/12/7fee12af-999d-5635-fd46-9480e5af9388/mzaf_3014480203253115937.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/laraigne-le-phant-i/1838662602?i=1838662614&uo=4",
+        "evidenceLabel": "Mémoire Magnétique, Vol.3 (1967-1971) [Album]",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1838662602",
+        "appleArtistId": "214539079",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/laraigne-le-phant-ii/1838662602",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Bernard Parmegiani"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:49.467Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7f/ee/12/7fee12af-999d-5635-fd46-9480e5af9388/mzaf_3014480203253115937.plus.aac.p.m4a",
+          "sha256": "f4c84025b876d3e7c85d9541672e98f9f126326d086c284605e76082df436347",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "297693f54269521d25655b4d073d5b19aa3bae9ee4c2c082ec627369847c8029",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.206263189030322,
+          "checkedAt": "2026-12-18T05:01:49.467Z",
+          "recordingId": "apple_music:1838662885",
+          "artist": "Bernard Parmegiani",
+          "song": "L'ARAIGNÉLÉPHANT II",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7f/ee/12/7fee12af-999d-5635-fd46-9480e5af9388/mzaf_3014480203253115937.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "309ce2960e7126be274ffcf165a5712b6e8fc8d49c6d226991163b436a9e1ec4",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d747f5e6162fe2508b8b536d1f49749e46c3dd8ac3572ca1eb64af3561a00b0e",
+        "anchorRecordingId": "apple_music:1838662614",
+        "anchorArtistName": "Bernard Parmegiani",
+        "anchorTrackName": "L'ARAIGNÉLÉPHANT I"
+      }
+    },
+    {
+      "row": {
+        "style": "electroacoustic",
+        "artist": "Bernard Parmegiani",
+        "song": "L'ARAIGNÉLÉPHANT III",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e9/bb/48/e9bb4814-8490-718e-f298-03e7c2193147/mzaf_14687029803028705090.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/77/d5/b4/77d5b4b1-60e1-3f18-6e29-169fc656b648/3760179358377.jpg/600x600bb.jpg",
+        "release_date": "2025-11-07",
+        "duration_sec": "182.012",
+        "artist_genre": "electroacoustic",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/laraigne-le-phant-i/1838662602?i=1838662614&uo=4",
+        "source_url": "https://music.apple.com/us/album/laraigne-le-phant-iii/1838662602?i=1838662894&uo=4",
+        "recording_id": "apple_music:1838662894",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electroacoustic",
+        "artist": "Bernard Parmegiani",
+        "song": "L'ARAIGNÉLÉPHANT III",
+        "recordingUrl": "https://music.apple.com/us/album/laraigne-le-phant-iii/1838662602?i=1838662894&uo=4",
+        "recordingId": "apple_music:1838662894",
+        "provider": "apple_music",
+        "appleTrackId": "1838662894",
+        "releaseTitle": "Mémoire Magnétique, Vol.3 (1967-1971) [Album]",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e9/bb/48/e9bb4814-8490-718e-f298-03e7c2193147/mzaf_14687029803028705090.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/laraigne-le-phant-i/1838662602?i=1838662614&uo=4",
+        "evidenceLabel": "Mémoire Magnétique, Vol.3 (1967-1971) [Album]",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1838662602",
+        "appleArtistId": "214539079",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/laraigne-le-phant-iii/1838662602",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Bernard Parmegiani"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:53.305Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e9/bb/48/e9bb4814-8490-718e-f298-03e7c2193147/mzaf_14687029803028705090.plus.aac.p.m4a",
+          "sha256": "a6b0ff21ea4ca7c3bd9f523e4468ed89dd58fd6281e6a5bfb5cb09a6d3887563",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "297693f54269521d25655b4d073d5b19aa3bae9ee4c2c082ec627369847c8029",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2479532339681234,
+          "checkedAt": "2026-12-18T05:05:53.305Z",
+          "recordingId": "apple_music:1838662894",
+          "artist": "Bernard Parmegiani",
+          "song": "L'ARAIGNÉLÉPHANT III",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e9/bb/48/e9bb4814-8490-718e-f298-03e7c2193147/mzaf_14687029803028705090.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2a66b1409acd1e443416c57f90bb4082881dfac789986b76085558053c18e1cf",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d747f5e6162fe2508b8b536d1f49749e46c3dd8ac3572ca1eb64af3561a00b0e",
+        "anchorRecordingId": "apple_music:1838662614",
+        "anchorArtistName": "Bernard Parmegiani",
+        "anchorTrackName": "L'ARAIGNÉLÉPHANT I"
+      }
+    },
+    {
+      "row": {
+        "style": "electroacoustic",
+        "artist": "Bernard Parmegiani",
+        "song": "SADIQUEMENT VOTRE IV",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e0/2f/41/e02f4148-c485-69da-43fc-c83c1526cb87/mzaf_11662121781161489885.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/77/d5/b4/77d5b4b1-60e1-3f18-6e29-169fc656b648/3760179358377.jpg/600x600bb.jpg",
+        "release_date": "2025-11-07",
+        "duration_sec": "129.05",
+        "artist_genre": "electroacoustic",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/laraigne-le-phant-i/1838662602?i=1838662614&uo=4",
+        "source_url": "https://music.apple.com/us/album/sadiquement-votre-iv/1838662602?i=1838662899&uo=4",
+        "recording_id": "apple_music:1838662899",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electroacoustic",
+        "artist": "Bernard Parmegiani",
+        "song": "SADIQUEMENT VOTRE IV",
+        "recordingUrl": "https://music.apple.com/us/album/sadiquement-votre-iv/1838662602?i=1838662899&uo=4",
+        "recordingId": "apple_music:1838662899",
+        "provider": "apple_music",
+        "appleTrackId": "1838662899",
+        "releaseTitle": "Mémoire Magnétique, Vol.3 (1967-1971) [Album]",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e0/2f/41/e02f4148-c485-69da-43fc-c83c1526cb87/mzaf_11662121781161489885.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/laraigne-le-phant-i/1838662602?i=1838662614&uo=4",
+        "evidenceLabel": "Mémoire Magnétique, Vol.3 (1967-1971) [Album]",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1838662602",
+        "appleArtistId": "214539079",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/sadiquement-votre-iv/1838662602",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Bernard Parmegiani"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:09:37.896Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e0/2f/41/e02f4148-c485-69da-43fc-c83c1526cb87/mzaf_11662121781161489885.plus.aac.p.m4a",
+          "sha256": "eb7f68218df4ba7e413ddc19431c4c1f31b39a91874c02e3b033fcb8c5ea8c68",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "297693f54269521d25655b4d073d5b19aa3bae9ee4c2c082ec627369847c8029",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.7402826540022054,
+          "checkedAt": "2026-12-18T05:09:37.896Z",
+          "recordingId": "apple_music:1838662899",
+          "artist": "Bernard Parmegiani",
+          "song": "SADIQUEMENT VOTRE IV",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e0/2f/41/e02f4148-c485-69da-43fc-c83c1526cb87/mzaf_11662121781161489885.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6f58e816da307cd053b5bb24bd6ba3f723169d37639842a08b43a1ef9fef3345",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d747f5e6162fe2508b8b536d1f49749e46c3dd8ac3572ca1eb64af3561a00b0e",
+        "anchorRecordingId": "apple_music:1838662614",
+        "anchorArtistName": "Bernard Parmegiani",
+        "anchorTrackName": "L'ARAIGNÉLÉPHANT I"
+      }
+    },
+    {
+      "row": {
+        "style": "electroacoustic",
+        "artist": "Bernard Parmegiani",
+        "song": "LABYRINTHE",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/25/f5/a6/25f5a601-9d9a-7804-39e0-d875c87e391f/mzaf_13239445841546640146.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/77/d5/b4/77d5b4b1-60e1-3f18-6e29-169fc656b648/3760179358377.jpg/600x600bb.jpg",
+        "release_date": "2025-11-07",
+        "duration_sec": "800.025",
+        "artist_genre": "electroacoustic",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/laraigne-le-phant-i/1838662602?i=1838662614&uo=4",
+        "source_url": "https://music.apple.com/us/album/labyrinthe/1838662602?i=1838662902&uo=4",
+        "recording_id": "apple_music:1838662902",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electroacoustic",
+        "artist": "Bernard Parmegiani",
+        "song": "LABYRINTHE",
+        "recordingUrl": "https://music.apple.com/us/album/labyrinthe/1838662602?i=1838662902&uo=4",
+        "recordingId": "apple_music:1838662902",
+        "provider": "apple_music",
+        "appleTrackId": "1838662902",
+        "releaseTitle": "Mémoire Magnétique, Vol.3 (1967-1971) [Album]",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/25/f5/a6/25f5a601-9d9a-7804-39e0-d875c87e391f/mzaf_13239445841546640146.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/laraigne-le-phant-i/1838662602?i=1838662614&uo=4",
+        "evidenceLabel": "Mémoire Magnétique, Vol.3 (1967-1971) [Album]",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1838662602",
+        "appleArtistId": "214539079",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/labyrinthe/1838662602",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Bernard Parmegiani"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:25.031Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/25/f5/a6/25f5a601-9d9a-7804-39e0-d875c87e391f/mzaf_13239445841546640146.plus.aac.p.m4a",
+          "sha256": "f3395b796e6ff565d538d4e22daeeb2fedc38b5abfc61cd9967afec301188b9b",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "297693f54269521d25655b4d073d5b19aa3bae9ee4c2c082ec627369847c8029",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.109869789018535,
+          "checkedAt": "2026-12-18T05:13:25.031Z",
+          "recordingId": "apple_music:1838662902",
+          "artist": "Bernard Parmegiani",
+          "song": "LABYRINTHE",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/25/f5/a6/25f5a601-9d9a-7804-39e0-d875c87e391f/mzaf_13239445841546640146.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3e97386a3ed2442fa8f7a4ed77b042587f6fa5475a8dbd77db6105ad385235f9",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d747f5e6162fe2508b8b536d1f49749e46c3dd8ac3572ca1eb64af3561a00b0e",
+        "anchorRecordingId": "apple_music:1838662614",
+        "anchorArtistName": "Bernard Parmegiani",
+        "anchorTrackName": "L'ARAIGNÉLÉPHANT I"
+      }
+    },
+    {
+      "row": {
+        "style": "electroacoustic",
+        "artist": "Bernard Parmegiani",
+        "song": "L'ARAIGNÉLÉPHANT IV",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b2/85/8e/b2858e23-c373-7874-e4e5-36effb4b609b/mzaf_14437327322873200674.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/77/d5/b4/77d5b4b1-60e1-3f18-6e29-169fc656b648/3760179358377.jpg/600x600bb.jpg",
+        "release_date": "2025-11-07",
+        "duration_sec": "163.537",
+        "artist_genre": "electroacoustic",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/laraigne-le-phant-i/1838662602?i=1838662614&uo=4",
+        "source_url": "https://music.apple.com/us/album/laraigne-le-phant-iv/1838662602?i=1838662909&uo=4",
+        "recording_id": "apple_music:1838662909",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electroacoustic",
+        "artist": "Bernard Parmegiani",
+        "song": "L'ARAIGNÉLÉPHANT IV",
+        "recordingUrl": "https://music.apple.com/us/album/laraigne-le-phant-iv/1838662602?i=1838662909&uo=4",
+        "recordingId": "apple_music:1838662909",
+        "provider": "apple_music",
+        "appleTrackId": "1838662909",
+        "releaseTitle": "Mémoire Magnétique, Vol.3 (1967-1971) [Album]",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b2/85/8e/b2858e23-c373-7874-e4e5-36effb4b609b/mzaf_14437327322873200674.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/laraigne-le-phant-i/1838662602?i=1838662614&uo=4",
+        "evidenceLabel": "Mémoire Magnétique, Vol.3 (1967-1971) [Album]",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1838662602",
+        "appleArtistId": "214539079",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/laraigne-le-phant-iv/1838662602",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Bernard Parmegiani"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:15:11.643Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b2/85/8e/b2858e23-c373-7874-e4e5-36effb4b609b/mzaf_14437327322873200674.plus.aac.p.m4a",
+          "sha256": "bfa48544f8c9025465128d23a91b3c0534f8ece143e70f880b7b7acc8c677e8f",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "297693f54269521d25655b4d073d5b19aa3bae9ee4c2c082ec627369847c8029",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3155401850274235,
+          "checkedAt": "2026-12-18T05:15:11.643Z",
+          "recordingId": "apple_music:1838662909",
+          "artist": "Bernard Parmegiani",
+          "song": "L'ARAIGNÉLÉPHANT IV",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b2/85/8e/b2858e23-c373-7874-e4e5-36effb4b609b/mzaf_14437327322873200674.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9b1b4e0a3659ddacc39556d28af5af2307fb1d95304909d8c5e73a437fbc0d27",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d747f5e6162fe2508b8b536d1f49749e46c3dd8ac3572ca1eb64af3561a00b0e",
+        "anchorRecordingId": "apple_music:1838662614",
+        "anchorArtistName": "Bernard Parmegiani",
+        "anchorTrackName": "L'ARAIGNÉLÉPHANT I"
+      }
+    },
+    {
+      "row": {
+        "style": "electroacoustic",
+        "artist": "Noah Creshevsky",
+        "song": "Hoodlum Priest",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/14/e4/fa/14e4fad5-7568-aed0-8141-42df6535f7b9/mzaf_4177712954014874083.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/4e/7b/78/4e7b7883-2124-29f2-6bef-12df8d3a1c23/803680574102.jpg/600x600bb.jpg",
+        "release_date": "2003-12-01",
+        "duration_sec": "365.613",
+        "artist_genre": "electroacoustic",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/canto-di-malavita/41364448?i=41364419&uo=4",
+        "source_url": "https://music.apple.com/us/album/hoodlum-priest/41364448?i=41364438&uo=4",
+        "recording_id": "apple_music:41364438",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electroacoustic",
+        "artist": "Noah Creshevsky",
+        "song": "Hoodlum Priest",
+        "recordingUrl": "https://music.apple.com/us/album/hoodlum-priest/41364448?i=41364438&uo=4",
+        "recordingId": "apple_music:41364438",
+        "provider": "apple_music",
+        "appleTrackId": "41364438",
+        "releaseTitle": "Hyperrealism: Electroacoustic Music By Noah Creshevsky",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/14/e4/fa/14e4fad5-7568-aed0-8141-42df6535f7b9/mzaf_4177712954014874083.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/canto-di-malavita/41364448?i=41364419&uo=4",
+        "evidenceLabel": "Hyperrealism: Electroacoustic Music By Noah Creshevsky",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "41364448",
+        "appleArtistId": "41364421",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/hoodlum-priest/41364448",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Noah Creshevsky"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:57:09.543Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/14/e4/fa/14e4fad5-7568-aed0-8141-42df6535f7b9/mzaf_4177712954014874083.plus.aac.p.m4a",
+          "sha256": "457f354a36ae4bf175a298b31eee04e3c4a26e2d250cf7eb4dc2c558383ec116",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "81d702221b683362219e83788118b6ffbf3432de0f6c3ee2dfe9c2e246a5e9f1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.175456729020926,
+          "checkedAt": "2026-12-18T04:57:09.543Z",
+          "recordingId": "apple_music:41364438",
+          "artist": "Noah Creshevsky",
+          "song": "Hoodlum Priest",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/14/e4/fa/14e4fad5-7568-aed0-8141-42df6535f7b9/mzaf_4177712954014874083.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6246e9f042784263aa4bd6c5ce121ca701f88bb659580ed2ba61b7db8fb9a389",
+          "playbackRate": 3
+        },
+        "metadataSha256": "70d540100d43c4143caf36afff324f85313678555bd15bc252213b0fbdf0004f",
+        "anchorRecordingId": "apple_music:41364419",
+        "anchorArtistName": "Noah Creshevsky",
+        "anchorTrackName": "Canto Di Malavita"
+      }
+    },
+    {
+      "row": {
+        "style": "electroacoustic",
+        "artist": "Noah Creshevsky",
+        "song": "Novella",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/f1/82/26/f1822684-b591-24cc-6a25-e84f2b9de41d/mzaf_16882731739256840262.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/4e/7b/78/4e7b7883-2124-29f2-6bef-12df8d3a1c23/803680574102.jpg/600x600bb.jpg",
+        "release_date": "2003-12-01",
+        "duration_sec": "449.027",
+        "artist_genre": "electroacoustic",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/canto-di-malavita/41364448?i=41364419&uo=4",
+        "source_url": "https://music.apple.com/us/album/novella/41364448?i=41364440&uo=4",
+        "recording_id": "apple_music:41364440",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electroacoustic",
+        "artist": "Noah Creshevsky",
+        "song": "Novella",
+        "recordingUrl": "https://music.apple.com/us/album/novella/41364448?i=41364440&uo=4",
+        "recordingId": "apple_music:41364440",
+        "provider": "apple_music",
+        "appleTrackId": "41364440",
+        "releaseTitle": "Hyperrealism: Electroacoustic Music By Noah Creshevsky",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/f1/82/26/f1822684-b591-24cc-6a25-e84f2b9de41d/mzaf_16882731739256840262.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/canto-di-malavita/41364448?i=41364419&uo=4",
+        "evidenceLabel": "Hyperrealism: Electroacoustic Music By Noah Creshevsky",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "41364448",
+        "appleArtistId": "41364421",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/novella/41364448",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Noah Creshevsky"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:58.220Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/f1/82/26/f1822684-b591-24cc-6a25-e84f2b9de41d/mzaf_16882731739256840262.plus.aac.p.m4a",
+          "sha256": "a3a5b3ee0a2a30780580380dc355b697ea69647230d19a2ce928d89a76df7c3e",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "81d702221b683362219e83788118b6ffbf3432de0f6c3ee2dfe9c2e246a5e9f1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3571455959862733,
+          "checkedAt": "2026-12-18T05:01:58.220Z",
+          "recordingId": "apple_music:41364440",
+          "artist": "Noah Creshevsky",
+          "song": "Novella",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/f1/82/26/f1822684-b591-24cc-6a25-e84f2b9de41d/mzaf_16882731739256840262.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7b51b414f7f25c9f91ef353d9ddc8d88991d92c09a104d67d019e2d18491064a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "70d540100d43c4143caf36afff324f85313678555bd15bc252213b0fbdf0004f",
+        "anchorRecordingId": "apple_music:41364419",
+        "anchorArtistName": "Noah Creshevsky",
+        "anchorTrackName": "Canto Di Malavita"
+      }
+    },
+    {
+      "row": {
+        "style": "electroacoustic",
+        "artist": "Noah Creshevsky",
+        "song": "Ossi Di Morte",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/76/23/4d/76234dfe-fac5-ddd8-87e2-679ed9605cc3/mzaf_16096152486079931812.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/4e/7b/78/4e7b7883-2124-29f2-6bef-12df8d3a1c23/803680574102.jpg/600x600bb.jpg",
+        "release_date": "2003-12-01",
+        "duration_sec": "689.387",
+        "artist_genre": "electroacoustic",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/canto-di-malavita/41364448?i=41364419&uo=4",
+        "source_url": "https://music.apple.com/us/album/ossi-di-morte/41364448?i=41364442&uo=4",
+        "recording_id": "apple_music:41364442",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electroacoustic",
+        "artist": "Noah Creshevsky",
+        "song": "Ossi Di Morte",
+        "recordingUrl": "https://music.apple.com/us/album/ossi-di-morte/41364448?i=41364442&uo=4",
+        "recordingId": "apple_music:41364442",
+        "provider": "apple_music",
+        "appleTrackId": "41364442",
+        "releaseTitle": "Hyperrealism: Electroacoustic Music By Noah Creshevsky",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/76/23/4d/76234dfe-fac5-ddd8-87e2-679ed9605cc3/mzaf_16096152486079931812.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/canto-di-malavita/41364448?i=41364419&uo=4",
+        "evidenceLabel": "Hyperrealism: Electroacoustic Music By Noah Creshevsky",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "41364448",
+        "appleArtistId": "41364421",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/ossi-di-morte/41364448",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Noah Creshevsky"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:06:01.501Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/76/23/4d/76234dfe-fac5-ddd8-87e2-679ed9605cc3/mzaf_16096152486079931812.plus.aac.p.m4a",
+          "sha256": "274cba3d3e95335f1e0444207385b10cccd36df633ea9f91613b391ee05ec916",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "81d702221b683362219e83788118b6ffbf3432de0f6c3ee2dfe9c2e246a5e9f1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2564952380341654,
+          "checkedAt": "2026-12-18T05:06:01.501Z",
+          "recordingId": "apple_music:41364442",
+          "artist": "Noah Creshevsky",
+          "song": "Ossi Di Morte",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/76/23/4d/76234dfe-fac5-ddd8-87e2-679ed9605cc3/mzaf_16096152486079931812.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a84cc364e8ff00e0fc594bc05a252302bc0bde4d27915cf9b0262b76a536735d",
+          "playbackRate": 3
+        },
+        "metadataSha256": "70d540100d43c4143caf36afff324f85313678555bd15bc252213b0fbdf0004f",
+        "anchorRecordingId": "apple_music:41364419",
+        "anchorArtistName": "Noah Creshevsky",
+        "anchorTrackName": "Canto Di Malavita"
+      }
+    },
+    {
+      "row": {
+        "style": "electroacoustic",
+        "artist": "Noah Creshevsky",
+        "song": "Jubilate",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/47/67/5f/47675fc3-a157-ac0e-6ae1-41bacf4a5dbf/mzaf_15541476379974951895.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/4e/7b/78/4e7b7883-2124-29f2-6bef-12df8d3a1c23/803680574102.jpg/600x600bb.jpg",
+        "release_date": "2003-12-01",
+        "duration_sec": "383.04",
+        "artist_genre": "electroacoustic",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/canto-di-malavita/41364448?i=41364419&uo=4",
+        "source_url": "https://music.apple.com/us/album/jubilate/41364448?i=41364444&uo=4",
+        "recording_id": "apple_music:41364444",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electroacoustic",
+        "artist": "Noah Creshevsky",
+        "song": "Jubilate",
+        "recordingUrl": "https://music.apple.com/us/album/jubilate/41364448?i=41364444&uo=4",
+        "recordingId": "apple_music:41364444",
+        "provider": "apple_music",
+        "appleTrackId": "41364444",
+        "releaseTitle": "Hyperrealism: Electroacoustic Music By Noah Creshevsky",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/47/67/5f/47675fc3-a157-ac0e-6ae1-41bacf4a5dbf/mzaf_15541476379974951895.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/canto-di-malavita/41364448?i=41364419&uo=4",
+        "evidenceLabel": "Hyperrealism: Electroacoustic Music By Noah Creshevsky",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "41364448",
+        "appleArtistId": "41364421",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/jubilate/41364448",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Noah Creshevsky"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:09:48.749Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/47/67/5f/47675fc3-a157-ac0e-6ae1-41bacf4a5dbf/mzaf_15541476379974951895.plus.aac.p.m4a",
+          "sha256": "fec0c91802860ee46a9d73853ac1052b5b34e1f4dc6ff4ddf9eec1c2fc820487",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "81d702221b683362219e83788118b6ffbf3432de0f6c3ee2dfe9c2e246a5e9f1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.43595448700336,
+          "checkedAt": "2026-12-18T05:09:48.749Z",
+          "recordingId": "apple_music:41364444",
+          "artist": "Noah Creshevsky",
+          "song": "Jubilate",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/47/67/5f/47675fc3-a157-ac0e-6ae1-41bacf4a5dbf/mzaf_15541476379974951895.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7abb13bd9812352f99c4eea138daf2cedb874af895085dfc54c7172c86276dd2",
+          "playbackRate": 3
+        },
+        "metadataSha256": "70d540100d43c4143caf36afff324f85313678555bd15bc252213b0fbdf0004f",
+        "anchorRecordingId": "apple_music:41364419",
+        "anchorArtistName": "Noah Creshevsky",
+        "anchorTrackName": "Canto Di Malavita"
+      }
+    },
+    {
+      "row": {
+        "style": "electroacoustic",
+        "artist": "Noah Creshevsky",
+        "song": "Born Again",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/72/9c/f8/729cf815-a728-abf5-9240-db40caedc56b/mzaf_8973737944530409617.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/4e/7b/78/4e7b7883-2124-29f2-6bef-12df8d3a1c23/803680574102.jpg/600x600bb.jpg",
+        "release_date": "2003-12-01",
+        "duration_sec": "310.227",
+        "artist_genre": "electroacoustic",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/canto-di-malavita/41364448?i=41364419&uo=4",
+        "source_url": "https://music.apple.com/us/album/born-again/41364448?i=41364446&uo=4",
+        "recording_id": "apple_music:41364446",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electroacoustic",
+        "artist": "Noah Creshevsky",
+        "song": "Born Again",
+        "recordingUrl": "https://music.apple.com/us/album/born-again/41364448?i=41364446&uo=4",
+        "recordingId": "apple_music:41364446",
+        "provider": "apple_music",
+        "appleTrackId": "41364446",
+        "releaseTitle": "Hyperrealism: Electroacoustic Music By Noah Creshevsky",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/72/9c/f8/729cf815-a728-abf5-9240-db40caedc56b/mzaf_8973737944530409617.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/canto-di-malavita/41364448?i=41364419&uo=4",
+        "evidenceLabel": "Hyperrealism: Electroacoustic Music By Noah Creshevsky",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "41364448",
+        "appleArtistId": "41364421",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/born-again/41364448",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Noah Creshevsky"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:27.800Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/72/9c/f8/729cf815-a728-abf5-9240-db40caedc56b/mzaf_8973737944530409617.plus.aac.p.m4a",
+          "sha256": "7c6fe9ff7401be0a098aa63913f970da1a71caf6c507f0dc6b0d801fb66954a5",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "81d702221b683362219e83788118b6ffbf3432de0f6c3ee2dfe9c2e246a5e9f1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.332561808033927,
+          "checkedAt": "2026-12-18T05:13:27.800Z",
+          "recordingId": "apple_music:41364446",
+          "artist": "Noah Creshevsky",
+          "song": "Born Again",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/72/9c/f8/729cf815-a728-abf5-9240-db40caedc56b/mzaf_8973737944530409617.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4f4251b57b12933189a71657f74bfbc664c4407ae72c705d9cb2b75f59c0895e",
+          "playbackRate": 3
+        },
+        "metadataSha256": "70d540100d43c4143caf36afff324f85313678555bd15bc252213b0fbdf0004f",
+        "anchorRecordingId": "apple_music:41364419",
+        "anchorArtistName": "Noah Creshevsky",
+        "anchorTrackName": "Canto Di Malavita"
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-18T03:25:36.834Z",
+  "checkedAt": "2026-12-18T05:15:11.643Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:1589249397",

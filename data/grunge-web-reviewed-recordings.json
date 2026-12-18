@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "grunge",
-  "checkedAt": "2026-12-18T03:13:19.192Z",
+  "checkedAt": "2026-12-18T05:17:01.577Z",
   "records": [
     {
       "row": {
@@ -1220,6 +1220,414 @@
           "engine": "WebKit",
           "muted": true,
           "seconds": 3.1570171480079887
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "grunge",
+        "artist": "The Smashing Pumpkins",
+        "song": "By Starlight (Remastered 2012)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/70/46/b6/7046b6e9-6a4b-0d33-f599-212aa2cc81b2/mzaf_2575488915811907055.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ca/ce/b2/caceb2ed-50f0-c666-e4d0-165a0a1541fc/13UABIM04008.rgb.jpg/600x600bb.jpg",
+        "release_date": "1995-10-24",
+        "duration_sec": "288",
+        "artist_genre": "grunge",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/grunge-in-the-key-of-love/pl.7ce1ae033c1d42258703e621182048bb",
+        "source_url": "https://music.apple.com/us/album/by-starlight-remastered-2012/721224313?i=721224786",
+        "recording_id": "apple_music:721224786",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218b;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "grunge",
+        "artist": "The Smashing Pumpkins",
+        "song": "By Starlight (Remastered 2012)",
+        "recordingUrl": "https://music.apple.com/us/album/by-starlight-remastered-2012/721224313?i=721224786",
+        "evidenceUrl": "https://music.apple.com/us/playlist/grunge-in-the-key-of-love/pl.7ce1ae033c1d42258703e621182048bb",
+        "recordingId": "apple_music:721224786",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in Grunge in the Key of Love",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/70/46/b6/7046b6e9-6a4b-0d33-f599-212aa2cc81b2/mzaf_2575488915811907055.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "721224786",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218b"
+        ],
+        "checkedAt": "2026-12-18T05:16:57.274Z",
+        "appleArtistId": "1646302",
+        "appleCollectionId": "721224313",
+        "metadataSha256": "4a6047b5ae21c205ae3cc72986e0b79d1416dfc01ec5f8bb73f213136f52854b",
+        "playlist": {
+          "name": "Grunge in the Key of Love",
+          "position": 2,
+          "url": "https://music.apple.com/us/song/by-starlight-remastered-2012/721224786",
+          "sha256": "470381ea77c5ef17b4ac9daf131e62d167a00840321983a36967e9c6f2304d03",
+          "observedAt": "2026-12-18T05:07:04.396Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "ce668f01ea2904ee871ce52ce99dcb5ae95793bc7cac2a1314b3e308b0bda61e",
+          "durationSec": 30.005624,
+          "method": "AudioToolbox",
+          "pcmBytes": 10585984
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "aaf5d2667440bfda859dbc277629917c91006ca02eccc13315bcc0ca395d81db",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ca/ce/b2/caceb2ed-50f0-c666-e4d0-165a0a1541fc/13UABIM04008.rgb.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.137279201985597
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "grunge",
+        "artist": "Toadies",
+        "song": "Possum Kingdom",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e9/f3/e9/e9f3e9cb-38e6-aef8-9518-bc9fe3204b52/mzaf_16719722271288331136.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/30/0f/cd/300fcd20-bcbb-ed94-08d1-7211072d8f5f/00606949240226.rgb.jpg/600x600bb.jpg",
+        "release_date": "1994-01-01",
+        "duration_sec": "308",
+        "artist_genre": "grunge",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/grunge-in-the-key-of-love/pl.7ce1ae033c1d42258703e621182048bb",
+        "source_url": "https://music.apple.com/us/album/possum-kingdom/1443785016?i=1443785206",
+        "recording_id": "apple_music:1443785206",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218b;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "grunge",
+        "artist": "Toadies",
+        "song": "Possum Kingdom",
+        "recordingUrl": "https://music.apple.com/us/album/possum-kingdom/1443785016?i=1443785206",
+        "evidenceUrl": "https://music.apple.com/us/playlist/grunge-in-the-key-of-love/pl.7ce1ae033c1d42258703e621182048bb",
+        "recordingId": "apple_music:1443785206",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in Grunge in the Key of Love",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e9/f3/e9/e9f3e9cb-38e6-aef8-9518-bc9fe3204b52/mzaf_16719722271288331136.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1443785206",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218b"
+        ],
+        "checkedAt": "2026-12-18T05:16:57.211Z",
+        "appleArtistId": "105638",
+        "appleCollectionId": "1443785016",
+        "metadataSha256": "4a6047b5ae21c205ae3cc72986e0b79d1416dfc01ec5f8bb73f213136f52854b",
+        "playlist": {
+          "name": "Grunge in the Key of Love",
+          "position": 4,
+          "url": "https://music.apple.com/us/song/possum-kingdom/1443785206",
+          "sha256": "470381ea77c5ef17b4ac9daf131e62d167a00840321983a36967e9c6f2304d03",
+          "observedAt": "2026-12-18T05:07:04.396Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "1f73e80d7196b92841abdb698d707b011f73b5354530b53504e9efa4dbccba49",
+          "durationSec": 30.000454,
+          "method": "AudioToolbox",
+          "pcmBytes": 10584160
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "a90445946e4f99c37a29a51bf6def483d8e6151a43dfc87428ee14f3b4b95cf4",
+          "width": 599,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/30/0f/cd/300fcd20-bcbb-ed94-08d1-7211072d8f5f/00606949240226.rgb.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.38307867001416
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "grunge",
+        "artist": "Tripping Daisy",
+        "song": "I Got a Girl",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7b/47/a2/7b47a228-9266-e587-6a4a-df724e8ed738/mzaf_10649908491989193715.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/1a/11/97/1a1197c5-b96c-f64f-e2e3-51f39ac8c7a8/00731452411228.rgb.jpg/600x600bb.jpg",
+        "release_date": "1995-01-01",
+        "duration_sec": "246",
+        "artist_genre": "grunge",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/grunge-in-the-key-of-love/pl.7ce1ae033c1d42258703e621182048bb",
+        "source_url": "https://music.apple.com/us/album/i-got-a-girl/1443726891?i=1443726900",
+        "recording_id": "apple_music:1443726900",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218b;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "grunge",
+        "artist": "Tripping Daisy",
+        "song": "I Got a Girl",
+        "recordingUrl": "https://music.apple.com/us/album/i-got-a-girl/1443726891?i=1443726900",
+        "evidenceUrl": "https://music.apple.com/us/playlist/grunge-in-the-key-of-love/pl.7ce1ae033c1d42258703e621182048bb",
+        "recordingId": "apple_music:1443726900",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in Grunge in the Key of Love",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7b/47/a2/7b47a228-9266-e587-6a4a-df724e8ed738/mzaf_10649908491989193715.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1443726900",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218b"
+        ],
+        "checkedAt": "2026-12-18T05:16:56.818Z",
+        "appleArtistId": "41413",
+        "appleCollectionId": "1443726891",
+        "metadataSha256": "4a6047b5ae21c205ae3cc72986e0b79d1416dfc01ec5f8bb73f213136f52854b",
+        "playlist": {
+          "name": "Grunge in the Key of Love",
+          "position": 10,
+          "url": "https://music.apple.com/us/song/i-got-a-girl/1443726900",
+          "sha256": "470381ea77c5ef17b4ac9daf131e62d167a00840321983a36967e9c6f2304d03",
+          "observedAt": "2026-12-18T05:07:04.396Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "f8543eedf837c3cf2cd14cc168a8144157fb2f2ea48d3bfb598b9ed3f8dc5c70",
+          "durationSec": 30.000454,
+          "method": "AudioToolbox",
+          "pcmBytes": 10584160
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "9e53d2e741eb4308c3d89bbd1cf3824270c2ad6052c7d504977ff3ed81a621bc",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/1a/11/97/1a1197c5-b96c-f64f-e2e3-51f39ac8c7a8/00731452411228.rgb.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.3679257970180623
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "grunge",
+        "artist": "Seven Mary Three",
+        "song": "Anything",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cc/15/2f/cc152f73-42bc-3b54-b0f4-04b27ddbfaaf/mzaf_18205737254298966509.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/be/14/77/be1477c6-3d55-ba24-701b-375f9988410f/mzi.xzstgsoc.jpg/600x600bb.jpg",
+        "release_date": "1995-09-05",
+        "duration_sec": "220",
+        "artist_genre": "grunge",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/grunge-in-the-key-of-love/pl.7ce1ae033c1d42258703e621182048bb",
+        "source_url": "https://music.apple.com/us/album/anything/321977248?i=321977314",
+        "recording_id": "apple_music:321977314",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218b;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "grunge",
+        "artist": "Seven Mary Three",
+        "song": "Anything",
+        "recordingUrl": "https://music.apple.com/us/album/anything/321977248?i=321977314",
+        "evidenceUrl": "https://music.apple.com/us/playlist/grunge-in-the-key-of-love/pl.7ce1ae033c1d42258703e621182048bb",
+        "recordingId": "apple_music:321977314",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in Grunge in the Key of Love",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cc/15/2f/cc152f73-42bc-3b54-b0f4-04b27ddbfaaf/mzaf_18205737254298966509.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "321977314",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218b"
+        ],
+        "checkedAt": "2026-12-18T05:17:01.566Z",
+        "appleArtistId": "159092",
+        "appleCollectionId": "321977248",
+        "metadataSha256": "4a6047b5ae21c205ae3cc72986e0b79d1416dfc01ec5f8bb73f213136f52854b",
+        "playlist": {
+          "name": "Grunge in the Key of Love",
+          "position": 13,
+          "url": "https://music.apple.com/us/song/anything/321977314",
+          "sha256": "470381ea77c5ef17b4ac9daf131e62d167a00840321983a36967e9c6f2304d03",
+          "observedAt": "2026-12-18T05:07:04.396Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "b3a1d1e20f65299e967f80b6c0416e33120baa36c5a59bdce241322a37dffe2d",
+          "durationSec": 30.003537,
+          "method": "AudioToolbox",
+          "pcmBytes": 10585248
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "03db440ab54f983bfe3198c136768c9d7a525c5f561c9f46f0b2b1e1b24347f3",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/be/14/77/be1477c6-3d55-ba24-701b-375f9988410f/mzi.xzstgsoc.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.1480771579820774
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "grunge",
+        "artist": "The Gits",
+        "song": "Bob (Cousin O.) [2024 Remaster]",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e0/8e/c3/e08ec369-4e9a-6bb2-4017-af5f2df2a433/mzaf_5095177841754084588.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/39/05/19/390519ee-b04d-47e0-01f7-6a3fb9c1a6a2/098787164961.png/600x600bb.jpg",
+        "release_date": "1994-03-22",
+        "duration_sec": "184",
+        "artist_genre": "grunge",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/i-miss-grunge/pl.5feba9fd5ea441a29aeb3597c8314384",
+        "source_url": "https://music.apple.com/us/album/bob-cousin-o-2024-remaster/1775965432?i=1775965433",
+        "recording_id": "apple_music:1775965433",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218b;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "grunge",
+        "artist": "The Gits",
+        "song": "Bob (Cousin O.) [2024 Remaster]",
+        "recordingUrl": "https://music.apple.com/us/album/bob-cousin-o-2024-remaster/1775965432?i=1775965433",
+        "evidenceUrl": "https://music.apple.com/us/playlist/i-miss-grunge/pl.5feba9fd5ea441a29aeb3597c8314384",
+        "recordingId": "apple_music:1775965433",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Alternative in I Miss Grunge",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e0/8e/c3/e08ec369-4e9a-6bb2-4017-af5f2df2a433/mzaf_5095177841754084588.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1775965433",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218b"
+        ],
+        "checkedAt": "2026-12-18T05:17:01.577Z",
+        "appleArtistId": "6380273",
+        "appleCollectionId": "1775965432",
+        "metadataSha256": "4a6047b5ae21c205ae3cc72986e0b79d1416dfc01ec5f8bb73f213136f52854b",
+        "playlist": {
+          "name": "I Miss Grunge",
+          "position": 34,
+          "url": "https://music.apple.com/us/song/bob-cousin-o-2024-remaster/1775965433",
+          "sha256": "5a24a5e7157e1c7a07b65b266c3ee9c1fb0d82d71f17a85a51056c00afd2e5f9",
+          "observedAt": "2026-12-18T05:07:06.032Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "90153d0de6394cbf3d7d256883b6059073b41bedd2b25ca377bb3d5e57cc64cc",
+          "durationSec": 30.006803,
+          "method": "AudioToolbox",
+          "pcmBytes": 10586400
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "3c9837a0347ec460e38261ec7642f7df61e4b041dfcb45a8e16248bf55ff96b3",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/39/05/19/390519ee-b04d-47e0-01f7-6a3fb9c1a6a2/098787164961.png/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.1845991479664826
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "grunge",
+        "artist": "Foo Fighters",
+        "song": "Walking After You",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/62/fa/6b/62fa6ba8-1b7d-ac45-09b0-0d74a501937b/mzaf_11432680693077122931.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/68/f5/86/68f586ca-a375-9965-a864-9e227e77ef5b/884977570328.jpg/600x600bb.jpg",
+        "release_date": "1997-05-20",
+        "duration_sec": "304",
+        "artist_genre": "grunge",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/grunge-in-the-key-of-love/pl.7ce1ae033c1d42258703e621182048bb",
+        "source_url": "https://music.apple.com/us/album/walking-after-you/362133451?i=362133508",
+        "recording_id": "apple_music:362133508",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218b;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "grunge",
+        "artist": "Foo Fighters",
+        "song": "Walking After You",
+        "recordingUrl": "https://music.apple.com/us/album/walking-after-you/362133451?i=362133508",
+        "evidenceUrl": "https://music.apple.com/us/playlist/grunge-in-the-key-of-love/pl.7ce1ae033c1d42258703e621182048bb",
+        "recordingId": "apple_music:362133508",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in Grunge in the Key of Love",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/62/fa/6b/62fa6ba8-1b7d-ac45-09b0-0d74a501937b/mzaf_11432680693077122931.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "362133508",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218b"
+        ],
+        "checkedAt": "2026-12-18T05:17:00.457Z",
+        "appleArtistId": "6906197",
+        "appleCollectionId": "362133451",
+        "metadataSha256": "4a6047b5ae21c205ae3cc72986e0b79d1416dfc01ec5f8bb73f213136f52854b",
+        "playlist": {
+          "name": "Grunge in the Key of Love",
+          "position": 15,
+          "url": "https://music.apple.com/us/song/walking-after-you/362133508",
+          "sha256": "470381ea77c5ef17b4ac9daf131e62d167a00840321983a36967e9c6f2304d03",
+          "observedAt": "2026-12-18T05:07:04.396Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "602ffec40033771d5363c313b808c5da96240c9c3f633a215ba65f5b3dbdfe01",
+          "durationSec": 30.01898,
+          "method": "AudioToolbox",
+          "pcmBytes": 10590696
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "d6051d5e86f22e491aa47569210789019dc68eb17adaa39e2776dd4ca47c2320",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/68/f5/86/68f586ca-a375-9965-a864-9e227e77ef5b/884977570328.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.1043266830214242
         }
       }
     }

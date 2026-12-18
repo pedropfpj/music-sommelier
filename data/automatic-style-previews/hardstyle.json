@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "hardstyle",
-  "checkedAt": "2026-12-18T03:31:36.735Z",
+  "checkedAt": "2026-12-18T05:13:44.442Z",
   "records": [
     {
       "row": {
@@ -1675,6 +1675,1839 @@
         "anchorRecordingId": "apple_music:317809328",
         "anchorArtistName": "Noisecontrollers",
         "anchorTrackName": "Revolution Is Here"
+      }
+    },
+    {
+      "row": {
+        "style": "hardstyle",
+        "artist": "Phuture Noize",
+        "song": "Walls Crashin' Down",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e3/d4/1f/e3d41f0f-04aa-1dd4-7947-61111a6cd2a0/mzaf_12974750167708852784.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/5d/53/4c/5d534c74-d164-8eea-a364-1ad77686fcc1/5407003771633.png/600x600bb.jpg",
+        "release_date": "2016-11-18",
+        "duration_sec": "188.235",
+        "artist_genre": "hardstyle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/fire/1202806205?i=1202806276&uo=4",
+        "source_url": "https://music.apple.com/us/album/walls-crashin-down/1202806205?i=1202806273&uo=4",
+        "recording_id": "apple_music:1202806273",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardstyle",
+        "artist": "Phuture Noize",
+        "song": "Walls Crashin' Down",
+        "recordingUrl": "https://music.apple.com/us/album/walls-crashin-down/1202806205?i=1202806273&uo=4",
+        "recordingId": "apple_music:1202806273",
+        "provider": "apple_music",
+        "appleTrackId": "1202806273",
+        "releaseTitle": "Pursuit of Thunder",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e3/d4/1f/e3d41f0f-04aa-1dd4-7947-61111a6cd2a0/mzaf_12974750167708852784.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/fire/1202806205?i=1202806276&uo=4",
+        "evidenceLabel": "Pursuit of Thunder",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1202806205",
+        "appleArtistId": "329798317",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/walls-crashin-down/1202806205",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Phuture Noize"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:03.857Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e3/d4/1f/e3d41f0f-04aa-1dd4-7947-61111a6cd2a0/mzaf_12974750167708852784.plus.aac.p.m4a",
+          "sha256": "66068dfc30d37db71454c19bd5a12abf077988840cd17ff63c79ebe0771969fd",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "18cbfe065c2a97ac4d47b27671413a09eaeb3d0d0c10ea9a670a5d70ca359548",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2454652330117675,
+          "checkedAt": "2026-12-18T04:58:03.857Z",
+          "recordingId": "apple_music:1202806273",
+          "artist": "Phuture Noize",
+          "song": "Walls Crashin' Down",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e3/d4/1f/e3d41f0f-04aa-1dd4-7947-61111a6cd2a0/mzaf_12974750167708852784.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "366499d536f055b298f54e25dafe9c51fa8a42b64509e5efa901f9dca41213c7",
+          "playbackRate": 3
+        },
+        "metadataSha256": "9f54cc1006ac3c24a77ed42bf862f7289164f12f5bf064a2d1f29142f83086df",
+        "anchorRecordingId": "apple_music:1202806276",
+        "anchorArtistName": "Phuture Noize",
+        "anchorTrackName": "Fire"
+      }
+    },
+    {
+      "row": {
+        "style": "hardstyle",
+        "artist": "Phuture Noize",
+        "song": "The Temple",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/78/0f/6a/780f6a09-e46b-2117-559d-927dc7916e2f/mzaf_7716053694386843603.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/5d/53/4c/5d534c74-d164-8eea-a364-1ad77686fcc1/5407003771633.png/600x600bb.jpg",
+        "release_date": "2017-02-03",
+        "duration_sec": "204.387",
+        "artist_genre": "hardstyle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/fire/1202806205?i=1202806276&uo=4",
+        "source_url": "https://music.apple.com/us/album/the-temple/1202806205?i=1202806274&uo=4",
+        "recording_id": "apple_music:1202806274",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardstyle",
+        "artist": "Phuture Noize",
+        "song": "The Temple",
+        "recordingUrl": "https://music.apple.com/us/album/the-temple/1202806205?i=1202806274&uo=4",
+        "recordingId": "apple_music:1202806274",
+        "provider": "apple_music",
+        "appleTrackId": "1202806274",
+        "releaseTitle": "Pursuit of Thunder",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/78/0f/6a/780f6a09-e46b-2117-559d-927dc7916e2f/mzaf_7716053694386843603.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/fire/1202806205?i=1202806276&uo=4",
+        "evidenceLabel": "Pursuit of Thunder",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1202806205",
+        "appleArtistId": "329798317",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/the-temple/1202806205",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Phuture Noize"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:02:25.016Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/78/0f/6a/780f6a09-e46b-2117-559d-927dc7916e2f/mzaf_7716053694386843603.plus.aac.p.m4a",
+          "sha256": "829c2d6045224e4cf71c1b3d62ead22756dd9630d18e4703335341eb482b74b8",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "18cbfe065c2a97ac4d47b27671413a09eaeb3d0d0c10ea9a670a5d70ca359548",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3388984920051104,
+          "checkedAt": "2026-12-18T05:02:25.016Z",
+          "recordingId": "apple_music:1202806274",
+          "artist": "Phuture Noize",
+          "song": "The Temple",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/78/0f/6a/780f6a09-e46b-2117-559d-927dc7916e2f/mzaf_7716053694386843603.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "58aad011dde532c8489e79f9c1b45a9dbed86237ae145878b5e5b3a70e70ef54",
+          "playbackRate": 3
+        },
+        "metadataSha256": "9f54cc1006ac3c24a77ed42bf862f7289164f12f5bf064a2d1f29142f83086df",
+        "anchorRecordingId": "apple_music:1202806276",
+        "anchorArtistName": "Phuture Noize",
+        "anchorTrackName": "Fire"
+      }
+    },
+    {
+      "row": {
+        "style": "hardstyle",
+        "artist": "Phuture Noize",
+        "song": "Human Machinery",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/be/3c/99/be3c994b-b426-7ee2-20a7-814d0f6d5cfc/mzaf_11170595702378206210.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/5d/53/4c/5d534c74-d164-8eea-a364-1ad77686fcc1/5407003771633.png/600x600bb.jpg",
+        "release_date": "2017-04-04",
+        "duration_sec": "219.0",
+        "artist_genre": "hardstyle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/fire/1202806205?i=1202806276&uo=4",
+        "source_url": "https://music.apple.com/us/album/human-machinery/1202806205?i=1202806275&uo=4",
+        "recording_id": "apple_music:1202806275",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardstyle",
+        "artist": "Phuture Noize",
+        "song": "Human Machinery",
+        "recordingUrl": "https://music.apple.com/us/album/human-machinery/1202806205?i=1202806275&uo=4",
+        "recordingId": "apple_music:1202806275",
+        "provider": "apple_music",
+        "appleTrackId": "1202806275",
+        "releaseTitle": "Pursuit of Thunder",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/be/3c/99/be3c994b-b426-7ee2-20a7-814d0f6d5cfc/mzaf_11170595702378206210.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/fire/1202806205?i=1202806276&uo=4",
+        "evidenceLabel": "Pursuit of Thunder",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1202806205",
+        "appleArtistId": "329798317",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/human-machinery/1202806205",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Phuture Noize"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:06:29.951Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/be/3c/99/be3c994b-b426-7ee2-20a7-814d0f6d5cfc/mzaf_11170595702378206210.plus.aac.p.m4a",
+          "sha256": "02a08265ffaeed8035f742a98ae4dc38929b993dab5d2bc8494be5d9d5be3534",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "18cbfe065c2a97ac4d47b27671413a09eaeb3d0d0c10ea9a670a5d70ca359548",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.169116884987276,
+          "checkedAt": "2026-12-18T05:06:29.951Z",
+          "recordingId": "apple_music:1202806275",
+          "artist": "Phuture Noize",
+          "song": "Human Machinery",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/be/3c/99/be3c994b-b426-7ee2-20a7-814d0f6d5cfc/mzaf_11170595702378206210.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "bb63f86bf38e9dcba1166ef82d5496e4fa9da61fa12dc4be02db133724458459",
+          "playbackRate": 3
+        },
+        "metadataSha256": "9f54cc1006ac3c24a77ed42bf862f7289164f12f5bf064a2d1f29142f83086df",
+        "anchorRecordingId": "apple_music:1202806276",
+        "anchorArtistName": "Phuture Noize",
+        "anchorTrackName": "Fire"
+      }
+    },
+    {
+      "row": {
+        "style": "hardstyle",
+        "artist": "Phuture Noize",
+        "song": "Charged Up",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a4/f1/df/a4f1dfe6-6d28-8cfc-f2ab-14e551ebbed7/mzaf_4140464524423576087.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/5d/53/4c/5d534c74-d164-8eea-a364-1ad77686fcc1/5407003771633.png/600x600bb.jpg",
+        "release_date": "2017-04-04",
+        "duration_sec": "204.606",
+        "artist_genre": "hardstyle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/fire/1202806205?i=1202806276&uo=4",
+        "source_url": "https://music.apple.com/us/album/charged-up/1202806205?i=1202806279&uo=4",
+        "recording_id": "apple_music:1202806279",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardstyle",
+        "artist": "Phuture Noize",
+        "song": "Charged Up",
+        "recordingUrl": "https://music.apple.com/us/album/charged-up/1202806205?i=1202806279&uo=4",
+        "recordingId": "apple_music:1202806279",
+        "provider": "apple_music",
+        "appleTrackId": "1202806279",
+        "releaseTitle": "Pursuit of Thunder",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a4/f1/df/a4f1dfe6-6d28-8cfc-f2ab-14e551ebbed7/mzaf_4140464524423576087.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/fire/1202806205?i=1202806276&uo=4",
+        "evidenceLabel": "Pursuit of Thunder",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1202806205",
+        "appleArtistId": "329798317",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/charged-up/1202806205",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Phuture Noize"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:10:58.547Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a4/f1/df/a4f1dfe6-6d28-8cfc-f2ab-14e551ebbed7/mzaf_4140464524423576087.plus.aac.p.m4a",
+          "sha256": "b1d9f9081f9bc3868b850299a6cba8f722ec4ea15e3bc9b405a51d0fdc30163f",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "18cbfe065c2a97ac4d47b27671413a09eaeb3d0d0c10ea9a670a5d70ca359548",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.284335812960713,
+          "checkedAt": "2026-12-18T05:10:58.547Z",
+          "recordingId": "apple_music:1202806279",
+          "artist": "Phuture Noize",
+          "song": "Charged Up",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a4/f1/df/a4f1dfe6-6d28-8cfc-f2ab-14e551ebbed7/mzaf_4140464524423576087.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "49265835839de979f5d5f9ba54c32640878edf1bcf6f4b1de9b8d1dcd5c974a9",
+          "playbackRate": 3
+        },
+        "metadataSha256": "9f54cc1006ac3c24a77ed42bf862f7289164f12f5bf064a2d1f29142f83086df",
+        "anchorRecordingId": "apple_music:1202806276",
+        "anchorArtistName": "Phuture Noize",
+        "anchorTrackName": "Fire"
+      }
+    },
+    {
+      "row": {
+        "style": "hardstyle",
+        "artist": "Phuture Noize",
+        "song": "Chaos & Order",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f9/73/c7/f973c756-af4a-4470-ed13-9e9c34a99fd4/mzaf_17132982547435443839.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/5d/53/4c/5d534c74-d164-8eea-a364-1ad77686fcc1/5407003771633.png/600x600bb.jpg",
+        "release_date": "2017-04-04",
+        "duration_sec": "277.822",
+        "artist_genre": "hardstyle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/fire/1202806205?i=1202806276&uo=4",
+        "source_url": "https://music.apple.com/us/album/chaos-order/1202806205?i=1202806281&uo=4",
+        "recording_id": "apple_music:1202806281",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardstyle",
+        "artist": "Phuture Noize",
+        "song": "Chaos & Order",
+        "recordingUrl": "https://music.apple.com/us/album/chaos-order/1202806205?i=1202806281&uo=4",
+        "recordingId": "apple_music:1202806281",
+        "provider": "apple_music",
+        "appleTrackId": "1202806281",
+        "releaseTitle": "Pursuit of Thunder",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f9/73/c7/f973c756-af4a-4470-ed13-9e9c34a99fd4/mzaf_17132982547435443839.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/fire/1202806205?i=1202806276&uo=4",
+        "evidenceLabel": "Pursuit of Thunder",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1202806205",
+        "appleArtistId": "329798317",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/chaos-order/1202806205",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Phuture Noize"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:43.625Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f9/73/c7/f973c756-af4a-4470-ed13-9e9c34a99fd4/mzaf_17132982547435443839.plus.aac.p.m4a",
+          "sha256": "22b5ccb1095e9169037984d9b13e208995fdba791ceab00f93e4780bba7d4869",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "18cbfe065c2a97ac4d47b27671413a09eaeb3d0d0c10ea9a670a5d70ca359548",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.196943123973815,
+          "checkedAt": "2026-12-18T05:13:43.625Z",
+          "recordingId": "apple_music:1202806281",
+          "artist": "Phuture Noize",
+          "song": "Chaos & Order",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f9/73/c7/f973c756-af4a-4470-ed13-9e9c34a99fd4/mzaf_17132982547435443839.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d42a0e2f5f19b03d9840fbb5ad9f8b4c4d88c835bfc951a734f77d1bb0854d1b",
+          "playbackRate": 3
+        },
+        "metadataSha256": "9f54cc1006ac3c24a77ed42bf862f7289164f12f5bf064a2d1f29142f83086df",
+        "anchorRecordingId": "apple_music:1202806276",
+        "anchorArtistName": "Phuture Noize",
+        "anchorTrackName": "Fire"
+      }
+    },
+    {
+      "row": {
+        "style": "hardstyle",
+        "artist": "Delete",
+        "song": "Virtue",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/74/29/61/742961c5-8eb5-1d58-b2a1-84376c9bc270/mzaf_6507249774309967358.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/96/84/e9/9684e9b4-1af9-1e2e-5be7-388245917ac9/8718857481119.png/600x600bb.jpg",
+        "release_date": "2018-12-20",
+        "duration_sec": "182.009",
+        "artist_genre": "hardstyle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/br/album/louder/1448150763?i=1448150921&uo=4",
+        "source_url": "https://music.apple.com/br/album/virtue/1448150763?i=1448150767&uo=4",
+        "recording_id": "apple_music:1448150767",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardstyle",
+        "artist": "Delete",
+        "song": "Virtue",
+        "recordingUrl": "https://music.apple.com/br/album/virtue/1448150763?i=1448150767&uo=4",
+        "recordingId": "apple_music:1448150767",
+        "provider": "apple_music",
+        "appleTrackId": "1448150767",
+        "releaseTitle": "Alpha Omega",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/74/29/61/742961c5-8eb5-1d58-b2a1-84376c9bc270/mzaf_6507249774309967358.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/br/album/louder/1448150763?i=1448150921&uo=4",
+        "evidenceLabel": "Alpha Omega",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1448150763",
+        "appleArtistId": "273129988",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/br/album/virtue/1448150763",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Delete"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:07.782Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/74/29/61/742961c5-8eb5-1d58-b2a1-84376c9bc270/mzaf_6507249774309967358.plus.aac.p.m4a",
+          "sha256": "4b4c48a17a79f774b668d72cbd8ddc84f39bc38f0b9717f2b0b5d3b7365a3bf6",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8b7944791a01a8b238c709b1f946bba2f583bd1d8d822549189c7ac82dd8de70",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.24827125899559,
+          "checkedAt": "2026-12-18T04:58:07.782Z",
+          "recordingId": "apple_music:1448150767",
+          "artist": "Delete",
+          "song": "Virtue",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/74/29/61/742961c5-8eb5-1d58-b2a1-84376c9bc270/mzaf_6507249774309967358.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8bda2fad41cd1b33a9ac01a5b17a8a737cf18d98c80eed45fc7c59fdf96f73fb",
+          "playbackRate": 3
+        },
+        "metadataSha256": "74c3776fd5d33a9267da652a552c48e347c5662f6bdff7d0ec50925d14ec35e8",
+        "anchorRecordingId": "apple_music:1448150921",
+        "anchorArtistName": "Delete",
+        "anchorTrackName": "Louder"
+      }
+    },
+    {
+      "row": {
+        "style": "hardstyle",
+        "artist": "Delete",
+        "song": "Back in the Days",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/3d/34/c1/3d34c190-fa73-0afc-aaf1-03471ae674be/mzaf_18413670200847828081.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/96/84/e9/9684e9b4-1af9-1e2e-5be7-388245917ac9/8718857481119.png/600x600bb.jpg",
+        "release_date": "2018-12-20",
+        "duration_sec": "247.694",
+        "artist_genre": "hardstyle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/br/album/louder/1448150763?i=1448150921&uo=4",
+        "source_url": "https://music.apple.com/br/album/back-in-the-days/1448150763?i=1448150769&uo=4",
+        "recording_id": "apple_music:1448150769",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardstyle",
+        "artist": "Delete",
+        "song": "Back in the Days",
+        "recordingUrl": "https://music.apple.com/br/album/back-in-the-days/1448150763?i=1448150769&uo=4",
+        "recordingId": "apple_music:1448150769",
+        "provider": "apple_music",
+        "appleTrackId": "1448150769",
+        "releaseTitle": "Alpha Omega",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/3d/34/c1/3d34c190-fa73-0afc-aaf1-03471ae674be/mzaf_18413670200847828081.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/br/album/louder/1448150763?i=1448150921&uo=4",
+        "evidenceLabel": "Alpha Omega",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1448150763",
+        "appleArtistId": "273129988",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/br/album/back-in-the-days/1448150763",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Delete"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:02:27.632Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/3d/34/c1/3d34c190-fa73-0afc-aaf1-03471ae674be/mzaf_18413670200847828081.plus.aac.p.m4a",
+          "sha256": "f379112216ba511c442db8df43c22c333a6fbfe88678b7edd575ede9f53d4a03",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8b7944791a01a8b238c709b1f946bba2f583bd1d8d822549189c7ac82dd8de70",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.254859893999539,
+          "checkedAt": "2026-12-18T05:02:27.632Z",
+          "recordingId": "apple_music:1448150769",
+          "artist": "Delete",
+          "song": "Back in the Days",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/3d/34/c1/3d34c190-fa73-0afc-aaf1-03471ae674be/mzaf_18413670200847828081.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f0ca239380c0730565b21143efd1a47afd482ef10de0bf58fcd00822053d0106",
+          "playbackRate": 3
+        },
+        "metadataSha256": "74c3776fd5d33a9267da652a552c48e347c5662f6bdff7d0ec50925d14ec35e8",
+        "anchorRecordingId": "apple_music:1448150921",
+        "anchorArtistName": "Delete",
+        "anchorTrackName": "Louder"
+      }
+    },
+    {
+      "row": {
+        "style": "hardstyle",
+        "artist": "Delete",
+        "song": "Execution",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/7d/31/0e/7d310e61-ce2e-a876-1dc6-c0af2e0849ee/mzaf_17581670292976356093.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/96/84/e9/9684e9b4-1af9-1e2e-5be7-388245917ac9/8718857481119.png/600x600bb.jpg",
+        "release_date": "2018-12-20",
+        "duration_sec": "144.129",
+        "artist_genre": "hardstyle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/br/album/louder/1448150763?i=1448150921&uo=4",
+        "source_url": "https://music.apple.com/de/album/execution/1448150763?i=1448150770&uo=4",
+        "recording_id": "apple_music:1448150770",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardstyle",
+        "artist": "Delete",
+        "song": "Execution",
+        "recordingUrl": "https://music.apple.com/de/album/execution/1448150763?i=1448150770&uo=4",
+        "recordingId": "apple_music:1448150770",
+        "provider": "apple_music",
+        "appleTrackId": "1448150770",
+        "releaseTitle": "Alpha Omega",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/7d/31/0e/7d310e61-ce2e-a876-1dc6-c0af2e0849ee/mzaf_17581670292976356093.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/br/album/louder/1448150763?i=1448150921&uo=4",
+        "evidenceLabel": "Alpha Omega",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1448150763",
+        "appleArtistId": "273129988",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/de/album/execution/1448150763",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Delete"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:06:32.946Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/7d/31/0e/7d310e61-ce2e-a876-1dc6-c0af2e0849ee/mzaf_17581670292976356093.plus.aac.p.m4a",
+          "sha256": "53308b83f31867677f709d9d7a06109dd664190e6b4a7f472c8669f1e31841b3",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8b7944791a01a8b238c709b1f946bba2f583bd1d8d822549189c7ac82dd8de70",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.435424675992759,
+          "checkedAt": "2026-12-18T05:06:32.946Z",
+          "recordingId": "apple_music:1448150770",
+          "artist": "Delete",
+          "song": "Execution",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/7d/31/0e/7d310e61-ce2e-a876-1dc6-c0af2e0849ee/mzaf_17581670292976356093.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f4592a4dd3c850b1813685ddb670bdc3217511e9cae12ca78e376520dea7f42d",
+          "playbackRate": 3
+        },
+        "metadataSha256": "ea812b89af2ba8fbf144d01a7c5834f5b3136459f079e102f4f3d45abcb64b8b",
+        "anchorRecordingId": "apple_music:1448150921",
+        "anchorArtistName": "Delete",
+        "anchorTrackName": "Louder"
+      }
+    },
+    {
+      "row": {
+        "style": "hardstyle",
+        "artist": "Delete",
+        "song": "Lunatic",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/21/1e/83/211e831a-1ed1-b260-69a5-7201ce17014a/mzaf_15828827799580157917.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/96/84/e9/9684e9b4-1af9-1e2e-5be7-388245917ac9/8718857481119.png/600x600bb.jpg",
+        "release_date": "2018-12-20",
+        "duration_sec": "139.747",
+        "artist_genre": "hardstyle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/br/album/louder/1448150763?i=1448150921&uo=4",
+        "source_url": "https://music.apple.com/gb/album/lunatic/1448150763?i=1448150922&uo=4",
+        "recording_id": "apple_music:1448150922",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardstyle",
+        "artist": "Delete",
+        "song": "Lunatic",
+        "recordingUrl": "https://music.apple.com/gb/album/lunatic/1448150763?i=1448150922&uo=4",
+        "recordingId": "apple_music:1448150922",
+        "provider": "apple_music",
+        "appleTrackId": "1448150922",
+        "releaseTitle": "Alpha Omega",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/21/1e/83/211e831a-1ed1-b260-69a5-7201ce17014a/mzaf_15828827799580157917.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/br/album/louder/1448150763?i=1448150921&uo=4",
+        "evidenceLabel": "Alpha Omega",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1448150763",
+        "appleArtistId": "273129988",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/lunatic/1448150763",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Delete"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:11:04.776Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/21/1e/83/211e831a-1ed1-b260-69a5-7201ce17014a/mzaf_15828827799580157917.plus.aac.p.m4a",
+          "sha256": "6c1fe2b5e4fd8bf797fdd801a8f3296f05a4084eab479500e6387e9150048177",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8b7944791a01a8b238c709b1f946bba2f583bd1d8d822549189c7ac82dd8de70",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.235692560976187,
+          "checkedAt": "2026-12-18T05:11:04.776Z",
+          "recordingId": "apple_music:1448150922",
+          "artist": "Delete",
+          "song": "Lunatic",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/21/1e/83/211e831a-1ed1-b260-69a5-7201ce17014a/mzaf_15828827799580157917.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5dc88f34d81ea00b6abacf98f3ac2979aec44a17a3b4c4d0e445a63eef9a9dc9",
+          "playbackRate": 3
+        },
+        "metadataSha256": "254b57ad6c86bd7b3c26d4d100c7771ba49a619a9d9bd19b0d21003de53d4185",
+        "anchorRecordingId": "apple_music:1448150921",
+        "anchorArtistName": "Delete",
+        "anchorTrackName": "Louder"
+      }
+    },
+    {
+      "row": {
+        "style": "hardstyle",
+        "artist": "Delete",
+        "song": "Relentless",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/28/ba/80/28ba8096-45e8-eec4-f62e-4c025aeaf023/mzaf_4768352300092357152.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/96/84/e9/9684e9b4-1af9-1e2e-5be7-388245917ac9/8718857481119.png/600x600bb.jpg",
+        "release_date": "2018-12-20",
+        "duration_sec": "187.355",
+        "artist_genre": "hardstyle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/br/album/louder/1448150763?i=1448150921&uo=4",
+        "source_url": "https://music.apple.com/br/album/relentless/1448150763?i=1448150923&uo=4",
+        "recording_id": "apple_music:1448150923",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardstyle",
+        "artist": "Delete",
+        "song": "Relentless",
+        "recordingUrl": "https://music.apple.com/br/album/relentless/1448150763?i=1448150923&uo=4",
+        "recordingId": "apple_music:1448150923",
+        "provider": "apple_music",
+        "appleTrackId": "1448150923",
+        "releaseTitle": "Alpha Omega",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/28/ba/80/28ba8096-45e8-eec4-f62e-4c025aeaf023/mzaf_4768352300092357152.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/br/album/louder/1448150763?i=1448150921&uo=4",
+        "evidenceLabel": "Alpha Omega",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1448150763",
+        "appleArtistId": "273129988",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/br/album/relentless/1448150763",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Delete"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:44.442Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/28/ba/80/28ba8096-45e8-eec4-f62e-4c025aeaf023/mzaf_4768352300092357152.plus.aac.p.m4a",
+          "sha256": "460810ab8dd6df0ab40c2bc5a5a005b838410d13ad7e1a5a25b7c19d6f380ddf",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8b7944791a01a8b238c709b1f946bba2f583bd1d8d822549189c7ac82dd8de70",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.344121566018089,
+          "checkedAt": "2026-12-18T05:13:44.442Z",
+          "recordingId": "apple_music:1448150923",
+          "artist": "Delete",
+          "song": "Relentless",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/28/ba/80/28ba8096-45e8-eec4-f62e-4c025aeaf023/mzaf_4768352300092357152.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8d45567875677f6fa09210700613d9d5ba9580ed50fa272b1c035b80095043ad",
+          "playbackRate": 3
+        },
+        "metadataSha256": "74c3776fd5d33a9267da652a552c48e347c5662f6bdff7d0ec50925d14ec35e8",
+        "anchorRecordingId": "apple_music:1448150921",
+        "anchorArtistName": "Delete",
+        "anchorTrackName": "Louder"
+      }
+    },
+    {
+      "row": {
+        "style": "hardstyle",
+        "artist": "Crypsis",
+        "song": "The Illest",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/2c/96/b5/2c96b590-9bbf-07b0-c46f-34bdc84fae1b/mzaf_10136708062425767448.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/4a/91/49/4a914990-b5f7-037d-c06f-afdb92f32d17/8715576185373_cover.jpg/600x600bb.jpg",
+        "release_date": "2019-03-29",
+        "duration_sec": "209.03",
+        "artist_genre": "hardstyle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/the-illest/1457823073",
+        "source_url": "https://music.apple.com/gb/album/the-illest/1457823073?i=1457824016&uo=4",
+        "recording_id": "apple_music:1457824016",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardstyle",
+        "artist": "Crypsis",
+        "song": "The Illest",
+        "recordingUrl": "https://music.apple.com/gb/album/the-illest/1457823073?i=1457824016&uo=4",
+        "recordingId": "apple_music:1457824016",
+        "provider": "apple_music",
+        "appleTrackId": "1457824016",
+        "releaseTitle": "Hardstyle Hits",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/2c/96/b5/2c96b590-9bbf-07b0-c46f-34bdc84fae1b/mzaf_10136708062425767448.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/the-illest/1457823073",
+        "evidenceLabel": "Apple Music · Hardstyle Hits",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1457823073",
+        "appleArtistId": "291840596",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/the-illest/1457823073",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Crypsis"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:08.976Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/2c/96/b5/2c96b590-9bbf-07b0-c46f-34bdc84fae1b/mzaf_10136708062425767448.plus.aac.p.m4a",
+          "sha256": "22fd697a5cc2a55bad6988222c9f377108ae9910668a80195827890ee80ae561",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "dcf962f87e0b7eeab48e4662619f8cb5368baf680c51708d25a3f93aa028a3df",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1563362440129996,
+          "checkedAt": "2026-12-18T05:13:08.976Z",
+          "recordingId": "apple_music:1457824016",
+          "artist": "Crypsis",
+          "song": "The Illest",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/2c/96/b5/2c96b590-9bbf-07b0-c46f-34bdc84fae1b/mzaf_10136708062425767448.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b10f9dfb64e4afe3f2600362fac1849c0a406e0868894b07565b4950c156a361",
+          "playbackRate": 3
+        },
+        "metadataSha256": "c7fd47bf8ffabf924534eebf65f9f82cfd349de9c5cfe3aa3d9ab2791490ff5f"
+      }
+    },
+    {
+      "row": {
+        "style": "hardstyle",
+        "artist": "Albert Wang",
+        "song": "Beethoven No.7 Rawstyle",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/d3/4f/f9/d34ff9ab-dbf3-af03-252f-1e302e5cde09/mzaf_7405062833939336488.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/b1/e7/4d/b1e74d1f-19c5-7485-8fc0-6a259e4c1b41/artwork.jpg/600x600bb.jpg",
+        "release_date": "2023-06-22",
+        "duration_sec": "228.938",
+        "artist_genre": "hardstyle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/beethoven-no-7-rawstyle/1733115723",
+        "source_url": "https://music.apple.com/us/album/beethoven-no-7-rawstyle/1733115723?i=1733115728&uo=4",
+        "recording_id": "apple_music:1733115728",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardstyle",
+        "artist": "Albert Wang",
+        "song": "Beethoven No.7 Rawstyle",
+        "recordingUrl": "https://music.apple.com/us/album/beethoven-no-7-rawstyle/1733115723?i=1733115728&uo=4",
+        "recordingId": "apple_music:1733115728",
+        "provider": "apple_music",
+        "appleTrackId": "1733115728",
+        "releaseTitle": "Classical Hardstyle 2",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/d3/4f/f9/d34ff9ab-dbf3-af03-252f-1e302e5cde09/mzaf_7405062833939336488.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/beethoven-no-7-rawstyle/1733115723",
+        "evidenceLabel": "Apple Music · Classical Hardstyle 2",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1733115723",
+        "appleArtistId": "1636984107",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/beethoven-no-7-rawstyle/1733115723",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Albert Wang"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:40.738Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/d3/4f/f9/d34ff9ab-dbf3-af03-252f-1e302e5cde09/mzaf_7405062833939336488.plus.aac.p.m4a",
+          "sha256": "f29af2d5b83eca1b5c3e8b55603b8896159fffbd1eebb4190743daaf0e0e666e",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d33a3be5e9e3afcc523d0bd167b2685f21bf0cf8616f5adfb968e36d77eee801",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.207836409014051,
+          "checkedAt": "2026-12-18T05:13:40.738Z",
+          "recordingId": "apple_music:1733115728",
+          "artist": "Albert Wang",
+          "song": "Beethoven No.7 Rawstyle",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/d3/4f/f9/d34ff9ab-dbf3-af03-252f-1e302e5cde09/mzaf_7405062833939336488.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e5fd05c952d74da58d82fea05e020243ceb1a84ad5ef5c8529a60114ee47db6b",
+          "playbackRate": 3
+        },
+        "metadataSha256": "645b9fb65695ac4fa59a62402f2c92c9df2aba9a39445e3d012cf281fe03f908"
+      }
+    },
+    {
+      "row": {
+        "style": "hardstyle",
+        "artist": "Endymion",
+        "song": "Wide Awake",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/97/36/93/97369332-30f0-8586-a734-2601012d8d64/mzaf_2226724713141290566.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0c/f7/69/0cf7690b-2856-837d-2afb-2db7566e750a/8719244853595.png/600x600bb.jpg",
+        "release_date": "2021-05-14",
+        "duration_sec": "204.387",
+        "artist_genre": "hardstyle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/wide-awake/1740390570",
+        "source_url": "https://music.apple.com/us/album/wide-awake/1740390570?i=1740390586&uo=4",
+        "recording_id": "apple_music:1740390586",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardstyle",
+        "artist": "Endymion",
+        "song": "Wide Awake",
+        "recordingUrl": "https://music.apple.com/us/album/wide-awake/1740390570?i=1740390586&uo=4",
+        "recordingId": "apple_music:1740390586",
+        "provider": "apple_music",
+        "appleTrackId": "1740390586",
+        "releaseTitle": "Hardstyle 2021 #3",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/97/36/93/97369332-30f0-8586-a734-2601012d8d64/mzaf_2226724713141290566.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/wide-awake/1740390570",
+        "evidenceLabel": "Apple Music · Hardstyle 2021 #3",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1740390570",
+        "appleArtistId": "217793138",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/wide-awake/1740390570",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Endymion"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:12.139Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/97/36/93/97369332-30f0-8586-a734-2601012d8d64/mzaf_2226724713141290566.plus.aac.p.m4a",
+          "sha256": "2d384c26692e853db25199edd3eaad9ef8260ff1d695d5628709a6c541e48929",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000816,
+            "pcmBytes": 10584288
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "48c4eca1d05ae479d2ba46239c3ae33c2175d2ef0507a6a296dec064269094ed",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3132006339695113,
+          "checkedAt": "2026-12-18T05:13:12.139Z",
+          "recordingId": "apple_music:1740390586",
+          "artist": "Endymion",
+          "song": "Wide Awake",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/97/36/93/97369332-30f0-8586-a734-2601012d8d64/mzaf_2226724713141290566.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "70879bc418a45a8c36190029a455fe8fb869d2ade9afbb4326cbdc5cb214221b",
+          "playbackRate": 3
+        },
+        "metadataSha256": "65305201745e00ee27b6e5975276ded3921b25cc72f68db0fc475846970f4ce0"
+      }
+    },
+    {
+      "row": {
+        "style": "hardstyle",
+        "artist": "Rejecta",
+        "song": "Set Myself Free",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f3/6f/ae/f36fae5c-081c-9fc0-1b50-9a601df0820b/mzaf_13822029297700503625.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/86/ea/69/86ea691e-0bf9-4f51-5caa-bde867dae390/8719244856091.png/600x600bb.jpg",
+        "release_date": "2022-04-01",
+        "duration_sec": "227.613",
+        "artist_genre": "hardstyle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/set-myself-free/1740397849",
+        "source_url": "https://music.apple.com/us/album/set-myself-free/1740397849?i=1740397851&uo=4",
+        "recording_id": "apple_music:1740397851",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardstyle",
+        "artist": "Rejecta",
+        "song": "Set Myself Free",
+        "recordingUrl": "https://music.apple.com/us/album/set-myself-free/1740397849?i=1740397851&uo=4",
+        "recordingId": "apple_music:1740397851",
+        "provider": "apple_music",
+        "appleTrackId": "1740397851",
+        "releaseTitle": "Hardstyle #2 2022",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f3/6f/ae/f36fae5c-081c-9fc0-1b50-9a601df0820b/mzaf_13822029297700503625.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/set-myself-free/1740397849",
+        "evidenceLabel": "Apple Music · Hardstyle #2 2022",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1740397849",
+        "appleArtistId": "1348041057",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/set-myself-free/1740397849",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Rejecta"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:12.779Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f3/6f/ae/f36fae5c-081c-9fc0-1b50-9a601df0820b/mzaf_13822029297700503625.plus.aac.p.m4a",
+          "sha256": "4d31d2077e65346b02bafc18b0c37798226114420aa61f08d374b6af4bc21cb0",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.015986,
+            "pcmBytes": 10589640
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "eee2486b4261f101b78aaca3b20519f98ce8cf3dfb33ea9349de5409450b0433",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.268636962031636,
+          "checkedAt": "2026-12-18T05:13:12.779Z",
+          "recordingId": "apple_music:1740397851",
+          "artist": "Rejecta",
+          "song": "Set Myself Free",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f3/6f/ae/f36fae5c-081c-9fc0-1b50-9a601df0820b/mzaf_13822029297700503625.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ffefc352bd3553e8cc117e0862fbb1f4bb5bced870e6f3f3e33315f18ee03524",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f0c733d8083751106da23081adcc7432b3c9365853317a50fbdc7e1cbad21b2b"
+      }
+    },
+    {
+      "row": {
+        "style": "hardstyle",
+        "artist": "BEAT ETERNAL",
+        "song": "Reverse bass",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/67/ff/3f/67ff3fc9-8959-993b-9fc8-5ff3f525dd89/mzaf_10574676071475306658.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d8/c9/04/d8c904fd-0c3e-1471-7ac0-f24be6a49c53/7300347900173.jpg/600x600bb.jpg",
+        "release_date": "2026-01-05",
+        "duration_sec": "199.2",
+        "artist_genre": "hardstyle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/reverse-bass/1866611332",
+        "source_url": "https://music.apple.com/us/album/reverse-bass/1866611332?i=1866611666&uo=4",
+        "recording_id": "apple_music:1866611666",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardstyle",
+        "artist": "BEAT ETERNAL",
+        "song": "Reverse bass",
+        "recordingUrl": "https://music.apple.com/us/album/reverse-bass/1866611332?i=1866611666&uo=4",
+        "recordingId": "apple_music:1866611666",
+        "provider": "apple_music",
+        "appleTrackId": "1866611666",
+        "releaseTitle": "CLASSIC HARDSTYLE",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/67/ff/3f/67ff3fc9-8959-993b-9fc8-5ff3f525dd89/mzaf_10574676071475306658.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/reverse-bass/1866611332",
+        "evidenceLabel": "Apple Music · CLASSIC HARDSTYLE",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1866611332",
+        "appleArtistId": "1861410255",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/reverse-bass/1866611332",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "BEAT ETERNAL"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:13.059Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/67/ff/3f/67ff3fc9-8959-993b-9fc8-5ff3f525dd89/mzaf_10574676071475306658.plus.aac.p.m4a",
+          "sha256": "69cda4c779a7c4610f59b050259b597350ef8e6e141282e6c82e7bf8b0e2bd94",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8ef220f553d1809dfe7391498271c6a11fc9672da97cfd8ff6e896bd68ef98d5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.367947051992422,
+          "checkedAt": "2026-12-18T05:13:13.059Z",
+          "recordingId": "apple_music:1866611666",
+          "artist": "BEAT ETERNAL",
+          "song": "Reverse bass",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/67/ff/3f/67ff3fc9-8959-993b-9fc8-5ff3f525dd89/mzaf_10574676071475306658.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "fe8339ba30dcef5a3e48f0b2c83853e8536df577d1750afa39f8885e473df00c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "720222ef31a7ebbbb67a6fb9831bf6605f194157ae54259420f06b648f72699a"
+      }
+    },
+    {
+      "row": {
+        "style": "hardstyle",
+        "artist": "Ran-D",
+        "song": "Demolition Time",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2b/bc/81/2bbc81e3-b99a-f06c-767d-73d99b025836/mzaf_3376726675146144022.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ef/ad/2e/efad2e90-08c8-0258-61f8-8c881d53c9db/5057272355128.png/600x600bb.jpg",
+        "release_date": "2018-08-13",
+        "duration_sec": "187.467",
+        "artist_genre": "hardstyle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/dreamers-of-the-universe-feat-mark-vayne-mc-diesel/1873367888?i=1873367891&uo=4",
+        "source_url": "https://music.apple.com/us/album/demolition-time/1873367888?i=1873368292&uo=4",
+        "recording_id": "apple_music:1873368292",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardstyle",
+        "artist": "Ran-D",
+        "song": "Demolition Time",
+        "recordingUrl": "https://music.apple.com/us/album/demolition-time/1873367888?i=1873368292&uo=4",
+        "recordingId": "apple_music:1873368292",
+        "provider": "apple_music",
+        "appleTrackId": "1873368292",
+        "releaseTitle": "We Rule the Night",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2b/bc/81/2bbc81e3-b99a-f06c-767d-73d99b025836/mzaf_3376726675146144022.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/dreamers-of-the-universe-feat-mark-vayne-mc-diesel/1873367888?i=1873367891&uo=4",
+        "evidenceLabel": "We Rule the Night",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1873367888",
+        "appleArtistId": "306620522",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/demolition-time/1873367888",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ran-D"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:06.218Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2b/bc/81/2bbc81e3-b99a-f06c-767d-73d99b025836/mzaf_3376726675146144022.plus.aac.p.m4a",
+          "sha256": "68f92ed410f14a31cd060dc138fad05ec86944762c4abc1867539164ba6d4d09",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7ab8606644cff22fc1d2a33b159e63b457ab0c04d110dfef574ca0e1cd672873",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1276482109686525,
+          "checkedAt": "2026-12-18T04:58:06.218Z",
+          "recordingId": "apple_music:1873368292",
+          "artist": "Ran-D",
+          "song": "Demolition Time",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2b/bc/81/2bbc81e3-b99a-f06c-767d-73d99b025836/mzaf_3376726675146144022.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "728bb0e9f4578ff0de6ec434cc0d429f69f9db3f53cf43fd4ee433b27caa0c0d",
+          "playbackRate": 3
+        },
+        "metadataSha256": "5878fd97b5fd0fe7b05f2e27856863057a0a36a96f076764b6900d355e12db99",
+        "anchorRecordingId": "apple_music:1873367891",
+        "anchorArtistName": "Ran-D",
+        "anchorTrackName": "Dreamers Of The Universe"
+      }
+    },
+    {
+      "row": {
+        "style": "hardstyle",
+        "artist": "The Prophet",
+        "song": "Cocain Bizznizz",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6c/a6/3d/6ca63dec-b93e-312a-d342-0f3b3654d557/mzaf_17428027886591073316.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/bc/a5/db/bca5dbf6-8a20-197c-4b60-12f633488e36/mzi.fdsdcnnc.jpg/600x600bb.jpg",
+        "release_date": "2006-08-01",
+        "duration_sec": "378.062",
+        "artist_genre": "hardstyle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/cocain-bizznizz/281082601",
+        "source_url": "https://music.apple.com/gb/album/cocain-bizznizz/281082601?i=281082657&uo=4",
+        "recording_id": "apple_music:281082657",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardstyle",
+        "artist": "The Prophet",
+        "song": "Cocain Bizznizz",
+        "recordingUrl": "https://music.apple.com/gb/album/cocain-bizznizz/281082601?i=281082657&uo=4",
+        "recordingId": "apple_music:281082657",
+        "provider": "apple_music",
+        "appleTrackId": "281082657",
+        "releaseTitle": "40 Hardstyle Tunes",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6c/a6/3d/6ca63dec-b93e-312a-d342-0f3b3654d557/mzaf_17428027886591073316.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/cocain-bizznizz/281082601",
+        "evidenceLabel": "Apple Music · 40 Hardstyle Tunes",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "281082601",
+        "appleArtistId": "411671104",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/cocain-bizznizz/281082601",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "The Prophet"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:25.627Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6c/a6/3d/6ca63dec-b93e-312a-d342-0f3b3654d557/mzaf_17428027886591073316.plus.aac.p.m4a",
+          "sha256": "c1328ba72dfc57750c3a3dc7b3d71b299e51436ca3bdb128387307780aaeb3f4",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000998,
+            "pcmBytes": 10584352
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "18865d16f90dc2790fbdbc1c29e488d52dda24d21636ff3ee2106686b1fadf07",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.170560520007919,
+          "checkedAt": "2026-12-18T05:13:25.627Z",
+          "recordingId": "apple_music:281082657",
+          "artist": "The Prophet",
+          "song": "Cocain Bizznizz",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6c/a6/3d/6ca63dec-b93e-312a-d342-0f3b3654d557/mzaf_17428027886591073316.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8765222e0de3423b05371882984881cfbca8bd11838457b530ee392c833b3422",
+          "playbackRate": 3
+        },
+        "metadataSha256": "943ede80218628fef7be867f20bfd5f37a4a0c35c36937aa7e5080f87e4096f0"
+      }
+    },
+    {
+      "row": {
+        "style": "hardstyle",
+        "artist": "DJ Isaac",
+        "song": "Face Down, Ass Up",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5e/de/59/5ede593d-8093-d49d-32ca-e34e0a848523/mzaf_11187130247124631821.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/bc/a5/db/bca5dbf6-8a20-197c-4b60-12f633488e36/mzi.fdsdcnnc.jpg/600x600bb.jpg",
+        "release_date": "2008-06-02",
+        "duration_sec": "304.019",
+        "artist_genre": "hardstyle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/face-down-ass-up/281082601",
+        "source_url": "https://music.apple.com/gb/album/face-down-ass-up/281082601?i=281082658&uo=4",
+        "recording_id": "apple_music:281082658",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardstyle",
+        "artist": "DJ Isaac",
+        "song": "Face Down, Ass Up",
+        "recordingUrl": "https://music.apple.com/gb/album/face-down-ass-up/281082601?i=281082658&uo=4",
+        "recordingId": "apple_music:281082658",
+        "provider": "apple_music",
+        "appleTrackId": "281082658",
+        "releaseTitle": "40 Hardstyle Tunes",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5e/de/59/5ede593d-8093-d49d-32ca-e34e0a848523/mzaf_11187130247124631821.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/face-down-ass-up/281082601",
+        "evidenceLabel": "Apple Music · 40 Hardstyle Tunes",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "281082601",
+        "appleArtistId": "37746822",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/face-down-ass-up/281082601",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Isaac"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:25.730Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5e/de/59/5ede593d-8093-d49d-32ca-e34e0a848523/mzaf_11187130247124631821.plus.aac.p.m4a",
+          "sha256": "a30177f64e5d55f94e210b146648bb611a86a3e32b50f2fc6758ff88a9662114",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000907,
+            "pcmBytes": 10584320
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "18865d16f90dc2790fbdbc1c29e488d52dda24d21636ff3ee2106686b1fadf07",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.247116877995349,
+          "checkedAt": "2026-12-18T05:13:25.730Z",
+          "recordingId": "apple_music:281082658",
+          "artist": "DJ Isaac",
+          "song": "Face Down, Ass Up",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5e/de/59/5ede593d-8093-d49d-32ca-e34e0a848523/mzaf_11187130247124631821.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5be037866131ac7631ecc14ce96b3ab57d755a56d6b6b4787ad8ed6fd146baa2",
+          "playbackRate": 3
+        },
+        "metadataSha256": "254b57ad6c86bd7b3c26d4d100c7771ba49a619a9d9bd19b0d21003de53d4185"
+      }
+    },
+    {
+      "row": {
+        "style": "hardstyle",
+        "artist": "Tuneboy",
+        "song": "I Will Growl",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b0/d6/9a/b0d69a6c-29c7-0499-5c73-c12960ef9d94/mzaf_5693016425224774725.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Features6/v4/00/c5/61/00c56182-ef4e-bf40-8f88-fa4146862dfd/dj.cugdzzpx.jpg/600x600bb.jpg",
+        "release_date": "2009-07-21",
+        "duration_sec": "349.494",
+        "artist_genre": "hardstyle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/i-will-growl/324852476",
+        "source_url": "https://music.apple.com/gb/album/i-will-growl/324852476?i=324852812&uo=4",
+        "recording_id": "apple_music:324852812",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardstyle",
+        "artist": "Tuneboy",
+        "song": "I Will Growl",
+        "recordingUrl": "https://music.apple.com/gb/album/i-will-growl/324852476?i=324852812&uo=4",
+        "recordingId": "apple_music:324852812",
+        "provider": "apple_music",
+        "appleTrackId": "324852812",
+        "releaseTitle": "Italian Hardstyle 14",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b0/d6/9a/b0d69a6c-29c7-0499-5c73-c12960ef9d94/mzaf_5693016425224774725.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/i-will-growl/324852476",
+        "evidenceLabel": "Apple Music · Italian Hardstyle 14",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "324852476",
+        "appleArtistId": "101309597",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/i-will-growl/324852476",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Tuneboy"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:38.448Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b0/d6/9a/b0d69a6c-29c7-0499-5c73-c12960ef9d94/mzaf_5693016425224774725.plus.aac.p.m4a",
+          "sha256": "13310ac7fe97bdcc57dd23f6a86e636a9933a2e551d08cde166e805095066c0b",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ad684f5b7394b68348c6c0ea7f2eaa9df065c7a7d086d6c362b52fc4893104c7",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.254168801984228,
+          "checkedAt": "2026-12-18T05:13:38.448Z",
+          "recordingId": "apple_music:324852812",
+          "artist": "Tuneboy",
+          "song": "I Will Growl",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b0/d6/9a/b0d69a6c-29c7-0499-5c73-c12960ef9d94/mzaf_5693016425224774725.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "601d14d4d30082a4df2aa3e7f50a5e8974cd9daaa100b67586c88954be9f6334",
+          "playbackRate": 3
+        },
+        "metadataSha256": "943ede80218628fef7be867f20bfd5f37a4a0c35c36937aa7e5080f87e4096f0"
+      }
+    },
+    {
+      "row": {
+        "style": "hardstyle",
+        "artist": "Activator",
+        "song": "Chaos",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/fb/75/3c/fb753c5b-db3d-2f6c-0f2e-13132ab28e5f/mzaf_3934411430641622391.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/9b/2a/49/9b2a49e0-df5b-3021-cca6-a647710bfe19/cover.jpg/600x600bb.jpg",
+        "release_date": "2009-07-12",
+        "duration_sec": "327.23",
+        "artist_genre": "hardstyle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/chaos/733031101",
+        "source_url": "https://music.apple.com/us/album/chaos/733031101?i=733031443&uo=4",
+        "recording_id": "apple_music:733031443",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardstyle",
+        "artist": "Activator",
+        "song": "Chaos",
+        "recordingUrl": "https://music.apple.com/us/album/chaos/733031101?i=733031443&uo=4",
+        "recordingId": "apple_music:733031443",
+        "provider": "apple_music",
+        "appleTrackId": "733031443",
+        "releaseTitle": "Hardstyle Shuttle, Vol. 8",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/fb/75/3c/fb753c5b-db3d-2f6c-0f2e-13132ab28e5f/mzaf_3934411430641622391.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/chaos/733031101",
+        "evidenceLabel": "Apple Music · Hardstyle Shuttle, Vol. 8",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "733031101",
+        "appleArtistId": "153869155",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/chaos/733031101",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Activator"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:41.965Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/fb/75/3c/fb753c5b-db3d-2f6c-0f2e-13132ab28e5f/mzaf_3934411430641622391.plus.aac.p.m4a",
+          "sha256": "4b986239513a1ae4e28a3e77613143601864bf6563818613e05440cc3d762e25",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a5a3a9dddb830fc2c49ea3d493d0d58f09c870dd39185e5113bc2e0efd556346",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2552580710037504,
+          "checkedAt": "2026-12-18T05:13:41.965Z",
+          "recordingId": "apple_music:733031443",
+          "artist": "Activator",
+          "song": "Chaos",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/fb/75/3c/fb753c5b-db3d-2f6c-0f2e-13132ab28e5f/mzaf_3934411430641622391.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2d55afb33d72e558c16e643fe978ebc0eba3e394dad199d061d2d1d3e4f89c9d",
+          "playbackRate": 3
+        },
+        "metadataSha256": "2ba378e43db2afce43c76965aebd0a4f71ac8d04b38800269a3db345cd21905e"
       }
     }
   ],

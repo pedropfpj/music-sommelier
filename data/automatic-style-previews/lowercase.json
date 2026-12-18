@@ -1291,12 +1291,1035 @@
         "anchorArtistName": "Taylor Deupree",
         "anchorTrackName": "Occur 2"
       }
+    },
+    {
+      "row": {
+        "style": "lowercase",
+        "artist": "Steve Roden",
+        "song": "stars of ice IV",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/59/a4/0c/59a40cd5-902d-385d-f599-0cbc1d186b5e/mzaf_12907792950817205019.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/4d/97/b5/4d97b569-0ae0-72b1-860d-9d9424b9079e/196626011701.jpg/600x600bb.jpg",
+        "release_date": "2022-02-04",
+        "duration_sec": "305.619",
+        "artist_genre": "lowercase",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/stars-of-ice-i/1598087231?i=1598087236&uo=4",
+        "source_url": "https://music.apple.com/gb/album/stars-of-ice-iv/1598087231?i=1598087248&uo=4",
+        "recording_id": "apple_music:1598087248",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "lowercase",
+        "artist": "Steve Roden",
+        "song": "stars of ice IV",
+        "recordingUrl": "https://music.apple.com/gb/album/stars-of-ice-iv/1598087231?i=1598087248&uo=4",
+        "recordingId": "apple_music:1598087248",
+        "provider": "apple_music",
+        "appleTrackId": "1598087248",
+        "releaseTitle": "stars of ice",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/59/a4/0c/59a40cd5-902d-385d-f599-0cbc1d186b5e/mzaf_12907792950817205019.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/stars-of-ice-i/1598087231?i=1598087236&uo=4",
+        "evidenceLabel": "stars of ice",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1598087231",
+        "appleArtistId": "132635354",
+        "applePrimaryGenre": "Ambient",
+        "metadataUrl": "https://music.apple.com/gb/album/stars-of-ice-iv/1598087231",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Steve Roden"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:27:17.314Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/59/a4/0c/59a40cd5-902d-385d-f599-0cbc1d186b5e/mzaf_12907792950817205019.plus.aac.p.m4a",
+          "sha256": "55cd23079c811acc1c15d4a70f260d462dcf263d51be8db739f007df0ba28924",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1eab6f0ee573eda9c73acf69005b52a64c0ca1425a8dfe717ff2d2edad5601cf",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2940691273237674,
+          "checkedAt": "2026-12-18T04:27:17.314Z",
+          "recordingId": "apple_music:1598087248",
+          "artist": "Steve Roden",
+          "song": "stars of ice IV",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/59/a4/0c/59a40cd5-902d-385d-f599-0cbc1d186b5e/mzaf_12907792950817205019.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "541c4129ba7505f23baf95c258048e89747abc925f6ebd795f0af124511ca49d",
+          "playbackRate": 2
+        },
+        "metadataSha256": "5d4810bc8e9e2123e00262c268d4bdbc85f4316f40f8f16169d0fbd5e7ee6853",
+        "anchorRecordingId": "apple_music:1598087236",
+        "anchorArtistName": "Steve Roden",
+        "anchorTrackName": "stars of ice I"
+      }
+    },
+    {
+      "row": {
+        "style": "lowercase",
+        "artist": "Steve Roden",
+        "song": "stars of ice V",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/6b/97/7e/6b977e31-e12f-4d24-82fa-34f5478e2c90/mzaf_1569045833295377883.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/4d/97/b5/4d97b569-0ae0-72b1-860d-9d9424b9079e/196626011701.jpg/600x600bb.jpg",
+        "release_date": "2022-02-04",
+        "duration_sec": "605.156",
+        "artist_genre": "lowercase",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/stars-of-ice-i/1598087231?i=1598087236&uo=4",
+        "source_url": "https://music.apple.com/gb/album/stars-of-ice-v/1598087231?i=1598087249&uo=4",
+        "recording_id": "apple_music:1598087249",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "lowercase",
+        "artist": "Steve Roden",
+        "song": "stars of ice V",
+        "recordingUrl": "https://music.apple.com/gb/album/stars-of-ice-v/1598087231?i=1598087249&uo=4",
+        "recordingId": "apple_music:1598087249",
+        "provider": "apple_music",
+        "appleTrackId": "1598087249",
+        "releaseTitle": "stars of ice",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/6b/97/7e/6b977e31-e12f-4d24-82fa-34f5478e2c90/mzaf_1569045833295377883.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/stars-of-ice-i/1598087231?i=1598087236&uo=4",
+        "evidenceLabel": "stars of ice",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1598087231",
+        "appleArtistId": "132635354",
+        "applePrimaryGenre": "Ambient",
+        "metadataUrl": "https://music.apple.com/gb/album/stars-of-ice-v/1598087231",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Steve Roden"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:17.820Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/6b/97/7e/6b977e31-e12f-4d24-82fa-34f5478e2c90/mzaf_1569045833295377883.plus.aac.p.m4a",
+          "sha256": "0ce3b45266097af67277abc355143147918c55e584ed2d968f43d7cae7567bb5",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1eab6f0ee573eda9c73acf69005b52a64c0ca1425a8dfe717ff2d2edad5601cf",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.193118301984512,
+          "checkedAt": "2026-12-18T04:59:17.820Z",
+          "recordingId": "apple_music:1598087249",
+          "artist": "Steve Roden",
+          "song": "stars of ice V",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/6b/97/7e/6b977e31-e12f-4d24-82fa-34f5478e2c90/mzaf_1569045833295377883.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e41b5f903131a99dee8dc59e09f6188c105a4ad77b69f736e0dcc0916f963479",
+          "playbackRate": 3
+        },
+        "metadataSha256": "5d4810bc8e9e2123e00262c268d4bdbc85f4316f40f8f16169d0fbd5e7ee6853",
+        "anchorRecordingId": "apple_music:1598087236",
+        "anchorArtistName": "Steve Roden",
+        "anchorTrackName": "stars of ice I"
+      }
+    },
+    {
+      "row": {
+        "style": "lowercase",
+        "artist": "Lawrence English",
+        "song": "White Spray",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/7d/6a/89/7d6a8956-5d08-2a36-b8ec-d9557751aa04/mzaf_2351456481954909239.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/3d/6e/c4/mzi.hktrjyrr.jpg/600x600bb.jpg",
+        "release_date": "2008-07-01",
+        "duration_sec": "308.107",
+        "artist_genre": "lowercase",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/waves-sheer-light/285487226?i=285487287&uo=4",
+        "source_url": "https://music.apple.com/us/album/white-spray/285487226?i=285487269&uo=4",
+        "recording_id": "apple_music:285487269",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "lowercase",
+        "artist": "Lawrence English",
+        "song": "White Spray",
+        "recordingUrl": "https://music.apple.com/us/album/white-spray/285487226?i=285487269&uo=4",
+        "recordingId": "apple_music:285487269",
+        "provider": "apple_music",
+        "appleTrackId": "285487269",
+        "releaseTitle": "English: Kiri No Oto",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/7d/6a/89/7d6a8956-5d08-2a36-b8ec-d9557751aa04/mzaf_2351456481954909239.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/waves-sheer-light/285487226?i=285487287&uo=4",
+        "evidenceLabel": "English: Kiri No Oto",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "285487226",
+        "appleArtistId": "220399218",
+        "applePrimaryGenre": "Classical",
+        "metadataUrl": "https://music.apple.com/us/album/white-spray/285487226",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Lawrence English"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:27:17.310Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/7d/6a/89/7d6a8956-5d08-2a36-b8ec-d9557751aa04/mzaf_2351456481954909239.plus.aac.p.m4a",
+          "sha256": "cfbc9ac9be1ee3031408537ea2fe2a402166a9c35f7334d480c2e3bbef75a43f",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "fa602b8e53db99ae049ddc519c2a1287873ac209a387a9ef540b72ceba3c7c56",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3055634319919553,
+          "checkedAt": "2026-12-18T04:27:17.310Z",
+          "recordingId": "apple_music:285487269",
+          "artist": "Lawrence English",
+          "song": "White Spray",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/7d/6a/89/7d6a8956-5d08-2a36-b8ec-d9557751aa04/mzaf_2351456481954909239.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a7974d1753fec0f37ef40105fae84053461bd3ada3a7e1c40beaa73a8c031796",
+          "playbackRate": 2
+        },
+        "metadataSha256": "1d4521d73c9e4973ec29541e9a24803b6a9b221f4e2e022c829853ed416c51c9",
+        "anchorRecordingId": "apple_music:285487287",
+        "anchorArtistName": "Lawrence English",
+        "anchorTrackName": "Waves Sheer Light"
+      }
+    },
+    {
+      "row": {
+        "style": "lowercase",
+        "artist": "Lawrence English",
+        "song": "Allay",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/6d/a7/a9/6da7a972-bc84-d7aa-5780-401718bd4fc5/mzaf_182709661239775109.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/3d/6e/c4/mzi.hktrjyrr.jpg/600x600bb.jpg",
+        "release_date": "2008-07-01",
+        "duration_sec": "321.28",
+        "artist_genre": "lowercase",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/waves-sheer-light/285487226?i=285487287&uo=4",
+        "source_url": "https://music.apple.com/us/album/allay/285487226?i=285487324&uo=4",
+        "recording_id": "apple_music:285487324",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "lowercase",
+        "artist": "Lawrence English",
+        "song": "Allay",
+        "recordingUrl": "https://music.apple.com/us/album/allay/285487226?i=285487324&uo=4",
+        "recordingId": "apple_music:285487324",
+        "provider": "apple_music",
+        "appleTrackId": "285487324",
+        "releaseTitle": "English: Kiri No Oto",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/6d/a7/a9/6da7a972-bc84-d7aa-5780-401718bd4fc5/mzaf_182709661239775109.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/waves-sheer-light/285487226?i=285487287&uo=4",
+        "evidenceLabel": "English: Kiri No Oto",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "285487226",
+        "appleArtistId": "220399218",
+        "applePrimaryGenre": "Classical",
+        "metadataUrl": "https://music.apple.com/us/album/allay/285487226",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Lawrence English"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:19.987Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/6d/a7/a9/6da7a972-bc84-d7aa-5780-401718bd4fc5/mzaf_182709661239775109.plus.aac.p.m4a",
+          "sha256": "8f9f751c5cf2406a0522df1ef5026e6faa278396d530d955bfb5bb0b9bf5e96e",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "fa602b8e53db99ae049ddc519c2a1287873ac209a387a9ef540b72ceba3c7c56",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.289786452997507,
+          "checkedAt": "2026-12-18T04:59:19.987Z",
+          "recordingId": "apple_music:285487324",
+          "artist": "Lawrence English",
+          "song": "Allay",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/6d/a7/a9/6da7a972-bc84-d7aa-5780-401718bd4fc5/mzaf_182709661239775109.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8977a15964d6a3389d4bcdf10cc138e0ca9b44f02ad5ae7282c8a51c776cedab",
+          "playbackRate": 3
+        },
+        "metadataSha256": "1d4521d73c9e4973ec29541e9a24803b6a9b221f4e2e022c829853ed416c51c9",
+        "anchorRecordingId": "apple_music:285487287",
+        "anchorArtistName": "Lawrence English",
+        "anchorTrackName": "Waves Sheer Light"
+      }
+    },
+    {
+      "row": {
+        "style": "lowercase",
+        "artist": "Lawrence English",
+        "song": "Figures Lone Static",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/86/e1/0f/86e10f85-67bf-4f54-be6a-5cd038239d63/mzaf_4710741638278782173.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/3d/6e/c4/mzi.hktrjyrr.jpg/600x600bb.jpg",
+        "release_date": "2008-07-01",
+        "duration_sec": "445.653",
+        "artist_genre": "lowercase",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/waves-sheer-light/285487226?i=285487287&uo=4",
+        "source_url": "https://music.apple.com/us/album/figures-lone-static/285487226?i=285487330&uo=4",
+        "recording_id": "apple_music:285487330",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "lowercase",
+        "artist": "Lawrence English",
+        "song": "Figures Lone Static",
+        "recordingUrl": "https://music.apple.com/us/album/figures-lone-static/285487226?i=285487330&uo=4",
+        "recordingId": "apple_music:285487330",
+        "provider": "apple_music",
+        "appleTrackId": "285487330",
+        "releaseTitle": "English: Kiri No Oto",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/86/e1/0f/86e10f85-67bf-4f54-be6a-5cd038239d63/mzaf_4710741638278782173.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/waves-sheer-light/285487226?i=285487287&uo=4",
+        "evidenceLabel": "English: Kiri No Oto",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "285487226",
+        "appleArtistId": "220399218",
+        "applePrimaryGenre": "Classical",
+        "metadataUrl": "https://music.apple.com/us/album/figures-lone-static/285487226",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Lawrence English"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:03:06.284Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/86/e1/0f/86e10f85-67bf-4f54-be6a-5cd038239d63/mzaf_4710741638278782173.plus.aac.p.m4a",
+          "sha256": "eda3e083c22ecb7022f82b7a09d41fb6c875a934c4378342698963fdaff184ae",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "fa602b8e53db99ae049ddc519c2a1287873ac209a387a9ef540b72ceba3c7c56",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2548125479923558,
+          "checkedAt": "2026-12-18T05:03:06.284Z",
+          "recordingId": "apple_music:285487330",
+          "artist": "Lawrence English",
+          "song": "Figures Lone Static",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/86/e1/0f/86e10f85-67bf-4f54-be6a-5cd038239d63/mzaf_4710741638278782173.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "110edee10085413954e5b50bc141378a6ad8e8b6c849a9196f49568f6216fedb",
+          "playbackRate": 3
+        },
+        "metadataSha256": "1d4521d73c9e4973ec29541e9a24803b6a9b221f4e2e022c829853ed416c51c9",
+        "anchorRecordingId": "apple_music:285487287",
+        "anchorArtistName": "Lawrence English",
+        "anchorTrackName": "Waves Sheer Light"
+      }
+    },
+    {
+      "row": {
+        "style": "lowercase",
+        "artist": "Lawrence English",
+        "song": "Oamura",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/63/37/0f/63370fbf-fe00-fde6-f8cd-948c6ab4e230/mzaf_5696434247482569446.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/3d/6e/c4/mzi.hktrjyrr.jpg/600x600bb.jpg",
+        "release_date": "2008-07-01",
+        "duration_sec": "228.56",
+        "artist_genre": "lowercase",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/waves-sheer-light/285487226?i=285487287&uo=4",
+        "source_url": "https://music.apple.com/us/album/oamura/285487226?i=285487334&uo=4",
+        "recording_id": "apple_music:285487334",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "lowercase",
+        "artist": "Lawrence English",
+        "song": "Oamura",
+        "recordingUrl": "https://music.apple.com/us/album/oamura/285487226?i=285487334&uo=4",
+        "recordingId": "apple_music:285487334",
+        "provider": "apple_music",
+        "appleTrackId": "285487334",
+        "releaseTitle": "English: Kiri No Oto",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/63/37/0f/63370fbf-fe00-fde6-f8cd-948c6ab4e230/mzaf_5696434247482569446.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/waves-sheer-light/285487226?i=285487287&uo=4",
+        "evidenceLabel": "English: Kiri No Oto",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "285487226",
+        "appleArtistId": "220399218",
+        "applePrimaryGenre": "Classical",
+        "metadataUrl": "https://music.apple.com/us/album/oamura/285487226",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Lawrence English"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:07:00.006Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/63/37/0f/63370fbf-fe00-fde6-f8cd-948c6ab4e230/mzaf_5696434247482569446.plus.aac.p.m4a",
+          "sha256": "90169654fb3d312e683a3722a0d5d5143ceaf29662644f984933629963b059bc",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "fa602b8e53db99ae049ddc519c2a1287873ac209a387a9ef540b72ceba3c7c56",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.4039845629916767,
+          "checkedAt": "2026-12-18T05:07:00.006Z",
+          "recordingId": "apple_music:285487334",
+          "artist": "Lawrence English",
+          "song": "Oamura",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/63/37/0f/63370fbf-fe00-fde6-f8cd-948c6ab4e230/mzaf_5696434247482569446.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "295e0c00c813cc1ccd204966757674685484e1133cdfab4395a0a2dbbb5151c2",
+          "playbackRate": 3
+        },
+        "metadataSha256": "1d4521d73c9e4973ec29541e9a24803b6a9b221f4e2e022c829853ed416c51c9",
+        "anchorRecordingId": "apple_music:285487287",
+        "anchorArtistName": "Lawrence English",
+        "anchorTrackName": "Waves Sheer Light"
+      }
+    },
+    {
+      "row": {
+        "style": "lowercase",
+        "artist": "Taylor Deupree",
+        "song": "Occur 4",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/46/3a/d2/463ad2c5-8fe5-ca09-3742-2119745c679c/mzaf_2067759205428651475.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Features/c0/13/65/dj.jaxaekqq.jpg/600x600bb.jpg",
+        "release_date": "2001-06-01",
+        "duration_sec": "449.853",
+        "artist_genre": "lowercase",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/occur-2/6923604?i=6923588&uo=4",
+        "source_url": "https://music.apple.com/us/album/occur-4/6923604?i=6923592&uo=4",
+        "recording_id": "apple_music:6923592",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "lowercase",
+        "artist": "Taylor Deupree",
+        "song": "Occur 4",
+        "recordingUrl": "https://music.apple.com/us/album/occur-4/6923604?i=6923592&uo=4",
+        "recordingId": "apple_music:6923592",
+        "provider": "apple_music",
+        "appleTrackId": "6923592",
+        "releaseTitle": "Occur",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/46/3a/d2/463ad2c5-8fe5-ca09-3742-2119745c679c/mzaf_2067759205428651475.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/occur-2/6923604?i=6923588&uo=4",
+        "evidenceLabel": "Occur",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6923604",
+        "appleArtistId": "6923473",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/occur-4/6923604",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Taylor Deupree"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:27:21.630Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/46/3a/d2/463ad2c5-8fe5-ca09-3742-2119745c679c/mzaf_2067759205428651475.plus.aac.p.m4a",
+          "sha256": "d62a20639ed4fd0859f8711bee3b8ae2a87b8bf4235e268b0bad8e1cfe33b25c",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3935111a624f845f02c71746ba4c936c9293e8c43a57a1b62e008a10c5c09b1d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2747838806682976,
+          "checkedAt": "2026-12-18T04:27:21.630Z",
+          "recordingId": "apple_music:6923592",
+          "artist": "Taylor Deupree",
+          "song": "Occur 4",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/46/3a/d2/463ad2c5-8fe5-ca09-3742-2119745c679c/mzaf_2067759205428651475.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1ae70b091d7c030e1c9e764010f5e1486db2832dbf92da62e28d7e29d3a3939c",
+          "playbackRate": 2
+        },
+        "metadataSha256": "c05f30ffc5dec2dc7aaf829966065e7ef95bcfd6b85a05cb8068b84d61e74635",
+        "anchorRecordingId": "apple_music:6923588",
+        "anchorArtistName": "Taylor Deupree",
+        "anchorTrackName": "Occur 2"
+      }
+    },
+    {
+      "row": {
+        "style": "lowercase",
+        "artist": "Taylor Deupree",
+        "song": "Occur 5",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c1/6d/ac/c16dacd8-df5e-59de-6587-737ad4f6bc5b/mzaf_12918184931401999836.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Features/c0/13/65/dj.jaxaekqq.jpg/600x600bb.jpg",
+        "release_date": "2001-06-01",
+        "duration_sec": "365.973",
+        "artist_genre": "lowercase",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/occur-2/6923604?i=6923588&uo=4",
+        "source_url": "https://music.apple.com/us/album/occur-5/6923604?i=6923594&uo=4",
+        "recording_id": "apple_music:6923594",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "lowercase",
+        "artist": "Taylor Deupree",
+        "song": "Occur 5",
+        "recordingUrl": "https://music.apple.com/us/album/occur-5/6923604?i=6923594&uo=4",
+        "recordingId": "apple_music:6923594",
+        "provider": "apple_music",
+        "appleTrackId": "6923594",
+        "releaseTitle": "Occur",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c1/6d/ac/c16dacd8-df5e-59de-6587-737ad4f6bc5b/mzaf_12918184931401999836.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/occur-2/6923604?i=6923588&uo=4",
+        "evidenceLabel": "Occur",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6923604",
+        "appleArtistId": "6923473",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/occur-5/6923604",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Taylor Deupree"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:21.078Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c1/6d/ac/c16dacd8-df5e-59de-6587-737ad4f6bc5b/mzaf_12918184931401999836.plus.aac.p.m4a",
+          "sha256": "69b871616ac19213de0f761cf3480c08914bcc3b5d80811480813d596b8831ad",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3935111a624f845f02c71746ba4c936c9293e8c43a57a1b62e008a10c5c09b1d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.212716385000328,
+          "checkedAt": "2026-12-18T04:59:21.078Z",
+          "recordingId": "apple_music:6923594",
+          "artist": "Taylor Deupree",
+          "song": "Occur 5",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c1/6d/ac/c16dacd8-df5e-59de-6587-737ad4f6bc5b/mzaf_12918184931401999836.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d58d032001dddb12f0a17d8800f7ee258b9755b9bc60d4cefb6820579f3fd11a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "c05f30ffc5dec2dc7aaf829966065e7ef95bcfd6b85a05cb8068b84d61e74635",
+        "anchorRecordingId": "apple_music:6923588",
+        "anchorArtistName": "Taylor Deupree",
+        "anchorTrackName": "Occur 2"
+      }
+    },
+    {
+      "row": {
+        "style": "lowercase",
+        "artist": "Taylor Deupree",
+        "song": "Occur 6",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/44/6f/fc/446ffc22-f899-03e3-b808-0cf70eae416d/mzaf_4848775157324087980.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Features/c0/13/65/dj.jaxaekqq.jpg/600x600bb.jpg",
+        "release_date": "2001-06-01",
+        "duration_sec": "259.707",
+        "artist_genre": "lowercase",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/occur-2/6923604?i=6923588&uo=4",
+        "source_url": "https://music.apple.com/us/album/occur-6/6923604?i=6923596&uo=4",
+        "recording_id": "apple_music:6923596",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "lowercase",
+        "artist": "Taylor Deupree",
+        "song": "Occur 6",
+        "recordingUrl": "https://music.apple.com/us/album/occur-6/6923604?i=6923596&uo=4",
+        "recordingId": "apple_music:6923596",
+        "provider": "apple_music",
+        "appleTrackId": "6923596",
+        "releaseTitle": "Occur",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/44/6f/fc/446ffc22-f899-03e3-b808-0cf70eae416d/mzaf_4848775157324087980.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/occur-2/6923604?i=6923588&uo=4",
+        "evidenceLabel": "Occur",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6923604",
+        "appleArtistId": "6923473",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/occur-6/6923604",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Taylor Deupree"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:03:06.103Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/44/6f/fc/446ffc22-f899-03e3-b808-0cf70eae416d/mzaf_4848775157324087980.plus.aac.p.m4a",
+          "sha256": "15a20166655812a58ebe22526a7ce37fdb14fefd0edb8675fa295223fe43a44d",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3935111a624f845f02c71746ba4c936c9293e8c43a57a1b62e008a10c5c09b1d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.133807786977828,
+          "checkedAt": "2026-12-18T05:03:06.103Z",
+          "recordingId": "apple_music:6923596",
+          "artist": "Taylor Deupree",
+          "song": "Occur 6",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/44/6f/fc/446ffc22-f899-03e3-b808-0cf70eae416d/mzaf_4848775157324087980.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a545b707be72b328b2503a3034fd31a62eaf380f7160926f77501ba7ad5faeef",
+          "playbackRate": 3
+        },
+        "metadataSha256": "c05f30ffc5dec2dc7aaf829966065e7ef95bcfd6b85a05cb8068b84d61e74635",
+        "anchorRecordingId": "apple_music:6923588",
+        "anchorArtistName": "Taylor Deupree",
+        "anchorTrackName": "Occur 2"
+      }
+    },
+    {
+      "row": {
+        "style": "lowercase",
+        "artist": "Taylor Deupree",
+        "song": "Occur 8",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/91/f0/8f/91f08fc7-88e0-de39-f4ba-5ca748c32f24/mzaf_9002273175498973719.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Features/c0/13/65/dj.jaxaekqq.jpg/600x600bb.jpg",
+        "release_date": "2001-06-01",
+        "duration_sec": "334.147",
+        "artist_genre": "lowercase",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/occur-2/6923604?i=6923588&uo=4",
+        "source_url": "https://music.apple.com/us/album/occur-8/6923604?i=6923600&uo=4",
+        "recording_id": "apple_music:6923600",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "lowercase",
+        "artist": "Taylor Deupree",
+        "song": "Occur 8",
+        "recordingUrl": "https://music.apple.com/us/album/occur-8/6923604?i=6923600&uo=4",
+        "recordingId": "apple_music:6923600",
+        "provider": "apple_music",
+        "appleTrackId": "6923600",
+        "releaseTitle": "Occur",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/91/f0/8f/91f08fc7-88e0-de39-f4ba-5ca748c32f24/mzaf_9002273175498973719.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/occur-2/6923604?i=6923588&uo=4",
+        "evidenceLabel": "Occur",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6923604",
+        "appleArtistId": "6923473",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/occur-8/6923604",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Taylor Deupree"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:07:01.868Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/91/f0/8f/91f08fc7-88e0-de39-f4ba-5ca748c32f24/mzaf_9002273175498973719.plus.aac.p.m4a",
+          "sha256": "02ea27f2bce8b112d03cb3e8f370354c98a5ded16abfd8cb6facb4461748e7b6",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3935111a624f845f02c71746ba4c936c9293e8c43a57a1b62e008a10c5c09b1d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.326904298000988,
+          "checkedAt": "2026-12-18T05:07:01.868Z",
+          "recordingId": "apple_music:6923600",
+          "artist": "Taylor Deupree",
+          "song": "Occur 8",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/91/f0/8f/91f08fc7-88e0-de39-f4ba-5ca748c32f24/mzaf_9002273175498973719.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "42981bc173abc6b85f695982b4a0911e8ec2a371e079c798dcb7b84df1f41062",
+          "playbackRate": 3
+        },
+        "metadataSha256": "c05f30ffc5dec2dc7aaf829966065e7ef95bcfd6b85a05cb8068b84d61e74635",
+        "anchorRecordingId": "apple_music:6923588",
+        "anchorArtistName": "Taylor Deupree",
+        "anchorTrackName": "Occur 2"
+      }
+    },
+    {
+      "row": {
+        "style": "lowercase",
+        "artist": "Taylor Deupree",
+        "song": "Occur 9",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/08/3a/82/083a8264-7739-5944-fc1f-e89b94ee9302/mzaf_14746167622753097575.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Features/c0/13/65/dj.jaxaekqq.jpg/600x600bb.jpg",
+        "release_date": "2001-06-01",
+        "duration_sec": "549.093",
+        "artist_genre": "lowercase",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/occur-2/6923604?i=6923588&uo=4",
+        "source_url": "https://music.apple.com/us/album/occur-9/6923604?i=6923602&uo=4",
+        "recording_id": "apple_music:6923602",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "lowercase",
+        "artist": "Taylor Deupree",
+        "song": "Occur 9",
+        "recordingUrl": "https://music.apple.com/us/album/occur-9/6923604?i=6923602&uo=4",
+        "recordingId": "apple_music:6923602",
+        "provider": "apple_music",
+        "appleTrackId": "6923602",
+        "releaseTitle": "Occur",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/08/3a/82/083a8264-7739-5944-fc1f-e89b94ee9302/mzaf_14746167622753097575.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/occur-2/6923604?i=6923588&uo=4",
+        "evidenceLabel": "Occur",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6923604",
+        "appleArtistId": "6923473",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/occur-9/6923604",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Taylor Deupree"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:11:30.045Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/08/3a/82/083a8264-7739-5944-fc1f-e89b94ee9302/mzaf_14746167622753097575.plus.aac.p.m4a",
+          "sha256": "ac9e6a1ed521ea6d1467d30718d631bffd15cd358a7fb892a44573079781dbbe",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3935111a624f845f02c71746ba4c936c9293e8c43a57a1b62e008a10c5c09b1d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.11583334398265,
+          "checkedAt": "2026-12-18T05:11:30.045Z",
+          "recordingId": "apple_music:6923602",
+          "artist": "Taylor Deupree",
+          "song": "Occur 9",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/08/3a/82/083a8264-7739-5944-fc1f-e89b94ee9302/mzaf_14746167622753097575.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "87fa6ed13fe12781f23cae467a9a21a8d445fd03878d337a5f03c4e9dd6ffe5a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "c05f30ffc5dec2dc7aaf829966065e7ef95bcfd6b85a05cb8068b84d61e74635",
+        "anchorRecordingId": "apple_music:6923588",
+        "anchorArtistName": "Taylor Deupree",
+        "anchorTrackName": "Occur 2"
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-18T03:30:36.332Z",
+  "checkedAt": "2026-12-18T05:11:30.045Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:6923588",

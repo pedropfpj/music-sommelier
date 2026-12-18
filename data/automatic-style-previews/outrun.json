@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "outrun",
-  "checkedAt": "2026-12-18T03:31:04.202Z",
+  "checkedAt": "2026-12-18T05:19:30.370Z",
   "records": [
     {
       "row": {
@@ -1874,6 +1874,1680 @@
           "muted": true,
           "extraPlayCalls": 0,
           "receiptSha256": "c6b5ac3787cb9ea3d8d6fc05738a1fb6c6a9c37040cd0c19842eaa0c67e3c4db"
+        },
+        "metadataSha256": "25b556883766085c6225eac06bedebbb999df4fc4036c31f14aa4169f7acb6e8",
+        "anchorRecordingId": "apple_music:885134881",
+        "anchorArtistName": "mitch murder",
+        "anchorTrackName": "Interceptor"
+      }
+    },
+    {
+      "row": {
+        "style": "outrun",
+        "artist": "mitch murder",
+        "song": "Coup de Théâtre",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/da/54/e8/da54e8b1-2258-0fc1-3e0a-7aa68e9e145b/mzaf_16612186210721192296.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/27/ed/05/27ed057a-4955-05ef-d96d-bf99e09a4e71/artwork.jpg/600x600bb.jpg",
+        "release_date": "2017-01-17",
+        "duration_sec": "272.719",
+        "artist_genre": "outrun",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/after-hours-run/1196000172?i=1196000194&uo=4",
+        "source_url": "https://music.apple.com/gb/album/coup-de-th%C3%A9%C3%A2tre/1196000172?i=1196000195&uo=4",
+        "recording_id": "apple_music:1196000195",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "outrun",
+        "artist": "mitch murder",
+        "song": "Coup de Théâtre",
+        "recordingUrl": "https://music.apple.com/gb/album/coup-de-th%C3%A9%C3%A2tre/1196000172?i=1196000195&uo=4",
+        "recordingId": "apple_music:1196000195",
+        "provider": "apple_music",
+        "appleTrackId": "1196000195",
+        "releaseTitle": "After Hours",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/da/54/e8/da54e8b1-2258-0fc1-3e0a-7aa68e9e145b/mzaf_16612186210721192296.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/after-hours-run/1196000172?i=1196000194&uo=4",
+        "evidenceLabel": "After Hours",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1196000172",
+        "appleArtistId": "341216581",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/gb/album/coup-de-th%C3%A9%C3%A2tre/1196000172",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "mitch murder"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:07:34.441Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/da/54/e8/da54e8b1-2258-0fc1-3e0a-7aa68e9e145b/mzaf_16612186210721192296.plus.aac.p.m4a",
+          "sha256": "e8ea9210dc0f500c85bdf0edb9e7b94b85348b79c385225852e7ef0f4ad42aca",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "41f56bf59612f324f04c2af2cb7d985e9d107cead0bb5d887f2a0c57a9c5f1ed",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.116620253036968,
+          "checkedAt": "2026-12-18T05:07:34.441Z",
+          "recordingId": "apple_music:1196000195",
+          "artist": "mitch murder",
+          "song": "Coup de Théâtre",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/da/54/e8/da54e8b1-2258-0fc1-3e0a-7aa68e9e145b/mzaf_16612186210721192296.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6c7759acfd84b0edf7e126e70752e5d2e7d6a80dff2e0cb4119860d4947182ec",
+          "playbackRate": 3
+        },
+        "metadataSha256": "25b556883766085c6225eac06bedebbb999df4fc4036c31f14aa4169f7acb6e8",
+        "anchorRecordingId": "apple_music:1196000194",
+        "anchorArtistName": "mitch murder",
+        "anchorTrackName": "After Hours Run"
+      }
+    },
+    {
+      "row": {
+        "style": "outrun",
+        "artist": "mitch murder",
+        "song": "Bertone's Theme",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bd/f2/4c/bdf24c44-65ff-62ab-3fee-812c5fa05da9/mzaf_17181598730898200149.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/27/ed/05/27ed057a-4955-05ef-d96d-bf99e09a4e71/artwork.jpg/600x600bb.jpg",
+        "release_date": "2017-01-17",
+        "duration_sec": "195.726",
+        "artist_genre": "outrun",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/after-hours-run/1196000172?i=1196000194&uo=4",
+        "source_url": "https://music.apple.com/gb/album/bertones-theme/1196000172?i=1196000196&uo=4",
+        "recording_id": "apple_music:1196000196",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "outrun",
+        "artist": "mitch murder",
+        "song": "Bertone's Theme",
+        "recordingUrl": "https://music.apple.com/gb/album/bertones-theme/1196000172?i=1196000196&uo=4",
+        "recordingId": "apple_music:1196000196",
+        "provider": "apple_music",
+        "appleTrackId": "1196000196",
+        "releaseTitle": "After Hours",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bd/f2/4c/bdf24c44-65ff-62ab-3fee-812c5fa05da9/mzaf_17181598730898200149.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/after-hours-run/1196000172?i=1196000194&uo=4",
+        "evidenceLabel": "After Hours",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1196000172",
+        "appleArtistId": "341216581",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/gb/album/bertones-theme/1196000172",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "mitch murder"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:14:13.394Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bd/f2/4c/bdf24c44-65ff-62ab-3fee-812c5fa05da9/mzaf_17181598730898200149.plus.aac.p.m4a",
+          "sha256": "5fcb64336abc52826fdd4f0b56e38fa26985162c6147b6c76698095f2e4dbd81",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "41f56bf59612f324f04c2af2cb7d985e9d107cead0bb5d887f2a0c57a9c5f1ed",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.152476455006239,
+          "checkedAt": "2026-12-18T05:14:13.394Z",
+          "recordingId": "apple_music:1196000196",
+          "artist": "mitch murder",
+          "song": "Bertone's Theme",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bd/f2/4c/bdf24c44-65ff-62ab-3fee-812c5fa05da9/mzaf_17181598730898200149.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d457cea1ceb8e6a5b277f521f716cdaaf6dc98a9f48ed4113aa6b5e288399b2c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "25b556883766085c6225eac06bedebbb999df4fc4036c31f14aa4169f7acb6e8",
+        "anchorRecordingId": "apple_music:1196000194",
+        "anchorArtistName": "mitch murder",
+        "anchorTrackName": "After Hours Run"
+      }
+    },
+    {
+      "row": {
+        "style": "outrun",
+        "artist": "mitch murder",
+        "song": "Steel Mill Rendevouz",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b5/6d/fd/b56dfd80-ec2d-c0e5-6525-06f8b4a7431e/mzaf_14098541296503858834.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/27/ed/05/27ed057a-4955-05ef-d96d-bf99e09a4e71/artwork.jpg/600x600bb.jpg",
+        "release_date": "2017-01-17",
+        "duration_sec": "214.022",
+        "artist_genre": "outrun",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/after-hours-run/1196000172?i=1196000194&uo=4",
+        "source_url": "https://music.apple.com/gb/album/steel-mill-rendevouz/1196000172?i=1196000197&uo=4",
+        "recording_id": "apple_music:1196000197",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "outrun",
+        "artist": "mitch murder",
+        "song": "Steel Mill Rendevouz",
+        "recordingUrl": "https://music.apple.com/gb/album/steel-mill-rendevouz/1196000172?i=1196000197&uo=4",
+        "recordingId": "apple_music:1196000197",
+        "provider": "apple_music",
+        "appleTrackId": "1196000197",
+        "releaseTitle": "After Hours",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b5/6d/fd/b56dfd80-ec2d-c0e5-6525-06f8b4a7431e/mzaf_14098541296503858834.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/after-hours-run/1196000172?i=1196000194&uo=4",
+        "evidenceLabel": "After Hours",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1196000172",
+        "appleArtistId": "341216581",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/gb/album/steel-mill-rendevouz/1196000172",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "mitch murder"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:19:30.370Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b5/6d/fd/b56dfd80-ec2d-c0e5-6525-06f8b4a7431e/mzaf_14098541296503858834.plus.aac.p.m4a",
+          "sha256": "e1f60b91a6d858b16b555c305178e8cfb5ed9ad23cca6bdaa9c0322c5155551a",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "41f56bf59612f324f04c2af2cb7d985e9d107cead0bb5d887f2a0c57a9c5f1ed",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.271419996987376,
+          "checkedAt": "2026-12-18T05:19:30.370Z",
+          "recordingId": "apple_music:1196000197",
+          "artist": "mitch murder",
+          "song": "Steel Mill Rendevouz",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b5/6d/fd/b56dfd80-ec2d-c0e5-6525-06f8b4a7431e/mzaf_14098541296503858834.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d9b00c5c2e023de28defc24b35f63e82c87e0a4180044acb106ada1b33f0389a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "25b556883766085c6225eac06bedebbb999df4fc4036c31f14aa4169f7acb6e8",
+        "anchorRecordingId": "apple_music:1196000194",
+        "anchorArtistName": "mitch murder",
+        "anchorTrackName": "After Hours Run"
+      }
+    },
+    {
+      "row": {
+        "style": "outrun",
+        "artist": "mitch murder",
+        "song": "Lit",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f1/7c/f4/f17cf4e5-8942-038c-f33e-ca9ef2dd9721/mzaf_14704811856125876811.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/2f/62/55/2f6255d8-39ec-6ff4-2eec-3d24518cfe54/artwork.jpg/600x600bb.jpg",
+        "release_date": "2016-12-30",
+        "duration_sec": "276.995",
+        "artist_genre": "outrun",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/sniper-rouge-feat-emi/1196082246?i=1196082431&uo=4",
+        "source_url": "https://music.apple.com/gb/album/lit/1196082246?i=1196082400&uo=4",
+        "recording_id": "apple_music:1196082400",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "outrun",
+        "artist": "mitch murder",
+        "song": "Lit",
+        "recordingUrl": "https://music.apple.com/gb/album/lit/1196082246?i=1196082400&uo=4",
+        "recordingId": "apple_music:1196082400",
+        "provider": "apple_music",
+        "appleTrackId": "1196082400",
+        "releaseTitle": "Selection 4",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f1/7c/f4/f17cf4e5-8942-038c-f33e-ca9ef2dd9721/mzaf_14704811856125876811.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/sniper-rouge-feat-emi/1196082246?i=1196082431&uo=4",
+        "evidenceLabel": "Selection 4",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1196082246",
+        "appleArtistId": "341216581",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/gb/album/lit/1196082246",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "mitch murder"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:28:42.615Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f1/7c/f4/f17cf4e5-8942-038c-f33e-ca9ef2dd9721/mzaf_14704811856125876811.plus.aac.p.m4a",
+          "sha256": "27b2a14d1942f1d0aa13a096b89f7b66c3cd33264496d2ea48ecc90ecb96689b",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b4485658d7bf920152540f9bba5c49da3cb033f7fbf2f160b1c6bdc9b974245f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2700466539976514,
+          "checkedAt": "2026-12-18T04:28:42.615Z",
+          "recordingId": "apple_music:1196082400",
+          "artist": "mitch murder",
+          "song": "Lit",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f1/7c/f4/f17cf4e5-8942-038c-f33e-ca9ef2dd9721/mzaf_14704811856125876811.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c2b19383ea5d067ac6e4af0c1002a33eef5ed92d19ab28f73270d04c24b4503f",
+          "playbackRate": 2
+        },
+        "metadataSha256": "25b556883766085c6225eac06bedebbb999df4fc4036c31f14aa4169f7acb6e8",
+        "anchorRecordingId": "apple_music:1196082431",
+        "anchorArtistName": "mitch murder",
+        "anchorTrackName": "Sniper Rouge (feat. Emi)"
+      }
+    },
+    {
+      "row": {
+        "style": "outrun",
+        "artist": "mitch murder",
+        "song": "Sombra",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4d/85/a3/4d85a3d2-f686-36b7-9c4f-1ec99c7ad29a/mzaf_565650178369221441.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/2f/62/55/2f6255d8-39ec-6ff4-2eec-3d24518cfe54/artwork.jpg/600x600bb.jpg",
+        "release_date": "2016-12-30",
+        "duration_sec": "245.479",
+        "artist_genre": "outrun",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/sniper-rouge-feat-emi/1196082246?i=1196082431&uo=4",
+        "source_url": "https://music.apple.com/gb/album/sombra/1196082246?i=1196082435&uo=4",
+        "recording_id": "apple_music:1196082435",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "outrun",
+        "artist": "mitch murder",
+        "song": "Sombra",
+        "recordingUrl": "https://music.apple.com/gb/album/sombra/1196082246?i=1196082435&uo=4",
+        "recordingId": "apple_music:1196082435",
+        "provider": "apple_music",
+        "appleTrackId": "1196082435",
+        "releaseTitle": "Selection 4",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4d/85/a3/4d85a3d2-f686-36b7-9c4f-1ec99c7ad29a/mzaf_565650178369221441.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/sniper-rouge-feat-emi/1196082246?i=1196082431&uo=4",
+        "evidenceLabel": "Selection 4",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1196082246",
+        "appleArtistId": "341216581",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/gb/album/sombra/1196082246",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "mitch murder"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:18:37.650Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4d/85/a3/4d85a3d2-f686-36b7-9c4f-1ec99c7ad29a/mzaf_565650178369221441.plus.aac.p.m4a",
+          "sha256": "dc51ef1d48b2e53b318e467761484e6e499fb7f8db0ccb00adebb807046a8be1",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b4485658d7bf920152540f9bba5c49da3cb033f7fbf2f160b1c6bdc9b974245f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2606555879965353,
+          "checkedAt": "2026-12-18T05:18:37.650Z",
+          "recordingId": "apple_music:1196082435",
+          "artist": "mitch murder",
+          "song": "Sombra",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4d/85/a3/4d85a3d2-f686-36b7-9c4f-1ec99c7ad29a/mzaf_565650178369221441.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "508c831864b4ba2ce690fff31408d4029c5dceceb5a420908900b602587892eb",
+          "playbackRate": 3
+        },
+        "metadataSha256": "25b556883766085c6225eac06bedebbb999df4fc4036c31f14aa4169f7acb6e8",
+        "anchorRecordingId": "apple_music:1196082431",
+        "anchorArtistName": "mitch murder",
+        "anchorTrackName": "Sniper Rouge (feat. Emi)"
+      }
+    },
+    {
+      "row": {
+        "style": "outrun",
+        "artist": "Miami Nights 1984",
+        "song": "Early Summer",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b1/e3/2c/b1e32c66-ad6b-eea2-9ad4-8d1ae914be8f/mzaf_10517870534434253316.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/35/29/61/3529611d-60bf-1794-7338-c8a63bf61fc7/881034552396.png/600x600bb.jpg",
+        "release_date": "2010-07-05",
+        "duration_sec": "194.999",
+        "artist_genre": "outrun",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/elevator-of-love/1271332074?i=1271332088&uo=4",
+        "source_url": "https://music.apple.com/gb/album/early-summer/1271332074?i=1271332087&uo=4",
+        "recording_id": "apple_music:1271332087",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "outrun",
+        "artist": "Miami Nights 1984",
+        "song": "Early Summer",
+        "recordingUrl": "https://music.apple.com/gb/album/early-summer/1271332074?i=1271332087&uo=4",
+        "recordingId": "apple_music:1271332087",
+        "provider": "apple_music",
+        "appleTrackId": "1271332087",
+        "releaseTitle": "Early Summer",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b1/e3/2c/b1e32c66-ad6b-eea2-9ad4-8d1ae914be8f/mzaf_10517870534434253316.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/elevator-of-love/1271332074?i=1271332088&uo=4",
+        "evidenceLabel": "Early Summer",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1271332074",
+        "appleArtistId": "382861266",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/early-summer/1271332074",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Miami Nights 1984"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:11:49.935Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b1/e3/2c/b1e32c66-ad6b-eea2-9ad4-8d1ae914be8f/mzaf_10517870534434253316.plus.aac.p.m4a",
+          "sha256": "694fc7f461448ca3047da6db2ff18878620d48169a01ed6ea48922eba422de83",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2890c4207ea238275582ee5894ea2d40511279f7679da482b2bc163f56d96429",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.366977102028625,
+          "checkedAt": "2026-12-18T05:11:49.935Z",
+          "recordingId": "apple_music:1271332087",
+          "artist": "Miami Nights 1984",
+          "song": "Early Summer",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b1/e3/2c/b1e32c66-ad6b-eea2-9ad4-8d1ae914be8f/mzaf_10517870534434253316.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "67c822cd746f2c2d0788a02ae6bdec941d8d6309dd7fcc4a181e8c5bdb562887",
+          "playbackRate": 3
+        },
+        "metadataSha256": "25b556883766085c6225eac06bedebbb999df4fc4036c31f14aa4169f7acb6e8",
+        "anchorRecordingId": "apple_music:1271332088",
+        "anchorArtistName": "Miami Nights 1984",
+        "anchorTrackName": "Elevator of Love"
+      }
+    },
+    {
+      "row": {
+        "style": "outrun",
+        "artist": "Miami Nights 1984",
+        "song": "Miami Funk",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/07/51/aa/0751aad1-674f-0430-f08e-60437e7dd535/mzaf_12384662700487518985.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/35/29/61/3529611d-60bf-1794-7338-c8a63bf61fc7/881034552396.png/600x600bb.jpg",
+        "release_date": "2010-07-05",
+        "duration_sec": "160.0",
+        "artist_genre": "outrun",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/elevator-of-love/1271332074?i=1271332088&uo=4",
+        "source_url": "https://music.apple.com/gb/album/miami-funk/1271332074?i=1271332632&uo=4",
+        "recording_id": "apple_music:1271332632",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "outrun",
+        "artist": "Miami Nights 1984",
+        "song": "Miami Funk",
+        "recordingUrl": "https://music.apple.com/gb/album/miami-funk/1271332074?i=1271332632&uo=4",
+        "recordingId": "apple_music:1271332632",
+        "provider": "apple_music",
+        "appleTrackId": "1271332632",
+        "releaseTitle": "Early Summer",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/07/51/aa/0751aad1-674f-0430-f08e-60437e7dd535/mzaf_12384662700487518985.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/elevator-of-love/1271332074?i=1271332088&uo=4",
+        "evidenceLabel": "Early Summer",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1271332074",
+        "appleArtistId": "382861266",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/miami-funk/1271332074",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Miami Nights 1984"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:14:07.537Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/07/51/aa/0751aad1-674f-0430-f08e-60437e7dd535/mzaf_12384662700487518985.plus.aac.p.m4a",
+          "sha256": "01cbcf4e91be8a9f97ad5c82928fbf2534487a0947a93df129c9bc0da6693d42",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2890c4207ea238275582ee5894ea2d40511279f7679da482b2bc163f56d96429",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.253307754001827,
+          "checkedAt": "2026-12-18T05:14:07.537Z",
+          "recordingId": "apple_music:1271332632",
+          "artist": "Miami Nights 1984",
+          "song": "Miami Funk",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/07/51/aa/0751aad1-674f-0430-f08e-60437e7dd535/mzaf_12384662700487518985.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "cec76a8e571080670a4dee44554acec55ac446599f92f1657b2ac73f7e9f9866",
+          "playbackRate": 3
+        },
+        "metadataSha256": "25b556883766085c6225eac06bedebbb999df4fc4036c31f14aa4169f7acb6e8",
+        "anchorRecordingId": "apple_music:1271332088",
+        "anchorArtistName": "Miami Nights 1984",
+        "anchorTrackName": "Elevator of Love"
+      }
+    },
+    {
+      "row": {
+        "style": "outrun",
+        "artist": "Miami Nights 1984",
+        "song": "One Last Time",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f9/54/cf/f954cf9e-1674-8d54-1680-79efd42a2feb/mzaf_10972944874159832567.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/35/29/61/3529611d-60bf-1794-7338-c8a63bf61fc7/881034552396.png/600x600bb.jpg",
+        "release_date": "2010-07-05",
+        "duration_sec": "145.92",
+        "artist_genre": "outrun",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/elevator-of-love/1271332074?i=1271332088&uo=4",
+        "source_url": "https://music.apple.com/gb/album/one-last-time/1271332074?i=1271332633&uo=4",
+        "recording_id": "apple_music:1271332633",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "outrun",
+        "artist": "Miami Nights 1984",
+        "song": "One Last Time",
+        "recordingUrl": "https://music.apple.com/gb/album/one-last-time/1271332074?i=1271332633&uo=4",
+        "recordingId": "apple_music:1271332633",
+        "provider": "apple_music",
+        "appleTrackId": "1271332633",
+        "releaseTitle": "Early Summer",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f9/54/cf/f954cf9e-1674-8d54-1680-79efd42a2feb/mzaf_10972944874159832567.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/elevator-of-love/1271332074?i=1271332088&uo=4",
+        "evidenceLabel": "Early Summer",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1271332074",
+        "appleArtistId": "382861266",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/one-last-time/1271332074",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Miami Nights 1984"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:15:47.196Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f9/54/cf/f954cf9e-1674-8d54-1680-79efd42a2feb/mzaf_10972944874159832567.plus.aac.p.m4a",
+          "sha256": "9c159044e77be9ad4ce942cdeca75de94d0dd670a3c646db90fc2d4dfa47c746",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2890c4207ea238275582ee5894ea2d40511279f7679da482b2bc163f56d96429",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1456544910134445,
+          "checkedAt": "2026-12-18T05:15:47.196Z",
+          "recordingId": "apple_music:1271332633",
+          "artist": "Miami Nights 1984",
+          "song": "One Last Time",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f9/54/cf/f954cf9e-1674-8d54-1680-79efd42a2feb/mzaf_10972944874159832567.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "07fb987ffdd18d3273ac2ef98077de782bbac648b4dea614ed002d46f720be9a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "25b556883766085c6225eac06bedebbb999df4fc4036c31f14aa4169f7acb6e8",
+        "anchorRecordingId": "apple_music:1271332088",
+        "anchorArtistName": "Miami Nights 1984",
+        "anchorTrackName": "Elevator of Love"
+      }
+    },
+    {
+      "row": {
+        "style": "outrun",
+        "artist": "Miami Nights 1984",
+        "song": "Streets on Fire",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0f/2e/9b/0f2e9b24-df5f-9c94-8638-7d34b0efcba3/mzaf_10125056900475993334.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e9/0d/ef/e90def6c-8ac9-f1d0-9ae6-0a19827663ea/887158040009.png/600x600bb.jpg",
+        "release_date": "2012-03-01",
+        "duration_sec": "196.721",
+        "artist_genre": "outrun",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/ocean-drive/1278142384?i=1278142387&uo=4",
+        "source_url": "https://music.apple.com/gb/album/streets-on-fire/1278142384?i=1278142389&uo=4",
+        "recording_id": "apple_music:1278142389",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "outrun",
+        "artist": "Miami Nights 1984",
+        "song": "Streets on Fire",
+        "recordingUrl": "https://music.apple.com/gb/album/streets-on-fire/1278142384?i=1278142389&uo=4",
+        "recordingId": "apple_music:1278142389",
+        "provider": "apple_music",
+        "appleTrackId": "1278142389",
+        "releaseTitle": "Turbulence",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0f/2e/9b/0f2e9b24-df5f-9c94-8638-7d34b0efcba3/mzaf_10125056900475993334.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/ocean-drive/1278142384?i=1278142387&uo=4",
+        "evidenceLabel": "Turbulence",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1278142384",
+        "appleArtistId": "382861266",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/streets-on-fire/1278142384",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Miami Nights 1984"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:28:23.755Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0f/2e/9b/0f2e9b24-df5f-9c94-8638-7d34b0efcba3/mzaf_10125056900475993334.plus.aac.p.m4a",
+          "sha256": "f74ba6b23a19643af36b8c8f9fcb3e1ad72c4349828a8c27fcecd56cb4c92e18",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "fe275b8157a9461efc09857bafd860c1445e76a60d033c42de5840ef74a5a241",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2140953860060555,
+          "checkedAt": "2026-12-18T04:28:23.755Z",
+          "recordingId": "apple_music:1278142389",
+          "artist": "Miami Nights 1984",
+          "song": "Streets on Fire",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0f/2e/9b/0f2e9b24-df5f-9c94-8638-7d34b0efcba3/mzaf_10125056900475993334.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b1eb8a411ebfd696b265617cbba321dea5b91bf1a9515cb6a0ab4c1c04c41859",
+          "playbackRate": 2
+        },
+        "metadataSha256": "25b556883766085c6225eac06bedebbb999df4fc4036c31f14aa4169f7acb6e8",
+        "anchorRecordingId": "apple_music:1278142387",
+        "anchorArtistName": "Miami Nights 1984",
+        "anchorTrackName": "Ocean Drive"
+      }
+    },
+    {
+      "row": {
+        "style": "outrun",
+        "artist": "Miami Nights 1984",
+        "song": "Tiger42",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/84/76/8a/84768ac3-bf2a-7a5b-c046-19d83e90745f/mzaf_14820286153120454499.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e9/0d/ef/e90def6c-8ac9-f1d0-9ae6-0a19827663ea/887158040009.png/600x600bb.jpg",
+        "release_date": "2012-03-01",
+        "duration_sec": "161.495",
+        "artist_genre": "outrun",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/ocean-drive/1278142384?i=1278142387&uo=4",
+        "source_url": "https://music.apple.com/gb/album/tiger42/1278142384?i=1278142542&uo=4",
+        "recording_id": "apple_music:1278142542",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "outrun",
+        "artist": "Miami Nights 1984",
+        "song": "Tiger42",
+        "recordingUrl": "https://music.apple.com/gb/album/tiger42/1278142384?i=1278142542&uo=4",
+        "recordingId": "apple_music:1278142542",
+        "provider": "apple_music",
+        "appleTrackId": "1278142542",
+        "releaseTitle": "Turbulence",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/84/76/8a/84768ac3-bf2a-7a5b-c046-19d83e90745f/mzaf_14820286153120454499.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/ocean-drive/1278142384?i=1278142387&uo=4",
+        "evidenceLabel": "Turbulence",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1278142384",
+        "appleArtistId": "382861266",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/tiger42/1278142384",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Miami Nights 1984"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:47.956Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/84/76/8a/84768ac3-bf2a-7a5b-c046-19d83e90745f/mzaf_14820286153120454499.plus.aac.p.m4a",
+          "sha256": "c3c06f0b869358ca3ce2cd5cb8c07a6ca93a91a620e324145ebb82c4b3123632",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "fe275b8157a9461efc09857bafd860c1445e76a60d033c42de5840ef74a5a241",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.225235113005719,
+          "checkedAt": "2026-12-18T04:59:47.956Z",
+          "recordingId": "apple_music:1278142542",
+          "artist": "Miami Nights 1984",
+          "song": "Tiger42",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/84/76/8a/84768ac3-bf2a-7a5b-c046-19d83e90745f/mzaf_14820286153120454499.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "85390edfc1b0376abd927e2588687c08840190449ce4fb8a92a0c5be7f96aa90",
+          "playbackRate": 3
+        },
+        "metadataSha256": "25b556883766085c6225eac06bedebbb999df4fc4036c31f14aa4169f7acb6e8",
+        "anchorRecordingId": "apple_music:1278142387",
+        "anchorArtistName": "Miami Nights 1984",
+        "anchorTrackName": "Ocean Drive"
+      }
+    },
+    {
+      "row": {
+        "style": "outrun",
+        "artist": "Miami Nights 1984",
+        "song": "Saved by the Bell",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/12/77/04/1277041c-5708-cb14-2b53-252005526594/mzaf_12933774820619604016.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e9/0d/ef/e90def6c-8ac9-f1d0-9ae6-0a19827663ea/887158040009.png/600x600bb.jpg",
+        "release_date": "2012-03-01",
+        "duration_sec": "265.846",
+        "artist_genre": "outrun",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/ocean-drive/1278142384?i=1278142387&uo=4",
+        "source_url": "https://music.apple.com/gb/album/saved-by-the-bell/1278142384?i=1278142544&uo=4",
+        "recording_id": "apple_music:1278142544",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "outrun",
+        "artist": "Miami Nights 1984",
+        "song": "Saved by the Bell",
+        "recordingUrl": "https://music.apple.com/gb/album/saved-by-the-bell/1278142384?i=1278142544&uo=4",
+        "recordingId": "apple_music:1278142544",
+        "provider": "apple_music",
+        "appleTrackId": "1278142544",
+        "releaseTitle": "Turbulence",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/12/77/04/1277041c-5708-cb14-2b53-252005526594/mzaf_12933774820619604016.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/ocean-drive/1278142384?i=1278142387&uo=4",
+        "evidenceLabel": "Turbulence",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1278142384",
+        "appleArtistId": "382861266",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/saved-by-the-bell/1278142384",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Miami Nights 1984"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:03:32.881Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/12/77/04/1277041c-5708-cb14-2b53-252005526594/mzaf_12933774820619604016.plus.aac.p.m4a",
+          "sha256": "1a1335adbd4dcd589584c0dac7f37f5d36c57cbd00436582aab4f2cdb05ee656",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "fe275b8157a9461efc09857bafd860c1445e76a60d033c42de5840ef74a5a241",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1700645529863394,
+          "checkedAt": "2026-12-18T05:03:32.881Z",
+          "recordingId": "apple_music:1278142544",
+          "artist": "Miami Nights 1984",
+          "song": "Saved by the Bell",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/12/77/04/1277041c-5708-cb14-2b53-252005526594/mzaf_12933774820619604016.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7e78943688b262511d51b6a51d4b785d047842f36dbfb9b9fb6a4618e5c84fc1",
+          "playbackRate": 3
+        },
+        "metadataSha256": "25b556883766085c6225eac06bedebbb999df4fc4036c31f14aa4169f7acb6e8",
+        "anchorRecordingId": "apple_music:1278142387",
+        "anchorArtistName": "Miami Nights 1984",
+        "anchorTrackName": "Ocean Drive"
+      }
+    },
+    {
+      "row": {
+        "style": "outrun",
+        "artist": "Miami Nights 1984",
+        "song": "High Beams",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e1/18/aa/e118aa47-0dbd-c2b2-5c5a-36485774c688/mzaf_10601620743825324271.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e9/0d/ef/e90def6c-8ac9-f1d0-9ae6-0a19827663ea/887158040009.png/600x600bb.jpg",
+        "release_date": "2012-03-01",
+        "duration_sec": "178.065",
+        "artist_genre": "outrun",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/ocean-drive/1278142384?i=1278142387&uo=4",
+        "source_url": "https://music.apple.com/gb/album/high-beams/1278142384?i=1278142545&uo=4",
+        "recording_id": "apple_music:1278142545",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "outrun",
+        "artist": "Miami Nights 1984",
+        "song": "High Beams",
+        "recordingUrl": "https://music.apple.com/gb/album/high-beams/1278142384?i=1278142545&uo=4",
+        "recordingId": "apple_music:1278142545",
+        "provider": "apple_music",
+        "appleTrackId": "1278142545",
+        "releaseTitle": "Turbulence",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e1/18/aa/e118aa47-0dbd-c2b2-5c5a-36485774c688/mzaf_10601620743825324271.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/ocean-drive/1278142384?i=1278142387&uo=4",
+        "evidenceLabel": "Turbulence",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1278142384",
+        "appleArtistId": "382861266",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/high-beams/1278142384",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Miami Nights 1984"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:07:30.223Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e1/18/aa/e118aa47-0dbd-c2b2-5c5a-36485774c688/mzaf_10601620743825324271.plus.aac.p.m4a",
+          "sha256": "fc78e22cabd6a7575bbc442cc97648e8aadabbd6d61d51839649a61391461a44",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "fe275b8157a9461efc09857bafd860c1445e76a60d033c42de5840ef74a5a241",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2366177250322172,
+          "checkedAt": "2026-12-18T05:07:30.223Z",
+          "recordingId": "apple_music:1278142545",
+          "artist": "Miami Nights 1984",
+          "song": "High Beams",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e1/18/aa/e118aa47-0dbd-c2b2-5c5a-36485774c688/mzaf_10601620743825324271.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "590392cccf9e86f8d77dbb369b7f4f6410d97b0069d937bcda62019840476b2f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "25b556883766085c6225eac06bedebbb999df4fc4036c31f14aa4169f7acb6e8",
+        "anchorRecordingId": "apple_music:1278142387",
+        "anchorArtistName": "Miami Nights 1984",
+        "anchorTrackName": "Ocean Drive"
+      }
+    },
+    {
+      "row": {
+        "style": "outrun",
+        "artist": "mitch murder",
+        "song": "In the News",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b2/b7/5e/b2b75ed5-9569-8b7e-5990-730fe6761f10/mzaf_14847202283359363507.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/42/5f/0a/425f0a74-f339-e51d-4a2d-f5816cb5474c/artwork.jpg/600x600bb.jpg",
+        "release_date": "2011-11-15",
+        "duration_sec": "320.582",
+        "artist_genre": "outrun",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/frantic-aerobics/1488555355?i=1488555357&uo=4",
+        "source_url": "https://music.apple.com/gb/album/in-the-news/1488555355?i=1488555358&uo=4",
+        "recording_id": "apple_music:1488555358",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "outrun",
+        "artist": "mitch murder",
+        "song": "In the News",
+        "recordingUrl": "https://music.apple.com/gb/album/in-the-news/1488555355?i=1488555358&uo=4",
+        "recordingId": "apple_music:1488555358",
+        "provider": "apple_music",
+        "appleTrackId": "1488555358",
+        "releaseTitle": "Current Events",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b2/b7/5e/b2b75ed5-9569-8b7e-5990-730fe6761f10/mzaf_14847202283359363507.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/frantic-aerobics/1488555355?i=1488555357&uo=4",
+        "evidenceLabel": "Current Events",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1488555355",
+        "appleArtistId": "341216581",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/gb/album/in-the-news/1488555355",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "mitch murder"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:11:55.978Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b2/b7/5e/b2b75ed5-9569-8b7e-5990-730fe6761f10/mzaf_14847202283359363507.plus.aac.p.m4a",
+          "sha256": "5cde06dac0fe2feae92ae8ba9c032aeffd1c040eb0d918b5f58655a93d69a5d5",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4c38caada1b5236788201b9d4be10c85a83bec836bf4683e7de63a149872efbf",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2993548849954943,
+          "checkedAt": "2026-12-18T05:11:55.978Z",
+          "recordingId": "apple_music:1488555358",
+          "artist": "mitch murder",
+          "song": "In the News",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b2/b7/5e/b2b75ed5-9569-8b7e-5990-730fe6761f10/mzaf_14847202283359363507.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2fa4468673f3025ffff4de725e7e1cd70a4f3e84a4060d022d6633f0bb249b7c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "25b556883766085c6225eac06bedebbb999df4fc4036c31f14aa4169f7acb6e8",
+        "anchorRecordingId": "apple_music:1488555357",
+        "anchorArtistName": "mitch murder",
+        "anchorTrackName": "Frantic Aerobics"
+      }
+    },
+    {
+      "row": {
+        "style": "outrun",
+        "artist": "mitch murder",
+        "song": "Night Train",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/95/1d/87/951d87a1-2747-8649-c5d2-e54bea682192/mzaf_2130465558935369575.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/42/5f/0a/425f0a74-f339-e51d-4a2d-f5816cb5474c/artwork.jpg/600x600bb.jpg",
+        "release_date": "2011-11-15",
+        "duration_sec": "244.111",
+        "artist_genre": "outrun",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/frantic-aerobics/1488555355?i=1488555357&uo=4",
+        "source_url": "https://music.apple.com/gb/album/night-train/1488555355?i=1488555359&uo=4",
+        "recording_id": "apple_music:1488555359",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "outrun",
+        "artist": "mitch murder",
+        "song": "Night Train",
+        "recordingUrl": "https://music.apple.com/gb/album/night-train/1488555355?i=1488555359&uo=4",
+        "recordingId": "apple_music:1488555359",
+        "provider": "apple_music",
+        "appleTrackId": "1488555359",
+        "releaseTitle": "Current Events",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/95/1d/87/951d87a1-2747-8649-c5d2-e54bea682192/mzaf_2130465558935369575.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/frantic-aerobics/1488555355?i=1488555357&uo=4",
+        "evidenceLabel": "Current Events",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1488555355",
+        "appleArtistId": "341216581",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/gb/album/night-train/1488555355",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "mitch murder"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:17:23.183Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/95/1d/87/951d87a1-2747-8649-c5d2-e54bea682192/mzaf_2130465558935369575.plus.aac.p.m4a",
+          "sha256": "cb92bfcb1d08397bccffa13d05791f6b25df3f4cdb4ed5dcf75425270ec34116",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4c38caada1b5236788201b9d4be10c85a83bec836bf4683e7de63a149872efbf",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2304664729710972,
+          "checkedAt": "2026-12-18T05:17:23.183Z",
+          "recordingId": "apple_music:1488555359",
+          "artist": "mitch murder",
+          "song": "Night Train",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/95/1d/87/951d87a1-2747-8649-c5d2-e54bea682192/mzaf_2130465558935369575.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "777a693c5fa631c55d614391ae2d82e5aac93655d7b1cf0a3893fffd2b22d247",
+          "playbackRate": 3
+        },
+        "metadataSha256": "25b556883766085c6225eac06bedebbb999df4fc4036c31f14aa4169f7acb6e8",
+        "anchorRecordingId": "apple_music:1488555357",
+        "anchorArtistName": "mitch murder",
+        "anchorTrackName": "Frantic Aerobics"
+      }
+    },
+    {
+      "row": {
+        "style": "outrun",
+        "artist": "NINA",
+        "song": "The Calm Before the Storm",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/59/a0/9b/59a09bd8-3867-2d5d-4f15-46fe29efba56/mzaf_1574264020777131487.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/65/e5/6b/65e56bd9-69a0-e8c8-cf2e-12de3b2e4d53/cover.jpg/600x600bb.jpg",
+        "release_date": "2018-12-21",
+        "duration_sec": "234.8",
+        "artist_genre": "outrun",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/born-to-live/1504543880?i=1504543891&uo=4",
+        "source_url": "https://music.apple.com/us/album/the-calm-before-the-storm/1504543880?i=1504544050&uo=4",
+        "recording_id": "apple_music:1504544050",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "outrun",
+        "artist": "NINA",
+        "song": "The Calm Before the Storm",
+        "recordingUrl": "https://music.apple.com/us/album/the-calm-before-the-storm/1504543880?i=1504544050&uo=4",
+        "recordingId": "apple_music:1504544050",
+        "provider": "apple_music",
+        "appleTrackId": "1504544050",
+        "releaseTitle": "Buenos Aires Outrun, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/59/a0/9b/59a09bd8-3867-2d5d-4f15-46fe29efba56/mzaf_1574264020777131487.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/born-to-live/1504543880?i=1504543891&uo=4",
+        "evidenceLabel": "Buenos Aires Outrun, Vol. 1",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1504543880",
+        "appleArtistId": "602788607",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/the-calm-before-the-storm/1504543880",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "NINA"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:28:39.060Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/59/a0/9b/59a09bd8-3867-2d5d-4f15-46fe29efba56/mzaf_1574264020777131487.plus.aac.p.m4a",
+          "sha256": "4bad9649f36bfb9dd434bea24bc25df6ffef4744aa55b0f20c9a75106e79f84c",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0c5a98c8de17d7ad32f7df5c3f09cb80101fd7e62d9fc955838b49cc05e3db74",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2710446826702944,
+          "checkedAt": "2026-12-18T04:28:39.060Z",
+          "recordingId": "apple_music:1504544050",
+          "artist": "NINA",
+          "song": "The Calm Before the Storm",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/59/a0/9b/59a09bd8-3867-2d5d-4f15-46fe29efba56/mzaf_1574264020777131487.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7aa2dcccdc2d01d7583bfedd9b3da5f7213d45f29a0e77bd971cfdf4da85bd3e",
+          "playbackRate": 2
+        },
+        "metadataSha256": "da74965a5cf77774ccf05763d13d406fd266cf4f56eff417676f11bb67c585a3",
+        "anchorRecordingId": "apple_music:1504543891",
+        "anchorArtistName": "NINA",
+        "anchorTrackName": "Born to Live"
+      }
+    },
+    {
+      "row": {
+        "style": "outrun",
+        "artist": "mitch murder",
+        "song": "Insterstellar Cruise",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5e/62/cb/5e62cbab-b4b4-334b-2a18-828c3431b810/mzaf_11430448479293714037.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/89/72/bc/8972bc72-08f7-09e7-b4fa-bbe18666f618/artwork.jpg/600x600bb.jpg",
+        "release_date": "2013-12-17",
+        "duration_sec": "274.88",
+        "artist_genre": "outrun",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/remember-when/784962387?i=784962455&uo=4",
+        "source_url": "https://music.apple.com/gb/album/insterstellar-cruise/784962387?i=784962454&uo=4",
+        "recording_id": "apple_music:784962454",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "outrun",
+        "artist": "mitch murder",
+        "song": "Insterstellar Cruise",
+        "recordingUrl": "https://music.apple.com/gb/album/insterstellar-cruise/784962387?i=784962454&uo=4",
+        "recordingId": "apple_music:784962454",
+        "provider": "apple_music",
+        "appleTrackId": "784962454",
+        "releaseTitle": "This is Now - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5e/62/cb/5e62cbab-b4b4-334b-2a18-828c3431b810/mzaf_11430448479293714037.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/remember-when/784962387?i=784962455&uo=4",
+        "evidenceLabel": "This is Now - Single",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "784962387",
+        "appleArtistId": "341216581",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/insterstellar-cruise/784962387",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "mitch murder"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:03:38.076Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5e/62/cb/5e62cbab-b4b4-334b-2a18-828c3431b810/mzaf_11430448479293714037.plus.aac.p.m4a",
+          "sha256": "ca7c40f387795df59b10c60a81e748d918edcadce29874d34ec2a9ea92f42b20",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a743775260b046281a1e2b6cd48af4f5029ea46534a73ad625ab3261c5563909",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.4050737220113603,
+          "checkedAt": "2026-12-18T05:03:38.076Z",
+          "recordingId": "apple_music:784962454",
+          "artist": "mitch murder",
+          "song": "Insterstellar Cruise",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5e/62/cb/5e62cbab-b4b4-334b-2a18-828c3431b810/mzaf_11430448479293714037.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "62d80f48adf54c23e70046c8037273e55c029e5e8f49b7e77462cf6e5a981fcb",
+          "playbackRate": 3
+        },
+        "metadataSha256": "25b556883766085c6225eac06bedebbb999df4fc4036c31f14aa4169f7acb6e8",
+        "anchorRecordingId": "apple_music:784962455",
+        "anchorArtistName": "mitch murder",
+        "anchorTrackName": "Remember When"
+      }
+    },
+    {
+      "row": {
+        "style": "outrun",
+        "artist": "mitch murder",
+        "song": "High Performance",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4a/9b/36/4a9b3617-7d3f-0965-f897-a72299b1121d/mzaf_5395594075847535531.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0c/1a/8b/0c1a8b69-e34d-b541-071b-504308e384fc/278.jpg/600x600bb.jpg",
+        "release_date": "2014-07-29",
+        "duration_sec": "220.631",
+        "artist_genre": "outrun",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/interceptor/885134793?i=885134881&uo=4",
+        "source_url": "https://music.apple.com/gb/album/high-performance/885134793?i=885134878&uo=4",
+        "recording_id": "apple_music:885134878",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "outrun",
+        "artist": "mitch murder",
+        "song": "High Performance",
+        "recordingUrl": "https://music.apple.com/gb/album/high-performance/885134793?i=885134878&uo=4",
+        "recordingId": "apple_music:885134878",
+        "provider": "apple_music",
+        "appleTrackId": "885134878",
+        "releaseTitle": "Interceptor",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4a/9b/36/4a9b3617-7d3f-0965-f897-a72299b1121d/mzaf_5395594075847535531.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/interceptor/885134793?i=885134881&uo=4",
+        "evidenceLabel": "Interceptor",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "885134793",
+        "appleArtistId": "341216581",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/high-performance/885134793",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "mitch murder"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:54.622Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4a/9b/36/4a9b3617-7d3f-0965-f897-a72299b1121d/mzaf_5395594075847535531.plus.aac.p.m4a",
+          "sha256": "8b4d8759058f75dc8866e123663cb9d14b1d0a3f055244d21d0d4d511aa44e30",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.015782,
+            "pcmBytes": 10589568
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4d15aa3d0dee28654f622ffa10792fb7810a6796962aae36cc4b4eed5a347edc",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2456690549876592,
+          "checkedAt": "2026-12-18T04:59:54.622Z",
+          "recordingId": "apple_music:885134878",
+          "artist": "mitch murder",
+          "song": "High Performance",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4a/9b/36/4a9b3617-7d3f-0965-f897-a72299b1121d/mzaf_5395594075847535531.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "92d0eb35376c28b9674b4e636a920020bf3cf569e9bdf8be516c8b5a4cfc2f0e",
+          "playbackRate": 3
+        },
+        "metadataSha256": "25b556883766085c6225eac06bedebbb999df4fc4036c31f14aa4169f7acb6e8",
+        "anchorRecordingId": "apple_music:885134881",
+        "anchorArtistName": "mitch murder",
+        "anchorTrackName": "Interceptor"
+      }
+    },
+    {
+      "row": {
+        "style": "outrun",
+        "artist": "mitch murder",
+        "song": "Race Day",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/48/05/c5/4805c573-1677-4fcb-4234-96214e166c7a/mzaf_9593208783499635878.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0c/1a/8b/0c1a8b69-e34d-b541-071b-504308e384fc/278.jpg/600x600bb.jpg",
+        "release_date": "2013-08-13",
+        "duration_sec": "259.461",
+        "artist_genre": "outrun",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/interceptor/885134793?i=885134881&uo=4",
+        "source_url": "https://music.apple.com/gb/album/race-day/885134793?i=885134880&uo=4",
+        "recording_id": "apple_music:885134880",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "outrun",
+        "artist": "mitch murder",
+        "song": "Race Day",
+        "recordingUrl": "https://music.apple.com/gb/album/race-day/885134793?i=885134880&uo=4",
+        "recordingId": "apple_music:885134880",
+        "provider": "apple_music",
+        "appleTrackId": "885134880",
+        "releaseTitle": "Interceptor",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/48/05/c5/4805c573-1677-4fcb-4234-96214e166c7a/mzaf_9593208783499635878.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/interceptor/885134793?i=885134881&uo=4",
+        "evidenceLabel": "Interceptor",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "885134793",
+        "appleArtistId": "341216581",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/race-day/885134793",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "mitch murder"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:15:51.931Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/48/05/c5/4805c573-1677-4fcb-4234-96214e166c7a/mzaf_9593208783499635878.plus.aac.p.m4a",
+          "sha256": "9c40177e1787496b32fb29a9336150b5781840a801457721dddfeedddaacdd7c",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.02059,
+            "pcmBytes": 10591264
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4d15aa3d0dee28654f622ffa10792fb7810a6796962aae36cc4b4eed5a347edc",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.321162871963051,
+          "checkedAt": "2026-12-18T05:15:51.931Z",
+          "recordingId": "apple_music:885134880",
+          "artist": "mitch murder",
+          "song": "Race Day",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/48/05/c5/4805c573-1677-4fcb-4234-96214e166c7a/mzaf_9593208783499635878.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6954a8b835607d5c84c4fbb0a465b1650a3646bc12536a672a5a2f5c56927edf",
+          "playbackRate": 3
         },
         "metadataSha256": "25b556883766085c6225eac06bedebbb999df4fc4036c31f14aa4169f7acb6e8",
         "anchorRecordingId": "apple_music:885134881",

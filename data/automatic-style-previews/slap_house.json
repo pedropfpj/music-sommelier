@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "slap_house",
-  "checkedAt": "2026-12-18T03:24:22.187Z",
+  "checkedAt": "2026-12-18T05:12:20.255Z",
   "records": [
     {
       "row": {
@@ -1523,6 +1523,96 @@
           "observedAt": "2026-12-18T03:19:04.110Z",
           "sha256": "5d5882c1751686879112120fd370272aa2b64c245cc90f0817ce9c27fc776eb4"
         }
+      }
+    },
+    {
+      "row": {
+        "style": "slap_house",
+        "artist": "Slap House",
+        "song": "Slap House",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9a/97/c6/9a97c68c-a106-d8ef-8939-fccd9cbf11aa/mzaf_16125648621770914391.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8f/36/3a/8f363afd-02b3-1b50-c273-73216fa0afc2/859788219490_cover.jpg/600x600bb.jpg",
+        "release_date": "2024-05-10",
+        "duration_sec": "119.825",
+        "artist_genre": "slap house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/slap-house/1745938383",
+        "source_url": "https://music.apple.com/us/album/slap-house/1745938383?i=1745938529&uo=4",
+        "recording_id": "apple_music:1745938529",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "slap_house",
+        "artist": "Slap House",
+        "song": "Slap House",
+        "recordingUrl": "https://music.apple.com/us/album/slap-house/1745938383?i=1745938529&uo=4",
+        "recordingId": "apple_music:1745938529",
+        "provider": "apple_music",
+        "appleTrackId": "1745938529",
+        "releaseTitle": "Slap House - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9a/97/c6/9a97c68c-a106-d8ef-8939-fccd9cbf11aa/mzaf_16125648621770914391.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/slap-house/1745938383",
+        "evidenceLabel": "Apple Music · Slap House - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1745938383",
+        "appleArtistId": "1552361674",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/slap-house/1745938383",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Slap House"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:12:20.255Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9a/97/c6/9a97c68c-a106-d8ef-8939-fccd9cbf11aa/mzaf_16125648621770914391.plus.aac.p.m4a",
+          "sha256": "203a8b503730b8465b436ceb1e8eb491b91bc45f4a3fa6ac9837afbb65aad3ef",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "23782dd21b27458d56832eb360796a621cb217a1004749a8958ac8c7f6b9f277",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.153829383989731,
+          "checkedAt": "2026-12-18T05:12:20.255Z",
+          "recordingId": "apple_music:1745938529",
+          "artist": "Slap House",
+          "song": "Slap House",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9a/97/c6/9a97c68c-a106-d8ef-8939-fccd9cbf11aa/mzaf_16125648621770914391.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "589b4a20cca96d9cd8832deae0ef69e440e93becf425613e6b2909d66b261409",
+          "playbackRate": 3
+        },
+        "metadataSha256": "256575cdbe01cb7198fe10e4cdcd959e92f02ea6f5577965639e4760ffcb16a3"
       }
     }
   ],

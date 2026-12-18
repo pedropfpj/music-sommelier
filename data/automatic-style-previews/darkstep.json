@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "darkstep",
-  "checkedAt": "2026-12-18T03:23:47.375Z",
+  "checkedAt": "2026-12-18T05:19:25.206Z",
   "records": [
     {
       "row": {
@@ -1474,6 +1474,2235 @@
           "muted": true,
           "extraPlayCalls": 0,
           "receiptSha256": "b4a4889db18a0a13ebdc56dc60fae60e0dead3c62b6547bc272a653f517729fe"
+        },
+        "metadataSha256": "813a6606b1ffffe4dbfdec1f434418d52ea1c0602644f6b63a2f8016515b0f27",
+        "anchorRecordingId": "apple_music:698009128",
+        "anchorArtistName": "Technical Itch",
+        "anchorTrackName": "Oblivion Survival"
+      }
+    },
+    {
+      "row": {
+        "style": "darkstep",
+        "artist": "Limewax",
+        "song": "Instant Vanity",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/26/34/20/26342080-3c95-5458-6de0-6418041e700b/mzaf_1253406374653856291.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/2b/b5/a6/2bb5a61c-59fb-9b88-5222-398c76741bd2/8790001172128.png/600x600bb.jpg",
+        "release_date": "2015-05-25",
+        "duration_sec": "394.971",
+        "artist_genre": "darkstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/r-killer/1001215852?i=1001216451&uo=4",
+        "source_url": "https://music.apple.com/gb/album/instant-vanity/1001215852?i=1001215856&uo=4",
+        "recording_id": "apple_music:1001215856",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "darkstep",
+        "artist": "Limewax",
+        "song": "Instant Vanity",
+        "recordingUrl": "https://music.apple.com/gb/album/instant-vanity/1001215852?i=1001215856&uo=4",
+        "recordingId": "apple_music:1001215856",
+        "provider": "apple_music",
+        "appleTrackId": "1001215856",
+        "releaseTitle": "Always & Never",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/26/34/20/26342080-3c95-5458-6de0-6418041e700b/mzaf_1253406374653856291.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/r-killer/1001215852?i=1001216451&uo=4",
+        "evidenceLabel": "Always & Never",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1001215852",
+        "appleArtistId": "277133792",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/instant-vanity/1001215852",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Limewax"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:03:12.197Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/26/34/20/26342080-3c95-5458-6de0-6418041e700b/mzaf_1253406374653856291.plus.aac.p.m4a",
+          "sha256": "d13e8ad20a87832b903c3c07b6b94b4b6ea7be6f7172720208eb7a6a02685d76",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bd67c778094c1183b659bf385e1c00e7fdc06812d78c7a9d372a530cf9d50e4c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3099760019722306,
+          "checkedAt": "2026-12-18T05:03:12.197Z",
+          "recordingId": "apple_music:1001215856",
+          "artist": "Limewax",
+          "song": "Instant Vanity",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/26/34/20/26342080-3c95-5458-6de0-6418041e700b/mzaf_1253406374653856291.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "361f11d9afc42951d6ca59e332395363ded53c514a8dc230531095a6d3fd21cb",
+          "playbackRate": 3
+        },
+        "metadataSha256": "adcc4bd30a960b9ffbdaa5fe0533def2fad736a2ef43ca74dae39a9db00dd765",
+        "anchorRecordingId": "apple_music:1001216451",
+        "anchorArtistName": "Limewax",
+        "anchorTrackName": "R-Killer"
+      }
+    },
+    {
+      "row": {
+        "style": "darkstep",
+        "artist": "Limewax",
+        "song": "Poison",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/60/04/51/60045199-b56a-62d2-230e-b4c07bee2386/mzaf_8596910652506105414.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/2b/b5/a6/2bb5a61c-59fb-9b88-5222-398c76741bd2/8790001172128.png/600x600bb.jpg",
+        "release_date": "2015-05-25",
+        "duration_sec": "394.971",
+        "artist_genre": "darkstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/r-killer/1001215852?i=1001216451&uo=4",
+        "source_url": "https://music.apple.com/gb/album/poison/1001215852?i=1001215859&uo=4",
+        "recording_id": "apple_music:1001215859",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "darkstep",
+        "artist": "Limewax",
+        "song": "Poison",
+        "recordingUrl": "https://music.apple.com/gb/album/poison/1001215852?i=1001215859&uo=4",
+        "recordingId": "apple_music:1001215859",
+        "provider": "apple_music",
+        "appleTrackId": "1001215859",
+        "releaseTitle": "Always & Never",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/60/04/51/60045199-b56a-62d2-230e-b4c07bee2386/mzaf_8596910652506105414.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/r-killer/1001215852?i=1001216451&uo=4",
+        "evidenceLabel": "Always & Never",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1001215852",
+        "appleArtistId": "277133792",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/poison/1001215852",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Limewax"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:07:04.931Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/60/04/51/60045199-b56a-62d2-230e-b4c07bee2386/mzaf_8596910652506105414.plus.aac.p.m4a",
+          "sha256": "212badf8ad625c91776cea20d6dfab0cbef0bdcea96e784512ccb40e64231db0",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bd67c778094c1183b659bf385e1c00e7fdc06812d78c7a9d372a530cf9d50e4c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1336526029920435,
+          "checkedAt": "2026-12-18T05:07:04.931Z",
+          "recordingId": "apple_music:1001215859",
+          "artist": "Limewax",
+          "song": "Poison",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/60/04/51/60045199-b56a-62d2-230e-b4c07bee2386/mzaf_8596910652506105414.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2dbc56d3c6049c9bfba4602afdeb7fe2647de1948cccd78971c54acf1736e99b",
+          "playbackRate": 3
+        },
+        "metadataSha256": "adcc4bd30a960b9ffbdaa5fe0533def2fad736a2ef43ca74dae39a9db00dd765",
+        "anchorRecordingId": "apple_music:1001216451",
+        "anchorArtistName": "Limewax",
+        "anchorTrackName": "R-Killer"
+      }
+    },
+    {
+      "row": {
+        "style": "darkstep",
+        "artist": "Limewax",
+        "song": "The Fore",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/4a/c8/48/4ac848e9-ed31-bb20-73fe-637c02d8e9c8/mzaf_6385802190102767635.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/2b/b5/a6/2bb5a61c-59fb-9b88-5222-398c76741bd2/8790001172128.png/600x600bb.jpg",
+        "release_date": "2015-05-25",
+        "duration_sec": "394.971",
+        "artist_genre": "darkstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/r-killer/1001215852?i=1001216451&uo=4",
+        "source_url": "https://music.apple.com/gb/album/the-fore/1001215852?i=1001215860&uo=4",
+        "recording_id": "apple_music:1001215860",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "darkstep",
+        "artist": "Limewax",
+        "song": "The Fore",
+        "recordingUrl": "https://music.apple.com/gb/album/the-fore/1001215852?i=1001215860&uo=4",
+        "recordingId": "apple_music:1001215860",
+        "provider": "apple_music",
+        "appleTrackId": "1001215860",
+        "releaseTitle": "Always & Never",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/4a/c8/48/4ac848e9-ed31-bb20-73fe-637c02d8e9c8/mzaf_6385802190102767635.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/r-killer/1001215852?i=1001216451&uo=4",
+        "evidenceLabel": "Always & Never",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1001215852",
+        "appleArtistId": "277133792",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/the-fore/1001215852",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Limewax"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:11:33.040Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/4a/c8/48/4ac848e9-ed31-bb20-73fe-637c02d8e9c8/mzaf_6385802190102767635.plus.aac.p.m4a",
+          "sha256": "84099f3c343fcd91edf16036c8067e2a72b78cd65743632a710cfe30e9eab7e5",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bd67c778094c1183b659bf385e1c00e7fdc06812d78c7a9d372a530cf9d50e4c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.202913516962399,
+          "checkedAt": "2026-12-18T05:11:33.040Z",
+          "recordingId": "apple_music:1001215860",
+          "artist": "Limewax",
+          "song": "The Fore",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/4a/c8/48/4ac848e9-ed31-bb20-73fe-637c02d8e9c8/mzaf_6385802190102767635.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5bb57e0716d51065993081286b56979cf37b4de7bb83ef79047d245f45472e05",
+          "playbackRate": 3
+        },
+        "metadataSha256": "adcc4bd30a960b9ffbdaa5fe0533def2fad736a2ef43ca74dae39a9db00dd765",
+        "anchorRecordingId": "apple_music:1001216451",
+        "anchorArtistName": "Limewax",
+        "anchorTrackName": "R-Killer"
+      }
+    },
+    {
+      "row": {
+        "style": "darkstep",
+        "artist": "Limewax",
+        "song": "Can't Hide",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/01/f3/c8/01f3c8e6-dfc6-1abc-c81d-8274e54d46b6/mzaf_9793933271921109224.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/2b/b5/a6/2bb5a61c-59fb-9b88-5222-398c76741bd2/8790001172128.png/600x600bb.jpg",
+        "release_date": "2015-05-25",
+        "duration_sec": "219.429",
+        "artist_genre": "darkstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/r-killer/1001215852?i=1001216451&uo=4",
+        "source_url": "https://music.apple.com/gb/album/cant-hide/1001215852?i=1001215863&uo=4",
+        "recording_id": "apple_music:1001215863",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "darkstep",
+        "artist": "Limewax",
+        "song": "Can't Hide",
+        "recordingUrl": "https://music.apple.com/gb/album/cant-hide/1001215852?i=1001215863&uo=4",
+        "recordingId": "apple_music:1001215863",
+        "provider": "apple_music",
+        "appleTrackId": "1001215863",
+        "releaseTitle": "Always & Never",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/01/f3/c8/01f3c8e6-dfc6-1abc-c81d-8274e54d46b6/mzaf_9793933271921109224.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/r-killer/1001215852?i=1001216451&uo=4",
+        "evidenceLabel": "Always & Never",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1001215852",
+        "appleArtistId": "277133792",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/cant-hide/1001215852",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Limewax"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:59.012Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/01/f3/c8/01f3c8e6-dfc6-1abc-c81d-8274e54d46b6/mzaf_9793933271921109224.plus.aac.p.m4a",
+          "sha256": "36648fc8f2a2268bbc366ba4b05afb0fb697f10d4bc3628f13a874af11e64311",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bd67c778094c1183b659bf385e1c00e7fdc06812d78c7a9d372a530cf9d50e4c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.271237321000181,
+          "checkedAt": "2026-12-18T05:13:59.012Z",
+          "recordingId": "apple_music:1001215863",
+          "artist": "Limewax",
+          "song": "Can't Hide",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/01/f3/c8/01f3c8e6-dfc6-1abc-c81d-8274e54d46b6/mzaf_9793933271921109224.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5a59a8d46a9ae931d66adfddcd027acdb8eb43ef57b4b480cfca50cff443fa0c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "adcc4bd30a960b9ffbdaa5fe0533def2fad736a2ef43ca74dae39a9db00dd765",
+        "anchorRecordingId": "apple_music:1001216451",
+        "anchorArtistName": "Limewax",
+        "anchorTrackName": "R-Killer"
+      }
+    },
+    {
+      "row": {
+        "style": "darkstep",
+        "artist": "Limewax",
+        "song": "Coldchram",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/1e/22/6e/1e226eee-5248-18bf-8802-bc645291f9c2/mzaf_15993185795235912082.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/2b/b5/a6/2bb5a61c-59fb-9b88-5222-398c76741bd2/8790001172128.png/600x600bb.jpg",
+        "release_date": "2015-05-25",
+        "duration_sec": "351.086",
+        "artist_genre": "darkstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/r-killer/1001215852?i=1001216451&uo=4",
+        "source_url": "https://music.apple.com/gb/album/coldchram/1001215852?i=1001215864&uo=4",
+        "recording_id": "apple_music:1001215864",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "darkstep",
+        "artist": "Limewax",
+        "song": "Coldchram",
+        "recordingUrl": "https://music.apple.com/gb/album/coldchram/1001215852?i=1001215864&uo=4",
+        "recordingId": "apple_music:1001215864",
+        "provider": "apple_music",
+        "appleTrackId": "1001215864",
+        "releaseTitle": "Always & Never",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/1e/22/6e/1e226eee-5248-18bf-8802-bc645291f9c2/mzaf_15993185795235912082.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/r-killer/1001215852?i=1001216451&uo=4",
+        "evidenceLabel": "Always & Never",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1001215852",
+        "appleArtistId": "277133792",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/coldchram/1001215852",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Limewax"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:15:37.595Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/1e/22/6e/1e226eee-5248-18bf-8802-bc645291f9c2/mzaf_15993185795235912082.plus.aac.p.m4a",
+          "sha256": "afcd83e7681d7fec0c7b86a51cc59eaa23084c9592dc50696219c82a24af321b",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bd67c778094c1183b659bf385e1c00e7fdc06812d78c7a9d372a530cf9d50e4c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.5561511439716953,
+          "checkedAt": "2026-12-18T05:15:37.595Z",
+          "recordingId": "apple_music:1001215864",
+          "artist": "Limewax",
+          "song": "Coldchram",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/1e/22/6e/1e226eee-5248-18bf-8802-bc645291f9c2/mzaf_15993185795235912082.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "63b565afb8b9c08e42ae68dc56c56cb544130b5e80df376f1c4bf233ee0fd7e5",
+          "playbackRate": 3
+        },
+        "metadataSha256": "adcc4bd30a960b9ffbdaa5fe0533def2fad736a2ef43ca74dae39a9db00dd765",
+        "anchorRecordingId": "apple_music:1001216451",
+        "anchorArtistName": "Limewax",
+        "anchorTrackName": "R-Killer"
+      }
+    },
+    {
+      "row": {
+        "style": "darkstep",
+        "artist": "Limewax",
+        "song": "Empathy",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/79/95/09/799509a1-2a95-40ff-26c0-8e4841c628cb/mzaf_14022309903524341294.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/2b/b5/a6/2bb5a61c-59fb-9b88-5222-398c76741bd2/8790001172128.png/600x600bb.jpg",
+        "release_date": "2015-05-25",
+        "duration_sec": "285.257",
+        "artist_genre": "darkstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/r-killer/1001215852?i=1001216451&uo=4",
+        "source_url": "https://music.apple.com/us/album/empathy/1001215852?i=1001216435&uo=4",
+        "recording_id": "apple_music:1001216435",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "darkstep",
+        "artist": "Limewax",
+        "song": "Empathy",
+        "recordingUrl": "https://music.apple.com/us/album/empathy/1001215852?i=1001216435&uo=4",
+        "recordingId": "apple_music:1001216435",
+        "provider": "apple_music",
+        "appleTrackId": "1001216435",
+        "releaseTitle": "Always & Never",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/79/95/09/799509a1-2a95-40ff-26c0-8e4841c628cb/mzaf_14022309903524341294.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/r-killer/1001215852?i=1001216451&uo=4",
+        "evidenceLabel": "Always & Never",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1001215852",
+        "appleArtistId": "277133792",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/empathy/1001215852",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Limewax"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:17:13.814Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/79/95/09/799509a1-2a95-40ff-26c0-8e4841c628cb/mzaf_14022309903524341294.plus.aac.p.m4a",
+          "sha256": "30ae80d6cfca453f806c8f7061cae7ecd3e3c43f8c28e5ece1bf3d9f7a5450f2",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bd67c778094c1183b659bf385e1c00e7fdc06812d78c7a9d372a530cf9d50e4c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3852791289800863,
+          "checkedAt": "2026-12-18T05:17:13.814Z",
+          "recordingId": "apple_music:1001216435",
+          "artist": "Limewax",
+          "song": "Empathy",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/79/95/09/799509a1-2a95-40ff-26c0-8e4841c628cb/mzaf_14022309903524341294.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4d1351332665d9837e7656b7e2ee0ff257cba0a5c160ad9e7d3e6b20dea3f6f6",
+          "playbackRate": 3
+        },
+        "metadataSha256": "a849eaf2fefbddd2f9816b8801c57fd986a1e330e09880dd6043810f2ac17c47",
+        "anchorRecordingId": "apple_music:1001216451",
+        "anchorArtistName": "Limewax",
+        "anchorTrackName": "R-Killer"
+      }
+    },
+    {
+      "row": {
+        "style": "darkstep",
+        "artist": "Limewax",
+        "song": "Mindkiller",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/9d/da/fc/9ddafc27-5cba-19a6-4295-5edab0f15fa2/mzaf_15124982730096564452.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/2b/b5/a6/2bb5a61c-59fb-9b88-5222-398c76741bd2/8790001172128.png/600x600bb.jpg",
+        "release_date": "2015-05-25",
+        "duration_sec": "219.429",
+        "artist_genre": "darkstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/r-killer/1001215852?i=1001216451&uo=4",
+        "source_url": "https://music.apple.com/gb/album/mindkiller/1001215852?i=1001216438&uo=4",
+        "recording_id": "apple_music:1001216438",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "darkstep",
+        "artist": "Limewax",
+        "song": "Mindkiller",
+        "recordingUrl": "https://music.apple.com/gb/album/mindkiller/1001215852?i=1001216438&uo=4",
+        "recordingId": "apple_music:1001216438",
+        "provider": "apple_music",
+        "appleTrackId": "1001216438",
+        "releaseTitle": "Always & Never",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/9d/da/fc/9ddafc27-5cba-19a6-4295-5edab0f15fa2/mzaf_15124982730096564452.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/r-killer/1001215852?i=1001216451&uo=4",
+        "evidenceLabel": "Always & Never",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1001215852",
+        "appleArtistId": "277133792",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/mindkiller/1001215852",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Limewax"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:18:28.223Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/9d/da/fc/9ddafc27-5cba-19a6-4295-5edab0f15fa2/mzaf_15124982730096564452.plus.aac.p.m4a",
+          "sha256": "a60e36ee1be366ff43e647304c9fb55186dfeef3a0d1217a1b934fce3aeda328",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bd67c778094c1183b659bf385e1c00e7fdc06812d78c7a9d372a530cf9d50e4c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.39552485800248,
+          "checkedAt": "2026-12-18T05:18:28.223Z",
+          "recordingId": "apple_music:1001216438",
+          "artist": "Limewax",
+          "song": "Mindkiller",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/9d/da/fc/9ddafc27-5cba-19a6-4295-5edab0f15fa2/mzaf_15124982730096564452.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "90f52e036768a7a20b4a0fc1f5c300234104af1a0b251bf13f8b6fc4cfb60177",
+          "playbackRate": 3
+        },
+        "metadataSha256": "adcc4bd30a960b9ffbdaa5fe0533def2fad736a2ef43ca74dae39a9db00dd765",
+        "anchorRecordingId": "apple_music:1001216451",
+        "anchorArtistName": "Limewax",
+        "anchorTrackName": "R-Killer"
+      }
+    },
+    {
+      "row": {
+        "style": "darkstep",
+        "artist": "Limewax",
+        "song": "Bombed",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/79/b4/c8/79b4c846-1f2d-bf9e-dd35-4c22db10e907/mzaf_1619651185969825719.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/2b/b5/a6/2bb5a61c-59fb-9b88-5222-398c76741bd2/8790001172128.png/600x600bb.jpg",
+        "release_date": "2015-05-25",
+        "duration_sec": "285.257",
+        "artist_genre": "darkstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/r-killer/1001215852?i=1001216451&uo=4",
+        "source_url": "https://music.apple.com/gb/album/bombed/1001215852?i=1001216444&uo=4",
+        "recording_id": "apple_music:1001216444",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "darkstep",
+        "artist": "Limewax",
+        "song": "Bombed",
+        "recordingUrl": "https://music.apple.com/gb/album/bombed/1001215852?i=1001216444&uo=4",
+        "recordingId": "apple_music:1001216444",
+        "provider": "apple_music",
+        "appleTrackId": "1001216444",
+        "releaseTitle": "Always & Never",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/79/b4/c8/79b4c846-1f2d-bf9e-dd35-4c22db10e907/mzaf_1619651185969825719.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/r-killer/1001215852?i=1001216451&uo=4",
+        "evidenceLabel": "Always & Never",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1001215852",
+        "appleArtistId": "277133792",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/bombed/1001215852",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Limewax"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:19:25.206Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/79/b4/c8/79b4c846-1f2d-bf9e-dd35-4c22db10e907/mzaf_1619651185969825719.plus.aac.p.m4a",
+          "sha256": "0f5b238d9663dc8e14148c98e9956c18901fca0ae524400d14cf9fe5e8799507",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bd67c778094c1183b659bf385e1c00e7fdc06812d78c7a9d372a530cf9d50e4c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.122891280001439,
+          "checkedAt": "2026-12-18T05:19:25.206Z",
+          "recordingId": "apple_music:1001216444",
+          "artist": "Limewax",
+          "song": "Bombed",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/79/b4/c8/79b4c846-1f2d-bf9e-dd35-4c22db10e907/mzaf_1619651185969825719.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "bea858db7f01556fd3c4f27b0d1aed223f47e5e682917402938a17a93ebeb668",
+          "playbackRate": 3
+        },
+        "metadataSha256": "adcc4bd30a960b9ffbdaa5fe0533def2fad736a2ef43ca74dae39a9db00dd765",
+        "anchorRecordingId": "apple_music:1001216451",
+        "anchorArtistName": "Limewax",
+        "anchorTrackName": "R-Killer"
+      }
+    },
+    {
+      "row": {
+        "style": "darkstep",
+        "artist": "Limewax",
+        "song": "Zehn",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/69/0a/fd/690afd2f-84f6-3283-fba1-fb42ca3f7d53/mzaf_2697383323317851838.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/2d/d6/99/2dd69934-1243-83e7-5a3a-9246bed9684c/8790001198906.png/600x600bb.jpg",
+        "release_date": "2016-12-12",
+        "duration_sec": "406.0",
+        "artist_genre": "darkstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/born-with-a-secret/1184852327?i=1184852347&uo=4",
+        "source_url": "https://music.apple.com/gb/album/zehn/1184852327?i=1184852348&uo=4",
+        "recording_id": "apple_music:1184852348",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "darkstep",
+        "artist": "Limewax",
+        "song": "Zehn",
+        "recordingUrl": "https://music.apple.com/gb/album/zehn/1184852327?i=1184852348&uo=4",
+        "recordingId": "apple_music:1184852348",
+        "provider": "apple_music",
+        "appleTrackId": "1184852348",
+        "releaseTitle": "Lordz - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/69/0a/fd/690afd2f-84f6-3283-fba1-fb42ca3f7d53/mzaf_2697383323317851838.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/born-with-a-secret/1184852327?i=1184852347&uo=4",
+        "evidenceLabel": "Lordz - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1184852327",
+        "appleArtistId": "277133792",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/zehn/1184852327",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Limewax"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:27:31.732Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/69/0a/fd/690afd2f-84f6-3283-fba1-fb42ca3f7d53/mzaf_2697383323317851838.plus.aac.p.m4a",
+          "sha256": "090cc8fcf302bd0dfe2eda9615f8b0f873f05580d9033e81b4f92e1f2b4a609c",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6be9acbdf068fd31295eeaff677f3ea9a197173be412094f399bf16e7303059e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.244553785996651,
+          "checkedAt": "2026-12-18T04:27:31.732Z",
+          "recordingId": "apple_music:1184852348",
+          "artist": "Limewax",
+          "song": "Zehn",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/69/0a/fd/690afd2f-84f6-3283-fba1-fb42ca3f7d53/mzaf_2697383323317851838.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0be66f9f9012f491f9582d9f1a2141b25b429ba9ca76ad6364d77a1f3b4b834b",
+          "playbackRate": 2
+        },
+        "metadataSha256": "adcc4bd30a960b9ffbdaa5fe0533def2fad736a2ef43ca74dae39a9db00dd765",
+        "anchorRecordingId": "apple_music:1184852347",
+        "anchorArtistName": "Limewax",
+        "anchorTrackName": "Born With A Secret"
+      }
+    },
+    {
+      "row": {
+        "style": "darkstep",
+        "artist": "Limewax",
+        "song": "Fermented Life",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview111/v4/f6/81/c8/f681c8d2-7933-a5a1-613b-d67802454b60/mzaf_5074156166190668940.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/2d/d6/99/2dd69934-1243-83e7-5a3a-9246bed9684c/8790001198906.png/600x600bb.jpg",
+        "release_date": "2016-12-12",
+        "duration_sec": "394.971",
+        "artist_genre": "darkstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/born-with-a-secret/1184852327?i=1184852347&uo=4",
+        "source_url": "https://music.apple.com/gb/album/fermented-life/1184852327?i=1184852349&uo=4",
+        "recording_id": "apple_music:1184852349",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "darkstep",
+        "artist": "Limewax",
+        "song": "Fermented Life",
+        "recordingUrl": "https://music.apple.com/gb/album/fermented-life/1184852327?i=1184852349&uo=4",
+        "recordingId": "apple_music:1184852349",
+        "provider": "apple_music",
+        "appleTrackId": "1184852349",
+        "releaseTitle": "Lordz - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview111/v4/f6/81/c8/f681c8d2-7933-a5a1-613b-d67802454b60/mzaf_5074156166190668940.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/born-with-a-secret/1184852327?i=1184852347&uo=4",
+        "evidenceLabel": "Lordz - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1184852327",
+        "appleArtistId": "277133792",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/fermented-life/1184852327",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Limewax"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:25.172Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview111/v4/f6/81/c8/f681c8d2-7933-a5a1-613b-d67802454b60/mzaf_5074156166190668940.plus.aac.p.m4a",
+          "sha256": "b20f98f09e41e4aa1bf9325375fef0b85089d1e9e352c9dbd56ac83626249baf",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6be9acbdf068fd31295eeaff677f3ea9a197173be412094f399bf16e7303059e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1963458090066634,
+          "checkedAt": "2026-12-18T04:59:25.172Z",
+          "recordingId": "apple_music:1184852349",
+          "artist": "Limewax",
+          "song": "Fermented Life",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview111/v4/f6/81/c8/f681c8d2-7933-a5a1-613b-d67802454b60/mzaf_5074156166190668940.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ea55975bfc54d5df18339d82efa089efdf9cebcdac0753270b04ed4891cc76b4",
+          "playbackRate": 3
+        },
+        "metadataSha256": "adcc4bd30a960b9ffbdaa5fe0533def2fad736a2ef43ca74dae39a9db00dd765",
+        "anchorRecordingId": "apple_music:1184852347",
+        "anchorArtistName": "Limewax",
+        "anchorTrackName": "Born With A Secret"
+      }
+    },
+    {
+      "row": {
+        "style": "darkstep",
+        "artist": "Current Value",
+        "song": "Uncertainty Principle (Original)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/c9/65/bb/c965bb6c-16bd-bdda-2678-8aa5daadb48f/mzaf_4813787519282474847.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/45/19/d3/4519d362-74de-ead9-7ae8-5a47b3a34c3f/8790001261129.png/600x600bb.jpg",
+        "release_date": "2012-11-22",
+        "duration_sec": "357.981",
+        "artist_genre": "darkstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/br/album/quantum-physics-original/1470153497?i=1470153498&uo=4",
+        "source_url": "https://music.apple.com/br/album/uncertainty-principle-original/1470153497?i=1470153501&uo=4",
+        "recording_id": "apple_music:1470153501",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "darkstep",
+        "artist": "Current Value",
+        "song": "Uncertainty Principle (Original)",
+        "recordingUrl": "https://music.apple.com/br/album/uncertainty-principle-original/1470153497?i=1470153501&uo=4",
+        "recordingId": "apple_music:1470153501",
+        "provider": "apple_music",
+        "appleTrackId": "1470153501",
+        "releaseTitle": "Quantum Physics",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/c9/65/bb/c965bb6c-16bd-bdda-2678-8aa5daadb48f/mzaf_4813787519282474847.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/br/album/quantum-physics-original/1470153497?i=1470153498&uo=4",
+        "evidenceLabel": "Quantum Physics",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1470153497",
+        "appleArtistId": "70139385",
+        "applePrimaryGenre": "Eletrônica",
+        "metadataUrl": "https://music.apple.com/br/album/uncertainty-principle-original/1470153497",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Current Value"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:27:31.741Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/c9/65/bb/c965bb6c-16bd-bdda-2678-8aa5daadb48f/mzaf_4813787519282474847.plus.aac.p.m4a",
+          "sha256": "f543a00fc53670e6143157de7330583e5aa01c5580e5cec8230b4b6c6de9c59d",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6c95dbfc380c9fbac52e398abda839081e96ce96405631c7d3127676d1c14368",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.109197977309632,
+          "checkedAt": "2026-12-18T04:27:31.741Z",
+          "recordingId": "apple_music:1470153501",
+          "artist": "Current Value",
+          "song": "Uncertainty Principle (Original)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/c9/65/bb/c965bb6c-16bd-bdda-2678-8aa5daadb48f/mzaf_4813787519282474847.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7118d5323e8e2012928e4117b4e7b5ed846cb96a042dfe40ea18c128b028c02a",
+          "playbackRate": 2
+        },
+        "metadataSha256": "47c43256d655f6887c924002a0f66d3d0fca4542d8f6a52a81198a9a62afd159",
+        "anchorRecordingId": "apple_music:1470153498",
+        "anchorArtistName": "Current Value",
+        "anchorTrackName": "Quantum Physics"
+      }
+    },
+    {
+      "row": {
+        "style": "darkstep",
+        "artist": "Current Value",
+        "song": "The Reading (Original)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/bb/71/ea/bb71ea14-f7c0-c99b-71a4-806dba6c2345/mzaf_14830597027427017597.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/45/19/d3/4519d362-74de-ead9-7ae8-5a47b3a34c3f/8790001261129.png/600x600bb.jpg",
+        "release_date": "2012-11-22",
+        "duration_sec": "412.214",
+        "artist_genre": "darkstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/br/album/quantum-physics-original/1470153497?i=1470153498&uo=4",
+        "source_url": "https://music.apple.com/br/album/the-reading-original/1470153497?i=1470153502&uo=4",
+        "recording_id": "apple_music:1470153502",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "darkstep",
+        "artist": "Current Value",
+        "song": "The Reading (Original)",
+        "recordingUrl": "https://music.apple.com/br/album/the-reading-original/1470153497?i=1470153502&uo=4",
+        "recordingId": "apple_music:1470153502",
+        "provider": "apple_music",
+        "appleTrackId": "1470153502",
+        "releaseTitle": "Quantum Physics",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/bb/71/ea/bb71ea14-f7c0-c99b-71a4-806dba6c2345/mzaf_14830597027427017597.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/br/album/quantum-physics-original/1470153497?i=1470153498&uo=4",
+        "evidenceLabel": "Quantum Physics",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1470153497",
+        "appleArtistId": "70139385",
+        "applePrimaryGenre": "Eletrônica",
+        "metadataUrl": "https://music.apple.com/br/album/the-reading-original/1470153497",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Current Value"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:03:11.991Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/bb/71/ea/bb71ea14-f7c0-c99b-71a4-806dba6c2345/mzaf_14830597027427017597.plus.aac.p.m4a",
+          "sha256": "2ee0ff9859a63af0b5854328bc4c559615fb399fdc3bf6c58e04bee4f65c0c48",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6c95dbfc380c9fbac52e398abda839081e96ce96405631c7d3127676d1c14368",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1783468949999216,
+          "checkedAt": "2026-12-18T05:03:11.991Z",
+          "recordingId": "apple_music:1470153502",
+          "artist": "Current Value",
+          "song": "The Reading (Original)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/bb/71/ea/bb71ea14-f7c0-c99b-71a4-806dba6c2345/mzaf_14830597027427017597.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e1190883ab4118faba3b25f575d5822fbb32201ff8f4dbe95aa3d8b0676849c5",
+          "playbackRate": 3
+        },
+        "metadataSha256": "47c43256d655f6887c924002a0f66d3d0fca4542d8f6a52a81198a9a62afd159",
+        "anchorRecordingId": "apple_music:1470153498",
+        "anchorArtistName": "Current Value",
+        "anchorTrackName": "Quantum Physics"
+      }
+    },
+    {
+      "row": {
+        "style": "darkstep",
+        "artist": "Current Value",
+        "song": "Rollin Hi' (Original)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/3f/d3/c1/3fd3c1fc-e915-e3f8-0950-559c15ff34b0/mzaf_6468635380185077664.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/45/19/d3/4519d362-74de-ead9-7ae8-5a47b3a34c3f/8790001261129.png/600x600bb.jpg",
+        "release_date": "2012-11-22",
+        "duration_sec": "351.196",
+        "artist_genre": "darkstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/br/album/quantum-physics-original/1470153497?i=1470153498&uo=4",
+        "source_url": "https://music.apple.com/br/album/rollin-hi-original/1470153497?i=1470153503&uo=4",
+        "recording_id": "apple_music:1470153503",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "darkstep",
+        "artist": "Current Value",
+        "song": "Rollin Hi' (Original)",
+        "recordingUrl": "https://music.apple.com/br/album/rollin-hi-original/1470153497?i=1470153503&uo=4",
+        "recordingId": "apple_music:1470153503",
+        "provider": "apple_music",
+        "appleTrackId": "1470153503",
+        "releaseTitle": "Quantum Physics",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/3f/d3/c1/3fd3c1fc-e915-e3f8-0950-559c15ff34b0/mzaf_6468635380185077664.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/br/album/quantum-physics-original/1470153497?i=1470153498&uo=4",
+        "evidenceLabel": "Quantum Physics",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1470153497",
+        "appleArtistId": "70139385",
+        "applePrimaryGenre": "Eletrônica",
+        "metadataUrl": "https://music.apple.com/br/album/rollin-hi-original/1470153497",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Current Value"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:07:05.245Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/3f/d3/c1/3fd3c1fc-e915-e3f8-0950-559c15ff34b0/mzaf_6468635380185077664.plus.aac.p.m4a",
+          "sha256": "41861f4f926e9694a507655f2325c6cd8e50661392a7e2c9931143d18d5243af",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6c95dbfc380c9fbac52e398abda839081e96ce96405631c7d3127676d1c14368",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.312452886984635,
+          "checkedAt": "2026-12-18T05:07:05.245Z",
+          "recordingId": "apple_music:1470153503",
+          "artist": "Current Value",
+          "song": "Rollin Hi' (Original)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/3f/d3/c1/3fd3c1fc-e915-e3f8-0950-559c15ff34b0/mzaf_6468635380185077664.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8fcd73d3ab6aad7b425011b20a2c363c491f151531334ff8d8d6d3f2939a1602",
+          "playbackRate": 3
+        },
+        "metadataSha256": "47c43256d655f6887c924002a0f66d3d0fca4542d8f6a52a81198a9a62afd159",
+        "anchorRecordingId": "apple_music:1470153498",
+        "anchorArtistName": "Current Value",
+        "anchorTrackName": "Quantum Physics"
+      }
+    },
+    {
+      "row": {
+        "style": "darkstep",
+        "artist": "Current Value",
+        "song": "Worms (Original)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/5a/a8/c3/5aa8c37d-a53d-8983-2e5b-743d0f311f0f/mzaf_9557879163407998614.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/45/19/d3/4519d362-74de-ead9-7ae8-5a47b3a34c3f/8790001261129.png/600x600bb.jpg",
+        "release_date": "2012-11-22",
+        "duration_sec": "320.933",
+        "artist_genre": "darkstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/br/album/quantum-physics-original/1470153497?i=1470153498&uo=4",
+        "source_url": "https://music.apple.com/br/album/worms-original/1470153497?i=1470153504&uo=4",
+        "recording_id": "apple_music:1470153504",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "darkstep",
+        "artist": "Current Value",
+        "song": "Worms (Original)",
+        "recordingUrl": "https://music.apple.com/br/album/worms-original/1470153497?i=1470153504&uo=4",
+        "recordingId": "apple_music:1470153504",
+        "provider": "apple_music",
+        "appleTrackId": "1470153504",
+        "releaseTitle": "Quantum Physics",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/5a/a8/c3/5aa8c37d-a53d-8983-2e5b-743d0f311f0f/mzaf_9557879163407998614.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/br/album/quantum-physics-original/1470153497?i=1470153498&uo=4",
+        "evidenceLabel": "Quantum Physics",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1470153497",
+        "appleArtistId": "70139385",
+        "applePrimaryGenre": "Eletrônica",
+        "metadataUrl": "https://music.apple.com/br/album/worms-original/1470153497",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Current Value"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:11:32.966Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/5a/a8/c3/5aa8c37d-a53d-8983-2e5b-743d0f311f0f/mzaf_9557879163407998614.plus.aac.p.m4a",
+          "sha256": "148f0e0d2a8f9a9957417791b4a472ee7e4da598e951aa3ed88d8ce31fc98b0c",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6c95dbfc380c9fbac52e398abda839081e96ce96405631c7d3127676d1c14368",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.231733951013994,
+          "checkedAt": "2026-12-18T05:11:32.966Z",
+          "recordingId": "apple_music:1470153504",
+          "artist": "Current Value",
+          "song": "Worms (Original)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/5a/a8/c3/5aa8c37d-a53d-8983-2e5b-743d0f311f0f/mzaf_9557879163407998614.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c17e0d9dcd1ff955f3557c028b702aee3665f89bd721c321b5584293bd0c9634",
+          "playbackRate": 3
+        },
+        "metadataSha256": "47c43256d655f6887c924002a0f66d3d0fca4542d8f6a52a81198a9a62afd159",
+        "anchorRecordingId": "apple_music:1470153498",
+        "anchorArtistName": "Current Value",
+        "anchorTrackName": "Quantum Physics"
+      }
+    },
+    {
+      "row": {
+        "style": "darkstep",
+        "artist": "Current Value",
+        "song": "Hybrid (Original)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/3e/3b/8a/3e3b8ac0-7c34-ca54-88fe-d35698a80277/mzaf_12108006042668802615.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/45/19/d3/4519d362-74de-ead9-7ae8-5a47b3a34c3f/8790001261129.png/600x600bb.jpg",
+        "release_date": "2012-11-22",
+        "duration_sec": "300.317",
+        "artist_genre": "darkstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/br/album/quantum-physics-original/1470153497?i=1470153498&uo=4",
+        "source_url": "https://music.apple.com/br/album/hybrid-original/1470153497?i=1470153566&uo=4",
+        "recording_id": "apple_music:1470153566",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "darkstep",
+        "artist": "Current Value",
+        "song": "Hybrid (Original)",
+        "recordingUrl": "https://music.apple.com/br/album/hybrid-original/1470153497?i=1470153566&uo=4",
+        "recordingId": "apple_music:1470153566",
+        "provider": "apple_music",
+        "appleTrackId": "1470153566",
+        "releaseTitle": "Quantum Physics",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/3e/3b/8a/3e3b8ac0-7c34-ca54-88fe-d35698a80277/mzaf_12108006042668802615.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/br/album/quantum-physics-original/1470153497?i=1470153498&uo=4",
+        "evidenceLabel": "Quantum Physics",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1470153497",
+        "appleArtistId": "70139385",
+        "applePrimaryGenre": "Eletrônica",
+        "metadataUrl": "https://music.apple.com/br/album/hybrid-original/1470153497",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Current Value"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:15:36.564Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/3e/3b/8a/3e3b8ac0-7c34-ca54-88fe-d35698a80277/mzaf_12108006042668802615.plus.aac.p.m4a",
+          "sha256": "087b0d76129d154ee8bda53967f7fb6ade7002842c2e4ccabca12999010f876e",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6c95dbfc380c9fbac52e398abda839081e96ce96405631c7d3127676d1c14368",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.318771026008542,
+          "checkedAt": "2026-12-18T05:15:36.564Z",
+          "recordingId": "apple_music:1470153566",
+          "artist": "Current Value",
+          "song": "Hybrid (Original)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/3e/3b/8a/3e3b8ac0-7c34-ca54-88fe-d35698a80277/mzaf_12108006042668802615.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "79277b9b21af8c848fcc8f999b591123fb25d69cd6bd7056b242def7b7609eac",
+          "playbackRate": 3
+        },
+        "metadataSha256": "47c43256d655f6887c924002a0f66d3d0fca4542d8f6a52a81198a9a62afd159",
+        "anchorRecordingId": "apple_music:1470153498",
+        "anchorArtistName": "Current Value",
+        "anchorTrackName": "Quantum Physics"
+      }
+    },
+    {
+      "row": {
+        "style": "darkstep",
+        "artist": "Current Value",
+        "song": "Face Its Measure (Original)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d5/f6/d0/d5f6d01f-5334-2215-d346-f843afe42a7f/mzaf_17180158298905532548.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/45/19/d3/4519d362-74de-ead9-7ae8-5a47b3a34c3f/8790001261129.png/600x600bb.jpg",
+        "release_date": "2012-11-22",
+        "duration_sec": "390.519",
+        "artist_genre": "darkstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/br/album/quantum-physics-original/1470153497?i=1470153498&uo=4",
+        "source_url": "https://music.apple.com/br/album/face-its-measure-original/1470153497?i=1470153567&uo=4",
+        "recording_id": "apple_music:1470153567",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "darkstep",
+        "artist": "Current Value",
+        "song": "Face Its Measure (Original)",
+        "recordingUrl": "https://music.apple.com/br/album/face-its-measure-original/1470153497?i=1470153567&uo=4",
+        "recordingId": "apple_music:1470153567",
+        "provider": "apple_music",
+        "appleTrackId": "1470153567",
+        "releaseTitle": "Quantum Physics",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d5/f6/d0/d5f6d01f-5334-2215-d346-f843afe42a7f/mzaf_17180158298905532548.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/br/album/quantum-physics-original/1470153497?i=1470153498&uo=4",
+        "evidenceLabel": "Quantum Physics",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1470153497",
+        "appleArtistId": "70139385",
+        "applePrimaryGenre": "Eletrônica",
+        "metadataUrl": "https://music.apple.com/br/album/face-its-measure-original/1470153497",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Current Value"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:17:11.335Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d5/f6/d0/d5f6d01f-5334-2215-d346-f843afe42a7f/mzaf_17180158298905532548.plus.aac.p.m4a",
+          "sha256": "7465b64a654548ffcde72c50d65c7275e5a6768afdf99b6c3b1163bb2d42421f",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6c95dbfc380c9fbac52e398abda839081e96ce96405631c7d3127676d1c14368",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3827410469809562,
+          "checkedAt": "2026-12-18T05:17:11.335Z",
+          "recordingId": "apple_music:1470153567",
+          "artist": "Current Value",
+          "song": "Face Its Measure (Original)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d5/f6/d0/d5f6d01f-5334-2215-d346-f843afe42a7f/mzaf_17180158298905532548.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c0f9dc64040ba9331874326af052706189f9714dc4acf61fdf1f653d111ae44d",
+          "playbackRate": 3
+        },
+        "metadataSha256": "47c43256d655f6887c924002a0f66d3d0fca4542d8f6a52a81198a9a62afd159",
+        "anchorRecordingId": "apple_music:1470153498",
+        "anchorArtistName": "Current Value",
+        "anchorTrackName": "Quantum Physics"
+      }
+    },
+    {
+      "row": {
+        "style": "darkstep",
+        "artist": "TG On The Beat",
+        "song": "DarkStep",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/ab/21/7f/ab217fb2-f604-9bd6-7281-01def8346bb7/mzaf_17656875463181606963.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/96/7c/46/967c46b8-6835-4b8f-3edd-7f10682e43a4/artwork.jpg/600x600bb.jpg",
+        "release_date": "2020-08-24",
+        "duration_sec": "178.608",
+        "artist_genre": "darkstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/darkstep/1541290638",
+        "source_url": "https://music.apple.com/us/album/darkstep/1541290638?i=1541290639&uo=4",
+        "recording_id": "apple_music:1541290639",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "darkstep",
+        "artist": "TG On The Beat",
+        "song": "DarkStep",
+        "recordingUrl": "https://music.apple.com/us/album/darkstep/1541290638?i=1541290639&uo=4",
+        "recordingId": "apple_music:1541290639",
+        "provider": "apple_music",
+        "appleTrackId": "1541290639",
+        "releaseTitle": "DarkStep - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/ab/21/7f/ab217fb2-f604-9bd6-7281-01def8346bb7/mzaf_17656875463181606963.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/darkstep/1541290638",
+        "evidenceLabel": "Apple Music · DarkStep - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1541290638",
+        "appleArtistId": "1469764821",
+        "applePrimaryGenre": "Dubstep",
+        "metadataUrl": "https://music.apple.com/us/album/darkstep/1541290638",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "TG On The Beat"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:00:08.886Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/ab/21/7f/ab217fb2-f604-9bd6-7281-01def8346bb7/mzaf_17656875463181606963.plus.aac.p.m4a",
+          "sha256": "6e53cf9b315e2805d8f81cfda2ed633ab3eb3d0be8b543b81be276bfbe0b68a3",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "db4d95e3dbf4b143ae52c7d34480a4e6bdbb2c9d8d87a75ae4235ad3940818d5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3276052149939557,
+          "checkedAt": "2026-12-18T05:00:08.886Z",
+          "recordingId": "apple_music:1541290639",
+          "artist": "TG On The Beat",
+          "song": "DarkStep",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/ab/21/7f/ab217fb2-f604-9bd6-7281-01def8346bb7/mzaf_17656875463181606963.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2d8cac4e32bd165595d0447f58d72b7fb6a5083939fa3055ea8ea474a3ef14c7",
+          "playbackRate": 3
+        },
+        "metadataSha256": "3e6fa76e111593a8423eb37f8a7343172f650e49c95758537a531a9c02cd928a"
+      }
+    },
+    {
+      "row": {
+        "style": "darkstep",
+        "artist": "Current Value",
+        "song": "Harm",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/d6/33/0e/d6330e42-15fe-c674-923f-7008124880f9/mzaf_9560546555027398905.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/31/21/4a/31214a5e-7771-5cf1-c3b0-897c10f46c5b/8790001141230.jpg/600x600bb.jpg",
+        "release_date": "2012-05-28",
+        "duration_sec": "340.447",
+        "artist_genre": "darkstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/exposure/519411625?i=519412100&uo=4",
+        "source_url": "https://music.apple.com/gb/album/harm/519411625?i=519412094&uo=4",
+        "recording_id": "apple_music:519412094",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "darkstep",
+        "artist": "Current Value",
+        "song": "Harm",
+        "recordingUrl": "https://music.apple.com/gb/album/harm/519411625?i=519412094&uo=4",
+        "recordingId": "apple_music:519412094",
+        "provider": "apple_music",
+        "appleTrackId": "519412094",
+        "releaseTitle": "Natural Selection Prt 2",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/d6/33/0e/d6330e42-15fe-c674-923f-7008124880f9/mzaf_9560546555027398905.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/exposure/519411625?i=519412100&uo=4",
+        "evidenceLabel": "Natural Selection Prt 2",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "519411625",
+        "appleArtistId": "70139385",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/harm/519411625",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Current Value"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:25.676Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/d6/33/0e/d6330e42-15fe-c674-923f-7008124880f9/mzaf_9560546555027398905.plus.aac.p.m4a",
+          "sha256": "f358d7d092500516f81c470ef21b85449989ae2571346af4d5a6f7c6f6804d20",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f3807d51b7ba8678606b3010283eb06faf437ee1892f0354bd247b5a9b7227a2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1983452080006107,
+          "checkedAt": "2026-12-18T04:59:25.676Z",
+          "recordingId": "apple_music:519412094",
+          "artist": "Current Value",
+          "song": "Harm",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/d6/33/0e/d6330e42-15fe-c674-923f-7008124880f9/mzaf_9560546555027398905.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b90430ee297099cc0cce8541abc6ddfea9ca460815297dafb1a486beb528524e",
+          "playbackRate": 3
+        },
+        "metadataSha256": "adcc4bd30a960b9ffbdaa5fe0533def2fad736a2ef43ca74dae39a9db00dd765",
+        "anchorRecordingId": "apple_music:519412100",
+        "anchorArtistName": "Current Value",
+        "anchorTrackName": "Exposure"
+      }
+    },
+    {
+      "row": {
+        "style": "darkstep",
+        "artist": "Current Value",
+        "song": "Stay Up",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/91/87/3e/91873e6d-e792-6dc6-5e37-e07638cdad33/mzaf_3711470263262813696.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/31/21/4a/31214a5e-7771-5cf1-c3b0-897c10f46c5b/8790001141230.jpg/600x600bb.jpg",
+        "release_date": "2012-05-28",
+        "duration_sec": "401.375",
+        "artist_genre": "darkstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/exposure/519411625?i=519412100&uo=4",
+        "source_url": "https://music.apple.com/gb/album/stay-up/519411625?i=519412105&uo=4",
+        "recording_id": "apple_music:519412105",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "darkstep",
+        "artist": "Current Value",
+        "song": "Stay Up",
+        "recordingUrl": "https://music.apple.com/gb/album/stay-up/519411625?i=519412105&uo=4",
+        "recordingId": "apple_music:519412105",
+        "provider": "apple_music",
+        "appleTrackId": "519412105",
+        "releaseTitle": "Natural Selection Prt 2",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/91/87/3e/91873e6d-e792-6dc6-5e37-e07638cdad33/mzaf_3711470263262813696.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/exposure/519411625?i=519412100&uo=4",
+        "evidenceLabel": "Natural Selection Prt 2",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "519411625",
+        "appleArtistId": "70139385",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/stay-up/519411625",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Current Value"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:57.749Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/91/87/3e/91873e6d-e792-6dc6-5e37-e07638cdad33/mzaf_3711470263262813696.plus.aac.p.m4a",
+          "sha256": "57457623385c708204dcec4c1631f78d7dfd97aa87194c98f8eb3c2361de4d32",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f3807d51b7ba8678606b3010283eb06faf437ee1892f0354bd247b5a9b7227a2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3074582520244107,
+          "checkedAt": "2026-12-18T05:13:57.749Z",
+          "recordingId": "apple_music:519412105",
+          "artist": "Current Value",
+          "song": "Stay Up",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/91/87/3e/91873e6d-e792-6dc6-5e37-e07638cdad33/mzaf_3711470263262813696.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0301bc0b1623cde9642e2a7679a3f11fc033380ae9eaa88ff531afbd52a08ec5",
+          "playbackRate": 3
+        },
+        "metadataSha256": "adcc4bd30a960b9ffbdaa5fe0533def2fad736a2ef43ca74dae39a9db00dd765",
+        "anchorRecordingId": "apple_music:519412100",
+        "anchorArtistName": "Current Value",
+        "anchorTrackName": "Exposure"
+      }
+    },
+    {
+      "row": {
+        "style": "darkstep",
+        "artist": "Technical Itch",
+        "song": "Machine Mind",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/18/44/90/18449054-4060-192a-3dae-2963cbf57f35/mzaf_2217510417285544342.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/ee/86/97/ee86979b-d07c-558f-3681-d7d15b7bde59/Cover.jpg/600x600bb.jpg",
+        "release_date": "2013-01-28",
+        "duration_sec": "370.91",
+        "artist_genre": "darkstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/no-longer-human-feat-robyn-chaos/600617875?i=600618272&uo=4",
+        "source_url": "https://music.apple.com/gb/album/machine-mind/600617875?i=600618270&uo=4",
+        "recording_id": "apple_music:600618270",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "darkstep",
+        "artist": "Technical Itch",
+        "song": "Machine Mind",
+        "recordingUrl": "https://music.apple.com/gb/album/machine-mind/600617875?i=600618270&uo=4",
+        "recordingId": "apple_music:600618270",
+        "provider": "apple_music",
+        "appleTrackId": "600618270",
+        "releaseTitle": "The Machine Mind",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/18/44/90/18449054-4060-192a-3dae-2963cbf57f35/mzaf_2217510417285544342.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/no-longer-human-feat-robyn-chaos/600617875?i=600618272&uo=4",
+        "evidenceLabel": "The Machine Mind",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "600617875",
+        "appleArtistId": "81709360",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/machine-mind/600617875",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Technical Itch"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:11:38.065Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/18/44/90/18449054-4060-192a-3dae-2963cbf57f35/mzaf_2217510417285544342.plus.aac.p.m4a",
+          "sha256": "ab671384b0adad6a4da3765995fe0548e3925d55e39244f5b087811e5b0b2e82",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a052fc4d7f479659156841de0578f047dd4fd213e65b9cdf945479f56ceda1e1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2550351629965077,
+          "checkedAt": "2026-12-18T05:11:38.065Z",
+          "recordingId": "apple_music:600618270",
+          "artist": "Technical Itch",
+          "song": "Machine Mind",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/18/44/90/18449054-4060-192a-3dae-2963cbf57f35/mzaf_2217510417285544342.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "05701bb87740595dddc3ec4b119c82711616079afd3aa220d5e2beea42cd096a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "b06ad3877a52ce5585117caa9f2e03ffa12a44dda81721d99871edffd9de9e41",
+        "anchorRecordingId": "apple_music:600618272",
+        "anchorArtistName": "Technical Itch",
+        "anchorTrackName": "No Longer Human (feat. Robyn Chaos)"
+      }
+    },
+    {
+      "row": {
+        "style": "darkstep",
+        "artist": "Technical Itch",
+        "song": "November",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/8c/2d/6d/8c2d6d8b-465c-4d07-73c1-e631eb3c6a00/mzaf_12617287375757647652.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/ee/86/97/ee86979b-d07c-558f-3681-d7d15b7bde59/Cover.jpg/600x600bb.jpg",
+        "release_date": "2013-01-28",
+        "duration_sec": "388.632",
+        "artist_genre": "darkstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/no-longer-human-feat-robyn-chaos/600617875?i=600618272&uo=4",
+        "source_url": "https://music.apple.com/de/album/november/600617875?i=600618274&uo=4",
+        "recording_id": "apple_music:600618274",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "darkstep",
+        "artist": "Technical Itch",
+        "song": "November",
+        "recordingUrl": "https://music.apple.com/de/album/november/600617875?i=600618274&uo=4",
+        "recordingId": "apple_music:600618274",
+        "provider": "apple_music",
+        "appleTrackId": "600618274",
+        "releaseTitle": "The Machine Mind",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/8c/2d/6d/8c2d6d8b-465c-4d07-73c1-e631eb3c6a00/mzaf_12617287375757647652.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/no-longer-human-feat-robyn-chaos/600617875?i=600618272&uo=4",
+        "evidenceLabel": "The Machine Mind",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "600617875",
+        "appleArtistId": "81709360",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/de/album/november/600617875",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Technical Itch"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:15:39.715Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/8c/2d/6d/8c2d6d8b-465c-4d07-73c1-e631eb3c6a00/mzaf_12617287375757647652.plus.aac.p.m4a",
+          "sha256": "12f38deccab423061b22b5b39fab51fdeb7ea0fd7d30a3c127c46846a365d2c3",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a052fc4d7f479659156841de0578f047dd4fd213e65b9cdf945479f56ceda1e1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.4118933029857264,
+          "checkedAt": "2026-12-18T05:15:39.715Z",
+          "recordingId": "apple_music:600618274",
+          "artist": "Technical Itch",
+          "song": "November",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/8c/2d/6d/8c2d6d8b-465c-4d07-73c1-e631eb3c6a00/mzaf_12617287375757647652.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9b72e37e117ea16c0479c73bc864e78f86d486cc239d4c83df5719de78177566",
+          "playbackRate": 3
+        },
+        "metadataSha256": "813a6606b1ffffe4dbfdec1f434418d52ea1c0602644f6b63a2f8016515b0f27",
+        "anchorRecordingId": "apple_music:600618272",
+        "anchorArtistName": "Technical Itch",
+        "anchorTrackName": "No Longer Human (feat. Robyn Chaos)"
+      }
+    },
+    {
+      "row": {
+        "style": "darkstep",
+        "artist": "Technical Itch",
+        "song": "Progression Threat",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/17/b4/29/17b4296c-3e7a-dbe3-5f52-1bf818aab0e9/mzaf_15856083733304213036.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/c1/2f/2c/c12f2c0e-1ad9-161b-b7dd-4fe1ee48a80f/888003149977.jpg/600x600bb.jpg",
+        "release_date": "2013-09-16",
+        "duration_sec": "423.72",
+        "artist_genre": "darkstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/oblivion-survival/698009126?i=698009128&uo=4",
+        "source_url": "https://music.apple.com/gb/album/progression-threat/698009126?i=698009211&uo=4",
+        "recording_id": "apple_music:698009211",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "darkstep",
+        "artist": "Technical Itch",
+        "song": "Progression Threat",
+        "recordingUrl": "https://music.apple.com/gb/album/progression-threat/698009126?i=698009211&uo=4",
+        "recordingId": "apple_music:698009211",
+        "provider": "apple_music",
+        "appleTrackId": "698009211",
+        "releaseTitle": "Progression Threat One",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/17/b4/29/17b4296c-3e7a-dbe3-5f52-1bf818aab0e9/mzaf_15856083733304213036.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/oblivion-survival/698009126?i=698009128&uo=4",
+        "evidenceLabel": "Progression Threat One",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "698009126",
+        "appleArtistId": "81709360",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/progression-threat/698009126",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Technical Itch"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:27:27.283Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/17/b4/29/17b4296c-3e7a-dbe3-5f52-1bf818aab0e9/mzaf_15856083733304213036.plus.aac.p.m4a",
+          "sha256": "bdd087102e52cd8215090ac0bde2c13bb9c2996b4388341dfce5e168d7e79f73",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "068899e0f3f8caecf424153d39ce69adf290fd8954c32b6a640bce69b746a500",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2314464146483095,
+          "checkedAt": "2026-12-18T04:27:27.283Z",
+          "recordingId": "apple_music:698009211",
+          "artist": "Technical Itch",
+          "song": "Progression Threat",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/17/b4/29/17b4296c-3e7a-dbe3-5f52-1bf818aab0e9/mzaf_15856083733304213036.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f8cb307634f65b8e26332191fc4fb7c6f07de06d5cfcd63719fd2d9e4042e446",
+          "playbackRate": 2
+        },
+        "metadataSha256": "b06ad3877a52ce5585117caa9f2e03ffa12a44dda81721d99871edffd9de9e41",
+        "anchorRecordingId": "apple_music:698009128",
+        "anchorArtistName": "Technical Itch",
+        "anchorTrackName": "Oblivion Survival"
+      }
+    },
+    {
+      "row": {
+        "style": "darkstep",
+        "artist": "Technical Itch",
+        "song": "Someone Else",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/75/de/6b/75de6b1e-828e-6d96-038b-ae0b15f80f49/mzaf_2276685794996670399.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/c1/2f/2c/c12f2c0e-1ad9-161b-b7dd-4fe1ee48a80f/888003149977.jpg/600x600bb.jpg",
+        "release_date": "2013-09-16",
+        "duration_sec": "393.613",
+        "artist_genre": "darkstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/oblivion-survival/698009126?i=698009128&uo=4",
+        "source_url": "https://music.apple.com/de/album/someone-else/698009126?i=698009214&uo=4",
+        "recording_id": "apple_music:698009214",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "darkstep",
+        "artist": "Technical Itch",
+        "song": "Someone Else",
+        "recordingUrl": "https://music.apple.com/de/album/someone-else/698009126?i=698009214&uo=4",
+        "recordingId": "apple_music:698009214",
+        "provider": "apple_music",
+        "appleTrackId": "698009214",
+        "releaseTitle": "Progression Threat One",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/75/de/6b/75de6b1e-828e-6d96-038b-ae0b15f80f49/mzaf_2276685794996670399.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/oblivion-survival/698009126?i=698009128&uo=4",
+        "evidenceLabel": "Progression Threat One",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "698009126",
+        "appleArtistId": "81709360",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/de/album/someone-else/698009126",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Technical Itch"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:24.013Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/75/de/6b/75de6b1e-828e-6d96-038b-ae0b15f80f49/mzaf_2276685794996670399.plus.aac.p.m4a",
+          "sha256": "249c588cc5d85015fc400d389129c4966f50ba88f0881f466fbc7da8d6602238",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "068899e0f3f8caecf424153d39ce69adf290fd8954c32b6a640bce69b746a500",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.276581254011717,
+          "checkedAt": "2026-12-18T04:59:24.013Z",
+          "recordingId": "apple_music:698009214",
+          "artist": "Technical Itch",
+          "song": "Someone Else",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/75/de/6b/75de6b1e-828e-6d96-038b-ae0b15f80f49/mzaf_2276685794996670399.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1e83651696bd97c05204fc22be6e52b72bce15a4033db5e8c1d495ca6855c2ee",
+          "playbackRate": 3
+        },
+        "metadataSha256": "813a6606b1ffffe4dbfdec1f434418d52ea1c0602644f6b63a2f8016515b0f27",
+        "anchorRecordingId": "apple_music:698009128",
+        "anchorArtistName": "Technical Itch",
+        "anchorTrackName": "Oblivion Survival"
+      }
+    },
+    {
+      "row": {
+        "style": "darkstep",
+        "artist": "Technical Itch",
+        "song": "Theseus",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/8c/9c/fa/8c9cfa37-a614-c954-5dd8-6ee936eadf6f/mzaf_11804863511666103336.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/c1/2f/2c/c12f2c0e-1ad9-161b-b7dd-4fe1ee48a80f/888003149977.jpg/600x600bb.jpg",
+        "release_date": "2013-09-16",
+        "duration_sec": "381.701",
+        "artist_genre": "darkstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/oblivion-survival/698009126?i=698009128&uo=4",
+        "source_url": "https://music.apple.com/de/album/theseus/698009126?i=698009216&uo=4",
+        "recording_id": "apple_music:698009216",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "darkstep",
+        "artist": "Technical Itch",
+        "song": "Theseus",
+        "recordingUrl": "https://music.apple.com/de/album/theseus/698009126?i=698009216&uo=4",
+        "recordingId": "apple_music:698009216",
+        "provider": "apple_music",
+        "appleTrackId": "698009216",
+        "releaseTitle": "Progression Threat One",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/8c/9c/fa/8c9cfa37-a614-c954-5dd8-6ee936eadf6f/mzaf_11804863511666103336.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/oblivion-survival/698009126?i=698009128&uo=4",
+        "evidenceLabel": "Progression Threat One",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "698009126",
+        "appleArtistId": "81709360",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/de/album/theseus/698009126",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Technical Itch"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:03:08.475Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/8c/9c/fa/8c9cfa37-a614-c954-5dd8-6ee936eadf6f/mzaf_11804863511666103336.plus.aac.p.m4a",
+          "sha256": "026e782bae69aafe43331839868e8e4c628714b52914edf2d84f964a69813cd8",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "068899e0f3f8caecf424153d39ce69adf290fd8954c32b6a640bce69b746a500",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.328115169985884,
+          "checkedAt": "2026-12-18T05:03:08.475Z",
+          "recordingId": "apple_music:698009216",
+          "artist": "Technical Itch",
+          "song": "Theseus",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/8c/9c/fa/8c9cfa37-a614-c954-5dd8-6ee936eadf6f/mzaf_11804863511666103336.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4cde6ebb84085838c1d7c3cdef6544eb8ed9bd94282f97da4ef8f9ee6e2b0f55",
+          "playbackRate": 3
         },
         "metadataSha256": "813a6606b1ffffe4dbfdec1f434418d52ea1c0602644f6b63a2f8016515b0f27",
         "anchorRecordingId": "apple_music:698009128",

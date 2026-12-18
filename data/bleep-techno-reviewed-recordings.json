@@ -3971,6 +3971,456 @@
           "audio_browser_verified"
         ]
       }
+    },
+    {
+      "row": {
+        "style": "bleep_techno",
+        "artist": "Ital Rockers",
+        "song": "Dreams",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/3e/22/88/3e22886c-ba3d-e18d-1b2a-29c8dd2430cf/mzaf_15727458997579530532.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f8/d9/99/f8d999a7-4e22-ee40-5980-50275e2919e3/5060731226341.jpg/600x600bb.jpg",
+        "release_date": "2020-03-27",
+        "duration_sec": "315.551",
+        "artist_genre": "bleep techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/dreams/1679117858",
+        "source_url": "https://music.apple.com/us/album/dreams/1679117858?i=1679118129&uo=4",
+        "recording_id": "apple_music:1679118129",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "bleep_techno",
+        "artist": "Ital Rockers",
+        "song": "Dreams",
+        "recordingUrl": "https://music.apple.com/us/album/dreams/1679117858?i=1679118129&uo=4",
+        "recordingId": "apple_music:1679118129",
+        "provider": "apple_music",
+        "appleTrackId": "1679118129",
+        "releaseTitle": "Join the Future: Uk Bleep & Bass 1988-91",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/3e/22/88/3e22886c-ba3d-e18d-1b2a-29c8dd2430cf/mzaf_15727458997579530532.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/dreams/1679117858",
+        "evidenceLabel": "Apple Music · Join the Future: Uk Bleep & Bass 1988-91",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1679117858",
+        "appleArtistId": "1501207782",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/dreams/1679117858",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ital Rockers"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:03:25.542Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/3e/22/88/3e22886c-ba3d-e18d-1b2a-29c8dd2430cf/mzaf_15727458997579530532.plus.aac.p.m4a",
+          "sha256": "3a3519e29ef011440de3cb4433c9d250e86586e3ea782ccd5b243719ee278a0a",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7e6bec87e5a5370b1ececd784e7c2ba7f2cc254329543c23ffb0bb36a441b5a9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.25620084100255,
+          "checkedAt": "2026-12-18T05:03:25.542Z",
+          "recordingId": "apple_music:1679118129",
+          "artist": "Ital Rockers",
+          "song": "Dreams",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/3e/22/88/3e22886c-ba3d-e18d-1b2a-29c8dd2430cf/mzaf_15727458997579530532.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6e05e562b5a210e0717e923e8439a5bd906e872a89e84f5476740c9fa29e8d67",
+          "playbackRate": 3
+        },
+        "metadataSha256": "55b9546a81e9c4e00af76b0382daee65708bd8785e22d77147be33cc89f9f2ec"
+      }
+    },
+    {
+      "row": {
+        "style": "bleep_techno",
+        "artist": "Demonik",
+        "song": "Labyrinthe",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/fc/ba/52/fcba5221-78fe-cc76-afe3-30cb75fc19ca/mzaf_12855647550227549980.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f8/d9/99/f8d999a7-4e22-ee40-5980-50275e2919e3/5060731226341.jpg/600x600bb.jpg",
+        "release_date": "2020-03-27",
+        "duration_sec": "372.698",
+        "artist_genre": "bleep techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/labyrinthe/1679117858",
+        "source_url": "https://music.apple.com/us/album/labyrinthe/1679117858?i=1679117864&uo=4",
+        "recording_id": "apple_music:1679117864",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "bleep_techno",
+        "artist": "Demonik",
+        "song": "Labyrinthe",
+        "recordingUrl": "https://music.apple.com/us/album/labyrinthe/1679117858?i=1679117864&uo=4",
+        "recordingId": "apple_music:1679117864",
+        "provider": "apple_music",
+        "appleTrackId": "1679117864",
+        "releaseTitle": "Join the Future: Uk Bleep & Bass 1988-91",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/fc/ba/52/fcba5221-78fe-cc76-afe3-30cb75fc19ca/mzaf_12855647550227549980.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/labyrinthe/1679117858",
+        "evidenceLabel": "Apple Music · Join the Future: Uk Bleep & Bass 1988-91",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1679117858",
+        "appleArtistId": "972665541",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/labyrinthe/1679117858",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Demonik"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:03:25.803Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/fc/ba/52/fcba5221-78fe-cc76-afe3-30cb75fc19ca/mzaf_12855647550227549980.plus.aac.p.m4a",
+          "sha256": "a01492c08fe656c96a340e229e376d416c30595aee769fca785781ccb58fd262",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7e6bec87e5a5370b1ececd784e7c2ba7f2cc254329543c23ffb0bb36a441b5a9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.6470982849873814,
+          "checkedAt": "2026-12-18T05:03:25.803Z",
+          "recordingId": "apple_music:1679117864",
+          "artist": "Demonik",
+          "song": "Labyrinthe",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/fc/ba/52/fcba5221-78fe-cc76-afe3-30cb75fc19ca/mzaf_12855647550227549980.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "300f8b0ceb1711bbe70f41d4a071ce722839c5e14cc2a31644c0d1bf56f0f524",
+          "playbackRate": 3
+        },
+        "metadataSha256": "55b9546a81e9c4e00af76b0382daee65708bd8785e22d77147be33cc89f9f2ec"
+      }
+    },
+    {
+      "row": {
+        "style": "bleep_techno",
+        "artist": "Original Clique",
+        "song": "Come To Papa",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/d8/77/59/d87759cf-e45b-0936-fbdb-3563066cc9e6/mzaf_9634647664453518327.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f8/d9/99/f8d999a7-4e22-ee40-5980-50275e2919e3/5060731226341.jpg/600x600bb.jpg",
+        "release_date": "2020-03-27",
+        "duration_sec": "327.289",
+        "artist_genre": "bleep techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/come-to-papa/1679117858",
+        "source_url": "https://music.apple.com/us/album/come-to-papa/1679117858?i=1679118106&uo=4",
+        "recording_id": "apple_music:1679118106",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "bleep_techno",
+        "artist": "Original Clique",
+        "song": "Come To Papa",
+        "recordingUrl": "https://music.apple.com/us/album/come-to-papa/1679117858?i=1679118106&uo=4",
+        "recordingId": "apple_music:1679118106",
+        "provider": "apple_music",
+        "appleTrackId": "1679118106",
+        "releaseTitle": "Join the Future: Uk Bleep & Bass 1988-91",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/d8/77/59/d87759cf-e45b-0936-fbdb-3563066cc9e6/mzaf_9634647664453518327.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/come-to-papa/1679117858",
+        "evidenceLabel": "Apple Music · Join the Future: Uk Bleep & Bass 1988-91",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1679117858",
+        "appleArtistId": "1501208209",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/come-to-papa/1679117858",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Original Clique"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:03:25.689Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/d8/77/59/d87759cf-e45b-0936-fbdb-3563066cc9e6/mzaf_9634647664453518327.plus.aac.p.m4a",
+          "sha256": "29b81518c16725f267f5364ca84f89847c267a41b23689ae82d731a33edd3d3b",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7e6bec87e5a5370b1ececd784e7c2ba7f2cc254329543c23ffb0bb36a441b5a9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3528507669806844,
+          "checkedAt": "2026-12-18T05:03:25.689Z",
+          "recordingId": "apple_music:1679118106",
+          "artist": "Original Clique",
+          "song": "Come To Papa",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/d8/77/59/d87759cf-e45b-0936-fbdb-3563066cc9e6/mzaf_9634647664453518327.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "55e9b75f92ae10d5c2aba235aa87cc37c190dd11c46feed348ffd1e4137ec4cc",
+          "playbackRate": 3
+        },
+        "metadataSha256": "55b9546a81e9c4e00af76b0382daee65708bd8785e22d77147be33cc89f9f2ec"
+      }
+    },
+    {
+      "row": {
+        "style": "bleep_techno",
+        "artist": "Alfanso",
+        "song": "Dub Feels Nice (Version 4)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/82/22/d7/8222d799-6a9e-9ef3-e5da-a3b78ce3507e/mzaf_14833632245136370231.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f8/d9/99/f8d999a7-4e22-ee40-5980-50275e2919e3/5060731226341.jpg/600x600bb.jpg",
+        "release_date": "2020-03-27",
+        "duration_sec": "304.88",
+        "artist_genre": "bleep techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/dub-feels-nice-version-4/1679117858",
+        "source_url": "https://music.apple.com/us/album/dub-feels-nice-version-4/1679117858?i=1679118127&uo=4",
+        "recording_id": "apple_music:1679118127",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "bleep_techno",
+        "artist": "Alfanso",
+        "song": "Dub Feels Nice (Version 4)",
+        "recordingUrl": "https://music.apple.com/us/album/dub-feels-nice-version-4/1679117858?i=1679118127&uo=4",
+        "recordingId": "apple_music:1679118127",
+        "provider": "apple_music",
+        "appleTrackId": "1679118127",
+        "releaseTitle": "Join the Future: Uk Bleep & Bass 1988-91",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/82/22/d7/8222d799-6a9e-9ef3-e5da-a3b78ce3507e/mzaf_14833632245136370231.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/dub-feels-nice-version-4/1679117858",
+        "evidenceLabel": "Apple Music · Join the Future: Uk Bleep & Bass 1988-91",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1679117858",
+        "appleArtistId": "659889947",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/dub-feels-nice-version-4/1679117858",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Alfanso"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:03:28.540Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/82/22/d7/8222d799-6a9e-9ef3-e5da-a3b78ce3507e/mzaf_14833632245136370231.plus.aac.p.m4a",
+          "sha256": "e897b424a687eefcc6554666fd9e7f3d86c5718ef46af84fba9b687ab49abb77",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7e6bec87e5a5370b1ececd784e7c2ba7f2cc254329543c23ffb0bb36a441b5a9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2155435090020776,
+          "checkedAt": "2026-12-18T05:03:28.540Z",
+          "recordingId": "apple_music:1679118127",
+          "artist": "Alfanso",
+          "song": "Dub Feels Nice (Version 4)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/82/22/d7/8222d799-6a9e-9ef3-e5da-a3b78ce3507e/mzaf_14833632245136370231.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "800e9bfbf7de17ce1bfb46013ba909c541bde98019c9fa09e8bb5756e4c32f7c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "55b9546a81e9c4e00af76b0382daee65708bd8785e22d77147be33cc89f9f2ec"
+      }
+    },
+    {
+      "row": {
+        "style": "bleep_techno",
+        "artist": "The Mad Musician & Unique 3",
+        "song": "Only The Beginning",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/7e/a6/47/7ea647ef-9329-6a9e-ad4b-eca599f52eeb/mzaf_875439328478277061.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f8/d9/99/f8d999a7-4e22-ee40-5980-50275e2919e3/5060731226341.jpg/600x600bb.jpg",
+        "release_date": "2020-03-27",
+        "duration_sec": "464.211",
+        "artist_genre": "bleep techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/only-the-beginning/1679117858",
+        "source_url": "https://music.apple.com/us/album/only-the-beginning/1679117858?i=1679117863&uo=4",
+        "recording_id": "apple_music:1679117863",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "bleep_techno",
+        "artist": "The Mad Musician & Unique 3",
+        "song": "Only The Beginning",
+        "recordingUrl": "https://music.apple.com/us/album/only-the-beginning/1679117858?i=1679117863&uo=4",
+        "recordingId": "apple_music:1679117863",
+        "provider": "apple_music",
+        "appleTrackId": "1679117863",
+        "releaseTitle": "Join the Future: Uk Bleep & Bass 1988-91",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/7e/a6/47/7ea647ef-9329-6a9e-ad4b-eca599f52eeb/mzaf_875439328478277061.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/only-the-beginning/1679117858",
+        "evidenceLabel": "Apple Music · Join the Future: Uk Bleep & Bass 1988-91",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1679117858",
+        "appleArtistId": "481142362",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/only-the-beginning/1679117858",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "The Mad Musician & Unique 3"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:03:28.476Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/7e/a6/47/7ea647ef-9329-6a9e-ad4b-eca599f52eeb/mzaf_875439328478277061.plus.aac.p.m4a",
+          "sha256": "42a8c52c32055f017760b8b008e9c8d59a2278e35d618b3d5c776ab76712bf33",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7e6bec87e5a5370b1ececd784e7c2ba7f2cc254329543c23ffb0bb36a441b5a9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.213535756991795,
+          "checkedAt": "2026-12-18T05:03:28.476Z",
+          "recordingId": "apple_music:1679117863",
+          "artist": "The Mad Musician & Unique 3",
+          "song": "Only The Beginning",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/7e/a6/47/7ea647ef-9329-6a9e-ad4b-eca599f52eeb/mzaf_875439328478277061.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "96d8f4463ce04f7844065ec4384af43e9b0e014262a4993e83a1c4f7f52ef070",
+          "playbackRate": 3
+        },
+        "metadataSha256": "55b9546a81e9c4e00af76b0382daee65708bd8785e22d77147be33cc89f9f2ec"
+      }
     }
   ],
   "identityAliases": [
@@ -4785,5 +5235,6 @@
         "Kevin Harper"
       ]
     }
-  ]
+  ],
+  "checkedAt": "2026-12-18T05:03:28.540Z"
 }

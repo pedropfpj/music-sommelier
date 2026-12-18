@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "psycore",
-  "checkedAt": "2026-12-18T01:13:50.895Z",
+  "checkedAt": "2026-12-18T04:58:59.274Z",
   "records": [
     {
       "row": {
@@ -1391,6 +1391,2692 @@
         "matchBasis": "normalized artist and title, curated style, release review, duration within 2.1s",
         "priorDurationSec": 728,
         "bpmExact": 190
+      }
+    },
+    {
+      "row": {
+        "style": "psycore",
+        "artist": "Hunter",
+        "song": "Microbe Cycle",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/64/70/48/647048d8-2a39-d398-6352-3ba7a193ec59/mzaf_11605202966651657420.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/4b/9b/ec/4b9bec1e-472b-e5d9-3926-ad2196423727/cover.jpg/600x600bb.jpg",
+        "release_date": "2020-03-01",
+        "duration_sec": "358.011",
+        "artist_genre": "psycore",
+        "confidence": "high",
+        "genre_evidence_url": "https://metacortexrecords.bandcamp.com/album/va-bar-flies",
+        "source_url": "https://music.apple.com/us/album/microbe-cycle/1607486840?i=1607486847&uo=4",
+        "recording_id": "apple_music:1607486847",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psycore",
+        "artist": "Hunter",
+        "song": "Microbe Cycle",
+        "recordingUrl": "https://music.apple.com/us/album/microbe-cycle/1607486840?i=1607486847&uo=4",
+        "recordingId": "apple_music:1607486847",
+        "provider": "apple_music",
+        "appleTrackId": "1607486847",
+        "releaseTitle": "V.A. Bar Flies - Metacortex Records",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/64/70/48/647048d8-2a39-d398-6352-3ba7a193ec59/mzaf_11605202966651657420.plus.aac.p.m4a",
+        "evidenceUrl": "https://metacortexrecords.bandcamp.com/album/va-bar-flies",
+        "evidenceLabel": "VA BAR FLIES • Psycore. Publisher lists HUNTER Microbe Cycle (181 BPM) (5:58).",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1607486840",
+        "appleArtistId": "1453917384",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/microbe-cycle/1607486840",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Hunter"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:53.920Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/64/70/48/647048d8-2a39-d398-6352-3ba7a193ec59/mzaf_11605202966651657420.plus.aac.p.m4a",
+          "sha256": "a134cc84d4f7aaab22b14ffd4385500434f4e0321b88c1c6f3c630bce207ec76",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c99eaa94848871a48ef66ae57f3eb7c3e6af7aa59fa0058b2ca0d15bd3dabc6a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.220226417007313,
+          "checkedAt": "2026-12-18T04:58:53.920Z",
+          "recordingId": "apple_music:1607486847",
+          "artist": "Hunter",
+          "song": "Microbe Cycle",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/64/70/48/647048d8-2a39-d398-6352-3ba7a193ec59/mzaf_11605202966651657420.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1dcacc49a99ffada6153fff34861da615d9687507d843af8717fbefebcf39a0f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "c32dab7c08e0852c2fb29daacfeb510b9fdff007650760df43e8943fb953d84a",
+        "publisherSeconds": 358,
+        "publisherSha256": "0650f86529485880069e3903b533777e09710fd406ae369f6c48fbd0b2d5e6d0",
+        "publisherTrackUrl": "https://metacortexrecords.bandcamp.com/track/microbe-cycle-181-bpm",
+        "publisherCredit": "Microbe Cycle (181 BPM)",
+        "publisherTempoText": "181.0",
+        "publisherBpm": 181
+      }
+    },
+    {
+      "row": {
+        "style": "psycore",
+        "artist": "Boga",
+        "song": "Salt of Saturn",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/5d/6e/ef/5d6eef08-c345-450c-a3d6-bb55a19e0db1/mzaf_7539265179256105893.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/4b/9b/ec/4b9bec1e-472b-e5d9-3926-ad2196423727/cover.jpg/600x600bb.jpg",
+        "release_date": "2020-03-01",
+        "duration_sec": "450.241",
+        "artist_genre": "psycore",
+        "confidence": "high",
+        "genre_evidence_url": "https://metacortexrecords.bandcamp.com/album/va-bar-flies",
+        "source_url": "https://music.apple.com/us/album/salt-of-saturn/1607486840?i=1607486852&uo=4",
+        "recording_id": "apple_music:1607486852",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psycore",
+        "artist": "Boga",
+        "song": "Salt of Saturn",
+        "recordingUrl": "https://music.apple.com/us/album/salt-of-saturn/1607486840?i=1607486852&uo=4",
+        "recordingId": "apple_music:1607486852",
+        "provider": "apple_music",
+        "appleTrackId": "1607486852",
+        "releaseTitle": "V.A. Bar Flies - Metacortex Records",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/5d/6e/ef/5d6eef08-c345-450c-a3d6-bb55a19e0db1/mzaf_7539265179256105893.plus.aac.p.m4a",
+        "evidenceUrl": "https://metacortexrecords.bandcamp.com/album/va-bar-flies",
+        "evidenceLabel": "VA BAR FLIES • Psycore. Publisher lists BOGA Salt of Saturn (178 BPM) (7:30).",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1607486840",
+        "appleArtistId": "396919545",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/salt-of-saturn/1607486840",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Boga"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:50.666Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/5d/6e/ef/5d6eef08-c345-450c-a3d6-bb55a19e0db1/mzaf_7539265179256105893.plus.aac.p.m4a",
+          "sha256": "65ea3e4ff5a22099b7a3a8688bcc6993f1f6de38e237d160b60e8a8e0387d47a",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c99eaa94848871a48ef66ae57f3eb7c3e6af7aa59fa0058b2ca0d15bd3dabc6a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1900820599858215,
+          "checkedAt": "2026-12-18T04:58:50.666Z",
+          "recordingId": "apple_music:1607486852",
+          "artist": "Boga",
+          "song": "Salt of Saturn",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/5d/6e/ef/5d6eef08-c345-450c-a3d6-bb55a19e0db1/mzaf_7539265179256105893.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8767f3d1450ac67c5d3defce4e66fe92a279759f6845d08dc4643e5d7d1af658",
+          "playbackRate": 3
+        },
+        "metadataSha256": "c32dab7c08e0852c2fb29daacfeb510b9fdff007650760df43e8943fb953d84a",
+        "publisherSeconds": 450,
+        "publisherSha256": "0650f86529485880069e3903b533777e09710fd406ae369f6c48fbd0b2d5e6d0",
+        "publisherTrackUrl": "https://metacortexrecords.bandcamp.com/track/salt-of-saturn-178-bpm",
+        "publisherCredit": "Salt of Saturn (178 BPM)",
+        "publisherTempoText": "178.0",
+        "publisherBpm": 178
+      }
+    },
+    {
+      "row": {
+        "style": "psycore",
+        "artist": "Psyloscope",
+        "song": "Feel the Byrne",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/21/c0/94/21c0940f-01fa-a7e8-21db-538ba1e21637/mzaf_16758827890000734899.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/4b/9b/ec/4b9bec1e-472b-e5d9-3926-ad2196423727/cover.jpg/600x600bb.jpg",
+        "release_date": "2020-03-01",
+        "duration_sec": "411.472",
+        "artist_genre": "psycore",
+        "confidence": "high",
+        "genre_evidence_url": "https://metacortexrecords.bandcamp.com/album/va-bar-flies",
+        "source_url": "https://music.apple.com/us/album/feel-the-byrne/1607486840?i=1607487041&uo=4",
+        "recording_id": "apple_music:1607487041",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psycore",
+        "artist": "Psyloscope",
+        "song": "Feel the Byrne",
+        "recordingUrl": "https://music.apple.com/us/album/feel-the-byrne/1607486840?i=1607487041&uo=4",
+        "recordingId": "apple_music:1607487041",
+        "provider": "apple_music",
+        "appleTrackId": "1607487041",
+        "releaseTitle": "V.A. Bar Flies - Metacortex Records",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/21/c0/94/21c0940f-01fa-a7e8-21db-538ba1e21637/mzaf_16758827890000734899.plus.aac.p.m4a",
+        "evidenceUrl": "https://metacortexrecords.bandcamp.com/album/va-bar-flies",
+        "evidenceLabel": "VA BAR FLIES • Psycore. Publisher lists PSYLOSCOPE Feel The Byrne (180 BPM) (6:51).",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1607486840",
+        "appleArtistId": "1209996348",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/feel-the-byrne/1607486840",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Psyloscope"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:53.839Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/21/c0/94/21c0940f-01fa-a7e8-21db-538ba1e21637/mzaf_16758827890000734899.plus.aac.p.m4a",
+          "sha256": "ffbe3e39cc75a117e869619ac7fe7950f518aa06720f13f1e45173eec78b4796",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c99eaa94848871a48ef66ae57f3eb7c3e6af7aa59fa0058b2ca0d15bd3dabc6a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.210714664968996,
+          "checkedAt": "2026-12-18T04:58:53.839Z",
+          "recordingId": "apple_music:1607487041",
+          "artist": "Psyloscope",
+          "song": "Feel the Byrne",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/21/c0/94/21c0940f-01fa-a7e8-21db-538ba1e21637/mzaf_16758827890000734899.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3f227931320aeb885ee2642ef3d338c4fa11d8ecd00609e4143098488d1d1352",
+          "playbackRate": 3
+        },
+        "metadataSha256": "c32dab7c08e0852c2fb29daacfeb510b9fdff007650760df43e8943fb953d84a",
+        "publisherSeconds": 411,
+        "publisherSha256": "0650f86529485880069e3903b533777e09710fd406ae369f6c48fbd0b2d5e6d0",
+        "publisherTrackUrl": "https://metacortexrecords.bandcamp.com/track/feel-the-byrne-180-bpm",
+        "publisherCredit": "Feel The Byrne (180 BPM)",
+        "publisherTempoText": "180.0",
+        "publisherBpm": 180
+      }
+    },
+    {
+      "row": {
+        "style": "psycore",
+        "artist": "Yakawrath",
+        "song": "Speedy in Goa Gonzales",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/80/21/ff/8021ff77-ac94-8a8a-27ac-0aa2b2c60e44/mzaf_494579562129797817.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/4b/9b/ec/4b9bec1e-472b-e5d9-3926-ad2196423727/cover.jpg/600x600bb.jpg",
+        "release_date": "2020-03-01",
+        "duration_sec": "370.382",
+        "artist_genre": "psycore",
+        "confidence": "high",
+        "genre_evidence_url": "https://metacortexrecords.bandcamp.com/album/va-bar-flies",
+        "source_url": "https://music.apple.com/us/album/speedy-in-goa-gonzales/1607486840?i=1607487046&uo=4",
+        "recording_id": "apple_music:1607487046",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psycore",
+        "artist": "Yakawrath",
+        "song": "Speedy in Goa Gonzales",
+        "recordingUrl": "https://music.apple.com/us/album/speedy-in-goa-gonzales/1607486840?i=1607487046&uo=4",
+        "recordingId": "apple_music:1607487046",
+        "provider": "apple_music",
+        "appleTrackId": "1607487046",
+        "releaseTitle": "V.A. Bar Flies - Metacortex Records",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/80/21/ff/8021ff77-ac94-8a8a-27ac-0aa2b2c60e44/mzaf_494579562129797817.plus.aac.p.m4a",
+        "evidenceUrl": "https://metacortexrecords.bandcamp.com/album/va-bar-flies",
+        "evidenceLabel": "VA BAR FLIES • Psycore. Publisher lists YAKAWRATH Speedy in Goa Gonzales (198 BPM) (6:10).",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1607486840",
+        "appleArtistId": "1227482362",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/speedy-in-goa-gonzales/1607486840",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Yakawrath"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:50.325Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/80/21/ff/8021ff77-ac94-8a8a-27ac-0aa2b2c60e44/mzaf_494579562129797817.plus.aac.p.m4a",
+          "sha256": "6cae6e1d722466307f0dbe7cda56411b1f9d1a5a4364193f966248f925ba11be",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c99eaa94848871a48ef66ae57f3eb7c3e6af7aa59fa0058b2ca0d15bd3dabc6a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1807986119983154,
+          "checkedAt": "2026-12-18T04:58:50.325Z",
+          "recordingId": "apple_music:1607487046",
+          "artist": "Yakawrath",
+          "song": "Speedy in Goa Gonzales",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/80/21/ff/8021ff77-ac94-8a8a-27ac-0aa2b2c60e44/mzaf_494579562129797817.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8af79ab6b05378ee261bc22cf46c8134f5232bbdfe8a9dbb1180ab3158c4afa5",
+          "playbackRate": 3
+        },
+        "metadataSha256": "c32dab7c08e0852c2fb29daacfeb510b9fdff007650760df43e8943fb953d84a",
+        "publisherSeconds": 370,
+        "publisherSha256": "0650f86529485880069e3903b533777e09710fd406ae369f6c48fbd0b2d5e6d0",
+        "publisherTrackUrl": "https://metacortexrecords.bandcamp.com/track/speedy-in-goa-gonzales-198-bpm",
+        "publisherCredit": "Speedy in Goa Gonzales (198 BPM)",
+        "publisherTempoText": "198.0",
+        "publisherBpm": 198
+      }
+    },
+    {
+      "row": {
+        "style": "psycore",
+        "artist": "Holographix",
+        "song": "Arabeat",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/16/60/de/1660dea9-114b-3f02-00a6-f6845ad34f68/mzaf_7376842108796040464.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/4b/9b/ec/4b9bec1e-472b-e5d9-3926-ad2196423727/cover.jpg/600x600bb.jpg",
+        "release_date": "2020-03-01",
+        "duration_sec": "359.739",
+        "artist_genre": "psycore",
+        "confidence": "high",
+        "genre_evidence_url": "https://metacortexrecords.bandcamp.com/album/va-bar-flies",
+        "source_url": "https://music.apple.com/us/album/arabeat/1607486840?i=1607487056&uo=4",
+        "recording_id": "apple_music:1607487056",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psycore",
+        "artist": "Holographix",
+        "song": "Arabeat",
+        "recordingUrl": "https://music.apple.com/us/album/arabeat/1607486840?i=1607487056&uo=4",
+        "recordingId": "apple_music:1607487056",
+        "provider": "apple_music",
+        "appleTrackId": "1607487056",
+        "releaseTitle": "V.A. Bar Flies - Metacortex Records",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/16/60/de/1660dea9-114b-3f02-00a6-f6845ad34f68/mzaf_7376842108796040464.plus.aac.p.m4a",
+        "evidenceUrl": "https://metacortexrecords.bandcamp.com/album/va-bar-flies",
+        "evidenceLabel": "VA BAR FLIES • Psycore. Publisher lists HOLOGRAPHIX Arabeat (200 BPM) (5:59).",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1607486840",
+        "appleArtistId": "648124030",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/arabeat/1607486840",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Holographix"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:56.032Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/16/60/de/1660dea9-114b-3f02-00a6-f6845ad34f68/mzaf_7376842108796040464.plus.aac.p.m4a",
+          "sha256": "df092852fb96e24499ecf77e11993a7258871a4e6553c6eb85e7c316838680d6",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c99eaa94848871a48ef66ae57f3eb7c3e6af7aa59fa0058b2ca0d15bd3dabc6a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1513253270341095,
+          "checkedAt": "2026-12-18T04:58:56.032Z",
+          "recordingId": "apple_music:1607487056",
+          "artist": "Holographix",
+          "song": "Arabeat",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/16/60/de/1660dea9-114b-3f02-00a6-f6845ad34f68/mzaf_7376842108796040464.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "45b1cf22cd1e3034a7930ca66a90314c8295f9156834cdc1d594eca7005f2675",
+          "playbackRate": 3
+        },
+        "metadataSha256": "c32dab7c08e0852c2fb29daacfeb510b9fdff007650760df43e8943fb953d84a",
+        "publisherSeconds": 359,
+        "publisherSha256": "0650f86529485880069e3903b533777e09710fd406ae369f6c48fbd0b2d5e6d0",
+        "publisherTrackUrl": "https://metacortexrecords.bandcamp.com/track/arabeat-200-bpm",
+        "publisherCredit": "Arabeat (200 BPM)",
+        "publisherTempoText": "200.0",
+        "publisherBpm": 200
+      }
+    },
+    {
+      "row": {
+        "style": "psycore",
+        "artist": "Dark Kine",
+        "song": "Dark Angel",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/2c/8c/6d/2c8c6d57-7431-eeb4-dfeb-99ae70f084ad/mzaf_8244708122807129247.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/4b/9b/ec/4b9bec1e-472b-e5d9-3926-ad2196423727/cover.jpg/600x600bb.jpg",
+        "release_date": "2020-03-01",
+        "duration_sec": "444.308",
+        "artist_genre": "psycore",
+        "confidence": "high",
+        "genre_evidence_url": "https://metacortexrecords.bandcamp.com/album/va-bar-flies",
+        "source_url": "https://music.apple.com/us/album/dark-angel/1607486840?i=1607487061&uo=4",
+        "recording_id": "apple_music:1607487061",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psycore",
+        "artist": "Dark Kine",
+        "song": "Dark Angel",
+        "recordingUrl": "https://music.apple.com/us/album/dark-angel/1607486840?i=1607487061&uo=4",
+        "recordingId": "apple_music:1607487061",
+        "provider": "apple_music",
+        "appleTrackId": "1607487061",
+        "releaseTitle": "V.A. Bar Flies - Metacortex Records",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/2c/8c/6d/2c8c6d57-7431-eeb4-dfeb-99ae70f084ad/mzaf_8244708122807129247.plus.aac.p.m4a",
+        "evidenceUrl": "https://metacortexrecords.bandcamp.com/album/va-bar-flies",
+        "evidenceLabel": "VA BAR FLIES • Psycore. Publisher lists DARK KINE Dark Angel (195 BPM) (7:24).",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1607486840",
+        "appleArtistId": "1412984381",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/dark-angel/1607486840",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dark Kine"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:58.047Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/2c/8c/6d/2c8c6d57-7431-eeb4-dfeb-99ae70f084ad/mzaf_8244708122807129247.plus.aac.p.m4a",
+          "sha256": "d9599571a64170db33d3a38c9fe8678f0cd0674d28ba624b4b13062601ef8d5e",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c99eaa94848871a48ef66ae57f3eb7c3e6af7aa59fa0058b2ca0d15bd3dabc6a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2741825829807962,
+          "checkedAt": "2026-12-18T04:58:58.047Z",
+          "recordingId": "apple_music:1607487061",
+          "artist": "Dark Kine",
+          "song": "Dark Angel",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/2c/8c/6d/2c8c6d57-7431-eeb4-dfeb-99ae70f084ad/mzaf_8244708122807129247.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "bc6c0b3d0b4db7abede1f02b31f5dcb136ff4bbb40063c092d71d3e3ba47f7f0",
+          "playbackRate": 3
+        },
+        "metadataSha256": "c32dab7c08e0852c2fb29daacfeb510b9fdff007650760df43e8943fb953d84a",
+        "publisherSeconds": 444,
+        "publisherSha256": "0650f86529485880069e3903b533777e09710fd406ae369f6c48fbd0b2d5e6d0",
+        "publisherTrackUrl": "https://metacortexrecords.bandcamp.com/track/dark-angel-195-bpm",
+        "publisherCredit": "Dark Angel (195 BPM)",
+        "publisherTempoText": "195.0",
+        "publisherBpm": 195
+      }
+    },
+    {
+      "row": {
+        "style": "psycore",
+        "artist": "Suirtoam & Tom Gotchi",
+        "song": "Lemonic Possession",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/dd/30/a4/dd30a432-9f6a-d39f-e042-a31d17d335ee/mzaf_16667673773191558281.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/4b/9b/ec/4b9bec1e-472b-e5d9-3926-ad2196423727/cover.jpg/600x600bb.jpg",
+        "release_date": "2020-03-01",
+        "duration_sec": "421.924",
+        "artist_genre": "psycore",
+        "confidence": "high",
+        "genre_evidence_url": "https://metacortexrecords.bandcamp.com/album/va-bar-flies",
+        "source_url": "https://music.apple.com/us/album/lemonic-possession/1607486840?i=1607487262&uo=4",
+        "recording_id": "apple_music:1607487262",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psycore",
+        "artist": "Suirtoam & Tom Gotchi",
+        "song": "Lemonic Possession",
+        "recordingUrl": "https://music.apple.com/us/album/lemonic-possession/1607486840?i=1607487262&uo=4",
+        "recordingId": "apple_music:1607487262",
+        "provider": "apple_music",
+        "appleTrackId": "1607487262",
+        "releaseTitle": "V.A. Bar Flies - Metacortex Records",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/dd/30/a4/dd30a432-9f6a-d39f-e042-a31d17d335ee/mzaf_16667673773191558281.plus.aac.p.m4a",
+        "evidenceUrl": "https://metacortexrecords.bandcamp.com/album/va-bar-flies",
+        "evidenceLabel": "VA BAR FLIES • Psycore. Publisher lists SUIRTOAM & TOM GOTCHI Lemonic Possession (190 BPM) (7:01).",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1607486840",
+        "appleArtistId": "1451140937",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/lemonic-possession/1607486840",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Suirtoam & Tom Gotchi"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:51.168Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/dd/30/a4/dd30a432-9f6a-d39f-e042-a31d17d335ee/mzaf_16667673773191558281.plus.aac.p.m4a",
+          "sha256": "0166e2b193b6b577bf92e62a4f99ce2cce53ebe29540c523eacc1543626d135c",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c99eaa94848871a48ef66ae57f3eb7c3e6af7aa59fa0058b2ca0d15bd3dabc6a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1543342429924124,
+          "checkedAt": "2026-12-18T04:58:51.168Z",
+          "recordingId": "apple_music:1607487262",
+          "artist": "Suirtoam & Tom Gotchi",
+          "song": "Lemonic Possession",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/dd/30/a4/dd30a432-9f6a-d39f-e042-a31d17d335ee/mzaf_16667673773191558281.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b29b385891d55420aaebda1a9ac4070d9a9e957b66ee4b0ceb781711116a077f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "c32dab7c08e0852c2fb29daacfeb510b9fdff007650760df43e8943fb953d84a",
+        "publisherSeconds": 421,
+        "publisherSha256": "0650f86529485880069e3903b533777e09710fd406ae369f6c48fbd0b2d5e6d0",
+        "publisherTrackUrl": "https://metacortexrecords.bandcamp.com/track/lemonic-possession-190-bpm",
+        "publisherCredit": "Lemonic Possession (190 BPM)",
+        "publisherTempoText": "190.0",
+        "publisherBpm": 190
+      }
+    },
+    {
+      "row": {
+        "style": "psycore",
+        "artist": "Daturon",
+        "song": "Orb",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/d9/f4/70/d9f47012-c589-3299-ffa1-637227396a78/mzaf_7920094894062499586.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/4b/9b/ec/4b9bec1e-472b-e5d9-3926-ad2196423727/cover.jpg/600x600bb.jpg",
+        "release_date": "2020-03-01",
+        "duration_sec": "393.846",
+        "artist_genre": "psycore",
+        "confidence": "high",
+        "genre_evidence_url": "https://metacortexrecords.bandcamp.com/album/va-bar-flies",
+        "source_url": "https://music.apple.com/us/album/orb/1607486840?i=1607487265&uo=4",
+        "recording_id": "apple_music:1607487265",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psycore",
+        "artist": "Daturon",
+        "song": "Orb",
+        "recordingUrl": "https://music.apple.com/us/album/orb/1607486840?i=1607487265&uo=4",
+        "recordingId": "apple_music:1607487265",
+        "provider": "apple_music",
+        "appleTrackId": "1607487265",
+        "releaseTitle": "V.A. Bar Flies - Metacortex Records",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/d9/f4/70/d9f47012-c589-3299-ffa1-637227396a78/mzaf_7920094894062499586.plus.aac.p.m4a",
+        "evidenceUrl": "https://metacortexrecords.bandcamp.com/album/va-bar-flies",
+        "evidenceLabel": "VA BAR FLIES • Psycore. Publisher lists DATURON ORB (195 BPM) (6:33).",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1607486840",
+        "appleArtistId": "1607487267",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/orb/1607486840",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Daturon"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:57.519Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/d9/f4/70/d9f47012-c589-3299-ffa1-637227396a78/mzaf_7920094894062499586.plus.aac.p.m4a",
+          "sha256": "54dd2c27c0f59faf78a4681cd2cb072ec9b844afe896698cbb717ca8fbaa2c0d",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c99eaa94848871a48ef66ae57f3eb7c3e6af7aa59fa0058b2ca0d15bd3dabc6a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.207945843992827,
+          "checkedAt": "2026-12-18T04:58:57.519Z",
+          "recordingId": "apple_music:1607487265",
+          "artist": "Daturon",
+          "song": "Orb",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/d9/f4/70/d9f47012-c589-3299-ffa1-637227396a78/mzaf_7920094894062499586.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "96f22296f74b46bb54c48e2152814c1e57cec147b9198c57d3d00ad244325a6d",
+          "playbackRate": 3
+        },
+        "metadataSha256": "c32dab7c08e0852c2fb29daacfeb510b9fdff007650760df43e8943fb953d84a",
+        "publisherSeconds": 393,
+        "publisherSha256": "0650f86529485880069e3903b533777e09710fd406ae369f6c48fbd0b2d5e6d0",
+        "publisherTrackUrl": "https://metacortexrecords.bandcamp.com/track/orb-195-bpm",
+        "publisherCredit": "ORB (195 BPM)",
+        "publisherTempoText": "195.0",
+        "publisherBpm": 195
+      }
+    },
+    {
+      "row": {
+        "style": "psycore",
+        "artist": "Dr Dom",
+        "song": "Abyss",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/23/61/a8/2361a836-c616-2216-215d-87428c43e83d/mzaf_2862855124670610226.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/4b/9b/ec/4b9bec1e-472b-e5d9-3926-ad2196423727/cover.jpg/600x600bb.jpg",
+        "release_date": "2020-03-01",
+        "duration_sec": "312.823",
+        "artist_genre": "psycore",
+        "confidence": "high",
+        "genre_evidence_url": "https://metacortexrecords.bandcamp.com/album/va-bar-flies",
+        "source_url": "https://music.apple.com/us/album/abyss/1607486840?i=1607487268&uo=4",
+        "recording_id": "apple_music:1607487268",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psycore",
+        "artist": "Dr Dom",
+        "song": "Abyss",
+        "recordingUrl": "https://music.apple.com/us/album/abyss/1607486840?i=1607487268&uo=4",
+        "recordingId": "apple_music:1607487268",
+        "provider": "apple_music",
+        "appleTrackId": "1607487268",
+        "releaseTitle": "V.A. Bar Flies - Metacortex Records",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/23/61/a8/2361a836-c616-2216-215d-87428c43e83d/mzaf_2862855124670610226.plus.aac.p.m4a",
+        "evidenceUrl": "https://metacortexrecords.bandcamp.com/album/va-bar-flies",
+        "evidenceLabel": "VA BAR FLIES • Psycore. Publisher lists DR.DOM Abyss (199 BPM) (5:12).",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1607486840",
+        "appleArtistId": "1435144736",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/abyss/1607486840",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dr Dom"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:59.274Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/23/61/a8/2361a836-c616-2216-215d-87428c43e83d/mzaf_2862855124670610226.plus.aac.p.m4a",
+          "sha256": "0a94555e9358f013baa2f162dac4cd0bab2b931cc751469827c05ae5c85b4305",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c99eaa94848871a48ef66ae57f3eb7c3e6af7aa59fa0058b2ca0d15bd3dabc6a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3532005449983235,
+          "checkedAt": "2026-12-18T04:58:59.274Z",
+          "recordingId": "apple_music:1607487268",
+          "artist": "Dr Dom",
+          "song": "Abyss",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/23/61/a8/2361a836-c616-2216-215d-87428c43e83d/mzaf_2862855124670610226.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f375ea4215d2b6035ef5c82ad4274fa81acc772ab1290f3da8633112037deab2",
+          "playbackRate": 3
+        },
+        "metadataSha256": "c32dab7c08e0852c2fb29daacfeb510b9fdff007650760df43e8943fb953d84a",
+        "publisherSeconds": 312,
+        "publisherSha256": "0650f86529485880069e3903b533777e09710fd406ae369f6c48fbd0b2d5e6d0",
+        "publisherTrackUrl": "https://metacortexrecords.bandcamp.com/track/abyss-199-bpm",
+        "publisherCredit": "Abyss (199 BPM)",
+        "publisherTempoText": "199.0",
+        "publisherBpm": 199
+      }
+    },
+    {
+      "row": {
+        "style": "psycore",
+        "artist": "Psykotropic & Surround Roots",
+        "song": "El juego de Pelota",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b5/c9/e8/b5c9e82e-ad69-3d64-de0f-a01fec8b8bc0/mzaf_17291230407672568477.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d6/fa/54/d6fa54d2-1b5a-33ed-095f-c942a70a71c0/cover.jpg/600x600bb.jpg",
+        "release_date": "2024-06-21",
+        "duration_sec": "495.413",
+        "artist_genre": "psycore",
+        "confidence": "high",
+        "genre_evidence_url": "https://horrordelic.bandcamp.com/album/monsters-of-darkness",
+        "source_url": "https://music.apple.com/us/album/el-juego-de-pelota/1751966535?i=1751966673&uo=4",
+        "recording_id": "apple_music:1751966673",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psycore",
+        "artist": "Psykotropic & Surround Roots",
+        "song": "El juego de Pelota",
+        "recordingUrl": "https://music.apple.com/us/album/el-juego-de-pelota/1751966535?i=1751966673&uo=4",
+        "recordingId": "apple_music:1751966673",
+        "provider": "apple_music",
+        "appleTrackId": "1751966673",
+        "releaseTitle": "Monsters of Darkness",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b5/c9/e8/b5c9e82e-ad69-3d64-de0f-a01fec8b8bc0/mzaf_17291230407672568477.plus.aac.p.m4a",
+        "evidenceUrl": "https://horrordelic.bandcamp.com/album/monsters-of-darkness",
+        "evidenceLabel": "Monsters of Darkness • Psycore. Publisher lists Psykotropic & Surround Roots - El juego de Pelota 226 (8:15).",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1751966535",
+        "appleArtistId": "1597627847",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/el-juego-de-pelota/1751966535",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Psykotropic & Surround Roots"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:30.737Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b5/c9/e8/b5c9e82e-ad69-3d64-de0f-a01fec8b8bc0/mzaf_17291230407672568477.plus.aac.p.m4a",
+          "sha256": "2cec05afd871d71279532480536dc25a5e2b5b222171a4620e4910a0b8c36f5b",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.011995,
+            "pcmBytes": 10588232
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1a27ce9f79f41420c451a4985c504872926561a48d5a69ed38e3b664d356907e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.4030357190314553,
+          "checkedAt": "2026-12-18T04:58:30.737Z",
+          "recordingId": "apple_music:1751966673",
+          "artist": "Psykotropic & Surround Roots",
+          "song": "El juego de Pelota",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b5/c9/e8/b5c9e82e-ad69-3d64-de0f-a01fec8b8bc0/mzaf_17291230407672568477.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ca8cf3cd2ff2f269596328a70925b57bcec36651ebcb7e50deea9635a8a4377d",
+          "playbackRate": 3
+        },
+        "metadataSha256": "41d49819886b5c9798e50a0560dfc8a84279de89b20bc7749eeb0b610b1b9fb9",
+        "publisherSeconds": 495,
+        "publisherSha256": "276977f684f0de8d3368348742b331f9cf3f7cc0493f8510ff7bf3827c452bb3",
+        "publisherTrackUrl": "https://horrordelic.bandcamp.com/track/psykotropic-surround-roots-el-juego-de-pelota-226",
+        "publisherCredit": "Psykotropic & Surround Roots - El juego de Pelota 226",
+        "publisherTempoText": "226.0",
+        "publisherBpm": 226
+      }
+    },
+    {
+      "row": {
+        "style": "psycore",
+        "artist": "Baba G",
+        "song": "Spirit Isomerisation",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/04/17/26/041726f4-ccb1-f922-7680-1741a1b54ece/mzaf_1584062401410812463.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d6/fa/54/d6fa54d2-1b5a-33ed-095f-c942a70a71c0/cover.jpg/600x600bb.jpg",
+        "release_date": "2024-06-21",
+        "duration_sec": "463.069",
+        "artist_genre": "psycore",
+        "confidence": "high",
+        "genre_evidence_url": "https://horrordelic.bandcamp.com/album/monsters-of-darkness",
+        "source_url": "https://music.apple.com/us/album/spirit-isomerisation/1751966535?i=1751966685&uo=4",
+        "recording_id": "apple_music:1751966685",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psycore",
+        "artist": "Baba G",
+        "song": "Spirit Isomerisation",
+        "recordingUrl": "https://music.apple.com/us/album/spirit-isomerisation/1751966535?i=1751966685&uo=4",
+        "recordingId": "apple_music:1751966685",
+        "provider": "apple_music",
+        "appleTrackId": "1751966685",
+        "releaseTitle": "Monsters of Darkness",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/04/17/26/041726f4-ccb1-f922-7680-1741a1b54ece/mzaf_1584062401410812463.plus.aac.p.m4a",
+        "evidenceUrl": "https://horrordelic.bandcamp.com/album/monsters-of-darkness",
+        "evidenceLabel": "Monsters of Darkness • Psycore. Publisher lists Baba G - Spirit isomerisation 280 (7:43).",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1751966535",
+        "appleArtistId": "159440339",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/spirit-isomerisation/1751966535",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Baba G"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:30.739Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/04/17/26/041726f4-ccb1-f922-7680-1741a1b54ece/mzaf_1584062401410812463.plus.aac.p.m4a",
+          "sha256": "c182bc2555af53228412c3dc7729a9e8c67c52b162a2d4834e0db6246f9e9f95",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.013696,
+            "pcmBytes": 10588832
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1a27ce9f79f41420c451a4985c504872926561a48d5a69ed38e3b664d356907e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1929701589689383,
+          "checkedAt": "2026-12-18T04:58:30.739Z",
+          "recordingId": "apple_music:1751966685",
+          "artist": "Baba G",
+          "song": "Spirit Isomerisation",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/04/17/26/041726f4-ccb1-f922-7680-1741a1b54ece/mzaf_1584062401410812463.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b8cf85aa239968263096f0d72f7815870238ae5374b58b02c1308a541599003b",
+          "playbackRate": 3
+        },
+        "metadataSha256": "41d49819886b5c9798e50a0560dfc8a84279de89b20bc7749eeb0b610b1b9fb9",
+        "publisherSeconds": 463,
+        "publisherSha256": "276977f684f0de8d3368348742b331f9cf3f7cc0493f8510ff7bf3827c452bb3",
+        "publisherTrackUrl": "https://horrordelic.bandcamp.com/track/baba-g-spirit-isomerisation-280",
+        "publisherCredit": "Baba G - Spirit isomerisation 280",
+        "publisherTempoText": "280.0",
+        "publisherBpm": 280
+      }
+    },
+    {
+      "row": {
+        "style": "psycore",
+        "artist": "The Antipriest",
+        "song": "Music for the Immortal",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/71/ce/b8/71ceb801-ba12-d09c-ca0b-7b7c362e19ce/mzaf_10223321607066767833.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ab/b5/d9/abb5d973-529b-3118-a7d3-023700af3cb5/cover.jpg/600x600bb.jpg",
+        "release_date": "2025-05-03",
+        "duration_sec": "773.525",
+        "artist_genre": "psycore",
+        "confidence": "high",
+        "genre_evidence_url": "https://horrordelic.bandcamp.com/album/take-me-home-mother-of-datura-tribute",
+        "source_url": "https://music.apple.com/us/album/music-for-the-immortal/1812049272?i=1812049611&uo=4",
+        "recording_id": "apple_music:1812049611",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psycore",
+        "artist": "The Antipriest",
+        "song": "Music for the Immortal",
+        "recordingUrl": "https://music.apple.com/us/album/music-for-the-immortal/1812049272?i=1812049611&uo=4",
+        "recordingId": "apple_music:1812049611",
+        "provider": "apple_music",
+        "appleTrackId": "1812049611",
+        "releaseTitle": "Take Me Home (Mother of Datura Tribute)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/71/ce/b8/71ceb801-ba12-d09c-ca0b-7b7c362e19ce/mzaf_10223321607066767833.plus.aac.p.m4a",
+        "evidenceUrl": "https://horrordelic.bandcamp.com/album/take-me-home-mother-of-datura-tribute",
+        "evidenceLabel": "Take Me Home (Mother of Datura tribute) • Psycore. Publisher lists The Antipriest - Music for the immortal 278 (12:53).",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1812049272",
+        "appleArtistId": "1812049612",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/music-for-the-immortal/1812049272",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "The Antipriest"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:43.135Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/71/ce/b8/71ceb801-ba12-d09c-ca0b-7b7c362e19ce/mzaf_10223321607066767833.plus.aac.p.m4a",
+          "sha256": "058b8134bf70af33be6728c46bf718a2ec927cf447d095f8960dd0c41d32335d",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.006893,
+            "pcmBytes": 10586432
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bf37539fe61d1c7df1db9e5546c86bd71a61eeb307f8b302f849744fa1bd0ff6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3747489089920735,
+          "checkedAt": "2026-12-18T04:58:43.135Z",
+          "recordingId": "apple_music:1812049611",
+          "artist": "The Antipriest",
+          "song": "Music for the Immortal",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/71/ce/b8/71ceb801-ba12-d09c-ca0b-7b7c362e19ce/mzaf_10223321607066767833.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "08e53870f21b8737941a482a29e25192b88070517909f544a90e25c8339cbff3",
+          "playbackRate": 3
+        },
+        "metadataSha256": "36785e442b5f6f00ec965cf97c059299488895d8714184da4a18e933ecc78134",
+        "publisherSeconds": 773,
+        "publisherSha256": "da02affe14125a8b031d43dee661d857afff49163473999c9d2b0f425e1408d3",
+        "publisherTrackUrl": "https://horrordelic.bandcamp.com/track/the-antipriest-music-for-the-immortal-278",
+        "publisherCredit": "The Antipriest - Music for the immortal 278",
+        "publisherTempoText": "278.0",
+        "publisherBpm": 278
+      }
+    },
+    {
+      "row": {
+        "style": "psycore",
+        "artist": "Belegur",
+        "song": "Insomniac Night",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b5/19/a9/b519a980-1c29-9ae1-9c3e-2c77f9179cb2/mzaf_5639716452947839664.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ab/b5/d9/abb5d973-529b-3118-a7d3-023700af3cb5/cover.jpg/600x600bb.jpg",
+        "release_date": "2025-05-03",
+        "duration_sec": "427.479",
+        "artist_genre": "psycore",
+        "confidence": "high",
+        "genre_evidence_url": "https://horrordelic.bandcamp.com/album/take-me-home-mother-of-datura-tribute",
+        "source_url": "https://music.apple.com/us/album/insomniac-night/1812049272?i=1812049614&uo=4",
+        "recording_id": "apple_music:1812049614",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psycore",
+        "artist": "Belegur",
+        "song": "Insomniac Night",
+        "recordingUrl": "https://music.apple.com/us/album/insomniac-night/1812049272?i=1812049614&uo=4",
+        "recordingId": "apple_music:1812049614",
+        "provider": "apple_music",
+        "appleTrackId": "1812049614",
+        "releaseTitle": "Take Me Home (Mother of Datura Tribute)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b5/19/a9/b519a980-1c29-9ae1-9c3e-2c77f9179cb2/mzaf_5639716452947839664.plus.aac.p.m4a",
+        "evidenceUrl": "https://horrordelic.bandcamp.com/album/take-me-home-mother-of-datura-tribute",
+        "evidenceLabel": "Take Me Home (Mother of Datura tribute) • Psycore. Publisher lists Belegur - Insomniac Night 210 (7:07).",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1812049272",
+        "appleArtistId": "1774012796",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/insomniac-night/1812049272",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Belegur"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:43.163Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b5/19/a9/b519a980-1c29-9ae1-9c3e-2c77f9179cb2/mzaf_5639716452947839664.plus.aac.p.m4a",
+          "sha256": "69250cf8f8aa1ce1d6f1319a3effde99dd7b0e96f11f7a5034c07cbd22a40f2c",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.017982,
+            "pcmBytes": 10590344
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bf37539fe61d1c7df1db9e5546c86bd71a61eeb307f8b302f849744fa1bd0ff6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2078923649862032,
+          "checkedAt": "2026-12-18T04:58:43.163Z",
+          "recordingId": "apple_music:1812049614",
+          "artist": "Belegur",
+          "song": "Insomniac Night",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b5/19/a9/b519a980-1c29-9ae1-9c3e-2c77f9179cb2/mzaf_5639716452947839664.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e704db4560094537e3b39bfc4b8e7c0979edf009b407f229a9ba22e3ceef4afb",
+          "playbackRate": 3
+        },
+        "metadataSha256": "36785e442b5f6f00ec965cf97c059299488895d8714184da4a18e933ecc78134",
+        "publisherSeconds": 427,
+        "publisherSha256": "da02affe14125a8b031d43dee661d857afff49163473999c9d2b0f425e1408d3",
+        "publisherTrackUrl": "https://horrordelic.bandcamp.com/track/belegur-insomniac-night-210",
+        "publisherCredit": "Belegur - Insomniac Night 210",
+        "publisherTempoText": "210.0",
+        "publisherBpm": 210
+      }
+    },
+    {
+      "row": {
+        "style": "psycore",
+        "artist": "Ego Eraser",
+        "song": "Fear Is a Mind Killer",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6f/bc/a7/6fbca7bb-b7d2-5b96-dd14-8cd104f45fb3/mzaf_11631599830552742105.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ab/b5/d9/abb5d973-529b-3118-a7d3-023700af3cb5/cover.jpg/600x600bb.jpg",
+        "release_date": "2025-05-03",
+        "duration_sec": "756.18",
+        "artist_genre": "psycore",
+        "confidence": "high",
+        "genre_evidence_url": "https://horrordelic.bandcamp.com/album/take-me-home-mother-of-datura-tribute",
+        "source_url": "https://music.apple.com/us/album/fear-is-a-mind-killer/1812049272?i=1812049615&uo=4",
+        "recording_id": "apple_music:1812049615",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psycore",
+        "artist": "Ego Eraser",
+        "song": "Fear Is a Mind Killer",
+        "recordingUrl": "https://music.apple.com/us/album/fear-is-a-mind-killer/1812049272?i=1812049615&uo=4",
+        "recordingId": "apple_music:1812049615",
+        "provider": "apple_music",
+        "appleTrackId": "1812049615",
+        "releaseTitle": "Take Me Home (Mother of Datura Tribute)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6f/bc/a7/6fbca7bb-b7d2-5b96-dd14-8cd104f45fb3/mzaf_11631599830552742105.plus.aac.p.m4a",
+        "evidenceUrl": "https://horrordelic.bandcamp.com/album/take-me-home-mother-of-datura-tribute",
+        "evidenceLabel": "Take Me Home (Mother of Datura tribute) • Psycore. Publisher lists Ego Eraser - Fear is a Mind Killer 206,3 (12:36).",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1812049272",
+        "appleArtistId": "1805838539",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/fear-is-a-mind-killer/1812049272",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ego Eraser"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:44.791Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6f/bc/a7/6fbca7bb-b7d2-5b96-dd14-8cd104f45fb3/mzaf_11631599830552742105.plus.aac.p.m4a",
+          "sha256": "af8d4f953c8ed7fbc00738180be36c4f4333dadac64181bc43434dcb9b4e9388",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.020771,
+            "pcmBytes": 10591328
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bf37539fe61d1c7df1db9e5546c86bd71a61eeb307f8b302f849744fa1bd0ff6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.20044749100645,
+          "checkedAt": "2026-12-18T04:58:44.791Z",
+          "recordingId": "apple_music:1812049615",
+          "artist": "Ego Eraser",
+          "song": "Fear Is a Mind Killer",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6f/bc/a7/6fbca7bb-b7d2-5b96-dd14-8cd104f45fb3/mzaf_11631599830552742105.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1545625f1c71470a403d45fe7a6230b0886d4165b1e07104b521fc774a5660f9",
+          "playbackRate": 3
+        },
+        "metadataSha256": "36785e442b5f6f00ec965cf97c059299488895d8714184da4a18e933ecc78134",
+        "publisherSeconds": 756,
+        "publisherSha256": "da02affe14125a8b031d43dee661d857afff49163473999c9d2b0f425e1408d3",
+        "publisherTrackUrl": "https://horrordelic.bandcamp.com/track/ego-eraser-fear-is-a-mind-killer-2063",
+        "publisherCredit": "Ego Eraser - Fear is a Mind Killer 206,3",
+        "publisherTempoText": "206.3"
+      }
+    },
+    {
+      "row": {
+        "style": "psycore",
+        "artist": "Jonny Crash",
+        "song": "Voices in My Head",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/85/7d/48/857d486f-fa14-14db-ab1f-e095a1f299e7/mzaf_4046180683146969486.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ab/b5/d9/abb5d973-529b-3118-a7d3-023700af3cb5/cover.jpg/600x600bb.jpg",
+        "release_date": "2025-05-03",
+        "duration_sec": "532.364",
+        "artist_genre": "psycore",
+        "confidence": "high",
+        "genre_evidence_url": "https://horrordelic.bandcamp.com/album/take-me-home-mother-of-datura-tribute",
+        "source_url": "https://music.apple.com/us/album/voices-in-my-head/1812049272?i=1812049617&uo=4",
+        "recording_id": "apple_music:1812049617",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psycore",
+        "artist": "Jonny Crash",
+        "song": "Voices in My Head",
+        "recordingUrl": "https://music.apple.com/us/album/voices-in-my-head/1812049272?i=1812049617&uo=4",
+        "recordingId": "apple_music:1812049617",
+        "provider": "apple_music",
+        "appleTrackId": "1812049617",
+        "releaseTitle": "Take Me Home (Mother of Datura Tribute)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/85/7d/48/857d486f-fa14-14db-ab1f-e095a1f299e7/mzaf_4046180683146969486.plus.aac.p.m4a",
+        "evidenceUrl": "https://horrordelic.bandcamp.com/album/take-me-home-mother-of-datura-tribute",
+        "evidenceLabel": "Take Me Home (Mother of Datura tribute) • Psycore. Publisher lists Jonny Crash - Voices In My Head 220 (8:52).",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1812049272",
+        "appleArtistId": "1407869963",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/voices-in-my-head/1812049272",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Jonny Crash"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:45.945Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/85/7d/48/857d486f-fa14-14db-ab1f-e095a1f299e7/mzaf_4046180683146969486.plus.aac.p.m4a",
+          "sha256": "4ebb796f490948b1109eb80730226b40c50cb3e5eb8fdb9341b9021980f7a34c",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.00771,
+            "pcmBytes": 10586720
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bf37539fe61d1c7df1db9e5546c86bd71a61eeb307f8b302f849744fa1bd0ff6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3631595139667283,
+          "checkedAt": "2026-12-18T04:58:45.945Z",
+          "recordingId": "apple_music:1812049617",
+          "artist": "Jonny Crash",
+          "song": "Voices in My Head",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/85/7d/48/857d486f-fa14-14db-ab1f-e095a1f299e7/mzaf_4046180683146969486.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c7c185aa5f05813254cb8b6c00598de263b1f50a281c8ed952565a1f07dbf168",
+          "playbackRate": 3
+        },
+        "metadataSha256": "36785e442b5f6f00ec965cf97c059299488895d8714184da4a18e933ecc78134",
+        "publisherSeconds": 532,
+        "publisherSha256": "da02affe14125a8b031d43dee661d857afff49163473999c9d2b0f425e1408d3",
+        "publisherTrackUrl": "https://horrordelic.bandcamp.com/track/jonny-crash-voices-in-my-head-220",
+        "publisherCredit": "Jonny Crash - Voices In My Head 220",
+        "publisherTempoText": "220.0",
+        "publisherBpm": 220
+      }
+    },
+    {
+      "row": {
+        "style": "psycore",
+        "artist": "Kataklyzma",
+        "song": "Pain Is the Answer",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/be/15/46/be154620-42a8-8333-04b6-edcff010b690/mzaf_4144425364033728673.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ab/b5/d9/abb5d973-529b-3118-a7d3-023700af3cb5/cover.jpg/600x600bb.jpg",
+        "release_date": "2025-05-03",
+        "duration_sec": "477.42",
+        "artist_genre": "psycore",
+        "confidence": "high",
+        "genre_evidence_url": "https://horrordelic.bandcamp.com/album/take-me-home-mother-of-datura-tribute",
+        "source_url": "https://music.apple.com/us/album/pain-is-the-answer/1812049272?i=1812049619&uo=4",
+        "recording_id": "apple_music:1812049619",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psycore",
+        "artist": "Kataklyzma",
+        "song": "Pain Is the Answer",
+        "recordingUrl": "https://music.apple.com/us/album/pain-is-the-answer/1812049272?i=1812049619&uo=4",
+        "recordingId": "apple_music:1812049619",
+        "provider": "apple_music",
+        "appleTrackId": "1812049619",
+        "releaseTitle": "Take Me Home (Mother of Datura Tribute)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/be/15/46/be154620-42a8-8333-04b6-edcff010b690/mzaf_4144425364033728673.plus.aac.p.m4a",
+        "evidenceUrl": "https://horrordelic.bandcamp.com/album/take-me-home-mother-of-datura-tribute",
+        "evidenceLabel": "Take Me Home (Mother of Datura tribute) • Psycore. Publisher lists Kataklyzma - Pain is the answer 250 (7:57).",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1812049272",
+        "appleArtistId": "1661541604",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/pain-is-the-answer/1812049272",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kataklyzma"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:46.878Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/be/15/46/be154620-42a8-8333-04b6-edcff010b690/mzaf_4144425364033728673.plus.aac.p.m4a",
+          "sha256": "530b7325f4f75dcea696213bcf5408d54069783d3f23cdee2a2d79445dedea7c",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.002902,
+            "pcmBytes": 10585024
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bf37539fe61d1c7df1db9e5546c86bd71a61eeb307f8b302f849744fa1bd0ff6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3439084869794664,
+          "checkedAt": "2026-12-18T04:58:46.878Z",
+          "recordingId": "apple_music:1812049619",
+          "artist": "Kataklyzma",
+          "song": "Pain Is the Answer",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/be/15/46/be154620-42a8-8333-04b6-edcff010b690/mzaf_4144425364033728673.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "052c231b39e913574395787e3202f786e2dff986714b6de1ad42cb4b81e07cb3",
+          "playbackRate": 3
+        },
+        "metadataSha256": "36785e442b5f6f00ec965cf97c059299488895d8714184da4a18e933ecc78134",
+        "publisherSeconds": 477,
+        "publisherSha256": "da02affe14125a8b031d43dee661d857afff49163473999c9d2b0f425e1408d3",
+        "publisherTrackUrl": "https://horrordelic.bandcamp.com/track/kataklyzma-pain-is-the-answer-250",
+        "publisherCredit": "Kataklyzma - Pain is the answer 250",
+        "publisherTempoText": "250.0",
+        "publisherBpm": 250
+      }
+    },
+    {
+      "row": {
+        "style": "psycore",
+        "artist": "Mother of Valar",
+        "song": "Between Realms",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ff/87/52/ff875261-e320-68be-d882-8faf20721495/mzaf_14185699392842940285.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ab/b5/d9/abb5d973-529b-3118-a7d3-023700af3cb5/cover.jpg/600x600bb.jpg",
+        "release_date": "2025-05-03",
+        "duration_sec": "540.001",
+        "artist_genre": "psycore",
+        "confidence": "high",
+        "genre_evidence_url": "https://horrordelic.bandcamp.com/album/take-me-home-mother-of-datura-tribute",
+        "source_url": "https://music.apple.com/us/album/between-realms/1812049272?i=1812049625&uo=4",
+        "recording_id": "apple_music:1812049625",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psycore",
+        "artist": "Mother of Valar",
+        "song": "Between Realms",
+        "recordingUrl": "https://music.apple.com/us/album/between-realms/1812049272?i=1812049625&uo=4",
+        "recordingId": "apple_music:1812049625",
+        "provider": "apple_music",
+        "appleTrackId": "1812049625",
+        "releaseTitle": "Take Me Home (Mother of Datura Tribute)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ff/87/52/ff875261-e320-68be-d882-8faf20721495/mzaf_14185699392842940285.plus.aac.p.m4a",
+        "evidenceUrl": "https://horrordelic.bandcamp.com/album/take-me-home-mother-of-datura-tribute",
+        "evidenceLabel": "Take Me Home (Mother of Datura tribute) • Psycore. Publisher lists Mother of Valar - Between Realms - 227 (9:00).",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1812049272",
+        "appleArtistId": "1785799325",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/between-realms/1812049272",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Mother of Valar"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:48.162Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ff/87/52/ff875261-e320-68be-d882-8faf20721495/mzaf_14185699392842940285.plus.aac.p.m4a",
+          "sha256": "80dca8baafd176642162c4b4b56f5e8a9679a9fd2130be9769efb7534085e543",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.001542,
+            "pcmBytes": 10584544
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bf37539fe61d1c7df1db9e5546c86bd71a61eeb307f8b302f849744fa1bd0ff6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.333776393000434,
+          "checkedAt": "2026-12-18T04:58:48.162Z",
+          "recordingId": "apple_music:1812049625",
+          "artist": "Mother of Valar",
+          "song": "Between Realms",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ff/87/52/ff875261-e320-68be-d882-8faf20721495/mzaf_14185699392842940285.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ff08c9ab0c36fb544daf9a07e6390cbbb52ab7a924b6c28d18f86dcf6f40e9e0",
+          "playbackRate": 3
+        },
+        "metadataSha256": "36785e442b5f6f00ec965cf97c059299488895d8714184da4a18e933ecc78134",
+        "publisherSeconds": 540,
+        "publisherSha256": "da02affe14125a8b031d43dee661d857afff49163473999c9d2b0f425e1408d3",
+        "publisherTrackUrl": "https://horrordelic.bandcamp.com/track/mother-of-valar-between-realms-227",
+        "publisherCredit": "Mother of Valar - Between Realms - 227",
+        "publisherTempoText": "227.0",
+        "publisherBpm": 227
+      }
+    },
+    {
+      "row": {
+        "style": "psycore",
+        "artist": "Psycholouis",
+        "song": "Odödligt Mörker",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/14/ae/2e/14ae2e58-088b-3c29-7e6b-3dba639db27c/mzaf_7613944762211734741.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ab/b5/d9/abb5d973-529b-3118-a7d3-023700af3cb5/cover.jpg/600x600bb.jpg",
+        "release_date": "2025-05-03",
+        "duration_sec": "637.935",
+        "artist_genre": "psycore",
+        "confidence": "high",
+        "genre_evidence_url": "https://horrordelic.bandcamp.com/album/take-me-home-mother-of-datura-tribute",
+        "source_url": "https://music.apple.com/us/album/od%C3%B6dligt-m%C3%B6rker/1812049272?i=1812049630&uo=4",
+        "recording_id": "apple_music:1812049630",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psycore",
+        "artist": "Psycholouis",
+        "song": "Odödligt Mörker",
+        "recordingUrl": "https://music.apple.com/us/album/od%C3%B6dligt-m%C3%B6rker/1812049272?i=1812049630&uo=4",
+        "recordingId": "apple_music:1812049630",
+        "provider": "apple_music",
+        "appleTrackId": "1812049630",
+        "releaseTitle": "Take Me Home (Mother of Datura Tribute)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/14/ae/2e/14ae2e58-088b-3c29-7e6b-3dba639db27c/mzaf_7613944762211734741.plus.aac.p.m4a",
+        "evidenceUrl": "https://horrordelic.bandcamp.com/album/take-me-home-mother-of-datura-tribute",
+        "evidenceLabel": "Take Me Home (Mother of Datura tribute) • Psycore. Publisher lists Psycholouis - Odödligt Mörker 232 (10:37).",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1812049272",
+        "appleArtistId": "1651682142",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/od%C3%B6dligt-m%C3%B6rker/1812049272",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Psycholouis"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:48.516Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/14/ae/2e/14ae2e58-088b-3c29-7e6b-3dba639db27c/mzaf_7613944762211734741.plus.aac.p.m4a",
+          "sha256": "7b0a679800ec839371192ce7abe38dcad31c559e4ef2e53397fcb0c0bc398c5e",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.018866,
+            "pcmBytes": 10590656
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bf37539fe61d1c7df1db9e5546c86bd71a61eeb307f8b302f849744fa1bd0ff6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3889875229981206,
+          "checkedAt": "2026-12-18T04:58:48.516Z",
+          "recordingId": "apple_music:1812049630",
+          "artist": "Psycholouis",
+          "song": "Odödligt Mörker",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/14/ae/2e/14ae2e58-088b-3c29-7e6b-3dba639db27c/mzaf_7613944762211734741.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e9aa1c56c269f2bfe74a537927d2773de5bd980d1f6045e8aa8b080b97af015a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "36785e442b5f6f00ec965cf97c059299488895d8714184da4a18e933ecc78134",
+        "publisherSeconds": 637,
+        "publisherSha256": "da02affe14125a8b031d43dee661d857afff49163473999c9d2b0f425e1408d3",
+        "publisherTrackUrl": "https://horrordelic.bandcamp.com/track/psycholouis-od-dligt-m-rker-232",
+        "publisherCredit": "Psycholouis - Odödligt Mörker 232",
+        "publisherTempoText": "232.0",
+        "publisherBpm": 232
+      }
+    },
+    {
+      "row": {
+        "style": "psycore",
+        "artist": "Necromorph Project",
+        "song": "Haunted Village",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1f/76/8e/1f768e12-1cae-424f-340c-c67df1b28dea/mzaf_6077466568887891762.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ab/87/40/ab874062-054a-b6cc-de81-5c23b528c65d/cover.jpg/600x600bb.jpg",
+        "release_date": "2025-07-28",
+        "duration_sec": "314.969",
+        "artist_genre": "psycore",
+        "confidence": "high",
+        "genre_evidence_url": "https://horrordelic.bandcamp.com/album/parallel-obscurity-volume-1",
+        "source_url": "https://music.apple.com/us/album/haunted-village/1829422473?i=1829422479&uo=4",
+        "recording_id": "apple_music:1829422479",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psycore",
+        "artist": "Necromorph Project",
+        "song": "Haunted Village",
+        "recordingUrl": "https://music.apple.com/us/album/haunted-village/1829422473?i=1829422479&uo=4",
+        "recordingId": "apple_music:1829422479",
+        "provider": "apple_music",
+        "appleTrackId": "1829422479",
+        "releaseTitle": "Parallel Obscurity: Volume 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1f/76/8e/1f768e12-1cae-424f-340c-c67df1b28dea/mzaf_6077466568887891762.plus.aac.p.m4a",
+        "evidenceUrl": "https://horrordelic.bandcamp.com/album/parallel-obscurity-volume-1",
+        "evidenceLabel": "Parallel Obscurity - Volume 1 • Psycore. Publisher lists Necromorph Project - Haunted Village 208,8 (5:14).",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1829422473",
+        "appleArtistId": "1791794249",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/haunted-village/1829422473",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Necromorph Project"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:31.642Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1f/76/8e/1f768e12-1cae-424f-340c-c67df1b28dea/mzaf_6077466568887891762.plus.aac.p.m4a",
+          "sha256": "1bdd244a6fc6720e363d24d4487b8bffc2d1338444fd8644fe831e59714b2b22",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.011701,
+            "pcmBytes": 10588128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "fee076477726b8ea5e24eb6661610588406ffbbb41d35bbf8a93c43d104340b9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1791642079737263,
+          "checkedAt": "2026-12-18T04:58:31.642Z",
+          "recordingId": "apple_music:1829422479",
+          "artist": "Necromorph Project",
+          "song": "Haunted Village",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1f/76/8e/1f768e12-1cae-424f-340c-c67df1b28dea/mzaf_6077466568887891762.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "af13cdc2b217458ae83226d47535dba966852e152e463b7e8f12a6c38aa99063",
+          "playbackRate": 3
+        },
+        "metadataSha256": "aefe9c775453a169c29eb82510efe53eb6b76168ca895b29830b12e0b8d56ff5",
+        "publisherSeconds": 314,
+        "publisherSha256": "a93a4bea6dac391a304350260f60dec2dc94317598e0a00e3180b6672c4c56c9",
+        "publisherTrackUrl": "https://horrordelic.bandcamp.com/track/necromorph-project-haunted-village-2088",
+        "publisherCredit": "Necromorph Project - Haunted Village 208,8",
+        "publisherTempoText": "208.8"
+      }
+    },
+    {
+      "row": {
+        "style": "psycore",
+        "artist": "Cygnus",
+        "song": "Berserker",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/12/3d/49/123d49cb-397a-13ae-d9c1-824e32acf8fd/mzaf_15027111923723521776.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ab/87/40/ab874062-054a-b6cc-de81-5c23b528c65d/cover.jpg/600x600bb.jpg",
+        "release_date": "2025-07-28",
+        "duration_sec": "380.533",
+        "artist_genre": "psycore",
+        "confidence": "high",
+        "genre_evidence_url": "https://horrordelic.bandcamp.com/album/parallel-obscurity-volume-1",
+        "source_url": "https://music.apple.com/us/album/berserker/1829422473?i=1829422481&uo=4",
+        "recording_id": "apple_music:1829422481",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psycore",
+        "artist": "Cygnus",
+        "song": "Berserker",
+        "recordingUrl": "https://music.apple.com/us/album/berserker/1829422473?i=1829422481&uo=4",
+        "recordingId": "apple_music:1829422481",
+        "provider": "apple_music",
+        "appleTrackId": "1829422481",
+        "releaseTitle": "Parallel Obscurity: Volume 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/12/3d/49/123d49cb-397a-13ae-d9c1-824e32acf8fd/mzaf_15027111923723521776.plus.aac.p.m4a",
+        "evidenceUrl": "https://horrordelic.bandcamp.com/album/parallel-obscurity-volume-1",
+        "evidenceLabel": "Parallel Obscurity - Volume 1 • Psycore. Publisher lists Cygnus - Berserker 175 (6:20).",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1829422473",
+        "appleArtistId": "127074498",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/berserker/1829422473",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Cygnus"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:34.896Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/12/3d/49/123d49cb-397a-13ae-d9c1-824e32acf8fd/mzaf_15027111923723521776.plus.aac.p.m4a",
+          "sha256": "181c14833fe0a25074399169ac02a35cd9b0f926fd25fe94e5b572f041561a30",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.006984,
+            "pcmBytes": 10586464
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "fee076477726b8ea5e24eb6661610588406ffbbb41d35bbf8a93c43d104340b9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.21401132898647,
+          "checkedAt": "2026-12-18T04:58:34.896Z",
+          "recordingId": "apple_music:1829422481",
+          "artist": "Cygnus",
+          "song": "Berserker",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/12/3d/49/123d49cb-397a-13ae-d9c1-824e32acf8fd/mzaf_15027111923723521776.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "bda638d7ec0e7859f07b93f67a46bcfb45f2c6964c22ab4579a49429b0b815b6",
+          "playbackRate": 3
+        },
+        "metadataSha256": "aefe9c775453a169c29eb82510efe53eb6b76168ca895b29830b12e0b8d56ff5",
+        "publisherSeconds": 380,
+        "publisherSha256": "a93a4bea6dac391a304350260f60dec2dc94317598e0a00e3180b6672c4c56c9",
+        "publisherTrackUrl": "https://horrordelic.bandcamp.com/track/cygnus-berserker-175",
+        "publisherCredit": "Cygnus - Berserker 175",
+        "publisherTempoText": "175.0",
+        "publisherBpm": 175
+      }
+    },
+    {
+      "row": {
+        "style": "psycore",
+        "artist": "Odoxis",
+        "song": "Spirit Summon",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/af/b4/f0/afb4f033-aabf-b78a-1f03-b779aee286b6/mzaf_8200188824492155418.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ab/87/40/ab874062-054a-b6cc-de81-5c23b528c65d/cover.jpg/600x600bb.jpg",
+        "release_date": "2025-07-28",
+        "duration_sec": "537.106",
+        "artist_genre": "psycore",
+        "confidence": "high",
+        "genre_evidence_url": "https://horrordelic.bandcamp.com/album/parallel-obscurity-volume-1",
+        "source_url": "https://music.apple.com/us/album/spirit-summon/1829422473?i=1829422484&uo=4",
+        "recording_id": "apple_music:1829422484",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psycore",
+        "artist": "Odoxis",
+        "song": "Spirit Summon",
+        "recordingUrl": "https://music.apple.com/us/album/spirit-summon/1829422473?i=1829422484&uo=4",
+        "recordingId": "apple_music:1829422484",
+        "provider": "apple_music",
+        "appleTrackId": "1829422484",
+        "releaseTitle": "Parallel Obscurity: Volume 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/af/b4/f0/afb4f033-aabf-b78a-1f03-b779aee286b6/mzaf_8200188824492155418.plus.aac.p.m4a",
+        "evidenceUrl": "https://horrordelic.bandcamp.com/album/parallel-obscurity-volume-1",
+        "evidenceLabel": "Parallel Obscurity - Volume 1 • Psycore. Publisher lists Odoxis - Spirit Summon 203 (8:57).",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1829422473",
+        "appleArtistId": "1791794242",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/spirit-summon/1829422473",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Odoxis"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:33.204Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/af/b4/f0/afb4f033-aabf-b78a-1f03-b779aee286b6/mzaf_8200188824492155418.plus.aac.p.m4a",
+          "sha256": "abe8e2c33fcd7d77ae993aadfca193cab5c720f77cf0159d1e04d479b01a22cc",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.002993,
+            "pcmBytes": 10585056
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "fee076477726b8ea5e24eb6661610588406ffbbb41d35bbf8a93c43d104340b9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2432792159675703,
+          "checkedAt": "2026-12-18T04:58:33.204Z",
+          "recordingId": "apple_music:1829422484",
+          "artist": "Odoxis",
+          "song": "Spirit Summon",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/af/b4/f0/afb4f033-aabf-b78a-1f03-b779aee286b6/mzaf_8200188824492155418.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ed93afe0ec39e4cfdc0f2eac9d493e0040899cdedd37f1e318f88aae2b5a34fe",
+          "playbackRate": 3
+        },
+        "metadataSha256": "aefe9c775453a169c29eb82510efe53eb6b76168ca895b29830b12e0b8d56ff5",
+        "publisherSeconds": 537,
+        "publisherSha256": "a93a4bea6dac391a304350260f60dec2dc94317598e0a00e3180b6672c4c56c9",
+        "publisherTrackUrl": "https://horrordelic.bandcamp.com/track/odoxis-spirit-summon-203",
+        "publisherCredit": "Odoxis - Spirit Summon 203",
+        "publisherTempoText": "203.0",
+        "publisherBpm": 203
+      }
+    },
+    {
+      "row": {
+        "style": "psycore",
+        "artist": "Oddfog",
+        "song": "Delicious Rage",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/90/23/5f/90235f2d-f24f-37a9-1f44-139b5250339a/mzaf_15935002028582377721.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ab/87/40/ab874062-054a-b6cc-de81-5c23b528c65d/cover.jpg/600x600bb.jpg",
+        "release_date": "2025-07-28",
+        "duration_sec": "649.378",
+        "artist_genre": "psycore",
+        "confidence": "high",
+        "genre_evidence_url": "https://horrordelic.bandcamp.com/album/parallel-obscurity-volume-1",
+        "source_url": "https://music.apple.com/us/album/delicious-rage/1829422473?i=1829422485&uo=4",
+        "recording_id": "apple_music:1829422485",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psycore",
+        "artist": "Oddfog",
+        "song": "Delicious Rage",
+        "recordingUrl": "https://music.apple.com/us/album/delicious-rage/1829422473?i=1829422485&uo=4",
+        "recordingId": "apple_music:1829422485",
+        "provider": "apple_music",
+        "appleTrackId": "1829422485",
+        "releaseTitle": "Parallel Obscurity: Volume 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/90/23/5f/90235f2d-f24f-37a9-1f44-139b5250339a/mzaf_15935002028582377721.plus.aac.p.m4a",
+        "evidenceUrl": "https://horrordelic.bandcamp.com/album/parallel-obscurity-volume-1",
+        "evidenceLabel": "Parallel Obscurity - Volume 1 • Psycore. Publisher lists Oddfog - Delicious Rage 210 (10:49).",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1829422473",
+        "appleArtistId": "1829422486",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/delicious-rage/1829422473",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Oddfog"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:33.267Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/90/23/5f/90235f2d-f24f-37a9-1f44-139b5250339a/mzaf_15935002028582377721.plus.aac.p.m4a",
+          "sha256": "72d203dd0537334747d3e7eaa32a8024f797d003ac899433fd458d0318549a8f",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.009615,
+            "pcmBytes": 10587392
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "fee076477726b8ea5e24eb6661610588406ffbbb41d35bbf8a93c43d104340b9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.20256499702159,
+          "checkedAt": "2026-12-18T04:58:33.267Z",
+          "recordingId": "apple_music:1829422485",
+          "artist": "Oddfog",
+          "song": "Delicious Rage",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/90/23/5f/90235f2d-f24f-37a9-1f44-139b5250339a/mzaf_15935002028582377721.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f4c3e099c120f03ee694117e3bb025c3682ec3f0c57c74edcf6df75db20012c6",
+          "playbackRate": 3
+        },
+        "metadataSha256": "aefe9c775453a169c29eb82510efe53eb6b76168ca895b29830b12e0b8d56ff5",
+        "publisherSeconds": 649,
+        "publisherSha256": "a93a4bea6dac391a304350260f60dec2dc94317598e0a00e3180b6672c4c56c9",
+        "publisherTrackUrl": "https://horrordelic.bandcamp.com/track/oddfog-delicious-rage-210",
+        "publisherCredit": "Oddfog - Delicious Rage 210",
+        "publisherTempoText": "210.0",
+        "publisherBpm": 210
+      }
+    },
+    {
+      "row": {
+        "style": "psycore",
+        "artist": "Diabolical Orchestra",
+        "song": "love is gonna get you killed",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/46/fe/4d/46fe4d34-fd2b-8ab5-6099-a2efaa873535/mzaf_4611619644973657806.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2d/bb/7c/2dbb7c29-8ea6-ee9d-bac0-4cd3257122bb/663918662298.jpg/600x600bb.jpg",
+        "release_date": "2025-11-24",
+        "duration_sec": "399.5",
+        "artist_genre": "psycore",
+        "confidence": "high",
+        "genre_evidence_url": "https://metacortexrecords.bandcamp.com/album/van-shment-th-s-world",
+        "source_url": "https://music.apple.com/br/album/love-is-gonna-get-you-killed/1853158632?i=1853158634&uo=4",
+        "recording_id": "apple_music:1853158634",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psycore",
+        "artist": "Diabolical Orchestra",
+        "song": "love is gonna get you killed",
+        "recordingUrl": "https://music.apple.com/br/album/love-is-gonna-get-you-killed/1853158632?i=1853158634&uo=4",
+        "recordingId": "apple_music:1853158634",
+        "provider": "apple_music",
+        "appleTrackId": "1853158634",
+        "releaseTitle": "Vanishment this world.",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/46/fe/4d/46fe4d34-fd2b-8ab5-6099-a2efaa873535/mzaf_4611619644973657806.plus.aac.p.m4a",
+        "evidenceUrl": "https://metacortexrecords.bandcamp.com/album/van-shment-th-s-world",
+        "evidenceLabel": "Van!shment Th!s World! • Psycore. Publisher lists 1. Diabolical Orchestra Love is Gonna Get You Killed (180 BPM) (6:39).",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1853158632",
+        "appleArtistId": "1683432998",
+        "applePrimaryGenre": "Eletrônica",
+        "metadataUrl": "https://music.apple.com/br/album/love-is-gonna-get-you-killed/1853158632",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Diabolical Orchestra"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:37.809Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/46/fe/4d/46fe4d34-fd2b-8ab5-6099-a2efaa873535/mzaf_4611619644973657806.plus.aac.p.m4a",
+          "sha256": "725e6932a9039ac5a263e896d0d94c94741f63a32842dd8f69c498325e556f25",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f38d1ef7e7f4f7c6ec1bafe087d2070b7d9c1d48c75cf4ac9ce31d5c586dd1c9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.268028119971581,
+          "checkedAt": "2026-12-18T04:58:37.809Z",
+          "recordingId": "apple_music:1853158634",
+          "artist": "Diabolical Orchestra",
+          "song": "love is gonna get you killed",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/46/fe/4d/46fe4d34-fd2b-8ab5-6099-a2efaa873535/mzaf_4611619644973657806.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c25829b7ff04753cce36b902514fecf13143d824f4c2c37f2f7b46acca49bfa4",
+          "playbackRate": 3
+        },
+        "metadataSha256": "90e6761d2eb19846b45b7825ba129b2aded06a9e46adafcd1fa92b318c380966",
+        "publisherSeconds": 399,
+        "publisherSha256": "25c6f2b296d0dabdf6149b64ffcadebab4d96eda12e43225236ffd7170d0805f",
+        "publisherTrackUrl": "https://metacortexrecords.bandcamp.com/track/love-is-gonna-get-you-killed-180-bpm",
+        "publisherCredit": "Love is Gonna Get You Killed (180 BPM)",
+        "publisherTempoText": "180.0",
+        "publisherBpm": 180
+      }
+    },
+    {
+      "row": {
+        "style": "psycore",
+        "artist": "Hypnokrono",
+        "song": "AnoZero",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/30/d2/1a/30d21a41-c757-ccb8-528a-582ac6481f46/mzaf_13645344215352852716.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2d/bb/7c/2dbb7c29-8ea6-ee9d-bac0-4cd3257122bb/663918662298.jpg/600x600bb.jpg",
+        "release_date": "2025-11-24",
+        "duration_sec": "487.928",
+        "artist_genre": "psycore",
+        "confidence": "high",
+        "genre_evidence_url": "https://metacortexrecords.bandcamp.com/album/van-shment-th-s-world",
+        "source_url": "https://music.apple.com/br/album/anozero/1853158632?i=1853158636&uo=4",
+        "recording_id": "apple_music:1853158636",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psycore",
+        "artist": "Hypnokrono",
+        "song": "AnoZero",
+        "recordingUrl": "https://music.apple.com/br/album/anozero/1853158632?i=1853158636&uo=4",
+        "recordingId": "apple_music:1853158636",
+        "provider": "apple_music",
+        "appleTrackId": "1853158636",
+        "releaseTitle": "Vanishment this world.",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/30/d2/1a/30d21a41-c757-ccb8-528a-582ac6481f46/mzaf_13645344215352852716.plus.aac.p.m4a",
+        "evidenceUrl": "https://metacortexrecords.bandcamp.com/album/van-shment-th-s-world",
+        "evidenceLabel": "Van!shment Th!s World! • Psycore. Publisher lists 2. Hypnokrono AnoZero (190 BPM) (8:07).",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1853158632",
+        "appleArtistId": "1475696840",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/br/album/anozero/1853158632",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Hypnokrono"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:40.453Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/30/d2/1a/30d21a41-c757-ccb8-528a-582ac6481f46/mzaf_13645344215352852716.plus.aac.p.m4a",
+          "sha256": "ab1f9920bd5e156459311175f95e9136f8d205ba20dab902239d169a3d31720e",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f38d1ef7e7f4f7c6ec1bafe087d2070b7d9c1d48c75cf4ac9ce31d5c586dd1c9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.266786439006781,
+          "checkedAt": "2026-12-18T04:58:40.453Z",
+          "recordingId": "apple_music:1853158636",
+          "artist": "Hypnokrono",
+          "song": "AnoZero",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/30/d2/1a/30d21a41-c757-ccb8-528a-582ac6481f46/mzaf_13645344215352852716.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a4d50c942dd274f2fcdb4d65fd83a73d9a5310e2ff05b15c6ea8db50d9baa67e",
+          "playbackRate": 3
+        },
+        "metadataSha256": "90e6761d2eb19846b45b7825ba129b2aded06a9e46adafcd1fa92b318c380966",
+        "publisherSeconds": 487,
+        "publisherSha256": "25c6f2b296d0dabdf6149b64ffcadebab4d96eda12e43225236ffd7170d0805f",
+        "publisherTrackUrl": "https://metacortexrecords.bandcamp.com/track/anozero-190-bpm",
+        "publisherCredit": "AnoZero (190 BPM)",
+        "publisherTempoText": "190.0",
+        "publisherBpm": 190
+      }
+    },
+    {
+      "row": {
+        "style": "psycore",
+        "artist": "kAotic",
+        "song": "Enigma of Humanity",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8b/7e/16/8b7e1625-49b6-43f5-111b-2770ad66be7a/mzaf_8769045447456672795.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2d/bb/7c/2dbb7c29-8ea6-ee9d-bac0-4cd3257122bb/663918662298.jpg/600x600bb.jpg",
+        "release_date": "2025-11-24",
+        "duration_sec": "712.034",
+        "artist_genre": "psycore",
+        "confidence": "high",
+        "genre_evidence_url": "https://metacortexrecords.bandcamp.com/album/van-shment-th-s-world",
+        "source_url": "https://music.apple.com/br/album/enigma-of-humanity/1853158632?i=1853158639&uo=4",
+        "recording_id": "apple_music:1853158639",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psycore",
+        "artist": "kAotic",
+        "song": "Enigma of Humanity",
+        "recordingUrl": "https://music.apple.com/br/album/enigma-of-humanity/1853158632?i=1853158639&uo=4",
+        "recordingId": "apple_music:1853158639",
+        "provider": "apple_music",
+        "appleTrackId": "1853158639",
+        "releaseTitle": "Vanishment this world.",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8b/7e/16/8b7e1625-49b6-43f5-111b-2770ad66be7a/mzaf_8769045447456672795.plus.aac.p.m4a",
+        "evidenceUrl": "https://metacortexrecords.bandcamp.com/album/van-shment-th-s-world",
+        "evidenceLabel": "Van!shment Th!s World! • Psycore. Publisher lists 4.kAotic Enigma of Humanity  (210 BPM) (11:52).",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1853158632",
+        "appleArtistId": "1711986160",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/br/album/enigma-of-humanity/1853158632",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "kAotic"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:39.360Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8b/7e/16/8b7e1625-49b6-43f5-111b-2770ad66be7a/mzaf_8769045447456672795.plus.aac.p.m4a",
+          "sha256": "52aa85772b317b206a4922283ccbae13f13235a1c4e4d1a6f602c7dd8341eaeb",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f38d1ef7e7f4f7c6ec1bafe087d2070b7d9c1d48c75cf4ac9ce31d5c586dd1c9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.300607966985668,
+          "checkedAt": "2026-12-18T04:58:39.360Z",
+          "recordingId": "apple_music:1853158639",
+          "artist": "kAotic",
+          "song": "Enigma of Humanity",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8b/7e/16/8b7e1625-49b6-43f5-111b-2770ad66be7a/mzaf_8769045447456672795.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "95aae7f9af81af37138bbc6f7692793cd34b7146ba1458257ee26c843a77406a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "90e6761d2eb19846b45b7825ba129b2aded06a9e46adafcd1fa92b318c380966",
+        "publisherSeconds": 712,
+        "publisherSha256": "25c6f2b296d0dabdf6149b64ffcadebab4d96eda12e43225236ffd7170d0805f",
+        "publisherTrackUrl": "https://metacortexrecords.bandcamp.com/track/enigma-of-humanity-210-bpm",
+        "publisherCredit": "Enigma of Humanity  (210 BPM)",
+        "publisherTempoText": "210.0",
+        "publisherBpm": 210
+      }
+    },
+    {
+      "row": {
+        "style": "psycore",
+        "artist": "NeuralKill",
+        "song": "Ultrakill",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/03/ec/9d/03ec9da8-2ada-73ab-5477-70bbf6dec32f/mzaf_11126982537469152001.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2d/bb/7c/2dbb7c29-8ea6-ee9d-bac0-4cd3257122bb/663918662298.jpg/600x600bb.jpg",
+        "release_date": "2025-11-24",
+        "duration_sec": "445.933",
+        "artist_genre": "psycore",
+        "confidence": "high",
+        "genre_evidence_url": "https://metacortexrecords.bandcamp.com/album/van-shment-th-s-world",
+        "source_url": "https://music.apple.com/br/album/ultrakill/1853158632?i=1853158656&uo=4",
+        "recording_id": "apple_music:1853158656",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psycore",
+        "artist": "NeuralKill",
+        "song": "Ultrakill",
+        "recordingUrl": "https://music.apple.com/br/album/ultrakill/1853158632?i=1853158656&uo=4",
+        "recordingId": "apple_music:1853158656",
+        "provider": "apple_music",
+        "appleTrackId": "1853158656",
+        "releaseTitle": "Vanishment this world.",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/03/ec/9d/03ec9da8-2ada-73ab-5477-70bbf6dec32f/mzaf_11126982537469152001.plus.aac.p.m4a",
+        "evidenceUrl": "https://metacortexrecords.bandcamp.com/album/van-shment-th-s-world",
+        "evidenceLabel": "Van!shment Th!s World! • Psycore. Publisher lists 9. NeuralKill Ultrakill (300 BPM) (7:25).",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1853158632",
+        "appleArtistId": "1678455924",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/br/album/ultrakill/1853158632",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "NeuralKill"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:40.900Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/03/ec/9d/03ec9da8-2ada-73ab-5477-70bbf6dec32f/mzaf_11126982537469152001.plus.aac.p.m4a",
+          "sha256": "d675addb42a82e56fce7c00e6c5c9aa9fccb9cc1f26090a8ad660ad8992be7d9",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f38d1ef7e7f4f7c6ec1bafe087d2070b7d9c1d48c75cf4ac9ce31d5c586dd1c9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3258299430083706,
+          "checkedAt": "2026-12-18T04:58:40.900Z",
+          "recordingId": "apple_music:1853158656",
+          "artist": "NeuralKill",
+          "song": "Ultrakill",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/03/ec/9d/03ec9da8-2ada-73ab-5477-70bbf6dec32f/mzaf_11126982537469152001.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "30c3d8d137ee87fccc39108be04c7cdb0abacd7801d2f469ca9652fbc986c279",
+          "playbackRate": 3
+        },
+        "metadataSha256": "90e6761d2eb19846b45b7825ba129b2aded06a9e46adafcd1fa92b318c380966",
+        "publisherSeconds": 445,
+        "publisherSha256": "25c6f2b296d0dabdf6149b64ffcadebab4d96eda12e43225236ffd7170d0805f",
+        "publisherTrackUrl": "https://metacortexrecords.bandcamp.com/track/ultrakill-300-bpm",
+        "publisherCredit": "Ultrakill (300 BPM)",
+        "publisherTempoText": "300.0",
+        "publisherBpm": 300
+      }
+    },
+    {
+      "row": {
+        "style": "psycore",
+        "artist": "Alte Arrotza",
+        "song": "Divine Desires",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5b/2e/26/5b2e26d8-7866-150d-02e1-73348210a836/mzaf_16411945323334202231.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e7/38/8d/e7388da5-9954-6ad3-5952-ba6460441cdd/663918509753.jpg/600x600bb.jpg",
+        "release_date": "2025-09-20",
+        "duration_sec": "454.359",
+        "artist_genre": "psycore",
+        "confidence": "high",
+        "genre_evidence_url": "https://lucyforestrecords.bandcamp.com/album/va-satan-roots-vol-1",
+        "source_url": "https://music.apple.com/us/album/divine-desires/6765753613?i=6765753783&uo=4",
+        "recording_id": "apple_music:6765753783",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psycore",
+        "artist": "Alte Arrotza",
+        "song": "Divine Desires",
+        "recordingUrl": "https://music.apple.com/us/album/divine-desires/6765753613?i=6765753783&uo=4",
+        "recordingId": "apple_music:6765753783",
+        "provider": "apple_music",
+        "appleTrackId": "6765753783",
+        "releaseTitle": "Satans Roots Vol-1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5b/2e/26/5b2e26d8-7866-150d-02e1-73348210a836/mzaf_16411945323334202231.plus.aac.p.m4a",
+        "evidenceUrl": "https://lucyforestrecords.bandcamp.com/album/va-satan-roots-vol-1",
+        "evidenceLabel": "VA-SATAN ROOTS-VOL-1 • Psycore. Publisher lists Alte Arrotza  - Divine Desires 234Bpm (7:34).",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6765753613",
+        "appleArtistId": "1739441341",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/divine-desires/6765753613",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Alte Arrotza"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:36.865Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5b/2e/26/5b2e26d8-7866-150d-02e1-73348210a836/mzaf_16411945323334202231.plus.aac.p.m4a",
+          "sha256": "4ba5fc7380240a83a7cad1544d770e7bcff27607f18434d72d32064eab7cf115",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "93f49172276788d00929c26ec6b32f3635ea7bbf974b2243b2645c5dc7aa0c0a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2178972400320878,
+          "checkedAt": "2026-12-18T04:58:36.865Z",
+          "recordingId": "apple_music:6765753783",
+          "artist": "Alte Arrotza",
+          "song": "Divine Desires",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5b/2e/26/5b2e26d8-7866-150d-02e1-73348210a836/mzaf_16411945323334202231.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "183e253ad88c39ef64717f657ccc45ef37a35710bffcab9b60bddc68b3db0253",
+          "playbackRate": 3
+        },
+        "metadataSha256": "dbfd9ba5e7108ff05a8da01d4991d17fdad028a122fba88fe63fc76f7e1d96cb",
+        "publisherSeconds": 454,
+        "publisherSha256": "f2618fb97c9d6bc2b877c1d565bb97f1ccc0fb507694697eec59615e64effe32",
+        "publisherTrackUrl": "https://lucyforestrecords.bandcamp.com/track/alte-arrotza-divine-desires-234bpm",
+        "publisherCredit": "Alte Arrotza  - Divine Desires 234Bpm",
+        "publisherTempoText": "234.0",
+        "publisherBpm": 234
+      }
+    },
+    {
+      "row": {
+        "style": "psycore",
+        "artist": "Mother Of Misery",
+        "song": "Alice",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0a/33/15/0a331519-101c-9863-72a7-a1a68ea974e3/mzaf_5523266264507733577.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e7/38/8d/e7388da5-9954-6ad3-5952-ba6460441cdd/663918509753.jpg/600x600bb.jpg",
+        "release_date": "2025-09-20",
+        "duration_sec": "391.797",
+        "artist_genre": "psycore",
+        "confidence": "high",
+        "genre_evidence_url": "https://lucyforestrecords.bandcamp.com/album/va-satan-roots-vol-1",
+        "source_url": "https://music.apple.com/us/album/alice/6765753613?i=6765753784&uo=4",
+        "recording_id": "apple_music:6765753784",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psycore",
+        "artist": "Mother Of Misery",
+        "song": "Alice",
+        "recordingUrl": "https://music.apple.com/us/album/alice/6765753613?i=6765753784&uo=4",
+        "recordingId": "apple_music:6765753784",
+        "provider": "apple_music",
+        "appleTrackId": "6765753784",
+        "releaseTitle": "Satans Roots Vol-1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0a/33/15/0a331519-101c-9863-72a7-a1a68ea974e3/mzaf_5523266264507733577.plus.aac.p.m4a",
+        "evidenceUrl": "https://lucyforestrecords.bandcamp.com/album/va-satan-roots-vol-1",
+        "evidenceLabel": "VA-SATAN ROOTS-VOL-1 • Psycore. Publisher lists mother of misery-alice-250 Bpm (6:31).",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6765753613",
+        "appleArtistId": "1896059357",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/alice/6765753613",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Mother Of Misery"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:36.932Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0a/33/15/0a331519-101c-9863-72a7-a1a68ea974e3/mzaf_5523266264507733577.plus.aac.p.m4a",
+          "sha256": "9828cead2bef60a4534e5d5902d271603ac8c1777b51c09efc09846be70e94b7",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "93f49172276788d00929c26ec6b32f3635ea7bbf974b2243b2645c5dc7aa0c0a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1943631239776593,
+          "checkedAt": "2026-12-18T04:58:36.932Z",
+          "recordingId": "apple_music:6765753784",
+          "artist": "Mother Of Misery",
+          "song": "Alice",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0a/33/15/0a331519-101c-9863-72a7-a1a68ea974e3/mzaf_5523266264507733577.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a4044d139c3054cb7c9729351102a25e330e5aae7ffe7d1c5e8aea86b8c9fb67",
+          "playbackRate": 3
+        },
+        "metadataSha256": "dbfd9ba5e7108ff05a8da01d4991d17fdad028a122fba88fe63fc76f7e1d96cb",
+        "publisherSeconds": 391,
+        "publisherSha256": "f2618fb97c9d6bc2b877c1d565bb97f1ccc0fb507694697eec59615e64effe32",
+        "publisherTrackUrl": "https://lucyforestrecords.bandcamp.com/track/mother-of-misery-alice-250-bpm",
+        "publisherCredit": "mother of misery-alice-250 Bpm",
+        "publisherTempoText": "250.0",
+        "publisherBpm": 250
       }
     }
   ],

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "bassline",
-  "checkedAt": "2026-12-18T03:24:19.326Z",
+  "checkedAt": "2026-12-18T05:13:09.183Z",
   "records": [
     {
       "row": {
@@ -2181,6 +2181,1017 @@
           "muted": true,
           "extraPlayCalls": 0,
           "receiptSha256": "aa038e7a6f2aace1ba63fea5e1efbf1f8c82eb1d07002093e75dbd2083254a22"
+        },
+        "metadataSha256": "87a826eca7f41c7afc4a58858279cc46e2d1bf72028ed497ddb278afa05b055f",
+        "anchorRecordingId": "apple_music:6823018144",
+        "anchorArtistName": "lukeattack",
+        "anchorTrackName": "Stroob gang <3"
+      }
+    },
+    {
+      "row": {
+        "style": "bassline",
+        "artist": "Callibry",
+        "song": "Deep Inside Down",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/1a/f5/07/1af5070a-1470-6bd6-f7d6-336d20fff8a1/mzaf_9182518826298723881.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/79/23/2a/79232ae5-050f-8db4-2c1e-23002bc9cfaf/4680960477300.jpg/600x600bb.jpg",
+        "release_date": "2017-01-30",
+        "duration_sec": "280.763",
+        "artist_genre": "bassline",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/deep-inside-down/1192250032",
+        "source_url": "https://music.apple.com/us/album/deep-inside-down/1192250032?i=1192250042&uo=4",
+        "recording_id": "apple_music:1192250042",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "bassline",
+        "artist": "Callibry",
+        "song": "Deep Inside Down",
+        "recordingUrl": "https://music.apple.com/us/album/deep-inside-down/1192250032?i=1192250042&uo=4",
+        "recordingId": "apple_music:1192250042",
+        "provider": "apple_music",
+        "appleTrackId": "1192250042",
+        "releaseTitle": "Bassline House (Volume 001)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/1a/f5/07/1af5070a-1470-6bd6-f7d6-336d20fff8a1/mzaf_9182518826298723881.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/deep-inside-down/1192250032",
+        "evidenceLabel": "Apple Music · Bassline House (Volume 001)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1192250032",
+        "appleArtistId": "1190392177",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/deep-inside-down/1192250032",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Callibry"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:09.183Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/1a/f5/07/1af5070a-1470-6bd6-f7d6-336d20fff8a1/mzaf_9182518826298723881.plus.aac.p.m4a",
+          "sha256": "c0ac537dd2ca5afdbe1a47fd744590337ce70d62f70afc120522d9bb23021c71",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "717d8987916fde3b9ad29087290bb4f21e4f98ad9fee6568df4ac5b5c3582076",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2718078189893482,
+          "checkedAt": "2026-12-18T05:13:09.183Z",
+          "recordingId": "apple_music:1192250042",
+          "artist": "Callibry",
+          "song": "Deep Inside Down",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/1a/f5/07/1af5070a-1470-6bd6-f7d6-336d20fff8a1/mzaf_9182518826298723881.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7710bc8710692aa514bcecc67a72a275a904f01a24d20f315423d504729cdf2e",
+          "playbackRate": 3
+        },
+        "metadataSha256": "464ab8bb4f880685416f6935f985558329716c38773c549d627353dd042356fc"
+      }
+    },
+    {
+      "row": {
+        "style": "bassline",
+        "artist": "Will Fast",
+        "song": "You & I",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview111/v4/71/3b/12/713b127f-69a0-d878-93b8-9f914ddd1294/mzaf_7504699210111767679.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/79/23/2a/79232ae5-050f-8db4-2c1e-23002bc9cfaf/4680960477300.jpg/600x600bb.jpg",
+        "release_date": "2016-12-01",
+        "duration_sec": "264.572",
+        "artist_genre": "bassline",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/you-i/1192250032",
+        "source_url": "https://music.apple.com/us/album/you-i/1192250032?i=1192250044&uo=4",
+        "recording_id": "apple_music:1192250044",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "bassline",
+        "artist": "Will Fast",
+        "song": "You & I",
+        "recordingUrl": "https://music.apple.com/us/album/you-i/1192250032?i=1192250044&uo=4",
+        "recordingId": "apple_music:1192250044",
+        "provider": "apple_music",
+        "appleTrackId": "1192250044",
+        "releaseTitle": "Bassline House (Volume 001)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview111/v4/71/3b/12/713b127f-69a0-d878-93b8-9f914ddd1294/mzaf_7504699210111767679.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/you-i/1192250032",
+        "evidenceLabel": "Apple Music · Bassline House (Volume 001)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1192250032",
+        "appleArtistId": "1086462459",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/you-i/1192250032",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Will Fast"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:09.079Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview111/v4/71/3b/12/713b127f-69a0-d878-93b8-9f914ddd1294/mzaf_7504699210111767679.plus.aac.p.m4a",
+          "sha256": "05920127cc8d6d1de71b2e0b04cab673b6fdd98832acd77a73799a155cb99685",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "717d8987916fde3b9ad29087290bb4f21e4f98ad9fee6568df4ac5b5c3582076",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.214835878018649,
+          "checkedAt": "2026-12-18T05:13:09.079Z",
+          "recordingId": "apple_music:1192250044",
+          "artist": "Will Fast",
+          "song": "You & I",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview111/v4/71/3b/12/713b127f-69a0-d878-93b8-9f914ddd1294/mzaf_7504699210111767679.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d4c1f704a4f5cc0988332d05aaeab03a22f76bd23664bea807865150a26c6f61",
+          "playbackRate": 3
+        },
+        "metadataSha256": "464ab8bb4f880685416f6935f985558329716c38773c549d627353dd042356fc"
+      }
+    },
+    {
+      "row": {
+        "style": "bassline",
+        "artist": "Christopher Todd",
+        "song": "Crazy Six",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview127/v4/da/b8/3a/dab83aa7-80ab-5cb3-ef8c-b93367c0c700/mzaf_1260310696154247471.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music117/v4/b0/3e/c8/b03ec8d2-aa91-9d93-476e-7413345f4a0c/191018259082.jpg/600x600bb.jpg",
+        "release_date": "2013-04-15",
+        "duration_sec": "191.3",
+        "artist_genre": "bassline",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/crazy-six/1242463186",
+        "source_url": "https://music.apple.com/us/album/crazy-six/1242463186?i=1242463195&uo=4",
+        "recording_id": "apple_music:1242463195",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "bassline",
+        "artist": "Christopher Todd",
+        "song": "Crazy Six",
+        "recordingUrl": "https://music.apple.com/us/album/crazy-six/1242463186?i=1242463195&uo=4",
+        "recordingId": "apple_music:1242463195",
+        "provider": "apple_music",
+        "appleTrackId": "1242463195",
+        "releaseTitle": "Bassline House",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview127/v4/da/b8/3a/dab83aa7-80ab-5cb3-ef8c-b93367c0c700/mzaf_1260310696154247471.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/crazy-six/1242463186",
+        "evidenceLabel": "Apple Music · Bassline House",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1242463186",
+        "appleArtistId": "349323562",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/crazy-six/1242463186",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Christopher Todd"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:12:38.214Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview127/v4/da/b8/3a/dab83aa7-80ab-5cb3-ef8c-b93367c0c700/mzaf_1260310696154247471.plus.aac.p.m4a",
+          "sha256": "a2d52ca7f2b029bc022357ec9e8950d2f0e3fd6e78478944635c522e10795fa7",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c7c04671d74b67c77e79b6a5d79d56c00a8beeccd28693ddee88269708807127",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.27987443897426,
+          "checkedAt": "2026-12-18T05:12:38.214Z",
+          "recordingId": "apple_music:1242463195",
+          "artist": "Christopher Todd",
+          "song": "Crazy Six",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview127/v4/da/b8/3a/dab83aa7-80ab-5cb3-ef8c-b93367c0c700/mzaf_1260310696154247471.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "81ade040640e0c86a30c8762acc1b5cec2a1eb8434690bafea52ae00caff7324",
+          "playbackRate": 3
+        },
+        "metadataSha256": "464ab8bb4f880685416f6935f985558329716c38773c549d627353dd042356fc"
+      }
+    },
+    {
+      "row": {
+        "style": "bassline",
+        "artist": "Bonar Bradberry",
+        "song": "North Beach",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview127/v4/ce/1f/e5/ce1fe59e-d6b0-d9ae-315c-b4de2fa668fc/mzaf_1086586661680819560.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music117/v4/b0/3e/c8/b03ec8d2-aa91-9d93-476e-7413345f4a0c/191018259082.jpg/600x600bb.jpg",
+        "release_date": "2013-04-15",
+        "duration_sec": "143.226",
+        "artist_genre": "bassline",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/north-beach/1242463186",
+        "source_url": "https://music.apple.com/us/album/north-beach/1242463186?i=1242463198&uo=4",
+        "recording_id": "apple_music:1242463198",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "bassline",
+        "artist": "Bonar Bradberry",
+        "song": "North Beach",
+        "recordingUrl": "https://music.apple.com/us/album/north-beach/1242463186?i=1242463198&uo=4",
+        "recordingId": "apple_music:1242463198",
+        "provider": "apple_music",
+        "appleTrackId": "1242463198",
+        "releaseTitle": "Bassline House",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview127/v4/ce/1f/e5/ce1fe59e-d6b0-d9ae-315c-b4de2fa668fc/mzaf_1086586661680819560.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/north-beach/1242463186",
+        "evidenceLabel": "Apple Music · Bassline House",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1242463186",
+        "appleArtistId": "272546343",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/north-beach/1242463186",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Bonar Bradberry"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:12:40.888Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview127/v4/ce/1f/e5/ce1fe59e-d6b0-d9ae-315c-b4de2fa668fc/mzaf_1086586661680819560.plus.aac.p.m4a",
+          "sha256": "7be43dee6db4311e04e485418bec7449aa40243189972387b4ef848f186b8c9c",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c7c04671d74b67c77e79b6a5d79d56c00a8beeccd28693ddee88269708807127",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.371205528990466,
+          "checkedAt": "2026-12-18T05:12:40.888Z",
+          "recordingId": "apple_music:1242463198",
+          "artist": "Bonar Bradberry",
+          "song": "North Beach",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview127/v4/ce/1f/e5/ce1fe59e-d6b0-d9ae-315c-b4de2fa668fc/mzaf_1086586661680819560.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9c99f06fd9b6f32caa1df70dcbe7d4dde95acc11ec568ff96f505d135c220a34",
+          "playbackRate": 3
+        },
+        "metadataSha256": "464ab8bb4f880685416f6935f985558329716c38773c549d627353dd042356fc"
+      }
+    },
+    {
+      "row": {
+        "style": "bassline",
+        "artist": "Jenny Sparks",
+        "song": "60 in my natwest",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e6/40/bf/e640bf25-91d6-a7af-3763-ce82b441b3cc/mzaf_11919218969385852557.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/76/82/0e/76820e58-81d9-3ebf-0011-95d82a2475b8/artwork.jpg/600x600bb.jpg",
+        "release_date": "2026-03-19",
+        "duration_sec": "228.333",
+        "artist_genre": "bassline",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/average-sw-party/1885683333?i=1885683339&uo=4",
+        "source_url": "https://music.apple.com/us/album/60-in-my-natwest/1885683333?i=1885683343&uo=4",
+        "recording_id": "apple_music:1885683343",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "bassline",
+        "artist": "Jenny Sparks",
+        "song": "60 in my natwest",
+        "recordingUrl": "https://music.apple.com/us/album/60-in-my-natwest/1885683333?i=1885683343&uo=4",
+        "recordingId": "apple_music:1885683343",
+        "provider": "apple_music",
+        "appleTrackId": "1885683343",
+        "releaseTitle": "jenny and the generators",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e6/40/bf/e640bf25-91d6-a7af-3763-ce82b441b3cc/mzaf_11919218969385852557.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/average-sw-party/1885683333?i=1885683339&uo=4",
+        "evidenceLabel": "jenny and the generators",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1885683333",
+        "appleArtistId": "1679749078",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/60-in-my-natwest/1885683333",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Jenny Sparks"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:32:24.444Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e6/40/bf/e640bf25-91d6-a7af-3763-ce82b441b3cc/mzaf_11919218969385852557.plus.aac.p.m4a",
+          "sha256": "8059c70ed641a9b66fa369f8ee941e6cf89ff1c1b2eaa54f7d703fffa61ff368",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ac605dc324ced9e8d272ac94297ce218210531caeccde60b05657417ceb9d1b7",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3539564449979586,
+          "checkedAt": "2026-12-18T04:32:24.444Z",
+          "recordingId": "apple_music:1885683343",
+          "artist": "Jenny Sparks",
+          "song": "60 in my natwest",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e6/40/bf/e640bf25-91d6-a7af-3763-ce82b441b3cc/mzaf_11919218969385852557.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7150cc90b77a01d49436bd8d8a47229d1f7a30d3da495d6b7de7938a946330bd",
+          "playbackRate": 3
+        },
+        "metadataSha256": "0f4db59918cbf5a7c513f9a3ceab520f57eb7f0dfa6e488a31e23a0ffc22e1f0",
+        "anchorRecordingId": "apple_music:1885683339",
+        "anchorArtistName": "Jenny Sparks",
+        "anchorTrackName": "average sw party"
+      }
+    },
+    {
+      "row": {
+        "style": "bassline",
+        "artist": "Jenny Sparks",
+        "song": "This music sounds like something a fish would have on at it's kids birthday party.",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1b/6a/97/1b6a979a-c997-44d8-8ead-fc4cf48e080c/mzaf_17245360009477309737.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/76/82/0e/76820e58-81d9-3ebf-0011-95d82a2475b8/artwork.jpg/600x600bb.jpg",
+        "release_date": "2026-03-19",
+        "duration_sec": "196.345",
+        "artist_genre": "bassline",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/average-sw-party/1885683333?i=1885683339&uo=4",
+        "source_url": "https://music.apple.com/us/album/this-music-sounds-like-something-a-fish-would-have/1885683333?i=1885683344&uo=4",
+        "recording_id": "apple_music:1885683344",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "bassline",
+        "artist": "Jenny Sparks",
+        "song": "This music sounds like something a fish would have on at it's kids birthday party.",
+        "recordingUrl": "https://music.apple.com/us/album/this-music-sounds-like-something-a-fish-would-have/1885683333?i=1885683344&uo=4",
+        "recordingId": "apple_music:1885683344",
+        "provider": "apple_music",
+        "appleTrackId": "1885683344",
+        "releaseTitle": "jenny and the generators",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1b/6a/97/1b6a979a-c997-44d8-8ead-fc4cf48e080c/mzaf_17245360009477309737.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/average-sw-party/1885683333?i=1885683339&uo=4",
+        "evidenceLabel": "jenny and the generators",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1885683333",
+        "appleArtistId": "1679749078",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/this-music-sounds-like-something-a-fish-would-have/1885683333",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Jenny Sparks"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:00:46.804Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1b/6a/97/1b6a979a-c997-44d8-8ead-fc4cf48e080c/mzaf_17245360009477309737.plus.aac.p.m4a",
+          "sha256": "cf851b65d5af7a65ff492a2c46edc32c14d8d76e22d15f127f87c32bd547e2fd",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ac605dc324ced9e8d272ac94297ce218210531caeccde60b05657417ceb9d1b7",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1018808270100173,
+          "checkedAt": "2026-12-18T05:00:46.804Z",
+          "recordingId": "apple_music:1885683344",
+          "artist": "Jenny Sparks",
+          "song": "This music sounds like something a fish would have on at it's kids birthday party.",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1b/6a/97/1b6a979a-c997-44d8-8ead-fc4cf48e080c/mzaf_17245360009477309737.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d9d45ac0f35ea5cb4d29a9f3da909c14ede089485d3ed6f334929e6c88eddda2",
+          "playbackRate": 3
+        },
+        "metadataSha256": "0f4db59918cbf5a7c513f9a3ceab520f57eb7f0dfa6e488a31e23a0ffc22e1f0",
+        "anchorRecordingId": "apple_music:1885683339",
+        "anchorArtistName": "Jenny Sparks",
+        "anchorTrackName": "average sw party"
+      }
+    },
+    {
+      "row": {
+        "style": "bassline",
+        "artist": "Jenny Sparks",
+        "song": "star clappers",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8d/ff/5e/8dff5eb6-2f01-305c-2862-b931a0980512/mzaf_3774806252260946572.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/76/82/0e/76820e58-81d9-3ebf-0011-95d82a2475b8/artwork.jpg/600x600bb.jpg",
+        "release_date": "2026-03-19",
+        "duration_sec": "303.429",
+        "artist_genre": "bassline",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/average-sw-party/1885683333?i=1885683339&uo=4",
+        "source_url": "https://music.apple.com/us/album/star-clappers/1885683333?i=1885683346&uo=4",
+        "recording_id": "apple_music:1885683346",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "bassline",
+        "artist": "Jenny Sparks",
+        "song": "star clappers",
+        "recordingUrl": "https://music.apple.com/us/album/star-clappers/1885683333?i=1885683346&uo=4",
+        "recordingId": "apple_music:1885683346",
+        "provider": "apple_music",
+        "appleTrackId": "1885683346",
+        "releaseTitle": "jenny and the generators",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8d/ff/5e/8dff5eb6-2f01-305c-2862-b931a0980512/mzaf_3774806252260946572.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/average-sw-party/1885683333?i=1885683339&uo=4",
+        "evidenceLabel": "jenny and the generators",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1885683333",
+        "appleArtistId": "1679749078",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/star-clappers/1885683333",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Jenny Sparks"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:04:50.974Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8d/ff/5e/8dff5eb6-2f01-305c-2862-b931a0980512/mzaf_3774806252260946572.plus.aac.p.m4a",
+          "sha256": "7ebada55dc0062b334ec158d46964ec35860dc114e5519f7a7d375532735ecf4",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ac605dc324ced9e8d272ac94297ce218210531caeccde60b05657417ceb9d1b7",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1955890449764293,
+          "checkedAt": "2026-12-18T05:04:50.974Z",
+          "recordingId": "apple_music:1885683346",
+          "artist": "Jenny Sparks",
+          "song": "star clappers",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8d/ff/5e/8dff5eb6-2f01-305c-2862-b931a0980512/mzaf_3774806252260946572.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3f1b2b5b9feaae35a4eb439aacf2d5527f51354f18317ec522dcc8c3fc372021",
+          "playbackRate": 3
+        },
+        "metadataSha256": "0f4db59918cbf5a7c513f9a3ceab520f57eb7f0dfa6e488a31e23a0ffc22e1f0",
+        "anchorRecordingId": "apple_music:1885683339",
+        "anchorArtistName": "Jenny Sparks",
+        "anchorTrackName": "average sw party"
+      }
+    },
+    {
+      "row": {
+        "style": "bassline",
+        "artist": "lukeattack",
+        "song": "f****d up at school",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1a/32/99/1a3299bc-9cfe-c1e0-4b65-7cc290145b72/mzaf_10597921423948356348.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/66/d6/db/66d6db84-4f48-2fb5-e18f-974adb043d55/artwork.jpg/600x600bb.jpg",
+        "release_date": "2026-10-15",
+        "duration_sec": "220.518",
+        "artist_genre": "bassline",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/br/album/stroob-gang-3/6823018143?i=6823018144&uo=4",
+        "source_url": "https://music.apple.com/gb/album/f-d-up-at-school/6823018143?i=6823018148&uo=4",
+        "recording_id": "apple_music:6823018148",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "bassline",
+        "artist": "lukeattack",
+        "song": "f****d up at school",
+        "recordingUrl": "https://music.apple.com/gb/album/f-d-up-at-school/6823018143?i=6823018148&uo=4",
+        "recordingId": "apple_music:6823018148",
+        "provider": "apple_music",
+        "appleTrackId": "6823018148",
+        "releaseTitle": "1,000,000%",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1a/32/99/1a3299bc-9cfe-c1e0-4b65-7cc290145b72/mzaf_10597921423948356348.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/br/album/stroob-gang-3/6823018143?i=6823018144&uo=4",
+        "evidenceLabel": "1,000,000%",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6823018143",
+        "appleArtistId": "6822938052",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/f-d-up-at-school/6823018143",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "lukeattack"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:32:16.992Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1a/32/99/1a3299bc-9cfe-c1e0-4b65-7cc290145b72/mzaf_10597921423948356348.plus.aac.p.m4a",
+          "sha256": "28d210e4b0fe7041ef356c6de0ee0d14587737618238c815f111130658d64fce",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "afec9b9bbea237ce1dad643f25e48caeeb7a59a232589df9f7e03bed990bca95",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3614166439920354,
+          "checkedAt": "2026-12-18T04:32:16.992Z",
+          "recordingId": "apple_music:6823018148",
+          "artist": "lukeattack",
+          "song": "f****d up at school",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1a/32/99/1a3299bc-9cfe-c1e0-4b65-7cc290145b72/mzaf_10597921423948356348.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "17a6a9fb49fb6892fdf3d183bd6bf3d46f9ff8eece822edf4ba9d320177d635b",
+          "playbackRate": 3
+        },
+        "metadataSha256": "737507f073e6e1b3562d26ceac3d379d9d2b058f93bf84c0045abaff3ea6a4b3",
+        "anchorRecordingId": "apple_music:6823018144",
+        "anchorArtistName": "lukeattack",
+        "anchorTrackName": "Stroob gang <3"
+      }
+    },
+    {
+      "row": {
+        "style": "bassline",
+        "artist": "lukeattack",
+        "song": "keys up 4 Swansea",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d4/00/b2/d400b28b-6d2e-b09d-f217-9042b3b9c032/mzaf_4251374032617688465.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/66/d6/db/66d6db84-4f48-2fb5-e18f-974adb043d55/artwork.jpg/600x600bb.jpg",
+        "release_date": "2026-10-15",
+        "duration_sec": "217.912",
+        "artist_genre": "bassline",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/br/album/stroob-gang-3/6823018143?i=6823018144&uo=4",
+        "source_url": "https://music.apple.com/us/album/keys-up-4-swansea/6823018143?i=6823018149&uo=4",
+        "recording_id": "apple_music:6823018149",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "bassline",
+        "artist": "lukeattack",
+        "song": "keys up 4 Swansea",
+        "recordingUrl": "https://music.apple.com/us/album/keys-up-4-swansea/6823018143?i=6823018149&uo=4",
+        "recordingId": "apple_music:6823018149",
+        "provider": "apple_music",
+        "appleTrackId": "6823018149",
+        "releaseTitle": "1,000,000%",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d4/00/b2/d400b28b-6d2e-b09d-f217-9042b3b9c032/mzaf_4251374032617688465.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/br/album/stroob-gang-3/6823018143?i=6823018144&uo=4",
+        "evidenceLabel": "1,000,000%",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6823018143",
+        "appleArtistId": "6822938052",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/keys-up-4-swansea/6823018143",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "lukeattack"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:00:47.250Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d4/00/b2/d400b28b-6d2e-b09d-f217-9042b3b9c032/mzaf_4251374032617688465.plus.aac.p.m4a",
+          "sha256": "87699e53d3a464aa6924fc25b5c83a1f70f55e1343e10fe39bd4f638a5a20e21",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "afec9b9bbea237ce1dad643f25e48caeeb7a59a232589df9f7e03bed990bca95",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1799814420326644,
+          "checkedAt": "2026-12-18T05:00:47.250Z",
+          "recordingId": "apple_music:6823018149",
+          "artist": "lukeattack",
+          "song": "keys up 4 Swansea",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d4/00/b2/d400b28b-6d2e-b09d-f217-9042b3b9c032/mzaf_4251374032617688465.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f8f8533ef1e95a7cc28283eb7757b88db50a57f26c14069a77e9b25f12b23eb1",
+          "playbackRate": 3
+        },
+        "metadataSha256": "87a826eca7f41c7afc4a58858279cc46e2d1bf72028ed497ddb278afa05b055f",
+        "anchorRecordingId": "apple_music:6823018144",
+        "anchorArtistName": "lukeattack",
+        "anchorTrackName": "Stroob gang <3"
+      }
+    },
+    {
+      "row": {
+        "style": "bassline",
+        "artist": "lukeattack",
+        "song": "come around with the stim cubes",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f3/4e/b5/f34eb589-b9e5-26d5-fa00-0d541883be85/mzaf_797321694460391059.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/66/d6/db/66d6db84-4f48-2fb5-e18f-974adb043d55/artwork.jpg/600x600bb.jpg",
+        "release_date": "2026-10-15",
+        "duration_sec": "249.449",
+        "artist_genre": "bassline",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/br/album/stroob-gang-3/6823018143?i=6823018144&uo=4",
+        "source_url": "https://music.apple.com/gb/album/come-around-with-the-stim-cubes/6823018143?i=6823018150&uo=4",
+        "recording_id": "apple_music:6823018150",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "bassline",
+        "artist": "lukeattack",
+        "song": "come around with the stim cubes",
+        "recordingUrl": "https://music.apple.com/gb/album/come-around-with-the-stim-cubes/6823018143?i=6823018150&uo=4",
+        "recordingId": "apple_music:6823018150",
+        "provider": "apple_music",
+        "appleTrackId": "6823018150",
+        "releaseTitle": "1,000,000%",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f3/4e/b5/f34eb589-b9e5-26d5-fa00-0d541883be85/mzaf_797321694460391059.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/br/album/stroob-gang-3/6823018143?i=6823018144&uo=4",
+        "evidenceLabel": "1,000,000%",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6823018143",
+        "appleArtistId": "6822938052",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/come-around-with-the-stim-cubes/6823018143",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "lukeattack"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:04:48.236Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f3/4e/b5/f34eb589-b9e5-26d5-fa00-0d541883be85/mzaf_797321694460391059.plus.aac.p.m4a",
+          "sha256": "a2951c88b29bac044e865ef4666a8abcebda75b9a03bd4c013cb66a90bb378d8",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "afec9b9bbea237ce1dad643f25e48caeeb7a59a232589df9f7e03bed990bca95",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2344755870155093,
+          "checkedAt": "2026-12-18T05:04:48.236Z",
+          "recordingId": "apple_music:6823018150",
+          "artist": "lukeattack",
+          "song": "come around with the stim cubes",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f3/4e/b5/f34eb589-b9e5-26d5-fa00-0d541883be85/mzaf_797321694460391059.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4fa4ab7bf0abdb143cb2f9b0e39049fb7d704a0da119be054d9de968728eca3e",
+          "playbackRate": 3
+        },
+        "metadataSha256": "737507f073e6e1b3562d26ceac3d379d9d2b058f93bf84c0045abaff3ea6a4b3",
+        "anchorRecordingId": "apple_music:6823018144",
+        "anchorArtistName": "lukeattack",
+        "anchorTrackName": "Stroob gang <3"
+      }
+    },
+    {
+      "row": {
+        "style": "bassline",
+        "artist": "lukeattack",
+        "song": "muffin up",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/63/54/44/6354445d-60ab-3054-19bc-3d9a14c8fd36/mzaf_16020324538422088153.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/66/d6/db/66d6db84-4f48-2fb5-e18f-974adb043d55/artwork.jpg/600x600bb.jpg",
+        "release_date": "2026-10-15",
+        "duration_sec": "260.247",
+        "artist_genre": "bassline",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/br/album/stroob-gang-3/6823018143?i=6823018144&uo=4",
+        "source_url": "https://music.apple.com/us/album/muffin-up/6823018143?i=6823018152&uo=4",
+        "recording_id": "apple_music:6823018152",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "bassline",
+        "artist": "lukeattack",
+        "song": "muffin up",
+        "recordingUrl": "https://music.apple.com/us/album/muffin-up/6823018143?i=6823018152&uo=4",
+        "recordingId": "apple_music:6823018152",
+        "provider": "apple_music",
+        "appleTrackId": "6823018152",
+        "releaseTitle": "1,000,000%",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/63/54/44/6354445d-60ab-3054-19bc-3d9a14c8fd36/mzaf_16020324538422088153.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/br/album/stroob-gang-3/6823018143?i=6823018144&uo=4",
+        "evidenceLabel": "1,000,000%",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6823018143",
+        "appleArtistId": "6822938052",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/muffin-up/6823018143",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "lukeattack"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:08:21.290Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/63/54/44/6354445d-60ab-3054-19bc-3d9a14c8fd36/mzaf_16020324538422088153.plus.aac.p.m4a",
+          "sha256": "9f192db6d89faa62a06c68b03fdbc642737a16b1cf4fb2cffcee0564348f3086",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "afec9b9bbea237ce1dad643f25e48caeeb7a59a232589df9f7e03bed990bca95",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2653136789836443,
+          "checkedAt": "2026-12-18T05:08:21.290Z",
+          "recordingId": "apple_music:6823018152",
+          "artist": "lukeattack",
+          "song": "muffin up",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/63/54/44/6354445d-60ab-3054-19bc-3d9a14c8fd36/mzaf_16020324538422088153.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3c81ea50781bb1d6f6d1489c9443b6abfeb88d808ab9e423d8c770d4810df9d2",
+          "playbackRate": 3
         },
         "metadataSha256": "87a826eca7f41c7afc4a58858279cc46e2d1bf72028ed497ddb278afa05b055f",
         "anchorRecordingId": "apple_music:6823018144",

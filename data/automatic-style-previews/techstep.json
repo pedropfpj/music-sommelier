@@ -1357,12 +1357,732 @@
         "anchorArtistName": "BEAT ETERNAL",
         "anchorTrackName": "Infinite techstep"
       }
+    },
+    {
+      "row": {
+        "style": "techstep",
+        "artist": "Simon Guerrero",
+        "song": "Kokoro No Sen (Battle of the Heart)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2d/0f/26/2d0f26fe-336a-2250-b395-d65717279c99/mzaf_9557121346628658329.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/97/c9/60/97c9604d-762d-b994-7c5a-0713a488297c/859792424064_cover.jpg/600x600bb.jpg",
+        "release_date": "2024-08-15",
+        "duration_sec": "349.747",
+        "artist_genre": "techstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/kokoro-no-sen-battle-of-the-heart/1762269881",
+        "source_url": "https://music.apple.com/us/album/kokoro-no-sen-battle-of-the-heart/1762269881?i=1762269883&uo=4",
+        "recording_id": "apple_music:1762269883",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "techstep",
+        "artist": "Simon Guerrero",
+        "song": "Kokoro No Sen (Battle of the Heart)",
+        "recordingUrl": "https://music.apple.com/us/album/kokoro-no-sen-battle-of-the-heart/1762269881?i=1762269883&uo=4",
+        "recordingId": "apple_music:1762269883",
+        "provider": "apple_music",
+        "appleTrackId": "1762269883",
+        "releaseTitle": "Techstep Drum Bass Japanese Style, Vol. 2",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2d/0f/26/2d0f26fe-336a-2250-b395-d65717279c99/mzaf_9557121346628658329.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/kokoro-no-sen-battle-of-the-heart/1762269881",
+        "evidenceLabel": "Apple Music · Techstep Drum Bass Japanese Style, Vol. 2",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1762269881",
+        "appleArtistId": "1737674106",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/kokoro-no-sen-battle-of-the-heart/1762269881",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Simon Guerrero"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:57:05.038Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2d/0f/26/2d0f26fe-336a-2250-b395-d65717279c99/mzaf_9557121346628658329.plus.aac.p.m4a",
+          "sha256": "e5aedf022c13b207069f2dc031cd9e7c8b611ca62e27f0a51b19a0a85a85ef36",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "fccebbd4df3afb88bad173e74fcd9e795981d9c01c467bf0c00784721fcbb048",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1866649969883363,
+          "checkedAt": "2026-12-18T04:57:05.038Z",
+          "recordingId": "apple_music:1762269883",
+          "artist": "Simon Guerrero",
+          "song": "Kokoro No Sen (Battle of the Heart)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2d/0f/26/2d0f26fe-336a-2250-b395-d65717279c99/mzaf_9557121346628658329.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9ef865d92c8c04e44580136a5fe415781c5f3370b8e7bc1f3f40dbdfd4e46d67",
+          "playbackRate": 3
+        },
+        "metadataSha256": "77bfd4374f6c697d9ec84b3f19540d12327e88cb322beda99f146d686fd45ebb"
+      }
+    },
+    {
+      "row": {
+        "style": "techstep",
+        "artist": "DUNK",
+        "song": "Fusion",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3c/57/b2/3c57b278-eb07-024b-1b8d-affb0d63505c/mzaf_6300434486520664848.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/38/fa/b9/38fab97e-0108-3f10-9812-efb879034c84/198937352603_cover.jpg/600x600bb.jpg",
+        "release_date": "2024-12-13",
+        "duration_sec": "275.657",
+        "artist_genre": "techstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/fusion/1786693722",
+        "source_url": "https://music.apple.com/us/album/fusion/1786693722?i=1786693728&uo=4",
+        "recording_id": "apple_music:1786693728",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "techstep",
+        "artist": "DUNK",
+        "song": "Fusion",
+        "recordingUrl": "https://music.apple.com/us/album/fusion/1786693722?i=1786693728&uo=4",
+        "recordingId": "apple_music:1786693728",
+        "provider": "apple_music",
+        "appleTrackId": "1786693728",
+        "releaseTitle": "Drum & Bass Techstep & Jungle 2025 100 Vibes",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3c/57/b2/3c57b278-eb07-024b-1b8d-affb0d63505c/mzaf_6300434486520664848.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/fusion/1786693722",
+        "evidenceLabel": "Apple Music · Drum & Bass Techstep & Jungle 2025 100 Vibes",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1786693722",
+        "appleArtistId": "1212755233",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/us/album/fusion/1786693722",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DUNK"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:57:06.676Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3c/57/b2/3c57b278-eb07-024b-1b8d-affb0d63505c/mzaf_6300434486520664848.plus.aac.p.m4a",
+          "sha256": "e80b3e0f23ee6449810317a064fb39656630bb85df4484788d2e97ef727d746e",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9ef05c2db13c2d012f94585093a30183b08347d097d01a9dfa605df4a9a8abf5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.207472695001126,
+          "checkedAt": "2026-12-18T04:57:06.676Z",
+          "recordingId": "apple_music:1786693728",
+          "artist": "DUNK",
+          "song": "Fusion",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3c/57/b2/3c57b278-eb07-024b-1b8d-affb0d63505c/mzaf_6300434486520664848.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "247a89936731354b6491f3dbda8de021727292e1fc82e75a2e65bef77b34fea8",
+          "playbackRate": 3
+        },
+        "metadataSha256": "77bfd4374f6c697d9ec84b3f19540d12327e88cb322beda99f146d686fd45ebb"
+      }
+    },
+    {
+      "row": {
+        "style": "techstep",
+        "artist": "Veak",
+        "song": "Unity",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6b/2c/0b/6b2c0b00-a2db-59ba-aac4-5e9cfc714dcc/mzaf_13459351540544574579.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/38/fa/b9/38fab97e-0108-3f10-9812-efb879034c84/198937352603_cover.jpg/600x600bb.jpg",
+        "release_date": "2024-12-06",
+        "duration_sec": "270.171",
+        "artist_genre": "techstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/unity/1786693722",
+        "source_url": "https://music.apple.com/us/album/unity/1786693722?i=1786694361&uo=4",
+        "recording_id": "apple_music:1786694361",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "techstep",
+        "artist": "Veak",
+        "song": "Unity",
+        "recordingUrl": "https://music.apple.com/us/album/unity/1786693722?i=1786694361&uo=4",
+        "recordingId": "apple_music:1786694361",
+        "provider": "apple_music",
+        "appleTrackId": "1786694361",
+        "releaseTitle": "Drum & Bass Techstep & Jungle 2025 100 Vibes",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6b/2c/0b/6b2c0b00-a2db-59ba-aac4-5e9cfc714dcc/mzaf_13459351540544574579.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/unity/1786693722",
+        "evidenceLabel": "Apple Music · Drum & Bass Techstep & Jungle 2025 100 Vibes",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1786693722",
+        "appleArtistId": "362421046",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/us/album/unity/1786693722",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Veak"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:57:17.837Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6b/2c/0b/6b2c0b00-a2db-59ba-aac4-5e9cfc714dcc/mzaf_13459351540544574579.plus.aac.p.m4a",
+          "sha256": "ca0f551b3dd6cb5e66e5c97fec34bce2f27e9e20a1b90d263dae110f3efb4eb2",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9ef05c2db13c2d012f94585093a30183b08347d097d01a9dfa605df4a9a8abf5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.419899373974343,
+          "checkedAt": "2026-12-18T04:57:17.837Z",
+          "recordingId": "apple_music:1786694361",
+          "artist": "Veak",
+          "song": "Unity",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6b/2c/0b/6b2c0b00-a2db-59ba-aac4-5e9cfc714dcc/mzaf_13459351540544574579.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1e778a2b8c780b371a5f23c6cab25ef89dea4835ca7020ea534adf304d50ee19",
+          "playbackRate": 3
+        },
+        "metadataSha256": "77bfd4374f6c697d9ec84b3f19540d12327e88cb322beda99f146d686fd45ebb"
+      }
+    },
+    {
+      "row": {
+        "style": "techstep",
+        "artist": "bigLARGE",
+        "song": "Noontime",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/67/d0/02/67d002ad-492d-32a1-342f-a641555caeae/mzaf_704950115264511617.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/38/fa/b9/38fab97e-0108-3f10-9812-efb879034c84/198937352603_cover.jpg/600x600bb.jpg",
+        "release_date": "2024-12-20",
+        "duration_sec": "323.368",
+        "artist_genre": "techstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/noontime/1786693722",
+        "source_url": "https://music.apple.com/us/album/noontime/1786693722?i=1786694383&uo=4",
+        "recording_id": "apple_music:1786694383",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "techstep",
+        "artist": "bigLARGE",
+        "song": "Noontime",
+        "recordingUrl": "https://music.apple.com/us/album/noontime/1786693722?i=1786694383&uo=4",
+        "recordingId": "apple_music:1786694383",
+        "provider": "apple_music",
+        "appleTrackId": "1786694383",
+        "releaseTitle": "Drum & Bass Techstep & Jungle 2025 100 Vibes",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/67/d0/02/67d002ad-492d-32a1-342f-a641555caeae/mzaf_704950115264511617.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/noontime/1786693722",
+        "evidenceLabel": "Apple Music · Drum & Bass Techstep & Jungle 2025 100 Vibes",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1786693722",
+        "appleArtistId": "1681681456",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/us/album/noontime/1786693722",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "bigLARGE"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:57:10.305Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/67/d0/02/67d002ad-492d-32a1-342f-a641555caeae/mzaf_704950115264511617.plus.aac.p.m4a",
+          "sha256": "629b4d70a10a782a6867714f4fdb7c49478be2e3ac51975bc030216e0e988b34",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9ef05c2db13c2d012f94585093a30183b08347d097d01a9dfa605df4a9a8abf5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.6112739890350576,
+          "checkedAt": "2026-12-18T04:57:10.305Z",
+          "recordingId": "apple_music:1786694383",
+          "artist": "bigLARGE",
+          "song": "Noontime",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/67/d0/02/67d002ad-492d-32a1-342f-a641555caeae/mzaf_704950115264511617.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5b0224a644743bc7ccac252559744367436c92cf2e29f3d21f124f20ca2c504f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "77bfd4374f6c697d9ec84b3f19540d12327e88cb322beda99f146d686fd45ebb"
+      }
+    },
+    {
+      "row": {
+        "style": "techstep",
+        "artist": "Karizmatik",
+        "song": "F7ck Off",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/12/e5/6a/12e56aa6-88a4-5547-4347-7c7cca95d3e7/mzaf_388512809620065118.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/38/fa/b9/38fab97e-0108-3f10-9812-efb879034c84/198937352603_cover.jpg/600x600bb.jpg",
+        "release_date": "2024-12-06",
+        "duration_sec": "135.744",
+        "artist_genre": "techstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/f7ck-off/1786693722",
+        "source_url": "https://music.apple.com/us/album/f7ck-off/1786693722?i=1786694393&uo=4",
+        "recording_id": "apple_music:1786694393",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "techstep",
+        "artist": "Karizmatik",
+        "song": "F7ck Off",
+        "recordingUrl": "https://music.apple.com/us/album/f7ck-off/1786693722?i=1786694393&uo=4",
+        "recordingId": "apple_music:1786694393",
+        "provider": "apple_music",
+        "appleTrackId": "1786694393",
+        "releaseTitle": "Drum & Bass Techstep & Jungle 2025 100 Vibes",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/12/e5/6a/12e56aa6-88a4-5547-4347-7c7cca95d3e7/mzaf_388512809620065118.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/f7ck-off/1786693722",
+        "evidenceLabel": "Apple Music · Drum & Bass Techstep & Jungle 2025 100 Vibes",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1786693722",
+        "appleArtistId": "293729834",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/us/album/f7ck-off/1786693722",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Karizmatik"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:57:10.297Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/12/e5/6a/12e56aa6-88a4-5547-4347-7c7cca95d3e7/mzaf_388512809620065118.plus.aac.p.m4a",
+          "sha256": "abbef22eb409ac2e905040c23558272c5cf99712de4b3e83a4d46f8b68bb0884",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9ef05c2db13c2d012f94585093a30183b08347d097d01a9dfa605df4a9a8abf5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.8551905290193518,
+          "checkedAt": "2026-12-18T04:57:10.297Z",
+          "recordingId": "apple_music:1786694393",
+          "artist": "Karizmatik",
+          "song": "F7ck Off",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/12/e5/6a/12e56aa6-88a4-5547-4347-7c7cca95d3e7/mzaf_388512809620065118.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ad15dc8afe2dd09f015c470b1779893791b57fde536b907faec1bf39d043c6be",
+          "playbackRate": 3
+        },
+        "metadataSha256": "77bfd4374f6c697d9ec84b3f19540d12327e88cb322beda99f146d686fd45ebb"
+      }
+    },
+    {
+      "row": {
+        "style": "techstep",
+        "artist": "Recall",
+        "song": "Feathers",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a9/ed/ac/a9edaca2-c2ba-4893-24c1-725e1b57cabb/mzaf_15226608267604754196.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/38/fa/b9/38fab97e-0108-3f10-9812-efb879034c84/198937352603_cover.jpg/600x600bb.jpg",
+        "release_date": "2024-12-13",
+        "duration_sec": "295.811",
+        "artist_genre": "techstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/feathers/1786693722",
+        "source_url": "https://music.apple.com/us/album/feathers/1786693722?i=1786694424&uo=4",
+        "recording_id": "apple_music:1786694424",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "techstep",
+        "artist": "Recall",
+        "song": "Feathers",
+        "recordingUrl": "https://music.apple.com/us/album/feathers/1786693722?i=1786694424&uo=4",
+        "recordingId": "apple_music:1786694424",
+        "provider": "apple_music",
+        "appleTrackId": "1786694424",
+        "releaseTitle": "Drum & Bass Techstep & Jungle 2025 100 Vibes",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a9/ed/ac/a9edaca2-c2ba-4893-24c1-725e1b57cabb/mzaf_15226608267604754196.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/feathers/1786693722",
+        "evidenceLabel": "Apple Music · Drum & Bass Techstep & Jungle 2025 100 Vibes",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1786693722",
+        "appleArtistId": "64730260",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/us/album/feathers/1786693722",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Recall"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:57:12.035Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a9/ed/ac/a9edaca2-c2ba-4893-24c1-725e1b57cabb/mzaf_15226608267604754196.plus.aac.p.m4a",
+          "sha256": "d7a76b5d645bc1b887e4ff86a3d2831dca459602a935785c4e7aa6796e9793b9",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9ef05c2db13c2d012f94585093a30183b08347d097d01a9dfa605df4a9a8abf5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.198729523000583,
+          "checkedAt": "2026-12-18T04:57:12.035Z",
+          "recordingId": "apple_music:1786694424",
+          "artist": "Recall",
+          "song": "Feathers",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a9/ed/ac/a9edaca2-c2ba-4893-24c1-725e1b57cabb/mzaf_15226608267604754196.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "98383e46b1a2e0bc0cd5dc0cc4566b374f11dd6306f75400654850828ce45beb",
+          "playbackRate": 3
+        },
+        "metadataSha256": "77bfd4374f6c697d9ec84b3f19540d12327e88cb322beda99f146d686fd45ebb"
+      }
+    },
+    {
+      "row": {
+        "style": "techstep",
+        "artist": "Fav Danko",
+        "song": "We Are One",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7d/58/a8/7d58a899-aedc-2a9f-6644-63bf509446a8/mzaf_10801882672172164853.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/38/fa/b9/38fab97e-0108-3f10-9812-efb879034c84/198937352603_cover.jpg/600x600bb.jpg",
+        "release_date": "2024-12-13",
+        "duration_sec": "278.143",
+        "artist_genre": "techstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/we-are-one/1786693722",
+        "source_url": "https://music.apple.com/us/album/we-are-one/1786693722?i=1786694432&uo=4",
+        "recording_id": "apple_music:1786694432",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "techstep",
+        "artist": "Fav Danko",
+        "song": "We Are One",
+        "recordingUrl": "https://music.apple.com/us/album/we-are-one/1786693722?i=1786694432&uo=4",
+        "recordingId": "apple_music:1786694432",
+        "provider": "apple_music",
+        "appleTrackId": "1786694432",
+        "releaseTitle": "Drum & Bass Techstep & Jungle 2025 100 Vibes",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7d/58/a8/7d58a899-aedc-2a9f-6644-63bf509446a8/mzaf_10801882672172164853.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/we-are-one/1786693722",
+        "evidenceLabel": "Apple Music · Drum & Bass Techstep & Jungle 2025 100 Vibes",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1786693722",
+        "appleArtistId": "1561040589",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/us/album/we-are-one/1786693722",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Fav Danko"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:57:13.141Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7d/58/a8/7d58a899-aedc-2a9f-6644-63bf509446a8/mzaf_10801882672172164853.plus.aac.p.m4a",
+          "sha256": "0e851f28c11da72c3f7e6934e3978c54dab4079f00cb2e28a916ed21978438f8",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9ef05c2db13c2d012f94585093a30183b08347d097d01a9dfa605df4a9a8abf5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3560465639933446,
+          "checkedAt": "2026-12-18T04:57:13.141Z",
+          "recordingId": "apple_music:1786694432",
+          "artist": "Fav Danko",
+          "song": "We Are One",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7d/58/a8/7d58a899-aedc-2a9f-6644-63bf509446a8/mzaf_10801882672172164853.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "63ba378685bdccda99df82f4e1a867d40a3934523051eebfad43a7186d448e84",
+          "playbackRate": 3
+        },
+        "metadataSha256": "77bfd4374f6c697d9ec84b3f19540d12327e88cb322beda99f146d686fd45ebb"
+      }
+    },
+    {
+      "row": {
+        "style": "techstep",
+        "artist": "Robotscot",
+        "song": "Brute Force",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b4/63/f8/b463f851-2b95-1223-a38c-6a6fd360f431/mzaf_11702262546077350206.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/38/fa/b9/38fab97e-0108-3f10-9812-efb879034c84/198937352603_cover.jpg/600x600bb.jpg",
+        "release_date": "2024-12-20",
+        "duration_sec": "447.086",
+        "artist_genre": "techstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/brute-force/1786693722",
+        "source_url": "https://music.apple.com/us/album/brute-force/1786693722?i=1786694444&uo=4",
+        "recording_id": "apple_music:1786694444",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "techstep",
+        "artist": "Robotscot",
+        "song": "Brute Force",
+        "recordingUrl": "https://music.apple.com/us/album/brute-force/1786693722?i=1786694444&uo=4",
+        "recordingId": "apple_music:1786694444",
+        "provider": "apple_music",
+        "appleTrackId": "1786694444",
+        "releaseTitle": "Drum & Bass Techstep & Jungle 2025 100 Vibes",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b4/63/f8/b463f851-2b95-1223-a38c-6a6fd360f431/mzaf_11702262546077350206.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/brute-force/1786693722",
+        "evidenceLabel": "Apple Music · Drum & Bass Techstep & Jungle 2025 100 Vibes",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1786693722",
+        "appleArtistId": "1470736564",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/us/album/brute-force/1786693722",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Robotscot"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:57:13.121Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b4/63/f8/b463f851-2b95-1223-a38c-6a6fd360f431/mzaf_11702262546077350206.plus.aac.p.m4a",
+          "sha256": "9291bcedd2de6d958a4f98756b391cf200142fbb0d335ab5251ba7f85550fc7f",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9ef05c2db13c2d012f94585093a30183b08347d097d01a9dfa605df4a9a8abf5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.307921455985585,
+          "checkedAt": "2026-12-18T04:57:13.121Z",
+          "recordingId": "apple_music:1786694444",
+          "artist": "Robotscot",
+          "song": "Brute Force",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b4/63/f8/b463f851-2b95-1223-a38c-6a6fd360f431/mzaf_11702262546077350206.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c71618610c8964b3caeb9c9b502005e7c207f16ee537a1a488f7395245aaf3f9",
+          "playbackRate": 3
+        },
+        "metadataSha256": "77bfd4374f6c697d9ec84b3f19540d12327e88cb322beda99f146d686fd45ebb"
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-18T03:24:20.302Z",
+  "checkedAt": "2026-12-18T04:57:17.837Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:6792186290",

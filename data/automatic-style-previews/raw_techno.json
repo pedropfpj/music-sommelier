@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "raw_techno",
-  "checkedAt": "2026-12-18T03:31:57.072Z",
+  "checkedAt": "2026-12-18T05:16:22.305Z",
   "records": [
     {
       "row": {
@@ -3678,6 +3678,2676 @@
         "anchorRecordingId": "apple_music:6840113920",
         "anchorArtistName": "Randomer",
         "anchorTrackName": "Bring"
+      }
+    },
+    {
+      "row": {
+        "style": "raw_techno",
+        "artist": "Dax J",
+        "song": "The 5th Dimension",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview117/v4/3f/88/a6/3f88a655-ba48-dd18-9fa6-b4033fc45509/mzaf_5810407633780843155.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music127/v4/37/07/69/37076954-c422-40a5-ec7a-e690e62d4e6b/8790001210202.png/600x600bb.jpg",
+        "release_date": "2015-06-22",
+        "duration_sec": "354.973",
+        "artist_genre": "raw techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/escape-the-system/1232792655?i=1232793141&uo=4",
+        "source_url": "https://music.apple.com/us/album/the-5th-dimension/1232792655?i=1232793144&uo=4",
+        "recording_id": "apple_music:1232793144",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "raw_techno",
+        "artist": "Dax J",
+        "song": "The 5th Dimension",
+        "recordingUrl": "https://music.apple.com/us/album/the-5th-dimension/1232792655?i=1232793144&uo=4",
+        "recordingId": "apple_music:1232793144",
+        "provider": "apple_music",
+        "appleTrackId": "1232793144",
+        "releaseTitle": "Escape the System - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview117/v4/3f/88/a6/3f88a655-ba48-dd18-9fa6-b4033fc45509/mzaf_5810407633780843155.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/escape-the-system/1232792655?i=1232793141&uo=4",
+        "evidenceLabel": "Escape the System - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1232792655",
+        "appleArtistId": "288156620",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/the-5th-dimension/1232792655",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dax J"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:33:32.682Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview117/v4/3f/88/a6/3f88a655-ba48-dd18-9fa6-b4033fc45509/mzaf_5810407633780843155.plus.aac.p.m4a",
+          "sha256": "ff51731c44a2d9b9787ae01479d4fe89ea8be3593ceb3f8e7a188af4ad68c4b0",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4ae4b543569176a13b80b58399952e447959211011e59437388f8b9c4cb2df48",
+          "width": 599,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.238571043011173,
+          "checkedAt": "2026-12-18T04:33:32.682Z",
+          "recordingId": "apple_music:1232793144",
+          "artist": "Dax J",
+          "song": "The 5th Dimension",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview117/v4/3f/88/a6/3f88a655-ba48-dd18-9fa6-b4033fc45509/mzaf_5810407633780843155.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e4f8216f14d34b134f883a7ed5f218b88035b3556656c7b2bc4a1a0f375a8bf4",
+          "playbackRate": 3
+        },
+        "metadataSha256": "1655653fa7585d83adb9d9f6598a00dd5d9d5bc19501fa6d4b2355b1ae434f71",
+        "anchorRecordingId": "apple_music:1232793141",
+        "anchorArtistName": "Dax J",
+        "anchorTrackName": "Escape The System"
+      }
+    },
+    {
+      "row": {
+        "style": "raw_techno",
+        "artist": "Phase Fatale",
+        "song": "Empty Whip",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/40/03/e5/4003e573-bd1f-d406-a2ab-0cea69470777/mzaf_4756313002302872416.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/b9/35/63/b93563ba-7c19-a878-e2cd-727c818c2594/880319946714_cover.jpg/600x600bb.jpg",
+        "release_date": "2018-07-13",
+        "duration_sec": "355.271",
+        "artist_genre": "raw techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/blackbox/1394765995?i=1394766680&uo=4",
+        "source_url": "https://music.apple.com/gb/album/empty-whip/1394765995?i=1394767232&uo=4",
+        "recording_id": "apple_music:1394767232",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "raw_techno",
+        "artist": "Phase Fatale",
+        "song": "Empty Whip",
+        "recordingUrl": "https://music.apple.com/gb/album/empty-whip/1394765995?i=1394767232&uo=4",
+        "recordingId": "apple_music:1394767232",
+        "provider": "apple_music",
+        "appleTrackId": "1394767232",
+        "releaseTitle": "Reverse Fall - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/40/03/e5/4003e573-bd1f-d406-a2ab-0cea69470777/mzaf_4756313002302872416.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/blackbox/1394765995?i=1394766680&uo=4",
+        "evidenceLabel": "Reverse Fall - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1394765995",
+        "appleArtistId": "1027827846",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/empty-whip/1394765995",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Phase Fatale"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:33:05.015Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/40/03/e5/4003e573-bd1f-d406-a2ab-0cea69470777/mzaf_4756313002302872416.plus.aac.p.m4a",
+          "sha256": "09ef453d9bafd21b169f4a01e58ac7edde03cfd78c3b2b940a363108edab1bac",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "93bd1b2ba20192ed0b0616ba4068b00ab3f853c352df825daa582fbc734364c8",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1441185339916844,
+          "checkedAt": "2026-12-18T04:33:05.015Z",
+          "recordingId": "apple_music:1394767232",
+          "artist": "Phase Fatale",
+          "song": "Empty Whip",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/40/03/e5/4003e573-bd1f-d406-a2ab-0cea69470777/mzaf_4756313002302872416.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e79bfb364c0fdc04ae2c077e8618682e46e97aef42b498484226b7f49e104871",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f114bed3abbd6c1c76705565650ea5b62ebccbb28a8bc4bcf92fac3d81382207",
+        "anchorRecordingId": "apple_music:1394766680",
+        "anchorArtistName": "Phase Fatale",
+        "anchorTrackName": "Blackbox"
+      }
+    },
+    {
+      "row": {
+        "style": "raw_techno",
+        "artist": "Marco Effe",
+        "song": "Ordinary State",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/12/88/95/128895e6-1eff-f0f7-3e02-9ffc867067c3/mzaf_17614495150851900098.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/6d/0f/1c/6d0f1c0f-7977-ece9-69db-4d42006968a9/4058765636992.png/600x600bb.jpg",
+        "release_date": "2018-01-11",
+        "duration_sec": "325.016",
+        "artist_genre": "raw techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/ordinary-state/1527732093",
+        "source_url": "https://music.apple.com/us/album/ordinary-state/1527732093?i=1527732188&uo=4",
+        "recording_id": "apple_music:1527732188",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "raw_techno",
+        "artist": "Marco Effe",
+        "song": "Ordinary State",
+        "recordingUrl": "https://music.apple.com/us/album/ordinary-state/1527732093?i=1527732188&uo=4",
+        "recordingId": "apple_music:1527732188",
+        "provider": "apple_music",
+        "appleTrackId": "1527732188",
+        "releaseTitle": "Raw Techno, Vol. 11",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/12/88/95/128895e6-1eff-f0f7-3e02-9ffc867067c3/mzaf_17614495150851900098.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/ordinary-state/1527732093",
+        "evidenceLabel": "Apple Music · Raw Techno, Vol. 11",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1527732093",
+        "appleArtistId": "285591870",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/ordinary-state/1527732093",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Marco Effe"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:38.425Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/12/88/95/128895e6-1eff-f0f7-3e02-9ffc867067c3/mzaf_17614495150851900098.plus.aac.p.m4a",
+          "sha256": "120247deee8867077e352d4a2bd21fc2f24e9b762f9bc8d4e86c3a1278d3013a",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9c192c1dc40eae33331cdba1f637c80a834788454826771eead6bb3c26d285f8",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1278776480213635,
+          "checkedAt": "2026-12-18T05:13:38.425Z",
+          "recordingId": "apple_music:1527732188",
+          "artist": "Marco Effe",
+          "song": "Ordinary State",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/12/88/95/128895e6-1eff-f0f7-3e02-9ffc867067c3/mzaf_17614495150851900098.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c20ba042706c9b1880ec42045d248dda537aa3b6cad03be7373b3c68ce31fe0b",
+          "playbackRate": 3
+        },
+        "metadataSha256": "547a68a08890a690c05c67345b2abf5d41ccd4464e0f9876932f282922874f54"
+      }
+    },
+    {
+      "row": {
+        "style": "raw_techno",
+        "artist": "TineX",
+        "song": "Lost in Time",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/9e/54/b9/9e54b913-2d8f-cc73-b9ba-9e60be874a1f/mzaf_2845329240360734048.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/1f/a2/db/1fa2dbe7-079a-3f13-cc3a-78610495ec23/4065328312828.png/600x600bb.jpg",
+        "release_date": "2023-12-22",
+        "duration_sec": "331.879",
+        "artist_genre": "raw techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/welcome-to-funkytown/1714868342?i=1714868343&uo=4",
+        "source_url": "https://music.apple.com/us/album/lost-in-time/1714868342?i=1714868346&uo=4",
+        "recording_id": "apple_music:1714868346",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "raw_techno",
+        "artist": "TineX",
+        "song": "Lost in Time",
+        "recordingUrl": "https://music.apple.com/us/album/lost-in-time/1714868342?i=1714868346&uo=4",
+        "recordingId": "apple_music:1714868346",
+        "provider": "apple_music",
+        "appleTrackId": "1714868346",
+        "releaseTitle": "The Science of Groove",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/9e/54/b9/9e54b913-2d8f-cc73-b9ba-9e60be874a1f/mzaf_2845329240360734048.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/welcome-to-funkytown/1714868342?i=1714868343&uo=4",
+        "evidenceLabel": "The Science of Groove",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1714868342",
+        "appleArtistId": "1448025610",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/lost-in-time/1714868342",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "TineX"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:33:10.568Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/9e/54/b9/9e54b913-2d8f-cc73-b9ba-9e60be874a1f/mzaf_2845329240360734048.plus.aac.p.m4a",
+          "sha256": "37e79083534720f3318ff5c884c197ef7054e557235e43f3616b6e72d42c62f8",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.011995,
+            "pcmBytes": 5298212
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "93b3adccae501bf60951bb76fe72c5376df0e4fcb0bde9dfb3274dfe57b62aba",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3907772700128187,
+          "checkedAt": "2026-12-18T04:33:10.568Z",
+          "recordingId": "apple_music:1714868346",
+          "artist": "TineX",
+          "song": "Lost in Time",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/9e/54/b9/9e54b913-2d8f-cc73-b9ba-9e60be874a1f/mzaf_2845329240360734048.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "406005acd3d80ec3a6a900d6ad8b14c404ece637af6c5da71a30b27959240676",
+          "playbackRate": 3
+        },
+        "metadataSha256": "736c09f2bb5675dbfe04e335e8a35925b8ec5ab49b08121d08d230ab30080223",
+        "anchorRecordingId": "apple_music:1714868343",
+        "anchorArtistName": "TineX",
+        "anchorTrackName": "Welcome to Funkytown"
+      }
+    },
+    {
+      "row": {
+        "style": "raw_techno",
+        "artist": "TineX",
+        "song": "Rhythmic Frenzy",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/db/bf/b8/dbbfb8c5-dd35-ec3e-696a-5a65365d9292/mzaf_5491304028947721310.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/1f/a2/db/1fa2dbe7-079a-3f13-cc3a-78610495ec23/4065328312828.png/600x600bb.jpg",
+        "release_date": "2023-12-22",
+        "duration_sec": "293.438",
+        "artist_genre": "raw techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/welcome-to-funkytown/1714868342?i=1714868343&uo=4",
+        "source_url": "https://music.apple.com/us/album/rhythmic-frenzy/1714868342?i=1714868347&uo=4",
+        "recording_id": "apple_music:1714868347",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "raw_techno",
+        "artist": "TineX",
+        "song": "Rhythmic Frenzy",
+        "recordingUrl": "https://music.apple.com/us/album/rhythmic-frenzy/1714868342?i=1714868347&uo=4",
+        "recordingId": "apple_music:1714868347",
+        "provider": "apple_music",
+        "appleTrackId": "1714868347",
+        "releaseTitle": "The Science of Groove",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/db/bf/b8/dbbfb8c5-dd35-ec3e-696a-5a65365d9292/mzaf_5491304028947721310.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/welcome-to-funkytown/1714868342?i=1714868343&uo=4",
+        "evidenceLabel": "The Science of Groove",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1714868342",
+        "appleArtistId": "1448025610",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/rhythmic-frenzy/1714868342",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "TineX"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:02.424Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/db/bf/b8/dbbfb8c5-dd35-ec3e-696a-5a65365d9292/mzaf_5491304028947721310.plus.aac.p.m4a",
+          "sha256": "0e115d76d0f44d729cc164ebef98564c64e8397a121333223bf2dd5cadfbf0e1",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.017982,
+            "pcmBytes": 10590344
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "93b3adccae501bf60951bb76fe72c5376df0e4fcb0bde9dfb3274dfe57b62aba",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 5.753125703998754,
+          "checkedAt": "2026-12-18T05:01:02.424Z",
+          "recordingId": "apple_music:1714868347",
+          "artist": "TineX",
+          "song": "Rhythmic Frenzy",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/db/bf/b8/dbbfb8c5-dd35-ec3e-696a-5a65365d9292/mzaf_5491304028947721310.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3745d351ec81cbf87ef092492144871a7ef8ca373f30e42d01093c8bdf9be443",
+          "playbackRate": 3
+        },
+        "metadataSha256": "736c09f2bb5675dbfe04e335e8a35925b8ec5ab49b08121d08d230ab30080223",
+        "anchorRecordingId": "apple_music:1714868343",
+        "anchorArtistName": "TineX",
+        "anchorTrackName": "Welcome to Funkytown"
+      }
+    },
+    {
+      "row": {
+        "style": "raw_techno",
+        "artist": "TineX",
+        "song": "Urban Pulse",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/83/54/e3/8354e3c1-e24c-bc0e-7640-626aa3eb2c14/mzaf_1696186643899638841.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/1f/a2/db/1fa2dbe7-079a-3f13-cc3a-78610495ec23/4065328312828.png/600x600bb.jpg",
+        "release_date": "2023-12-22",
+        "duration_sec": "297.917",
+        "artist_genre": "raw techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/welcome-to-funkytown/1714868342?i=1714868343&uo=4",
+        "source_url": "https://music.apple.com/us/album/urban-pulse/1714868342?i=1714868348&uo=4",
+        "recording_id": "apple_music:1714868348",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "raw_techno",
+        "artist": "TineX",
+        "song": "Urban Pulse",
+        "recordingUrl": "https://music.apple.com/us/album/urban-pulse/1714868342?i=1714868348&uo=4",
+        "recordingId": "apple_music:1714868348",
+        "provider": "apple_music",
+        "appleTrackId": "1714868348",
+        "releaseTitle": "The Science of Groove",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/83/54/e3/8354e3c1-e24c-bc0e-7640-626aa3eb2c14/mzaf_1696186643899638841.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/welcome-to-funkytown/1714868342?i=1714868343&uo=4",
+        "evidenceLabel": "The Science of Groove",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1714868342",
+        "appleArtistId": "1448025610",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/urban-pulse/1714868342",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "TineX"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:02.112Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/83/54/e3/8354e3c1-e24c-bc0e-7640-626aa3eb2c14/mzaf_1696186643899638841.plus.aac.p.m4a",
+          "sha256": "07f68db9b2df8269f6ef21cb77d088332d0e9ed27a5440e6cc599bbbf2436a78",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.016599,
+            "pcmBytes": 10589856
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "93b3adccae501bf60951bb76fe72c5376df0e4fcb0bde9dfb3274dfe57b62aba",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3846578499741855,
+          "checkedAt": "2026-12-18T05:05:02.112Z",
+          "recordingId": "apple_music:1714868348",
+          "artist": "TineX",
+          "song": "Urban Pulse",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/83/54/e3/8354e3c1-e24c-bc0e-7640-626aa3eb2c14/mzaf_1696186643899638841.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "04273b10aca719820fba860bbbaa4b7ce7ba8fbd5e5637bfe55f2718b4de206c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "736c09f2bb5675dbfe04e335e8a35925b8ec5ab49b08121d08d230ab30080223",
+        "anchorRecordingId": "apple_music:1714868343",
+        "anchorArtistName": "TineX",
+        "anchorTrackName": "Welcome to Funkytown"
+      }
+    },
+    {
+      "row": {
+        "style": "raw_techno",
+        "artist": "TineX",
+        "song": "That Old School",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/d1/4b/3c/d14b3c85-3812-bd0f-479b-e1a40d739410/mzaf_9691025878774178945.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/1f/a2/db/1fa2dbe7-079a-3f13-cc3a-78610495ec23/4065328312828.png/600x600bb.jpg",
+        "release_date": "2023-12-22",
+        "duration_sec": "294.379",
+        "artist_genre": "raw techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/welcome-to-funkytown/1714868342?i=1714868343&uo=4",
+        "source_url": "https://music.apple.com/us/album/that-old-school/1714868342?i=1714868349&uo=4",
+        "recording_id": "apple_music:1714868349",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "raw_techno",
+        "artist": "TineX",
+        "song": "That Old School",
+        "recordingUrl": "https://music.apple.com/us/album/that-old-school/1714868342?i=1714868349&uo=4",
+        "recordingId": "apple_music:1714868349",
+        "provider": "apple_music",
+        "appleTrackId": "1714868349",
+        "releaseTitle": "The Science of Groove",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/d1/4b/3c/d14b3c85-3812-bd0f-479b-e1a40d739410/mzaf_9691025878774178945.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/welcome-to-funkytown/1714868342?i=1714868343&uo=4",
+        "evidenceLabel": "The Science of Groove",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1714868342",
+        "appleArtistId": "1448025610",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/that-old-school/1714868342",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "TineX"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:08:37.561Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/d1/4b/3c/d14b3c85-3812-bd0f-479b-e1a40d739410/mzaf_9691025878774178945.plus.aac.p.m4a",
+          "sha256": "392a725721a40ce7a2f8c16a687f53b65fb7b5eb56112c07cb0b2ee6e8e2acc7",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.021995,
+            "pcmBytes": 10591760
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "93b3adccae501bf60951bb76fe72c5376df0e4fcb0bde9dfb3274dfe57b62aba",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.225755334030186,
+          "checkedAt": "2026-12-18T05:08:37.561Z",
+          "recordingId": "apple_music:1714868349",
+          "artist": "TineX",
+          "song": "That Old School",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/d1/4b/3c/d14b3c85-3812-bd0f-479b-e1a40d739410/mzaf_9691025878774178945.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "768e3f5416a2cc40bf5b1b7280c0779692e09213d6094b2e864549b9d9a38e17",
+          "playbackRate": 3
+        },
+        "metadataSha256": "736c09f2bb5675dbfe04e335e8a35925b8ec5ab49b08121d08d230ab30080223",
+        "anchorRecordingId": "apple_music:1714868343",
+        "anchorArtistName": "TineX",
+        "anchorTrackName": "Welcome to Funkytown"
+      }
+    },
+    {
+      "row": {
+        "style": "raw_techno",
+        "artist": "Ignez",
+        "song": "Veiled Dreams",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/d5/32/c3/d532c3c6-8f63-24bb-0e3f-95e16adcad3b/mzaf_9757976386019273199.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bc/75/db/bc75dbdb-3e4b-92c8-33fa-c635172b486b/5414166673094.png/600x600bb.jpg",
+        "release_date": "2024-02-09",
+        "duration_sec": "352.813",
+        "artist_genre": "raw techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/euphoria/1724935803?i=1724935807&uo=4",
+        "source_url": "https://music.apple.com/us/album/veiled-dreams/1724935803?i=1724935806&uo=4",
+        "recording_id": "apple_music:1724935806",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "raw_techno",
+        "artist": "Ignez",
+        "song": "Veiled Dreams",
+        "recordingUrl": "https://music.apple.com/us/album/veiled-dreams/1724935803?i=1724935806&uo=4",
+        "recordingId": "apple_music:1724935806",
+        "provider": "apple_music",
+        "appleTrackId": "1724935806",
+        "releaseTitle": "Tides",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/d5/32/c3/d532c3c6-8f63-24bb-0e3f-95e16adcad3b/mzaf_9757976386019273199.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/euphoria/1724935803?i=1724935807&uo=4",
+        "evidenceLabel": "Tides",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1724935803",
+        "appleArtistId": "1500008780",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/veiled-dreams/1724935803",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ignez"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:33:02.895Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/d5/32/c3/d532c3c6-8f63-24bb-0e3f-95e16adcad3b/mzaf_9757976386019273199.plus.aac.p.m4a",
+          "sha256": "e05658eeeffee316dc01f1756d07fe34106fc2b56fed35a55d6cfaae3b040728",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.006984,
+            "pcmBytes": 5297328
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d2409b02c56babab019df7450b5cc56422a1cc28fabc6816a41ed0f9ed4ae4b9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3149750230073445,
+          "checkedAt": "2026-12-18T04:33:02.895Z",
+          "recordingId": "apple_music:1724935806",
+          "artist": "Ignez",
+          "song": "Veiled Dreams",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/d5/32/c3/d532c3c6-8f63-24bb-0e3f-95e16adcad3b/mzaf_9757976386019273199.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0c98c1d6ca8bdac57b92ab6fd65b3078e6feeadc8f1f3245475b0e39ffd39165",
+          "playbackRate": 3
+        },
+        "metadataSha256": "95d374f7dbe4bb39d00bda693478745386ddca0ec8bc80b6c1ef22ebe4d64913",
+        "anchorRecordingId": "apple_music:1724935807",
+        "anchorArtistName": "Ignez",
+        "anchorTrackName": "Euphoria"
+      }
+    },
+    {
+      "row": {
+        "style": "raw_techno",
+        "artist": "Ignez",
+        "song": "Oceanid",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/91/3e/a0/913ea0c6-3724-50fe-67fa-ecaa4cd9968c/mzaf_2754018713329884892.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bc/75/db/bc75dbdb-3e4b-92c8-33fa-c635172b486b/5414166673094.png/600x600bb.jpg",
+        "release_date": "2024-02-09",
+        "duration_sec": "366.856",
+        "artist_genre": "raw techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/euphoria/1724935803?i=1724935807&uo=4",
+        "source_url": "https://music.apple.com/us/album/oceanid/1724935803?i=1724935808&uo=4",
+        "recording_id": "apple_music:1724935808",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "raw_techno",
+        "artist": "Ignez",
+        "song": "Oceanid",
+        "recordingUrl": "https://music.apple.com/us/album/oceanid/1724935803?i=1724935808&uo=4",
+        "recordingId": "apple_music:1724935808",
+        "provider": "apple_music",
+        "appleTrackId": "1724935808",
+        "releaseTitle": "Tides",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/91/3e/a0/913ea0c6-3724-50fe-67fa-ecaa4cd9968c/mzaf_2754018713329884892.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/euphoria/1724935803?i=1724935807&uo=4",
+        "evidenceLabel": "Tides",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1724935803",
+        "appleArtistId": "1500008780",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/oceanid/1724935803",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ignez"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:00:57.987Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/91/3e/a0/913ea0c6-3724-50fe-67fa-ecaa4cd9968c/mzaf_2754018713329884892.plus.aac.p.m4a",
+          "sha256": "32ce2d689bc956f3a4e5cbe8be28f08a5893c603d1ef132dd883bebb0951a7c5",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.019773,
+            "pcmBytes": 10590976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d2409b02c56babab019df7450b5cc56422a1cc28fabc6816a41ed0f9ed4ae4b9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.131463187980552,
+          "checkedAt": "2026-12-18T05:00:57.987Z",
+          "recordingId": "apple_music:1724935808",
+          "artist": "Ignez",
+          "song": "Oceanid",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/91/3e/a0/913ea0c6-3724-50fe-67fa-ecaa4cd9968c/mzaf_2754018713329884892.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4494b4a25170dcddd0f3b0d81e294470ac4ba212e0a5c352b222b28cdaf4fa73",
+          "playbackRate": 3
+        },
+        "metadataSha256": "95d374f7dbe4bb39d00bda693478745386ddca0ec8bc80b6c1ef22ebe4d64913",
+        "anchorRecordingId": "apple_music:1724935807",
+        "anchorArtistName": "Ignez",
+        "anchorTrackName": "Euphoria"
+      }
+    },
+    {
+      "row": {
+        "style": "raw_techno",
+        "artist": "Ignez",
+        "song": "Drama",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/5e/e4/90/5ee49002-6c41-753d-48e9-dcbeec4a7dac/mzaf_9863815996636759973.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bc/75/db/bc75dbdb-3e4b-92c8-33fa-c635172b486b/5414166673094.png/600x600bb.jpg",
+        "release_date": "2024-02-09",
+        "duration_sec": "356.439",
+        "artist_genre": "raw techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/euphoria/1724935803?i=1724935807&uo=4",
+        "source_url": "https://music.apple.com/us/album/drama/1724935803?i=1724935809&uo=4",
+        "recording_id": "apple_music:1724935809",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "raw_techno",
+        "artist": "Ignez",
+        "song": "Drama",
+        "recordingUrl": "https://music.apple.com/us/album/drama/1724935803?i=1724935809&uo=4",
+        "recordingId": "apple_music:1724935809",
+        "provider": "apple_music",
+        "appleTrackId": "1724935809",
+        "releaseTitle": "Tides",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/5e/e4/90/5ee49002-6c41-753d-48e9-dcbeec4a7dac/mzaf_9863815996636759973.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/euphoria/1724935803?i=1724935807&uo=4",
+        "evidenceLabel": "Tides",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1724935803",
+        "appleArtistId": "1500008780",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/drama/1724935803",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ignez"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:04:59.537Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/5e/e4/90/5ee49002-6c41-753d-48e9-dcbeec4a7dac/mzaf_9863815996636759973.plus.aac.p.m4a",
+          "sha256": "950690f4f9d972db0334d025456aaefd6ba33766b0d796d5bb643d075e72ca15",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.003991,
+            "pcmBytes": 10585408
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d2409b02c56babab019df7450b5cc56422a1cc28fabc6816a41ed0f9ed4ae4b9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2472249640348902,
+          "checkedAt": "2026-12-18T05:04:59.537Z",
+          "recordingId": "apple_music:1724935809",
+          "artist": "Ignez",
+          "song": "Drama",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/5e/e4/90/5ee49002-6c41-753d-48e9-dcbeec4a7dac/mzaf_9863815996636759973.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "eaabd02964b0cfe19442bac98e29fd2027eb4c177c39575e1551fb67287b421e",
+          "playbackRate": 3
+        },
+        "metadataSha256": "95d374f7dbe4bb39d00bda693478745386ddca0ec8bc80b6c1ef22ebe4d64913",
+        "anchorRecordingId": "apple_music:1724935807",
+        "anchorArtistName": "Ignez",
+        "anchorTrackName": "Euphoria"
+      }
+    },
+    {
+      "row": {
+        "style": "raw_techno",
+        "artist": "Ignez",
+        "song": "Scene",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/26/73/71/267371ed-5c62-c733-b4ee-b671c51c7c70/mzaf_7317764733177277427.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bc/75/db/bc75dbdb-3e4b-92c8-33fa-c635172b486b/5414166673094.png/600x600bb.jpg",
+        "release_date": "2024-02-09",
+        "duration_sec": "369.618",
+        "artist_genre": "raw techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/euphoria/1724935803?i=1724935807&uo=4",
+        "source_url": "https://music.apple.com/us/album/scene/1724935803?i=1724935810&uo=4",
+        "recording_id": "apple_music:1724935810",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "raw_techno",
+        "artist": "Ignez",
+        "song": "Scene",
+        "recordingUrl": "https://music.apple.com/us/album/scene/1724935803?i=1724935810&uo=4",
+        "recordingId": "apple_music:1724935810",
+        "provider": "apple_music",
+        "appleTrackId": "1724935810",
+        "releaseTitle": "Tides",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/26/73/71/267371ed-5c62-c733-b4ee-b671c51c7c70/mzaf_7317764733177277427.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/euphoria/1724935803?i=1724935807&uo=4",
+        "evidenceLabel": "Tides",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1724935803",
+        "appleArtistId": "1500008780",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/scene/1724935803",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ignez"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:08:37.696Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/26/73/71/267371ed-5c62-c733-b4ee-b671c51c7c70/mzaf_7317764733177277427.plus.aac.p.m4a",
+          "sha256": "43627f37e72eb973f290c7a2a3d818ff99f6bf8ac19958e142a439974aa141dd",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.017982,
+            "pcmBytes": 10590344
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d2409b02c56babab019df7450b5cc56422a1cc28fabc6816a41ed0f9ed4ae4b9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2235017300243363,
+          "checkedAt": "2026-12-18T05:08:37.696Z",
+          "recordingId": "apple_music:1724935810",
+          "artist": "Ignez",
+          "song": "Scene",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/26/73/71/267371ed-5c62-c733-b4ee-b671c51c7c70/mzaf_7317764733177277427.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "65f31941896025506f9e0b57d12e3bb8da39f20be510e92f77c6eb478ccbc299",
+          "playbackRate": 3
+        },
+        "metadataSha256": "95d374f7dbe4bb39d00bda693478745386ddca0ec8bc80b6c1ef22ebe4d64913",
+        "anchorRecordingId": "apple_music:1724935807",
+        "anchorArtistName": "Ignez",
+        "anchorTrackName": "Euphoria"
+      }
+    },
+    {
+      "row": {
+        "style": "raw_techno",
+        "artist": "Ignez",
+        "song": "Delusional Bond",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/92/d8/0b/92d80b5a-a8a5-183a-7a24-c561769f14cc/mzaf_134466383077824554.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bc/75/db/bc75dbdb-3e4b-92c8-33fa-c635172b486b/5414166673094.png/600x600bb.jpg",
+        "release_date": "2024-02-09",
+        "duration_sec": "257.266",
+        "artist_genre": "raw techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/euphoria/1724935803?i=1724935807&uo=4",
+        "source_url": "https://music.apple.com/us/album/delusional-bond/1724935803?i=1724935811&uo=4",
+        "recording_id": "apple_music:1724935811",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "raw_techno",
+        "artist": "Ignez",
+        "song": "Delusional Bond",
+        "recordingUrl": "https://music.apple.com/us/album/delusional-bond/1724935803?i=1724935811&uo=4",
+        "recordingId": "apple_music:1724935811",
+        "provider": "apple_music",
+        "appleTrackId": "1724935811",
+        "releaseTitle": "Tides",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/92/d8/0b/92d80b5a-a8a5-183a-7a24-c561769f14cc/mzaf_134466383077824554.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/euphoria/1724935803?i=1724935807&uo=4",
+        "evidenceLabel": "Tides",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1724935803",
+        "appleArtistId": "1500008780",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/delusional-bond/1724935803",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ignez"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:12:55.141Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/92/d8/0b/92d80b5a-a8a5-183a-7a24-c561769f14cc/mzaf_134466383077824554.plus.aac.p.m4a",
+          "sha256": "54bead23d6cda1d74a36e0bda8908209cf5a8097805e4225cf45f378c1ee15fc",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.011701,
+            "pcmBytes": 10588128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d2409b02c56babab019df7450b5cc56422a1cc28fabc6816a41ed0f9ed4ae4b9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.154320336012548,
+          "checkedAt": "2026-12-18T05:12:55.141Z",
+          "recordingId": "apple_music:1724935811",
+          "artist": "Ignez",
+          "song": "Delusional Bond",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/92/d8/0b/92d80b5a-a8a5-183a-7a24-c561769f14cc/mzaf_134466383077824554.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "55038f8765f41ff8f812569b554db19538a6933e32b2c4d279599c0b725ef3a0",
+          "playbackRate": 3
+        },
+        "metadataSha256": "95d374f7dbe4bb39d00bda693478745386ddca0ec8bc80b6c1ef22ebe4d64913",
+        "anchorRecordingId": "apple_music:1724935807",
+        "anchorArtistName": "Ignez",
+        "anchorTrackName": "Euphoria"
+      }
+    },
+    {
+      "row": {
+        "style": "raw_techno",
+        "artist": "Ignez",
+        "song": "Awakening",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/ec/28/e5/ec28e51d-75a6-3b5f-a6e5-dfe78d8a47ac/mzaf_15090132713494069213.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bc/75/db/bc75dbdb-3e4b-92c8-33fa-c635172b486b/5414166673094.png/600x600bb.jpg",
+        "release_date": "2024-02-09",
+        "duration_sec": "348.171",
+        "artist_genre": "raw techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/euphoria/1724935803?i=1724935807&uo=4",
+        "source_url": "https://music.apple.com/us/album/awakening/1724935803?i=1724935812&uo=4",
+        "recording_id": "apple_music:1724935812",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "raw_techno",
+        "artist": "Ignez",
+        "song": "Awakening",
+        "recordingUrl": "https://music.apple.com/us/album/awakening/1724935803?i=1724935812&uo=4",
+        "recordingId": "apple_music:1724935812",
+        "provider": "apple_music",
+        "appleTrackId": "1724935812",
+        "releaseTitle": "Tides",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/ec/28/e5/ec28e51d-75a6-3b5f-a6e5-dfe78d8a47ac/mzaf_15090132713494069213.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/euphoria/1724935803?i=1724935807&uo=4",
+        "evidenceLabel": "Tides",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1724935803",
+        "appleArtistId": "1500008780",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/awakening/1724935803",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ignez"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:14:48.262Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/ec/28/e5/ec28e51d-75a6-3b5f-a6e5-dfe78d8a47ac/mzaf_15090132713494069213.plus.aac.p.m4a",
+          "sha256": "5b79530d2a64c27323c0e04e618d6b4ae0aa12143dc9c598d68d02f1dcc9c378",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.010431,
+            "pcmBytes": 10587680
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d2409b02c56babab019df7450b5cc56422a1cc28fabc6816a41ed0f9ed4ae4b9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.295550128022999,
+          "checkedAt": "2026-12-18T05:14:48.262Z",
+          "recordingId": "apple_music:1724935812",
+          "artist": "Ignez",
+          "song": "Awakening",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/ec/28/e5/ec28e51d-75a6-3b5f-a6e5-dfe78d8a47ac/mzaf_15090132713494069213.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5826d820061d82d6034e66d02f9ae56abf229a876ac14877bd7138aa5dc3a219",
+          "playbackRate": 3
+        },
+        "metadataSha256": "95d374f7dbe4bb39d00bda693478745386ddca0ec8bc80b6c1ef22ebe4d64913",
+        "anchorRecordingId": "apple_music:1724935807",
+        "anchorArtistName": "Ignez",
+        "anchorTrackName": "Euphoria"
+      }
+    },
+    {
+      "row": {
+        "style": "raw_techno",
+        "artist": "Ignez",
+        "song": "Immersive Mind",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/9c/a1/b3/9ca1b37c-6999-7bab-53aa-6dc8a46a6779/mzaf_14333248258214156366.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bc/75/db/bc75dbdb-3e4b-92c8-33fa-c635172b486b/5414166673094.png/600x600bb.jpg",
+        "release_date": "2024-02-09",
+        "duration_sec": "272.273",
+        "artist_genre": "raw techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/euphoria/1724935803?i=1724935807&uo=4",
+        "source_url": "https://music.apple.com/us/album/immersive-mind/1724935803?i=1724935813&uo=4",
+        "recording_id": "apple_music:1724935813",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "raw_techno",
+        "artist": "Ignez",
+        "song": "Immersive Mind",
+        "recordingUrl": "https://music.apple.com/us/album/immersive-mind/1724935803?i=1724935813&uo=4",
+        "recordingId": "apple_music:1724935813",
+        "provider": "apple_music",
+        "appleTrackId": "1724935813",
+        "releaseTitle": "Tides",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/9c/a1/b3/9ca1b37c-6999-7bab-53aa-6dc8a46a6779/mzaf_14333248258214156366.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/euphoria/1724935803?i=1724935807&uo=4",
+        "evidenceLabel": "Tides",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1724935803",
+        "appleArtistId": "1500008780",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/immersive-mind/1724935803",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ignez"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:16:22.305Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/9c/a1/b3/9ca1b37c-6999-7bab-53aa-6dc8a46a6779/mzaf_14333248258214156366.plus.aac.p.m4a",
+          "sha256": "1214db9ef9a49ad71fc675091dd0252eaaa61337999f5cced2406718f3f8bdc9",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.022585,
+            "pcmBytes": 10591968
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d2409b02c56babab019df7450b5cc56422a1cc28fabc6816a41ed0f9ed4ae4b9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3152418790196516,
+          "checkedAt": "2026-12-18T05:16:22.305Z",
+          "recordingId": "apple_music:1724935813",
+          "artist": "Ignez",
+          "song": "Immersive Mind",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/9c/a1/b3/9ca1b37c-6999-7bab-53aa-6dc8a46a6779/mzaf_14333248258214156366.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "352689622c370f591112403be5442efb1cc99200e6ba79a678a73e0dbbd716c2",
+          "playbackRate": 3
+        },
+        "metadataSha256": "95d374f7dbe4bb39d00bda693478745386ddca0ec8bc80b6c1ef22ebe4d64913",
+        "anchorRecordingId": "apple_music:1724935807",
+        "anchorArtistName": "Ignez",
+        "anchorTrackName": "Euphoria"
+      }
+    },
+    {
+      "row": {
+        "style": "raw_techno",
+        "artist": "Mikalogic",
+        "song": "Puppets Lab",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f3/7d/ce/f37dcea7-d8bc-38bc-9bd3-d82fa92044d3/mzaf_12159955298681371616.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f2/2d/e5/f22de5a9-01f5-f106-4337-4838f71aa347/cover_10342973.jpg/600x600bb.jpg",
+        "release_date": "2015-11-09",
+        "duration_sec": "465.483",
+        "artist_genre": "raw techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/puppets-lab/1895004152",
+        "source_url": "https://music.apple.com/us/album/puppets-lab/1895004152?i=6762772236&uo=4",
+        "recording_id": "apple_music:6762772236",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "raw_techno",
+        "artist": "Mikalogic",
+        "song": "Puppets Lab",
+        "recordingUrl": "https://music.apple.com/us/album/puppets-lab/1895004152?i=6762772236&uo=4",
+        "recordingId": "apple_music:6762772236",
+        "provider": "apple_music",
+        "appleTrackId": "6762772236",
+        "releaseTitle": "Hidden Raw Techno",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f3/7d/ce/f37dcea7-d8bc-38bc-9bd3-d82fa92044d3/mzaf_12159955298681371616.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/puppets-lab/1895004152",
+        "evidenceLabel": "Apple Music · Hidden Raw Techno",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1895004152",
+        "appleArtistId": "283790814",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/puppets-lab/1895004152",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Mikalogic"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:16.363Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f3/7d/ce/f37dcea7-d8bc-38bc-9bd3-d82fa92044d3/mzaf_12159955298681371616.plus.aac.p.m4a",
+          "sha256": "367ef86d07ac24729974354f1a0aba648cbdd62d062fd87012b6286180e7962c",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.008707,
+            "pcmBytes": 10587072
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "780a8a58482321dd9e8ae66b46f1fc3a4987dc2c08e7a215ccfa9287c2c4c0d8",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.224372676029471,
+          "checkedAt": "2026-12-18T05:13:16.363Z",
+          "recordingId": "apple_music:6762772236",
+          "artist": "Mikalogic",
+          "song": "Puppets Lab",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f3/7d/ce/f37dcea7-d8bc-38bc-9bd3-d82fa92044d3/mzaf_12159955298681371616.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8aff433981f0bc88035970f6ca85ec5a3a33afb82c122b969b05dd926eb36bd4",
+          "playbackRate": 3
+        },
+        "metadataSha256": "547a68a08890a690c05c67345b2abf5d41ccd4464e0f9876932f282922874f54"
+      }
+    },
+    {
+      "row": {
+        "style": "raw_techno",
+        "artist": "Pierresat",
+        "song": "Evolution",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b2/de/27/b2de2793-6f69-99b0-fc83-ea96778336d4/mzaf_6368775554226080092.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f2/2d/e5/f22de5a9-01f5-f106-4337-4838f71aa347/cover_10342973.jpg/600x600bb.jpg",
+        "release_date": "2015-10-12",
+        "duration_sec": "366.614",
+        "artist_genre": "raw techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/evolution/1895004152",
+        "source_url": "https://music.apple.com/us/album/evolution/1895004152?i=6762772238&uo=4",
+        "recording_id": "apple_music:6762772238",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "raw_techno",
+        "artist": "Pierresat",
+        "song": "Evolution",
+        "recordingUrl": "https://music.apple.com/us/album/evolution/1895004152?i=6762772238&uo=4",
+        "recordingId": "apple_music:6762772238",
+        "provider": "apple_music",
+        "appleTrackId": "6762772238",
+        "releaseTitle": "Hidden Raw Techno",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b2/de/27/b2de2793-6f69-99b0-fc83-ea96778336d4/mzaf_6368775554226080092.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/evolution/1895004152",
+        "evidenceLabel": "Apple Music · Hidden Raw Techno",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1895004152",
+        "appleArtistId": "956211429",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/evolution/1895004152",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Pierresat"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:16.441Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b2/de/27/b2de2793-6f69-99b0-fc83-ea96778336d4/mzaf_6368775554226080092.plus.aac.p.m4a",
+          "sha256": "56f8910fb604021e43f12d9fa96c49b70801367c7883fd73991b7e38a83ddb6a",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000907,
+            "pcmBytes": 10584320
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "780a8a58482321dd9e8ae66b46f1fc3a4987dc2c08e7a215ccfa9287c2c4c0d8",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.204036500989718,
+          "checkedAt": "2026-12-18T05:13:16.441Z",
+          "recordingId": "apple_music:6762772238",
+          "artist": "Pierresat",
+          "song": "Evolution",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b2/de/27/b2de2793-6f69-99b0-fc83-ea96778336d4/mzaf_6368775554226080092.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a1f2021489d8399f2fe4993596605d7fe786ee60c7654700ecc654202dcecb3e",
+          "playbackRate": 3
+        },
+        "metadataSha256": "547a68a08890a690c05c67345b2abf5d41ccd4464e0f9876932f282922874f54"
+      }
+    },
+    {
+      "row": {
+        "style": "raw_techno",
+        "artist": "Julio Roger",
+        "song": "Lake People",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/29/d6/11/29d611a4-baec-b03b-7fd9-90ca76b20e00/mzaf_4369433799880218280.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f2/2d/e5/f22de5a9-01f5-f106-4337-4838f71aa347/cover_10342973.jpg/600x600bb.jpg",
+        "release_date": "2015-05-25",
+        "duration_sec": "404.307",
+        "artist_genre": "raw techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/lake-people/1895004152",
+        "source_url": "https://music.apple.com/us/album/lake-people/1895004152?i=6762772240&uo=4",
+        "recording_id": "apple_music:6762772240",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "raw_techno",
+        "artist": "Julio Roger",
+        "song": "Lake People",
+        "recordingUrl": "https://music.apple.com/us/album/lake-people/1895004152?i=6762772240&uo=4",
+        "recordingId": "apple_music:6762772240",
+        "provider": "apple_music",
+        "appleTrackId": "6762772240",
+        "releaseTitle": "Hidden Raw Techno",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/29/d6/11/29d611a4-baec-b03b-7fd9-90ca76b20e00/mzaf_4369433799880218280.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/lake-people/1895004152",
+        "evidenceLabel": "Apple Music · Hidden Raw Techno",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1895004152",
+        "appleArtistId": "512464735",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/lake-people/1895004152",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Julio Roger"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:18.046Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/29/d6/11/29d611a4-baec-b03b-7fd9-90ca76b20e00/mzaf_4369433799880218280.plus.aac.p.m4a",
+          "sha256": "443acafaadc8fe3e4c36048e8d6858ebd6c3eed11f6808289c851814ec1e7c11",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000907,
+            "pcmBytes": 10584320
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "780a8a58482321dd9e8ae66b46f1fc3a4987dc2c08e7a215ccfa9287c2c4c0d8",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.212161804023583,
+          "checkedAt": "2026-12-18T05:13:18.046Z",
+          "recordingId": "apple_music:6762772240",
+          "artist": "Julio Roger",
+          "song": "Lake People",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/29/d6/11/29d611a4-baec-b03b-7fd9-90ca76b20e00/mzaf_4369433799880218280.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6160dceaff7eea99614c23fda46796a589a96249e1961b84b93e4e2e23834a33",
+          "playbackRate": 3
+        },
+        "metadataSha256": "547a68a08890a690c05c67345b2abf5d41ccd4464e0f9876932f282922874f54"
+      }
+    },
+    {
+      "row": {
+        "style": "raw_techno",
+        "artist": "Moodyboy",
+        "song": "Exico",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/27/28/12/27281299-b810-4088-4c15-e3a2f506e188/mzaf_13101658749887598889.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f2/2d/e5/f22de5a9-01f5-f106-4337-4838f71aa347/cover_10342973.jpg/600x600bb.jpg",
+        "release_date": "2015-11-30",
+        "duration_sec": "396.19",
+        "artist_genre": "raw techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/exico/1895004152",
+        "source_url": "https://music.apple.com/us/album/exico/1895004152?i=6762772241&uo=4",
+        "recording_id": "apple_music:6762772241",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "raw_techno",
+        "artist": "Moodyboy",
+        "song": "Exico",
+        "recordingUrl": "https://music.apple.com/us/album/exico/1895004152?i=6762772241&uo=4",
+        "recordingId": "apple_music:6762772241",
+        "provider": "apple_music",
+        "appleTrackId": "6762772241",
+        "releaseTitle": "Hidden Raw Techno",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/27/28/12/27281299-b810-4088-4c15-e3a2f506e188/mzaf_13101658749887598889.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/exico/1895004152",
+        "evidenceLabel": "Apple Music · Hidden Raw Techno",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1895004152",
+        "appleArtistId": "479045173",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/exico/1895004152",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Moodyboy"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:18.806Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/27/28/12/27281299-b810-4088-4c15-e3a2f506e188/mzaf_13101658749887598889.plus.aac.p.m4a",
+          "sha256": "2957ee48ccae0681da4c3f7c65e68a4771815039e56709a46668e6af30787eb9",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000907,
+            "pcmBytes": 10584320
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "780a8a58482321dd9e8ae66b46f1fc3a4987dc2c08e7a215ccfa9287c2c4c0d8",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3791540539764364,
+          "checkedAt": "2026-12-18T05:13:18.806Z",
+          "recordingId": "apple_music:6762772241",
+          "artist": "Moodyboy",
+          "song": "Exico",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/27/28/12/27281299-b810-4088-4c15-e3a2f506e188/mzaf_13101658749887598889.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a08ce19f056fb334d15db509a959eadc2a6af001f45ba82d1f0ac366ab99f3f3",
+          "playbackRate": 3
+        },
+        "metadataSha256": "547a68a08890a690c05c67345b2abf5d41ccd4464e0f9876932f282922874f54"
+      }
+    },
+    {
+      "row": {
+        "style": "raw_techno",
+        "artist": "Marco Goncalves",
+        "song": "Rage",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e7/45/6c/e7456c10-a861-5013-1ac8-57eaec579132/mzaf_9075227623228887080.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f2/2d/e5/f22de5a9-01f5-f106-4337-4838f71aa347/cover_10342973.jpg/600x600bb.jpg",
+        "release_date": "2018-02-26",
+        "duration_sec": "515.123",
+        "artist_genre": "raw techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/rage/1895004152",
+        "source_url": "https://music.apple.com/us/album/rage/1895004152?i=6762772242&uo=4",
+        "recording_id": "apple_music:6762772242",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "raw_techno",
+        "artist": "Marco Goncalves",
+        "song": "Rage",
+        "recordingUrl": "https://music.apple.com/us/album/rage/1895004152?i=6762772242&uo=4",
+        "recordingId": "apple_music:6762772242",
+        "provider": "apple_music",
+        "appleTrackId": "6762772242",
+        "releaseTitle": "Hidden Raw Techno",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e7/45/6c/e7456c10-a861-5013-1ac8-57eaec579132/mzaf_9075227623228887080.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/rage/1895004152",
+        "evidenceLabel": "Apple Music · Hidden Raw Techno",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1895004152",
+        "appleArtistId": "1045121475",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/rage/1895004152",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Marco Goncalves"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:20.355Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e7/45/6c/e7456c10-a861-5013-1ac8-57eaec579132/mzaf_9075227623228887080.plus.aac.p.m4a",
+          "sha256": "e60b26e07ab9f575e2ad60aaa1bbdd0a9d3f4d0365187e99b41c62c2eee77d2b",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000907,
+            "pcmBytes": 10584320
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "780a8a58482321dd9e8ae66b46f1fc3a4987dc2c08e7a215ccfa9287c2c4c0d8",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.254340977013462,
+          "checkedAt": "2026-12-18T05:13:20.355Z",
+          "recordingId": "apple_music:6762772242",
+          "artist": "Marco Goncalves",
+          "song": "Rage",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e7/45/6c/e7456c10-a861-5013-1ac8-57eaec579132/mzaf_9075227623228887080.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4bbb27236168a233b3cedf198a086f13fde14b8a23da2758534fd45de8bb1cb9",
+          "playbackRate": 3
+        },
+        "metadataSha256": "547a68a08890a690c05c67345b2abf5d41ccd4464e0f9876932f282922874f54"
+      }
+    },
+    {
+      "row": {
+        "style": "raw_techno",
+        "artist": "Guillermo Castillo",
+        "song": "La Cruz",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4d/65/c7/4d65c780-578b-5c0d-9a6d-05c20e5a5705/mzaf_6722931088966035900.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f2/2d/e5/f22de5a9-01f5-f106-4337-4838f71aa347/cover_10342973.jpg/600x600bb.jpg",
+        "release_date": "2017-08-07",
+        "duration_sec": "445.44",
+        "artist_genre": "raw techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/la-cruz/1895004152",
+        "source_url": "https://music.apple.com/us/album/la-cruz/1895004152?i=6762772243&uo=4",
+        "recording_id": "apple_music:6762772243",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "raw_techno",
+        "artist": "Guillermo Castillo",
+        "song": "La Cruz",
+        "recordingUrl": "https://music.apple.com/us/album/la-cruz/1895004152?i=6762772243&uo=4",
+        "recordingId": "apple_music:6762772243",
+        "provider": "apple_music",
+        "appleTrackId": "6762772243",
+        "releaseTitle": "Hidden Raw Techno",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4d/65/c7/4d65c780-578b-5c0d-9a6d-05c20e5a5705/mzaf_6722931088966035900.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/la-cruz/1895004152",
+        "evidenceLabel": "Apple Music · Hidden Raw Techno",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1895004152",
+        "appleArtistId": "332522",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/la-cruz/1895004152",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Guillermo Castillo"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:21.809Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4d/65/c7/4d65c780-578b-5c0d-9a6d-05c20e5a5705/mzaf_6722931088966035900.plus.aac.p.m4a",
+          "sha256": "ba1ede9bbb97c266ea27ba322e5aad5b9be29029ef9b8009e3223eec170e93f4",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000907,
+            "pcmBytes": 10584320
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "780a8a58482321dd9e8ae66b46f1fc3a4987dc2c08e7a215ccfa9287c2c4c0d8",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2157062230253963,
+          "checkedAt": "2026-12-18T05:13:21.809Z",
+          "recordingId": "apple_music:6762772243",
+          "artist": "Guillermo Castillo",
+          "song": "La Cruz",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4d/65/c7/4d65c780-578b-5c0d-9a6d-05c20e5a5705/mzaf_6722931088966035900.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9666db93bdcdb805341a720b1ab7496655684c677e1f0444d7cdf6f0e0d2c464",
+          "playbackRate": 3
+        },
+        "metadataSha256": "547a68a08890a690c05c67345b2abf5d41ccd4464e0f9876932f282922874f54"
+      }
+    },
+    {
+      "row": {
+        "style": "raw_techno",
+        "artist": "Christian Vila",
+        "song": "Black Sapphire",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/32/e7/00/32e70020-445b-07aa-f1a6-9f311bc6fcf4/mzaf_13327368963288180041.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f2/2d/e5/f22de5a9-01f5-f106-4337-4838f71aa347/cover_10342973.jpg/600x600bb.jpg",
+        "release_date": "2017-03-13",
+        "duration_sec": "497.419",
+        "artist_genre": "raw techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/black-sapphire/1895004152",
+        "source_url": "https://music.apple.com/us/album/black-sapphire/1895004152?i=6762772244&uo=4",
+        "recording_id": "apple_music:6762772244",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "raw_techno",
+        "artist": "Christian Vila",
+        "song": "Black Sapphire",
+        "recordingUrl": "https://music.apple.com/us/album/black-sapphire/1895004152?i=6762772244&uo=4",
+        "recordingId": "apple_music:6762772244",
+        "provider": "apple_music",
+        "appleTrackId": "6762772244",
+        "releaseTitle": "Hidden Raw Techno",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/32/e7/00/32e70020-445b-07aa-f1a6-9f311bc6fcf4/mzaf_13327368963288180041.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/black-sapphire/1895004152",
+        "evidenceLabel": "Apple Music · Hidden Raw Techno",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1895004152",
+        "appleArtistId": "420239414",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/black-sapphire/1895004152",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Christian Vila"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:22.373Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/32/e7/00/32e70020-445b-07aa-f1a6-9f311bc6fcf4/mzaf_13327368963288180041.plus.aac.p.m4a",
+          "sha256": "cf7e5e8c16cc97aef02e9cf13cef68254b7ce4bf161beb679a0b73f01b38839b",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.012993,
+            "pcmBytes": 10588584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "780a8a58482321dd9e8ae66b46f1fc3a4987dc2c08e7a215ccfa9287c2c4c0d8",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.4121928590186648,
+          "checkedAt": "2026-12-18T05:13:22.373Z",
+          "recordingId": "apple_music:6762772244",
+          "artist": "Christian Vila",
+          "song": "Black Sapphire",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/32/e7/00/32e70020-445b-07aa-f1a6-9f311bc6fcf4/mzaf_13327368963288180041.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4ce5e3350caef2ab9056e975330c613b2f1bc349dbf353c3e5e06ec2f5f6e6b8",
+          "playbackRate": 3
+        },
+        "metadataSha256": "547a68a08890a690c05c67345b2abf5d41ccd4464e0f9876932f282922874f54"
+      }
+    },
+    {
+      "row": {
+        "style": "raw_techno",
+        "artist": "Jonas Franzen",
+        "song": "Medicine",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f1/9a/75/f19a75ba-401d-f533-6b38-aa5af5f42bd0/mzaf_9902699545337467206.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f2/2d/e5/f22de5a9-01f5-f106-4337-4838f71aa347/cover_10342973.jpg/600x600bb.jpg",
+        "release_date": "2016-02-29",
+        "duration_sec": "510.72",
+        "artist_genre": "raw techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/medicine/1895004152",
+        "source_url": "https://music.apple.com/us/album/medicine/1895004152?i=6762772246&uo=4",
+        "recording_id": "apple_music:6762772246",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "raw_techno",
+        "artist": "Jonas Franzen",
+        "song": "Medicine",
+        "recordingUrl": "https://music.apple.com/us/album/medicine/1895004152?i=6762772246&uo=4",
+        "recordingId": "apple_music:6762772246",
+        "provider": "apple_music",
+        "appleTrackId": "6762772246",
+        "releaseTitle": "Hidden Raw Techno",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f1/9a/75/f19a75ba-401d-f533-6b38-aa5af5f42bd0/mzaf_9902699545337467206.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/medicine/1895004152",
+        "evidenceLabel": "Apple Music · Hidden Raw Techno",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1895004152",
+        "appleArtistId": "855357505",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/medicine/1895004152",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Jonas Franzen"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:24.142Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f1/9a/75/f19a75ba-401d-f533-6b38-aa5af5f42bd0/mzaf_9902699545337467206.plus.aac.p.m4a",
+          "sha256": "5bdfb8209195e35cadf4434f219216a866ea4b9f0ea099a61f7830c64649317b",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "780a8a58482321dd9e8ae66b46f1fc3a4987dc2c08e7a215ccfa9287c2c4c0d8",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1387516019865638,
+          "checkedAt": "2026-12-18T05:13:24.142Z",
+          "recordingId": "apple_music:6762772246",
+          "artist": "Jonas Franzen",
+          "song": "Medicine",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f1/9a/75/f19a75ba-401d-f533-6b38-aa5af5f42bd0/mzaf_9902699545337467206.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "bbe17cd5b244052e86dadd2c55f74109ddc2c50ff53623d9262e2a6d61a7185b",
+          "playbackRate": 3
+        },
+        "metadataSha256": "547a68a08890a690c05c67345b2abf5d41ccd4464e0f9876932f282922874f54"
+      }
+    },
+    {
+      "row": {
+        "style": "raw_techno",
+        "artist": "Singular Anomalies",
+        "song": "Vac È Press",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4d/00/60/4d006034-296b-5f4c-d074-030c0af1f563/mzaf_3915622922691063198.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/a9/ec/1da9ecec-09fe-8f56-e74a-0f6b118288c1/5414166695294.png/600x600bb.jpg",
+        "release_date": "2026-09-25",
+        "duration_sec": "320.0",
+        "artist_genre": "raw techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/jamm-bell/6798328193?i=6798328194&uo=4",
+        "source_url": "https://music.apple.com/us/album/vac-%C3%A8-press/6798328193?i=6798328197&uo=4",
+        "recording_id": "apple_music:6798328197",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "raw_techno",
+        "artist": "Singular Anomalies",
+        "song": "Vac È Press",
+        "recordingUrl": "https://music.apple.com/us/album/vac-%C3%A8-press/6798328193?i=6798328197&uo=4",
+        "recordingId": "apple_music:6798328197",
+        "provider": "apple_music",
+        "appleTrackId": "6798328197",
+        "releaseTitle": "Allure - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4d/00/60/4d006034-296b-5f4c-d074-030c0af1f563/mzaf_3915622922691063198.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/jamm-bell/6798328193?i=6798328194&uo=4",
+        "evidenceLabel": "Allure - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6798328193",
+        "appleArtistId": "1281812823",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/vac-%C3%A8-press/6798328193",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Singular Anomalies"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:33:23.517Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4d/00/60/4d006034-296b-5f4c-d074-030c0af1f563/mzaf_3915622922691063198.plus.aac.p.m4a",
+          "sha256": "2282b717927900a664c3dc840a6f20e55be53d9d933f0124868fe0838ea00e33",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.008798,
+            "pcmBytes": 5297648
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "17262e65f16205543ee217c966d0ca4b40a2819235754a688e5192b35ba16efd",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3485814690116062,
+          "checkedAt": "2026-12-18T04:33:23.517Z",
+          "recordingId": "apple_music:6798328197",
+          "artist": "Singular Anomalies",
+          "song": "Vac È Press",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4d/00/60/4d006034-296b-5f4c-d074-030c0af1f563/mzaf_3915622922691063198.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7f0f073b2d1bafb3ffff889002dfe8b91cbd5cb0a49dde39b540b2e8584303d2",
+          "playbackRate": 3
+        },
+        "metadataSha256": "c8c70fa5032b93772c49e8d299edd0da96a7403da810d63b973273cdefeb044c",
+        "anchorRecordingId": "apple_music:6798328194",
+        "anchorArtistName": "Singular Anomalies",
+        "anchorTrackName": "Jamm Bell"
+      }
+    },
+    {
+      "row": {
+        "style": "raw_techno",
+        "artist": "Tensal",
+        "song": "Cism",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/11/bf/2c/11bf2c12-d624-2a6b-1214-b53f84fdf1dd/mzaf_5028517056933330115.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ab/6a/fb/ab6afbd0-5770-cda5-778d-cb1a061cd443/8721554318572.png/600x600bb.jpg",
+        "release_date": "2026-10-23",
+        "duration_sec": "308.825",
+        "artist_genre": "raw techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/hot-plasma/6803016365?i=6803016368&uo=4",
+        "source_url": "https://music.apple.com/us/album/cism/6803016365?i=6803016369&uo=4",
+        "recording_id": "apple_music:6803016369",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "raw_techno",
+        "artist": "Tensal",
+        "song": "Cism",
+        "recordingUrl": "https://music.apple.com/us/album/cism/6803016365?i=6803016369&uo=4",
+        "recordingId": "apple_music:6803016369",
+        "provider": "apple_music",
+        "appleTrackId": "6803016369",
+        "releaseTitle": "Huge Rings of Hot Plasma - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/11/bf/2c/11bf2c12-d624-2a6b-1214-b53f84fdf1dd/mzaf_5028517056933330115.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/hot-plasma/6803016365?i=6803016368&uo=4",
+        "evidenceLabel": "Huge Rings of Hot Plasma - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6803016365",
+        "appleArtistId": "943049399",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/cism/6803016365",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Tensal"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:33:23.565Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/11/bf/2c/11bf2c12-d624-2a6b-1214-b53f84fdf1dd/mzaf_5028517056933330115.plus.aac.p.m4a",
+          "sha256": "befee4a82142abd32d54dc99dad368dc7cc38bb36ab75371343c0063666e5157",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "002d317698714c85b1030baf0d396b0a330be24c2704bd758b85f547400a0531",
+          "width": 441,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.149197459982466,
+          "checkedAt": "2026-12-18T04:33:23.565Z",
+          "recordingId": "apple_music:6803016369",
+          "artist": "Tensal",
+          "song": "Cism",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/11/bf/2c/11bf2c12-d624-2a6b-1214-b53f84fdf1dd/mzaf_5028517056933330115.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "764b3533dd3c46065d56c5bfe171391d6a887fa10040bd0b8d32a6167660cc7e",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d03c6675e501a5a1790dd87fbdfb40b7cfcf289f3e8771b6a7f8c1e578895d86",
+        "anchorRecordingId": "apple_music:6803016368",
+        "anchorArtistName": "Tensal",
+        "anchorTrackName": "Hot Plasma"
+      }
+    },
+    {
+      "row": {
+        "style": "raw_techno",
+        "artist": "Clemente Loffredo",
+        "song": "Fragment",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/35/ec/9c/35ec9ca5-8f2a-ddf4-0c53-052d2e9fa708/mzaf_14006670948378325724.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9d/e5/8f/9de58f74-8f9f-3e71-382c-904d293ea4a6/cover.jpg/600x600bb.jpg",
+        "release_date": "2026-10-30",
+        "duration_sec": "310.74",
+        "artist_genre": "raw techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/piano/6820555354?i=6820555355&uo=4",
+        "source_url": "https://music.apple.com/us/album/fragment/6820555354?i=6820555358&uo=4",
+        "recording_id": "apple_music:6820555358",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "raw_techno",
+        "artist": "Clemente Loffredo",
+        "song": "Fragment",
+        "recordingUrl": "https://music.apple.com/us/album/fragment/6820555354?i=6820555358&uo=4",
+        "recordingId": "apple_music:6820555358",
+        "provider": "apple_music",
+        "appleTrackId": "6820555358",
+        "releaseTitle": "Cruel System",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/35/ec/9c/35ec9ca5-8f2a-ddf4-0c53-052d2e9fa708/mzaf_14006670948378325724.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/piano/6820555354?i=6820555355&uo=4",
+        "evidenceLabel": "Cruel System",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6820555354",
+        "appleArtistId": "1096520052",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/fragment/6820555354",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Clemente Loffredo"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:33:16.313Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/35/ec/9c/35ec9ca5-8f2a-ddf4-0c53-052d2e9fa708/mzaf_14006670948378325724.plus.aac.p.m4a",
+          "sha256": "7ba03793d4ebce53bc8d298feef77a5ac5aa20d8914f4012d060ebc6a4fb36e9",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.014785,
+            "pcmBytes": 5298704
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3f8fcaebc624f766fca59398cdea3b25f158e02fea75fb658559fb69374e5be8",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3885864389870246,
+          "checkedAt": "2026-12-18T04:33:16.313Z",
+          "recordingId": "apple_music:6820555358",
+          "artist": "Clemente Loffredo",
+          "song": "Fragment",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/35/ec/9c/35ec9ca5-8f2a-ddf4-0c53-052d2e9fa708/mzaf_14006670948378325724.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3487ec40fdc1eb62dd1d8b9afccefa11d72400d42ad2762786e17fc014d69f75",
+          "playbackRate": 3
+        },
+        "metadataSha256": "b2a7397aaa5ba66ad2b8a89568fa5b61e7d3e4045120d6ddb97b44d6c5cc8ac5",
+        "anchorRecordingId": "apple_music:6820555355",
+        "anchorArtistName": "Clemente Loffredo",
+        "anchorTrackName": "Piano"
+      }
+    },
+    {
+      "row": {
+        "style": "raw_techno",
+        "artist": "Clemente Loffredo",
+        "song": "Idros",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/14/8d/0e/148d0ed3-5b80-f465-c317-80125f0472a9/mzaf_11647367194888064539.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9d/e5/8f/9de58f74-8f9f-3e71-382c-904d293ea4a6/cover.jpg/600x600bb.jpg",
+        "release_date": "2026-10-30",
+        "duration_sec": "336.745",
+        "artist_genre": "raw techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/piano/6820555354?i=6820555355&uo=4",
+        "source_url": "https://music.apple.com/us/album/idros/6820555354?i=6820555359&uo=4",
+        "recording_id": "apple_music:6820555359",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "raw_techno",
+        "artist": "Clemente Loffredo",
+        "song": "Idros",
+        "recordingUrl": "https://music.apple.com/us/album/idros/6820555354?i=6820555359&uo=4",
+        "recordingId": "apple_music:6820555359",
+        "provider": "apple_music",
+        "appleTrackId": "6820555359",
+        "releaseTitle": "Cruel System",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/14/8d/0e/148d0ed3-5b80-f465-c317-80125f0472a9/mzaf_11647367194888064539.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/piano/6820555354?i=6820555355&uo=4",
+        "evidenceLabel": "Cruel System",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6820555354",
+        "appleArtistId": "1096520052",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/idros/6820555354",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Clemente Loffredo"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:00.940Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/14/8d/0e/148d0ed3-5b80-f465-c317-80125f0472a9/mzaf_11647367194888064539.plus.aac.p.m4a",
+          "sha256": "f9fb366cf8161d8f3abda39517478bedf8fb609c69f29eda873c947b34946e98",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.017959,
+            "pcmBytes": 10590336
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3f8fcaebc624f766fca59398cdea3b25f158e02fea75fb658559fb69374e5be8",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2607080550354497,
+          "checkedAt": "2026-12-18T05:01:00.940Z",
+          "recordingId": "apple_music:6820555359",
+          "artist": "Clemente Loffredo",
+          "song": "Idros",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/14/8d/0e/148d0ed3-5b80-f465-c317-80125f0472a9/mzaf_11647367194888064539.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "23c52f957dadd4ec81b112eb291234160a1913e4ea2ab49561c9adacd47a157c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "b2a7397aaa5ba66ad2b8a89568fa5b61e7d3e4045120d6ddb97b44d6c5cc8ac5",
+        "anchorRecordingId": "apple_music:6820555355",
+        "anchorArtistName": "Clemente Loffredo",
+        "anchorTrackName": "Piano"
+      }
+    },
+    {
+      "row": {
+        "style": "raw_techno",
+        "artist": "Lezther",
+        "song": "Outer Communicator",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/31/b8/70/31b870a4-79e2-0290-976e-c48288a76fdb/mzaf_2209499407079261770.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6c/69/dd/6c69dd50-7c1e-7d2a-c06c-69f2cd350d55/cover.jpg/600x600bb.jpg",
+        "release_date": "2026-11-04",
+        "duration_sec": "353.5",
+        "artist_genre": "raw techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/dark-operations/6823627621?i=6823627626&uo=4",
+        "source_url": "https://music.apple.com/us/album/outer-communicator/6823627621?i=6823627850&uo=4",
+        "recording_id": "apple_music:6823627850",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "raw_techno",
+        "artist": "Lezther",
+        "song": "Outer Communicator",
+        "recordingUrl": "https://music.apple.com/us/album/outer-communicator/6823627621?i=6823627850&uo=4",
+        "recordingId": "apple_music:6823627850",
+        "provider": "apple_music",
+        "appleTrackId": "6823627850",
+        "releaseTitle": "Overcoming",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/31/b8/70/31b870a4-79e2-0290-976e-c48288a76fdb/mzaf_2209499407079261770.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/dark-operations/6823627621?i=6823627626&uo=4",
+        "evidenceLabel": "Overcoming",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6823627621",
+        "appleArtistId": "1728073482",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/outer-communicator/6823627621",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Lezther"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:33:10.573Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/31/b8/70/31b870a4-79e2-0290-976e-c48288a76fdb/mzaf_2209499407079261770.plus.aac.p.m4a",
+          "sha256": "35a855a70d33da54e5d70d9cc9a4659af2b67337e2cf21f1ce17bff76fd1e619",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e9425c2a5686af146a535e870ccd9fe9a8b1f9598f86f193654f507d7a7c877f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.265464680015108,
+          "checkedAt": "2026-12-18T04:33:10.573Z",
+          "recordingId": "apple_music:6823627850",
+          "artist": "Lezther",
+          "song": "Outer Communicator",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/31/b8/70/31b870a4-79e2-0290-976e-c48288a76fdb/mzaf_2209499407079261770.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c29501229b54ff33b7930fd5513f6a58caa024c044c7d37c80b0a3bef48fa870",
+          "playbackRate": 3
+        },
+        "metadataSha256": "1c838ae40941f9cc0ec9e9ce3c6d586a8db00524e206dc0b854ec2fa34575799",
+        "anchorRecordingId": "apple_music:6823627626",
+        "anchorArtistName": "Lezther",
+        "anchorTrackName": "Dark Operations"
+      }
+    },
+    {
+      "row": {
+        "style": "raw_techno",
+        "artist": "Lezther",
+        "song": "Escaping my Mind",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/06/8e/94/068e9407-79d0-acf0-78ff-1622d7c3a10e/mzaf_5674843142533444539.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6c/69/dd/6c69dd50-7c1e-7d2a-c06c-69f2cd350d55/cover.jpg/600x600bb.jpg",
+        "release_date": "2026-11-04",
+        "duration_sec": "318.25",
+        "artist_genre": "raw techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/dark-operations/6823627621?i=6823627626&uo=4",
+        "source_url": "https://music.apple.com/us/album/escaping-my-mind/6823627621?i=6823627852&uo=4",
+        "recording_id": "apple_music:6823627852",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "raw_techno",
+        "artist": "Lezther",
+        "song": "Escaping my Mind",
+        "recordingUrl": "https://music.apple.com/us/album/escaping-my-mind/6823627621?i=6823627852&uo=4",
+        "recordingId": "apple_music:6823627852",
+        "provider": "apple_music",
+        "appleTrackId": "6823627852",
+        "releaseTitle": "Overcoming",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/06/8e/94/068e9407-79d0-acf0-78ff-1622d7c3a10e/mzaf_5674843142533444539.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/dark-operations/6823627621?i=6823627626&uo=4",
+        "evidenceLabel": "Overcoming",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6823627621",
+        "appleArtistId": "1728073482",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/escaping-my-mind/6823627621",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Lezther"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:00.460Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/06/8e/94/068e9407-79d0-acf0-78ff-1622d7c3a10e/mzaf_5674843142533444539.plus.aac.p.m4a",
+          "sha256": "9ee54fa149ba74c04cd8b1a589ceb426c993abdb8b33b0fdf553f9a4f1753cda",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e9425c2a5686af146a535e870ccd9fe9a8b1f9598f86f193654f507d7a7c877f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.378918806035691,
+          "checkedAt": "2026-12-18T05:01:00.460Z",
+          "recordingId": "apple_music:6823627852",
+          "artist": "Lezther",
+          "song": "Escaping my Mind",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/06/8e/94/068e9407-79d0-acf0-78ff-1622d7c3a10e/mzaf_5674843142533444539.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "72eafcf726e09e3ef1a3094d8463116749e07de2ca6a1b141318e87117a9ad38",
+          "playbackRate": 3
+        },
+        "metadataSha256": "1c838ae40941f9cc0ec9e9ce3c6d586a8db00524e206dc0b854ec2fa34575799",
+        "anchorRecordingId": "apple_music:6823627626",
+        "anchorArtistName": "Lezther",
+        "anchorTrackName": "Dark Operations"
+      }
+    },
+    {
+      "row": {
+        "style": "raw_techno",
+        "artist": "Lezther",
+        "song": "Overcoming",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f9/92/35/f9923554-5d39-706c-1ab0-c535274db4a5/mzaf_17330681101261116141.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6c/69/dd/6c69dd50-7c1e-7d2a-c06c-69f2cd350d55/cover.jpg/600x600bb.jpg",
+        "release_date": "2026-11-04",
+        "duration_sec": "379.677",
+        "artist_genre": "raw techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/dark-operations/6823627621?i=6823627626&uo=4",
+        "source_url": "https://music.apple.com/us/album/overcoming/6823627621?i=6823627856&uo=4",
+        "recording_id": "apple_music:6823627856",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "raw_techno",
+        "artist": "Lezther",
+        "song": "Overcoming",
+        "recordingUrl": "https://music.apple.com/us/album/overcoming/6823627621?i=6823627856&uo=4",
+        "recordingId": "apple_music:6823627856",
+        "provider": "apple_music",
+        "appleTrackId": "6823627856",
+        "releaseTitle": "Overcoming",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f9/92/35/f9923554-5d39-706c-1ab0-c535274db4a5/mzaf_17330681101261116141.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/dark-operations/6823627621?i=6823627626&uo=4",
+        "evidenceLabel": "Overcoming",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6823627621",
+        "appleArtistId": "1728073482",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/overcoming/6823627621",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Lezther"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:01.303Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f9/92/35/f9923554-5d39-706c-1ab0-c535274db4a5/mzaf_17330681101261116141.plus.aac.p.m4a",
+          "sha256": "ae42beebe418788397d1f2ee8c628d2b44f883d78b2213749fa26f0453350c86",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e9425c2a5686af146a535e870ccd9fe9a8b1f9598f86f193654f507d7a7c877f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3908355409810857,
+          "checkedAt": "2026-12-18T05:05:01.303Z",
+          "recordingId": "apple_music:6823627856",
+          "artist": "Lezther",
+          "song": "Overcoming",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f9/92/35/f9923554-5d39-706c-1ab0-c535274db4a5/mzaf_17330681101261116141.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "81baefb4796989f252149e76f2255f47fc14a4da1d72ba229f7011086cf91aaf",
+          "playbackRate": 3
+        },
+        "metadataSha256": "1c838ae40941f9cc0ec9e9ce3c6d586a8db00524e206dc0b854ec2fa34575799",
+        "anchorRecordingId": "apple_music:6823627626",
+        "anchorArtistName": "Lezther",
+        "anchorTrackName": "Dark Operations"
       }
     }
   ],

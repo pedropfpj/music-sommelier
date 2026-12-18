@@ -55,7 +55,7 @@ export const AUTOMATIC_REVIEWED_STYLE_SOURCES = new Map(
     "progressive_house", "progressive_psy", "progressive_trance", "psy_comercial", "psybient", "psybreaks",
     "psycore", "psytrance", "ragga_jungle", "raw_techno", "rawstyle", "retrowave",
     "reverse_bass", "riddim", "sambass", "schranz", "shangaan_electro", "singeli",
-    "slambient", "slap_house", "soulful_house", "space_ambient", "synthwave", "tech_house",
+    "slambient", "slap_house", "soulful_house", "space_ambient", "speedcore", "synthwave", "tech_house", "techno",
     "tech_trance", "techstep", "terrorcore", "trance_uplifting", "trap", "tribal_house",
     "tribal_techno", "trip_hop", "tropical_house", "twilight_psy", "uk_bass", "uk_garage",
     "uk_hardcore", "vocal_trance", "wave", "wonky"

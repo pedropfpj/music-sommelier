@@ -1337,12 +1337,378 @@
           "receiptSha256": "99cc2d80630b28d639fc5bd8a9c27b21e040e101843cc5f949da28cdaba68db4"
         }
       }
+    },
+    {
+      "row": {
+        "style": "drumstep",
+        "artist": "White Ryan",
+        "song": "DrumStep",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/a4/5d/21/a45d2153-2e70-d0f4-5208-528373318224/mzaf_5634368484578918980.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/6a/d7/a1/6ad7a126-53cd-b27e-7a4c-da030df07cfd/8433391329412.jpg/600x600bb.jpg",
+        "release_date": "2016-01-25",
+        "duration_sec": "192.007",
+        "artist_genre": "drumstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/drumstep/1151004658",
+        "source_url": "https://music.apple.com/us/album/drumstep/1151004658?i=1151004795&uo=4",
+        "recording_id": "apple_music:1151004795",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "drumstep",
+        "artist": "White Ryan",
+        "song": "DrumStep",
+        "recordingUrl": "https://music.apple.com/us/album/drumstep/1151004658?i=1151004795&uo=4",
+        "recordingId": "apple_music:1151004795",
+        "provider": "apple_music",
+        "appleTrackId": "1151004795",
+        "releaseTitle": "DrumStep - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/a4/5d/21/a45d2153-2e70-d0f4-5208-528373318224/mzaf_5634368484578918980.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/drumstep/1151004658",
+        "evidenceLabel": "Apple Music · DrumStep - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1151004658",
+        "appleArtistId": "1148068441",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/drumstep/1151004658",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "White Ryan"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:12:23.985Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/a4/5d/21/a45d2153-2e70-d0f4-5208-528373318224/mzaf_5634368484578918980.plus.aac.p.m4a",
+          "sha256": "a49d47375ccfd3f58039278c38d89a958b2631b0f0ebddc79ddff4d977ae101a",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "388db39d27989f2787389ce32e77439ce0fb2ad4934be9e66d96b5052d5020ef",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3727466119847627,
+          "checkedAt": "2026-12-18T05:12:23.985Z",
+          "recordingId": "apple_music:1151004795",
+          "artist": "White Ryan",
+          "song": "DrumStep",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/a4/5d/21/a45d2153-2e70-d0f4-5208-528373318224/mzaf_5634368484578918980.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d4f131492641ab0645c8b222053478027aa9cbb419651ca8483ffa646181e098",
+          "playbackRate": 3
+        },
+        "metadataSha256": "fa06807463f377b45e63a486f88f5e32c1d6ad23546a8a8cbafab7a6c5fb1597"
+      }
+    },
+    {
+      "row": {
+        "style": "drumstep",
+        "artist": "Modestep",
+        "song": "Bodybag",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/93/36/9e/93369e4e-c5d2-9f41-c18c-9dc945490032/mzaf_3704544753174938051.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/be/c5/b5/bec5b5f3-ee1c-7a27-6712-92ecbd170a2e/663918272954.jpg/600x600bb.jpg",
+        "release_date": "2025-05-16",
+        "duration_sec": "215.482",
+        "artist_genre": "drumstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/hang-my-heart/1817742576?i=1817742817&uo=4",
+        "source_url": "https://music.apple.com/us/album/bodybag/1817742576?i=1817742818&uo=4",
+        "recording_id": "apple_music:1817742818",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "drumstep",
+        "artist": "Modestep",
+        "song": "Bodybag",
+        "recordingUrl": "https://music.apple.com/us/album/bodybag/1817742576?i=1817742818&uo=4",
+        "recordingId": "apple_music:1817742818",
+        "provider": "apple_music",
+        "appleTrackId": "1817742818",
+        "releaseTitle": "Hang My Heart - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/93/36/9e/93369e4e-c5d2-9f41-c18c-9dc945490032/mzaf_3704544753174938051.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/hang-my-heart/1817742576?i=1817742817&uo=4",
+        "evidenceLabel": "Hang My Heart - Single",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1817742576",
+        "appleArtistId": "443583877",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/bodybag/1817742576",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Modestep"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:31:24.930Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/93/36/9e/93369e4e-c5d2-9f41-c18c-9dc945490032/mzaf_3704544753174938051.plus.aac.p.m4a",
+          "sha256": "67a5926c7bc1910420543f0925120476ef7aa7add95b0ed279c23ec6d7418415",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c74b68eaf510af71abd201cf60168fa9e62647382e1997082ac30fbebc439d60",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.150328075042671,
+          "checkedAt": "2026-12-18T04:31:24.930Z",
+          "recordingId": "apple_music:1817742818",
+          "artist": "Modestep",
+          "song": "Bodybag",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/93/36/9e/93369e4e-c5d2-9f41-c18c-9dc945490032/mzaf_3704544753174938051.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f2159dd93085f9dda128a6eee473842ab28c32480bd6032ddbbcf05ff1057eaa",
+          "playbackRate": 3
+        },
+        "metadataSha256": "07dae1d70c5b58e3029f3dfedb93d53721c5cb10fff3345b4bf006a568ac84c5",
+        "anchorRecordingId": "apple_music:1817742817",
+        "anchorArtistName": "Modestep",
+        "anchorTrackName": "⁠Hang My Heart"
+      }
+    },
+    {
+      "row": {
+        "style": "drumstep",
+        "artist": "Modestep",
+        "song": "Shutting Down",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b2/91/b7/b291b70b-cbd0-a77c-b36d-d26cf1b47938/mzaf_9003421940291535787.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/be/c5/b5/bec5b5f3-ee1c-7a27-6712-92ecbd170a2e/663918272954.jpg/600x600bb.jpg",
+        "release_date": "2024-08-14",
+        "duration_sec": "245.517",
+        "artist_genre": "drumstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/hang-my-heart/1817742576?i=1817742817&uo=4",
+        "source_url": "https://music.apple.com/us/album/shutting-down/1817742576?i=1817742819&uo=4",
+        "recording_id": "apple_music:1817742819",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "drumstep",
+        "artist": "Modestep",
+        "song": "Shutting Down",
+        "recordingUrl": "https://music.apple.com/us/album/shutting-down/1817742576?i=1817742819&uo=4",
+        "recordingId": "apple_music:1817742819",
+        "provider": "apple_music",
+        "appleTrackId": "1817742819",
+        "releaseTitle": "Hang My Heart - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b2/91/b7/b291b70b-cbd0-a77c-b36d-d26cf1b47938/mzaf_9003421940291535787.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/hang-my-heart/1817742576?i=1817742817&uo=4",
+        "evidenceLabel": "Hang My Heart - Single",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1817742576",
+        "appleArtistId": "443583877",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/shutting-down/1817742576",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Modestep"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:00:26.307Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b2/91/b7/b291b70b-cbd0-a77c-b36d-d26cf1b47938/mzaf_9003421940291535787.plus.aac.p.m4a",
+          "sha256": "6196138956b3a7c4bc7e1924d7f3e4fffbdc71b337f037e28523d81b368f83c9",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c74b68eaf510af71abd201cf60168fa9e62647382e1997082ac30fbebc439d60",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.176231904003473,
+          "checkedAt": "2026-12-18T05:00:26.307Z",
+          "recordingId": "apple_music:1817742819",
+          "artist": "Modestep",
+          "song": "Shutting Down",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b2/91/b7/b291b70b-cbd0-a77c-b36d-d26cf1b47938/mzaf_9003421940291535787.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d0be4bb7c6179adbc79acb6c1960f142c87b445a50459bd38a70763efa450192",
+          "playbackRate": 3
+        },
+        "metadataSha256": "07dae1d70c5b58e3029f3dfedb93d53721c5cb10fff3345b4bf006a568ac84c5",
+        "anchorRecordingId": "apple_music:1817742817",
+        "anchorArtistName": "Modestep",
+        "anchorTrackName": "⁠Hang My Heart"
+      }
+    },
+    {
+      "row": {
+        "style": "drumstep",
+        "artist": "CDJ Dima Donskoi",
+        "song": "The Birds (Original Mix)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/a4/39/7a/a4397a14-e3e4-b5fd-811c-8f39fb5dc1c4/mzaf_2986892636758604645.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/b0/37/47/b037476d-9482-0009-e483-5dbcf41e4190/00_Cover_Art.jpg/600x600bb.jpg",
+        "release_date": "2011-07-16",
+        "duration_sec": "263.318",
+        "artist_genre": "drumstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/the-birds-original-mix/522409601",
+        "source_url": "https://music.apple.com/gb/album/the-birds-original-mix/522409601?i=522409661&uo=4",
+        "recording_id": "apple_music:522409661",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "drumstep",
+        "artist": "CDJ Dima Donskoi",
+        "song": "The Birds (Original Mix)",
+        "recordingUrl": "https://music.apple.com/gb/album/the-birds-original-mix/522409601?i=522409661&uo=4",
+        "recordingId": "apple_music:522409661",
+        "provider": "apple_music",
+        "appleTrackId": "522409661",
+        "releaseTitle": "Liquid Drumstep",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/a4/39/7a/a4397a14-e3e4-b5fd-811c-8f39fb5dc1c4/mzaf_2986892636758604645.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/the-birds-original-mix/522409601",
+        "evidenceLabel": "Apple Music · Liquid Drumstep",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "522409601",
+        "appleArtistId": "414040846",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/the-birds-original-mix/522409601",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "CDJ Dima Donskoi"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:12:23.412Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/a4/39/7a/a4397a14-e3e4-b5fd-811c-8f39fb5dc1c4/mzaf_2986892636758604645.plus.aac.p.m4a",
+          "sha256": "274739e403e7bfb8353caa8388c5cb49890575bb9020b344df086a118db4d817",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "dcd1a05f7cc9fe099612c84090def8af52368b6f272977c57e025c8b58d9e8f2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1914779769795585,
+          "checkedAt": "2026-12-18T05:12:23.412Z",
+          "recordingId": "apple_music:522409661",
+          "artist": "CDJ Dima Donskoi",
+          "song": "The Birds (Original Mix)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/a4/39/7a/a4397a14-e3e4-b5fd-811c-8f39fb5dc1c4/mzaf_2986892636758604645.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "70875d6856120bca3d4514a157d40b631cfd5865419f9a11675fa6be5a32996b",
+          "playbackRate": 3
+        },
+        "metadataSha256": "73c4a32f00fadc81f46c351c8dfb89a4f3864fbdc11ccae87173fe5eb66143ac"
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-17T20:07:31.663Z",
+  "checkedAt": "2026-12-18T05:12:23.985Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:1825738950",

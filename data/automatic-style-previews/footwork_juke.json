@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "footwork_juke",
-  "checkedAt": "2026-12-18T03:28:34.643Z",
+  "checkedAt": "2026-12-18T05:19:44.500Z",
   "records": [
     {
       "row": {
@@ -2443,6 +2443,3450 @@
         "anchorRecordingId": "apple_music:687501337",
         "anchorArtistName": "RP Boo",
         "anchorTrackName": "Total Darkness"
+      }
+    },
+    {
+      "row": {
+        "style": "footwork_juke",
+        "artist": "DJ Rashad",
+        "song": "Don't Drop It",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/91/94/67/9194672a-3bd4-5d98-6e97-d070ac949e8e/mzaf_15186347204253040977.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/1e/a7/84/1ea7849c-f894-0b6d-bf1b-e2008d4aa3a6/810762038902_cover.jpg/600x600bb.jpg",
+        "release_date": "2012-06-05",
+        "duration_sec": "217.621",
+        "artist_genre": "footwork juke",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/walk-for-me/1456187632?i=1456188155&uo=4",
+        "source_url": "https://music.apple.com/us/album/dont-drop-it/1456187632?i=1456187634&uo=4",
+        "recording_id": "apple_music:1456187634",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "footwork_juke",
+        "artist": "DJ Rashad",
+        "song": "Don't Drop It",
+        "recordingUrl": "https://music.apple.com/us/album/dont-drop-it/1456187632?i=1456187634&uo=4",
+        "recordingId": "apple_music:1456187634",
+        "provider": "apple_music",
+        "appleTrackId": "1456187634",
+        "releaseTitle": "TEKLIFE Vol. 1: Welcome to the Chi",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/91/94/67/9194672a-3bd4-5d98-6e97-d070ac949e8e/mzaf_15186347204253040977.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/walk-for-me/1456187632?i=1456188155&uo=4",
+        "evidenceLabel": "TEKLIFE Vol. 1: Welcome to the Chi",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1456187632",
+        "appleArtistId": "77801705",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/dont-drop-it/1456187632",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Rashad"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:16:40.232Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/91/94/67/9194672a-3bd4-5d98-6e97-d070ac949e8e/mzaf_15186347204253040977.plus.aac.p.m4a",
+          "sha256": "ca6f626374e342ffcb31aab5245f540f74c3d3db0cfbd91fb17fa841b4df47ad",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a570332b3992d4abd046d92f9864704015a182932245ca6ed3f576e338d9e1eb",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.311106030995934,
+          "checkedAt": "2026-12-18T05:16:40.232Z",
+          "recordingId": "apple_music:1456187634",
+          "artist": "DJ Rashad",
+          "song": "Don't Drop It",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/91/94/67/9194672a-3bd4-5d98-6e97-d070ac949e8e/mzaf_15186347204253040977.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "cbaf55de6dcc74abb8c1c335445498518f236de90efa64e5b25bcf97bff8da2a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "8cfb0e3a397c81d2fb3c431187325071edb053471a46ea55e9e8b99a7a600f96",
+        "anchorRecordingId": "apple_music:1456188155",
+        "anchorArtistName": "DJ Rashad",
+        "anchorTrackName": "Walk For Me"
+      }
+    },
+    {
+      "row": {
+        "style": "footwork_juke",
+        "artist": "DJ Rashad",
+        "song": "iPod",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/04/ff/13/04ff138f-52e4-013f-3b17-0816f01cf2d9/mzaf_15715491186314772576.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/1e/a7/84/1ea7849c-f894-0b6d-bf1b-e2008d4aa3a6/810762038902_cover.jpg/600x600bb.jpg",
+        "release_date": "2012-06-05",
+        "duration_sec": "278.723",
+        "artist_genre": "footwork juke",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/walk-for-me/1456187632?i=1456188155&uo=4",
+        "source_url": "https://music.apple.com/us/album/ipod/1456187632?i=1456187939&uo=4",
+        "recording_id": "apple_music:1456187939",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "footwork_juke",
+        "artist": "DJ Rashad",
+        "song": "iPod",
+        "recordingUrl": "https://music.apple.com/us/album/ipod/1456187632?i=1456187939&uo=4",
+        "recordingId": "apple_music:1456187939",
+        "provider": "apple_music",
+        "appleTrackId": "1456187939",
+        "releaseTitle": "TEKLIFE Vol. 1: Welcome to the Chi",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/04/ff/13/04ff138f-52e4-013f-3b17-0816f01cf2d9/mzaf_15715491186314772576.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/walk-for-me/1456187632?i=1456188155&uo=4",
+        "evidenceLabel": "TEKLIFE Vol. 1: Welcome to the Chi",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1456187632",
+        "appleArtistId": "77801705",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/ipod/1456187632",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Rashad"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:18:59.723Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/04/ff/13/04ff138f-52e4-013f-3b17-0816f01cf2d9/mzaf_15715491186314772576.plus.aac.p.m4a",
+          "sha256": "9a9610b1f77341bf83ac501fad6703ef6a1736a752b4b140882894f42cb7a08a",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a570332b3992d4abd046d92f9864704015a182932245ca6ed3f576e338d9e1eb",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1741948520237746,
+          "checkedAt": "2026-12-18T05:18:59.723Z",
+          "recordingId": "apple_music:1456187939",
+          "artist": "DJ Rashad",
+          "song": "iPod",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/04/ff/13/04ff138f-52e4-013f-3b17-0816f01cf2d9/mzaf_15715491186314772576.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "43ff7a94a2514b14b58f086b209bfdbb057a40100e50252de96c0ad50bf00221",
+          "playbackRate": 3
+        },
+        "metadataSha256": "15eaa5b5673dd6f6f4736641e1d92b4fc91443e67d0826b775c79c9bc8eedf5b",
+        "anchorRecordingId": "apple_music:1456188155",
+        "anchorArtistName": "DJ Rashad",
+        "anchorTrackName": "Walk For Me"
+      }
+    },
+    {
+      "row": {
+        "style": "footwork_juke",
+        "artist": "Loto Retina",
+        "song": "Flûtes",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/86/1d/c0/861dc0b9-55f6-d2ba-2196-4db5ebaa4f71/mzaf_8297378435801142338.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/33/6b/27/336b279e-f751-0bd2-71f6-cfdc3a484da4/3701421593566.png/600x600bb.jpg",
+        "release_date": "2020-09-25",
+        "duration_sec": "293.95",
+        "artist_genre": "footwork juke",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/footwork/pl.c801b3871bca453a8e9f4de489f14063",
+        "source_url": "https://music.apple.com/us/album/fl%C3%BBtes/1532704675?i=1532704677&uo=4",
+        "recording_id": "apple_music:1532704677",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "footwork_juke",
+        "artist": "Loto Retina",
+        "song": "Flûtes",
+        "recordingUrl": "https://music.apple.com/us/album/fl%C3%BBtes/1532704675?i=1532704677&uo=4",
+        "recordingId": "apple_music:1532704677",
+        "provider": "apple_music",
+        "appleTrackId": "1532704677",
+        "releaseTitle": "2022 - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/86/1d/c0/861dc0b9-55f6-d2ba-2196-4db5ebaa4f71/mzaf_8297378435801142338.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/footwork/pl.c801b3871bca453a8e9f4de489f14063",
+        "evidenceLabel": "Apple Music Electronic · Footwork · Flûtes",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1532704675",
+        "appleArtistId": "1214617206",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/fl%C3%BBtes/1532704675",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Loto Retina"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:25.299Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/86/1d/c0/861dc0b9-55f6-d2ba-2196-4db5ebaa4f71/mzaf_8297378435801142338.plus.aac.p.m4a",
+          "sha256": "7a276d816eae5733e83a710f893d8887ddafeaea7b501c21da08f760f719de74",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1bae758ec35d1d38fbfd8a2796fb33cd52fa18abba4c3c997589462f8058c181",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.198678695984893,
+          "checkedAt": "2026-12-18T04:59:25.299Z",
+          "recordingId": "apple_music:1532704677",
+          "artist": "Loto Retina",
+          "song": "Flûtes",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/86/1d/c0/861dc0b9-55f6-d2ba-2196-4db5ebaa4f71/mzaf_8297378435801142338.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "af2622ff8622a4bd3676794f0ea2a9071b6b813a04ae23d267c57bdc5f2b576c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "913ae4af3de8d37748715851a40e2734b7329b65634d4d21b9e67e5fa4d14f2d",
+        "playlist": {
+          "name": "Footwork",
+          "position": 130,
+          "url": "https://music.apple.com/us/song/fl%C3%BBtes/1532704677",
+          "observedAt": "2026-12-18T04:29:20.259Z",
+          "sha256": "1f26f3687fb870e7dd42736fb3e0b4c0fbc30858fcd63fdd7428fcd3c1068a91"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "footwork_juke",
+        "artist": "Slick Shoota",
+        "song": "See Me Flex",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/3e/dc/49/3edc49a7-35f4-91e2-1908-7559a6f7d086/mzaf_3171049719559104420.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/da/0a/16/da0a16dd-e472-0763-f9cf-0fa83fd368b4/5056321637208.png/600x600bb.jpg",
+        "release_date": "2021-01-08",
+        "duration_sec": "245.7",
+        "artist_genre": "footwork juke",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/footwork/pl.c801b3871bca453a8e9f4de489f14063",
+        "source_url": "https://music.apple.com/us/album/see-me-flex/1542355386?i=1542355389&uo=4",
+        "recording_id": "apple_music:1542355389",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "footwork_juke",
+        "artist": "Slick Shoota",
+        "song": "See Me Flex",
+        "recordingUrl": "https://music.apple.com/us/album/see-me-flex/1542355386?i=1542355389&uo=4",
+        "recordingId": "apple_music:1542355389",
+        "provider": "apple_music",
+        "appleTrackId": "1542355389",
+        "releaseTitle": "Function",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/3e/dc/49/3edc49a7-35f4-91e2-1908-7559a6f7d086/mzaf_3171049719559104420.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/footwork/pl.c801b3871bca453a8e9f4de489f14063",
+        "evidenceLabel": "Apple Music Electronic · Footwork · See Me Flex",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1542355386",
+        "appleArtistId": "449253805",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/see-me-flex/1542355386",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Slick Shoota"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:22.584Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/3e/dc/49/3edc49a7-35f4-91e2-1908-7559a6f7d086/mzaf_3171049719559104420.plus.aac.p.m4a",
+          "sha256": "8149f62122f23c323b5811342df1f39b736645a179a3731d6d13076ee21f4ca2",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9499b98376758f8fc29a4688d998d13a5fc26f9a5447b6609cd668dacd934f53",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.264174292029347,
+          "checkedAt": "2026-12-18T04:59:22.584Z",
+          "recordingId": "apple_music:1542355389",
+          "artist": "Slick Shoota",
+          "song": "See Me Flex",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/3e/dc/49/3edc49a7-35f4-91e2-1908-7559a6f7d086/mzaf_3171049719559104420.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8ce6d3343e6957da65d25aa5931014461eef05bbeaa9debdb0ed3c58fe9b007b",
+          "playbackRate": 3
+        },
+        "metadataSha256": "913ae4af3de8d37748715851a40e2734b7329b65634d4d21b9e67e5fa4d14f2d",
+        "playlist": {
+          "name": "Footwork",
+          "position": 121,
+          "url": "https://music.apple.com/us/song/see-me-flex/1542355389",
+          "observedAt": "2026-12-18T04:29:20.259Z",
+          "sha256": "1f26f3687fb870e7dd42736fb3e0b4c0fbc30858fcd63fdd7428fcd3c1068a91"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "footwork_juke",
+        "artist": "DJ Paypal",
+        "song": "F.U.I.T.H",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/f5/ef/c4/f5efc424-8b8c-e07c-2167-9e8d02a96b27/mzaf_5825456690930929481.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/8c/a1/65/8ca165f5-3ebe-2c64-6efd-4241619e7f7b/5060263723233.png/600x600bb.jpg",
+        "release_date": "2020-12-15",
+        "duration_sec": "245.647",
+        "artist_genre": "footwork juke",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/footwork/pl.c801b3871bca453a8e9f4de489f14063",
+        "source_url": "https://music.apple.com/us/album/f-u-i-t-h/1549657374?i=1549657383&uo=4",
+        "recording_id": "apple_music:1549657383",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "footwork_juke",
+        "artist": "DJ Paypal",
+        "song": "F.U.I.T.H",
+        "recordingUrl": "https://music.apple.com/us/album/f-u-i-t-h/1549657374?i=1549657383&uo=4",
+        "recordingId": "apple_music:1549657383",
+        "provider": "apple_music",
+        "appleTrackId": "1549657383",
+        "releaseTitle": "Luckyme Advent Calendar 20",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/f5/ef/c4/f5efc424-8b8c-e07c-2167-9e8d02a96b27/mzaf_5825456690930929481.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/footwork/pl.c801b3871bca453a8e9f4de489f14063",
+        "evidenceLabel": "Apple Music Electronic · Footwork · F.U.I.T.H",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1549657374",
+        "appleArtistId": "586438926",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/f-u-i-t-h/1549657374",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Paypal"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:23.803Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/f5/ef/c4/f5efc424-8b8c-e07c-2167-9e8d02a96b27/mzaf_5825456690930929481.plus.aac.p.m4a",
+          "sha256": "ab738121d75d887405abdf970d6e7baa38a744e0e30e08d7ed83fc139ec6a388",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "81c3ec0b860a486e0c664d60d73dab4c02c43b433a55aa4c351ee5fb265d47db",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.210669879017362,
+          "checkedAt": "2026-12-18T04:59:23.803Z",
+          "recordingId": "apple_music:1549657383",
+          "artist": "DJ Paypal",
+          "song": "F.U.I.T.H",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/f5/ef/c4/f5efc424-8b8c-e07c-2167-9e8d02a96b27/mzaf_5825456690930929481.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f2e57bc83b4ddf2ae9e41c47f4970d7b4f7e17ee1a78d6d48c6aaf123fd44d3c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "913ae4af3de8d37748715851a40e2734b7329b65634d4d21b9e67e5fa4d14f2d",
+        "playlist": {
+          "name": "Footwork",
+          "position": 114,
+          "url": "https://music.apple.com/us/song/f-u-i-t-h/1549657383",
+          "observedAt": "2026-12-18T04:29:20.259Z",
+          "sha256": "1f26f3687fb870e7dd42736fb3e0b4c0fbc30858fcd63fdd7428fcd3c1068a91"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "footwork_juke",
+        "artist": "DJ Orange Julius",
+        "song": "I'LL MALL IT OVER",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/2d/c6/77/2dc677b9-c00d-f68e-c6f9-e08065524943/mzaf_8804983380180385042.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/73/7f/28/737f285d-5441-98d1-6810-d9e937639529/840200507783_cover.jpg/600x600bb.jpg",
+        "release_date": "2021-10-29",
+        "duration_sec": "192.0",
+        "artist_genre": "footwork juke",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/footwork/pl.c801b3871bca453a8e9f4de489f14063",
+        "source_url": "https://music.apple.com/us/album/ill-mall-it-over/1587789722?i=1587790090&uo=4",
+        "recording_id": "apple_music:1587790090",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "footwork_juke",
+        "artist": "DJ Orange Julius",
+        "song": "I'LL MALL IT OVER",
+        "recordingUrl": "https://music.apple.com/us/album/ill-mall-it-over/1587789722?i=1587790090&uo=4",
+        "recordingId": "apple_music:1587790090",
+        "provider": "apple_music",
+        "appleTrackId": "1587790090",
+        "releaseTitle": "Pure Pressure - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/2d/c6/77/2dc677b9-c00d-f68e-c6f9-e08065524943/mzaf_8804983380180385042.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/footwork/pl.c801b3871bca453a8e9f4de489f14063",
+        "evidenceLabel": "Apple Music Electronic · Footwork · I'LL MALL IT OVER",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1587789722",
+        "appleArtistId": "1016068327",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/ill-mall-it-over/1587789722",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Orange Julius"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:22.298Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/2d/c6/77/2dc677b9-c00d-f68e-c6f9-e08065524943/mzaf_8804983380180385042.plus.aac.p.m4a",
+          "sha256": "bb3a88422fa64c87f536eaea35d59545ecdee65826e7bc68a225d5b6b43b5ed0",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "41a3a7ce791115f7117c5a7a83fd38bd2a23e59f921fb8a97310a8c957a28bf4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.15499638297125,
+          "checkedAt": "2026-12-18T04:59:22.298Z",
+          "recordingId": "apple_music:1587790090",
+          "artist": "DJ Orange Julius",
+          "song": "I'LL MALL IT OVER",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/2d/c6/77/2dc677b9-c00d-f68e-c6f9-e08065524943/mzaf_8804983380180385042.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "300fe757ae3e5974f89813ef52d8b78b1db93a5f23168cf3c9b20b119115690e",
+          "playbackRate": 3
+        },
+        "metadataSha256": "913ae4af3de8d37748715851a40e2734b7329b65634d4d21b9e67e5fa4d14f2d",
+        "playlist": {
+          "name": "Footwork",
+          "position": 115,
+          "url": "https://music.apple.com/us/song/ill-mall-it-over/1587790090",
+          "observedAt": "2026-12-18T04:29:20.259Z",
+          "sha256": "1f26f3687fb870e7dd42736fb3e0b4c0fbc30858fcd63fdd7428fcd3c1068a91"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "footwork_juke",
+        "artist": "Onhell & Fracture",
+        "song": "Vandals",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/60/75/eb/6075eb95-1dec-3d08-23bf-ac197fcffc6a/mzaf_1695070456353241911.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/84/0a/fc/840afc74-ba21-f541-08b4-c580d981bca3/cover.jpg/600x600bb.jpg",
+        "release_date": "2022-01-25",
+        "duration_sec": "140.571",
+        "artist_genre": "footwork juke",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/footwork/pl.c801b3871bca453a8e9f4de489f14063",
+        "source_url": "https://music.apple.com/us/album/vandals/1603690241?i=1603690242&uo=4",
+        "recording_id": "apple_music:1603690242",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "footwork_juke",
+        "artist": "Onhell & Fracture",
+        "song": "Vandals",
+        "recordingUrl": "https://music.apple.com/us/album/vandals/1603690241?i=1603690242&uo=4",
+        "recordingId": "apple_music:1603690242",
+        "provider": "apple_music",
+        "appleTrackId": "1603690242",
+        "releaseTitle": "Vandals - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/60/75/eb/6075eb95-1dec-3d08-23bf-ac197fcffc6a/mzaf_1695070456353241911.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/footwork/pl.c801b3871bca453a8e9f4de489f14063",
+        "evidenceLabel": "Apple Music Electronic · Footwork · Vandals",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1603690241",
+        "appleArtistId": "738629157",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/vandals/1603690241",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Onhell & Fracture"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:26.929Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/60/75/eb/6075eb95-1dec-3d08-23bf-ac197fcffc6a/mzaf_1695070456353241911.plus.aac.p.m4a",
+          "sha256": "d6b0236cf3b3bf6d1ff2ab173c5f1ff252412fd1eb3dff293d335f47375291e6",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.006531,
+            "pcmBytes": 10586304
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "60fc655084ed986c8e7a5809d887101d4f7e7d967c6754955d1b0987c52cce88",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.215960101999875,
+          "checkedAt": "2026-12-18T04:59:26.929Z",
+          "recordingId": "apple_music:1603690242",
+          "artist": "Onhell & Fracture",
+          "song": "Vandals",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/60/75/eb/6075eb95-1dec-3d08-23bf-ac197fcffc6a/mzaf_1695070456353241911.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "668a75dbe8598c052620446709fcf0c9e9b5de54eeadf8aec9406f054ede7024",
+          "playbackRate": 3
+        },
+        "metadataSha256": "913ae4af3de8d37748715851a40e2734b7329b65634d4d21b9e67e5fa4d14f2d",
+        "playlist": {
+          "name": "Footwork",
+          "position": 100,
+          "url": "https://music.apple.com/us/song/vandals/1603690242",
+          "observedAt": "2026-12-18T04:29:20.259Z",
+          "sha256": "1f26f3687fb870e7dd42736fb3e0b4c0fbc30858fcd63fdd7428fcd3c1068a91"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "footwork_juke",
+        "artist": "DJ Taye",
+        "song": "Reintroduce Myself",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/89/f5/c6/89f5c6d5-be20-8528-278d-93c5cef03be7/mzaf_2786176993509821143.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/46/67/b7/4667b7d7-2893-0c4f-a8f2-6d006d2f2e24/artwork.jpg/600x600bb.jpg",
+        "release_date": "2021-05-08",
+        "duration_sec": "206.625",
+        "artist_genre": "footwork juke",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/footwork/pl.c801b3871bca453a8e9f4de489f14063",
+        "source_url": "https://music.apple.com/us/album/reintroduce-myself/1603746751?i=1603746753&uo=4",
+        "recording_id": "apple_music:1603746753",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "footwork_juke",
+        "artist": "DJ Taye",
+        "song": "Reintroduce Myself",
+        "recordingUrl": "https://music.apple.com/us/album/reintroduce-myself/1603746751?i=1603746753&uo=4",
+        "recordingId": "apple_music:1603746753",
+        "provider": "apple_music",
+        "appleTrackId": "1603746753",
+        "releaseTitle": "Glassed - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/89/f5/c6/89f5c6d5-be20-8528-278d-93c5cef03be7/mzaf_2786176993509821143.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/footwork/pl.c801b3871bca453a8e9f4de489f14063",
+        "evidenceLabel": "Apple Music Electronic · Footwork · Reintroduce Myself",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1603746751",
+        "appleArtistId": "402486724",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/reintroduce-myself/1603746751",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Taye"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:25.429Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/89/f5/c6/89f5c6d5-be20-8528-278d-93c5cef03be7/mzaf_2786176993509821143.plus.aac.p.m4a",
+          "sha256": "4cfb19108484c0933fbe29507e6a10180a12a8e5ca7dd977393ddf1131befe82",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0d29c0ed9d5bd4939e3d18430945457fd192b4e2d421cff10d9bae5c4a88ccf1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3473754519990297,
+          "checkedAt": "2026-12-18T04:59:25.429Z",
+          "recordingId": "apple_music:1603746753",
+          "artist": "DJ Taye",
+          "song": "Reintroduce Myself",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/89/f5/c6/89f5c6d5-be20-8528-278d-93c5cef03be7/mzaf_2786176993509821143.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c188baf9421001ad007e799fa67405bfd192cb6cfc43c9d434f0c9cfc95f6453",
+          "playbackRate": 3
+        },
+        "metadataSha256": "913ae4af3de8d37748715851a40e2734b7329b65634d4d21b9e67e5fa4d14f2d",
+        "playlist": {
+          "name": "Footwork",
+          "position": 127,
+          "url": "https://music.apple.com/us/song/reintroduce-myself/1603746753",
+          "observedAt": "2026-12-18T04:29:20.259Z",
+          "sha256": "1f26f3687fb870e7dd42736fb3e0b4c0fbc30858fcd63fdd7428fcd3c1068a91"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "footwork_juke",
+        "artist": "Jdotbalance",
+        "song": "Wilin'",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/d4/73/27/d47327ca-e436-713b-2243-46c2ff8b82a3/mzaf_15260179327755396780.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/98/9e/63/989e6331-5369-ac44-9ade-a710bd9916ff/840200510578_cover.jpg/600x600bb.jpg",
+        "release_date": "2022-07-08",
+        "duration_sec": "346.122",
+        "artist_genre": "footwork juke",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/footwork/pl.c801b3871bca453a8e9f4de489f14063",
+        "source_url": "https://music.apple.com/us/album/wilin/1614700245?i=1614700582&uo=4",
+        "recording_id": "apple_music:1614700582",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "footwork_juke",
+        "artist": "Jdotbalance",
+        "song": "Wilin'",
+        "recordingUrl": "https://music.apple.com/us/album/wilin/1614700245?i=1614700582&uo=4",
+        "recordingId": "apple_music:1614700582",
+        "provider": "apple_music",
+        "appleTrackId": "1614700582",
+        "releaseTitle": "High Exposure - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/d4/73/27/d47327ca-e436-713b-2243-46c2ff8b82a3/mzaf_15260179327755396780.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/footwork/pl.c801b3871bca453a8e9f4de489f14063",
+        "evidenceLabel": "Apple Music Electronic · Footwork · Wilin'",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1614700245",
+        "appleArtistId": "1614700252",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/wilin/1614700245",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Jdotbalance"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:52:55.642Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/d4/73/27/d47327ca-e436-713b-2243-46c2ff8b82a3/mzaf_15260179327755396780.plus.aac.p.m4a",
+          "sha256": "a3025a92771aa3ce5f5bea87bb092ad96560ef1fc5e5fd262b773a8b81cbc79f",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e8a44ac3fe676e7a7abfbea3e66e738fcc2722c522a90b7d551fafedec5d268d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.253333616019578,
+          "checkedAt": "2026-12-18T04:52:55.642Z",
+          "recordingId": "apple_music:1614700582",
+          "artist": "Jdotbalance",
+          "song": "Wilin'",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/d4/73/27/d47327ca-e436-713b-2243-46c2ff8b82a3/mzaf_15260179327755396780.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8d5feeb822c1c8885422ca504e153780238fd80d7c16e2f47df08bdbb8b3bdf2",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7db99139182643a5b255767dd08a0b870969410b24c1b7f7a3b22f989d870873",
+        "playlist": {
+          "name": "Footwork",
+          "position": 92,
+          "url": "https://music.apple.com/us/song/wilin/1614700582",
+          "observedAt": "2026-12-18T04:29:20.259Z",
+          "sha256": "1f26f3687fb870e7dd42736fb3e0b4c0fbc30858fcd63fdd7428fcd3c1068a91"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "footwork_juke",
+        "artist": "davOmakesbeats",
+        "song": "New Recruits",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/e4/09/ae/e409ae8a-6639-ca8b-540c-63a2d9736dd3/mzaf_18365338462519093862.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/96/33/fc/9633fc12-8b7e-bfa3-d7a5-411e3b9fc2ed/840200512220_cover.jpg/600x600bb.jpg",
+        "release_date": "2022-06-30",
+        "duration_sec": "189.0",
+        "artist_genre": "footwork juke",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/footwork/pl.c801b3871bca453a8e9f4de489f14063",
+        "source_url": "https://music.apple.com/us/album/new-recruits/1626538056?i=1626538060&uo=4",
+        "recording_id": "apple_music:1626538060",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "footwork_juke",
+        "artist": "davOmakesbeats",
+        "song": "New Recruits",
+        "recordingUrl": "https://music.apple.com/us/album/new-recruits/1626538056?i=1626538060&uo=4",
+        "recordingId": "apple_music:1626538060",
+        "provider": "apple_music",
+        "appleTrackId": "1626538060",
+        "releaseTitle": "New Recruits - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/e4/09/ae/e409ae8a-6639-ca8b-540c-63a2d9736dd3/mzaf_18365338462519093862.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/footwork/pl.c801b3871bca453a8e9f4de489f14063",
+        "evidenceLabel": "Apple Music Electronic · Footwork · New Recruits",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1626538056",
+        "appleArtistId": "1219522640",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/new-recruits/1626538056",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "davOmakesbeats"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:52:59.009Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/e4/09/ae/e409ae8a-6639-ca8b-540c-63a2d9736dd3/mzaf_18365338462519093862.plus.aac.p.m4a",
+          "sha256": "35d970a9df13d52c90d75190a4fedfda5d5749d9de132ee8d4f3d29db2e6d188",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f0ec1f014fd399d0149d40e9fb094df7fd3066acfdff8752f402732aff137d2d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3172336789887216,
+          "checkedAt": "2026-12-18T04:52:59.009Z",
+          "recordingId": "apple_music:1626538060",
+          "artist": "davOmakesbeats",
+          "song": "New Recruits",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/e4/09/ae/e409ae8a-6639-ca8b-540c-63a2d9736dd3/mzaf_18365338462519093862.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b42388646cf12b34fe7e7e6d1ccaa7c48bb3787d4c9dcef7878504cc56e91f41",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7db99139182643a5b255767dd08a0b870969410b24c1b7f7a3b22f989d870873",
+        "playlist": {
+          "name": "Footwork",
+          "position": 94,
+          "url": "https://music.apple.com/us/song/new-recruits/1626538060",
+          "observedAt": "2026-12-18T04:29:20.259Z",
+          "sha256": "1f26f3687fb870e7dd42736fb3e0b4c0fbc30858fcd63fdd7428fcd3c1068a91"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "footwork_juke",
+        "artist": "Dj Corey",
+        "song": "Get Off Da Wall",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/73/c6/15/73c61517-2514-e10b-bdc4-0d487192eec5/mzaf_2346500652524314996.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/17/a5/06/17a506eb-cee6-9a2b-e255-ba67b36c468d/artwork.jpg/600x600bb.jpg",
+        "release_date": "2021-12-03",
+        "duration_sec": "277.786",
+        "artist_genre": "footwork juke",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/footwork/pl.c801b3871bca453a8e9f4de489f14063",
+        "source_url": "https://music.apple.com/us/album/get-off-da-wall/1629914124?i=1629914127&uo=4",
+        "recording_id": "apple_music:1629914127",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "footwork_juke",
+        "artist": "Dj Corey",
+        "song": "Get Off Da Wall",
+        "recordingUrl": "https://music.apple.com/us/album/get-off-da-wall/1629914124?i=1629914127&uo=4",
+        "recordingId": "apple_music:1629914127",
+        "provider": "apple_music",
+        "appleTrackId": "1629914127",
+        "releaseTitle": "NuLegendz 2K22 - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/73/c6/15/73c61517-2514-e10b-bdc4-0d487192eec5/mzaf_2346500652524314996.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/footwork/pl.c801b3871bca453a8e9f4de489f14063",
+        "evidenceLabel": "Apple Music Electronic · Footwork · Get Off Da Wall",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1629914124",
+        "appleArtistId": "1495606561",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/get-off-da-wall/1629914124",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dj Corey"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:52:53.484Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/73/c6/15/73c61517-2514-e10b-bdc4-0d487192eec5/mzaf_2346500652524314996.plus.aac.p.m4a",
+          "sha256": "687945082ed3a074847041d67cd13dd061f7cf2f3622eabb2186ee36b75b5e30",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f691fd295850551bc1c4ce6857735a3eb941e357f45a13976e63a5c315dee862",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3830726729995333,
+          "checkedAt": "2026-12-18T04:52:53.484Z",
+          "recordingId": "apple_music:1629914127",
+          "artist": "Dj Corey",
+          "song": "Get Off Da Wall",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/73/c6/15/73c61517-2514-e10b-bdc4-0d487192eec5/mzaf_2346500652524314996.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f0b3a0b71803d571076181d624af89f31fd1d6abb0383a382b7b74a924b5a818",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7db99139182643a5b255767dd08a0b870969410b24c1b7f7a3b22f989d870873",
+        "playlist": {
+          "name": "Footwork",
+          "position": 87,
+          "url": "https://music.apple.com/us/song/get-off-da-wall/1629914127",
+          "observedAt": "2026-12-18T04:29:20.259Z",
+          "sha256": "1f26f3687fb870e7dd42736fb3e0b4c0fbc30858fcd63fdd7428fcd3c1068a91"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "footwork_juke",
+        "artist": "Arcane",
+        "song": "Steppa",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/ed/6a/05/ed6a05a6-9763-87be-3e11-3667ad849693/mzaf_16053227887245644018.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/e9/cd/57/e9cd5733-3a4b-6552-1513-bf871d0bcb17/8718723205108.jpg/600x600bb.jpg",
+        "release_date": "2022-08-26",
+        "duration_sec": "366.01",
+        "artist_genre": "footwork juke",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/footwork/pl.c801b3871bca453a8e9f4de489f14063",
+        "source_url": "https://music.apple.com/us/album/steppa/1633035761?i=1633035764&uo=4",
+        "recording_id": "apple_music:1633035764",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "footwork_juke",
+        "artist": "Arcane",
+        "song": "Steppa",
+        "recordingUrl": "https://music.apple.com/us/album/steppa/1633035761?i=1633035764&uo=4",
+        "recordingId": "apple_music:1633035764",
+        "provider": "apple_music",
+        "appleTrackId": "1633035764",
+        "releaseTitle": "Rapture - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/ed/6a/05/ed6a05a6-9763-87be-3e11-3667ad849693/mzaf_16053227887245644018.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/footwork/pl.c801b3871bca453a8e9f4de489f14063",
+        "evidenceLabel": "Apple Music Electronic · Footwork · Steppa",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1633035761",
+        "appleArtistId": "1587168345",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/steppa/1633035761",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Arcane"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:52:53.981Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/ed/6a/05/ed6a05a6-9763-87be-3e11-3667ad849693/mzaf_16053227887245644018.plus.aac.p.m4a",
+          "sha256": "ec5c678e147981fe63c8c996c2e722d3a91a3d6b15ee32e1ffb026f19ead8192",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "70cad4078de3f05180a18ee09226f3dca57e91ced3bf24f5fd34e08c4e8eb857",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3424164459730124,
+          "checkedAt": "2026-12-18T04:52:53.981Z",
+          "recordingId": "apple_music:1633035764",
+          "artist": "Arcane",
+          "song": "Steppa",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/ed/6a/05/ed6a05a6-9763-87be-3e11-3667ad849693/mzaf_16053227887245644018.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b879b5ddc93c814dbd1bdfb5487d888c191fabddcc31e799d926b5ac05e47901",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7db99139182643a5b255767dd08a0b870969410b24c1b7f7a3b22f989d870873",
+        "playlist": {
+          "name": "Footwork",
+          "position": 88,
+          "url": "https://music.apple.com/us/song/steppa/1633035764",
+          "observedAt": "2026-12-18T04:29:20.259Z",
+          "sha256": "1f26f3687fb870e7dd42736fb3e0b4c0fbc30858fcd63fdd7428fcd3c1068a91"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "footwork_juke",
+        "artist": "Complete Walkthru",
+        "song": "Time Will Tell",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/d9/4d/f0/d94df0ac-11fa-059f-859c-b0f9ee46e193/mzaf_13151097076643670603.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/55/dd/08/55dd081b-81b4-8d94-f455-f7561d0dac6f/840200512886_cover.jpg/600x600bb.jpg",
+        "release_date": "2022-08-12",
+        "duration_sec": "206.97",
+        "artist_genre": "footwork juke",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/footwork/pl.c801b3871bca453a8e9f4de489f14063",
+        "source_url": "https://music.apple.com/us/album/time-will-tell/1633540221?i=1633540403&uo=4",
+        "recording_id": "apple_music:1633540403",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "footwork_juke",
+        "artist": "Complete Walkthru",
+        "song": "Time Will Tell",
+        "recordingUrl": "https://music.apple.com/us/album/time-will-tell/1633540221?i=1633540403&uo=4",
+        "recordingId": "apple_music:1633540403",
+        "provider": "apple_music",
+        "appleTrackId": "1633540403",
+        "releaseTitle": "Time Will Tell - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/d9/4d/f0/d94df0ac-11fa-059f-859c-b0f9ee46e193/mzaf_13151097076643670603.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/footwork/pl.c801b3871bca453a8e9f4de489f14063",
+        "evidenceLabel": "Apple Music Electronic · Footwork · Time Will Tell",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1633540221",
+        "appleArtistId": "1130539664",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/time-will-tell/1633540221",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Complete Walkthru"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:52:54.495Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/d9/4d/f0/d94df0ac-11fa-059f-859c-b0f9ee46e193/mzaf_13151097076643670603.plus.aac.p.m4a",
+          "sha256": "5020830eac5a32902253ac5d28d175d3b8eac91317f20ee0508227ab7ee9f3da",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "454ace7034239da162fb162ef46cbd381a712a8b2fc4a756f4d452e730263f90",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1592278999801024,
+          "checkedAt": "2026-12-18T04:52:54.495Z",
+          "recordingId": "apple_music:1633540403",
+          "artist": "Complete Walkthru",
+          "song": "Time Will Tell",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/d9/4d/f0/d94df0ac-11fa-059f-859c-b0f9ee46e193/mzaf_13151097076643670603.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "22cc2ad6a342ac5367f710e0ce5893893d56c06f66f7b2fce7ca9a012f49c619",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7db99139182643a5b255767dd08a0b870969410b24c1b7f7a3b22f989d870873",
+        "playlist": {
+          "name": "Footwork",
+          "position": 89,
+          "url": "https://music.apple.com/us/song/time-will-tell/1633540403",
+          "observedAt": "2026-12-18T04:29:20.259Z",
+          "sha256": "1f26f3687fb870e7dd42736fb3e0b4c0fbc30858fcd63fdd7428fcd3c1068a91"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "footwork_juke",
+        "artist": "Nikes",
+        "song": "Texas Gold",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/6c/54/66/6c546637-0865-4d9d-d468-2ea11ecd64bc/mzaf_14450305597400917798.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/cc/f4/f9/ccf4f982-7878-7d04-9594-b8ad6dec4e99/840200514835_cover.jpg/600x600bb.jpg",
+        "release_date": "2022-12-16",
+        "duration_sec": "203.294",
+        "artist_genre": "footwork juke",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/footwork/pl.c801b3871bca453a8e9f4de489f14063",
+        "source_url": "https://music.apple.com/us/album/texas-gold/1652373611?i=1652373835&uo=4",
+        "recording_id": "apple_music:1652373835",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "footwork_juke",
+        "artist": "Nikes",
+        "song": "Texas Gold",
+        "recordingUrl": "https://music.apple.com/us/album/texas-gold/1652373611?i=1652373835&uo=4",
+        "recordingId": "apple_music:1652373835",
+        "provider": "apple_music",
+        "appleTrackId": "1652373835",
+        "releaseTitle": "Texas Gold - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/6c/54/66/6c546637-0865-4d9d-d468-2ea11ecd64bc/mzaf_14450305597400917798.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/footwork/pl.c801b3871bca453a8e9f4de489f14063",
+        "evidenceLabel": "Apple Music Electronic · Footwork · Texas Gold",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1652373611",
+        "appleArtistId": "962323566",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/texas-gold/1652373611",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Nikes"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:52:50.640Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/6c/54/66/6c546637-0865-4d9d-d468-2ea11ecd64bc/mzaf_14450305597400917798.plus.aac.p.m4a",
+          "sha256": "cacaf53642d2e6c1843e983dcc74201c091995d37dc6bd95c7adef90ec0f6f94",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "18f6c4340681d7a57031a5cd60b579942b209299babaccdd4a45bda8bc1152fa",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1251298470273863,
+          "checkedAt": "2026-12-18T04:52:50.640Z",
+          "recordingId": "apple_music:1652373835",
+          "artist": "Nikes",
+          "song": "Texas Gold",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/6c/54/66/6c546637-0865-4d9d-d468-2ea11ecd64bc/mzaf_14450305597400917798.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "00f908aee840c2496719e8ef5a03efeb2718baedb2d484d963c5b055bd59c167",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7db99139182643a5b255767dd08a0b870969410b24c1b7f7a3b22f989d870873",
+        "playlist": {
+          "name": "Footwork",
+          "position": 78,
+          "url": "https://music.apple.com/us/song/texas-gold/1652373835",
+          "observedAt": "2026-12-18T04:29:20.259Z",
+          "sha256": "1f26f3687fb870e7dd42736fb3e0b4c0fbc30858fcd63fdd7428fcd3c1068a91"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "footwork_juke",
+        "artist": "Hesk",
+        "song": "Cleansed",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/bf/b6/98/bfb6987d-1364-2339-125a-3e35fb2faa7d/mzaf_2742285630257693581.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/0a/c8/fa/0ac8fa72-6905-b5f0-10dc-17feddd7d56a/840200515399_cover.jpg/600x600bb.jpg",
+        "release_date": "2023-02-10",
+        "duration_sec": "228.0",
+        "artist_genre": "footwork juke",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/footwork/pl.c801b3871bca453a8e9f4de489f14063",
+        "source_url": "https://music.apple.com/us/album/cleansed/1660818830?i=1660818846&uo=4",
+        "recording_id": "apple_music:1660818846",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "footwork_juke",
+        "artist": "Hesk",
+        "song": "Cleansed",
+        "recordingUrl": "https://music.apple.com/us/album/cleansed/1660818830?i=1660818846&uo=4",
+        "recordingId": "apple_music:1660818846",
+        "provider": "apple_music",
+        "appleTrackId": "1660818846",
+        "releaseTitle": "Cleansed - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/bf/b6/98/bfb6987d-1364-2339-125a-3e35fb2faa7d/mzaf_2742285630257693581.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/footwork/pl.c801b3871bca453a8e9f4de489f14063",
+        "evidenceLabel": "Apple Music Electronic · Footwork · Cleansed",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1660818830",
+        "appleArtistId": "1462099445",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/cleansed/1660818830",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Hesk"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:52:50.650Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/bf/b6/98/bfb6987d-1364-2339-125a-3e35fb2faa7d/mzaf_2742285630257693581.plus.aac.p.m4a",
+          "sha256": "c5a32b337a22a0751f841d64c9b9e37c117a3f54b3d9e77a5f49116bab509415",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4412d6e89d1936ddfa726e1693a57d746f58e48cf0b43f761d528ac21b349cc1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1345465929765046,
+          "checkedAt": "2026-12-18T04:52:50.650Z",
+          "recordingId": "apple_music:1660818846",
+          "artist": "Hesk",
+          "song": "Cleansed",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/bf/b6/98/bfb6987d-1364-2339-125a-3e35fb2faa7d/mzaf_2742285630257693581.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c8194de085b73a607e031e3314446e051cd8ace04452e41761e10261c4002101",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7db99139182643a5b255767dd08a0b870969410b24c1b7f7a3b22f989d870873",
+        "playlist": {
+          "name": "Footwork",
+          "position": 75,
+          "url": "https://music.apple.com/us/song/cleansed/1660818846",
+          "observedAt": "2026-12-18T04:29:20.259Z",
+          "sha256": "1f26f3687fb870e7dd42736fb3e0b4c0fbc30858fcd63fdd7428fcd3c1068a91"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "footwork_juke",
+        "artist": "DJ Rashad",
+        "song": "Eyes Be So Low",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/9c/9a/dd/9c9add55-4932-4bb3-7b48-0f49807838d1/mzaf_4446785539992291407.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/a5/d4/7d/mzi.caiwrxzd.jpg/600x600bb.jpg",
+        "release_date": "2006-07-17",
+        "duration_sec": "242.133",
+        "artist_genre": "footwork juke",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/deep-inside-06/167619099?i=167619484&uo=4",
+        "source_url": "https://music.apple.com/gb/album/eyes-be-so-low/167619099?i=167619317&uo=4",
+        "recording_id": "apple_music:167619317",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "footwork_juke",
+        "artist": "DJ Rashad",
+        "song": "Eyes Be So Low",
+        "recordingUrl": "https://music.apple.com/gb/album/eyes-be-so-low/167619099?i=167619317&uo=4",
+        "recordingId": "apple_music:167619317",
+        "provider": "apple_music",
+        "appleTrackId": "167619317",
+        "releaseTitle": "Juke Trax Online Vol. 3",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/9c/9a/dd/9c9add55-4932-4bb3-7b48-0f49807838d1/mzaf_4446785539992291407.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/deep-inside-06/167619099?i=167619484&uo=4",
+        "evidenceLabel": "Juke Trax Online Vol. 3",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "167619099",
+        "appleArtistId": "77801705",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/eyes-be-so-low/167619099",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Rashad"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:19:44.500Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/9c/9a/dd/9c9add55-4932-4bb3-7b48-0f49807838d1/mzaf_4446785539992291407.plus.aac.p.m4a",
+          "sha256": "d7b0f28a5a9b397341851624db786c572cf19c769c85271df106d2f142c398c1",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3d5384bd0108d5d1106b9e3f22144083f666be74d54280565e0420f285900660",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1673703890003084,
+          "checkedAt": "2026-12-18T05:19:44.500Z",
+          "recordingId": "apple_music:167619317",
+          "artist": "DJ Rashad",
+          "song": "Eyes Be So Low",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/9c/9a/dd/9c9add55-4932-4bb3-7b48-0f49807838d1/mzaf_4446785539992291407.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6da205898c315d223aff9cb436b14eea9f9f44e42823b09d885f065aeeb1e150",
+          "playbackRate": 3
+        },
+        "metadataSha256": "b06ad3877a52ce5585117caa9f2e03ffa12a44dda81721d99871edffd9de9e41",
+        "anchorRecordingId": "apple_music:167619484",
+        "anchorArtistName": "DJ Rashad",
+        "anchorTrackName": "Deep Inside 06"
+      }
+    },
+    {
+      "row": {
+        "style": "footwork_juke",
+        "artist": "DJ Rashad",
+        "song": "911",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/9b/a3/52/9ba35238-0fbc-8edb-e656-ccdb6cc7b48c/mzaf_5923221574903402468.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/a5/d4/7d/mzi.caiwrxzd.jpg/600x600bb.jpg",
+        "release_date": "2006-07-17",
+        "duration_sec": "374.693",
+        "artist_genre": "footwork juke",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/deep-inside-06/167619099?i=167619484&uo=4",
+        "source_url": "https://music.apple.com/gb/album/911/167619099?i=167620102&uo=4",
+        "recording_id": "apple_music:167620102",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "footwork_juke",
+        "artist": "DJ Rashad",
+        "song": "911",
+        "recordingUrl": "https://music.apple.com/gb/album/911/167619099?i=167620102&uo=4",
+        "recordingId": "apple_music:167620102",
+        "provider": "apple_music",
+        "appleTrackId": "167620102",
+        "releaseTitle": "Juke Trax Online Vol. 3",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/9b/a3/52/9ba35238-0fbc-8edb-e656-ccdb6cc7b48c/mzaf_5923221574903402468.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/deep-inside-06/167619099?i=167619484&uo=4",
+        "evidenceLabel": "Juke Trax Online Vol. 3",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "167619099",
+        "appleArtistId": "77801705",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/911/167619099",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Rashad"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:18:06.941Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/9b/a3/52/9ba35238-0fbc-8edb-e656-ccdb6cc7b48c/mzaf_5923221574903402468.plus.aac.p.m4a",
+          "sha256": "82b7ec549421482f217afeeacfc89bbb0f9ec1b659e0b16d797ee8e980f9b617",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3d5384bd0108d5d1106b9e3f22144083f666be74d54280565e0420f285900660",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.297642514970287,
+          "checkedAt": "2026-12-18T05:18:06.941Z",
+          "recordingId": "apple_music:167620102",
+          "artist": "DJ Rashad",
+          "song": "911",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/9b/a3/52/9ba35238-0fbc-8edb-e656-ccdb6cc7b48c/mzaf_5923221574903402468.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f2c6b03ce38f9391fe397d3241952390226a48f0830750290557475f3808b06a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "b06ad3877a52ce5585117caa9f2e03ffa12a44dda81721d99871edffd9de9e41",
+        "anchorRecordingId": "apple_music:167619484",
+        "anchorArtistName": "DJ Rashad",
+        "anchorTrackName": "Deep Inside 06"
+      }
+    },
+    {
+      "row": {
+        "style": "footwork_juke",
+        "artist": "DJ Rashad",
+        "song": "3 for the 10",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/57/79/aa/5779aa2a-6bc5-89f8-2eee-b33703efe3f9/mzaf_10052812485032411505.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/a5/d4/7d/mzi.caiwrxzd.jpg/600x600bb.jpg",
+        "release_date": "2006-07-17",
+        "duration_sec": "155.28",
+        "artist_genre": "footwork juke",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/deep-inside-06/167619099?i=167619484&uo=4",
+        "source_url": "https://music.apple.com/br/album/3-for-the-10/167619099?i=167621718&uo=4",
+        "recording_id": "apple_music:167621718",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "footwork_juke",
+        "artist": "DJ Rashad",
+        "song": "3 for the 10",
+        "recordingUrl": "https://music.apple.com/br/album/3-for-the-10/167619099?i=167621718&uo=4",
+        "recordingId": "apple_music:167621718",
+        "provider": "apple_music",
+        "appleTrackId": "167621718",
+        "releaseTitle": "Juke Trax Online Vol. 3",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/57/79/aa/5779aa2a-6bc5-89f8-2eee-b33703efe3f9/mzaf_10052812485032411505.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/deep-inside-06/167619099?i=167619484&uo=4",
+        "evidenceLabel": "Juke Trax Online Vol. 3",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "167619099",
+        "appleArtistId": "77801705",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/br/album/3-for-the-10/167619099",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Rashad"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:15:05.883Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/57/79/aa/5779aa2a-6bc5-89f8-2eee-b33703efe3f9/mzaf_10052812485032411505.plus.aac.p.m4a",
+          "sha256": "1a1895c7ea2182b52eb44476fda608a1eb4ba6bb907cf0367c6e30be06447daf",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3d5384bd0108d5d1106b9e3f22144083f666be74d54280565e0420f285900660",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1011747309974735,
+          "checkedAt": "2026-12-18T05:15:05.883Z",
+          "recordingId": "apple_music:167621718",
+          "artist": "DJ Rashad",
+          "song": "3 for the 10",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/57/79/aa/5779aa2a-6bc5-89f8-2eee-b33703efe3f9/mzaf_10052812485032411505.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "650c2ba3b3b8a2e70cdae33ef4a584dc904e50ecc831af8f250bdd12fbc64742",
+          "playbackRate": 3
+        },
+        "metadataSha256": "68cb7ba50eca8960a6a5a192e3ac62bf4be151752a4a407d46ec4ebb6defda73",
+        "anchorRecordingId": "apple_music:167619484",
+        "anchorArtistName": "DJ Rashad",
+        "anchorTrackName": "Deep Inside 06"
+      }
+    },
+    {
+      "row": {
+        "style": "footwork_juke",
+        "artist": "CESRV",
+        "song": "De AK em Cima da CB1000",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/94/93/9a/94939a45-1d20-5732-c38a-ae228d22f8b4/mzaf_16570723015412096567.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/dd/bb/f7/ddbbf7db-7bb5-6c43-c37c-41c4193f68d6/840200596442_cover.jpg/600x600bb.jpg",
+        "release_date": "2022-12-02",
+        "duration_sec": "258.005",
+        "artist_genre": "footwork juke",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/footwork/pl.c801b3871bca453a8e9f4de489f14063",
+        "source_url": "https://music.apple.com/us/album/de-ak-em-cima-da-cb1000/1690511260?i=1690511365&uo=4",
+        "recording_id": "apple_music:1690511365",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "footwork_juke",
+        "artist": "CESRV",
+        "song": "De AK em Cima da CB1000",
+        "recordingUrl": "https://music.apple.com/us/album/de-ak-em-cima-da-cb1000/1690511260?i=1690511365&uo=4",
+        "recordingId": "apple_music:1690511365",
+        "provider": "apple_music",
+        "appleTrackId": "1690511365",
+        "releaseTitle": "Paredão - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/94/93/9a/94939a45-1d20-5732-c38a-ae228d22f8b4/mzaf_16570723015412096567.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/footwork/pl.c801b3871bca453a8e9f4de489f14063",
+        "evidenceLabel": "Apple Music Electronic · Footwork · De AK em Cima da CB1000",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1690511260",
+        "appleArtistId": "534194174",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/de-ak-em-cima-da-cb1000/1690511260",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "CESRV"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:52:50.776Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/94/93/9a/94939a45-1d20-5732-c38a-ae228d22f8b4/mzaf_16570723015412096567.plus.aac.p.m4a",
+          "sha256": "a10131494bdcfab4aa0d7e4e005a3cff0e312e1a0faaa17c0badee0cfc581065",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ca75d35d6258f5c6a7c34dd8ad3d1a3e19f5b346b7763a678d0f31feb63a028d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2517958089750993,
+          "checkedAt": "2026-12-18T04:52:50.776Z",
+          "recordingId": "apple_music:1690511365",
+          "artist": "CESRV",
+          "song": "De AK em Cima da CB1000",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/94/93/9a/94939a45-1d20-5732-c38a-ae228d22f8b4/mzaf_16570723015412096567.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d4b0f44f34d23b0895017ff6a8bf379283513650afa2b1c50435f83a09e2863e",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7db99139182643a5b255767dd08a0b870969410b24c1b7f7a3b22f989d870873",
+        "playlist": {
+          "name": "Footwork",
+          "position": 79,
+          "url": "https://music.apple.com/us/song/de-ak-em-cima-da-cb1000/1690511365",
+          "observedAt": "2026-12-18T04:29:20.259Z",
+          "sha256": "1f26f3687fb870e7dd42736fb3e0b4c0fbc30858fcd63fdd7428fcd3c1068a91"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "footwork_juke",
+        "artist": "Moscow Legend",
+        "song": "Tek Dis! (160 FLIP)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/ec/2e/c7/ec2ec7d1-8f74-14db-2ce8-24f69984aaa8/mzaf_17887393097607030300.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/13/0d/22/130d227c-00b6-8283-50dd-b26eb1c2105a/840200597142_cover.jpg/600x600bb.jpg",
+        "release_date": "2023-08-18",
+        "duration_sec": "243.133",
+        "artist_genre": "footwork juke",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/footwork/pl.c801b3871bca453a8e9f4de489f14063",
+        "source_url": "https://music.apple.com/us/album/tek-dis-160-flip/1698416218?i=1698417116&uo=4",
+        "recording_id": "apple_music:1698417116",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "footwork_juke",
+        "artist": "Moscow Legend",
+        "song": "Tek Dis! (160 FLIP)",
+        "recordingUrl": "https://music.apple.com/us/album/tek-dis-160-flip/1698416218?i=1698417116&uo=4",
+        "recordingId": "apple_music:1698417116",
+        "provider": "apple_music",
+        "appleTrackId": "1698417116",
+        "releaseTitle": "Worst Behavior, Vol. 4",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/ec/2e/c7/ec2ec7d1-8f74-14db-2ce8-24f69984aaa8/mzaf_17887393097607030300.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/footwork/pl.c801b3871bca453a8e9f4de489f14063",
+        "evidenceLabel": "Apple Music Electronic · Footwork · Tek Dis! (160 FLIP)",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1698416218",
+        "appleArtistId": "1512994182",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/tek-dis-160-flip/1698416218",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Moscow Legend"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:52:50.607Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/ec/2e/c7/ec2ec7d1-8f74-14db-2ce8-24f69984aaa8/mzaf_17887393097607030300.plus.aac.p.m4a",
+          "sha256": "c9e2bee0a973938f0841efe2ed32c411582073f8a49c44de1d98a2fb2475213e",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b1aba9930fc6ebab7911cebb6f1119755bfd501c43eaf158f48f05e3f20d60f9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3520280299924265,
+          "checkedAt": "2026-12-18T04:52:50.607Z",
+          "recordingId": "apple_music:1698417116",
+          "artist": "Moscow Legend",
+          "song": "Tek Dis! (160 FLIP)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/ec/2e/c7/ec2ec7d1-8f74-14db-2ce8-24f69984aaa8/mzaf_17887393097607030300.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d931794d0146c553657641402372f62b972600a494555ed245f514d40d59c590",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7db99139182643a5b255767dd08a0b870969410b24c1b7f7a3b22f989d870873",
+        "playlist": {
+          "name": "Footwork",
+          "position": 57,
+          "url": "https://music.apple.com/us/song/tek-dis-160-flip/1698417116",
+          "observedAt": "2026-12-18T04:29:20.259Z",
+          "sha256": "1f26f3687fb870e7dd42736fb3e0b4c0fbc30858fcd63fdd7428fcd3c1068a91"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "footwork_juke",
+        "artist": "Juki P2",
+        "song": "Off We Go",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9e/19/b7/9e19b735-835e-66d9-14a7-890d8d0243cd/mzaf_16323817186154384049.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/32/7f/03/327f03de-289f-22df-b926-cc2ad379a822/3617051509764.png/600x600bb.jpg",
+        "release_date": "2022-11-03",
+        "duration_sec": "193.875",
+        "artist_genre": "footwork juke",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/footwork/pl.c801b3871bca453a8e9f4de489f14063",
+        "source_url": "https://music.apple.com/us/album/off-we-go/1745587008?i=1745587009&uo=4",
+        "recording_id": "apple_music:1745587009",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "footwork_juke",
+        "artist": "Juki P2",
+        "song": "Off We Go",
+        "recordingUrl": "https://music.apple.com/us/album/off-we-go/1745587008?i=1745587009&uo=4",
+        "recordingId": "apple_music:1745587009",
+        "provider": "apple_music",
+        "appleTrackId": "1745587009",
+        "releaseTitle": "Off We Go - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9e/19/b7/9e19b735-835e-66d9-14a7-890d8d0243cd/mzaf_16323817186154384049.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/footwork/pl.c801b3871bca453a8e9f4de489f14063",
+        "evidenceLabel": "Apple Music Electronic · Footwork · Off We Go",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1745587008",
+        "appleArtistId": "1534703928",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/off-we-go/1745587008",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Juki P2"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:52:51.892Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9e/19/b7/9e19b735-835e-66d9-14a7-890d8d0243cd/mzaf_16323817186154384049.plus.aac.p.m4a",
+          "sha256": "cb23717c39731cf46306288763498fc24579d109da7a2b3c8d42abc83d4ec01e",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "62e2eca763692af7130549df200e50c15d9120c6ed107b709baa6111488408ba",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.324171030023908,
+          "checkedAt": "2026-12-18T04:52:51.892Z",
+          "recordingId": "apple_music:1745587009",
+          "artist": "Juki P2",
+          "song": "Off We Go",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9e/19/b7/9e19b735-835e-66d9-14a7-890d8d0243cd/mzaf_16323817186154384049.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f1fe31c4170bb90376ddb713da4b8a587671bd48fd0c354a8ea723d2339258f9",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7db99139182643a5b255767dd08a0b870969410b24c1b7f7a3b22f989d870873",
+        "playlist": {
+          "name": "Footwork",
+          "position": 80,
+          "url": "https://music.apple.com/us/song/off-we-go/1745587009",
+          "observedAt": "2026-12-18T04:29:20.259Z",
+          "sha256": "1f26f3687fb870e7dd42736fb3e0b4c0fbc30858fcd63fdd7428fcd3c1068a91"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "footwork_juke",
+        "artist": "Guchon",
+        "song": "Junglix",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/03/44/e9/0344e941-cb85-76e0-c99d-70e8e112dd11/mzaf_11931247551887197687.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a6/1d/f8/a61df83a-e77d-67ce-e253-939764afdc92/5054286714736.png/600x600bb.jpg",
+        "release_date": "2022-07-29",
+        "duration_sec": "267.283",
+        "artist_genre": "footwork juke",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/footwork/pl.c801b3871bca453a8e9f4de489f14063",
+        "source_url": "https://music.apple.com/us/album/junglix/1745589789?i=1745589793&uo=4",
+        "recording_id": "apple_music:1745589793",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "footwork_juke",
+        "artist": "Guchon",
+        "song": "Junglix",
+        "recordingUrl": "https://music.apple.com/us/album/junglix/1745589789?i=1745589793&uo=4",
+        "recordingId": "apple_music:1745589793",
+        "provider": "apple_music",
+        "appleTrackId": "1745589793",
+        "releaseTitle": "Booty Paradise - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/03/44/e9/0344e941-cb85-76e0-c99d-70e8e112dd11/mzaf_11931247551887197687.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/footwork/pl.c801b3871bca453a8e9f4de489f14063",
+        "evidenceLabel": "Apple Music Electronic · Footwork · Junglix",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1745589789",
+        "appleArtistId": "258334748",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/junglix/1745589789",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Guchon"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:52:54.096Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/03/44/e9/0344e941-cb85-76e0-c99d-70e8e112dd11/mzaf_11931247551887197687.plus.aac.p.m4a",
+          "sha256": "74133445607935da11a414b77f4963a32c7575401622156845ff1fbee2079156",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d35607b57330ce1af7d3e886dcfccf2340ad8c6db0234844e89f65661cccdf71",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.473886772013117,
+          "checkedAt": "2026-12-18T04:52:54.096Z",
+          "recordingId": "apple_music:1745589793",
+          "artist": "Guchon",
+          "song": "Junglix",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/03/44/e9/0344e941-cb85-76e0-c99d-70e8e112dd11/mzaf_11931247551887197687.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5aa41f77c754a63ed261c70157baf4b414482ee0bfc367a53d3bea3626c67966",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7db99139182643a5b255767dd08a0b870969410b24c1b7f7a3b22f989d870873",
+        "playlist": {
+          "name": "Footwork",
+          "position": 90,
+          "url": "https://music.apple.com/us/song/junglix/1745589793",
+          "observedAt": "2026-12-18T04:29:20.259Z",
+          "sha256": "1f26f3687fb870e7dd42736fb3e0b4c0fbc30858fcd63fdd7428fcd3c1068a91"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "footwork_juke",
+        "artist": "HYRADIANCE",
+        "song": "Sapphire",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/34/b9/40/34b940dd-b3ad-ef19-ad25-f4f7a97aad37/mzaf_1057461849664077744.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/89/07/ba/8907ba1f-929e-4e77-324f-7328f216e5ce/5054286471578.png/600x600bb.jpg",
+        "release_date": "2022-03-30",
+        "duration_sec": "204.021",
+        "artist_genre": "footwork juke",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/footwork/pl.c801b3871bca453a8e9f4de489f14063",
+        "source_url": "https://music.apple.com/us/album/sapphire/1746985745?i=1746985746&uo=4",
+        "recording_id": "apple_music:1746985746",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "footwork_juke",
+        "artist": "HYRADIANCE",
+        "song": "Sapphire",
+        "recordingUrl": "https://music.apple.com/us/album/sapphire/1746985745?i=1746985746&uo=4",
+        "recordingId": "apple_music:1746985746",
+        "provider": "apple_music",
+        "appleTrackId": "1746985746",
+        "releaseTitle": "Hyradiance I - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/34/b9/40/34b940dd-b3ad-ef19-ad25-f4f7a97aad37/mzaf_1057461849664077744.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/footwork/pl.c801b3871bca453a8e9f4de489f14063",
+        "evidenceLabel": "Apple Music Electronic · Footwork · Sapphire",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1746985745",
+        "appleArtistId": "1610771500",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/sapphire/1746985745",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "HYRADIANCE"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:20.587Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/34/b9/40/34b940dd-b3ad-ef19-ad25-f4f7a97aad37/mzaf_1057461849664077744.plus.aac.p.m4a",
+          "sha256": "b7bcbac07ae9fe741d1d8b612fc17a601ce0bfc60c65871cd993dedaf399a38e",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ecbb4e4f95975cd1ac864ebf20c5cc25786742a25bd5242d0b90d2a9501a26c7",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.152018061996993,
+          "checkedAt": "2026-12-18T04:59:20.587Z",
+          "recordingId": "apple_music:1746985746",
+          "artist": "HYRADIANCE",
+          "song": "Sapphire",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/34/b9/40/34b940dd-b3ad-ef19-ad25-f4f7a97aad37/mzaf_1057461849664077744.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b66a830b5fa83b8330535c0c75241e93b7625944024348e3457e61a87aca6891",
+          "playbackRate": 3
+        },
+        "metadataSha256": "913ae4af3de8d37748715851a40e2734b7329b65634d4d21b9e67e5fa4d14f2d",
+        "playlist": {
+          "name": "Footwork",
+          "position": 103,
+          "url": "https://music.apple.com/us/song/sapphire/1746985746",
+          "observedAt": "2026-12-18T04:29:20.259Z",
+          "sha256": "1f26f3687fb870e7dd42736fb3e0b4c0fbc30858fcd63fdd7428fcd3c1068a91"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "footwork_juke",
+        "artist": "Big Dope P & NaylahDMP",
+        "song": "Pop My Shit",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c7/6b/cd/c76bcd4d-a070-88ef-a61f-63cd4a594b42/mzaf_1653681455620463328.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1f/46/02/1f460277-4a84-1f7a-566f-331ef695b47d/5054287731886.png/600x600bb.jpg",
+        "release_date": "2023-12-07",
+        "duration_sec": "166.063",
+        "artist_genre": "footwork juke",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/footwork/pl.c801b3871bca453a8e9f4de489f14063",
+        "source_url": "https://music.apple.com/us/album/pop-my-shit/1746987517?i=1746987518&uo=4",
+        "recording_id": "apple_music:1746987518",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "footwork_juke",
+        "artist": "Big Dope P & NaylahDMP",
+        "song": "Pop My Shit",
+        "recordingUrl": "https://music.apple.com/us/album/pop-my-shit/1746987517?i=1746987518&uo=4",
+        "recordingId": "apple_music:1746987518",
+        "provider": "apple_music",
+        "appleTrackId": "1746987518",
+        "releaseTitle": "Pop My Shit / Vibe 94 - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c7/6b/cd/c76bcd4d-a070-88ef-a61f-63cd4a594b42/mzaf_1653681455620463328.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/footwork/pl.c801b3871bca453a8e9f4de489f14063",
+        "evidenceLabel": "Apple Music Electronic · Footwork · Pop My Shit",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1746987517",
+        "appleArtistId": "277131321",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/pop-my-shit/1746987517",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Big Dope P & NaylahDMP"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:52:58.480Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c7/6b/cd/c76bcd4d-a070-88ef-a61f-63cd4a594b42/mzaf_1653681455620463328.plus.aac.p.m4a",
+          "sha256": "b8419ee03db3d7db65be47476e3afec40909fa8ed791d5402065d5a976edf379",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "48069a3f128fa8375c97c1a485a39d81ed1035582ad2cd90a590f82f1182be6d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1377693210254756,
+          "checkedAt": "2026-12-18T04:52:58.480Z",
+          "recordingId": "apple_music:1746987518",
+          "artist": "Big Dope P & NaylahDMP",
+          "song": "Pop My Shit",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c7/6b/cd/c76bcd4d-a070-88ef-a61f-63cd4a594b42/mzaf_1653681455620463328.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "77d3df3dafaa65211f4ce072749e7decddacd8ecf2338db1c37c2148fe88c967",
+          "playbackRate": 3
+        },
+        "metadataSha256": "9a392b313e7ca25062316c9e74473b58a711f1de56de53046795f771a5f96727",
+        "playlist": {
+          "name": "Footwork",
+          "position": 48,
+          "url": "https://music.apple.com/us/song/pop-my-shit/1746987518",
+          "observedAt": "2026-12-18T04:29:20.259Z",
+          "sha256": "1f26f3687fb870e7dd42736fb3e0b4c0fbc30858fcd63fdd7428fcd3c1068a91"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "footwork_juke",
+        "artist": "Bell Curve",
+        "song": "Just a Lil Bit of Sweat",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c0/ef/ca/c0efcaca-3f54-15ca-1ffd-f3183081a912/mzaf_18223916004408829177.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/41/04/f74104e9-9206-f4a5-0753-fd92f15f056b/8721093974536.png/600x600bb.jpg",
+        "release_date": "2024-11-08",
+        "duration_sec": "248.704",
+        "artist_genre": "footwork juke",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/footwork/pl.c801b3871bca453a8e9f4de489f14063",
+        "source_url": "https://music.apple.com/us/album/just-a-lil-bit-of-sweat/1769714100?i=1769714101&uo=4",
+        "recording_id": "apple_music:1769714101",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "footwork_juke",
+        "artist": "Bell Curve",
+        "song": "Just a Lil Bit of Sweat",
+        "recordingUrl": "https://music.apple.com/us/album/just-a-lil-bit-of-sweat/1769714100?i=1769714101&uo=4",
+        "recordingId": "apple_music:1769714101",
+        "provider": "apple_music",
+        "appleTrackId": "1769714101",
+        "releaseTitle": "Heart Alarm - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c0/ef/ca/c0efcaca-3f54-15ca-1ffd-f3183081a912/mzaf_18223916004408829177.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/footwork/pl.c801b3871bca453a8e9f4de489f14063",
+        "evidenceLabel": "Apple Music Electronic · Footwork · Just a Lil Bit of Sweat",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1769714100",
+        "appleArtistId": "1278483696",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/just-a-lil-bit-of-sweat/1769714100",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Bell Curve"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:52:45.357Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c0/ef/ca/c0efcaca-3f54-15ca-1ffd-f3183081a912/mzaf_18223916004408829177.plus.aac.p.m4a",
+          "sha256": "b6f6ceec5cd46706d849865c591ce0b19702d42e899bbb37e5c6091d927fe326",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "60695ccb157cca8c73312aa4c01952865d80ae23bed3d864b3c7c0aab6d229b5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2101365059897375,
+          "checkedAt": "2026-12-18T04:52:45.357Z",
+          "recordingId": "apple_music:1769714101",
+          "artist": "Bell Curve",
+          "song": "Just a Lil Bit of Sweat",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c0/ef/ca/c0efcaca-3f54-15ca-1ffd-f3183081a912/mzaf_18223916004408829177.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "327abdff182d48835c38f0527a2132b04eb6bd7fc47cf4e57558fea30fee60d2",
+          "playbackRate": 3
+        },
+        "metadataSha256": "9a392b313e7ca25062316c9e74473b58a711f1de56de53046795f771a5f96727",
+        "playlist": {
+          "name": "Footwork",
+          "position": 33,
+          "url": "https://music.apple.com/us/song/just-a-lil-bit-of-sweat/1769714101",
+          "observedAt": "2026-12-18T04:29:20.259Z",
+          "sha256": "1f26f3687fb870e7dd42736fb3e0b4c0fbc30858fcd63fdd7428fcd3c1068a91"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "footwork_juke",
+        "artist": "Dj.Mc",
+        "song": "4batz",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/92/4d/78/924d7837-608b-8370-efcb-513f86f2625f/mzaf_10531499557238871123.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a7/7b/e7/a77be75c-1971-ccc9-1e21-2de68141247e/8721253247937.png/600x600bb.jpg",
+        "release_date": "2025-01-24",
+        "duration_sec": "277.427",
+        "artist_genre": "footwork juke",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/footwork/pl.c801b3871bca453a8e9f4de489f14063",
+        "source_url": "https://music.apple.com/us/album/4batz/1778769087?i=1778769093&uo=4",
+        "recording_id": "apple_music:1778769093",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "footwork_juke",
+        "artist": "Dj.Mc",
+        "song": "4batz",
+        "recordingUrl": "https://music.apple.com/us/album/4batz/1778769087?i=1778769093&uo=4",
+        "recordingId": "apple_music:1778769093",
+        "provider": "apple_music",
+        "appleTrackId": "1778769093",
+        "releaseTitle": "Bang Down - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/92/4d/78/924d7837-608b-8370-efcb-513f86f2625f/mzaf_10531499557238871123.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/footwork/pl.c801b3871bca453a8e9f4de489f14063",
+        "evidenceLabel": "Apple Music Electronic · Footwork · 4batz",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1778769087",
+        "appleArtistId": "1641752741",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/4batz/1778769087",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dj.Mc"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:52:45.249Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/92/4d/78/924d7837-608b-8370-efcb-513f86f2625f/mzaf_10531499557238871123.plus.aac.p.m4a",
+          "sha256": "146ec844e6b9b38b6faed9f68ac652a5144acb11e5939fabface1012a43a6bf5",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b72ba582e0907056ae81daef02a77670de1695c1801fc844c0d955b8f18d7a76",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.386056431009857,
+          "checkedAt": "2026-12-18T04:52:45.249Z",
+          "recordingId": "apple_music:1778769093",
+          "artist": "Dj.Mc",
+          "song": "4batz",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/92/4d/78/924d7837-608b-8370-efcb-513f86f2625f/mzaf_10531499557238871123.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8bace3dfa02b6a9821b6e8ed7a3b8a9b4721371d6c0c0e0681f5afe2833b601c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "9a392b313e7ca25062316c9e74473b58a711f1de56de53046795f771a5f96727",
+        "playlist": {
+          "name": "Footwork",
+          "position": 28,
+          "url": "https://music.apple.com/us/song/4batz/1778769093",
+          "observedAt": "2026-12-18T04:29:20.259Z",
+          "sha256": "1f26f3687fb870e7dd42736fb3e0b4c0fbc30858fcd63fdd7428fcd3c1068a91"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "footwork_juke",
+        "artist": "DJ Rashad",
+        "song": "Rollin'",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a6/a2/88/a6a288d3-6e72-ebc8-2d65-afb552be01f8/mzaf_7439153106817824604.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b7/df/b8/b7dfb89f-6416-494e-d250-27129cb95add/0720841304203_Cover.jpg/600x600bb.jpg",
+        "release_date": "2013-03-18",
+        "duration_sec": "276.281",
+        "artist_genre": "footwork juke",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/let-it-go/1783190474?i=1783190660&uo=4",
+        "source_url": "https://music.apple.com/us/album/rollin/1783190474?i=1783190476&uo=4",
+        "recording_id": "apple_music:1783190476",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "footwork_juke",
+        "artist": "DJ Rashad",
+        "song": "Rollin'",
+        "recordingUrl": "https://music.apple.com/us/album/rollin/1783190474?i=1783190476&uo=4",
+        "recordingId": "apple_music:1783190476",
+        "provider": "apple_music",
+        "appleTrackId": "1783190476",
+        "releaseTitle": "Rollin' - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a6/a2/88/a6a288d3-6e72-ebc8-2d65-afb552be01f8/mzaf_7439153106817824604.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/let-it-go/1783190474?i=1783190660&uo=4",
+        "evidenceLabel": "Rollin' - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1783190474",
+        "appleArtistId": "77801705",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/rollin/1783190474",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Rashad"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:15.085Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a6/a2/88/a6a288d3-6e72-ebc8-2d65-afb552be01f8/mzaf_7439153106817824604.plus.aac.p.m4a",
+          "sha256": "3a2a178bad6d471ce7013cc4d6480a64d4223ff635392f9a68f2b56eedd1efde",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "63c750ffa2ff03e565c87471746fc5175385d99e9d7d94dba889497f9bff656e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.327169795960483,
+          "checkedAt": "2026-12-18T05:13:15.085Z",
+          "recordingId": "apple_music:1783190476",
+          "artist": "DJ Rashad",
+          "song": "Rollin'",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a6/a2/88/a6a288d3-6e72-ebc8-2d65-afb552be01f8/mzaf_7439153106817824604.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b1e7932bb47b5fe43aaee22ac61ae5ae339ba65b04ef67ce135d603600f948f2",
+          "playbackRate": 3
+        },
+        "metadataSha256": "15eaa5b5673dd6f6f4736641e1d92b4fc91443e67d0826b775c79c9bc8eedf5b",
+        "anchorRecordingId": "apple_music:1783190660",
+        "anchorArtistName": "DJ Rashad",
+        "anchorTrackName": "Let It Go"
+      }
+    },
+    {
+      "row": {
+        "style": "footwork_juke",
+        "artist": "Kode9",
+        "song": "Infirmary",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7c/f0/35/7cf0354a-ec14-caad-8d5d-4518b330a9ca/mzaf_10499200079764964400.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/58/b5/71/58b5716e-d88a-c623-e5af-bb15bcbaecc3/cover.jpg/600x600bb.jpg",
+        "release_date": "2023-07-11",
+        "duration_sec": "339.006",
+        "artist_genre": "footwork juke",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/footwork/pl.c801b3871bca453a8e9f4de489f14063",
+        "source_url": "https://music.apple.com/us/album/infirmary/1789783467?i=1789783470&uo=4",
+        "recording_id": "apple_music:1789783470",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "footwork_juke",
+        "artist": "Kode9",
+        "song": "Infirmary",
+        "recordingUrl": "https://music.apple.com/us/album/infirmary/1789783467?i=1789783470&uo=4",
+        "recordingId": "apple_music:1789783470",
+        "provider": "apple_music",
+        "appleTrackId": "1789783470",
+        "releaseTitle": "Infirmary / Unknown Summer - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7c/f0/35/7cf0354a-ec14-caad-8d5d-4518b330a9ca/mzaf_10499200079764964400.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/footwork/pl.c801b3871bca453a8e9f4de489f14063",
+        "evidenceLabel": "Apple Music Electronic · Footwork · Infirmary",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1789783467",
+        "appleArtistId": "219581817",
+        "applePrimaryGenre": "Breakbeat",
+        "metadataUrl": "https://music.apple.com/us/album/infirmary/1789783467",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kode9"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:52:58.839Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7c/f0/35/7cf0354a-ec14-caad-8d5d-4518b330a9ca/mzaf_10499200079764964400.plus.aac.p.m4a",
+          "sha256": "0f27f6aed92ed1171d8005e9bef7ac50d58a7a7fa45a805307c2c74326747c8c",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000907,
+            "pcmBytes": 10584320
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "10a36ed85cb583eb445407458ca58828f454199c436b06237e2d1f389c22671f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.5315884500159087,
+          "checkedAt": "2026-12-18T04:52:58.839Z",
+          "recordingId": "apple_music:1789783470",
+          "artist": "Kode9",
+          "song": "Infirmary",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7c/f0/35/7cf0354a-ec14-caad-8d5d-4518b330a9ca/mzaf_10499200079764964400.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7687eae53216613275411b816043cd1bc9149ac18866ee3bb46573c8350026c2",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7db99139182643a5b255767dd08a0b870969410b24c1b7f7a3b22f989d870873",
+        "playlist": {
+          "name": "Footwork",
+          "position": 59,
+          "url": "https://music.apple.com/us/song/infirmary/1789783470",
+          "observedAt": "2026-12-18T04:29:20.259Z",
+          "sha256": "1f26f3687fb870e7dd42736fb3e0b4c0fbc30858fcd63fdd7428fcd3c1068a91"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "footwork_juke",
+        "artist": "Bancal",
+        "song": "Steady",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f9/d1/b6/f9d1b635-3060-ef4d-bbf1-9fec1ed4742a/mzaf_1678596594372838006.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/40/03/7e/40037eca-bd87-0e10-1e4b-10b855b265d2/5056321660831.png/600x600bb.jpg",
+        "release_date": "2025-12-05",
+        "duration_sec": "189.188",
+        "artist_genre": "footwork juke",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/footwork/pl.c801b3871bca453a8e9f4de489f14063",
+        "source_url": "https://music.apple.com/us/album/steady/1849754946?i=1849754947&uo=4",
+        "recording_id": "apple_music:1849754947",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "footwork_juke",
+        "artist": "Bancal",
+        "song": "Steady",
+        "recordingUrl": "https://music.apple.com/us/album/steady/1849754946?i=1849754947&uo=4",
+        "recordingId": "apple_music:1849754947",
+        "provider": "apple_music",
+        "appleTrackId": "1849754947",
+        "releaseTitle": "Domino - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f9/d1/b6/f9d1b635-3060-ef4d-bbf1-9fec1ed4742a/mzaf_1678596594372838006.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/footwork/pl.c801b3871bca453a8e9f4de489f14063",
+        "evidenceLabel": "Apple Music Electronic · Footwork · Steady",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1849754946",
+        "appleArtistId": "1221504318",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/steady/1849754946",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Bancal"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:52:45.336Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f9/d1/b6/f9d1b635-3060-ef4d-bbf1-9fec1ed4742a/mzaf_1678596594372838006.plus.aac.p.m4a",
+          "sha256": "64e22d5dce1618c3ff4d5ef635455dac5600274ca9234db8b0d46b6c3e16ba58",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d7d2e1229f27bfbcaf78ab4428dda3fc1454bd3b4aa519c9d61687bfb5163e5f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.404115838005713,
+          "checkedAt": "2026-12-18T04:52:45.336Z",
+          "recordingId": "apple_music:1849754947",
+          "artist": "Bancal",
+          "song": "Steady",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f9/d1/b6/f9d1b635-3060-ef4d-bbf1-9fec1ed4742a/mzaf_1678596594372838006.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ac0ac70c4a39f444bc68523bac14f8016c09c869925daa7141efbac8e4e2a787",
+          "playbackRate": 3
+        },
+        "metadataSha256": "9a392b313e7ca25062316c9e74473b58a711f1de56de53046795f771a5f96727",
+        "playlist": {
+          "name": "Footwork",
+          "position": 12,
+          "url": "https://music.apple.com/us/song/steady/1849754947",
+          "observedAt": "2026-12-18T04:29:20.259Z",
+          "sha256": "1f26f3687fb870e7dd42736fb3e0b4c0fbc30858fcd63fdd7428fcd3c1068a91"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "footwork_juke",
+        "artist": "DJ Earl",
+        "song": "Waterpark",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/03/70/f2/0370f24e-7d4d-6368-89ae-c8b25d2b9382/mzaf_10448841763062923014.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2f/92/9f/2f929fb5-7186-b0b5-e4fc-61bc4c19f85b/8721465176735.png/600x600bb.jpg",
+        "release_date": "2026-02-26",
+        "duration_sec": "153.0",
+        "artist_genre": "footwork juke",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/footwork/pl.c801b3871bca453a8e9f4de489f14063",
+        "source_url": "https://music.apple.com/us/album/waterpark/1863488424?i=1863488425&uo=4",
+        "recording_id": "apple_music:1863488425",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "footwork_juke",
+        "artist": "DJ Earl",
+        "song": "Waterpark",
+        "recordingUrl": "https://music.apple.com/us/album/waterpark/1863488424?i=1863488425&uo=4",
+        "recordingId": "apple_music:1863488425",
+        "provider": "apple_music",
+        "appleTrackId": "1863488425",
+        "releaseTitle": "Waterpark - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/03/70/f2/0370f24e-7d4d-6368-89ae-c8b25d2b9382/mzaf_10448841763062923014.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/footwork/pl.c801b3871bca453a8e9f4de489f14063",
+        "evidenceLabel": "Apple Music Electronic · Footwork · Waterpark",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1863488424",
+        "appleArtistId": "311937532",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/waterpark/1863488424",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Earl"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:52:45.096Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/03/70/f2/0370f24e-7d4d-6368-89ae-c8b25d2b9382/mzaf_10448841763062923014.plus.aac.p.m4a",
+          "sha256": "0fc5b69ccc40f9aaf8ebdbe8e6169830469e57d35a9b017819356d06f613a49b",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5378dec9894568eb11ef0cecc7f8a7f10c652abe1e6353c2f0cec1d5ea1fafe2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2565431680156203,
+          "checkedAt": "2026-12-18T04:52:45.096Z",
+          "recordingId": "apple_music:1863488425",
+          "artist": "DJ Earl",
+          "song": "Waterpark",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/03/70/f2/0370f24e-7d4d-6368-89ae-c8b25d2b9382/mzaf_10448841763062923014.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3a54fa6b0c56de68562a377ebd34ea1dcc49fb4ea2677bedade06c6c6e4d945c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "9a392b313e7ca25062316c9e74473b58a711f1de56de53046795f771a5f96727",
+        "playlist": {
+          "name": "Footwork",
+          "position": 11,
+          "url": "https://music.apple.com/us/song/waterpark/1863488425",
+          "observedAt": "2026-12-18T04:29:20.259Z",
+          "sha256": "1f26f3687fb870e7dd42736fb3e0b4c0fbc30858fcd63fdd7428fcd3c1068a91"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "footwork_juke",
+        "artist": "Heavee",
+        "song": "Set Me Free",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2f/33/29/2f332913-5c43-a18b-8f60-0e94df2170bf/mzaf_7813068549699085696.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fd/c7/56/fdc75645-5cbb-ce1f-b51e-6647c5c3bf96/8721465993868.png/600x600bb.jpg",
+        "release_date": "2026-04-10",
+        "duration_sec": "192.148",
+        "artist_genre": "footwork juke",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/work-da-flo/1893053251?i=1893053254&uo=4",
+        "source_url": "https://music.apple.com/us/album/set-me-free/1893053251?i=1893053253&uo=4",
+        "recording_id": "apple_music:1893053253",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "footwork_juke",
+        "artist": "Heavee",
+        "song": "Set Me Free",
+        "recordingUrl": "https://music.apple.com/us/album/set-me-free/1893053251?i=1893053253&uo=4",
+        "recordingId": "apple_music:1893053253",
+        "provider": "apple_music",
+        "appleTrackId": "1893053253",
+        "releaseTitle": "Charged up 3 - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2f/33/29/2f332913-5c43-a18b-8f60-0e94df2170bf/mzaf_7813068549699085696.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/work-da-flo/1893053251?i=1893053254&uo=4",
+        "evidenceLabel": "Charged up 3 - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1893053251",
+        "appleArtistId": "859005544",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/set-me-free/1893053251",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Heavee"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:56:08.685Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2f/33/29/2f332913-5c43-a18b-8f60-0e94df2170bf/mzaf_7813068549699085696.plus.aac.p.m4a",
+          "sha256": "e50ef48a7a24d50bc84a7794ffd99b55885166e222b4cd75a2d690df2d077715",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "856722595957beeb76806652bb23a809e544dd7aee737c45201ac897ee859d11",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.252646947001559,
+          "checkedAt": "2026-12-18T04:56:08.685Z",
+          "recordingId": "apple_music:1893053253",
+          "artist": "Heavee",
+          "song": "Set Me Free",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2f/33/29/2f332913-5c43-a18b-8f60-0e94df2170bf/mzaf_7813068549699085696.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5eca2bf9af7d67c3b5ea34693f1b56b934a556e27d7fa36b27aaf87fae8a14ec",
+          "playbackRate": 3
+        },
+        "metadataSha256": "c7a621135a8909dd3bd212df2584f8c4e33d1ebc7551e4450e2064970943deb9",
+        "anchorRecordingId": "apple_music:1893053254",
+        "anchorArtistName": "Heavee",
+        "anchorTrackName": "Work Da Flo"
+      }
+    },
+    {
+      "row": {
+        "style": "footwork_juke",
+        "artist": "Heavee",
+        "song": "Eat",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9a/17/af/9a17af50-41ad-fc7a-7a7e-8ab47edca3ce/mzaf_8245130227446715579.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fd/c7/56/fdc75645-5cbb-ce1f-b51e-6647c5c3bf96/8721465993868.png/600x600bb.jpg",
+        "release_date": "2026-04-10",
+        "duration_sec": "290.0",
+        "artist_genre": "footwork juke",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/work-da-flo/1893053251?i=1893053254&uo=4",
+        "source_url": "https://music.apple.com/us/album/eat/1893053251?i=1893053255&uo=4",
+        "recording_id": "apple_music:1893053255",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "footwork_juke",
+        "artist": "Heavee",
+        "song": "Eat",
+        "recordingUrl": "https://music.apple.com/us/album/eat/1893053251?i=1893053255&uo=4",
+        "recordingId": "apple_music:1893053255",
+        "provider": "apple_music",
+        "appleTrackId": "1893053255",
+        "releaseTitle": "Charged up 3 - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9a/17/af/9a17af50-41ad-fc7a-7a7e-8ab47edca3ce/mzaf_8245130227446715579.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/work-da-flo/1893053251?i=1893053254&uo=4",
+        "evidenceLabel": "Charged up 3 - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1893053251",
+        "appleArtistId": "859005544",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/eat/1893053251",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Heavee"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:34.062Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9a/17/af/9a17af50-41ad-fc7a-7a7e-8ab47edca3ce/mzaf_8245130227446715579.plus.aac.p.m4a",
+          "sha256": "312441733233b35c830f92224bf3f0baf7ec6a2c696da486caef7d8f8fa45d92",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "856722595957beeb76806652bb23a809e544dd7aee737c45201ac897ee859d11",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3151501210193866,
+          "checkedAt": "2026-12-18T05:01:34.062Z",
+          "recordingId": "apple_music:1893053255",
+          "artist": "Heavee",
+          "song": "Eat",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9a/17/af/9a17af50-41ad-fc7a-7a7e-8ab47edca3ce/mzaf_8245130227446715579.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "dfabc749cf91b09e5dfc924f0e5bdbcbf2d2399c7eeef155c400c10ebd8a8f0f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "c7a621135a8909dd3bd212df2584f8c4e33d1ebc7551e4450e2064970943deb9",
+        "anchorRecordingId": "apple_music:1893053254",
+        "anchorArtistName": "Heavee",
+        "anchorTrackName": "Work Da Flo"
+      }
+    },
+    {
+      "row": {
+        "style": "footwork_juke",
+        "artist": "DJ Rashad",
+        "song": "Wild Wild Get Buck",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ed/d9/2a/edd92ad3-dcd0-718f-72c8-9218b7e3147e/mzaf_6963057111430456820.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/51/07/7a/mzi.olxsctiz.jpg/600x600bb.jpg",
+        "release_date": "2007-02-08",
+        "duration_sec": "336.307",
+        "artist_genre": "footwork juke",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/work-07/212886806?i=212887061&uo=4",
+        "source_url": "https://music.apple.com/br/album/wild-wild-get-buck/212886806?i=212887125&uo=4",
+        "recording_id": "apple_music:212887125",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "footwork_juke",
+        "artist": "DJ Rashad",
+        "song": "Wild Wild Get Buck",
+        "recordingUrl": "https://music.apple.com/br/album/wild-wild-get-buck/212886806?i=212887125&uo=4",
+        "recordingId": "apple_music:212887125",
+        "provider": "apple_music",
+        "appleTrackId": "212887125",
+        "releaseTitle": "Juke Trax Online, Vol. 13",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ed/d9/2a/edd92ad3-dcd0-718f-72c8-9218b7e3147e/mzaf_6963057111430456820.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/work-07/212886806?i=212887061&uo=4",
+        "evidenceLabel": "Juke Trax Online, Vol. 13",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "212886806",
+        "appleArtistId": "77801705",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/br/album/wild-wild-get-buck/212886806",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Rashad"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:56:06.665Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ed/d9/2a/edd92ad3-dcd0-718f-72c8-9218b7e3147e/mzaf_6963057111430456820.plus.aac.p.m4a",
+          "sha256": "0ffa1bee060f6db8311ed15eadb4f1cf103db7916ebd850ef90ee29919024ccf",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "570f728535c8b603627b6fc85d6edf1b13de6735b4011c90946296294c783c02",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3531518679838697,
+          "checkedAt": "2026-12-18T04:56:06.665Z",
+          "recordingId": "apple_music:212887125",
+          "artist": "DJ Rashad",
+          "song": "Wild Wild Get Buck",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ed/d9/2a/edd92ad3-dcd0-718f-72c8-9218b7e3147e/mzaf_6963057111430456820.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d7d4387d41d085e8817a1284f5226c79ac5d2b4f7818e64ab1e6d2ea997508d8",
+          "playbackRate": 3
+        },
+        "metadataSha256": "68cb7ba50eca8960a6a5a192e3ac62bf4be151752a4a407d46ec4ebb6defda73",
+        "anchorRecordingId": "apple_music:212887061",
+        "anchorArtistName": "DJ Rashad",
+        "anchorTrackName": "Work 07"
+      }
+    },
+    {
+      "row": {
+        "style": "footwork_juke",
+        "artist": "DJ Rashad",
+        "song": "Throw Ya Hands Up",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/45/75/03/45750380-0cb2-12d5-8b6f-6fedabde3332/mzaf_657736111428519168.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/51/07/7a/mzi.olxsctiz.jpg/600x600bb.jpg",
+        "release_date": "2007-02-08",
+        "duration_sec": "221.347",
+        "artist_genre": "footwork juke",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/work-07/212886806?i=212887061&uo=4",
+        "source_url": "https://music.apple.com/gb/album/throw-ya-hands-up/212886806?i=212887218&uo=4",
+        "recording_id": "apple_music:212887218",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "footwork_juke",
+        "artist": "DJ Rashad",
+        "song": "Throw Ya Hands Up",
+        "recordingUrl": "https://music.apple.com/gb/album/throw-ya-hands-up/212886806?i=212887218&uo=4",
+        "recordingId": "apple_music:212887218",
+        "provider": "apple_music",
+        "appleTrackId": "212887218",
+        "releaseTitle": "Juke Trax Online, Vol. 13",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/45/75/03/45750380-0cb2-12d5-8b6f-6fedabde3332/mzaf_657736111428519168.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/work-07/212886806?i=212887061&uo=4",
+        "evidenceLabel": "Juke Trax Online, Vol. 13",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "212886806",
+        "appleArtistId": "77801705",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/throw-ya-hands-up/212886806",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Rashad"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:29.330Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/45/75/03/45750380-0cb2-12d5-8b6f-6fedabde3332/mzaf_657736111428519168.plus.aac.p.m4a",
+          "sha256": "22727b6a4d61e355955b4c15095a15ebe156559905d0d5024a95d343031a9d9c",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "570f728535c8b603627b6fc85d6edf1b13de6735b4011c90946296294c783c02",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2133318109675377,
+          "checkedAt": "2026-12-18T05:01:29.330Z",
+          "recordingId": "apple_music:212887218",
+          "artist": "DJ Rashad",
+          "song": "Throw Ya Hands Up",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/45/75/03/45750380-0cb2-12d5-8b6f-6fedabde3332/mzaf_657736111428519168.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a42da53d1da960eb844865bce20cd3c36f1b7fe691318066582015c37d3b0016",
+          "playbackRate": 3
+        },
+        "metadataSha256": "b06ad3877a52ce5585117caa9f2e03ffa12a44dda81721d99871edffd9de9e41",
+        "anchorRecordingId": "apple_music:212887061",
+        "anchorArtistName": "DJ Rashad",
+        "anchorTrackName": "Work 07"
+      }
+    },
+    {
+      "row": {
+        "style": "footwork_juke",
+        "artist": "DJ Rashad",
+        "song": "Get the Shaft",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a3/af/41/a3af41c4-7de7-de6f-ba3c-31f31acd77d8/mzaf_2265864477210106855.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/51/07/7a/mzi.olxsctiz.jpg/600x600bb.jpg",
+        "release_date": "2007-02-08",
+        "duration_sec": "244.813",
+        "artist_genre": "footwork juke",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/work-07/212886806?i=212887061&uo=4",
+        "source_url": "https://music.apple.com/gb/album/get-the-shaft/212886806?i=212887458&uo=4",
+        "recording_id": "apple_music:212887458",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "footwork_juke",
+        "artist": "DJ Rashad",
+        "song": "Get the Shaft",
+        "recordingUrl": "https://music.apple.com/gb/album/get-the-shaft/212886806?i=212887458&uo=4",
+        "recordingId": "apple_music:212887458",
+        "provider": "apple_music",
+        "appleTrackId": "212887458",
+        "releaseTitle": "Juke Trax Online, Vol. 13",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a3/af/41/a3af41c4-7de7-de6f-ba3c-31f31acd77d8/mzaf_2265864477210106855.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/work-07/212886806?i=212887061&uo=4",
+        "evidenceLabel": "Juke Trax Online, Vol. 13",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "212886806",
+        "appleArtistId": "77801705",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/get-the-shaft/212886806",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Rashad"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:36.725Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a3/af/41/a3af41c4-7de7-de6f-ba3c-31f31acd77d8/mzaf_2265864477210106855.plus.aac.p.m4a",
+          "sha256": "b53b9c772a2c32eeefb8de035e3141b5c9430f8df6fbbecd1e2151a02e8af597",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "570f728535c8b603627b6fc85d6edf1b13de6735b4011c90946296294c783c02",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.4120129649914337,
+          "checkedAt": "2026-12-18T05:05:36.725Z",
+          "recordingId": "apple_music:212887458",
+          "artist": "DJ Rashad",
+          "song": "Get the Shaft",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a3/af/41/a3af41c4-7de7-de6f-ba3c-31f31acd77d8/mzaf_2265864477210106855.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "46cde019e19367a7e280acf7466f1f4fd8323f2e7e18231bab599289ae2f1fdd",
+          "playbackRate": 3
+        },
+        "metadataSha256": "b06ad3877a52ce5585117caa9f2e03ffa12a44dda81721d99871edffd9de9e41",
+        "anchorRecordingId": "apple_music:212887061",
+        "anchorArtistName": "DJ Rashad",
+        "anchorTrackName": "Work 07"
+      }
+    },
+    {
+      "row": {
+        "style": "footwork_juke",
+        "artist": "DJ Rashad",
+        "song": "She's a Chicken Head",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f0/82/ae/f082ae03-2141-fa28-075f-92914e6b3c8b/mzaf_4203996109973610834.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/51/07/7a/mzi.olxsctiz.jpg/600x600bb.jpg",
+        "release_date": "2007-02-08",
+        "duration_sec": "230.947",
+        "artist_genre": "footwork juke",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/work-07/212886806?i=212887061&uo=4",
+        "source_url": "https://music.apple.com/br/album/shes-a-chicken-head/212886806?i=212887510&uo=4",
+        "recording_id": "apple_music:212887510",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "footwork_juke",
+        "artist": "DJ Rashad",
+        "song": "She's a Chicken Head",
+        "recordingUrl": "https://music.apple.com/br/album/shes-a-chicken-head/212886806?i=212887510&uo=4",
+        "recordingId": "apple_music:212887510",
+        "provider": "apple_music",
+        "appleTrackId": "212887510",
+        "releaseTitle": "Juke Trax Online, Vol. 13",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f0/82/ae/f082ae03-2141-fa28-075f-92914e6b3c8b/mzaf_4203996109973610834.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/work-07/212886806?i=212887061&uo=4",
+        "evidenceLabel": "Juke Trax Online, Vol. 13",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "212886806",
+        "appleArtistId": "77801705",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/br/album/shes-a-chicken-head/212886806",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Rashad"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:09:19.712Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f0/82/ae/f082ae03-2141-fa28-075f-92914e6b3c8b/mzaf_4203996109973610834.plus.aac.p.m4a",
+          "sha256": "c0d434217232287edf71d11aa0b3193a9d382db25af1ffb80091b6a23f45fca4",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "570f728535c8b603627b6fc85d6edf1b13de6735b4011c90946296294c783c02",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.9984765270084712,
+          "checkedAt": "2026-12-18T05:09:19.712Z",
+          "recordingId": "apple_music:212887510",
+          "artist": "DJ Rashad",
+          "song": "She's a Chicken Head",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f0/82/ae/f082ae03-2141-fa28-075f-92914e6b3c8b/mzaf_4203996109973610834.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b3d7b4ff5138cc27e1b57a57c9ffaa4f9850361bd583a20879ed83a638c29b7c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "68cb7ba50eca8960a6a5a192e3ac62bf4be151752a4a407d46ec4ebb6defda73",
+        "anchorRecordingId": "apple_music:212887061",
+        "anchorArtistName": "DJ Rashad",
+        "anchorTrackName": "Work 07"
       }
     }
   ],

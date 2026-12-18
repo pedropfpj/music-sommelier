@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "future_garage",
-  "checkedAt": "2026-12-18T03:20:29.173Z",
+  "checkedAt": "2026-12-18T05:14:42.774Z",
   "records": [
     {
       "row": {
@@ -742,6 +742,3624 @@
         "anchorRecordingId": "apple_music:459012844",
         "anchorArtistName": "Clubroot",
         "anchorTrackName": "Lucid Dream"
+      }
+    },
+    {
+      "row": {
+        "style": "future_garage",
+        "artist": "Volor Flex",
+        "song": "Digital Scale",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/06/45/15/064515c8-9737-f333-e155-6224bde9c054/mzaf_7318415063820352265.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/f2/d0/99/f2d099cd-2c88-0a35-5bc5-3ea613654075/8790001178175.png/600x600bb.jpg",
+        "release_date": "2015-10-19",
+        "duration_sec": "230.832",
+        "artist_genre": "future garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/nocows-map/1051658875?i=1051658879&uo=4",
+        "source_url": "https://music.apple.com/us/album/digital-scale/1051658875?i=1051658876&uo=4",
+        "recording_id": "apple_music:1051658876",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "future_garage",
+        "artist": "Volor Flex",
+        "song": "Digital Scale",
+        "recordingUrl": "https://music.apple.com/us/album/digital-scale/1051658875?i=1051658876&uo=4",
+        "recordingId": "apple_music:1051658876",
+        "provider": "apple_music",
+        "appleTrackId": "1051658876",
+        "releaseTitle": "Exhale",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/06/45/15/064515c8-9737-f333-e155-6224bde9c054/mzaf_7318415063820352265.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/nocows-map/1051658875?i=1051658879&uo=4",
+        "evidenceLabel": "Exhale",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1051658875",
+        "appleArtistId": "493212236",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/digital-scale/1051658875",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Volor Flex"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:33:54.024Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/06/45/15/064515c8-9737-f333-e155-6224bde9c054/mzaf_7318415063820352265.plus.aac.p.m4a",
+          "sha256": "9865e2def7825aef844622907a39b3a3243c33d87e0ca25ed6c88dae7630058a",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0b6e84aa09b00c2d16646408c8b3fb9f051b0cf00c76e32df9eec07a38b86b87",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 4.066574085985845,
+          "checkedAt": "2026-12-18T04:33:54.024Z",
+          "recordingId": "apple_music:1051658876",
+          "artist": "Volor Flex",
+          "song": "Digital Scale",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/06/45/15/064515c8-9737-f333-e155-6224bde9c054/mzaf_7318415063820352265.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "20c52a06b066818f7a17a0db1510f6069fb34c5022816e1a11e608927736a1cc",
+          "playbackRate": 3
+        },
+        "metadataSha256": "4b9347467e8ab7bff7b04852fb48c680f363163314fc74ab30daaa2a4a194d75",
+        "anchorRecordingId": "apple_music:1051658879",
+        "anchorArtistName": "Volor Flex",
+        "anchorTrackName": "Nocow's Map"
+      }
+    },
+    {
+      "row": {
+        "style": "future_garage",
+        "artist": "Volor Flex",
+        "song": "Fade To Black",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f9/e7/a7/f9e7a7b2-76a5-9c68-4438-34699c71d462/mzaf_10629519539594988586.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/f2/d0/99/f2d099cd-2c88-0a35-5bc5-3ea613654075/8790001178175.png/600x600bb.jpg",
+        "release_date": "2015-10-19",
+        "duration_sec": "277.291",
+        "artist_genre": "future garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/nocows-map/1051658875?i=1051658879&uo=4",
+        "source_url": "https://music.apple.com/us/album/fade-to-black/1051658875?i=1051658877&uo=4",
+        "recording_id": "apple_music:1051658877",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "future_garage",
+        "artist": "Volor Flex",
+        "song": "Fade To Black",
+        "recordingUrl": "https://music.apple.com/us/album/fade-to-black/1051658875?i=1051658877&uo=4",
+        "recordingId": "apple_music:1051658877",
+        "provider": "apple_music",
+        "appleTrackId": "1051658877",
+        "releaseTitle": "Exhale",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f9/e7/a7/f9e7a7b2-76a5-9c68-4438-34699c71d462/mzaf_10629519539594988586.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/nocows-map/1051658875?i=1051658879&uo=4",
+        "evidenceLabel": "Exhale",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1051658875",
+        "appleArtistId": "493212236",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/fade-to-black/1051658875",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Volor Flex"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:08.305Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f9/e7/a7/f9e7a7b2-76a5-9c68-4438-34699c71d462/mzaf_10629519539594988586.plus.aac.p.m4a",
+          "sha256": "be22d523acb718924d265b6428668979bf2d578b7e58bd344622b3b9d51da6b9",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0b6e84aa09b00c2d16646408c8b3fb9f051b0cf00c76e32df9eec07a38b86b87",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2062043510335005,
+          "checkedAt": "2026-12-18T05:01:08.305Z",
+          "recordingId": "apple_music:1051658877",
+          "artist": "Volor Flex",
+          "song": "Fade To Black",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f9/e7/a7/f9e7a7b2-76a5-9c68-4438-34699c71d462/mzaf_10629519539594988586.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4346bc5d7086a23e4f91f7286d89a0b72c0c30d70ca8e384a8bdee18f6fcf794",
+          "playbackRate": 3
+        },
+        "metadataSha256": "4b9347467e8ab7bff7b04852fb48c680f363163314fc74ab30daaa2a4a194d75",
+        "anchorRecordingId": "apple_music:1051658879",
+        "anchorArtistName": "Volor Flex",
+        "anchorTrackName": "Nocow's Map"
+      }
+    },
+    {
+      "row": {
+        "style": "future_garage",
+        "artist": "Volor Flex",
+        "song": "War Time",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/11/a1/b4/11a1b48b-bb87-0809-adf3-3da47b4c2242/mzaf_10882252653174941478.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/f2/d0/99/f2d099cd-2c88-0a35-5bc5-3ea613654075/8790001178175.png/600x600bb.jpg",
+        "release_date": "2015-10-19",
+        "duration_sec": "302.692",
+        "artist_genre": "future garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/nocows-map/1051658875?i=1051658879&uo=4",
+        "source_url": "https://music.apple.com/us/album/war-time/1051658875?i=1051658880&uo=4",
+        "recording_id": "apple_music:1051658880",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "future_garage",
+        "artist": "Volor Flex",
+        "song": "War Time",
+        "recordingUrl": "https://music.apple.com/us/album/war-time/1051658875?i=1051658880&uo=4",
+        "recordingId": "apple_music:1051658880",
+        "provider": "apple_music",
+        "appleTrackId": "1051658880",
+        "releaseTitle": "Exhale",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/11/a1/b4/11a1b48b-bb87-0809-adf3-3da47b4c2242/mzaf_10882252653174941478.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/nocows-map/1051658875?i=1051658879&uo=4",
+        "evidenceLabel": "Exhale",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1051658875",
+        "appleArtistId": "493212236",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/war-time/1051658875",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Volor Flex"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:08.124Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/11/a1/b4/11a1b48b-bb87-0809-adf3-3da47b4c2242/mzaf_10882252653174941478.plus.aac.p.m4a",
+          "sha256": "6150d42c8a5be9f8934acd8537597aa8a44207642c3106234130ae0995936157",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0b6e84aa09b00c2d16646408c8b3fb9f051b0cf00c76e32df9eec07a38b86b87",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.21774183998808,
+          "checkedAt": "2026-12-18T05:05:08.124Z",
+          "recordingId": "apple_music:1051658880",
+          "artist": "Volor Flex",
+          "song": "War Time",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/11/a1/b4/11a1b48b-bb87-0809-adf3-3da47b4c2242/mzaf_10882252653174941478.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "00525645f007c0ef6364e38ddfc18538769073394719cf65e396ab852335bb7e",
+          "playbackRate": 3
+        },
+        "metadataSha256": "4b9347467e8ab7bff7b04852fb48c680f363163314fc74ab30daaa2a4a194d75",
+        "anchorRecordingId": "apple_music:1051658879",
+        "anchorArtistName": "Volor Flex",
+        "anchorTrackName": "Nocow's Map"
+      }
+    },
+    {
+      "row": {
+        "style": "future_garage",
+        "artist": "Volor Flex",
+        "song": "Spark",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/bb/6e/9a/bb6e9a66-cc8d-fb08-3302-b94d57b76758/mzaf_10429376501717670721.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/f2/d0/99/f2d099cd-2c88-0a35-5bc5-3ea613654075/8790001178175.png/600x600bb.jpg",
+        "release_date": "2015-10-18",
+        "duration_sec": "312.933",
+        "artist_genre": "future garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/nocows-map/1051658875?i=1051658879&uo=4",
+        "source_url": "https://music.apple.com/us/album/spark/1051658875?i=1051658882&uo=4",
+        "recording_id": "apple_music:1051658882",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "future_garage",
+        "artist": "Volor Flex",
+        "song": "Spark",
+        "recordingUrl": "https://music.apple.com/us/album/spark/1051658875?i=1051658882&uo=4",
+        "recordingId": "apple_music:1051658882",
+        "provider": "apple_music",
+        "appleTrackId": "1051658882",
+        "releaseTitle": "Exhale",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/bb/6e/9a/bb6e9a66-cc8d-fb08-3302-b94d57b76758/mzaf_10429376501717670721.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/nocows-map/1051658875?i=1051658879&uo=4",
+        "evidenceLabel": "Exhale",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1051658875",
+        "appleArtistId": "493212236",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/spark/1051658875",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Volor Flex"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:08:47.106Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/bb/6e/9a/bb6e9a66-cc8d-fb08-3302-b94d57b76758/mzaf_10429376501717670721.plus.aac.p.m4a",
+          "sha256": "c4c97799f4606eccbd84328efed1ea06a7fbce927e991bd83027c70e2df48268",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0b6e84aa09b00c2d16646408c8b3fb9f051b0cf00c76e32df9eec07a38b86b87",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2544030650037477,
+          "checkedAt": "2026-12-18T05:08:47.106Z",
+          "recordingId": "apple_music:1051658882",
+          "artist": "Volor Flex",
+          "song": "Spark",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/bb/6e/9a/bb6e9a66-cc8d-fb08-3302-b94d57b76758/mzaf_10429376501717670721.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9a71808a6057282ba3b593c89fd95335b8255083173d81e79f5e21d89f49c45f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "4b9347467e8ab7bff7b04852fb48c680f363163314fc74ab30daaa2a4a194d75",
+        "anchorRecordingId": "apple_music:1051658879",
+        "anchorArtistName": "Volor Flex",
+        "anchorTrackName": "Nocow's Map"
+      }
+    },
+    {
+      "row": {
+        "style": "future_garage",
+        "artist": "Sepalcure",
+        "song": "Not Gonna Make It",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/6a/46/25/6a4625af-e2d7-7f78-ab0b-89666d3fcbbc/mzaf_3887458745262801156.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/7f/7b/02/7f7b021a-17fb-68de-e43e-861707257d07/889326605140_Cover.jpg/600x600bb.jpg",
+        "release_date": "2016-05-20",
+        "duration_sec": "236.0",
+        "artist_genre": "future garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/fight-for-us-feat-rochelle-jordan/1097645347?i=1097645359&uo=4",
+        "source_url": "https://music.apple.com/us/album/not-gonna-make-it/1097645347?i=1097645363&uo=4",
+        "recording_id": "apple_music:1097645363",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "future_garage",
+        "artist": "Sepalcure",
+        "song": "Not Gonna Make It",
+        "recordingUrl": "https://music.apple.com/us/album/not-gonna-make-it/1097645347?i=1097645363&uo=4",
+        "recordingId": "apple_music:1097645363",
+        "provider": "apple_music",
+        "appleTrackId": "1097645363",
+        "releaseTitle": "Folding Time",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/6a/46/25/6a4625af-e2d7-7f78-ab0b-89666d3fcbbc/mzaf_3887458745262801156.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/fight-for-us-feat-rochelle-jordan/1097645347?i=1097645359&uo=4",
+        "evidenceLabel": "Folding Time",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1097645347",
+        "appleArtistId": "374827065",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/not-gonna-make-it/1097645347",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sepalcure"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:25.904Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/6a/46/25/6a4625af-e2d7-7f78-ab0b-89666d3fcbbc/mzaf_3887458745262801156.plus.aac.p.m4a",
+          "sha256": "99425ee58252a7cc82e1355076004607146c6ff8a202c2b09bdd2b41d6e8358d",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.009887,
+            "pcmBytes": 10587488
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e7f0366453c05194c2f6e9bba7ce2609fa47439f84d02890d3fdf6994e33f848",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.143533007972105,
+          "checkedAt": "2026-12-18T05:01:25.904Z",
+          "recordingId": "apple_music:1097645363",
+          "artist": "Sepalcure",
+          "song": "Not Gonna Make It",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/6a/46/25/6a4625af-e2d7-7f78-ab0b-89666d3fcbbc/mzaf_3887458745262801156.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "204334ce04c429ab5f9f8137d91c01a11f8e762b7a51698a45147660b0f76369",
+          "playbackRate": 3
+        },
+        "metadataSha256": "dd464bcf83556d6d6f91ba23006f55c599ece7e00ad565e142c125d9e5ca463c",
+        "anchorRecordingId": "apple_music:1097645359",
+        "anchorArtistName": "Sepalcure",
+        "anchorTrackName": "Fight For Us"
+      }
+    },
+    {
+      "row": {
+        "style": "future_garage",
+        "artist": "Sepalcure",
+        "song": "Devil Inside",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/8d/32/47/8d32478a-1137-ea8a-45fb-d69559825bcb/mzaf_14974798282622418072.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/7f/7b/02/7f7b021a-17fb-68de-e43e-861707257d07/889326605140_Cover.jpg/600x600bb.jpg",
+        "release_date": "2016-05-20",
+        "duration_sec": "277.0",
+        "artist_genre": "future garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/fight-for-us-feat-rochelle-jordan/1097645347?i=1097645359&uo=4",
+        "source_url": "https://music.apple.com/us/album/devil-inside/1097645347?i=1097645364&uo=4",
+        "recording_id": "apple_music:1097645364",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "future_garage",
+        "artist": "Sepalcure",
+        "song": "Devil Inside",
+        "recordingUrl": "https://music.apple.com/us/album/devil-inside/1097645347?i=1097645364&uo=4",
+        "recordingId": "apple_music:1097645364",
+        "provider": "apple_music",
+        "appleTrackId": "1097645364",
+        "releaseTitle": "Folding Time",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/8d/32/47/8d32478a-1137-ea8a-45fb-d69559825bcb/mzaf_14974798282622418072.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/fight-for-us-feat-rochelle-jordan/1097645347?i=1097645359&uo=4",
+        "evidenceLabel": "Folding Time",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1097645347",
+        "appleArtistId": "374827065",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/devil-inside/1097645347",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sepalcure"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:31.797Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/8d/32/47/8d32478a-1137-ea8a-45fb-d69559825bcb/mzaf_14974798282622418072.plus.aac.p.m4a",
+          "sha256": "bfda4a93bc21bbe5f43178e0a15a61ab45385b2f25a0f64352e38d3a51664f30",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e7f0366453c05194c2f6e9bba7ce2609fa47439f84d02890d3fdf6994e33f848",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.387981965022755,
+          "checkedAt": "2026-12-18T05:05:31.797Z",
+          "recordingId": "apple_music:1097645364",
+          "artist": "Sepalcure",
+          "song": "Devil Inside",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/8d/32/47/8d32478a-1137-ea8a-45fb-d69559825bcb/mzaf_14974798282622418072.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ea0a9a8a54d1bfe9f9ea7434e6f09b5ba32f2d913c894865ff2499d71161edaf",
+          "playbackRate": 3
+        },
+        "metadataSha256": "dd464bcf83556d6d6f91ba23006f55c599ece7e00ad565e142c125d9e5ca463c",
+        "anchorRecordingId": "apple_music:1097645359",
+        "anchorArtistName": "Sepalcure",
+        "anchorTrackName": "Fight For Us"
+      }
+    },
+    {
+      "row": {
+        "style": "future_garage",
+        "artist": "Synkro",
+        "song": "Transient",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/bd/ae/b4/bdaeb4c7-2835-f87c-b18a-df8d53b5642b/mzaf_18349161663686007407.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music18/v4/01/94/4d/01944d26-844f-a587-c0e9-15e9f103315d/cover.jpg/600x600bb.jpg",
+        "release_date": "2014-11-21",
+        "duration_sec": "419.491",
+        "artist_genre": "future garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/someone/1109452972?i=1109453247&uo=4",
+        "source_url": "https://music.apple.com/us/album/transient/1109452972?i=1109453300&uo=4",
+        "recording_id": "apple_music:1109453300",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "future_garage",
+        "artist": "Synkro",
+        "song": "Transient",
+        "recordingUrl": "https://music.apple.com/us/album/transient/1109452972?i=1109453300&uo=4",
+        "recordingId": "apple_music:1109453300",
+        "provider": "apple_music",
+        "appleTrackId": "1109453300",
+        "releaseTitle": "Transient - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/bd/ae/b4/bdaeb4c7-2835-f87c-b18a-df8d53b5642b/mzaf_18349161663686007407.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/someone/1109452972?i=1109453247&uo=4",
+        "evidenceLabel": "Transient - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1109452972",
+        "appleArtistId": "119630330",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/transient/1109452972",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Synkro"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:56:03.167Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/bd/ae/b4/bdaeb4c7-2835-f87c-b18a-df8d53b5642b/mzaf_18349161663686007407.plus.aac.p.m4a",
+          "sha256": "b7783528c1f56351e3c11f45b68bc92b11ebf3546801b54760c2d227fed73696",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c9cffcd1524fe9fdba915cb62f21dc5db130bd3d0642755156ad1b27ff89d633",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3491612530285644,
+          "checkedAt": "2026-12-18T04:56:03.167Z",
+          "recordingId": "apple_music:1109453300",
+          "artist": "Synkro",
+          "song": "Transient",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/bd/ae/b4/bdaeb4c7-2835-f87c-b18a-df8d53b5642b/mzaf_18349161663686007407.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c5fa26001e698e88ac014e319d9158c597bdd3376ba0f39a62fd188c9bcd74cf",
+          "playbackRate": 3
+        },
+        "metadataSha256": "92662a993cf893efd4a1cfaff6ff164187bec730b95e164641c9878a689dddf1",
+        "anchorRecordingId": "apple_music:1109453247",
+        "anchorArtistName": "Synkro",
+        "anchorTrackName": "Someone"
+      }
+    },
+    {
+      "row": {
+        "style": "future_garage",
+        "artist": "Synkro",
+        "song": "Contact",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/6c/bc/45/6cbc45c1-5582-3d2b-c503-f8aef4085cae/mzaf_8701677423110471277.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music18/v4/01/94/4d/01944d26-844f-a587-c0e9-15e9f103315d/cover.jpg/600x600bb.jpg",
+        "release_date": "2014-11-21",
+        "duration_sec": "241.208",
+        "artist_genre": "future garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/someone/1109452972?i=1109453247&uo=4",
+        "source_url": "https://music.apple.com/us/album/contact/1109452972?i=1109453303&uo=4",
+        "recording_id": "apple_music:1109453303",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "future_garage",
+        "artist": "Synkro",
+        "song": "Contact",
+        "recordingUrl": "https://music.apple.com/us/album/contact/1109452972?i=1109453303&uo=4",
+        "recordingId": "apple_music:1109453303",
+        "provider": "apple_music",
+        "appleTrackId": "1109453303",
+        "releaseTitle": "Transient - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/6c/bc/45/6cbc45c1-5582-3d2b-c503-f8aef4085cae/mzaf_8701677423110471277.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/someone/1109452972?i=1109453247&uo=4",
+        "evidenceLabel": "Transient - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1109452972",
+        "appleArtistId": "119630330",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/contact/1109452972",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Synkro"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:32.213Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/6c/bc/45/6cbc45c1-5582-3d2b-c503-f8aef4085cae/mzaf_8701677423110471277.plus.aac.p.m4a",
+          "sha256": "6b96c06ced8c0b8845179c8cffe1143087570fd731bee3213a36df128fa60098",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c9cffcd1524fe9fdba915cb62f21dc5db130bd3d0642755156ad1b27ff89d633",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.127558837002726,
+          "checkedAt": "2026-12-18T05:05:32.213Z",
+          "recordingId": "apple_music:1109453303",
+          "artist": "Synkro",
+          "song": "Contact",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/6c/bc/45/6cbc45c1-5582-3d2b-c503-f8aef4085cae/mzaf_8701677423110471277.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "10d60a34b50a28841eae74b4b9782fcee3284e780de2cb87fbb4d29c77a73405",
+          "playbackRate": 3
+        },
+        "metadataSha256": "92662a993cf893efd4a1cfaff6ff164187bec730b95e164641c9878a689dddf1",
+        "anchorRecordingId": "apple_music:1109453247",
+        "anchorArtistName": "Synkro",
+        "anchorTrackName": "Someone"
+      }
+    },
+    {
+      "row": {
+        "style": "future_garage",
+        "artist": "Vacant",
+        "song": "Farewell",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7c/9d/b4/7c9db406-3033-7a16-bd11-54a885adb4ad/mzaf_1106055908363692138.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/db/8b/a5/db8ba540-f7d7-c892-a7a9-5a946fa28a02/5054960287280_cover.jpg/600x600bb.jpg",
+        "release_date": "2017-05-15",
+        "duration_sec": "262.455",
+        "artist_genre": "future garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/left-behind/1233233844?i=1233234473&uo=4",
+        "source_url": "https://music.apple.com/gb/album/farewell/1233233844?i=1233233859&uo=4",
+        "recording_id": "apple_music:1233233859",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "future_garage",
+        "artist": "Vacant",
+        "song": "Farewell",
+        "recordingUrl": "https://music.apple.com/gb/album/farewell/1233233844?i=1233233859&uo=4",
+        "recordingId": "apple_music:1233233859",
+        "provider": "apple_music",
+        "appleTrackId": "1233233859",
+        "releaseTitle": "Nocturnal - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7c/9d/b4/7c9db406-3033-7a16-bd11-54a885adb4ad/mzaf_1106055908363692138.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/left-behind/1233233844?i=1233234473&uo=4",
+        "evidenceLabel": "Nocturnal - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1233233844",
+        "appleArtistId": "517456250",
+        "applePrimaryGenre": "IDM/Experimental",
+        "metadataUrl": "https://music.apple.com/gb/album/farewell/1233233844",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Vacant"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:34:19.200Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7c/9d/b4/7c9db406-3033-7a16-bd11-54a885adb4ad/mzaf_1106055908363692138.plus.aac.p.m4a",
+          "sha256": "badf8af1d545288dd4a71fa0efb60692e58d88d6894f54c0a8abf69614205e4e",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "221923d919ad5413f0ab511f96af50e53f6f3bf8c9e1ca05d7d04f94d84e7f34",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.348510294007985,
+          "checkedAt": "2026-12-18T04:34:19.200Z",
+          "recordingId": "apple_music:1233233859",
+          "artist": "Vacant",
+          "song": "Farewell",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7c/9d/b4/7c9db406-3033-7a16-bd11-54a885adb4ad/mzaf_1106055908363692138.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d70b024cfe63a0358bbae9487befcdb7fe306f176c451f5149b92df53ce538ba",
+          "playbackRate": 3
+        },
+        "metadataSha256": "4ba7042ccaae68d36c707ab58ff3bd4548240c5fc86a78839c40528447d557e8",
+        "anchorRecordingId": "apple_music:1233234473",
+        "anchorArtistName": "Vacant",
+        "anchorTrackName": "Left Behind"
+      }
+    },
+    {
+      "row": {
+        "style": "future_garage",
+        "artist": "Vacant",
+        "song": "Deep Down",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d8/a5/69/d8a56912-688d-a91b-22cf-15837cb421d3/mzaf_16203209815039306127.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/db/8b/a5/db8ba540-f7d7-c892-a7a9-5a946fa28a02/5054960287280_cover.jpg/600x600bb.jpg",
+        "release_date": "2017-05-15",
+        "duration_sec": "292.897",
+        "artist_genre": "future garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/left-behind/1233233844?i=1233234473&uo=4",
+        "source_url": "https://music.apple.com/gb/album/deep-down/1233233844?i=1233233860&uo=4",
+        "recording_id": "apple_music:1233233860",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "future_garage",
+        "artist": "Vacant",
+        "song": "Deep Down",
+        "recordingUrl": "https://music.apple.com/gb/album/deep-down/1233233844?i=1233233860&uo=4",
+        "recordingId": "apple_music:1233233860",
+        "provider": "apple_music",
+        "appleTrackId": "1233233860",
+        "releaseTitle": "Nocturnal - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d8/a5/69/d8a56912-688d-a91b-22cf-15837cb421d3/mzaf_16203209815039306127.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/left-behind/1233233844?i=1233234473&uo=4",
+        "evidenceLabel": "Nocturnal - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1233233844",
+        "appleArtistId": "517456250",
+        "applePrimaryGenre": "IDM/Experimental",
+        "metadataUrl": "https://music.apple.com/gb/album/deep-down/1233233844",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Vacant"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:09:02.428Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d8/a5/69/d8a56912-688d-a91b-22cf-15837cb421d3/mzaf_16203209815039306127.plus.aac.p.m4a",
+          "sha256": "5440f72bdeb87d1c33dab3f791147b96a296161266e6773d6fba1aa600ff830b",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "221923d919ad5413f0ab511f96af50e53f6f3bf8c9e1ca05d7d04f94d84e7f34",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 4.156548688008202,
+          "checkedAt": "2026-12-18T05:09:02.428Z",
+          "recordingId": "apple_music:1233233860",
+          "artist": "Vacant",
+          "song": "Deep Down",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d8/a5/69/d8a56912-688d-a91b-22cf-15837cb421d3/mzaf_16203209815039306127.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e09d9444b5e0c9972a95df8cf869675ab03988eefd18644b909eb18a1f2fb966",
+          "playbackRate": 3
+        },
+        "metadataSha256": "4ba7042ccaae68d36c707ab58ff3bd4548240c5fc86a78839c40528447d557e8",
+        "anchorRecordingId": "apple_music:1233234473",
+        "anchorArtistName": "Vacant",
+        "anchorTrackName": "Left Behind"
+      }
+    },
+    {
+      "row": {
+        "style": "future_garage",
+        "artist": "Vacant",
+        "song": "Suffer",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/83/c9/e7/83c9e7a5-09a6-ef39-b614-e7c978c54232/mzaf_7154763160143354119.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/ab/4d/1b/ab4d1bfa-4055-94af-ff06-0703733511ca/018736959622_cover.jpg/600x600bb.jpg",
+        "release_date": "2016-09-10",
+        "duration_sec": "263.21",
+        "artist_genre": "future garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/my-love/1342881490?i=1342882605&uo=4",
+        "source_url": "https://music.apple.com/gb/album/suffer/1342881490?i=1342882601&uo=4",
+        "recording_id": "apple_music:1342882601",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "future_garage",
+        "artist": "Vacant",
+        "song": "Suffer",
+        "recordingUrl": "https://music.apple.com/gb/album/suffer/1342881490?i=1342882601&uo=4",
+        "recordingId": "apple_music:1342882601",
+        "provider": "apple_music",
+        "appleTrackId": "1342882601",
+        "releaseTitle": "Motherland - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/83/c9/e7/83c9e7a5-09a6-ef39-b614-e7c978c54232/mzaf_7154763160143354119.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/my-love/1342881490?i=1342882605&uo=4",
+        "evidenceLabel": "Motherland - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1342881490",
+        "appleArtistId": "517456250",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/suffer/1342881490",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Vacant"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:11.633Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/83/c9/e7/83c9e7a5-09a6-ef39-b614-e7c978c54232/mzaf_7154763160143354119.plus.aac.p.m4a",
+          "sha256": "86467015044458b4c9424605c9d82bf8b65d15d88c0290d1a73b28ed2dee2eec",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "af50f5f7c006ecf1aa3aa7194d381b7f64330d0d4c8574adab2e695fea6f410a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3702199080034423,
+          "checkedAt": "2026-12-18T05:01:11.633Z",
+          "recordingId": "apple_music:1342882601",
+          "artist": "Vacant",
+          "song": "Suffer",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/83/c9/e7/83c9e7a5-09a6-ef39-b614-e7c978c54232/mzaf_7154763160143354119.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "dca8114dfcd4e80e93c851bd5297a7293b3d89de2d25e4103ae4f0d941ba2fdf",
+          "playbackRate": 3
+        },
+        "metadataSha256": "4ba7042ccaae68d36c707ab58ff3bd4548240c5fc86a78839c40528447d557e8",
+        "anchorRecordingId": "apple_music:1342882605",
+        "anchorArtistName": "Vacant",
+        "anchorTrackName": "My Love"
+      }
+    },
+    {
+      "row": {
+        "style": "future_garage",
+        "artist": "Bucky",
+        "song": "Change",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/9f/00/3c/9f003c33-547b-380f-8152-7ebf8a494638/mzaf_13014766640756052185.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/4a/8d/64/4a8d649c-2a07-f1f2-03dd-08985f4decc4/artwork.jpg/600x600bb.jpg",
+        "release_date": "2018-03-01",
+        "duration_sec": "214.017",
+        "artist_genre": "future garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/not-afraid/1355139431?i=1355139432&uo=4",
+        "source_url": "https://music.apple.com/us/album/change/1355139431?i=1355139433&uo=4",
+        "recording_id": "apple_music:1355139433",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "future_garage",
+        "artist": "Bucky",
+        "song": "Change",
+        "recordingUrl": "https://music.apple.com/us/album/change/1355139431?i=1355139433&uo=4",
+        "recordingId": "apple_music:1355139433",
+        "provider": "apple_music",
+        "appleTrackId": "1355139433",
+        "releaseTitle": "You Gotta Go There to Come Back",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/9f/00/3c/9f003c33-547b-380f-8152-7ebf8a494638/mzaf_13014766640756052185.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/not-afraid/1355139431?i=1355139432&uo=4",
+        "evidenceLabel": "You Gotta Go There to Come Back",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1355139431",
+        "appleArtistId": "1279383601",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/change/1355139431",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Bucky"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:34:41.361Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/9f/00/3c/9f003c33-547b-380f-8152-7ebf8a494638/mzaf_13014766640756052185.plus.aac.p.m4a",
+          "sha256": "a0bd77e61dfc874fdc4ffb4770312de4eb7df064e1627cae65f5a791f17a40ed",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7940806f1267a8b228a7dc283e1ed20752e45fba956e5e9602801d1c148fe03c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2639928060077086,
+          "checkedAt": "2026-12-18T04:34:41.361Z",
+          "recordingId": "apple_music:1355139433",
+          "artist": "Bucky",
+          "song": "Change",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/9f/00/3c/9f003c33-547b-380f-8152-7ebf8a494638/mzaf_13014766640756052185.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0399b8cbc9715d98ad6c1d257ef1afa81c6f21bc156759830d27f3cd14a29687",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f15ed7fd3037d1de7b98e69c31d5849374e045c00d514bc058ca9754cac80b7a",
+        "anchorRecordingId": "apple_music:1355139432",
+        "anchorArtistName": "Bucky",
+        "anchorTrackName": "Not Afraid"
+      }
+    },
+    {
+      "row": {
+        "style": "future_garage",
+        "artist": "Bucky",
+        "song": "Thinking of U",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b8/c9/f4/b8c9f4c0-6702-832f-c5b9-581df77a42db/mzaf_8832998400151386261.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/4a/8d/64/4a8d649c-2a07-f1f2-03dd-08985f4decc4/artwork.jpg/600x600bb.jpg",
+        "release_date": "2018-03-01",
+        "duration_sec": "271.818",
+        "artist_genre": "future garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/not-afraid/1355139431?i=1355139432&uo=4",
+        "source_url": "https://music.apple.com/us/album/thinking-of-u/1355139431?i=1355139434&uo=4",
+        "recording_id": "apple_music:1355139434",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "future_garage",
+        "artist": "Bucky",
+        "song": "Thinking of U",
+        "recordingUrl": "https://music.apple.com/us/album/thinking-of-u/1355139431?i=1355139434&uo=4",
+        "recordingId": "apple_music:1355139434",
+        "provider": "apple_music",
+        "appleTrackId": "1355139434",
+        "releaseTitle": "You Gotta Go There to Come Back",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b8/c9/f4/b8c9f4c0-6702-832f-c5b9-581df77a42db/mzaf_8832998400151386261.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/not-afraid/1355139431?i=1355139432&uo=4",
+        "evidenceLabel": "You Gotta Go There to Come Back",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1355139431",
+        "appleArtistId": "1279383601",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/thinking-of-u/1355139431",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Bucky"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:15.440Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b8/c9/f4/b8c9f4c0-6702-832f-c5b9-581df77a42db/mzaf_8832998400151386261.plus.aac.p.m4a",
+          "sha256": "0ffdeff474259181a623dcd60bfb8ecb78275fac56ff1bbd31d585b178052283",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7940806f1267a8b228a7dc283e1ed20752e45fba956e5e9602801d1c148fe03c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2732338420319538,
+          "checkedAt": "2026-12-18T05:01:15.440Z",
+          "recordingId": "apple_music:1355139434",
+          "artist": "Bucky",
+          "song": "Thinking of U",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b8/c9/f4/b8c9f4c0-6702-832f-c5b9-581df77a42db/mzaf_8832998400151386261.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c994b05c3776536ab5b3e75e874fe6f657ea5c8e3f3b2ea203f1ebf01163fdde",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f15ed7fd3037d1de7b98e69c31d5849374e045c00d514bc058ca9754cac80b7a",
+        "anchorRecordingId": "apple_music:1355139432",
+        "anchorArtistName": "Bucky",
+        "anchorTrackName": "Not Afraid"
+      }
+    },
+    {
+      "row": {
+        "style": "future_garage",
+        "artist": "Bucky",
+        "song": "Night Breeze",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/92/9e/7e/929e7ea4-95d8-e951-9dfb-16d571dcf293/mzaf_3295599376070181053.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/4a/8d/64/4a8d649c-2a07-f1f2-03dd-08985f4decc4/artwork.jpg/600x600bb.jpg",
+        "release_date": "2018-03-01",
+        "duration_sec": "245.508",
+        "artist_genre": "future garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/not-afraid/1355139431?i=1355139432&uo=4",
+        "source_url": "https://music.apple.com/us/album/night-breeze/1355139431?i=1355139435&uo=4",
+        "recording_id": "apple_music:1355139435",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "future_garage",
+        "artist": "Bucky",
+        "song": "Night Breeze",
+        "recordingUrl": "https://music.apple.com/us/album/night-breeze/1355139431?i=1355139435&uo=4",
+        "recordingId": "apple_music:1355139435",
+        "provider": "apple_music",
+        "appleTrackId": "1355139435",
+        "releaseTitle": "You Gotta Go There to Come Back",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/92/9e/7e/929e7ea4-95d8-e951-9dfb-16d571dcf293/mzaf_3295599376070181053.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/not-afraid/1355139431?i=1355139432&uo=4",
+        "evidenceLabel": "You Gotta Go There to Come Back",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1355139431",
+        "appleArtistId": "1279383601",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/night-breeze/1355139431",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Bucky"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:14.194Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/92/9e/7e/929e7ea4-95d8-e951-9dfb-16d571dcf293/mzaf_3295599376070181053.plus.aac.p.m4a",
+          "sha256": "130b7248a660e4f79a22773b63329e6beca418be6cab0e7f4ae250eaa20d6b29",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7940806f1267a8b228a7dc283e1ed20752e45fba956e5e9602801d1c148fe03c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.278292641987969,
+          "checkedAt": "2026-12-18T05:05:14.194Z",
+          "recordingId": "apple_music:1355139435",
+          "artist": "Bucky",
+          "song": "Night Breeze",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/92/9e/7e/929e7ea4-95d8-e951-9dfb-16d571dcf293/mzaf_3295599376070181053.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "97e4678bebb49cad2dd729003215b5da2b17222079d826f71878c517b7b6730f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f15ed7fd3037d1de7b98e69c31d5849374e045c00d514bc058ca9754cac80b7a",
+        "anchorRecordingId": "apple_music:1355139432",
+        "anchorArtistName": "Bucky",
+        "anchorTrackName": "Not Afraid"
+      }
+    },
+    {
+      "row": {
+        "style": "future_garage",
+        "artist": "Vacant",
+        "song": "Sentiment",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/42/49/50/42495024-8174-957d-0151-f737490c624b/mzaf_5179768284884837364.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/05/c1/54/05c1541c-377e-109c-3d1f-da0b5c67b1c0/artwork.jpg/600x600bb.jpg",
+        "release_date": "2018-12-22",
+        "duration_sec": "242.139",
+        "artist_genre": "future garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/over-you/1447375399?i=1447375404&uo=4",
+        "source_url": "https://music.apple.com/gb/album/sentiment/1447375399?i=1447375403&uo=4",
+        "recording_id": "apple_music:1447375403",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "future_garage",
+        "artist": "Vacant",
+        "song": "Sentiment",
+        "recordingUrl": "https://music.apple.com/gb/album/sentiment/1447375399?i=1447375403&uo=4",
+        "recordingId": "apple_music:1447375403",
+        "provider": "apple_music",
+        "appleTrackId": "1447375403",
+        "releaseTitle": "Deep South EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/42/49/50/42495024-8174-957d-0151-f737490c624b/mzaf_5179768284884837364.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/over-you/1447375399?i=1447375404&uo=4",
+        "evidenceLabel": "Deep South EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1447375399",
+        "appleArtistId": "517456250",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/gb/album/sentiment/1447375399",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Vacant"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:12.348Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/42/49/50/42495024-8174-957d-0151-f737490c624b/mzaf_5179768284884837364.plus.aac.p.m4a",
+          "sha256": "3f1ecabc360e13b79eeb0f457b31e669ff56feeb1348dcd8e6e556c41ad1fa81",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1cdf4301101d6137f6883036bafbe30ccc7079eae86cfedceb37b44626e2889d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.386017559015533,
+          "checkedAt": "2026-12-18T05:05:12.348Z",
+          "recordingId": "apple_music:1447375403",
+          "artist": "Vacant",
+          "song": "Sentiment",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/42/49/50/42495024-8174-957d-0151-f737490c624b/mzaf_5179768284884837364.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6e101c592e5cefaf05e8509d815f66d2b3b9de4f0f30fc957016ddc854db0a97",
+          "playbackRate": 3
+        },
+        "metadataSha256": "4ba7042ccaae68d36c707ab58ff3bd4548240c5fc86a78839c40528447d557e8",
+        "anchorRecordingId": "apple_music:1447375404",
+        "anchorArtistName": "Vacant",
+        "anchorTrackName": "Over You"
+      }
+    },
+    {
+      "row": {
+        "style": "future_garage",
+        "artist": "Koreless",
+        "song": "Black Rainbow",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/1b/92/01/1b92013d-ac93-ab57-675a-f88c022f7b31/mzaf_8373682933351577491.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/9b/d4/0d/9bd40d54-132e-58ff-1d44-e6de7190b6b2/889030021458.png/600x600bb.jpg",
+        "release_date": "2021-05-13",
+        "duration_sec": "272.867",
+        "artist_genre": "future garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/shellshock/1565923183?i=1565923453&uo=4",
+        "source_url": "https://music.apple.com/us/album/black-rainbow/1565923183?i=1565923196&uo=4",
+        "recording_id": "apple_music:1565923196",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "future_garage",
+        "artist": "Koreless",
+        "song": "Black Rainbow",
+        "recordingUrl": "https://music.apple.com/us/album/black-rainbow/1565923183?i=1565923196&uo=4",
+        "recordingId": "apple_music:1565923196",
+        "provider": "apple_music",
+        "appleTrackId": "1565923196",
+        "releaseTitle": "Agor",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/1b/92/01/1b92013d-ac93-ab57-675a-f88c022f7b31/mzaf_8373682933351577491.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/shellshock/1565923183?i=1565923453&uo=4",
+        "evidenceLabel": "Agor",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1565923183",
+        "appleArtistId": "419904406",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/black-rainbow/1565923183",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Koreless"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:34:48.283Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/1b/92/01/1b92013d-ac93-ab57-675a-f88c022f7b31/mzaf_8373682933351577491.plus.aac.p.m4a",
+          "sha256": "1bd596a409f13f6401c05273a7c4daef086ae38dd3582384bdf222f73c5b7614",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7387776784a8bf52e952eab5e894a9daba0baaab0f66b12482bbd514aa0b27a4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2546867679742526,
+          "checkedAt": "2026-12-18T04:34:48.283Z",
+          "recordingId": "apple_music:1565923196",
+          "artist": "Koreless",
+          "song": "Black Rainbow",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/1b/92/01/1b92013d-ac93-ab57-675a-f88c022f7b31/mzaf_8373682933351577491.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b8b2faac04b0784853372eeb614798c4c7b534afc1ae55b682b4531cb749f642",
+          "playbackRate": 3
+        },
+        "metadataSha256": "a699bc516672b652506e9153723df48ea91a93d8cded04b4767966ad5cf2d2a5",
+        "anchorRecordingId": "apple_music:1565923453",
+        "anchorArtistName": "Koreless",
+        "anchorTrackName": "Shellshock"
+      }
+    },
+    {
+      "row": {
+        "style": "future_garage",
+        "artist": "Koreless",
+        "song": "White Picket Fence",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/6f/69/aa/6f69aaf1-03f9-60fa-a1a3-6bb9bdbc8000/mzaf_7444196064151017593.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/9b/d4/0d/9bd40d54-132e-58ff-1d44-e6de7190b6b2/889030021458.png/600x600bb.jpg",
+        "release_date": "2021-07-09",
+        "duration_sec": "178.4",
+        "artist_genre": "future garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/shellshock/1565923183?i=1565923453&uo=4",
+        "source_url": "https://music.apple.com/us/album/white-picket-fence/1565923183?i=1565923198&uo=4",
+        "recording_id": "apple_music:1565923198",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "future_garage",
+        "artist": "Koreless",
+        "song": "White Picket Fence",
+        "recordingUrl": "https://music.apple.com/us/album/white-picket-fence/1565923183?i=1565923198&uo=4",
+        "recordingId": "apple_music:1565923198",
+        "provider": "apple_music",
+        "appleTrackId": "1565923198",
+        "releaseTitle": "Agor",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/6f/69/aa/6f69aaf1-03f9-60fa-a1a3-6bb9bdbc8000/mzaf_7444196064151017593.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/shellshock/1565923183?i=1565923453&uo=4",
+        "evidenceLabel": "Agor",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1565923183",
+        "appleArtistId": "419904406",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/white-picket-fence/1565923183",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Koreless"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:18.747Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/6f/69/aa/6f69aaf1-03f9-60fa-a1a3-6bb9bdbc8000/mzaf_7444196064151017593.plus.aac.p.m4a",
+          "sha256": "cb8302ffa255e2720f6f7df3aa8e4e86452603490e9eec5dccf2c6d967d06bf9",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7387776784a8bf52e952eab5e894a9daba0baaab0f66b12482bbd514aa0b27a4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2055647799807456,
+          "checkedAt": "2026-12-18T05:01:18.747Z",
+          "recordingId": "apple_music:1565923198",
+          "artist": "Koreless",
+          "song": "White Picket Fence",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/6f/69/aa/6f69aaf1-03f9-60fa-a1a3-6bb9bdbc8000/mzaf_7444196064151017593.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "aecbfb095397be9aad0c92d2e5ac3ca288ed2f6bb4f8df9e0454635f5110d3e5",
+          "playbackRate": 3
+        },
+        "metadataSha256": "a699bc516672b652506e9153723df48ea91a93d8cded04b4767966ad5cf2d2a5",
+        "anchorRecordingId": "apple_music:1565923453",
+        "anchorArtistName": "Koreless",
+        "anchorTrackName": "Shellshock"
+      }
+    },
+    {
+      "row": {
+        "style": "future_garage",
+        "artist": "Koreless",
+        "song": "Frozen",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ca/72/e3/ca72e358-3ced-615e-5385-1ce282c6148b/mzaf_14588006386618245743.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/9b/d4/0d/9bd40d54-132e-58ff-1d44-e6de7190b6b2/889030021458.png/600x600bb.jpg",
+        "release_date": "2021-07-09",
+        "duration_sec": "203.267",
+        "artist_genre": "future garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/shellshock/1565923183?i=1565923453&uo=4",
+        "source_url": "https://music.apple.com/us/album/frozen/1565923183?i=1565923451&uo=4",
+        "recording_id": "apple_music:1565923451",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "future_garage",
+        "artist": "Koreless",
+        "song": "Frozen",
+        "recordingUrl": "https://music.apple.com/us/album/frozen/1565923183?i=1565923451&uo=4",
+        "recordingId": "apple_music:1565923451",
+        "provider": "apple_music",
+        "appleTrackId": "1565923451",
+        "releaseTitle": "Agor",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ca/72/e3/ca72e358-3ced-615e-5385-1ce282c6148b/mzaf_14588006386618245743.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/shellshock/1565923183?i=1565923453&uo=4",
+        "evidenceLabel": "Agor",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1565923183",
+        "appleArtistId": "419904406",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/frozen/1565923183",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Koreless"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:20.844Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ca/72/e3/ca72e358-3ced-615e-5385-1ce282c6148b/mzaf_14588006386618245743.plus.aac.p.m4a",
+          "sha256": "70c09f8346fadefd6ddee55fa7518e5c6da1c37e7485dac3cbe6f4f9e137ab9b",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7387776784a8bf52e952eab5e894a9daba0baaab0f66b12482bbd514aa0b27a4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.250658963008084,
+          "checkedAt": "2026-12-18T05:05:20.844Z",
+          "recordingId": "apple_music:1565923451",
+          "artist": "Koreless",
+          "song": "Frozen",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ca/72/e3/ca72e358-3ced-615e-5385-1ce282c6148b/mzaf_14588006386618245743.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "443437dc7757a0c98965288335646e74538ebe49d8404d5b1ded63d880857916",
+          "playbackRate": 3
+        },
+        "metadataSha256": "a699bc516672b652506e9153723df48ea91a93d8cded04b4767966ad5cf2d2a5",
+        "anchorRecordingId": "apple_music:1565923453",
+        "anchorArtistName": "Koreless",
+        "anchorTrackName": "Shellshock"
+      }
+    },
+    {
+      "row": {
+        "style": "future_garage",
+        "artist": "Synkro",
+        "song": "Weakness",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e8/9e/0e/e89e0e1e-a122-ad66-d07e-6dcaadddaf92/mzaf_14312602322206231048.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/89/3d/6f/893d6f6a-e6be-4979-0a19-3f75d14eccc0/cover.jpg/600x600bb.jpg",
+        "release_date": "2018-12-14",
+        "duration_sec": "200.432",
+        "artist_genre": "future garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/gagaku/1576290684?i=1576290687&uo=4",
+        "source_url": "https://music.apple.com/us/album/weakness/1576290684?i=1576290686&uo=4",
+        "recording_id": "apple_music:1576290686",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "future_garage",
+        "artist": "Synkro",
+        "song": "Weakness",
+        "recordingUrl": "https://music.apple.com/us/album/weakness/1576290684?i=1576290686&uo=4",
+        "recordingId": "apple_music:1576290686",
+        "provider": "apple_music",
+        "appleTrackId": "1576290686",
+        "releaseTitle": "Collected",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e8/9e/0e/e89e0e1e-a122-ad66-d07e-6dcaadddaf92/mzaf_14312602322206231048.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/gagaku/1576290684?i=1576290687&uo=4",
+        "evidenceLabel": "Collected",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1576290684",
+        "appleArtistId": "119630330",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/us/album/weakness/1576290684",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Synkro"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:25.901Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e8/9e/0e/e89e0e1e-a122-ad66-d07e-6dcaadddaf92/mzaf_14312602322206231048.plus.aac.p.m4a",
+          "sha256": "1e2cb996b8ef5a6cd067bd98780cf3113ea15b593b2d8476caa050ac6b5666fe",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "cca7ed04adc080710402ba3bba2e9f85a3b8e38b973e368387dfab332b7dea49",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.373536924982942,
+          "checkedAt": "2026-12-18T05:01:25.901Z",
+          "recordingId": "apple_music:1576290686",
+          "artist": "Synkro",
+          "song": "Weakness",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e8/9e/0e/e89e0e1e-a122-ad66-d07e-6dcaadddaf92/mzaf_14312602322206231048.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "843b8a95520385a4e2087b4891b06accf119e5175cc5cb2431f70bd8a7cc19b5",
+          "playbackRate": 3
+        },
+        "metadataSha256": "92662a993cf893efd4a1cfaff6ff164187bec730b95e164641c9878a689dddf1",
+        "anchorRecordingId": "apple_music:1576290687",
+        "anchorArtistName": "Synkro",
+        "anchorTrackName": "Gagaku"
+      }
+    },
+    {
+      "row": {
+        "style": "future_garage",
+        "artist": "Royalty Free Music Background",
+        "song": "Future Garage (Technology Electronic)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/a0/4e/06/a04e06ca-776a-5f34-a04b-04f0e8810b8c/mzaf_12182196991641055381.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/cf/f3/b8/cff3b823-9c2f-d0fc-f7ee-8453199a385d/artwork.jpg/600x600bb.jpg",
+        "release_date": "2022-07-17",
+        "duration_sec": "158.571",
+        "artist_genre": "future garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/future-garage-technology-electronic/1635638009",
+        "source_url": "https://music.apple.com/us/album/future-garage-technology-electronic/1635638009?i=1635638011&uo=4",
+        "recording_id": "apple_music:1635638011",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "future_garage",
+        "artist": "Royalty Free Music Background",
+        "song": "Future Garage (Technology Electronic)",
+        "recordingUrl": "https://music.apple.com/us/album/future-garage-technology-electronic/1635638009?i=1635638011&uo=4",
+        "recordingId": "apple_music:1635638011",
+        "provider": "apple_music",
+        "appleTrackId": "1635638011",
+        "releaseTitle": "Future Garage (Technology Electronic) - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/a0/4e/06/a04e06ca-776a-5f34-a04b-04f0e8810b8c/mzaf_12182196991641055381.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/future-garage-technology-electronic/1635638009",
+        "evidenceLabel": "Apple Music · Future Garage (Technology Electronic) - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1635638009",
+        "appleArtistId": "1634491059",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/future-garage-technology-electronic/1635638009",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Royalty Free Music Background"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:00:53.366Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/a0/4e/06/a04e06ca-776a-5f34-a04b-04f0e8810b8c/mzaf_12182196991641055381.plus.aac.p.m4a",
+          "sha256": "da01ccbcf31a2bdee368dd60b6e7fefdbaf21b9fbe06c4ce78836d0766634be5",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f27febb0f7eac3f5a7c270607757b8ba4204041ab6cf9596987f469c9d325079",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.375591379990546,
+          "checkedAt": "2026-12-18T05:00:53.366Z",
+          "recordingId": "apple_music:1635638011",
+          "artist": "Royalty Free Music Background",
+          "song": "Future Garage (Technology Electronic)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/a0/4e/06/a04e06ca-776a-5f34-a04b-04f0e8810b8c/mzaf_12182196991641055381.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c50e923d0f15108bbb9813a83c45786ac888e12458b305bfa87f390090953337",
+          "playbackRate": 3
+        },
+        "metadataSha256": "0bea7626520249fee86f5ebe2fbde6661089deda24375123a777fb551ca4332a"
+      }
+    },
+    {
+      "row": {
+        "style": "future_garage",
+        "artist": "Submerse",
+        "song": "Bake Sale",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/29/b3/20/29b32005-5ee4-cf94-e98c-94ced0a3f32c/mzaf_8439552913860877491.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/01/b3/51/01b35172-cbae-b5a8-9e4f-c9ecd9ce5d42/cover.jpg/600x600bb.jpg",
+        "release_date": "2019-08-23",
+        "duration_sec": "192.0",
+        "artist_genre": "future garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/flashback-feat-devin-morrison-pink-siifu/1674460431?i=1674460440&uo=4",
+        "source_url": "https://music.apple.com/us/album/bake-sale/1674460431?i=1674460434&uo=4",
+        "recording_id": "apple_music:1674460434",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "future_garage",
+        "artist": "Submerse",
+        "song": "Bake Sale",
+        "recordingUrl": "https://music.apple.com/us/album/bake-sale/1674460431?i=1674460434&uo=4",
+        "recordingId": "apple_music:1674460434",
+        "provider": "apple_music",
+        "appleTrackId": "1674460434",
+        "releaseTitle": "See You Soon",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/29/b3/20/29b32005-5ee4-cf94-e98c-94ced0a3f32c/mzaf_8439552913860877491.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/flashback-feat-devin-morrison-pink-siifu/1674460431?i=1674460440&uo=4",
+        "evidenceLabel": "See You Soon",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1674460431",
+        "appleArtistId": "533741441",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/bake-sale/1674460431",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Submerse"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:34:26.296Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/29/b3/20/29b32005-5ee4-cf94-e98c-94ced0a3f32c/mzaf_8439552913860877491.plus.aac.p.m4a",
+          "sha256": "78b46d05799d768c72a4dd00eedcd4f1a42a5c5cc52347ba67f27e3d4a096019",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7d61bc0a36ec63cb77ed16c93e2bfc4fa05982226e53758d57e0c2464b8f76e1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.314790881006022,
+          "checkedAt": "2026-12-18T04:34:26.296Z",
+          "recordingId": "apple_music:1674460434",
+          "artist": "Submerse",
+          "song": "Bake Sale",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/29/b3/20/29b32005-5ee4-cf94-e98c-94ced0a3f32c/mzaf_8439552913860877491.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "dbc0ecfa77485c4cebd5c992c2d0138bbfb61018103be10ed16a3ea84aa2691d",
+          "playbackRate": 3
+        },
+        "metadataSha256": "8723aa3db75ae4ad192cd977692bd075f030976e84bc006ffff95c7cd8f3a48a",
+        "anchorRecordingId": "apple_music:1674460440",
+        "anchorArtistName": "Submerse",
+        "anchorTrackName": "Flashback"
+      }
+    },
+    {
+      "row": {
+        "style": "future_garage",
+        "artist": "Submerse",
+        "song": "TurboGrafx",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/f8/a8/97/f8a897b8-41a3-26b8-3a50-57eac8eaa37d/mzaf_16949194359423066247.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/01/b3/51/01b35172-cbae-b5a8-9e4f-c9ecd9ce5d42/cover.jpg/600x600bb.jpg",
+        "release_date": "2019-09-27",
+        "duration_sec": "152.398",
+        "artist_genre": "future garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/flashback-feat-devin-morrison-pink-siifu/1674460431?i=1674460440&uo=4",
+        "source_url": "https://music.apple.com/us/album/turbografx/1674460431?i=1674460443&uo=4",
+        "recording_id": "apple_music:1674460443",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "future_garage",
+        "artist": "Submerse",
+        "song": "TurboGrafx",
+        "recordingUrl": "https://music.apple.com/us/album/turbografx/1674460431?i=1674460443&uo=4",
+        "recordingId": "apple_music:1674460443",
+        "provider": "apple_music",
+        "appleTrackId": "1674460443",
+        "releaseTitle": "See You Soon",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/f8/a8/97/f8a897b8-41a3-26b8-3a50-57eac8eaa37d/mzaf_16949194359423066247.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/flashback-feat-devin-morrison-pink-siifu/1674460431?i=1674460440&uo=4",
+        "evidenceLabel": "See You Soon",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1674460431",
+        "appleArtistId": "533741441",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/turbografx/1674460431",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Submerse"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:14.903Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/f8/a8/97/f8a897b8-41a3-26b8-3a50-57eac8eaa37d/mzaf_16949194359423066247.plus.aac.p.m4a",
+          "sha256": "a04264d3c4291690a3a5d723dd46a8710fbc62a431fcc318874a7908d01e242e",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7d61bc0a36ec63cb77ed16c93e2bfc4fa05982226e53758d57e0c2464b8f76e1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2002791719902297,
+          "checkedAt": "2026-12-18T05:01:14.903Z",
+          "recordingId": "apple_music:1674460443",
+          "artist": "Submerse",
+          "song": "TurboGrafx",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/f8/a8/97/f8a897b8-41a3-26b8-3a50-57eac8eaa37d/mzaf_16949194359423066247.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "00abfa3f520b4b36113932d8d77b1509395c394a1bec6db613710d0b705a0e89",
+          "playbackRate": 3
+        },
+        "metadataSha256": "8723aa3db75ae4ad192cd977692bd075f030976e84bc006ffff95c7cd8f3a48a",
+        "anchorRecordingId": "apple_music:1674460440",
+        "anchorArtistName": "Submerse",
+        "anchorTrackName": "Flashback"
+      }
+    },
+    {
+      "row": {
+        "style": "future_garage",
+        "artist": "Submerse",
+        "song": "Post Up",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/ca/8b/98/ca8b98ff-77dc-79f1-1f65-cffd7e900a71/mzaf_12796918421517328962.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/01/b3/51/01b35172-cbae-b5a8-9e4f-c9ecd9ce5d42/cover.jpg/600x600bb.jpg",
+        "release_date": "2019-09-27",
+        "duration_sec": "183.122",
+        "artist_genre": "future garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/flashback-feat-devin-morrison-pink-siifu/1674460431?i=1674460440&uo=4",
+        "source_url": "https://music.apple.com/us/album/post-up/1674460431?i=1674460452&uo=4",
+        "recording_id": "apple_music:1674460452",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "future_garage",
+        "artist": "Submerse",
+        "song": "Post Up",
+        "recordingUrl": "https://music.apple.com/us/album/post-up/1674460431?i=1674460452&uo=4",
+        "recordingId": "apple_music:1674460452",
+        "provider": "apple_music",
+        "appleTrackId": "1674460452",
+        "releaseTitle": "See You Soon",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/ca/8b/98/ca8b98ff-77dc-79f1-1f65-cffd7e900a71/mzaf_12796918421517328962.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/flashback-feat-devin-morrison-pink-siifu/1674460431?i=1674460440&uo=4",
+        "evidenceLabel": "See You Soon",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1674460431",
+        "appleArtistId": "533741441",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/post-up/1674460431",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Submerse"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:17.414Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/ca/8b/98/ca8b98ff-77dc-79f1-1f65-cffd7e900a71/mzaf_12796918421517328962.plus.aac.p.m4a",
+          "sha256": "2301be38f464b2b20c5c024bff09a21743f56e7011d1a2ded4e611885098cebc",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7d61bc0a36ec63cb77ed16c93e2bfc4fa05982226e53758d57e0c2464b8f76e1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3833363719944716,
+          "checkedAt": "2026-12-18T05:05:17.414Z",
+          "recordingId": "apple_music:1674460452",
+          "artist": "Submerse",
+          "song": "Post Up",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/ca/8b/98/ca8b98ff-77dc-79f1-1f65-cffd7e900a71/mzaf_12796918421517328962.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0918605b1f96e1505623c0eaf6055579e9185bc87f1ccdb69dbfd311a0db55d2",
+          "playbackRate": 3
+        },
+        "metadataSha256": "8723aa3db75ae4ad192cd977692bd075f030976e84bc006ffff95c7cd8f3a48a",
+        "anchorRecordingId": "apple_music:1674460440",
+        "anchorArtistName": "Submerse",
+        "anchorTrackName": "Flashback"
+      }
+    },
+    {
+      "row": {
+        "style": "future_garage",
+        "artist": "Richard Charnock",
+        "song": "The Love",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/65/1f/84/651f84ef-a4f0-a279-2778-2ffc6ce7b496/mzaf_10204985301690449481.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2c/d3/6d/2cd36d13-6d5b-bd9e-d55d-d192af779b08/859708382006.jpg/600x600bb.jpg",
+        "release_date": "2012-09-17",
+        "duration_sec": "190.912",
+        "artist_genre": "future garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/the-love/1841507400",
+        "source_url": "https://music.apple.com/us/album/the-love/1841507400?i=1841507811&uo=4",
+        "recording_id": "apple_music:1841507811",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "future_garage",
+        "artist": "Richard Charnock",
+        "song": "The Love",
+        "recordingUrl": "https://music.apple.com/us/album/the-love/1841507400?i=1841507811&uo=4",
+        "recordingId": "apple_music:1841507811",
+        "provider": "apple_music",
+        "appleTrackId": "1841507811",
+        "releaseTitle": "Future Garage",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/65/1f/84/651f84ef-a4f0-a279-2778-2ffc6ce7b496/mzaf_10204985301690449481.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/the-love/1841507400",
+        "evidenceLabel": "Apple Music · Future Garage",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1841507400",
+        "appleArtistId": "498804674",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/the-love/1841507400",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Richard Charnock"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:14:41.979Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/65/1f/84/651f84ef-a4f0-a279-2778-2ffc6ce7b496/mzaf_10204985301690449481.plus.aac.p.m4a",
+          "sha256": "1ea602b0c7bcead85787acee0cd7ff69adf5c91a0443e6d4a359a45313d42482",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0b2e91ead299a428905174d3c011fa4762d7e1b0ae5f9468ed3e4530f65e0fcb",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.388181395987372,
+          "checkedAt": "2026-12-18T05:14:41.979Z",
+          "recordingId": "apple_music:1841507811",
+          "artist": "Richard Charnock",
+          "song": "The Love",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/65/1f/84/651f84ef-a4f0-a279-2778-2ffc6ce7b496/mzaf_10204985301690449481.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6b4531964c55942e33114c702ef5d6605c107cc9a840d91e7c996861c6f5b610",
+          "playbackRate": 3
+        },
+        "metadataSha256": "89df2ed1b61061bc079c0ca6e0d0bc4941b6e7f34e3ccc868cf4fec10e951a87"
+      }
+    },
+    {
+      "row": {
+        "style": "future_garage",
+        "artist": "Nathan Micay",
+        "song": "All Alone",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fe/dd/95/fedd95d0-a4c9-4d2f-1f1a-814b60853459/mzaf_3990215134432171179.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2c/d3/6d/2cd36d13-6d5b-bd9e-d55d-d192af779b08/859708382006.jpg/600x600bb.jpg",
+        "release_date": "2012-09-17",
+        "duration_sec": "223.243",
+        "artist_genre": "future garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/all-alone/1841507400",
+        "source_url": "https://music.apple.com/us/album/all-alone/1841507400?i=1841508025&uo=4",
+        "recording_id": "apple_music:1841508025",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "future_garage",
+        "artist": "Nathan Micay",
+        "song": "All Alone",
+        "recordingUrl": "https://music.apple.com/us/album/all-alone/1841507400?i=1841508025&uo=4",
+        "recordingId": "apple_music:1841508025",
+        "provider": "apple_music",
+        "appleTrackId": "1841508025",
+        "releaseTitle": "Future Garage",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fe/dd/95/fedd95d0-a4c9-4d2f-1f1a-814b60853459/mzaf_3990215134432171179.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/all-alone/1841507400",
+        "evidenceLabel": "Apple Music · Future Garage",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1841507400",
+        "appleArtistId": "549838980",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/all-alone/1841507400",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Nathan Micay"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:14:42.774Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fe/dd/95/fedd95d0-a4c9-4d2f-1f1a-814b60853459/mzaf_3990215134432171179.plus.aac.p.m4a",
+          "sha256": "59f0056823c485994e30814e312f80d381a5383819e1f8e70fb27759a210bf08",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0b2e91ead299a428905174d3c011fa4762d7e1b0ae5f9468ed3e4530f65e0fcb",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2105400730154776,
+          "checkedAt": "2026-12-18T05:14:42.774Z",
+          "recordingId": "apple_music:1841508025",
+          "artist": "Nathan Micay",
+          "song": "All Alone",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fe/dd/95/fedd95d0-a4c9-4d2f-1f1a-814b60853459/mzaf_3990215134432171179.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "44519a83173e9ea356073bdba1ca207a692ef50084aca98bebc56cd494c618f9",
+          "playbackRate": 3
+        },
+        "metadataSha256": "89df2ed1b61061bc079c0ca6e0d0bc4941b6e7f34e3ccc868cf4fec10e951a87"
+      }
+    },
+    {
+      "row": {
+        "style": "future_garage",
+        "artist": "Clubroot",
+        "song": "Talisman",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/6e/60/58/6e60588a-0aca-684a-536b-e1d523dfb9a1/mzaf_7566948150667394384.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/e9/00/7e/mzi.qesclmyl.jpg/600x600bb.jpg",
+        "release_date": "2009-06-22",
+        "duration_sec": "341.32",
+        "artist_genre": "future garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/lucid-dream/459012837?i=459012844&uo=4",
+        "source_url": "https://music.apple.com/us/album/talisman/459012837?i=459012847&uo=4",
+        "recording_id": "apple_music:459012847",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "future_garage",
+        "artist": "Clubroot",
+        "song": "Talisman",
+        "recordingUrl": "https://music.apple.com/us/album/talisman/459012837?i=459012847&uo=4",
+        "recordingId": "apple_music:459012847",
+        "provider": "apple_music",
+        "appleTrackId": "459012847",
+        "releaseTitle": "Clubroot",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/6e/60/58/6e60588a-0aca-684a-536b-e1d523dfb9a1/mzaf_7566948150667394384.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/lucid-dream/459012837?i=459012844&uo=4",
+        "evidenceLabel": "Clubroot",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "459012837",
+        "appleArtistId": "322664472",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/talisman/459012837",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Clubroot"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:33:49.289Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/6e/60/58/6e60588a-0aca-684a-536b-e1d523dfb9a1/mzaf_7566948150667394384.plus.aac.p.m4a",
+          "sha256": "adb83eea1539023659a6c97d90d38511fc2092e7c269989a0ca075bb280c1e8a",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "863427ebd6b16eedd6a4f0a35289cfaf2d08d241d8d51f131d4d85e0a5e7fb06",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.233592995028899,
+          "checkedAt": "2026-12-18T04:33:49.289Z",
+          "recordingId": "apple_music:459012847",
+          "artist": "Clubroot",
+          "song": "Talisman",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/6e/60/58/6e60588a-0aca-684a-536b-e1d523dfb9a1/mzaf_7566948150667394384.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "419373c2e43d6179d01e8ffde3677fad66cf72644ef4567a7c7efc14dac48b88",
+          "playbackRate": 3
+        },
+        "metadataSha256": "c6be66ab81d3318b8e2c9f1d1af65843ab9dbfd5a88fd2c873a44bad950797ae",
+        "anchorRecordingId": "apple_music:459012844",
+        "anchorArtistName": "Clubroot",
+        "anchorTrackName": "Lucid Dream"
+      }
+    },
+    {
+      "row": {
+        "style": "future_garage",
+        "artist": "Clubroot",
+        "song": "Nexus",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e7/98/a1/e798a1f8-d74c-81d4-9986-12d7f89741a3/mzaf_14307617651329647604.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/e9/00/7e/mzi.qesclmyl.jpg/600x600bb.jpg",
+        "release_date": "2009-06-22",
+        "duration_sec": "193.053",
+        "artist_genre": "future garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/lucid-dream/459012837?i=459012844&uo=4",
+        "source_url": "https://music.apple.com/us/album/nexus/459012837?i=459012849&uo=4",
+        "recording_id": "apple_music:459012849",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "future_garage",
+        "artist": "Clubroot",
+        "song": "Nexus",
+        "recordingUrl": "https://music.apple.com/us/album/nexus/459012837?i=459012849&uo=4",
+        "recordingId": "apple_music:459012849",
+        "provider": "apple_music",
+        "appleTrackId": "459012849",
+        "releaseTitle": "Clubroot",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e7/98/a1/e798a1f8-d74c-81d4-9986-12d7f89741a3/mzaf_14307617651329647604.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/lucid-dream/459012837?i=459012844&uo=4",
+        "evidenceLabel": "Clubroot",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "459012837",
+        "appleArtistId": "322664472",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/nexus/459012837",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Clubroot"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:06.268Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e7/98/a1/e798a1f8-d74c-81d4-9986-12d7f89741a3/mzaf_14307617651329647604.plus.aac.p.m4a",
+          "sha256": "16e66879c7bd97c1546c4c5d3b0cc8211b0b380c6bd4d2d4d752bcfd5383fc4a",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "863427ebd6b16eedd6a4f0a35289cfaf2d08d241d8d51f131d4d85e0a5e7fb06",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.150421795980147,
+          "checkedAt": "2026-12-18T05:01:06.268Z",
+          "recordingId": "apple_music:459012849",
+          "artist": "Clubroot",
+          "song": "Nexus",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e7/98/a1/e798a1f8-d74c-81d4-9986-12d7f89741a3/mzaf_14307617651329647604.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0ce023068153a7b5d9dae3ae5b745dfd2662496497e5f6bd3be0abe1a17034af",
+          "playbackRate": 3
+        },
+        "metadataSha256": "c6be66ab81d3318b8e2c9f1d1af65843ab9dbfd5a88fd2c873a44bad950797ae",
+        "anchorRecordingId": "apple_music:459012844",
+        "anchorArtistName": "Clubroot",
+        "anchorTrackName": "Lucid Dream"
+      }
+    },
+    {
+      "row": {
+        "style": "future_garage",
+        "artist": "Clubroot",
+        "song": "Sempiternal",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/bb/9e/98/bb9e983b-4345-5849-6d3f-b69c5121c0d7/mzaf_17381564509998153063.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/e9/00/7e/mzi.qesclmyl.jpg/600x600bb.jpg",
+        "release_date": "2009-06-22",
+        "duration_sec": "279.493",
+        "artist_genre": "future garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/lucid-dream/459012837?i=459012844&uo=4",
+        "source_url": "https://music.apple.com/us/album/sempiternal/459012837?i=459012850&uo=4",
+        "recording_id": "apple_music:459012850",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "future_garage",
+        "artist": "Clubroot",
+        "song": "Sempiternal",
+        "recordingUrl": "https://music.apple.com/us/album/sempiternal/459012837?i=459012850&uo=4",
+        "recordingId": "apple_music:459012850",
+        "provider": "apple_music",
+        "appleTrackId": "459012850",
+        "releaseTitle": "Clubroot",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/bb/9e/98/bb9e983b-4345-5849-6d3f-b69c5121c0d7/mzaf_17381564509998153063.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/lucid-dream/459012837?i=459012844&uo=4",
+        "evidenceLabel": "Clubroot",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "459012837",
+        "appleArtistId": "322664472",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/sempiternal/459012837",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Clubroot"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:05.327Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/bb/9e/98/bb9e983b-4345-5849-6d3f-b69c5121c0d7/mzaf_17381564509998153063.plus.aac.p.m4a",
+          "sha256": "0453544c97d9874212255ae017825140199dfb525c32bb5ce19d690c7f8630bb",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "863427ebd6b16eedd6a4f0a35289cfaf2d08d241d8d51f131d4d85e0a5e7fb06",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3072335099974155,
+          "checkedAt": "2026-12-18T05:05:05.327Z",
+          "recordingId": "apple_music:459012850",
+          "artist": "Clubroot",
+          "song": "Sempiternal",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/bb/9e/98/bb9e983b-4345-5849-6d3f-b69c5121c0d7/mzaf_17381564509998153063.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "cb89dfc39bbcb4ab2bebb9f161f74dba50493d3857bfbba3ecdbf45894486d09",
+          "playbackRate": 3
+        },
+        "metadataSha256": "c6be66ab81d3318b8e2c9f1d1af65843ab9dbfd5a88fd2c873a44bad950797ae",
+        "anchorRecordingId": "apple_music:459012844",
+        "anchorArtistName": "Clubroot",
+        "anchorTrackName": "Lucid Dream"
+      }
+    },
+    {
+      "row": {
+        "style": "future_garage",
+        "artist": "Clubroot",
+        "song": "Serendipity Dub",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/0f/a8/fa/0fa8fa8f-518d-88fe-f32c-91d4ca0b932a/mzaf_5969397774800848152.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/e9/00/7e/mzi.qesclmyl.jpg/600x600bb.jpg",
+        "release_date": "2009-06-22",
+        "duration_sec": "307.2",
+        "artist_genre": "future garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/lucid-dream/459012837?i=459012844&uo=4",
+        "source_url": "https://music.apple.com/us/album/serendipity-dub/459012837?i=459012852&uo=4",
+        "recording_id": "apple_music:459012852",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "future_garage",
+        "artist": "Clubroot",
+        "song": "Serendipity Dub",
+        "recordingUrl": "https://music.apple.com/us/album/serendipity-dub/459012837?i=459012852&uo=4",
+        "recordingId": "apple_music:459012852",
+        "provider": "apple_music",
+        "appleTrackId": "459012852",
+        "releaseTitle": "Clubroot",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/0f/a8/fa/0fa8fa8f-518d-88fe-f32c-91d4ca0b932a/mzaf_5969397774800848152.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/lucid-dream/459012837?i=459012844&uo=4",
+        "evidenceLabel": "Clubroot",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "459012837",
+        "appleArtistId": "322664472",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/serendipity-dub/459012837",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Clubroot"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:08:47.224Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/0f/a8/fa/0fa8fa8f-518d-88fe-f32c-91d4ca0b932a/mzaf_5969397774800848152.plus.aac.p.m4a",
+          "sha256": "a173d2390bb46e94cd33e2c56ff6f4d749713c1688a6613897f7b0e3431acf7c",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "863427ebd6b16eedd6a4f0a35289cfaf2d08d241d8d51f131d4d85e0a5e7fb06",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2926896530067316,
+          "checkedAt": "2026-12-18T05:08:47.224Z",
+          "recordingId": "apple_music:459012852",
+          "artist": "Clubroot",
+          "song": "Serendipity Dub",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/0f/a8/fa/0fa8fa8f-518d-88fe-f32c-91d4ca0b932a/mzaf_5969397774800848152.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "512cdc63718945d0871b3ba5f3505dd1a37a87ebd8a683f3ac8ceb8f4b4ab6dd",
+          "playbackRate": 3
+        },
+        "metadataSha256": "c6be66ab81d3318b8e2c9f1d1af65843ab9dbfd5a88fd2c873a44bad950797ae",
+        "anchorRecordingId": "apple_music:459012844",
+        "anchorArtistName": "Clubroot",
+        "anchorTrackName": "Lucid Dream"
+      }
+    },
+    {
+      "row": {
+        "style": "future_garage",
+        "artist": "FaltyDL",
+        "song": "Stay I'm Changed",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/79/64/85/7964857d-3e18-1990-afb9-41790cf14ca5/mzaf_574272546183987633.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/1b/09/23/1b092381-da21-c80e-8b74-3131ca5715ac/5021392760292.jpg/600x600bb.jpg",
+        "release_date": "2012-12-19",
+        "duration_sec": "289.133",
+        "artist_genre": "future garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/uncea/585603061?i=585603385&uo=4",
+        "source_url": "https://music.apple.com/gb/album/stay-im-changed/585603061?i=585603376&uo=4",
+        "recording_id": "apple_music:585603376",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "future_garage",
+        "artist": "FaltyDL",
+        "song": "Stay I'm Changed",
+        "recordingUrl": "https://music.apple.com/gb/album/stay-im-changed/585603061?i=585603376&uo=4",
+        "recordingId": "apple_music:585603376",
+        "provider": "apple_music",
+        "appleTrackId": "585603376",
+        "releaseTitle": "Hardcourage (Bonus Track Version)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/79/64/85/7964857d-3e18-1990-afb9-41790cf14ca5/mzaf_574272546183987633.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/uncea/585603061?i=585603385&uo=4",
+        "evidenceLabel": "Hardcourage (Bonus Track Version)",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "585603061",
+        "appleArtistId": "264118511",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/stay-im-changed/585603061",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "FaltyDL"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:34:13.126Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/79/64/85/7964857d-3e18-1990-afb9-41790cf14ca5/mzaf_574272546183987633.plus.aac.p.m4a",
+          "sha256": "6d66d71331d903c3e1801ae6cfd2e6adb0a688d3cd0ba58fc8415a8c94e36f3f",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "43be30a10553d1f04b061d836cc93b26fbeba3ab30d86e60568d4b491ec5c82e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1136397939701594,
+          "checkedAt": "2026-12-18T04:34:13.126Z",
+          "recordingId": "apple_music:585603376",
+          "artist": "FaltyDL",
+          "song": "Stay I'm Changed",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/79/64/85/7964857d-3e18-1990-afb9-41790cf14ca5/mzaf_574272546183987633.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "26ea81232f5ef333b94a70c2ee16503d58553d0599733336547a429590e8d5b0",
+          "playbackRate": 3
+        },
+        "metadataSha256": "505042f8f569df15f69c2e0cf099c574b86b5b60c426ae874fae61695446c928",
+        "anchorRecordingId": "apple_music:585603385",
+        "anchorArtistName": "FaltyDL",
+        "anchorTrackName": "Uncea"
+      }
+    },
+    {
+      "row": {
+        "style": "future_garage",
+        "artist": "FaltyDL",
+        "song": "She Sleeps",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/0f/77/2b/0f772b37-08ed-f1cc-b9c7-d3f9766f776e/mzaf_16799030528541954511.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/1b/09/23/1b092381-da21-c80e-8b74-3131ca5715ac/5021392760292.jpg/600x600bb.jpg",
+        "release_date": "2012-12-19",
+        "duration_sec": "340.747",
+        "artist_genre": "future garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/uncea/585603061?i=585603385&uo=4",
+        "source_url": "https://music.apple.com/gb/album/she-sleeps/585603061?i=585603377&uo=4",
+        "recording_id": "apple_music:585603377",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "future_garage",
+        "artist": "FaltyDL",
+        "song": "She Sleeps",
+        "recordingUrl": "https://music.apple.com/gb/album/she-sleeps/585603061?i=585603377&uo=4",
+        "recordingId": "apple_music:585603377",
+        "provider": "apple_music",
+        "appleTrackId": "585603377",
+        "releaseTitle": "Hardcourage (Bonus Track Version)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/0f/77/2b/0f772b37-08ed-f1cc-b9c7-d3f9766f776e/mzaf_16799030528541954511.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/uncea/585603061?i=585603385&uo=4",
+        "evidenceLabel": "Hardcourage (Bonus Track Version)",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "585603061",
+        "appleArtistId": "264118511",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/she-sleeps/585603061",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "FaltyDL"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:13.373Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/0f/77/2b/0f772b37-08ed-f1cc-b9c7-d3f9766f776e/mzaf_16799030528541954511.plus.aac.p.m4a",
+          "sha256": "971844f96f56bd66c3b1147bd59f1ef77dada6b728303f76ce0b128174ffe3f6",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "43be30a10553d1f04b061d836cc93b26fbeba3ab30d86e60568d4b491ec5c82e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2137285510141393,
+          "checkedAt": "2026-12-18T05:01:13.373Z",
+          "recordingId": "apple_music:585603377",
+          "artist": "FaltyDL",
+          "song": "She Sleeps",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/0f/77/2b/0f772b37-08ed-f1cc-b9c7-d3f9766f776e/mzaf_16799030528541954511.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4458ac36561d4cc7fdef4706b219042fda98b7cf15daf486e4f7c7b85bb69e65",
+          "playbackRate": 3
+        },
+        "metadataSha256": "505042f8f569df15f69c2e0cf099c574b86b5b60c426ae874fae61695446c928",
+        "anchorRecordingId": "apple_music:585603385",
+        "anchorArtistName": "FaltyDL",
+        "anchorTrackName": "Uncea"
+      }
+    },
+    {
+      "row": {
+        "style": "future_garage",
+        "artist": "Phaeleh",
+        "song": "Caustic Storm",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0e/68/7a/0e687a36-87c5-e5e4-aebb-f333d299dc85/mzaf_15443022150772639632.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/bd/73/b2/bd73b2ab-692a-fed6-557b-77a17aeaaf51/0666017239026_Cover.jpg/600x600bb.jpg",
+        "release_date": "2011-08-01",
+        "duration_sec": "331.6",
+        "artist_genre": "future garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/in-the-twilight/592030120?i=592030128&uo=4",
+        "source_url": "https://music.apple.com/us/album/caustic-storm/592030120?i=592030124&uo=4",
+        "recording_id": "apple_music:592030124",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "future_garage",
+        "artist": "Phaeleh",
+        "song": "Caustic Storm",
+        "recordingUrl": "https://music.apple.com/us/album/caustic-storm/592030120?i=592030124&uo=4",
+        "recordingId": "apple_music:592030124",
+        "provider": "apple_music",
+        "appleTrackId": "592030124",
+        "releaseTitle": "The Cold in You",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0e/68/7a/0e687a36-87c5-e5e4-aebb-f333d299dc85/mzaf_15443022150772639632.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/in-the-twilight/592030120?i=592030128&uo=4",
+        "evidenceLabel": "The Cold in You",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "592030120",
+        "appleArtistId": "330975339",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/caustic-storm/592030120",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Phaeleh"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:34:10.046Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0e/68/7a/0e687a36-87c5-e5e4-aebb-f333d299dc85/mzaf_15443022150772639632.plus.aac.p.m4a",
+          "sha256": "a152f818e1fe6314d5ebdf329551ff6c34fec156e9d3c6a1cbfee19d6fc08359",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000907,
+            "pcmBytes": 5296256
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "171a98ab144bf2341e1d10c277ac33872098fe6f4603d337b9382d6e3fb5e0aa",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.235705137976639,
+          "checkedAt": "2026-12-18T04:34:10.046Z",
+          "recordingId": "apple_music:592030124",
+          "artist": "Phaeleh",
+          "song": "Caustic Storm",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0e/68/7a/0e687a36-87c5-e5e4-aebb-f333d299dc85/mzaf_15443022150772639632.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5dd01dc908c15600868b473ced72386bc4cf43eed6212018d9868c69cb78f6b9",
+          "playbackRate": 3
+        },
+        "metadataSha256": "c5b69c4a6223dcc0068f6fe80cbf14fd404c3ef051dfa4742d18e3188a5a68ba",
+        "anchorRecordingId": "apple_music:592030128",
+        "anchorArtistName": "Phaeleh",
+        "anchorTrackName": "In The Twilight"
+      }
+    },
+    {
+      "row": {
+        "style": "future_garage",
+        "artist": "Phaeleh",
+        "song": "Think About It",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/60/f9/e2/60f9e2c2-dec0-e991-f48a-2d9aec215b01/mzaf_15711678933434490837.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/bd/73/b2/bd73b2ab-692a-fed6-557b-77a17aeaaf51/0666017239026_Cover.jpg/600x600bb.jpg",
+        "release_date": "2011-08-01",
+        "duration_sec": "379.523",
+        "artist_genre": "future garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/in-the-twilight/592030120?i=592030128&uo=4",
+        "source_url": "https://music.apple.com/us/album/think-about-it/592030120?i=592031169&uo=4",
+        "recording_id": "apple_music:592031169",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "future_garage",
+        "artist": "Phaeleh",
+        "song": "Think About It",
+        "recordingUrl": "https://music.apple.com/us/album/think-about-it/592030120?i=592031169&uo=4",
+        "recordingId": "apple_music:592031169",
+        "provider": "apple_music",
+        "appleTrackId": "592031169",
+        "releaseTitle": "The Cold in You",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/60/f9/e2/60f9e2c2-dec0-e991-f48a-2d9aec215b01/mzaf_15711678933434490837.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/in-the-twilight/592030120?i=592030128&uo=4",
+        "evidenceLabel": "The Cold in You",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "592030120",
+        "appleArtistId": "330975339",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/think-about-it/592030120",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Phaeleh"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:10.077Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/60/f9/e2/60f9e2c2-dec0-e991-f48a-2d9aec215b01/mzaf_15711678933434490837.plus.aac.p.m4a",
+          "sha256": "82ea8e1ef66320f3cef5acf9e5bdd5b534485c7cfcd28615ee321f9e97ecfb9c",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000907,
+            "pcmBytes": 10584320
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "171a98ab144bf2341e1d10c277ac33872098fe6f4603d337b9382d6e3fb5e0aa",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.314427156005694,
+          "checkedAt": "2026-12-18T05:01:10.077Z",
+          "recordingId": "apple_music:592031169",
+          "artist": "Phaeleh",
+          "song": "Think About It",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/60/f9/e2/60f9e2c2-dec0-e991-f48a-2d9aec215b01/mzaf_15711678933434490837.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "94a6b79b148c27ecad05e4bfcb26032a125f7e807baabc657fcf1f0ddb909b6d",
+          "playbackRate": 3
+        },
+        "metadataSha256": "c5b69c4a6223dcc0068f6fe80cbf14fd404c3ef051dfa4742d18e3188a5a68ba",
+        "anchorRecordingId": "apple_music:592030128",
+        "anchorArtistName": "Phaeleh",
+        "anchorTrackName": "In The Twilight"
+      }
+    },
+    {
+      "row": {
+        "style": "future_garage",
+        "artist": "Phaeleh",
+        "song": "From a Distance",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/72/49/f0/7249f032-f1cc-5640-8dc0-689ea76d1912/mzaf_8341797702469685526.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/bd/73/b2/bd73b2ab-692a-fed6-557b-77a17aeaaf51/0666017239026_Cover.jpg/600x600bb.jpg",
+        "release_date": "2011-08-01",
+        "duration_sec": "314.389",
+        "artist_genre": "future garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/in-the-twilight/592030120?i=592030128&uo=4",
+        "source_url": "https://music.apple.com/us/album/from-a-distance/592030120?i=592031170&uo=4",
+        "recording_id": "apple_music:592031170",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "future_garage",
+        "artist": "Phaeleh",
+        "song": "From a Distance",
+        "recordingUrl": "https://music.apple.com/us/album/from-a-distance/592030120?i=592031170&uo=4",
+        "recordingId": "apple_music:592031170",
+        "provider": "apple_music",
+        "appleTrackId": "592031170",
+        "releaseTitle": "The Cold in You",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/72/49/f0/7249f032-f1cc-5640-8dc0-689ea76d1912/mzaf_8341797702469685526.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/in-the-twilight/592030120?i=592030128&uo=4",
+        "evidenceLabel": "The Cold in You",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "592030120",
+        "appleArtistId": "330975339",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/from-a-distance/592030120",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Phaeleh"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:12.025Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/72/49/f0/7249f032-f1cc-5640-8dc0-689ea76d1912/mzaf_8341797702469685526.plus.aac.p.m4a",
+          "sha256": "8f8ffbb3f6db2f75b31027f0861dc65647bae02719da9115d3af40eb8563a7d8",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000907,
+            "pcmBytes": 10584320
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "171a98ab144bf2341e1d10c277ac33872098fe6f4603d337b9382d6e3fb5e0aa",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.346005740998729,
+          "checkedAt": "2026-12-18T05:05:12.025Z",
+          "recordingId": "apple_music:592031170",
+          "artist": "Phaeleh",
+          "song": "From a Distance",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/72/49/f0/7249f032-f1cc-5640-8dc0-689ea76d1912/mzaf_8341797702469685526.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "803477b6bffd965ddf41d2bae969183f0facd5e25ba47eda0b7c40689c9fc7b4",
+          "playbackRate": 3
+        },
+        "metadataSha256": "c5b69c4a6223dcc0068f6fe80cbf14fd404c3ef051dfa4742d18e3188a5a68ba",
+        "anchorRecordingId": "apple_music:592030128",
+        "anchorArtistName": "Phaeleh",
+        "anchorTrackName": "In The Twilight"
+      }
+    },
+    {
+      "row": {
+        "style": "future_garage",
+        "artist": "Scuba",
+        "song": "Adrenalin",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d8/0c/2e/d80c2ea6-d1b4-d01a-ca65-3f30b215fc76/mzaf_890367055272492448.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Features2/v4/4f/88/75/4f887531-f7c1-3494-2d72-5bbfa7377bab/dj.romwnwsk.jpg/600x600bb.jpg",
+        "release_date": "2011-09-26",
+        "duration_sec": "492.882",
+        "artist_genre": "future garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/the-hope/611300031?i=611301128&uo=4",
+        "source_url": "https://music.apple.com/us/album/adrenalin/611300031?i=611300728&uo=4",
+        "recording_id": "apple_music:611300728",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "future_garage",
+        "artist": "Scuba",
+        "song": "Adrenalin",
+        "recordingUrl": "https://music.apple.com/us/album/adrenalin/611300031?i=611300728&uo=4",
+        "recordingId": "apple_music:611300728",
+        "provider": "apple_music",
+        "appleTrackId": "611300728",
+        "releaseTitle": "Update",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d8/0c/2e/d80c2ea6-d1b4-d01a-ca65-3f30b215fc76/mzaf_890367055272492448.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/the-hope/611300031?i=611301128&uo=4",
+        "evidenceLabel": "Update",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "611300031",
+        "appleArtistId": "220276686",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/adrenalin/611300031",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Scuba"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:56:02.276Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d8/0c/2e/d80c2ea6-d1b4-d01a-ca65-3f30b215fc76/mzaf_890367055272492448.plus.aac.p.m4a",
+          "sha256": "eadede2f32252c5d1f459307b6146863bc518daeb082658821c50f32dc2ab282",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c1c5664b2a11de98195e1f6dde7b1d65a2298fc48665397d4b4c11edb085ffad",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2163092270317266,
+          "checkedAt": "2026-12-18T04:56:02.276Z",
+          "recordingId": "apple_music:611300728",
+          "artist": "Scuba",
+          "song": "Adrenalin",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d8/0c/2e/d80c2ea6-d1b4-d01a-ca65-3f30b215fc76/mzaf_890367055272492448.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e4344d1ab75c6e1890573109068acbc17a3f5d023e3e84017e2fbc0a9eddd0c9",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f5c849aa114ebdbbfbead6d959440834f8104ba66ff8d11cd0300216cdbc9ad1",
+        "anchorRecordingId": "apple_music:611301128",
+        "anchorArtistName": "Scuba",
+        "anchorTrackName": "The Hope"
+      }
+    },
+    {
+      "row": {
+        "style": "future_garage",
+        "artist": "Scuba",
+        "song": "Ignition Key",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/bf/02/89/bf028951-549c-1efa-541a-5d12305ea55e/mzaf_9342957099905303021.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/93/00/e1/9300e15c-fd38-d352-b736-6f378a6a5683/5055317222442_Cover.jpg/600x600bb.jpg",
+        "release_date": "2012-02-27",
+        "duration_sec": "401.071",
+        "artist_genre": "future garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/july/763030912?i=763034900&uo=4",
+        "source_url": "https://music.apple.com/us/album/ignition-key/763030912?i=763034886&uo=4",
+        "recording_id": "apple_music:763034886",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "future_garage",
+        "artist": "Scuba",
+        "song": "Ignition Key",
+        "recordingUrl": "https://music.apple.com/us/album/ignition-key/763030912?i=763034886&uo=4",
+        "recordingId": "apple_music:763034886",
+        "provider": "apple_music",
+        "appleTrackId": "763034886",
+        "releaseTitle": "Personality",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/bf/02/89/bf028951-549c-1efa-541a-5d12305ea55e/mzaf_9342957099905303021.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/july/763030912?i=763034900&uo=4",
+        "evidenceLabel": "Personality",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "763030912",
+        "appleArtistId": "220276686",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/ignition-key/763030912",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Scuba"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:23.531Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/bf/02/89/bf028951-549c-1efa-541a-5d12305ea55e/mzaf_9342957099905303021.plus.aac.p.m4a",
+          "sha256": "1bbf2b6e1eb4b6d887b45311fef592170e2a027b98b4367cf78c8eb7db53559a",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9b7b32a38e22fcd3947572473c0411bb8fa911cfdfcbcf0a93525a619c4a7a92",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2211364030351946,
+          "checkedAt": "2026-12-18T05:01:23.531Z",
+          "recordingId": "apple_music:763034886",
+          "artist": "Scuba",
+          "song": "Ignition Key",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/bf/02/89/bf028951-549c-1efa-541a-5d12305ea55e/mzaf_9342957099905303021.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8d1ed1254089ec8173ad4e96a0ccc2b325fd7dd337311d46998e0c45c4b7edcb",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f5c849aa114ebdbbfbead6d959440834f8104ba66ff8d11cd0300216cdbc9ad1",
+        "anchorRecordingId": "apple_music:763034900",
+        "anchorArtistName": "Scuba",
+        "anchorTrackName": "July"
+      }
+    },
+    {
+      "row": {
+        "style": "future_garage",
+        "artist": "Scuba",
+        "song": "Underbelly",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/cd/4b/21/cd4b21d4-0b77-4f40-9827-37614588da82/mzaf_15011467724543484656.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/93/00/e1/9300e15c-fd38-d352-b736-6f378a6a5683/5055317222442_Cover.jpg/600x600bb.jpg",
+        "release_date": "2012-02-27",
+        "duration_sec": "318.19",
+        "artist_genre": "future garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/july/763030912?i=763034900&uo=4",
+        "source_url": "https://music.apple.com/us/album/underbelly/763030912?i=763034888&uo=4",
+        "recording_id": "apple_music:763034888",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "future_garage",
+        "artist": "Scuba",
+        "song": "Underbelly",
+        "recordingUrl": "https://music.apple.com/us/album/underbelly/763030912?i=763034888&uo=4",
+        "recordingId": "apple_music:763034888",
+        "provider": "apple_music",
+        "appleTrackId": "763034888",
+        "releaseTitle": "Personality",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/cd/4b/21/cd4b21d4-0b77-4f40-9827-37614588da82/mzaf_15011467724543484656.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/july/763030912?i=763034900&uo=4",
+        "evidenceLabel": "Personality",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "763030912",
+        "appleArtistId": "220276686",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/underbelly/763030912",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Scuba"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:32.191Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/cd/4b/21/cd4b21d4-0b77-4f40-9827-37614588da82/mzaf_15011467724543484656.plus.aac.p.m4a",
+          "sha256": "c240003d992ea29389add98f82ea8a42e9896b604b852dc39e3957c7deb69c74",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9b7b32a38e22fcd3947572473c0411bb8fa911cfdfcbcf0a93525a619c4a7a92",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.351859476000701,
+          "checkedAt": "2026-12-18T05:05:32.191Z",
+          "recordingId": "apple_music:763034888",
+          "artist": "Scuba",
+          "song": "Underbelly",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/cd/4b/21/cd4b21d4-0b77-4f40-9827-37614588da82/mzaf_15011467724543484656.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "07cb3ade34bd5ff2e3da010c2ef891d4be6efcc6e7e58d6cf99654e76cc20821",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f5c849aa114ebdbbfbead6d959440834f8104ba66ff8d11cd0300216cdbc9ad1",
+        "anchorRecordingId": "apple_music:763034900",
+        "anchorArtistName": "Scuba",
+        "anchorTrackName": "July"
+      }
+    },
+    {
+      "row": {
+        "style": "future_garage",
+        "artist": "FaltyDL",
+        "song": "New Haven",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4d/f0/25/4df025b6-8648-44ee-c6d3-dd2a27be9280/mzaf_15940015984787494937.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/a5/68/30/a56830f3-1f75-d555-6028-e8d4d3c4410b/5021392922294.jpg/600x600bb.jpg",
+        "release_date": "2014-07-26",
+        "duration_sec": "220.124",
+        "artist_genre": "future garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/some-jazz-shit/881064446?i=881064600&uo=4",
+        "source_url": "https://music.apple.com/gb/album/new-haven/881064446?i=881064509&uo=4",
+        "recording_id": "apple_music:881064509",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "future_garage",
+        "artist": "FaltyDL",
+        "song": "New Haven",
+        "recordingUrl": "https://music.apple.com/gb/album/new-haven/881064446?i=881064509&uo=4",
+        "recordingId": "apple_music:881064509",
+        "provider": "apple_music",
+        "appleTrackId": "881064509",
+        "releaseTitle": "In the Wild",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4d/f0/25/4df025b6-8648-44ee-c6d3-dd2a27be9280/mzaf_15940015984787494937.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/some-jazz-shit/881064446?i=881064600&uo=4",
+        "evidenceLabel": "In the Wild",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "881064446",
+        "appleArtistId": "264118511",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/new-haven/881064446",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "FaltyDL"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:13.591Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4d/f0/25/4df025b6-8648-44ee-c6d3-dd2a27be9280/mzaf_15940015984787494937.plus.aac.p.m4a",
+          "sha256": "37ed8b9c624c433553cbc2e89a8b6631588321ed346d4759a4bc09c1f668170a",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bf5998c52c536db9202627459efe26a54fe4c9cc6fed27017133e9d5094bb93c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2419644329979436,
+          "checkedAt": "2026-12-18T05:05:13.591Z",
+          "recordingId": "apple_music:881064509",
+          "artist": "FaltyDL",
+          "song": "New Haven",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4d/f0/25/4df025b6-8648-44ee-c6d3-dd2a27be9280/mzaf_15940015984787494937.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9baea6195aeae5effebb28865faa9fa18ef7130a29ad44bbc93f7ee277328f19",
+          "playbackRate": 3
+        },
+        "metadataSha256": "505042f8f569df15f69c2e0cf099c574b86b5b60c426ae874fae61695446c928",
+        "anchorRecordingId": "apple_music:881064600",
+        "anchorArtistName": "FaltyDL",
+        "anchorTrackName": "Some Jazz Shit"
+      }
+    },
+    {
+      "row": {
+        "style": "future_garage",
+        "artist": "Burial",
+        "song": "Rough Sleeper",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/a1/a2/c2/a1a2c294-487d-3a3f-e02f-8caa5a0feb6e/mzaf_6530537689194559440.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/74/20/e9/7420e949-3176-b6ee-2b1b-38a025ee8368/12151.jpg/600x600bb.jpg",
+        "release_date": "2012-12-15",
+        "duration_sec": "827.453",
+        "artist_genre": "future garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/truant/893702563?i=893702569&uo=4",
+        "source_url": "https://music.apple.com/us/album/rough-sleeper/893702563?i=893702570&uo=4",
+        "recording_id": "apple_music:893702570",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "future_garage",
+        "artist": "Burial",
+        "song": "Rough Sleeper",
+        "recordingUrl": "https://music.apple.com/us/album/rough-sleeper/893702563?i=893702570&uo=4",
+        "recordingId": "apple_music:893702570",
+        "provider": "apple_music",
+        "appleTrackId": "893702570",
+        "releaseTitle": "Truant - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/a1/a2/c2/a1a2c294-487d-3a3f-e02f-8caa5a0feb6e/mzaf_6530537689194559440.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/truant/893702563?i=893702569&uo=4",
+        "evidenceLabel": "Truant - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "893702563",
+        "appleArtistId": "468355684",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/rough-sleeper/893702563",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Burial"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:56:02.396Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/a1/a2/c2/a1a2c294-487d-3a3f-e02f-8caa5a0feb6e/mzaf_6530537689194559440.plus.aac.p.m4a",
+          "sha256": "1a0520b283b2ba3cd978251d80ff7c2ae4a7f60e8faa3a17085c911e251c846a",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a8fab037398f8ff5ad6ec8ab9ebddd99b316423306a978f85c042a15019c064f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3132692430229387,
+          "checkedAt": "2026-12-18T04:56:02.396Z",
+          "recordingId": "apple_music:893702570",
+          "artist": "Burial",
+          "song": "Rough Sleeper",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/a1/a2/c2/a1a2c294-487d-3a3f-e02f-8caa5a0feb6e/mzaf_6530537689194559440.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "05faf33662faf54b0e35c336b96cfceb9af96a6acb824d3424ef1305b1b85136",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f7c8b5cb336f5853656dd6d47fc1082a23fd51bdf8628204900c21cec71f2090",
+        "anchorRecordingId": "apple_music:893702569",
+        "anchorArtistName": "Burial",
+        "anchorTrackName": "Truant"
       }
     }
   ],

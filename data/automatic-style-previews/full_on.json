@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "full_on",
-  "checkedAt": "2026-12-18T03:22:01.504Z",
+  "checkedAt": "2026-12-18T04:59:15.847Z",
   "records": [
     {
       "row": {
@@ -3288,6 +3288,1122 @@
           "muted": true,
           "extraPlayCalls": 0,
           "receiptSha256": "6b4705b29af5631b56d6cadc6ed85a6caf07e92a9e9c572508d0cbbacb479ca9"
+        },
+        "metadataSha256": "fdc96657a16a0bbfaa1c62613845d896bdcde11c1d5114b7d21b9e44c0cf097e",
+        "anchorRecordingId": "apple_music:6780685846",
+        "anchorArtistName": "Deedrah",
+        "anchorTrackName": "Goa Sunrise"
+      }
+    },
+    {
+      "row": {
+        "style": "full_on",
+        "artist": "Earthspace",
+        "song": "As Above, So Below",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ac/00/d5/ac00d52d-0656-1e62-ea1a-dd2671aa0bf4/mzaf_11185076618482298095.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/21/89/68/218968b8-5d15-b27b-9d8d-a50b785a9291/cover.jpg/600x600bb.jpg",
+        "release_date": "2017-05-22",
+        "duration_sec": "424.11",
+        "artist_genre": "full on",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/no-rest-for-the-blast/1232690602?i=1232690610&uo=4",
+        "source_url": "https://music.apple.com/gb/album/as-above-so-below/1232690602?i=1232690606&uo=4",
+        "recording_id": "apple_music:1232690606",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "full_on",
+        "artist": "Earthspace",
+        "song": "As Above, So Below",
+        "recordingUrl": "https://music.apple.com/gb/album/as-above-so-below/1232690602?i=1232690606&uo=4",
+        "recordingId": "apple_music:1232690606",
+        "provider": "apple_music",
+        "appleTrackId": "1232690606",
+        "releaseTitle": "As Above So Below",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ac/00/d5/ac00d52d-0656-1e62-ea1a-dd2671aa0bf4/mzaf_11185076618482298095.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/no-rest-for-the-blast/1232690602?i=1232690610&uo=4",
+        "evidenceLabel": "As Above So Below",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1232690602",
+        "appleArtistId": "427251932",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/as-above-so-below/1232690602",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Earthspace"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:14.368Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ac/00/d5/ac00d52d-0656-1e62-ea1a-dd2671aa0bf4/mzaf_11185076618482298095.plus.aac.p.m4a",
+          "sha256": "9c7c5d2e2ee77b6b122094b1e122e0441a789cb1f42f7a52796fdff13ac51fe5",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.020998,
+            "pcmBytes": 10591408
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4566ec1ada9618396e5d8a021afcd87a30b93653c0e3b6eb1f3185775d688887",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.325308263025943,
+          "checkedAt": "2026-12-18T04:59:14.368Z",
+          "recordingId": "apple_music:1232690606",
+          "artist": "Earthspace",
+          "song": "As Above, So Below",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ac/00/d5/ac00d52d-0656-1e62-ea1a-dd2671aa0bf4/mzaf_11185076618482298095.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "060e95673e56d1f664e77209016b1045e8876be067082421b5baa5671244d8fd",
+          "playbackRate": 3
+        },
+        "metadataSha256": "fc9edab72123623db1ce34745237304d4b023808d774d1d32f16b3c5a6b6cd91",
+        "anchorRecordingId": "apple_music:1232690610",
+        "anchorArtistName": "Earthspace",
+        "anchorTrackName": "No Rest For The Blast"
+      }
+    },
+    {
+      "row": {
+        "style": "full_on",
+        "artist": "Skazi",
+        "song": "Vampire",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ee/52/5f/ee525f41-84c5-55cc-84b0-616f8a7d87d6/mzaf_2119221085042813629.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/06/86/95/068695f4-69c0-428d-5d37-bf5d2981069a/2000.jpg/600x600bb.jpg",
+        "release_date": "2006-06-21",
+        "duration_sec": "531.28",
+        "artist_genre": "full on",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/hit-n-run/1263827404?i=1263827409&uo=4",
+        "source_url": "https://music.apple.com/us/album/vampire/1263827404?i=1263827407&uo=4",
+        "recording_id": "apple_music:1263827407",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "full_on",
+        "artist": "Skazi",
+        "song": "Vampire",
+        "recordingUrl": "https://music.apple.com/us/album/vampire/1263827404?i=1263827407&uo=4",
+        "recordingId": "apple_music:1263827407",
+        "provider": "apple_music",
+        "appleTrackId": "1263827407",
+        "releaseTitle": "Total Anarchy",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ee/52/5f/ee525f41-84c5-55cc-84b0-616f8a7d87d6/mzaf_2119221085042813629.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/hit-n-run/1263827404?i=1263827409&uo=4",
+        "evidenceLabel": "Total Anarchy",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1263827404",
+        "appleArtistId": "60707545",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/vampire/1263827404",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Skazi"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:14.621Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ee/52/5f/ee525f41-84c5-55cc-84b0-616f8a7d87d6/mzaf_2119221085042813629.plus.aac.p.m4a",
+          "sha256": "58f2b5d08ba968db59c51dfb81e6b0ccb0ea64183ce7cf754b8e9e94452532b9",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "549984e98f40f566b3ffaa2f44ab0752003d25635b34515275e77260b69bfb8f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.309931435039556,
+          "checkedAt": "2026-12-18T04:59:14.621Z",
+          "recordingId": "apple_music:1263827407",
+          "artist": "Skazi",
+          "song": "Vampire",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ee/52/5f/ee525f41-84c5-55cc-84b0-616f8a7d87d6/mzaf_2119221085042813629.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "cf534cbb1d769f4aae43c5d1430068b254ab497815fde1cec6792c3d38e7aca3",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f2eece4b795c726fd3b06a5ce343d8b7eab7b278cee2ce00d3e3af83c8b9b9ad",
+        "anchorRecordingId": "apple_music:1263827409",
+        "anchorArtistName": "Skazi",
+        "anchorTrackName": "Hit 'N' Run"
+      }
+    },
+    {
+      "row": {
+        "style": "full_on",
+        "artist": "Menog",
+        "song": "HeartBeat",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/33/ba/67/33ba67d8-e196-5a2a-9597-f332572b95a5/mzaf_1999306717976699042.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/92/d2/55/92d2559e-659e-b4f4-be9a-8eb7ed8e3f6b/cover.jpg/600x600bb.jpg",
+        "release_date": "2019-10-21",
+        "duration_sec": "459.718",
+        "artist_genre": "full on",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/party-animal-farm/1481855147?i=1481855148&uo=4",
+        "source_url": "https://music.apple.com/us/album/heartbeat/1481855147?i=1481855153&uo=4",
+        "recording_id": "apple_music:1481855153",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "full_on",
+        "artist": "Menog",
+        "song": "HeartBeat",
+        "recordingUrl": "https://music.apple.com/us/album/heartbeat/1481855147?i=1481855153&uo=4",
+        "recordingId": "apple_music:1481855153",
+        "provider": "apple_music",
+        "appleTrackId": "1481855153",
+        "releaseTitle": "Party Animal Farm",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/33/ba/67/33ba67d8-e196-5a2a-9597-f332572b95a5/mzaf_1999306717976699042.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/party-animal-farm/1481855147?i=1481855148&uo=4",
+        "evidenceLabel": "Party Animal Farm",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1481855147",
+        "appleArtistId": "56717163",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/heartbeat/1481855147",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Menog"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:12.730Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/33/ba/67/33ba67d8-e196-5a2a-9597-f332572b95a5/mzaf_1999306717976699042.plus.aac.p.m4a",
+          "sha256": "7228eb7b3f85b722da377595de72971ce0440d92f0b8adbeac941c32d79e5688",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.01678,
+            "pcmBytes": 10589920
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "def7daaecd7e9b5aa9644faf3a459d7b5ac6c1562ed50ce56ba6d0e0672e47c0",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2776116139820495,
+          "checkedAt": "2026-12-18T04:59:12.730Z",
+          "recordingId": "apple_music:1481855153",
+          "artist": "Menog",
+          "song": "HeartBeat",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/33/ba/67/33ba67d8-e196-5a2a-9597-f332572b95a5/mzaf_1999306717976699042.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "245fc488c02951b4e936659cd372c1b3615e0bf9d60f5d795fd41c6f2dc9fd96",
+          "playbackRate": 3
+        },
+        "metadataSha256": "53a23ccead488c762953a791c0ca58d7d9577506be04d54d444e16a1e452cc18",
+        "anchorRecordingId": "apple_music:1481855148",
+        "anchorArtistName": "Menog",
+        "anchorTrackName": "Party Animal Farm"
+      }
+    },
+    {
+      "row": {
+        "style": "full_on",
+        "artist": "Sesto Sento",
+        "song": "Rollercoaster",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/3f/fb/d1/3ffbd1f2-43af-4416-6556-30a8dcf91599/mzaf_13978810363905257603.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/03/c1/d9/03c1d9df-7fb4-517e-dda6-84180f183491/5414582981902.jpg/600x600bb.jpg",
+        "release_date": "2006-02-28",
+        "duration_sec": "393.52",
+        "artist_genre": "full on",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/people/1496621068?i=1496621075&uo=4",
+        "source_url": "https://music.apple.com/us/album/rollercoaster/1496621068?i=1496621070&uo=4",
+        "recording_id": "apple_music:1496621070",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "full_on",
+        "artist": "Sesto Sento",
+        "song": "Rollercoaster",
+        "recordingUrl": "https://music.apple.com/us/album/rollercoaster/1496621068?i=1496621070&uo=4",
+        "recordingId": "apple_music:1496621070",
+        "provider": "apple_music",
+        "appleTrackId": "1496621070",
+        "releaseTitle": "Come Together (2006)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/3f/fb/d1/3ffbd1f2-43af-4416-6556-30a8dcf91599/mzaf_13978810363905257603.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/people/1496621068?i=1496621075&uo=4",
+        "evidenceLabel": "Come Together (2006)",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1496621068",
+        "appleArtistId": "83338404",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/rollercoaster/1496621068",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sesto Sento"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:12.007Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/3f/fb/d1/3ffbd1f2-43af-4416-6556-30a8dcf91599/mzaf_13978810363905257603.plus.aac.p.m4a",
+          "sha256": "a21e6b486614333cd00203eae4f0fd7e815762917eb6c3440977ad89aff105e2",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c4bd97e1fec870f730a95a1de9b779bd1d34a4f262d0825768e9b8f8a59c1394",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.145050055983564,
+          "checkedAt": "2026-12-18T04:59:12.007Z",
+          "recordingId": "apple_music:1496621070",
+          "artist": "Sesto Sento",
+          "song": "Rollercoaster",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/3f/fb/d1/3ffbd1f2-43af-4416-6556-30a8dcf91599/mzaf_13978810363905257603.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6b62ce0088fa044df098b5e5a0e60e820d78570437ab8c3d8f9b0a57eba72507",
+          "playbackRate": 3
+        },
+        "metadataSha256": "e64c6be5162e5f70d47a7a26df9d29cca78e36cbe2e7dc033cdaefa395b982ca",
+        "anchorRecordingId": "apple_music:1496621075",
+        "anchorArtistName": "Sesto Sento",
+        "anchorTrackName": "People"
+      }
+    },
+    {
+      "row": {
+        "style": "full_on",
+        "artist": "Tropical Bleyage",
+        "song": "Ether",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/cc/98/90/cc9890e1-33ba-1975-d3e6-6fd4b8dfd44b/mzaf_1546602202891769765.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/87/e2/5b/87e25b80-f419-51d1-1f93-3a1f88ed5734/cover.jpg/600x600bb.jpg",
+        "release_date": "2020-03-16",
+        "duration_sec": "523.034",
+        "artist_genre": "full on",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/world-meter/1504299304?i=1504299616&uo=4",
+        "source_url": "https://music.apple.com/us/album/ether/1504299304?i=1504299607&uo=4",
+        "recording_id": "apple_music:1504299607",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "full_on",
+        "artist": "Tropical Bleyage",
+        "song": "Ether",
+        "recordingUrl": "https://music.apple.com/us/album/ether/1504299304?i=1504299607&uo=4",
+        "recordingId": "apple_music:1504299607",
+        "provider": "apple_music",
+        "appleTrackId": "1504299607",
+        "releaseTitle": "4 You",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/cc/98/90/cc9890e1-33ba-1975-d3e6-6fd4b8dfd44b/mzaf_1546602202891769765.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/world-meter/1504299304?i=1504299616&uo=4",
+        "evidenceLabel": "4 You",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1504299304",
+        "appleArtistId": "424800013",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/ether/1504299304",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Tropical Bleyage"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:14.950Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/cc/98/90/cc9890e1-33ba-1975-d3e6-6fd4b8dfd44b/mzaf_1546602202891769765.plus.aac.p.m4a",
+          "sha256": "96a0f23122ec1a655e9a7292835834f1d798a18fbe819e8ffbb0dd3e983f81ac",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "985976ce7230bd4e146d55d1af47cdc0bc4c3570af080a1552655579c3a7f634",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2855786259910973,
+          "checkedAt": "2026-12-18T04:59:14.950Z",
+          "recordingId": "apple_music:1504299607",
+          "artist": "Tropical Bleyage",
+          "song": "Ether",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/cc/98/90/cc9890e1-33ba-1975-d3e6-6fd4b8dfd44b/mzaf_1546602202891769765.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "586aaae09942e8bbc81839df491dc26fcbbf7d337f3910c66616383210006eef",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f0d8178c4bf379860789aefce2d838fb323e903229623d9975fcd5b573aa12ee",
+        "anchorRecordingId": "apple_music:1504299616",
+        "anchorArtistName": "Tropical Bleyage",
+        "anchorTrackName": "World Meter"
+      }
+    },
+    {
+      "row": {
+        "style": "full_on",
+        "artist": "X-Noize",
+        "song": "Mental Note",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/1e/33/db/1e33db04-24e3-8a5c-d0fc-8200cfc61503/mzaf_11989353828309046786.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/e0/da/ba/e0dababd-0a66-659c-1627-2c1cdc841cb7/cover.jpg/600x600bb.jpg",
+        "release_date": "2004-11-01",
+        "duration_sec": "442.99",
+        "artist_genre": "full on",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/let-yourself-go-feat-tom-c/1514376350?i=1514376360&uo=4",
+        "source_url": "https://music.apple.com/gb/album/mental-note/1514376350?i=1514376351&uo=4",
+        "recording_id": "apple_music:1514376351",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "full_on",
+        "artist": "X-Noize",
+        "song": "Mental Note",
+        "recordingUrl": "https://music.apple.com/gb/album/mental-note/1514376350?i=1514376351&uo=4",
+        "recordingId": "apple_music:1514376351",
+        "provider": "apple_music",
+        "appleTrackId": "1514376351",
+        "releaseTitle": "Old School Singles 2004-2006, Retro, Vol. 2",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/1e/33/db/1e33db04-24e3-8a5c-d0fc-8200cfc61503/mzaf_11989353828309046786.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/let-yourself-go-feat-tom-c/1514376350?i=1514376360&uo=4",
+        "evidenceLabel": "Old School Singles 2004-2006, Retro, Vol. 2",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1514376350",
+        "appleArtistId": "118047545",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/mental-note/1514376350",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "X-Noize"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:12.110Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/1e/33/db/1e33db04-24e3-8a5c-d0fc-8200cfc61503/mzaf_11989353828309046786.plus.aac.p.m4a",
+          "sha256": "b4ee4d8dbfe3241ecb1f489901a38a6905c56c6d4ec30f23b4dacc8fe0a2fca5",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7bf7569bf8ba32009628c12803ea209c5a8686216b1169fbfafd7a6f4fbd6644",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2002792839805445,
+          "checkedAt": "2026-12-18T04:59:12.110Z",
+          "recordingId": "apple_music:1514376351",
+          "artist": "X-Noize",
+          "song": "Mental Note",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/1e/33/db/1e33db04-24e3-8a5c-d0fc-8200cfc61503/mzaf_11989353828309046786.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4c9f06ee2a1d6b73befa79fc6ec95dffb01f992f0084572f658d73c8b82b4c69",
+          "playbackRate": 3
+        },
+        "metadataSha256": "575cbb828eee1485b89aea7d2dbc7649a77f76a5e661445437988d35cf08a332",
+        "anchorRecordingId": "apple_music:1514376360",
+        "anchorArtistName": "X-Noize",
+        "anchorTrackName": "Let Yourself Go"
+      }
+    },
+    {
+      "row": {
+        "style": "full_on",
+        "artist": "Digicult",
+        "song": "Marigold",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/a9/b4/6b/a9b46b04-20ba-20b8-41ec-0a86edfaff41/mzaf_10755927282043342665.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/3d/d5/22/3dd5228b-f138-ef3f-1a5a-415472691bb6/cover.jpg/600x600bb.jpg",
+        "release_date": "2022-12-16",
+        "duration_sec": "489.183",
+        "artist_genre": "full on",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/full-on-fantasy/1654996283?i=1654996287&uo=4",
+        "source_url": "https://music.apple.com/gb/album/marigold/1654996283?i=1654996284&uo=4",
+        "recording_id": "apple_music:1654996284",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "full_on",
+        "artist": "Digicult",
+        "song": "Marigold",
+        "recordingUrl": "https://music.apple.com/gb/album/marigold/1654996283?i=1654996284&uo=4",
+        "recordingId": "apple_music:1654996284",
+        "provider": "apple_music",
+        "appleTrackId": "1654996284",
+        "releaseTitle": "Full On Fantasy",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/a9/b4/6b/a9b46b04-20ba-20b8-41ec-0a86edfaff41/mzaf_10755927282043342665.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/full-on-fantasy/1654996283?i=1654996287&uo=4",
+        "evidenceLabel": "Full On Fantasy",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1654996283",
+        "appleArtistId": "190941359",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/marigold/1654996283",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Digicult"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:14.889Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/a9/b4/6b/a9b46b04-20ba-20b8-41ec-0a86edfaff41/mzaf_10755927282043342665.plus.aac.p.m4a",
+          "sha256": "b906df566afdd187297c7e455b8cf57cb1075939181e9e7479474efb627a8d3c",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2df16b309c5bccc44b9f3818654aafee35194f0a7c0d501096495f37da9e7c03",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.333253617001461,
+          "checkedAt": "2026-12-18T04:59:14.889Z",
+          "recordingId": "apple_music:1654996284",
+          "artist": "Digicult",
+          "song": "Marigold",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/a9/b4/6b/a9b46b04-20ba-20b8-41ec-0a86edfaff41/mzaf_10755927282043342665.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d4fdd577b1f2e57b68d9f95974dcf037eb11d1f2339c4aedf3c1ce6c54ce413a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "b4ab44130d3ead855551b139bdc96ef7eadb3236ab3371bce455a7b647926232",
+        "anchorRecordingId": "apple_music:1654996287",
+        "anchorArtistName": "Digicult",
+        "anchorTrackName": "Full On Fantasy"
+      }
+    },
+    {
+      "row": {
+        "style": "full_on",
+        "artist": "GMS",
+        "song": "Dance of the Warthog",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/18/34/18/1834183f-a6af-a211-4574-228b0c0db1e3/mzaf_4103473023500223869.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ae/d4/28/aed42870-e64e-4c1a-1315-3ab96fad215f/881034009852_cover.jpg/600x600bb.jpg",
+        "release_date": "2005-01-01",
+        "duration_sec": "504.84",
+        "artist_genre": "full on",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/rounders/1729862413?i=1729862414&uo=4",
+        "source_url": "https://music.apple.com/gb/album/dance-of-the-warthog/1729862413?i=1729862415&uo=4",
+        "recording_id": "apple_music:1729862415",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "full_on",
+        "artist": "GMS",
+        "song": "Dance of the Warthog",
+        "recordingUrl": "https://music.apple.com/gb/album/dance-of-the-warthog/1729862413?i=1729862415&uo=4",
+        "recordingId": "apple_music:1729862415",
+        "provider": "apple_music",
+        "appleTrackId": "1729862415",
+        "releaseTitle": "Emergency Broadcast System",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/18/34/18/1834183f-a6af-a211-4574-228b0c0db1e3/mzaf_4103473023500223869.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/rounders/1729862413?i=1729862414&uo=4",
+        "evidenceLabel": "Emergency Broadcast System",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1729862413",
+        "appleArtistId": "90320502",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/dance-of-the-warthog/1729862413",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "GMS"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:15.847Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/18/34/18/1834183f-a6af-a211-4574-228b0c0db1e3/mzaf_4103473023500223869.plus.aac.p.m4a",
+          "sha256": "d3060ad93ea52c037853a64bb78201362d2866a72677f2294a34637ab68d6730",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "51d4827b7dc02d18efb5b16435002a6489e3bdb5f86b512ce6c8fb2d55f7e060",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1552595789803473,
+          "checkedAt": "2026-12-18T04:59:15.847Z",
+          "recordingId": "apple_music:1729862415",
+          "artist": "GMS",
+          "song": "Dance of the Warthog",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/18/34/18/1834183f-a6af-a211-4574-228b0c0db1e3/mzaf_4103473023500223869.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "428f8436fdb59bb7c870385d089c131023ffebf82753cac3f92fbecb731858e1",
+          "playbackRate": 3
+        },
+        "metadataSha256": "5e371facda51edcd0a804b48c5d55d83f94dee2c67c782fbc55996c6e657c782",
+        "anchorRecordingId": "apple_music:1729862414",
+        "anchorArtistName": "GMS",
+        "anchorTrackName": "Rounders"
+      }
+    },
+    {
+      "row": {
+        "style": "full_on",
+        "artist": "Hypnoise",
+        "song": "Space Time Singularity",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/3d/b2/b6/3db2b625-3965-5d11-4401-352b64043e5f/mzaf_5088928059427650816.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/06/fe/b3/06feb311-c3ea-f0ae-adb7-a57d207fccf6/192641086335_cover.jpg/600x600bb.jpg",
+        "release_date": "2018-05-14",
+        "duration_sec": "464.895",
+        "artist_genre": "full on",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/dance-among-the-spirits/1730605872?i=1730606208&uo=4",
+        "source_url": "https://music.apple.com/gb/album/space-time-singularity/1730605872?i=1730605873&uo=4",
+        "recording_id": "apple_music:1730605873",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "full_on",
+        "artist": "Hypnoise",
+        "song": "Space Time Singularity",
+        "recordingUrl": "https://music.apple.com/gb/album/space-time-singularity/1730605872?i=1730605873&uo=4",
+        "recordingId": "apple_music:1730605873",
+        "provider": "apple_music",
+        "appleTrackId": "1730605873",
+        "releaseTitle": "Dance Among the Spirits",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/3d/b2/b6/3db2b625-3965-5d11-4401-352b64043e5f/mzaf_5088928059427650816.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/dance-among-the-spirits/1730605872?i=1730606208&uo=4",
+        "evidenceLabel": "Dance Among the Spirits",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1730605872",
+        "appleArtistId": "345014467",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/space-time-singularity/1730605872",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Hypnoise"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:11.466Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/3d/b2/b6/3db2b625-3965-5d11-4401-352b64043e5f/mzaf_5088928059427650816.plus.aac.p.m4a",
+          "sha256": "d752ff8e0f370abf8383adb6a1957b36054566a1d0bbc5a34cd34731bcf163ba",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e632c88fa3a95048033cc6cfd2ac86b7a5bc19a1436aa28a05a126f2e6ce7f52",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3008590629977386,
+          "checkedAt": "2026-12-18T04:59:11.466Z",
+          "recordingId": "apple_music:1730605873",
+          "artist": "Hypnoise",
+          "song": "Space Time Singularity",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/3d/b2/b6/3db2b625-3965-5d11-4401-352b64043e5f/mzaf_5088928059427650816.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5343cf7fbeb51c4343d281877ef8f4878d9a6d1a89d55432ae3afdeb2b97c102",
+          "playbackRate": 3
+        },
+        "metadataSha256": "fdc96657a16a0bbfaa1c62613845d896bdcde11c1d5114b7d21b9e44c0cf097e",
+        "anchorRecordingId": "apple_music:1730606208",
+        "anchorArtistName": "Hypnoise",
+        "anchorTrackName": "Dance Among the Spirits"
+      }
+    },
+    {
+      "row": {
+        "style": "full_on",
+        "artist": "Vibe Tribe",
+        "song": "Funky",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/f0/83/e1/f083e1f3-90f8-51fc-6add-77a539699d92/mzaf_15236869173060740744.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/12/32/5f/12325fed-1774-fde8-6360-268143dc8786/8718723071536_cover.jpg/600x600bb.jpg",
+        "release_date": "2005-02-01",
+        "duration_sec": "425.867",
+        "artist_genre": "full on",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/stringadelic/1730769205?i=1730769212&uo=4",
+        "source_url": "https://music.apple.com/us/album/funky/1730769205?i=1730769208&uo=4",
+        "recording_id": "apple_music:1730769208",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "full_on",
+        "artist": "Vibe Tribe",
+        "song": "Funky",
+        "recordingUrl": "https://music.apple.com/us/album/funky/1730769205?i=1730769208&uo=4",
+        "recordingId": "apple_music:1730769208",
+        "provider": "apple_music",
+        "appleTrackId": "1730769208",
+        "releaseTitle": "Melodrama",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/f0/83/e1/f083e1f3-90f8-51fc-6add-77a539699d92/mzaf_15236869173060740744.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/stringadelic/1730769205?i=1730769212&uo=4",
+        "evidenceLabel": "Melodrama",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1730769205",
+        "appleArtistId": "41710974",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/funky/1730769205",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Vibe Tribe"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:09.919Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/f0/83/e1/f083e1f3-90f8-51fc-6add-77a539699d92/mzaf_15236869173060740744.plus.aac.p.m4a",
+          "sha256": "ea82965b89045d9944cded66519952189a9da857da296a60df9f2a0b631baf57",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a1d478ba167c5deb7f1f0a7486047315340b06a22faa3ebaf18b43557708e31d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.23384469302419,
+          "checkedAt": "2026-12-18T04:59:09.919Z",
+          "recordingId": "apple_music:1730769208",
+          "artist": "Vibe Tribe",
+          "song": "Funky",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/f0/83/e1/f083e1f3-90f8-51fc-6add-77a539699d92/mzaf_15236869173060740744.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "27c25ee87c6c3a8100cbcc3e44605b67a2de6e71d562f05c92bcb70bfd6f3361",
+          "playbackRate": 3
+        },
+        "metadataSha256": "9fe0a46a48554059f9e147577ac98cc464fb903f9c459450105ace9a2da9f670",
+        "anchorRecordingId": "apple_music:1730769212",
+        "anchorArtistName": "Vibe Tribe",
+        "anchorTrackName": "Stringadelic"
+      }
+    },
+    {
+      "row": {
+        "style": "full_on",
+        "artist": "Rinkadink",
+        "song": "Anyone Seen Bender?",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e3/6a/6a/e36a6a1a-bd62-8820-c5da-68280f735d32/mzaf_16854311292913619522.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/95/b6/32/95b6322c-21b6-3d12-c78c-67cf1994418b/cover.jpg/600x600bb.jpg",
+        "release_date": "2004-02-23",
+        "duration_sec": "353.613",
+        "artist_genre": "full on",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/marauder/1840465935?i=1840465949&uo=4",
+        "source_url": "https://music.apple.com/gb/album/anyone-seen-bender/1840465935?i=1840465940&uo=4",
+        "recording_id": "apple_music:1840465940",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "full_on",
+        "artist": "Rinkadink",
+        "song": "Anyone Seen Bender?",
+        "recordingUrl": "https://music.apple.com/gb/album/anyone-seen-bender/1840465935?i=1840465940&uo=4",
+        "recordingId": "apple_music:1840465940",
+        "provider": "apple_music",
+        "appleTrackId": "1840465940",
+        "releaseTitle": "Masters of Psytrance, Vol. 15",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e3/6a/6a/e36a6a1a-bd62-8820-c5da-68280f735d32/mzaf_16854311292913619522.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/marauder/1840465935?i=1840465949&uo=4",
+        "evidenceLabel": "Masters of Psytrance, Vol. 15",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1840465935",
+        "appleArtistId": "68896351",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/anyone-seen-bender/1840465935",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Rinkadink"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:08.827Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e3/6a/6a/e36a6a1a-bd62-8820-c5da-68280f735d32/mzaf_16854311292913619522.plus.aac.p.m4a",
+          "sha256": "c1ac75370841abf45a08f9ec4fa5b69ce2a7d11155545c24201de6d0ba442d9c",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000907,
+            "pcmBytes": 10584320
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "400d815d9b661894b5e9356b2c2c072de3aeed0cef5a82a749c907f836b68c0f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3177787980233435,
+          "checkedAt": "2026-12-18T04:59:08.827Z",
+          "recordingId": "apple_music:1840465940",
+          "artist": "Rinkadink",
+          "song": "Anyone Seen Bender?",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e3/6a/6a/e36a6a1a-bd62-8820-c5da-68280f735d32/mzaf_16854311292913619522.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a3b1aa54f5cba8bdb1774a114c68f5cbf7a4fad393d1f24660dc5246a53b7572",
+          "playbackRate": 3
+        },
+        "metadataSha256": "35892a680a29c8da6a10bc37204d197f0cdee2e8bc77701b19aff2a461cfd6e2",
+        "anchorRecordingId": "apple_music:1840465949",
+        "anchorArtistName": "Rinkadink",
+        "anchorTrackName": "Marauder"
+      }
+    },
+    {
+      "row": {
+        "style": "full_on",
+        "artist": "Deedrah",
+        "song": "Waveburner",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/40/fa/47/40fa478f-4b47-2db4-2d8b-b026cf576ffe/mzaf_15458427317395878816.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/98/15/c2/9815c255-b3f9-5b26-a13b-2917b41256bd/881034013767_cover.jpg/600x600bb.jpg",
+        "release_date": "2003-11-01",
+        "duration_sec": "460.24",
+        "artist_genre": "full on",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/goa-sunrise/6780685843?i=6780685846&uo=4",
+        "source_url": "https://music.apple.com/gb/album/waveburner/6780685843?i=6780685847&uo=4",
+        "recording_id": "apple_music:6780685847",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "full_on",
+        "artist": "Deedrah",
+        "song": "Waveburner",
+        "recordingUrl": "https://music.apple.com/gb/album/waveburner/6780685843?i=6780685847&uo=4",
+        "recordingId": "apple_music:6780685847",
+        "provider": "apple_music",
+        "appleTrackId": "6780685847",
+        "releaseTitle": "Body & Soul",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/40/fa/47/40fa478f-4b47-2db4-2d8b-b026cf576ffe/mzaf_15458427317395878816.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/goa-sunrise/6780685843?i=6780685846&uo=4",
+        "evidenceLabel": "Body & Soul",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6780685843",
+        "appleArtistId": "90321205",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/waveburner/6780685843",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Deedrah"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:11.644Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/40/fa/47/40fa478f-4b47-2db4-2d8b-b026cf576ffe/mzaf_15458427317395878816.plus.aac.p.m4a",
+          "sha256": "bcf3f5353722a17a6e2f8ad313bcc01babe7b499d3dd233d076e83f94abca4ab",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "53f52914fe97bed68342e2a14749f77c9bbf02694f0b9a9d4ef815253f960864",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.340364405019925,
+          "checkedAt": "2026-12-18T04:59:11.644Z",
+          "recordingId": "apple_music:6780685847",
+          "artist": "Deedrah",
+          "song": "Waveburner",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/40/fa/47/40fa478f-4b47-2db4-2d8b-b026cf576ffe/mzaf_15458427317395878816.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "78ca7943253a219d145226fd8e8b8eda529e04327f836b08d5009de06c002cd5",
+          "playbackRate": 3
         },
         "metadataSha256": "fdc96657a16a0bbfaa1c62613845d896bdcde11c1d5114b7d21b9e44c0cf097e",
         "anchorRecordingId": "apple_music:6780685846",

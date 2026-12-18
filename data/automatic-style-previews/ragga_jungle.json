@@ -1694,12 +1694,192 @@
         },
         "metadataSha256": "d9e2608ddd832a187c19e50ca04e1b42568079fa0df39611203815e305d0d0e2"
       }
+    },
+    {
+      "row": {
+        "style": "ragga_jungle",
+        "artist": "Everex",
+        "song": "Ragga Jungle",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/53/0a/1f/530a1fd5-1de7-828f-bf0e-8beda9c95118/mzaf_17643416895953992836.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/cc/e6/40/cce6400e-6ba5-61c0-318e-a42792133e5c/cover.jpg/600x600bb.jpg",
+        "release_date": "2018-12-24",
+        "duration_sec": "214.927",
+        "artist_genre": "ragga jungle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/ragga-jungle/1443628074",
+        "source_url": "https://music.apple.com/us/album/ragga-jungle/1443628074?i=1443628075&uo=4",
+        "recording_id": "apple_music:1443628075",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ragga_jungle",
+        "artist": "Everex",
+        "song": "Ragga Jungle",
+        "recordingUrl": "https://music.apple.com/us/album/ragga-jungle/1443628074?i=1443628075&uo=4",
+        "recordingId": "apple_music:1443628075",
+        "provider": "apple_music",
+        "appleTrackId": "1443628075",
+        "releaseTitle": "Ragga Jungle - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/53/0a/1f/530a1fd5-1de7-828f-bf0e-8beda9c95118/mzaf_17643416895953992836.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/ragga-jungle/1443628074",
+        "evidenceLabel": "Apple Music · Ragga Jungle - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1443628074",
+        "appleArtistId": "1064770178",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/ragga-jungle/1443628074",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Everex"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:14:23.293Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/53/0a/1f/530a1fd5-1de7-828f-bf0e-8beda9c95118/mzaf_17643416895953992836.plus.aac.p.m4a",
+          "sha256": "24e3c392276317c7b69eff8c35a1da40e742c43691450e7e445beaf5724fe6b8",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b094572d4b6fbf66a50e18fa597f0c6fb0f73c7c7e170d9e2108fa33f2df4efa",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3718319150105733,
+          "checkedAt": "2026-12-18T05:14:23.293Z",
+          "recordingId": "apple_music:1443628075",
+          "artist": "Everex",
+          "song": "Ragga Jungle",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/53/0a/1f/530a1fd5-1de7-828f-bf0e-8beda9c95118/mzaf_17643416895953992836.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "21e53ae1759f2a9a4082f2ef913c3807db07f1bea910373470dab39eaeb67fa0",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d9e2608ddd832a187c19e50ca04e1b42568079fa0df39611203815e305d0d0e2"
+      }
+    },
+    {
+      "row": {
+        "style": "ragga_jungle",
+        "artist": "Fully Hype Records",
+        "song": "Rudebwoy Vibes",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4d/07/60/4d0760ca-4d4b-3148-091d-09567581acbd/mzaf_1347545436940476982.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/02/dc/10/02dc10ed-2216-6bd0-214b-5a990f45fa45/artwork.jpg/600x600bb.jpg",
+        "release_date": "2025-07-31",
+        "duration_sec": "202.44",
+        "artist_genre": "ragga jungle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/rudebwoy-vibes/1830416156",
+        "source_url": "https://music.apple.com/us/album/rudebwoy-vibes/1830416156?i=1830416158&uo=4",
+        "recording_id": "apple_music:1830416158",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ragga_jungle",
+        "artist": "Fully Hype Records",
+        "song": "Rudebwoy Vibes",
+        "recordingUrl": "https://music.apple.com/us/album/rudebwoy-vibes/1830416156?i=1830416158&uo=4",
+        "recordingId": "apple_music:1830416158",
+        "provider": "apple_music",
+        "appleTrackId": "1830416158",
+        "releaseTitle": "Ragga Jungle 2025 Anthems",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4d/07/60/4d0760ca-4d4b-3148-091d-09567581acbd/mzaf_1347545436940476982.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/rudebwoy-vibes/1830416156",
+        "evidenceLabel": "Apple Music · Ragga Jungle 2025 Anthems",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1830416156",
+        "appleArtistId": "1826577780",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/us/album/rudebwoy-vibes/1830416156",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Fully Hype Records"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:14:28.302Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4d/07/60/4d0760ca-4d4b-3148-091d-09567581acbd/mzaf_1347545436940476982.plus.aac.p.m4a",
+          "sha256": "319478023c038ee1f3321fe4599b01634ccc5aec79761abb529a56a814537ad2",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "fedb18bab68ecb84761750d8bee4431cea7011ec80f40c2a284402f260cb6815",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.198058692988717,
+          "checkedAt": "2026-12-18T05:14:28.302Z",
+          "recordingId": "apple_music:1830416158",
+          "artist": "Fully Hype Records",
+          "song": "Rudebwoy Vibes",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4d/07/60/4d0760ca-4d4b-3148-091d-09567581acbd/mzaf_1347545436940476982.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8ffede33898c4bba2d40661ac24e46526ba6f2ca3803b53884ea1f0dfeecb7da",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d9e2608ddd832a187c19e50ca04e1b42568079fa0df39611203815e305d0d0e2"
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-18T03:25:33.238Z",
+  "checkedAt": "2026-12-18T05:14:28.302Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:6774849952",

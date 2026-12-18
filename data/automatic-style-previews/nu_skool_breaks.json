@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "nu_skool_breaks",
-  "checkedAt": "2026-12-18T03:26:14.611Z",
+  "checkedAt": "2026-12-18T05:19:35.878Z",
   "records": [
     {
       "row": {
@@ -2098,6 +2098,2232 @@
           "muted": true,
           "extraPlayCalls": 0,
           "receiptSha256": "358dd9fa551e080d3da02751776686175137018e12983e01990da344678a617f"
+        },
+        "metadataSha256": "a8814355398ac0a92facab4cbb97cd44a0506b2c64b9fd73fe52fa965385bca8",
+        "anchorRecordingId": "apple_music:973184021",
+        "anchorArtistName": "Stanton Warriors",
+        "anchorTrackName": "Shoot Me Down"
+      }
+    },
+    {
+      "row": {
+        "style": "nu_skool_breaks",
+        "artist": "Stanton Warriors",
+        "song": "So Sweet",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/59/ff/95/59ff9560-9550-357f-d37a-398cf072573a/mzaf_17385841648776753835.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music60/v4/aa/30/77/aa307784-bfd7-54e6-2db6-c77273ece2f8/mzm.vxkysamm.jpg/600x600bb.jpg",
+        "release_date": "2015-09-11",
+        "duration_sec": "201.337",
+        "artist_genre": "nu skool breaks",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/dawn-feat-janai/1032588761?i=1032588843&uo=4",
+        "source_url": "https://music.apple.com/us/album/so-sweet/1032588761?i=1032588844&uo=4",
+        "recording_id": "apple_music:1032588844",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "nu_skool_breaks",
+        "artist": "Stanton Warriors",
+        "song": "So Sweet",
+        "recordingUrl": "https://music.apple.com/us/album/so-sweet/1032588761?i=1032588844&uo=4",
+        "recordingId": "apple_music:1032588844",
+        "provider": "apple_music",
+        "appleTrackId": "1032588844",
+        "releaseTitle": "Rebel Bass",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/59/ff/95/59ff9560-9550-357f-d37a-398cf072573a/mzaf_17385841648776753835.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/dawn-feat-janai/1032588761?i=1032588843&uo=4",
+        "evidenceLabel": "Rebel Bass",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1032588761",
+        "appleArtistId": "72559818",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/so-sweet/1032588761",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Stanton Warriors"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:04:21.397Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/59/ff/95/59ff9560-9550-357f-d37a-398cf072573a/mzaf_17385841648776753835.plus.aac.p.m4a",
+          "sha256": "0a4b39f798384e1c13bda46a5ff708096ea08075f4f5e93a52baf9279edc0a27",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "88573dc4905da84443762deb7c3fc5b6f696542da07776c5a2fe94279daf49d4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.365911476016152,
+          "checkedAt": "2026-12-18T05:04:21.397Z",
+          "recordingId": "apple_music:1032588844",
+          "artist": "Stanton Warriors",
+          "song": "So Sweet",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/59/ff/95/59ff9560-9550-357f-d37a-398cf072573a/mzaf_17385841648776753835.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4cdc4bf1a0d1d0dcccb6efea6106f582b0da6bbeedbdd0c1c015e88f1a2fc145",
+          "playbackRate": 3
+        },
+        "metadataSha256": "a8814355398ac0a92facab4cbb97cd44a0506b2c64b9fd73fe52fa965385bca8",
+        "anchorRecordingId": "apple_music:1032588843",
+        "anchorArtistName": "Stanton Warriors",
+        "anchorTrackName": "Dawn"
+      }
+    },
+    {
+      "row": {
+        "style": "nu_skool_breaks",
+        "artist": "Stanton Warriors",
+        "song": "Hoping",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6a/a3/2e/6aa32ea4-0946-16c7-ee5b-cf89161fc8ba/mzaf_5019406296150542940.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music60/v4/aa/30/77/aa307784-bfd7-54e6-2db6-c77273ece2f8/mzm.vxkysamm.jpg/600x600bb.jpg",
+        "release_date": "2015-09-11",
+        "duration_sec": "214.489",
+        "artist_genre": "nu skool breaks",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/dawn-feat-janai/1032588761?i=1032588843&uo=4",
+        "source_url": "https://music.apple.com/us/album/hoping/1032588761?i=1032588846&uo=4",
+        "recording_id": "apple_music:1032588846",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "nu_skool_breaks",
+        "artist": "Stanton Warriors",
+        "song": "Hoping",
+        "recordingUrl": "https://music.apple.com/us/album/hoping/1032588761?i=1032588846&uo=4",
+        "recordingId": "apple_music:1032588846",
+        "provider": "apple_music",
+        "appleTrackId": "1032588846",
+        "releaseTitle": "Rebel Bass",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6a/a3/2e/6aa32ea4-0946-16c7-ee5b-cf89161fc8ba/mzaf_5019406296150542940.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/dawn-feat-janai/1032588761?i=1032588843&uo=4",
+        "evidenceLabel": "Rebel Bass",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1032588761",
+        "appleArtistId": "72559818",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/hoping/1032588761",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Stanton Warriors"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:14:30.710Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6a/a3/2e/6aa32ea4-0946-16c7-ee5b-cf89161fc8ba/mzaf_5019406296150542940.plus.aac.p.m4a",
+          "sha256": "8a2ed1cf765863d7e2d04bfc36af255c7ac4363873a3d0ceefec8d2b6c3759e3",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "88573dc4905da84443762deb7c3fc5b6f696542da07776c5a2fe94279daf49d4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.6451069260033164,
+          "checkedAt": "2026-12-18T05:14:30.710Z",
+          "recordingId": "apple_music:1032588846",
+          "artist": "Stanton Warriors",
+          "song": "Hoping",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6a/a3/2e/6aa32ea4-0946-16c7-ee5b-cf89161fc8ba/mzaf_5019406296150542940.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f6cf7797e0d63a2bfcb40230dfd33d6c0883ab6ac99d941c81ecf6db60c6c04d",
+          "playbackRate": 3
+        },
+        "metadataSha256": "a8814355398ac0a92facab4cbb97cd44a0506b2c64b9fd73fe52fa965385bca8",
+        "anchorRecordingId": "apple_music:1032588843",
+        "anchorArtistName": "Stanton Warriors",
+        "anchorTrackName": "Dawn"
+      }
+    },
+    {
+      "row": {
+        "style": "nu_skool_breaks",
+        "artist": "Stanton Warriors",
+        "song": "Speakers Moving",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2e/8e/52/2e8e5259-7b7e-8954-4230-dad45098d60b/mzaf_3693855760540318003.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music60/v4/aa/30/77/aa307784-bfd7-54e6-2db6-c77273ece2f8/mzm.vxkysamm.jpg/600x600bb.jpg",
+        "release_date": "2015-09-11",
+        "duration_sec": "269.314",
+        "artist_genre": "nu skool breaks",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/dawn-feat-janai/1032588761?i=1032588843&uo=4",
+        "source_url": "https://music.apple.com/us/album/speakers-moving/1032588761?i=1032588847&uo=4",
+        "recording_id": "apple_music:1032588847",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "nu_skool_breaks",
+        "artist": "Stanton Warriors",
+        "song": "Speakers Moving",
+        "recordingUrl": "https://music.apple.com/us/album/speakers-moving/1032588761?i=1032588847&uo=4",
+        "recordingId": "apple_music:1032588847",
+        "provider": "apple_music",
+        "appleTrackId": "1032588847",
+        "releaseTitle": "Rebel Bass",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2e/8e/52/2e8e5259-7b7e-8954-4230-dad45098d60b/mzaf_3693855760540318003.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/dawn-feat-janai/1032588761?i=1032588843&uo=4",
+        "evidenceLabel": "Rebel Bass",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1032588761",
+        "appleArtistId": "72559818",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/speakers-moving/1032588761",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Stanton Warriors"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:16:07.564Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2e/8e/52/2e8e5259-7b7e-8954-4230-dad45098d60b/mzaf_3693855760540318003.plus.aac.p.m4a",
+          "sha256": "debfaa55e68727b151dd57922625b9950366e9af045381c99449bcbd76f499b7",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "88573dc4905da84443762deb7c3fc5b6f696542da07776c5a2fe94279daf49d4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.100074524985611,
+          "checkedAt": "2026-12-18T05:16:07.564Z",
+          "recordingId": "apple_music:1032588847",
+          "artist": "Stanton Warriors",
+          "song": "Speakers Moving",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2e/8e/52/2e8e5259-7b7e-8954-4230-dad45098d60b/mzaf_3693855760540318003.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "26f77b7f45fca62cdfea6da31daf9fbd1cc6fb70313481b950f46a3c732dd6fb",
+          "playbackRate": 3
+        },
+        "metadataSha256": "a8814355398ac0a92facab4cbb97cd44a0506b2c64b9fd73fe52fa965385bca8",
+        "anchorRecordingId": "apple_music:1032588843",
+        "anchorArtistName": "Stanton Warriors",
+        "anchorTrackName": "Dawn"
+      }
+    },
+    {
+      "row": {
+        "style": "nu_skool_breaks",
+        "artist": "Gresby Race Nash",
+        "song": "Rip Tide",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5c/19/ef/5c19efcd-eec5-4556-4348-3c83ce49ad9b/mzaf_10264007117383088858.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a9/d8/2f/a9d82fb1-39aa-043c-66ca-9220ee24cf81/5060189083596.png/600x600bb.jpg",
+        "release_date": "2012-03-01",
+        "duration_sec": "188.448",
+        "artist_genre": "nu skool breaks",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/sharpen-up/1162131232?i=1162132625&uo=4",
+        "source_url": "https://music.apple.com/gb/album/rip-tide/1162131232?i=1162132662&uo=4",
+        "recording_id": "apple_music:1162132662",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "nu_skool_breaks",
+        "artist": "Gresby Race Nash",
+        "song": "Rip Tide",
+        "recordingUrl": "https://music.apple.com/gb/album/rip-tide/1162131232?i=1162132662&uo=4",
+        "recordingId": "apple_music:1162132662",
+        "provider": "apple_music",
+        "appleTrackId": "1162132662",
+        "releaseTitle": "Nu Skool Breaks",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5c/19/ef/5c19efcd-eec5-4556-4348-3c83ce49ad9b/mzaf_10264007117383088858.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/sharpen-up/1162131232?i=1162132625&uo=4",
+        "evidenceLabel": "Nu Skool Breaks",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1162131232",
+        "appleArtistId": "456123131",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/rip-tide/1162131232",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Gresby Race Nash"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:31:24.778Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5c/19/ef/5c19efcd-eec5-4556-4348-3c83ce49ad9b/mzaf_10264007117383088858.plus.aac.p.m4a",
+          "sha256": "66406a5c4e3abcc7c97d5488cea0acfa0ae0429ef91933a32a60a6de9739a1f6",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "72245027777b8cd46f34fc044d84e955137752510d6f9cfbbd2bc17e2f8dd993",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1720774519836703,
+          "checkedAt": "2026-12-18T04:31:24.778Z",
+          "recordingId": "apple_music:1162132662",
+          "artist": "Gresby Race Nash",
+          "song": "Rip Tide",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5c/19/ef/5c19efcd-eec5-4556-4348-3c83ce49ad9b/mzaf_10264007117383088858.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5f26cf66c75d3b1cf638859062b400c0b0cdc13a63fff652e0f6240f513d3e48",
+          "playbackRate": 3
+        },
+        "metadataSha256": "802fd273deced858f1068e217c2a7fbe5ec2ef2124057cccdcd654a4aece0276",
+        "anchorRecordingId": "apple_music:1162132625",
+        "anchorArtistName": "Gresby Race Nash",
+        "anchorTrackName": "Sharpen Up"
+      }
+    },
+    {
+      "row": {
+        "style": "nu_skool_breaks",
+        "artist": "Gresby Race Nash",
+        "song": "Ride the Storm",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b3/c2/42/b3c242d2-63ae-2e40-7393-4bd8e63647d4/mzaf_11298135711637799028.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a9/d8/2f/a9d82fb1-39aa-043c-66ca-9220ee24cf81/5060189083596.png/600x600bb.jpg",
+        "release_date": "2012-03-01",
+        "duration_sec": "188.725",
+        "artist_genre": "nu skool breaks",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/sharpen-up/1162131232?i=1162132625&uo=4",
+        "source_url": "https://music.apple.com/gb/album/ride-the-storm/1162131232?i=1162132664&uo=4",
+        "recording_id": "apple_music:1162132664",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "nu_skool_breaks",
+        "artist": "Gresby Race Nash",
+        "song": "Ride the Storm",
+        "recordingUrl": "https://music.apple.com/gb/album/ride-the-storm/1162131232?i=1162132664&uo=4",
+        "recordingId": "apple_music:1162132664",
+        "provider": "apple_music",
+        "appleTrackId": "1162132664",
+        "releaseTitle": "Nu Skool Breaks",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b3/c2/42/b3c242d2-63ae-2e40-7393-4bd8e63647d4/mzaf_11298135711637799028.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/sharpen-up/1162131232?i=1162132625&uo=4",
+        "evidenceLabel": "Nu Skool Breaks",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1162131232",
+        "appleArtistId": "456123131",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/ride-the-storm/1162131232",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Gresby Race Nash"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:00:23.903Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b3/c2/42/b3c242d2-63ae-2e40-7393-4bd8e63647d4/mzaf_11298135711637799028.plus.aac.p.m4a",
+          "sha256": "445ec4844a10a9f0c13e71279947dc461a1ac5df8cf74f2ea4f7f14bcc3c0556",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "72245027777b8cd46f34fc044d84e955137752510d6f9cfbbd2bc17e2f8dd993",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2455634940172136,
+          "checkedAt": "2026-12-18T05:00:23.903Z",
+          "recordingId": "apple_music:1162132664",
+          "artist": "Gresby Race Nash",
+          "song": "Ride the Storm",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b3/c2/42/b3c242d2-63ae-2e40-7393-4bd8e63647d4/mzaf_11298135711637799028.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3ea6454494b012ecf284ba4a1f5c4dd85eaa835e95b4d33fc84c663e5757a3d1",
+          "playbackRate": 3
+        },
+        "metadataSha256": "802fd273deced858f1068e217c2a7fbe5ec2ef2124057cccdcd654a4aece0276",
+        "anchorRecordingId": "apple_music:1162132625",
+        "anchorArtistName": "Gresby Race Nash",
+        "anchorTrackName": "Sharpen Up"
+      }
+    },
+    {
+      "row": {
+        "style": "nu_skool_breaks",
+        "artist": "Gresby Race Nash",
+        "song": "Feral Generation",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cb/c0/15/cbc01598-3728-5a30-7e32-49aa95b0a8b7/mzaf_17098910346553252507.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a9/d8/2f/a9d82fb1-39aa-043c-66ca-9220ee24cf81/5060189083596.png/600x600bb.jpg",
+        "release_date": "2012-03-01",
+        "duration_sec": "199.989",
+        "artist_genre": "nu skool breaks",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/sharpen-up/1162131232?i=1162132625&uo=4",
+        "source_url": "https://music.apple.com/gb/album/feral-generation/1162131232?i=1162132667&uo=4",
+        "recording_id": "apple_music:1162132667",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "nu_skool_breaks",
+        "artist": "Gresby Race Nash",
+        "song": "Feral Generation",
+        "recordingUrl": "https://music.apple.com/gb/album/feral-generation/1162131232?i=1162132667&uo=4",
+        "recordingId": "apple_music:1162132667",
+        "provider": "apple_music",
+        "appleTrackId": "1162132667",
+        "releaseTitle": "Nu Skool Breaks",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cb/c0/15/cbc01598-3728-5a30-7e32-49aa95b0a8b7/mzaf_17098910346553252507.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/sharpen-up/1162131232?i=1162132625&uo=4",
+        "evidenceLabel": "Nu Skool Breaks",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1162131232",
+        "appleArtistId": "456123131",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/feral-generation/1162131232",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Gresby Race Nash"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:04:20.928Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cb/c0/15/cbc01598-3728-5a30-7e32-49aa95b0a8b7/mzaf_17098910346553252507.plus.aac.p.m4a",
+          "sha256": "60b22b31e4b756e8bddca161c68cb2e1a0925819bbeb4474249a47afc4a5f065",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "72245027777b8cd46f34fc044d84e955137752510d6f9cfbbd2bc17e2f8dd993",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2266490069959235,
+          "checkedAt": "2026-12-18T05:04:20.928Z",
+          "recordingId": "apple_music:1162132667",
+          "artist": "Gresby Race Nash",
+          "song": "Feral Generation",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cb/c0/15/cbc01598-3728-5a30-7e32-49aa95b0a8b7/mzaf_17098910346553252507.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a205a1abe3b31573287ec1481a1b739a2419edbeb1adeee1f42dd69819926024",
+          "playbackRate": 3
+        },
+        "metadataSha256": "802fd273deced858f1068e217c2a7fbe5ec2ef2124057cccdcd654a4aece0276",
+        "anchorRecordingId": "apple_music:1162132625",
+        "anchorArtistName": "Gresby Race Nash",
+        "anchorTrackName": "Sharpen Up"
+      }
+    },
+    {
+      "row": {
+        "style": "nu_skool_breaks",
+        "artist": "EDM METAVERSE",
+        "song": "Born to leave",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c4/70/52/c4705284-8d99-e724-64ac-ceabc9020d0f/mzaf_400981583857938443.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ad/5b/a8/ad5ba86f-6162-24ff-868b-50e73adeb0ba/7300347451088.jpg/600x600bb.jpg",
+        "release_date": "2025-12-10",
+        "duration_sec": "259.36",
+        "artist_genre": "nu skool breaks",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/born-to-leave/1860334683",
+        "source_url": "https://music.apple.com/gb/album/born-to-leave/1860334683?i=1860334990&uo=4",
+        "recording_id": "apple_music:1860334990",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "nu_skool_breaks",
+        "artist": "EDM METAVERSE",
+        "song": "Born to leave",
+        "recordingUrl": "https://music.apple.com/gb/album/born-to-leave/1860334683?i=1860334990&uo=4",
+        "recordingId": "apple_music:1860334990",
+        "provider": "apple_music",
+        "appleTrackId": "1860334990",
+        "releaseTitle": "NU SKOOL BREAKS",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c4/70/52/c4705284-8d99-e724-64ac-ceabc9020d0f/mzaf_400981583857938443.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/born-to-leave/1860334683",
+        "evidenceLabel": "Apple Music · NU SKOOL BREAKS",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1860334683",
+        "appleArtistId": "1836396756",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/born-to-leave/1860334683",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "EDM METAVERSE"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:12:18.218Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c4/70/52/c4705284-8d99-e724-64ac-ceabc9020d0f/mzaf_400981583857938443.plus.aac.p.m4a",
+          "sha256": "8140039dafe34f186f3d9d9f34cde51832f7eba9f1f3b120e45d5cf3080aba12",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0f318d0650a19832fe48a31908c26fad6bef7b4507809f30d7699f8dba84f0d3",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2230016859812154,
+          "checkedAt": "2026-12-18T05:12:18.218Z",
+          "recordingId": "apple_music:1860334990",
+          "artist": "EDM METAVERSE",
+          "song": "Born to leave",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c4/70/52/c4705284-8d99-e724-64ac-ceabc9020d0f/mzaf_400981583857938443.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "57fc5ea1773e215ea27fe80c9c10e449561ef5f57757438db946472b1b307e20",
+          "playbackRate": 3
+        },
+        "metadataSha256": "87539de6978e9a629e586848aaa908864e09e9982cabc9f4f1dc69c9597969d1"
+      }
+    },
+    {
+      "row": {
+        "style": "nu_skool_breaks",
+        "artist": "Nu Skool Breaks",
+        "song": "Bust It Open (Nu Skool Breaks)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e7/24/56/e7245650-9a1d-32e3-19ef-db569f6a17c6/mzaf_15908024455464265355.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7f/80/e0/7f80e005-f186-2e1e-3c57-45a0c56a3975/artwork.jpg/600x600bb.jpg",
+        "release_date": "2026-06-19",
+        "duration_sec": "188.28",
+        "artist_genre": "nu skool breaks",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/bust-it-open-nu-skool-breaks/6780475546",
+        "source_url": "https://music.apple.com/gb/album/bust-it-open-nu-skool-breaks/6780475546?i=6780475547&uo=4",
+        "recording_id": "apple_music:6780475547",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "nu_skool_breaks",
+        "artist": "Nu Skool Breaks",
+        "song": "Bust It Open (Nu Skool Breaks)",
+        "recordingUrl": "https://music.apple.com/gb/album/bust-it-open-nu-skool-breaks/6780475546?i=6780475547&uo=4",
+        "recordingId": "apple_music:6780475547",
+        "provider": "apple_music",
+        "appleTrackId": "6780475547",
+        "releaseTitle": "Nu Skool Breaks",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e7/24/56/e7245650-9a1d-32e3-19ef-db569f6a17c6/mzaf_15908024455464265355.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/bust-it-open-nu-skool-breaks/6780475546",
+        "evidenceLabel": "Apple Music · Nu Skool Breaks",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6780475546",
+        "appleArtistId": "6780297017",
+        "applePrimaryGenre": "Breakbeat",
+        "metadataUrl": "https://music.apple.com/gb/album/bust-it-open-nu-skool-breaks/6780475546",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Nu Skool Breaks"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:12:17.972Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e7/24/56/e7245650-9a1d-32e3-19ef-db569f6a17c6/mzaf_15908024455464265355.plus.aac.p.m4a",
+          "sha256": "eadf0e91b3d75930fe75d454e58948a09b54203404d549576347859f14b31685",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "177698c8517578cf2a0cc08e484ad5806b8e835b82f2a8f5679ded89cd8d2381",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2492685660082534,
+          "checkedAt": "2026-12-18T05:12:17.972Z",
+          "recordingId": "apple_music:6780475547",
+          "artist": "Nu Skool Breaks",
+          "song": "Bust It Open (Nu Skool Breaks)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e7/24/56/e7245650-9a1d-32e3-19ef-db569f6a17c6/mzaf_15908024455464265355.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7c375e28e913a38731e21c807c99983a009609f159aab7aab1fb85769faa0505",
+          "playbackRate": 3
+        },
+        "metadataSha256": "87539de6978e9a629e586848aaa908864e09e9982cabc9f4f1dc69c9597969d1"
+      }
+    },
+    {
+      "row": {
+        "style": "nu_skool_breaks",
+        "artist": "Cyberw3r",
+        "song": "Critical Angle",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8a/ea/2c/8aea2c76-cce5-9b29-022a-396789fdfb50/mzaf_10908344058283612554.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/80/f5/90/80f59051-63c2-7fab-ee56-96e7b1827eaa/cover.jpg/600x600bb.jpg",
+        "release_date": "2026-07-31",
+        "duration_sec": "194.48",
+        "artist_genre": "nu skool breaks",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/joy-stick-64/6783169530?i=6783169574&uo=4",
+        "source_url": "https://music.apple.com/us/album/critical-angle/6783169530?i=6783169577&uo=4",
+        "recording_id": "apple_music:6783169577",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "nu_skool_breaks",
+        "artist": "Cyberw3r",
+        "song": "Critical Angle",
+        "recordingUrl": "https://music.apple.com/us/album/critical-angle/6783169530?i=6783169577&uo=4",
+        "recordingId": "apple_music:6783169577",
+        "provider": "apple_music",
+        "appleTrackId": "6783169577",
+        "releaseTitle": "Its Nu Skool Breaks",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8a/ea/2c/8aea2c76-cce5-9b29-022a-396789fdfb50/mzaf_10908344058283612554.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/joy-stick-64/6783169530?i=6783169574&uo=4",
+        "evidenceLabel": "Its Nu Skool Breaks",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6783169530",
+        "appleArtistId": "1892461754",
+        "applePrimaryGenre": "Breakbeat",
+        "metadataUrl": "https://music.apple.com/us/album/critical-angle/6783169530",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Cyberw3r"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:31:28.801Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8a/ea/2c/8aea2c76-cce5-9b29-022a-396789fdfb50/mzaf_10908344058283612554.plus.aac.p.m4a",
+          "sha256": "517716dcd5714f19331dfa370d5ff080e199b91d08b7d8a8cd038e14689d1402",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.01288,
+            "pcmBytes": 5298368
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "05a12a7494d3fec6360263237bd3a3d64afcf1be5f36c63885ab2d5e8198f99e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3501460370026357,
+          "checkedAt": "2026-12-18T04:31:28.801Z",
+          "recordingId": "apple_music:6783169577",
+          "artist": "Cyberw3r",
+          "song": "Critical Angle",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8a/ea/2c/8aea2c76-cce5-9b29-022a-396789fdfb50/mzaf_10908344058283612554.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b079efb31ecbd07999a486c4f3e750521b2a22fbae6e752549ac897793f076a3",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d2b34553785ed7d228de70d35c4200b9612e5fd9708b99f4e74db545642d30a3",
+        "anchorRecordingId": "apple_music:6783169574",
+        "anchorArtistName": "Cyberw3r",
+        "anchorTrackName": "Joy Stick 64"
+      }
+    },
+    {
+      "row": {
+        "style": "nu_skool_breaks",
+        "artist": "Cyberw3r",
+        "song": "Der Tag Float",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/65/54/f1/6554f172-1256-f92b-29d2-f688f96cb7d5/mzaf_16352697143082386879.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/80/f5/90/80f59051-63c2-7fab-ee56-96e7b1827eaa/cover.jpg/600x600bb.jpg",
+        "release_date": "2026-07-31",
+        "duration_sec": "194.16",
+        "artist_genre": "nu skool breaks",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/joy-stick-64/6783169530?i=6783169574&uo=4",
+        "source_url": "https://music.apple.com/us/album/der-tag-float/6783169530?i=6783169578&uo=4",
+        "recording_id": "apple_music:6783169578",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "nu_skool_breaks",
+        "artist": "Cyberw3r",
+        "song": "Der Tag Float",
+        "recordingUrl": "https://music.apple.com/us/album/der-tag-float/6783169530?i=6783169578&uo=4",
+        "recordingId": "apple_music:6783169578",
+        "provider": "apple_music",
+        "appleTrackId": "6783169578",
+        "releaseTitle": "Its Nu Skool Breaks",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/65/54/f1/6554f172-1256-f92b-29d2-f688f96cb7d5/mzaf_16352697143082386879.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/joy-stick-64/6783169530?i=6783169574&uo=4",
+        "evidenceLabel": "Its Nu Skool Breaks",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6783169530",
+        "appleArtistId": "1892461754",
+        "applePrimaryGenre": "Breakbeat",
+        "metadataUrl": "https://music.apple.com/us/album/der-tag-float/6783169530",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Cyberw3r"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:00:31.744Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/65/54/f1/6554f172-1256-f92b-29d2-f688f96cb7d5/mzaf_16352697143082386879.plus.aac.p.m4a",
+          "sha256": "1f99be296a657367f0415cc4ff5eb4175315ff0ad57e3d1aae8186ce0f500d96",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.01288,
+            "pcmBytes": 10588544
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "05a12a7494d3fec6360263237bd3a3d64afcf1be5f36c63885ab2d5e8198f99e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.206868487016813,
+          "checkedAt": "2026-12-18T05:00:31.744Z",
+          "recordingId": "apple_music:6783169578",
+          "artist": "Cyberw3r",
+          "song": "Der Tag Float",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/65/54/f1/6554f172-1256-f92b-29d2-f688f96cb7d5/mzaf_16352697143082386879.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3f945123817eaefc52096a2e4367979736616678a4dcb674322cc81304b66308",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d2b34553785ed7d228de70d35c4200b9612e5fd9708b99f4e74db545642d30a3",
+        "anchorRecordingId": "apple_music:6783169574",
+        "anchorArtistName": "Cyberw3r",
+        "anchorTrackName": "Joy Stick 64"
+      }
+    },
+    {
+      "row": {
+        "style": "nu_skool_breaks",
+        "artist": "Cyberw3r",
+        "song": "Whirlpoolz",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ed/60/01/ed600199-a066-d3ab-dc2b-9209a77b68b3/mzaf_1275436984609497609.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/80/f5/90/80f59051-63c2-7fab-ee56-96e7b1827eaa/cover.jpg/600x600bb.jpg",
+        "release_date": "2026-07-31",
+        "duration_sec": "192.24",
+        "artist_genre": "nu skool breaks",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/joy-stick-64/6783169530?i=6783169574&uo=4",
+        "source_url": "https://music.apple.com/us/album/whirlpoolz/6783169530?i=6783169579&uo=4",
+        "recording_id": "apple_music:6783169579",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "nu_skool_breaks",
+        "artist": "Cyberw3r",
+        "song": "Whirlpoolz",
+        "recordingUrl": "https://music.apple.com/us/album/whirlpoolz/6783169530?i=6783169579&uo=4",
+        "recordingId": "apple_music:6783169579",
+        "provider": "apple_music",
+        "appleTrackId": "6783169579",
+        "releaseTitle": "Its Nu Skool Breaks",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ed/60/01/ed600199-a066-d3ab-dc2b-9209a77b68b3/mzaf_1275436984609497609.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/joy-stick-64/6783169530?i=6783169574&uo=4",
+        "evidenceLabel": "Its Nu Skool Breaks",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6783169530",
+        "appleArtistId": "1892461754",
+        "applePrimaryGenre": "Breakbeat",
+        "metadataUrl": "https://music.apple.com/us/album/whirlpoolz/6783169530",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Cyberw3r"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:04:26.188Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ed/60/01/ed600199-a066-d3ab-dc2b-9209a77b68b3/mzaf_1275436984609497609.plus.aac.p.m4a",
+          "sha256": "f132d197e67b19b6c689fa2c6ecf3d9a4bebfa1c8e6aa778ec801c6d063b4189",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.014422,
+            "pcmBytes": 10589088
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "05a12a7494d3fec6360263237bd3a3d64afcf1be5f36c63885ab2d5e8198f99e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.899822392995349,
+          "checkedAt": "2026-12-18T05:04:26.188Z",
+          "recordingId": "apple_music:6783169579",
+          "artist": "Cyberw3r",
+          "song": "Whirlpoolz",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ed/60/01/ed600199-a066-d3ab-dc2b-9209a77b68b3/mzaf_1275436984609497609.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a1dd058ad3d4ebfa26f8ed8dd29b0e8b40a36e085a608394f85b12e4c57caf09",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d2b34553785ed7d228de70d35c4200b9612e5fd9708b99f4e74db545642d30a3",
+        "anchorRecordingId": "apple_music:6783169574",
+        "anchorArtistName": "Cyberw3r",
+        "anchorTrackName": "Joy Stick 64"
+      }
+    },
+    {
+      "row": {
+        "style": "nu_skool_breaks",
+        "artist": "Cyberw3r",
+        "song": "Engine of Bass",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1f/ee/10/1fee10ef-0be4-881a-4a58-57c3cfe68d39/mzaf_5133232253585749883.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/80/f5/90/80f59051-63c2-7fab-ee56-96e7b1827eaa/cover.jpg/600x600bb.jpg",
+        "release_date": "2026-07-31",
+        "duration_sec": "191.56",
+        "artist_genre": "nu skool breaks",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/joy-stick-64/6783169530?i=6783169574&uo=4",
+        "source_url": "https://music.apple.com/us/album/engine-of-bass/6783169530?i=6783169580&uo=4",
+        "recording_id": "apple_music:6783169580",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "nu_skool_breaks",
+        "artist": "Cyberw3r",
+        "song": "Engine of Bass",
+        "recordingUrl": "https://music.apple.com/us/album/engine-of-bass/6783169530?i=6783169580&uo=4",
+        "recordingId": "apple_music:6783169580",
+        "provider": "apple_music",
+        "appleTrackId": "6783169580",
+        "releaseTitle": "Its Nu Skool Breaks",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1f/ee/10/1fee10ef-0be4-881a-4a58-57c3cfe68d39/mzaf_5133232253585749883.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/joy-stick-64/6783169530?i=6783169574&uo=4",
+        "evidenceLabel": "Its Nu Skool Breaks",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6783169530",
+        "appleArtistId": "1892461754",
+        "applePrimaryGenre": "Breakbeat",
+        "metadataUrl": "https://music.apple.com/us/album/engine-of-bass/6783169530",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Cyberw3r"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:08:04.177Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1f/ee/10/1fee10ef-0be4-881a-4a58-57c3cfe68d39/mzaf_5133232253585749883.plus.aac.p.m4a",
+          "sha256": "0ff7531453ddd48f97240f351a66deb09af3095a2dd9a80699a954c54b94f7c5",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.014422,
+            "pcmBytes": 10589088
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "05a12a7494d3fec6360263237bd3a3d64afcf1be5f36c63885ab2d5e8198f99e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.321141786008966,
+          "checkedAt": "2026-12-18T05:08:04.177Z",
+          "recordingId": "apple_music:6783169580",
+          "artist": "Cyberw3r",
+          "song": "Engine of Bass",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1f/ee/10/1fee10ef-0be4-881a-4a58-57c3cfe68d39/mzaf_5133232253585749883.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d4ab0429295f8e507689732aec0224f3d0edfade1816691b69c67876b0527faa",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d2b34553785ed7d228de70d35c4200b9612e5fd9708b99f4e74db545642d30a3",
+        "anchorRecordingId": "apple_music:6783169574",
+        "anchorArtistName": "Cyberw3r",
+        "anchorTrackName": "Joy Stick 64"
+      }
+    },
+    {
+      "row": {
+        "style": "nu_skool_breaks",
+        "artist": "Cyberw3r",
+        "song": "Wreaths of Bullets",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/05/af/23/05af232e-afdb-acae-7320-84f8d13ddc1b/mzaf_54118963152253669.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/80/f5/90/80f59051-63c2-7fab-ee56-96e7b1827eaa/cover.jpg/600x600bb.jpg",
+        "release_date": "2026-07-31",
+        "duration_sec": "190.64",
+        "artist_genre": "nu skool breaks",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/joy-stick-64/6783169530?i=6783169574&uo=4",
+        "source_url": "https://music.apple.com/us/album/wreaths-of-bullets/6783169530?i=6783169581&uo=4",
+        "recording_id": "apple_music:6783169581",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "nu_skool_breaks",
+        "artist": "Cyberw3r",
+        "song": "Wreaths of Bullets",
+        "recordingUrl": "https://music.apple.com/us/album/wreaths-of-bullets/6783169530?i=6783169581&uo=4",
+        "recordingId": "apple_music:6783169581",
+        "provider": "apple_music",
+        "appleTrackId": "6783169581",
+        "releaseTitle": "Its Nu Skool Breaks",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/05/af/23/05af232e-afdb-acae-7320-84f8d13ddc1b/mzaf_54118963152253669.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/joy-stick-64/6783169530?i=6783169574&uo=4",
+        "evidenceLabel": "Its Nu Skool Breaks",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6783169530",
+        "appleArtistId": "1892461754",
+        "applePrimaryGenre": "Breakbeat",
+        "metadataUrl": "https://music.apple.com/us/album/wreaths-of-bullets/6783169530",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Cyberw3r"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:12:39.040Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/05/af/23/05af232e-afdb-acae-7320-84f8d13ddc1b/mzaf_54118963152253669.plus.aac.p.m4a",
+          "sha256": "9097e031de0373ac66cb9a88437211c0b4b1d73d1438dda0401381e9d39ac08d",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.014422,
+            "pcmBytes": 10589088
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "05a12a7494d3fec6360263237bd3a3d64afcf1be5f36c63885ab2d5e8198f99e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.377994783038336,
+          "checkedAt": "2026-12-18T05:12:39.040Z",
+          "recordingId": "apple_music:6783169581",
+          "artist": "Cyberw3r",
+          "song": "Wreaths of Bullets",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/05/af/23/05af232e-afdb-acae-7320-84f8d13ddc1b/mzaf_54118963152253669.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "858d9d5936259c565538a271ce07c1a32da7e4a38649fecbf9d6bd56faabc238",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d2b34553785ed7d228de70d35c4200b9612e5fd9708b99f4e74db545642d30a3",
+        "anchorRecordingId": "apple_music:6783169574",
+        "anchorArtistName": "Cyberw3r",
+        "anchorTrackName": "Joy Stick 64"
+      }
+    },
+    {
+      "row": {
+        "style": "nu_skool_breaks",
+        "artist": "Cyberw3r",
+        "song": "Mechanical Beats",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c0/15/28/c015285b-1981-b113-e2f6-f0fc12336224/mzaf_7668540861534238677.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/80/f5/90/80f59051-63c2-7fab-ee56-96e7b1827eaa/cover.jpg/600x600bb.jpg",
+        "release_date": "2026-07-31",
+        "duration_sec": "189.44",
+        "artist_genre": "nu skool breaks",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/joy-stick-64/6783169530?i=6783169574&uo=4",
+        "source_url": "https://music.apple.com/us/album/mechanical-beats/6783169530?i=6783169582&uo=4",
+        "recording_id": "apple_music:6783169582",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "nu_skool_breaks",
+        "artist": "Cyberw3r",
+        "song": "Mechanical Beats",
+        "recordingUrl": "https://music.apple.com/us/album/mechanical-beats/6783169530?i=6783169582&uo=4",
+        "recordingId": "apple_music:6783169582",
+        "provider": "apple_music",
+        "appleTrackId": "6783169582",
+        "releaseTitle": "Its Nu Skool Breaks",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c0/15/28/c015285b-1981-b113-e2f6-f0fc12336224/mzaf_7668540861534238677.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/joy-stick-64/6783169530?i=6783169574&uo=4",
+        "evidenceLabel": "Its Nu Skool Breaks",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6783169530",
+        "appleArtistId": "1892461754",
+        "applePrimaryGenre": "Breakbeat",
+        "metadataUrl": "https://music.apple.com/us/album/mechanical-beats/6783169530",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Cyberw3r"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:14:35.923Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c0/15/28/c015285b-1981-b113-e2f6-f0fc12336224/mzaf_7668540861534238677.plus.aac.p.m4a",
+          "sha256": "164d3080e550cac9cefff952b3511b8156e64326cce5b513ae67e05f1bfe35d0",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.015964,
+            "pcmBytes": 10589632
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "05a12a7494d3fec6360263237bd3a3d64afcf1be5f36c63885ab2d5e8198f99e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.143611745980937,
+          "checkedAt": "2026-12-18T05:14:35.923Z",
+          "recordingId": "apple_music:6783169582",
+          "artist": "Cyberw3r",
+          "song": "Mechanical Beats",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c0/15/28/c015285b-1981-b113-e2f6-f0fc12336224/mzaf_7668540861534238677.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5fd18334192dcec87611333c4c09f043e751db6a533580b969289a13bccbf000",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d2b34553785ed7d228de70d35c4200b9612e5fd9708b99f4e74db545642d30a3",
+        "anchorRecordingId": "apple_music:6783169574",
+        "anchorArtistName": "Cyberw3r",
+        "anchorTrackName": "Joy Stick 64"
+      }
+    },
+    {
+      "row": {
+        "style": "nu_skool_breaks",
+        "artist": "Cyberw3r",
+        "song": "Side Nip",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/07/f1/78/07f1783e-2b88-da31-6166-f4a3defe7db3/mzaf_6930877848939556338.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/80/f5/90/80f59051-63c2-7fab-ee56-96e7b1827eaa/cover.jpg/600x600bb.jpg",
+        "release_date": "2026-07-31",
+        "duration_sec": "188.72",
+        "artist_genre": "nu skool breaks",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/joy-stick-64/6783169530?i=6783169574&uo=4",
+        "source_url": "https://music.apple.com/us/album/side-nip/6783169530?i=6783169583&uo=4",
+        "recording_id": "apple_music:6783169583",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "nu_skool_breaks",
+        "artist": "Cyberw3r",
+        "song": "Side Nip",
+        "recordingUrl": "https://music.apple.com/us/album/side-nip/6783169530?i=6783169583&uo=4",
+        "recordingId": "apple_music:6783169583",
+        "provider": "apple_music",
+        "appleTrackId": "6783169583",
+        "releaseTitle": "Its Nu Skool Breaks",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/07/f1/78/07f1783e-2b88-da31-6166-f4a3defe7db3/mzaf_6930877848939556338.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/joy-stick-64/6783169530?i=6783169574&uo=4",
+        "evidenceLabel": "Its Nu Skool Breaks",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6783169530",
+        "appleArtistId": "1892461754",
+        "applePrimaryGenre": "Breakbeat",
+        "metadataUrl": "https://music.apple.com/us/album/side-nip/6783169530",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Cyberw3r"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:16:11.311Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/07/f1/78/07f1783e-2b88-da31-6166-f4a3defe7db3/mzaf_6930877848939556338.plus.aac.p.m4a",
+          "sha256": "edc2dbe939cb5593ee3009d85577fecb42222d06f7c64fd453d2abf52a637940",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.015964,
+            "pcmBytes": 10589632
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "05a12a7494d3fec6360263237bd3a3d64afcf1be5f36c63885ab2d5e8198f99e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1140270280087248,
+          "checkedAt": "2026-12-18T05:16:11.311Z",
+          "recordingId": "apple_music:6783169583",
+          "artist": "Cyberw3r",
+          "song": "Side Nip",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/07/f1/78/07f1783e-2b88-da31-6166-f4a3defe7db3/mzaf_6930877848939556338.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0a2565e5fe4ba4aab11073ec66eb6f1556a3f0e875bf077c8fe423483ff13027",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d2b34553785ed7d228de70d35c4200b9612e5fd9708b99f4e74db545642d30a3",
+        "anchorRecordingId": "apple_music:6783169574",
+        "anchorArtistName": "Cyberw3r",
+        "anchorTrackName": "Joy Stick 64"
+      }
+    },
+    {
+      "row": {
+        "style": "nu_skool_breaks",
+        "artist": "Cyberw3r",
+        "song": "Vacuum Portal",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/77/46/71/774671db-f472-7e33-15ce-40a49efb02e4/mzaf_4806150148869484749.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/80/f5/90/80f59051-63c2-7fab-ee56-96e7b1827eaa/cover.jpg/600x600bb.jpg",
+        "release_date": "2026-07-31",
+        "duration_sec": "187.96",
+        "artist_genre": "nu skool breaks",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/joy-stick-64/6783169530?i=6783169574&uo=4",
+        "source_url": "https://music.apple.com/us/album/vacuum-portal/6783169530?i=6783169584&uo=4",
+        "recording_id": "apple_music:6783169584",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "nu_skool_breaks",
+        "artist": "Cyberw3r",
+        "song": "Vacuum Portal",
+        "recordingUrl": "https://music.apple.com/us/album/vacuum-portal/6783169530?i=6783169584&uo=4",
+        "recordingId": "apple_music:6783169584",
+        "provider": "apple_music",
+        "appleTrackId": "6783169584",
+        "releaseTitle": "Its Nu Skool Breaks",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/77/46/71/774671db-f472-7e33-15ce-40a49efb02e4/mzaf_4806150148869484749.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/joy-stick-64/6783169530?i=6783169574&uo=4",
+        "evidenceLabel": "Its Nu Skool Breaks",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6783169530",
+        "appleArtistId": "1892461754",
+        "applePrimaryGenre": "Breakbeat",
+        "metadataUrl": "https://music.apple.com/us/album/vacuum-portal/6783169530",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Cyberw3r"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:17:40.638Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/77/46/71/774671db-f472-7e33-15ce-40a49efb02e4/mzaf_4806150148869484749.plus.aac.p.m4a",
+          "sha256": "2944d657508137658de304b7f48d119919712fcc137b729b90f503bec59d42ba",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.017506,
+            "pcmBytes": 10590176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "05a12a7494d3fec6360263237bd3a3d64afcf1be5f36c63885ab2d5e8198f99e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.932240684034163,
+          "checkedAt": "2026-12-18T05:17:40.638Z",
+          "recordingId": "apple_music:6783169584",
+          "artist": "Cyberw3r",
+          "song": "Vacuum Portal",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/77/46/71/774671db-f472-7e33-15ce-40a49efb02e4/mzaf_4806150148869484749.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ed90255a42e53645278a2eea15bfb7c695ccf32ce7e4b83f2039149af6080940",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d2b34553785ed7d228de70d35c4200b9612e5fd9708b99f4e74db545642d30a3",
+        "anchorRecordingId": "apple_music:6783169574",
+        "anchorArtistName": "Cyberw3r",
+        "anchorTrackName": "Joy Stick 64"
+      }
+    },
+    {
+      "row": {
+        "style": "nu_skool_breaks",
+        "artist": "Cyberw3r",
+        "song": "Velocity Rises",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/56/7a/6a/567a6a61-9d6a-0d4d-41ba-15dbe63caa32/mzaf_17141823889031902646.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/80/f5/90/80f59051-63c2-7fab-ee56-96e7b1827eaa/cover.jpg/600x600bb.jpg",
+        "release_date": "2026-07-31",
+        "duration_sec": "184.04",
+        "artist_genre": "nu skool breaks",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/joy-stick-64/6783169530?i=6783169574&uo=4",
+        "source_url": "https://music.apple.com/us/album/velocity-rises/6783169530?i=6783169585&uo=4",
+        "recording_id": "apple_music:6783169585",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "nu_skool_breaks",
+        "artist": "Cyberw3r",
+        "song": "Velocity Rises",
+        "recordingUrl": "https://music.apple.com/us/album/velocity-rises/6783169530?i=6783169585&uo=4",
+        "recordingId": "apple_music:6783169585",
+        "provider": "apple_music",
+        "appleTrackId": "6783169585",
+        "releaseTitle": "Its Nu Skool Breaks",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/56/7a/6a/567a6a61-9d6a-0d4d-41ba-15dbe63caa32/mzaf_17141823889031902646.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/joy-stick-64/6783169530?i=6783169574&uo=4",
+        "evidenceLabel": "Its Nu Skool Breaks",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6783169530",
+        "appleArtistId": "1892461754",
+        "applePrimaryGenre": "Breakbeat",
+        "metadataUrl": "https://music.apple.com/us/album/velocity-rises/6783169530",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Cyberw3r"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:18:45.402Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/56/7a/6a/567a6a61-9d6a-0d4d-41ba-15dbe63caa32/mzaf_17141823889031902646.plus.aac.p.m4a",
+          "sha256": "aef0c38d26e5a6f5d4367fb7b749e13265c646618fd4b1b278de9e4b8b23dfe8",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.02059,
+            "pcmBytes": 10591264
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "05a12a7494d3fec6360263237bd3a3d64afcf1be5f36c63885ab2d5e8198f99e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.224705068982519,
+          "checkedAt": "2026-12-18T05:18:45.402Z",
+          "recordingId": "apple_music:6783169585",
+          "artist": "Cyberw3r",
+          "song": "Velocity Rises",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/56/7a/6a/567a6a61-9d6a-0d4d-41ba-15dbe63caa32/mzaf_17141823889031902646.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6d6d9cc84cd8d987f0842bca6079149a0aea53c78562e21127963d2e0a6ffc89",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d2b34553785ed7d228de70d35c4200b9612e5fd9708b99f4e74db545642d30a3",
+        "anchorRecordingId": "apple_music:6783169574",
+        "anchorArtistName": "Cyberw3r",
+        "anchorTrackName": "Joy Stick 64"
+      }
+    },
+    {
+      "row": {
+        "style": "nu_skool_breaks",
+        "artist": "Stanton Warriors",
+        "song": "Bushido",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ec/7e/1b/ec7e1b74-c40d-7a2a-793c-731f065f1b17/mzaf_12698076039789713894.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/01/de/02/01de0231-9bff-af8b-a441-9619f5b2cefa/cover.jpg/600x600bb.jpg",
+        "release_date": "2011-01-01",
+        "duration_sec": "269.538",
+        "artist_genre": "nu skool breaks",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/shoot-me-down/973183468?i=973184021&uo=4",
+        "source_url": "https://music.apple.com/us/album/bushido/973183468?i=973184019&uo=4",
+        "recording_id": "apple_music:973184019",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "nu_skool_breaks",
+        "artist": "Stanton Warriors",
+        "song": "Bushido",
+        "recordingUrl": "https://music.apple.com/us/album/bushido/973183468?i=973184019&uo=4",
+        "recordingId": "apple_music:973184019",
+        "provider": "apple_music",
+        "appleTrackId": "973184019",
+        "releaseTitle": "The Warriors",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ec/7e/1b/ec7e1b74-c40d-7a2a-793c-731f065f1b17/mzaf_12698076039789713894.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/shoot-me-down/973183468?i=973184021&uo=4",
+        "evidenceLabel": "The Warriors",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "973183468",
+        "appleArtistId": "72559818",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/bushido/973183468",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Stanton Warriors"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:31:24.665Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ec/7e/1b/ec7e1b74-c40d-7a2a-793c-731f065f1b17/mzaf_12698076039789713894.plus.aac.p.m4a",
+          "sha256": "34d842ab16384dad942c4f1c6df3beea091fce6c6671128ed714fcb06231b1e9",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000907,
+            "pcmBytes": 5296256
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "df525089c637cb88a437c91d5e0efd52e8282d61fad166278b98e5feaa656b86",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1143958370063123,
+          "checkedAt": "2026-12-18T04:31:24.665Z",
+          "recordingId": "apple_music:973184019",
+          "artist": "Stanton Warriors",
+          "song": "Bushido",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ec/7e/1b/ec7e1b74-c40d-7a2a-793c-731f065f1b17/mzaf_12698076039789713894.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e2f86f21735b140ae724463127463a82071d992ed6280e3db624c0e0f39c4bee",
+          "playbackRate": 3
+        },
+        "metadataSha256": "a8814355398ac0a92facab4cbb97cd44a0506b2c64b9fd73fe52fa965385bca8",
+        "anchorRecordingId": "apple_music:973184021",
+        "anchorArtistName": "Stanton Warriors",
+        "anchorTrackName": "Shoot Me Down"
+      }
+    },
+    {
+      "row": {
+        "style": "nu_skool_breaks",
+        "artist": "Stanton Warriors",
+        "song": "New York",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7f/8b/15/7f8b15cc-f698-5ce2-2be7-6fdc248d44ec/mzaf_13407345151093865074.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/01/de/02/01de0231-9bff-af8b-a441-9619f5b2cefa/cover.jpg/600x600bb.jpg",
+        "release_date": "2011-01-01",
+        "duration_sec": "232.615",
+        "artist_genre": "nu skool breaks",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/shoot-me-down/973183468?i=973184021&uo=4",
+        "source_url": "https://music.apple.com/us/album/new-york/973183468?i=973184024&uo=4",
+        "recording_id": "apple_music:973184024",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "nu_skool_breaks",
+        "artist": "Stanton Warriors",
+        "song": "New York",
+        "recordingUrl": "https://music.apple.com/us/album/new-york/973183468?i=973184024&uo=4",
+        "recordingId": "apple_music:973184024",
+        "provider": "apple_music",
+        "appleTrackId": "973184024",
+        "releaseTitle": "The Warriors",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7f/8b/15/7f8b15cc-f698-5ce2-2be7-6fdc248d44ec/mzaf_13407345151093865074.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/shoot-me-down/973183468?i=973184021&uo=4",
+        "evidenceLabel": "The Warriors",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "973183468",
+        "appleArtistId": "72559818",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/new-york/973183468",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Stanton Warriors"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:00:28.002Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7f/8b/15/7f8b15cc-f698-5ce2-2be7-6fdc248d44ec/mzaf_13407345151093865074.plus.aac.p.m4a",
+          "sha256": "9204597220240d1eb646d60962b9017a099e170e42f7af20a2e1ec2267315c67",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000907,
+            "pcmBytes": 10584320
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "df525089c637cb88a437c91d5e0efd52e8282d61fad166278b98e5feaa656b86",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.190443973017763,
+          "checkedAt": "2026-12-18T05:00:28.002Z",
+          "recordingId": "apple_music:973184024",
+          "artist": "Stanton Warriors",
+          "song": "New York",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7f/8b/15/7f8b15cc-f698-5ce2-2be7-6fdc248d44ec/mzaf_13407345151093865074.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "dc498a4ef6af9b627c285b6d08a66fa65cec49e824eb659bf1ee1b761b0b28be",
+          "playbackRate": 3
+        },
+        "metadataSha256": "a8814355398ac0a92facab4cbb97cd44a0506b2c64b9fd73fe52fa965385bca8",
+        "anchorRecordingId": "apple_music:973184021",
+        "anchorArtistName": "Stanton Warriors",
+        "anchorTrackName": "Shoot Me Down"
+      }
+    },
+    {
+      "row": {
+        "style": "nu_skool_breaks",
+        "artist": "Stanton Warriors",
+        "song": "Superstar",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d2/b0/a4/d2b0a435-84f6-5c30-89d9-592e9c6229ed/mzaf_12982763618926756580.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/01/de/02/01de0231-9bff-af8b-a441-9619f5b2cefa/cover.jpg/600x600bb.jpg",
+        "release_date": "2011-03-21",
+        "duration_sec": "269.091",
+        "artist_genre": "nu skool breaks",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/shoot-me-down/973183468?i=973184021&uo=4",
+        "source_url": "https://music.apple.com/us/album/superstar/973183468?i=973184027&uo=4",
+        "recording_id": "apple_music:973184027",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "nu_skool_breaks",
+        "artist": "Stanton Warriors",
+        "song": "Superstar",
+        "recordingUrl": "https://music.apple.com/us/album/superstar/973183468?i=973184027&uo=4",
+        "recordingId": "apple_music:973184027",
+        "provider": "apple_music",
+        "appleTrackId": "973184027",
+        "releaseTitle": "The Warriors",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d2/b0/a4/d2b0a435-84f6-5c30-89d9-592e9c6229ed/mzaf_12982763618926756580.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/shoot-me-down/973183468?i=973184021&uo=4",
+        "evidenceLabel": "The Warriors",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "973183468",
+        "appleArtistId": "72559818",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/superstar/973183468",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Stanton Warriors"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:08:01.283Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d2/b0/a4/d2b0a435-84f6-5c30-89d9-592e9c6229ed/mzaf_12982763618926756580.plus.aac.p.m4a",
+          "sha256": "c52e4fcd0da264cc8141d0805970867e89fd7875fc4b633a8ef15c2fb9c5b29a",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000907,
+            "pcmBytes": 10584320
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "df525089c637cb88a437c91d5e0efd52e8282d61fad166278b98e5feaa656b86",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1084289490046046,
+          "checkedAt": "2026-12-18T05:08:01.283Z",
+          "recordingId": "apple_music:973184027",
+          "artist": "Stanton Warriors",
+          "song": "Superstar",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d2/b0/a4/d2b0a435-84f6-5c30-89d9-592e9c6229ed/mzaf_12982763618926756580.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "cfc4c7623401ecbba57bc903e076ccd2d2f7ad791dc0e9231ef48a06ef45292b",
+          "playbackRate": 3
+        },
+        "metadataSha256": "a8814355398ac0a92facab4cbb97cd44a0506b2c64b9fd73fe52fa965385bca8",
+        "anchorRecordingId": "apple_music:973184021",
+        "anchorArtistName": "Stanton Warriors",
+        "anchorTrackName": "Shoot Me Down"
+      }
+    },
+    {
+      "row": {
+        "style": "nu_skool_breaks",
+        "artist": "Stanton Warriors",
+        "song": "Bodywork",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/66/6e/f2/666ef29c-8e55-ef6c-cb5e-a4e4267887a0/mzaf_16528067148880630096.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/01/de/02/01de0231-9bff-af8b-a441-9619f5b2cefa/cover.jpg/600x600bb.jpg",
+        "release_date": "2011-01-01",
+        "duration_sec": "236.308",
+        "artist_genre": "nu skool breaks",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/shoot-me-down/973183468?i=973184021&uo=4",
+        "source_url": "https://music.apple.com/us/album/bodywork/973183468?i=973184028&uo=4",
+        "recording_id": "apple_music:973184028",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "nu_skool_breaks",
+        "artist": "Stanton Warriors",
+        "song": "Bodywork",
+        "recordingUrl": "https://music.apple.com/us/album/bodywork/973183468?i=973184028&uo=4",
+        "recordingId": "apple_music:973184028",
+        "provider": "apple_music",
+        "appleTrackId": "973184028",
+        "releaseTitle": "The Warriors",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/66/6e/f2/666ef29c-8e55-ef6c-cb5e-a4e4267887a0/mzaf_16528067148880630096.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/shoot-me-down/973183468?i=973184021&uo=4",
+        "evidenceLabel": "The Warriors",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "973183468",
+        "appleArtistId": "72559818",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/bodywork/973183468",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Stanton Warriors"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:12:35.654Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/66/6e/f2/666ef29c-8e55-ef6c-cb5e-a4e4267887a0/mzaf_16528067148880630096.plus.aac.p.m4a",
+          "sha256": "98bb7aabda27e23a0479c88435de264cff8423e56c6fed8fa20492130212d254",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000907,
+            "pcmBytes": 10584320
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "df525089c637cb88a437c91d5e0efd52e8282d61fad166278b98e5feaa656b86",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2583146069935207,
+          "checkedAt": "2026-12-18T05:12:35.654Z",
+          "recordingId": "apple_music:973184028",
+          "artist": "Stanton Warriors",
+          "song": "Bodywork",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/66/6e/f2/666ef29c-8e55-ef6c-cb5e-a4e4267887a0/mzaf_16528067148880630096.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "fd3b203920815a99880fc8a69114f9cf5612e23ef39684db1ad4ea998db78877",
+          "playbackRate": 3
+        },
+        "metadataSha256": "a8814355398ac0a92facab4cbb97cd44a0506b2c64b9fd73fe52fa965385bca8",
+        "anchorRecordingId": "apple_music:973184021",
+        "anchorArtistName": "Stanton Warriors",
+        "anchorTrackName": "Shoot Me Down"
+      }
+    },
+    {
+      "row": {
+        "style": "nu_skool_breaks",
+        "artist": "Stanton Warriors",
+        "song": "Ouepa Ouepa",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/48/12/31/48123111-db79-de97-f48e-74114b1a6226/mzaf_14318063918421789713.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/01/de/02/01de0231-9bff-af8b-a441-9619f5b2cefa/cover.jpg/600x600bb.jpg",
+        "release_date": "2011-01-01",
+        "duration_sec": "201.231",
+        "artist_genre": "nu skool breaks",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/shoot-me-down/973183468?i=973184021&uo=4",
+        "source_url": "https://music.apple.com/us/album/ouepa-ouepa/973183468?i=973184031&uo=4",
+        "recording_id": "apple_music:973184031",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "nu_skool_breaks",
+        "artist": "Stanton Warriors",
+        "song": "Ouepa Ouepa",
+        "recordingUrl": "https://music.apple.com/us/album/ouepa-ouepa/973183468?i=973184031&uo=4",
+        "recordingId": "apple_music:973184031",
+        "provider": "apple_music",
+        "appleTrackId": "973184031",
+        "releaseTitle": "The Warriors",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/48/12/31/48123111-db79-de97-f48e-74114b1a6226/mzaf_14318063918421789713.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/shoot-me-down/973183468?i=973184021&uo=4",
+        "evidenceLabel": "The Warriors",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "973183468",
+        "appleArtistId": "72559818",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/ouepa-ouepa/973183468",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Stanton Warriors"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:17:34.538Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/48/12/31/48123111-db79-de97-f48e-74114b1a6226/mzaf_14318063918421789713.plus.aac.p.m4a",
+          "sha256": "4026a793fdf7d9f74c907d04e7b6e1759742ffa8403fc8a5c386f1fa3e615a00",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000907,
+            "pcmBytes": 10584320
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "df525089c637cb88a437c91d5e0efd52e8282d61fad166278b98e5feaa656b86",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.361724848998808,
+          "checkedAt": "2026-12-18T05:17:34.538Z",
+          "recordingId": "apple_music:973184031",
+          "artist": "Stanton Warriors",
+          "song": "Ouepa Ouepa",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/48/12/31/48123111-db79-de97-f48e-74114b1a6226/mzaf_14318063918421789713.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "43b7000c1a77d9591862068715bb03a8fcca732855d387963009e45ddd92b937",
+          "playbackRate": 3
+        },
+        "metadataSha256": "a8814355398ac0a92facab4cbb97cd44a0506b2c64b9fd73fe52fa965385bca8",
+        "anchorRecordingId": "apple_music:973184021",
+        "anchorArtistName": "Stanton Warriors",
+        "anchorTrackName": "Shoot Me Down"
+      }
+    },
+    {
+      "row": {
+        "style": "nu_skool_breaks",
+        "artist": "Stanton Warriors",
+        "song": "Precinct",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ec/e6/6b/ece66b41-3486-84fe-f76d-274d731f96a1/mzaf_5104699057360875135.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/01/de/02/01de0231-9bff-af8b-a441-9619f5b2cefa/cover.jpg/600x600bb.jpg",
+        "release_date": "2011-01-01",
+        "duration_sec": "244.03",
+        "artist_genre": "nu skool breaks",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/shoot-me-down/973183468?i=973184021&uo=4",
+        "source_url": "https://music.apple.com/us/album/precinct/973183468?i=973184032&uo=4",
+        "recording_id": "apple_music:973184032",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "nu_skool_breaks",
+        "artist": "Stanton Warriors",
+        "song": "Precinct",
+        "recordingUrl": "https://music.apple.com/us/album/precinct/973183468?i=973184032&uo=4",
+        "recordingId": "apple_music:973184032",
+        "provider": "apple_music",
+        "appleTrackId": "973184032",
+        "releaseTitle": "The Warriors",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ec/e6/6b/ece66b41-3486-84fe-f76d-274d731f96a1/mzaf_5104699057360875135.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/shoot-me-down/973183468?i=973184021&uo=4",
+        "evidenceLabel": "The Warriors",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "973183468",
+        "appleArtistId": "72559818",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/precinct/973183468",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Stanton Warriors"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:18:42.400Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ec/e6/6b/ece66b41-3486-84fe-f76d-274d731f96a1/mzaf_5104699057360875135.plus.aac.p.m4a",
+          "sha256": "bdd31088ba6643599b6e32d929f891f0cc5e54331d4841ed987b25c3ba0e2175",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000907,
+            "pcmBytes": 10584320
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "df525089c637cb88a437c91d5e0efd52e8282d61fad166278b98e5feaa656b86",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1721265900033053,
+          "checkedAt": "2026-12-18T05:18:42.400Z",
+          "recordingId": "apple_music:973184032",
+          "artist": "Stanton Warriors",
+          "song": "Precinct",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ec/e6/6b/ece66b41-3486-84fe-f76d-274d731f96a1/mzaf_5104699057360875135.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "395728259e86a53c28fc66403d695b27cc048ea01248c07e757ac8d8904f8a79",
+          "playbackRate": 3
+        },
+        "metadataSha256": "a8814355398ac0a92facab4cbb97cd44a0506b2c64b9fd73fe52fa965385bca8",
+        "anchorRecordingId": "apple_music:973184021",
+        "anchorArtistName": "Stanton Warriors",
+        "anchorTrackName": "Shoot Me Down"
+      }
+    },
+    {
+      "row": {
+        "style": "nu_skool_breaks",
+        "artist": "Stanton Warriors",
+        "song": "Out of My Head",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2e/98/30/2e98309f-9b4a-8b04-9348-a22662fdac45/mzaf_10505026012256991888.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/01/de/02/01de0231-9bff-af8b-a441-9619f5b2cefa/cover.jpg/600x600bb.jpg",
+        "release_date": "2011-01-01",
+        "duration_sec": "184.615",
+        "artist_genre": "nu skool breaks",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/shoot-me-down/973183468?i=973184021&uo=4",
+        "source_url": "https://music.apple.com/us/album/out-of-my-head/973183468?i=973184033&uo=4",
+        "recording_id": "apple_music:973184033",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "nu_skool_breaks",
+        "artist": "Stanton Warriors",
+        "song": "Out of My Head",
+        "recordingUrl": "https://music.apple.com/us/album/out-of-my-head/973183468?i=973184033&uo=4",
+        "recordingId": "apple_music:973184033",
+        "provider": "apple_music",
+        "appleTrackId": "973184033",
+        "releaseTitle": "The Warriors",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2e/98/30/2e98309f-9b4a-8b04-9348-a22662fdac45/mzaf_10505026012256991888.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/shoot-me-down/973183468?i=973184021&uo=4",
+        "evidenceLabel": "The Warriors",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "973183468",
+        "appleArtistId": "72559818",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/out-of-my-head/973183468",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Stanton Warriors"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:19:35.878Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2e/98/30/2e98309f-9b4a-8b04-9348-a22662fdac45/mzaf_10505026012256991888.plus.aac.p.m4a",
+          "sha256": "d42a6bdbfdfa31c79a7733badd047024f5107bfd5b241cc14cb2b121190956d3",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000907,
+            "pcmBytes": 10584320
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "df525089c637cb88a437c91d5e0efd52e8282d61fad166278b98e5feaa656b86",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1555462120117004,
+          "checkedAt": "2026-12-18T05:19:35.878Z",
+          "recordingId": "apple_music:973184033",
+          "artist": "Stanton Warriors",
+          "song": "Out of My Head",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2e/98/30/2e98309f-9b4a-8b04-9348-a22662fdac45/mzaf_10505026012256991888.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "bc5b4890303ca3de8a9a84ac17cd1917691759e3252758d40222ec3a51963fd3",
+          "playbackRate": 3
         },
         "metadataSha256": "a8814355398ac0a92facab4cbb97cd44a0506b2c64b9fd73fe52fa965385bca8",
         "anchorRecordingId": "apple_music:973184021",

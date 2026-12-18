@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "ambient",
-  "checkedAt": "2026-12-18T03:20:32.371Z",
+  "checkedAt": "2026-12-18T04:58:46.270Z",
   "records": [
     {
       "row": {
@@ -1109,6 +1109,1122 @@
         "anchorRecordingId": "apple_music:557259038",
         "anchorArtistName": "Tim Hecker",
         "anchorTrackName": "I'm Transmitting Tonight"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient",
+        "artist": "Huerco S.",
+        "song": "Lifeblood",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/01/7d/8f/017d8f9d-abab-635e-6a2d-5fbc3c371372/mzaf_16540948906649224950.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/f0/d6/19/f0d6199b-d1ea-dbb8-a05a-f7077c4d43a5/816216020998.jpg/600x600bb.jpg",
+        "release_date": "2016-06-10",
+        "duration_sec": "492.88",
+        "artist_genre": "ambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/cubist-camouflage/1111704765?i=1111704888&uo=4",
+        "source_url": "https://music.apple.com/us/album/lifeblood/1111704765?i=1111704882&uo=4",
+        "recording_id": "apple_music:1111704882",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient",
+        "artist": "Huerco S.",
+        "song": "Lifeblood",
+        "recordingUrl": "https://music.apple.com/us/album/lifeblood/1111704765?i=1111704882&uo=4",
+        "recordingId": "apple_music:1111704882",
+        "provider": "apple_music",
+        "appleTrackId": "1111704882",
+        "releaseTitle": "For Those of You Who Have Never (And Also Those Who Have)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/01/7d/8f/017d8f9d-abab-635e-6a2d-5fbc3c371372/mzaf_16540948906649224950.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/cubist-camouflage/1111704765?i=1111704888&uo=4",
+        "evidenceLabel": "For Those of You Who Have Never (And Also Those Who Have)",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1111704765",
+        "appleArtistId": "445482393",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/lifeblood/1111704765",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Huerco S."
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:41.255Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/01/7d/8f/017d8f9d-abab-635e-6a2d-5fbc3c371372/mzaf_16540948906649224950.plus.aac.p.m4a",
+          "sha256": "1939f14c2d1e2531fd26b11622c2ba6e947992ad7f7a1a7dc9d9a7973cc2ec85",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "436c4ba9d364c459a3ffa5da9d4f9d3c8933982db83fc6df48a7eb61491979d7",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.312358152008245,
+          "checkedAt": "2026-12-18T04:58:41.255Z",
+          "recordingId": "apple_music:1111704882",
+          "artist": "Huerco S.",
+          "song": "Lifeblood",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/01/7d/8f/017d8f9d-abab-635e-6a2d-5fbc3c371372/mzaf_16540948906649224950.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3b9784c6e5f1c07d2fa538c206cf0b4a1d007d5b2c4bdbb5093e1f9542e5610b",
+          "playbackRate": 3
+        },
+        "metadataSha256": "194c64feae5ad6c0fb708e84763e95f00ea7e6cf71988177c31c125bb57543e6",
+        "anchorRecordingId": "apple_music:1111704888",
+        "anchorArtistName": "Huerco S.",
+        "anchorTrackName": "Cubist Camouflage"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient",
+        "artist": "Biosphere",
+        "song": "Phantasam",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/3d/fc/62/3dfc620f-105c-e4e8-e603-416f6d402add/mzaf_9426150441513258422.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/9d/67/ea/9d67eadd-32ed-2043-7c3c-dac451416508/dj.tafsmlmd.jpg/600x600bb.jpg",
+        "release_date": "1994-01-01",
+        "duration_sec": "290.973",
+        "artist_genre": "ambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/de/album/novelty-waves/122667292?i=122667592&uo=4",
+        "source_url": "https://music.apple.com/us/album/phantasam/122667292?i=122667355&uo=4",
+        "recording_id": "apple_music:122667355",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient",
+        "artist": "Biosphere",
+        "song": "Phantasam",
+        "recordingUrl": "https://music.apple.com/us/album/phantasam/122667292?i=122667355&uo=4",
+        "recordingId": "apple_music:122667355",
+        "provider": "apple_music",
+        "appleTrackId": "122667355",
+        "releaseTitle": "Patashnik",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/3d/fc/62/3dfc620f-105c-e4e8-e603-416f6d402add/mzaf_9426150441513258422.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/de/album/novelty-waves/122667292?i=122667592&uo=4",
+        "evidenceLabel": "Patashnik",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "122667292",
+        "appleArtistId": "741110886",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/phantasam/122667292",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Biosphere"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:43.015Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/3d/fc/62/3dfc620f-105c-e4e8-e603-416f6d402add/mzaf_9426150441513258422.plus.aac.p.m4a",
+          "sha256": "ca16ae118ae7e453ec2a3931324e8ca3c880ff29c03d086a956601ae9ac4c604",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5840372daa02ac82afdc4f81c0cd597fbda93093d480b1edec783ad66c996e69",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.228557014004676,
+          "checkedAt": "2026-12-18T04:58:43.015Z",
+          "recordingId": "apple_music:122667355",
+          "artist": "Biosphere",
+          "song": "Phantasam",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/3d/fc/62/3dfc620f-105c-e4e8-e603-416f6d402add/mzaf_9426150441513258422.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e18c8fcc9e88a39b674335a14a43f9da776e9267348b036e5bb4af6a3e2e40b9",
+          "playbackRate": 3
+        },
+        "metadataSha256": "85203099a2edf95fd01d109d893eb90783b8b579b859326ac98a61a7120ecd53",
+        "anchorRecordingId": "apple_music:122667592",
+        "anchorArtistName": "Biosphere",
+        "anchorTrackName": "Novelty Waves"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient",
+        "artist": "Bvdub",
+        "song": "Descent to the End",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/93/9c/df/939cdf4c-29c6-e59f-382a-77c7fad15770/mzaf_7534969202288701805.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/34/79/d0/3479d01f-c746-4695-e895-bff418645c40/artwork.jpg/600x600bb.jpg",
+        "release_date": "2010-07-05",
+        "duration_sec": "488.728",
+        "artist_genre": "ambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/nothing-from-no-one/1472395867?i=1472395870&uo=4",
+        "source_url": "https://music.apple.com/us/album/descent-to-the-end/1472395867?i=1472395869&uo=4",
+        "recording_id": "apple_music:1472395869",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient",
+        "artist": "Bvdub",
+        "song": "Descent to the End",
+        "recordingUrl": "https://music.apple.com/us/album/descent-to-the-end/1472395867?i=1472395869&uo=4",
+        "recordingId": "apple_music:1472395869",
+        "provider": "apple_music",
+        "appleTrackId": "1472395869",
+        "releaseTitle": "The Art of Dying Alone",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/93/9c/df/939cdf4c-29c6-e59f-382a-77c7fad15770/mzaf_7534969202288701805.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/nothing-from-no-one/1472395867?i=1472395870&uo=4",
+        "evidenceLabel": "The Art of Dying Alone",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1472395867",
+        "appleArtistId": "259179817",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/descent-to-the-end/1472395867",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Bvdub"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:44.559Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/93/9c/df/939cdf4c-29c6-e59f-382a-77c7fad15770/mzaf_7534969202288701805.plus.aac.p.m4a",
+          "sha256": "ff211ac135ec1d30dc5ea2edee65a543c9380c7949898de3358b6d1f41707470",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "eed6e164b8addec88c765f1b15c586789c8c76d36a88f71e24cf375f15b15208",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2325467620185315,
+          "checkedAt": "2026-12-18T04:58:44.559Z",
+          "recordingId": "apple_music:1472395869",
+          "artist": "Bvdub",
+          "song": "Descent to the End",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/93/9c/df/939cdf4c-29c6-e59f-382a-77c7fad15770/mzaf_7534969202288701805.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "18a0bffc5269e2216150c38cda96361ccd4ac03c7974872ba4cc39a59e040b6a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "0f4a80fd098210294a7e77d3815e92fcde05c76ddaac97139dd37533a1ff885a",
+        "anchorRecordingId": "apple_music:1472395870",
+        "anchorArtistName": "Bvdub",
+        "anchorTrackName": "Nothing from No One"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient",
+        "artist": "Sarah Davachi",
+        "song": "Stations II",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/cb/eb/f9/cbebf90d-ac11-cb6f-ff79-9e6e3b92df74/mzaf_18387288252573848429.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/91/e2/52/91e2527e-d116-36b7-792f-da88eff63ed1/5060384619101.jpg/600x600bb.jpg",
+        "release_date": "2020-07-02",
+        "duration_sec": "347.708",
+        "artist_genre": "ambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/still-lives/1517636479?i=1517636587&uo=4",
+        "source_url": "https://music.apple.com/gb/album/stations-ii/1517636479?i=1517636494&uo=4",
+        "recording_id": "apple_music:1517636494",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient",
+        "artist": "Sarah Davachi",
+        "song": "Stations II",
+        "recordingUrl": "https://music.apple.com/gb/album/stations-ii/1517636479?i=1517636494&uo=4",
+        "recordingId": "apple_music:1517636494",
+        "provider": "apple_music",
+        "appleTrackId": "1517636494",
+        "releaseTitle": "Cantus, Descant",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/cb/eb/f9/cbebf90d-ac11-cb6f-ff79-9e6e3b92df74/mzaf_18387288252573848429.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/still-lives/1517636479?i=1517636587&uo=4",
+        "evidenceLabel": "Cantus, Descant",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1517636479",
+        "appleArtistId": "676870963",
+        "applePrimaryGenre": "Alternative",
+        "metadataUrl": "https://music.apple.com/gb/album/stations-ii/1517636479",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sarah Davachi"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:46.222Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/cb/eb/f9/cbebf90d-ac11-cb6f-ff79-9e6e3b92df74/mzaf_18387288252573848429.plus.aac.p.m4a",
+          "sha256": "d856fc6a15cba973423c7bcc41b1fbeacc80b843d3b115391d26aff0957d19e9",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f4197950f477c7a09a7ffef90a97a66405d82322a2540282253ed653f6236c1f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3720607560157356,
+          "checkedAt": "2026-12-18T04:58:46.222Z",
+          "recordingId": "apple_music:1517636494",
+          "artist": "Sarah Davachi",
+          "song": "Stations II",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/cb/eb/f9/cbebf90d-ac11-cb6f-ff79-9e6e3b92df74/mzaf_18387288252573848429.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d2fae96ccbde52427de85d589f2e878c1631efdc908d1706d2fddc46944e7caf",
+          "playbackRate": 3
+        },
+        "metadataSha256": "72b722164565e9c2fd4f8cbbfb6f49cd199f939bc3516269bd7c4b0188fe0c75",
+        "anchorRecordingId": "apple_music:1517636587",
+        "anchorArtistName": "Sarah Davachi",
+        "anchorTrackName": "Still Lives"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient",
+        "artist": "A Winged Victory For The Sullen",
+        "song": "So That the City Can Begin To Exist",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e6/a0/cf/e6a0cfe8-4c80-81fd-db14-9f124a9823ba/mzaf_2877937306227756950.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/89/06/fe/8906fe1f-d716-b40d-10c5-80066ea99f62/artwork.jpg/600x600bb.jpg",
+        "release_date": "2021-01-05",
+        "duration_sec": "286.962",
+        "artist_genre": "ambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/the-dead-outnumber-the-living/1538188398?i=1538188401&uo=4",
+        "source_url": "https://music.apple.com/us/album/so-that-the-city-can-begin-to-exist/1538188398?i=1538188399&uo=4",
+        "recording_id": "apple_music:1538188399",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient",
+        "artist": "A Winged Victory For The Sullen",
+        "song": "So That the City Can Begin To Exist",
+        "recordingUrl": "https://music.apple.com/us/album/so-that-the-city-can-begin-to-exist/1538188398?i=1538188399&uo=4",
+        "recordingId": "apple_music:1538188399",
+        "provider": "apple_music",
+        "appleTrackId": "1538188399",
+        "releaseTitle": "Invisible Cities",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e6/a0/cf/e6a0cfe8-4c80-81fd-db14-9f124a9823ba/mzaf_2877937306227756950.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/the-dead-outnumber-the-living/1538188398?i=1538188401&uo=4",
+        "evidenceLabel": "Invisible Cities",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1538188398",
+        "appleArtistId": "448922181",
+        "applePrimaryGenre": "Alternative",
+        "metadataUrl": "https://music.apple.com/us/album/so-that-the-city-can-begin-to-exist/1538188398",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "A Winged Victory For The Sullen"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:42.306Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e6/a0/cf/e6a0cfe8-4c80-81fd-db14-9f124a9823ba/mzaf_2877937306227756950.plus.aac.p.m4a",
+          "sha256": "4800d449d60426194e702feeb592f5ce03a54c762c84ac44f9d48c7522e2b2e5",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b7278914e424edc837bc358ea3a35fc3c6baf270d3c27fc2c949978264c8e529",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1422314539799876,
+          "checkedAt": "2026-12-18T04:58:42.306Z",
+          "recordingId": "apple_music:1538188399",
+          "artist": "A Winged Victory For The Sullen",
+          "song": "So That the City Can Begin To Exist",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e6/a0/cf/e6a0cfe8-4c80-81fd-db14-9f124a9823ba/mzaf_2877937306227756950.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3dc74c4cb7e7797f8123b353582a79073a9c0ebbbf5a3e3a0270675d6024da11",
+          "playbackRate": 3
+        },
+        "metadataSha256": "fd9f9c20a4ce9cf97b157f3dcd321681de62798408456efc750d66ca2762127d",
+        "anchorRecordingId": "apple_music:1538188401",
+        "anchorArtistName": "A Winged Victory For The Sullen",
+        "anchorTrackName": "The Dead Outnumber The Living"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient",
+        "artist": "Loscil",
+        "song": "Motoc",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4d/6d/2a/4d6d2a24-36fb-2f6f-6700-f533249e7ed0/mzaf_11328047601673729004.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Features114/v4/bb/63/9b/bb639b54-5476-9197-7d9c-498a8e4b60c1/dj.huiovues.jpg/600x600bb.jpg",
+        "release_date": "2006-05-22",
+        "duration_sec": "389.133",
+        "artist_genre": "ambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/rorschach/156994255?i=156994306&uo=4",
+        "source_url": "https://music.apple.com/us/album/motoc/156994255?i=156994276&uo=4",
+        "recording_id": "apple_music:156994276",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient",
+        "artist": "Loscil",
+        "song": "Motoc",
+        "recordingUrl": "https://music.apple.com/us/album/motoc/156994255?i=156994276&uo=4",
+        "recordingId": "apple_music:156994276",
+        "provider": "apple_music",
+        "appleTrackId": "156994276",
+        "releaseTitle": "Plume",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4d/6d/2a/4d6d2a24-36fb-2f6f-6700-f533249e7ed0/mzaf_11328047601673729004.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/rorschach/156994255?i=156994306&uo=4",
+        "evidenceLabel": "Plume",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "156994255",
+        "appleArtistId": "40886745",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/motoc/156994255",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Loscil"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:46.111Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4d/6d/2a/4d6d2a24-36fb-2f6f-6700-f533249e7ed0/mzaf_11328047601673729004.plus.aac.p.m4a",
+          "sha256": "f5b6c98055e2009fcefde84dac401c96f4e0ae844d0b43cf0a66618bcbf3830c",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "abcb0d09a93ce73c31b344b30e65ef291b4f4aba200d5c90dd83cdf5f29b45c7",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.264056834015393,
+          "checkedAt": "2026-12-18T04:58:46.111Z",
+          "recordingId": "apple_music:156994276",
+          "artist": "Loscil",
+          "song": "Motoc",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4d/6d/2a/4d6d2a24-36fb-2f6f-6700-f533249e7ed0/mzaf_11328047601673729004.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1fe746bdc776bfeddb95a48382185fd24d7d92605019701418d87b8e36550ab6",
+          "playbackRate": 3
+        },
+        "metadataSha256": "55db8c243c1113a9d7e4d2f5d413f88598422400d2d5a5e2ccf20eb11144a2b1",
+        "anchorRecordingId": "apple_music:156994306",
+        "anchorArtistName": "Loscil",
+        "anchorTrackName": "Rorschach"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient",
+        "artist": "Fennesz",
+        "song": "Endless Summer",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e5/65/85/e5658584-9531-e999-b510-3d73d797127c/mzaf_3420033828576480509.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/de/c3/21/dec3219a-0595-f974-0b15-48e9be304420/880918269771.jpg/600x600bb.jpg",
+        "release_date": "2001-06-26",
+        "duration_sec": "509.667",
+        "artist_genre": "ambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/made-in-hong-kong/1799285051?i=1799285052&uo=4",
+        "source_url": "https://music.apple.com/us/album/endless-summer/1799285051?i=1799285053&uo=4",
+        "recording_id": "apple_music:1799285053",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient",
+        "artist": "Fennesz",
+        "song": "Endless Summer",
+        "recordingUrl": "https://music.apple.com/us/album/endless-summer/1799285051?i=1799285053&uo=4",
+        "recordingId": "apple_music:1799285053",
+        "provider": "apple_music",
+        "appleTrackId": "1799285053",
+        "releaseTitle": "Endless Summer",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e5/65/85/e5658584-9531-e999-b510-3d73d797127c/mzaf_3420033828576480509.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/made-in-hong-kong/1799285051?i=1799285052&uo=4",
+        "evidenceLabel": "Endless Summer",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1799285051",
+        "appleArtistId": "250082101",
+        "applePrimaryGenre": "IDM/Experimental",
+        "metadataUrl": "https://music.apple.com/us/album/endless-summer/1799285051",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Fennesz"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:42.913Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e5/65/85/e5658584-9531-e999-b510-3d73d797127c/mzaf_3420033828576480509.plus.aac.p.m4a",
+          "sha256": "0e93a177c36203f415158be9058382371d423981f7f5e9311bc8fc58d4f8adf1",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.017982,
+            "pcmBytes": 10590344
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "fd818aa9c84776ddde6613075f76054ffdfc119a1b07313054fe77478c20f3ee",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1775288099838117,
+          "checkedAt": "2026-12-18T04:58:42.913Z",
+          "recordingId": "apple_music:1799285053",
+          "artist": "Fennesz",
+          "song": "Endless Summer",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e5/65/85/e5658584-9531-e999-b510-3d73d797127c/mzaf_3420033828576480509.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7b639433229bf25e19d0f809fba4e53fa17bcf130ccd81814dd3cda208f92e79",
+          "playbackRate": 3
+        },
+        "metadataSha256": "a0de5571c80e5b806ad79e77b102030304ed8639708bd0adc02d0eb2d62b6d18",
+        "anchorRecordingId": "apple_music:1799285052",
+        "anchorArtistName": "Fennesz",
+        "anchorTrackName": "Made In Hong Kong"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient",
+        "artist": "Oneohtrix Point Never",
+        "song": "For Residue",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/32/90/bc/3290bc7c-f18d-ddcf-6b2c-d420893e8f82/mzaf_2365712023159230390.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ac/9f/b2/ac9fb264-1e54-da14-5ee3-688a53971c64/5056818805226.png/600x600bb.jpg",
+        "release_date": "2025-10-20",
+        "duration_sec": "131.253",
+        "artist_genre": "ambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/cherry-blue/1840747238?i=1840747250&uo=4",
+        "source_url": "https://music.apple.com/us/album/for-residue/1840747238?i=1840747239&uo=4",
+        "recording_id": "apple_music:1840747239",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient",
+        "artist": "Oneohtrix Point Never",
+        "song": "For Residue",
+        "recordingUrl": "https://music.apple.com/us/album/for-residue/1840747238?i=1840747239&uo=4",
+        "recordingId": "apple_music:1840747239",
+        "provider": "apple_music",
+        "appleTrackId": "1840747239",
+        "releaseTitle": "Tranquilizer",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/32/90/bc/3290bc7c-f18d-ddcf-6b2c-d420893e8f82/mzaf_2365712023159230390.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/cherry-blue/1840747238?i=1840747250&uo=4",
+        "evidenceLabel": "Tranquilizer",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1840747238",
+        "appleArtistId": "338172312",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/for-residue/1840747238",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Oneohtrix Point Never"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:44.172Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/32/90/bc/3290bc7c-f18d-ddcf-6b2c-d420893e8f82/mzaf_2365712023159230390.plus.aac.p.m4a",
+          "sha256": "ee8086d69c4f2b23f28873d8059ea0c3e0d1eb35e3557c6a95f772b1fc80e86e",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ba7f7e50fe9de7808ee11d5e27a3ba4799d95d232e0aa23eddbf0be88a756cc7",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.345880083997669,
+          "checkedAt": "2026-12-18T04:58:44.172Z",
+          "recordingId": "apple_music:1840747239",
+          "artist": "Oneohtrix Point Never",
+          "song": "For Residue",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/32/90/bc/3290bc7c-f18d-ddcf-6b2c-d420893e8f82/mzaf_2365712023159230390.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "dea44d0ad101ecdbb6e637af032f653e1a93e8bf7ee03b42bd99e71568e6aac2",
+          "playbackRate": 3
+        },
+        "metadataSha256": "5e0e2e28640eaf6f87ce069bdd89f9fb86c7c1bf3b144056045fc5ee4413e063",
+        "anchorRecordingId": "apple_music:1840747250",
+        "anchorArtistName": "Oneohtrix Point Never",
+        "anchorTrackName": "Cherry Blue"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient",
+        "artist": "Kaitlyn Aurelia Smith",
+        "song": "Introduction",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2d/f9/e5/2df9e588-bba9-5c4c-3956-350ce2daa362/mzaf_16514636013739946652.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5e/d7/85/5ed78531-b57c-8fbc-8f41-dcfb12e16849/3663729437259_cover.jpg/600x600bb.jpg",
+        "release_date": "2026-10-02",
+        "duration_sec": "159.403",
+        "artist_genre": "ambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/ruin/1890182100?i=1890182405&uo=4",
+        "source_url": "https://music.apple.com/gb/album/introduction/1890182100?i=1890182402&uo=4",
+        "recording_id": "apple_music:1890182402",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient",
+        "artist": "Kaitlyn Aurelia Smith",
+        "song": "Introduction",
+        "recordingUrl": "https://music.apple.com/gb/album/introduction/1890182100?i=1890182402&uo=4",
+        "recordingId": "apple_music:1890182402",
+        "provider": "apple_music",
+        "appleTrackId": "1890182402",
+        "releaseTitle": "RUIN: It's Not Just Music",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2d/f9/e5/2df9e588-bba9-5c4c-3956-350ce2daa362/mzaf_16514636013739946652.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/ruin/1890182100?i=1890182405&uo=4",
+        "evidenceLabel": "RUIN: It's Not Just Music",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1890182100",
+        "appleArtistId": "928621652",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/introduction/1890182100",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kaitlyn Aurelia Smith"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:46.270Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2d/f9/e5/2df9e588-bba9-5c4c-3956-350ce2daa362/mzaf_16514636013739946652.plus.aac.p.m4a",
+          "sha256": "e9d735c0488c0513ecba87215123c1b17308d72cafe27cbdbb7a0cae54b6aac5",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.007982,
+            "pcmBytes": 10586816
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d9a488e32c70b7796e8d9b9adb302e6bf7eedcebb55b1eced8559c8b91ca07fa",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2607079070120206,
+          "checkedAt": "2026-12-18T04:58:46.270Z",
+          "recordingId": "apple_music:1890182402",
+          "artist": "Kaitlyn Aurelia Smith",
+          "song": "Introduction",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2d/f9/e5/2df9e588-bba9-5c4c-3956-350ce2daa362/mzaf_16514636013739946652.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "19efa3e4781307a2f6c681c3285c21265f67199069a47e8c2f12c5c9ab710c8e",
+          "playbackRate": 3
+        },
+        "metadataSha256": "ff00a0bdea01fc1147309edd6d3d8a5b6a825853ea47f234d816c7c0a475ff4b",
+        "anchorRecordingId": "apple_music:1890182405",
+        "anchorArtistName": "Kaitlyn Aurelia Smith",
+        "anchorTrackName": "Ruin"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient",
+        "artist": "Stars of the Lid",
+        "song": "Articulate Silences, Pt. 2",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a9/db/b8/a9dbb8d6-154e-610c-72a8-09a033416b7f/mzaf_9985718409610928262.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/58/cf/4b/58cf4be7-3c52-66ad-2cef-01501cc647fd/dj.bwdoajsf.jpg/600x600bb.jpg",
+        "release_date": "2007-04-02",
+        "duration_sec": "337.173",
+        "artist_genre": "ambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/articulate-silences-pt-1/218111332?i=218111365&uo=4",
+        "source_url": "https://music.apple.com/us/album/articulate-silences-pt-2/218111332?i=218111386&uo=4",
+        "recording_id": "apple_music:218111386",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient",
+        "artist": "Stars of the Lid",
+        "song": "Articulate Silences, Pt. 2",
+        "recordingUrl": "https://music.apple.com/us/album/articulate-silences-pt-2/218111332?i=218111386&uo=4",
+        "recordingId": "apple_music:218111386",
+        "provider": "apple_music",
+        "appleTrackId": "218111386",
+        "releaseTitle": "And Their Refinement of the Decline",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a9/db/b8/a9dbb8d6-154e-610c-72a8-09a033416b7f/mzaf_9985718409610928262.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/articulate-silences-pt-1/218111332?i=218111365&uo=4",
+        "evidenceLabel": "And Their Refinement of the Decline",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "218111332",
+        "appleArtistId": "40883221",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/articulate-silences-pt-2/218111332",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Stars of the Lid"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:39.509Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a9/db/b8/a9dbb8d6-154e-610c-72a8-09a033416b7f/mzaf_9985718409610928262.plus.aac.p.m4a",
+          "sha256": "19fbc9071598afc1f3549702c3976187a7afea746a1ebca0a3d68a6625bbf9de",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5d5898ef384a7840f99d8d8999c126740d9ce1e3f57a138f8f7627154b069a73",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1878720680139234,
+          "checkedAt": "2026-12-18T04:58:39.509Z",
+          "recordingId": "apple_music:218111386",
+          "artist": "Stars of the Lid",
+          "song": "Articulate Silences, Pt. 2",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a9/db/b8/a9dbb8d6-154e-610c-72a8-09a033416b7f/mzaf_9985718409610928262.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2bb3b3034e4cd304cd6a777275a37287e4d92010d814e3680e3ee169477093ee",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f5f446da3960f545e7191675931a6b5fb1c702e5460184ca33baea049f7cec0d",
+        "anchorRecordingId": "apple_music:218111365",
+        "anchorArtistName": "Stars of the Lid",
+        "anchorTrackName": "Articulate Silences, Pt. 1"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient",
+        "artist": "The Sight Below",
+        "song": "Dour",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7d/7c/53/7d7c5372-ca99-fa8f-ac18-dbd869975d06/mzaf_11808273182288630893.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/f3/a0/9e/f3a09ec3-6246-5e78-7856-8905c4374cb8/cover.jpg/600x600bb.jpg",
+        "release_date": "2008-08-26",
+        "duration_sec": "291.578",
+        "artist_genre": "ambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/at-first-touch/681205533?i=681205644&uo=4",
+        "source_url": "https://music.apple.com/us/album/dour/681205533?i=681205646&uo=4",
+        "recording_id": "apple_music:681205646",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient",
+        "artist": "The Sight Below",
+        "song": "Dour",
+        "recordingUrl": "https://music.apple.com/us/album/dour/681205533?i=681205646&uo=4",
+        "recordingId": "apple_music:681205646",
+        "provider": "apple_music",
+        "appleTrackId": "681205646",
+        "releaseTitle": "Glider",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7d/7c/53/7d7c5372-ca99-fa8f-ac18-dbd869975d06/mzaf_11808273182288630893.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/at-first-touch/681205533?i=681205644&uo=4",
+        "evidenceLabel": "Glider",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "681205533",
+        "appleArtistId": "287390029",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/dour/681205533",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "The Sight Below"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:42.305Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7d/7c/53/7d7c5372-ca99-fa8f-ac18-dbd869975d06/mzaf_11808273182288630893.plus.aac.p.m4a",
+          "sha256": "4f06127988d50b6da325e9a091c85c642ed04b8b62ca32461e0e0d680a39b9a2",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d3258f6a401dbd0e01271d4f46def05c70415090ce241650e3e76bdf7e6c6401",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3964108500229133,
+          "checkedAt": "2026-12-18T04:58:42.305Z",
+          "recordingId": "apple_music:681205646",
+          "artist": "The Sight Below",
+          "song": "Dour",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7d/7c/53/7d7c5372-ca99-fa8f-ac18-dbd869975d06/mzaf_11808273182288630893.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ce683b7d005156f664d7b91851e4106e0f343f86ae31700295c43445c228d5ad",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7ef5cd9722165d608e5c83f43616ad4437fdeb4e518a2302ca3c550372e56c2a",
+        "anchorRecordingId": "apple_music:681205644",
+        "anchorArtistName": "The Sight Below",
+        "anchorTrackName": "At First Touch"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient",
+        "artist": "Laraaji",
+        "song": "Lotus Collage",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0d/c0/c1/0dc0c147-b799-f127-e2cf-650beafb51e7/mzaf_17043419374580339575.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/03/d6/37/03d637ac-b539-3522-5c8e-dda6692307d5/0801061303600.png/600x600bb.jpg",
+        "release_date": "2013-10-28",
+        "duration_sec": "526.973",
+        "artist_genre": "ambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/i-am-ocean/728653102?i=728653921&uo=4",
+        "source_url": "https://music.apple.com/gb/album/lotus-collage/728653102?i=728653885&uo=4",
+        "recording_id": "apple_music:728653885",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient",
+        "artist": "Laraaji",
+        "song": "Lotus Collage",
+        "recordingUrl": "https://music.apple.com/gb/album/lotus-collage/728653102?i=728653885&uo=4",
+        "recordingId": "apple_music:728653885",
+        "provider": "apple_music",
+        "appleTrackId": "728653885",
+        "releaseTitle": "Celestial Music 1978 - 2011",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0d/c0/c1/0dc0c147-b799-f127-e2cf-650beafb51e7/mzaf_17043419374580339575.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/i-am-ocean/728653102?i=728653921&uo=4",
+        "evidenceLabel": "Celestial Music 1978 - 2011",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "728653102",
+        "appleArtistId": "7249191",
+        "applePrimaryGenre": "Alternative",
+        "metadataUrl": "https://music.apple.com/gb/album/lotus-collage/728653102",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Laraaji"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:45.296Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0d/c0/c1/0dc0c147-b799-f127-e2cf-650beafb51e7/mzaf_17043419374580339575.plus.aac.p.m4a",
+          "sha256": "1d0b30266d2ffe66c544dd32d6950af2b259bd7b847f1d5e43f1c3192ddbb483",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3d542a74d5d7a390a1676fadd11d5df2111fcf73154eebc9078fcd7a94fbd196",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.389139723012928,
+          "checkedAt": "2026-12-18T04:58:45.296Z",
+          "recordingId": "apple_music:728653885",
+          "artist": "Laraaji",
+          "song": "Lotus Collage",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0d/c0/c1/0dc0c147-b799-f127-e2cf-650beafb51e7/mzaf_17043419374580339575.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "489ee50b8657bbc6087dc91cc3271e1608245e804d8986b8ef8ed82bc2139e70",
+          "playbackRate": 3
+        },
+        "metadataSha256": "6d65917f0a177b1fc819b441b5a84fe2fec8e9567fc75ea14f9a786d5a8f0d70",
+        "anchorRecordingId": "apple_music:728653921",
+        "anchorArtistName": "Laraaji",
+        "anchorTrackName": "I Am Ocean"
       }
     }
   ],

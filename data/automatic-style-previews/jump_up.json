@@ -2531,12 +2531,198 @@
         "anchorArtistName": "Jexin",
         "anchorTrackName": "Together"
       }
+    },
+    {
+      "row": {
+        "style": "jump_up",
+        "artist": "Garf .",
+        "song": "New War",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview111/v4/94/e8/1a/94e81a08-5063-cb8d-4274-17aeaf415274/mzaf_8325304487437320356.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/96/c4/84/96c484d5-a3c1-08df-8030-2db4939f5a76/cover_10118823.jpg/600x600bb.jpg",
+        "release_date": "2017-03-06",
+        "duration_sec": "264.686",
+        "artist_genre": "jump up",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/assassins/1205898927?i=1205899823&uo=4",
+        "source_url": "https://music.apple.com/br/album/new-war/1205898927?i=1205899844&uo=4",
+        "recording_id": "apple_music:1205899844",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jump_up",
+        "artist": "Garf .",
+        "song": "New War",
+        "recordingUrl": "https://music.apple.com/br/album/new-war/1205898927?i=1205899844&uo=4",
+        "recordingId": "apple_music:1205899844",
+        "provider": "apple_music",
+        "appleTrackId": "1205899844",
+        "releaseTitle": "Jump up Injection, Vol. 30",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview111/v4/94/e8/1a/94e81a08-5063-cb8d-4274-17aeaf415274/mzaf_8325304487437320356.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/assassins/1205898927?i=1205899823&uo=4",
+        "evidenceLabel": "Jump up Injection, Vol. 30",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1205898927",
+        "appleArtistId": "1614449922",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/br/album/new-war/1205898927",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Garf ."
+          }
+        ],
+        "checkedAt": "2026-12-18T04:57:36.443Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview111/v4/94/e8/1a/94e81a08-5063-cb8d-4274-17aeaf415274/mzaf_8325304487437320356.plus.aac.p.m4a",
+          "sha256": "168ffe14707bda850e6d348f435617c428ca578f14ea641285c0d22fb49600fa",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bf420ace157e4c5fc89cb67832654768592c28e205946540f5f5fd3690e27bc9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3124004660076563,
+          "checkedAt": "2026-12-18T04:57:36.443Z",
+          "recordingId": "apple_music:1205899844",
+          "artist": "Garf .",
+          "song": "New War",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview111/v4/94/e8/1a/94e81a08-5063-cb8d-4274-17aeaf415274/mzaf_8325304487437320356.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7ccec9722e794488d5501bd419d34875de44ac8d6fbec5138479adb580adf099",
+          "playbackRate": 3
+        },
+        "metadataSha256": "c0b6d6144a9878c383263f26b1c3b8e4daa414de73b7e8709db6f3dcea89fc64",
+        "anchorRecordingId": "apple_music:1205899823",
+        "anchorArtistName": "Garf .",
+        "anchorTrackName": "Assassins"
+      }
+    },
+    {
+      "row": {
+        "style": "jump_up",
+        "artist": "Veak",
+        "song": "Burn Out",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview111/v4/81/4f/07/814f07b6-58e7-345c-92da-d038c21aa8c7/mzaf_3742371481650013651.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/96/c4/84/96c484d5-a3c1-08df-8030-2db4939f5a76/cover_10118823.jpg/600x600bb.jpg",
+        "release_date": "2017-03-27",
+        "duration_sec": "244.114",
+        "artist_genre": "jump up",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/face-the-storm/1205898927?i=1205899820&uo=4",
+        "source_url": "https://music.apple.com/br/album/burn-out/1205898927?i=1205899845&uo=4",
+        "recording_id": "apple_music:1205899845",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jump_up",
+        "artist": "Veak",
+        "song": "Burn Out",
+        "recordingUrl": "https://music.apple.com/br/album/burn-out/1205898927?i=1205899845&uo=4",
+        "recordingId": "apple_music:1205899845",
+        "provider": "apple_music",
+        "appleTrackId": "1205899845",
+        "releaseTitle": "Jump up Injection, Vol. 30",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview111/v4/81/4f/07/814f07b6-58e7-345c-92da-d038c21aa8c7/mzaf_3742371481650013651.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/face-the-storm/1205898927?i=1205899820&uo=4",
+        "evidenceLabel": "Jump up Injection, Vol. 30",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1205898927",
+        "appleArtistId": "362421046",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/br/album/burn-out/1205898927",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Veak"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:57:36.540Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview111/v4/81/4f/07/814f07b6-58e7-345c-92da-d038c21aa8c7/mzaf_3742371481650013651.plus.aac.p.m4a",
+          "sha256": "ffab0638f19fce3c0032d7cc0f8a0bcb3ef0b37c8ffb66f8f4fdb1ae15ec7efc",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bf420ace157e4c5fc89cb67832654768592c28e205946540f5f5fd3690e27bc9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3676666699908004,
+          "checkedAt": "2026-12-18T04:57:36.540Z",
+          "recordingId": "apple_music:1205899845",
+          "artist": "Veak",
+          "song": "Burn Out",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview111/v4/81/4f/07/814f07b6-58e7-345c-92da-d038c21aa8c7/mzaf_3742371481650013651.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9db7806e0ab3e469cfbc6093e61f2127c81007ba1bdffc1898cb7c61c7cceb4c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "c0b6d6144a9878c383263f26b1c3b8e4daa414de73b7e8709db6f3dcea89fc64",
+        "anchorRecordingId": "apple_music:1205899820",
+        "anchorArtistName": "Veak",
+        "anchorTrackName": "Face the Storm"
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-18T03:29:40.803Z",
+  "checkedAt": "2026-12-18T04:57:36.540Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:1205899819",

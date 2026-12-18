@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "garage_house",
-  "checkedAt": "2026-12-18T03:31:01.047Z",
+  "checkedAt": "2026-12-18T05:07:37.735Z",
   "records": [
     {
       "row": {
@@ -1059,6 +1059,1915 @@
         "anchorRecordingId": "apple_music:1783951304",
         "anchorArtistName": "Todd Edwards",
         "anchorTrackName": "Stronger"
+      }
+    },
+    {
+      "row": {
+        "style": "garage_house",
+        "artist": "The Stickmen",
+        "song": "The Drug",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/02/b0/58/02b05824-f029-043b-a61a-809c75c50d3a/mzaf_5725257573497088216.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/09/f6/42/09f64268-fd27-5262-18d9-3bee0807ae6e/4050538419610.jpg/600x600bb.jpg",
+        "release_date": "1994-01-01",
+        "duration_sec": "311.582",
+        "artist_genre": "garage house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/es/playlist/nyc-garage-imprescindibles/pl.73d5a049097945f28fbedb072f4e409e",
+        "source_url": "https://music.apple.com/us/album/the-drug/1397466838?i=1397467100&uo=4",
+        "recording_id": "apple_music:1397467100",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "garage_house",
+        "artist": "The Stickmen",
+        "song": "The Drug",
+        "recordingUrl": "https://music.apple.com/us/album/the-drug/1397466838?i=1397467100&uo=4",
+        "recordingId": "apple_music:1397467100",
+        "provider": "apple_music",
+        "appleTrackId": "1397467100",
+        "releaseTitle": "The Drug - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/02/b0/58/02b05824-f029-043b-a61a-809c75c50d3a/mzaf_5725257573497088216.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/es/playlist/nyc-garage-imprescindibles/pl.73d5a049097945f28fbedb072f4e409e",
+        "evidenceLabel": "Apple Music Dance · NYC garage: imprescindibles · The Drug",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1397466838",
+        "appleArtistId": "41587916",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/the-drug/1397466838",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "The Stickmen"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:36:41.217Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/02/b0/58/02b05824-f029-043b-a61a-809c75c50d3a/mzaf_5725257573497088216.plus.aac.p.m4a",
+          "sha256": "a983de73d7eccf57dda96cee55d5d159af8bb08098a00c64777617f77e986326",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bc16f9732c899f8fa16f65dc640447361ec573f807d7156638668db72247610a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 6.679081522992625,
+          "checkedAt": "2026-12-18T04:36:41.217Z",
+          "recordingId": "apple_music:1397467100",
+          "artist": "The Stickmen",
+          "song": "The Drug",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/02/b0/58/02b05824-f029-043b-a61a-809c75c50d3a/mzaf_5725257573497088216.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "117351af4ac0483bb613b871c1727b331da8bbe7503cd28861a2365b0ab14003",
+          "playbackRate": 3
+        },
+        "metadataSha256": "be0743f791e1b3f5f8d34be955643f906071ba94b396562ec8fe9b68a094b528",
+        "playlist": {
+          "name": "NYC garage: imprescindibles",
+          "position": 34,
+          "url": "https://music.apple.com/es/song/the-drug/1397467100",
+          "observedAt": "2026-12-18T04:29:46.485Z",
+          "sha256": "d218da0fe1030292197219bf5e0ea4f87ac1269d4307f9348a736d5462137c8d"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "garage_house",
+        "artist": "Sean McCabe & Groove Assassins",
+        "song": "Heat",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/d5/04/e5/d504e51b-e722-c052-5207-4ca33c824483/mzaf_9278624010920160958.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/7d/20/fb/7d20fbf5-738a-112a-b194-c07ba1d04b33/cover.jpg/600x600bb.jpg",
+        "release_date": "2018-09-21",
+        "duration_sec": "337.421",
+        "artist_genre": "garage house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/heat/1429369103",
+        "source_url": "https://music.apple.com/us/album/heat/1429369103?i=1429369458&uo=4",
+        "recording_id": "apple_music:1429369458",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "garage_house",
+        "artist": "Sean McCabe & Groove Assassins",
+        "song": "Heat",
+        "recordingUrl": "https://music.apple.com/us/album/heat/1429369103?i=1429369458&uo=4",
+        "recordingId": "apple_music:1429369458",
+        "provider": "apple_music",
+        "appleTrackId": "1429369458",
+        "releaseTitle": "Garage House, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/d5/04/e5/d504e51b-e722-c052-5207-4ca33c824483/mzaf_9278624010920160958.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/heat/1429369103",
+        "evidenceLabel": "Apple Music · Garage House, Vol. 1",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1429369103",
+        "appleArtistId": "70243425",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/heat/1429369103",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sean McCabe & Groove Assassins"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:04.580Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/d5/04/e5/d504e51b-e722-c052-5207-4ca33c824483/mzaf_9278624010920160958.plus.aac.p.m4a",
+          "sha256": "e4f81490f37be8f620726c267b3e0df5dd3e64cdbca47b255284623c6ead59af",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1cd915f489433fb04f98a4fe3ac399b45e10cef0f5f92e0c92b7978c89a66749",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.21108581399708,
+          "checkedAt": "2026-12-18T04:58:04.580Z",
+          "recordingId": "apple_music:1429369458",
+          "artist": "Sean McCabe & Groove Assassins",
+          "song": "Heat",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/d5/04/e5/d504e51b-e722-c052-5207-4ca33c824483/mzaf_9278624010920160958.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9b3d6e4e422f3f3dd7d06fae0d035541fe0221a6ec5a52054428f7a3bad9b6b6",
+          "playbackRate": 3
+        },
+        "metadataSha256": "9061680f18fa96e40b9a0c9c5ff14ead82cd9104d5b5c5a2f700009beb301add"
+      }
+    },
+    {
+      "row": {
+        "style": "garage_house",
+        "artist": "Kenny Dope",
+        "song": "Tribal Seagulls",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/11/d4/c6/11d4c637-537e-059d-6e14-aff0e0f6bd09/mzaf_13862724977836336921.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/65/b7/64/65b764c7-a5ce-143b-a177-4fca3b592209/0732183998668.jpg/600x600bb.jpg",
+        "release_date": "1999-09-24",
+        "duration_sec": "766.733",
+        "artist_genre": "garage house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/es/playlist/nyc-garage-imprescindibles/pl.73d5a049097945f28fbedb072f4e409e",
+        "source_url": "https://music.apple.com/us/album/tribal-seagulls/1437593045?i=1437593141&uo=4",
+        "recording_id": "apple_music:1437593141",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "garage_house",
+        "artist": "Kenny Dope",
+        "song": "Tribal Seagulls",
+        "recordingUrl": "https://music.apple.com/us/album/tribal-seagulls/1437593045?i=1437593141&uo=4",
+        "recordingId": "apple_music:1437593141",
+        "provider": "apple_music",
+        "appleTrackId": "1437593141",
+        "releaseTitle": "Strictly Rhythms, Vol. 1 - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/11/d4/c6/11d4c637-537e-059d-6e14-aff0e0f6bd09/mzaf_13862724977836336921.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/es/playlist/nyc-garage-imprescindibles/pl.73d5a049097945f28fbedb072f4e409e",
+        "evidenceLabel": "Apple Music Dance · NYC garage: imprescindibles · Tribal Seagulls",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1437593045",
+        "appleArtistId": "213585291",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/tribal-seagulls/1437593045",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kenny Dope"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:43:20.612Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/11/d4/c6/11d4c637-537e-059d-6e14-aff0e0f6bd09/mzaf_13862724977836336921.plus.aac.p.m4a",
+          "sha256": "581fdf948c5a31d466fbd650268bedcbd6a25dbb32a7d7cfbde1830f469bb1ab",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "484e17e4000cabcb8ffb068e4bbbdf4fb2534598c2eac2eb71a827067bb81463",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.172786784991509,
+          "checkedAt": "2026-12-18T04:43:20.612Z",
+          "recordingId": "apple_music:1437593141",
+          "artist": "Kenny Dope",
+          "song": "Tribal Seagulls",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/11/d4/c6/11d4c637-537e-059d-6e14-aff0e0f6bd09/mzaf_13862724977836336921.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "687a60434efe7d1b6f977460d19b861020c12af336add78583b5e74da7e36abb",
+          "playbackRate": 3
+        },
+        "metadataSha256": "be0743f791e1b3f5f8d34be955643f906071ba94b396562ec8fe9b68a094b528",
+        "playlist": {
+          "name": "NYC garage: imprescindibles",
+          "position": 16,
+          "url": "https://music.apple.com/es/song/tribal-seagulls/1437593141",
+          "observedAt": "2026-12-18T04:29:46.485Z",
+          "sha256": "d218da0fe1030292197219bf5e0ea4f87ac1269d4307f9348a736d5462137c8d"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "garage_house",
+        "artist": "George Morel",
+        "song": "Let's Groove",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b2/b6/4d/b2b64d0e-50e4-aaa7-0615-8d9861c45a5d/mzaf_12810179551546326673.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/7f/5f/45/7f5f45a3-a8a4-9b39-5452-a37bec810e24/0732183220066.jpg/600x600bb.jpg",
+        "release_date": "1993-11-10",
+        "duration_sec": "417.467",
+        "artist_genre": "garage house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/es/playlist/nyc-garage-imprescindibles/pl.73d5a049097945f28fbedb072f4e409e",
+        "source_url": "https://music.apple.com/us/album/lets-groove/1437600234?i=1437600242&uo=4",
+        "recording_id": "apple_music:1437600242",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "garage_house",
+        "artist": "George Morel",
+        "song": "Let's Groove",
+        "recordingUrl": "https://music.apple.com/us/album/lets-groove/1437600234?i=1437600242&uo=4",
+        "recordingId": "apple_music:1437600242",
+        "provider": "apple_music",
+        "appleTrackId": "1437600242",
+        "releaseTitle": "Morel's Grooves (Pt. 4) - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b2/b6/4d/b2b64d0e-50e4-aaa7-0615-8d9861c45a5d/mzaf_12810179551546326673.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/es/playlist/nyc-garage-imprescindibles/pl.73d5a049097945f28fbedb072f4e409e",
+        "evidenceLabel": "Apple Music Dance · NYC garage: imprescindibles · Let's Groove",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1437600234",
+        "appleArtistId": "212671328",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/lets-groove/1437600234",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "George Morel"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:36:40.767Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b2/b6/4d/b2b64d0e-50e4-aaa7-0615-8d9861c45a5d/mzaf_12810179551546326673.plus.aac.p.m4a",
+          "sha256": "eec649a8da98c9158354e9ac1201ffa32a0948b2d4218a9bbe7bb238d5e703f9",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3f2211f581af1f03f1e19ce02b22b617ae3f342dfd118638e6a119ebbea9f52b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 5.886287553014176,
+          "checkedAt": "2026-12-18T04:36:40.767Z",
+          "recordingId": "apple_music:1437600242",
+          "artist": "George Morel",
+          "song": "Let's Groove",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b2/b6/4d/b2b64d0e-50e4-aaa7-0615-8d9861c45a5d/mzaf_12810179551546326673.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "42f579105e05a0ddc620b36753a0bee5e4c963a4ca03262fc7162018c49d6eab",
+          "playbackRate": 3
+        },
+        "metadataSha256": "be0743f791e1b3f5f8d34be955643f906071ba94b396562ec8fe9b68a094b528",
+        "playlist": {
+          "name": "NYC garage: imprescindibles",
+          "position": 10,
+          "url": "https://music.apple.com/es/song/lets-groove/1437600242",
+          "observedAt": "2026-12-18T04:29:46.485Z",
+          "sha256": "d218da0fe1030292197219bf5e0ea4f87ac1269d4307f9348a736d5462137c8d"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "garage_house",
+        "artist": "Wamdue Project",
+        "song": "King of My Castle",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/31/da/8b/31da8b32-d468-1686-fa0d-f5453386fe3c/mzaf_5440309210267179855.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/19/4b/f4/194bf4fe-08e0-6253-7983-a6e5940eb334/4050538935615.jpg/600x600bb.jpg",
+        "release_date": "1998-01-01",
+        "duration_sec": "493.693",
+        "artist_genre": "garage house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/es/playlist/nyc-garage-imprescindibles/pl.73d5a049097945f28fbedb072f4e409e",
+        "source_url": "https://music.apple.com/us/album/king-of-my-castle/1689546955?i=1689546970&uo=4",
+        "recording_id": "apple_music:1689546970",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "garage_house",
+        "artist": "Wamdue Project",
+        "song": "King of My Castle",
+        "recordingUrl": "https://music.apple.com/us/album/king-of-my-castle/1689546955?i=1689546970&uo=4",
+        "recordingId": "apple_music:1689546970",
+        "provider": "apple_music",
+        "appleTrackId": "1689546970",
+        "releaseTitle": "King of My Castle (Mixes)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/31/da/8b/31da8b32-d468-1686-fa0d-f5453386fe3c/mzaf_5440309210267179855.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/es/playlist/nyc-garage-imprescindibles/pl.73d5a049097945f28fbedb072f4e409e",
+        "evidenceLabel": "Apple Music Dance · NYC garage: imprescindibles · King of My Castle",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1689546955",
+        "appleArtistId": "20715481",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/king-of-my-castle/1689546955",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Wamdue Project"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:36:40.826Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/31/da/8b/31da8b32-d468-1686-fa0d-f5453386fe3c/mzaf_5440309210267179855.plus.aac.p.m4a",
+          "sha256": "f3ad90bbeea9bf5ea3d1c38eb25e9fec63639a0d941e49f5cac9323ba1c82274",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2e3619b9279a7da3855f7d71eaa3dea03250cee119296e921710f73ed28744f9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 5.698775517016747,
+          "checkedAt": "2026-12-18T04:36:40.826Z",
+          "recordingId": "apple_music:1689546970",
+          "artist": "Wamdue Project",
+          "song": "King of My Castle",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/31/da/8b/31da8b32-d468-1686-fa0d-f5453386fe3c/mzaf_5440309210267179855.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b8a85c8a0f19794c22e9fce43c44455ac9b78e7ccf86830adfe5e8aec4dfc5cc",
+          "playbackRate": 3
+        },
+        "metadataSha256": "be0743f791e1b3f5f8d34be955643f906071ba94b396562ec8fe9b68a094b528",
+        "playlist": {
+          "name": "NYC garage: imprescindibles",
+          "position": 11,
+          "url": "https://music.apple.com/es/song/king-of-my-castle/1689546970",
+          "observedAt": "2026-12-18T04:29:46.485Z",
+          "sha256": "d218da0fe1030292197219bf5e0ea4f87ac1269d4307f9348a736d5462137c8d"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "garage_house",
+        "artist": "Kerri Chandler",
+        "song": "Kaoz on King Street",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/37/e5/fe/37e5fe7c-3838-d980-bc3f-67c304e6a3d4/mzaf_11395487280206638687.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/b2/d0/0d/b2d00d3c-1021-10ff-4907-6c12884e897b/8720996272015.png/600x600bb.jpg",
+        "release_date": "1997-05-19",
+        "duration_sec": "152.826",
+        "artist_genre": "garage house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/all-about-love/1732078949?i=1732078964&uo=4",
+        "source_url": "https://music.apple.com/us/album/kaoz-on-king-street/1732078949?i=1732078950&uo=4",
+        "recording_id": "apple_music:1732078950",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "garage_house",
+        "artist": "Kerri Chandler",
+        "song": "Kaoz on King Street",
+        "recordingUrl": "https://music.apple.com/us/album/kaoz-on-king-street/1732078949?i=1732078950&uo=4",
+        "recordingId": "apple_music:1732078950",
+        "provider": "apple_music",
+        "appleTrackId": "1732078950",
+        "releaseTitle": "Mix the Vibe: Kaoz on King Street",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/37/e5/fe/37e5fe7c-3838-d980-bc3f-67c304e6a3d4/mzaf_11395487280206638687.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/all-about-love/1732078949?i=1732078964&uo=4",
+        "evidenceLabel": "Mix the Vibe: Kaoz on King Street",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1732078949",
+        "appleArtistId": "7232907",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/kaoz-on-king-street/1732078949",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kerri Chandler"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:28:39.069Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/37/e5/fe/37e5fe7c-3838-d980-bc3f-67c304e6a3d4/mzaf_11395487280206638687.plus.aac.p.m4a",
+          "sha256": "3aff0b52939f2830d555b4bad7941a8b9b02b4c0aa835cd523294b9c7158feff",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bf1d328f7282b8aa12eca19ac5da48bebadf1e4ac46fb1cfb382b4085a26ee1f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.169530379996016,
+          "checkedAt": "2026-12-18T04:28:39.069Z",
+          "recordingId": "apple_music:1732078950",
+          "artist": "Kerri Chandler",
+          "song": "Kaoz on King Street",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/37/e5/fe/37e5fe7c-3838-d980-bc3f-67c304e6a3d4/mzaf_11395487280206638687.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "fd3aee916b62e8b7baada9fc7604c96b68a3ee7adee1bde229326515be026329",
+          "playbackRate": 2
+        },
+        "metadataSha256": "31c858f7bb483c58dde50d7fbc7c19f30b2f775d3bb9b54e659838b172817a97",
+        "anchorRecordingId": "apple_music:1732078964",
+        "anchorArtistName": "Kerri Chandler",
+        "anchorTrackName": "All About Love"
+      }
+    },
+    {
+      "row": {
+        "style": "garage_house",
+        "artist": "Kerri Chandler",
+        "song": "Harder Gets Higher",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/0b/26/a5/0b26a571-7594-e03d-3a31-61fc273d5e73/mzaf_6291080390509178818.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/b2/d0/0d/b2d00d3c-1021-10ff-4907-6c12884e897b/8720996272015.png/600x600bb.jpg",
+        "release_date": "1997-05-19",
+        "duration_sec": "505.119",
+        "artist_genre": "garage house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/all-about-love/1732078949?i=1732078964&uo=4",
+        "source_url": "https://music.apple.com/us/album/harder-gets-higher/1732078949?i=1732078954&uo=4",
+        "recording_id": "apple_music:1732078954",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "garage_house",
+        "artist": "Kerri Chandler",
+        "song": "Harder Gets Higher",
+        "recordingUrl": "https://music.apple.com/us/album/harder-gets-higher/1732078949?i=1732078954&uo=4",
+        "recordingId": "apple_music:1732078954",
+        "provider": "apple_music",
+        "appleTrackId": "1732078954",
+        "releaseTitle": "Mix the Vibe: Kaoz on King Street",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/0b/26/a5/0b26a571-7594-e03d-3a31-61fc273d5e73/mzaf_6291080390509178818.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/all-about-love/1732078949?i=1732078964&uo=4",
+        "evidenceLabel": "Mix the Vibe: Kaoz on King Street",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1732078949",
+        "appleArtistId": "7232907",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/harder-gets-higher/1732078949",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kerri Chandler"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:57.359Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/0b/26/a5/0b26a571-7594-e03d-3a31-61fc273d5e73/mzaf_6291080390509178818.plus.aac.p.m4a",
+          "sha256": "6fbf395079c2b4f7092df861db722d71f27d84ba5c288e440ceb6c0bb0b80e5f",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bf1d328f7282b8aa12eca19ac5da48bebadf1e4ac46fb1cfb382b4085a26ee1f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.212759686017696,
+          "checkedAt": "2026-12-18T04:59:57.359Z",
+          "recordingId": "apple_music:1732078954",
+          "artist": "Kerri Chandler",
+          "song": "Harder Gets Higher",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/0b/26/a5/0b26a571-7594-e03d-3a31-61fc273d5e73/mzaf_6291080390509178818.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6b6ccb5b7d568e3e16cfabd77440f5de2efe68241714547d8c81db625e18c6ce",
+          "playbackRate": 3
+        },
+        "metadataSha256": "31c858f7bb483c58dde50d7fbc7c19f30b2f775d3bb9b54e659838b172817a97",
+        "anchorRecordingId": "apple_music:1732078964",
+        "anchorArtistName": "Kerri Chandler",
+        "anchorTrackName": "All About Love"
+      }
+    },
+    {
+      "row": {
+        "style": "garage_house",
+        "artist": "Kerri Chandler",
+        "song": "Smoke",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/f3/19/bb/f319bb38-03bf-fea4-aa47-b9f57fe691e4/mzaf_10428377936448665091.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/b2/d0/0d/b2d00d3c-1021-10ff-4907-6c12884e897b/8720996272015.png/600x600bb.jpg",
+        "release_date": "1997-05-19",
+        "duration_sec": "356.25",
+        "artist_genre": "garage house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/all-about-love/1732078949?i=1732078964&uo=4",
+        "source_url": "https://music.apple.com/us/album/smoke/1732078949?i=1732078959&uo=4",
+        "recording_id": "apple_music:1732078959",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "garage_house",
+        "artist": "Kerri Chandler",
+        "song": "Smoke",
+        "recordingUrl": "https://music.apple.com/us/album/smoke/1732078949?i=1732078959&uo=4",
+        "recordingId": "apple_music:1732078959",
+        "provider": "apple_music",
+        "appleTrackId": "1732078959",
+        "releaseTitle": "Mix the Vibe: Kaoz on King Street",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/f3/19/bb/f319bb38-03bf-fea4-aa47-b9f57fe691e4/mzaf_10428377936448665091.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/all-about-love/1732078949?i=1732078964&uo=4",
+        "evidenceLabel": "Mix the Vibe: Kaoz on King Street",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1732078949",
+        "appleArtistId": "7232907",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/smoke/1732078949",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kerri Chandler"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:03:41.710Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/f3/19/bb/f319bb38-03bf-fea4-aa47-b9f57fe691e4/mzaf_10428377936448665091.plus.aac.p.m4a",
+          "sha256": "424642577884014e13a9335d12fd8f94222e11c1d54091050ee1163761c2e681",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bf1d328f7282b8aa12eca19ac5da48bebadf1e4ac46fb1cfb382b4085a26ee1f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2289556989657617,
+          "checkedAt": "2026-12-18T05:03:41.710Z",
+          "recordingId": "apple_music:1732078959",
+          "artist": "Kerri Chandler",
+          "song": "Smoke",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/f3/19/bb/f319bb38-03bf-fea4-aa47-b9f57fe691e4/mzaf_10428377936448665091.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "bdc45f182328f5eaed06ef3a7e48073eb4d79e137a0f1f104b2fbd6cc230fe03",
+          "playbackRate": 3
+        },
+        "metadataSha256": "31c858f7bb483c58dde50d7fbc7c19f30b2f775d3bb9b54e659838b172817a97",
+        "anchorRecordingId": "apple_music:1732078964",
+        "anchorArtistName": "Kerri Chandler",
+        "anchorTrackName": "All About Love"
+      }
+    },
+    {
+      "row": {
+        "style": "garage_house",
+        "artist": "Kerri Chandler",
+        "song": "Keep Me Inside",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/30/2d/31/302d31ae-5d06-1961-20db-62c5157315eb/mzaf_2709134025569126581.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/b2/d0/0d/b2d00d3c-1021-10ff-4907-6c12884e897b/8720996272015.png/600x600bb.jpg",
+        "release_date": "1996-01-01",
+        "duration_sec": "422.131",
+        "artist_genre": "garage house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/all-about-love/1732078949?i=1732078964&uo=4",
+        "source_url": "https://music.apple.com/us/album/keep-me-inside/1732078949?i=1732078960&uo=4",
+        "recording_id": "apple_music:1732078960",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "garage_house",
+        "artist": "Kerri Chandler",
+        "song": "Keep Me Inside",
+        "recordingUrl": "https://music.apple.com/us/album/keep-me-inside/1732078949?i=1732078960&uo=4",
+        "recordingId": "apple_music:1732078960",
+        "provider": "apple_music",
+        "appleTrackId": "1732078960",
+        "releaseTitle": "Mix the Vibe: Kaoz on King Street",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/30/2d/31/302d31ae-5d06-1961-20db-62c5157315eb/mzaf_2709134025569126581.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/all-about-love/1732078949?i=1732078964&uo=4",
+        "evidenceLabel": "Mix the Vibe: Kaoz on King Street",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1732078949",
+        "appleArtistId": "7232907",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/keep-me-inside/1732078949",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kerri Chandler"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:07:37.735Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/30/2d/31/302d31ae-5d06-1961-20db-62c5157315eb/mzaf_2709134025569126581.plus.aac.p.m4a",
+          "sha256": "9b1778aaa5d75b6803e6ec987e38dab1e31acd6d2b2bcd997cfad040acf9cf5b",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bf1d328f7282b8aa12eca19ac5da48bebadf1e4ac46fb1cfb382b4085a26ee1f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.252806614996349,
+          "checkedAt": "2026-12-18T05:07:37.735Z",
+          "recordingId": "apple_music:1732078960",
+          "artist": "Kerri Chandler",
+          "song": "Keep Me Inside",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/30/2d/31/302d31ae-5d06-1961-20db-62c5157315eb/mzaf_2709134025569126581.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "84c704a83320acb1b750942771ba42112fd1656daf5d737e444b80fd0db6b8bd",
+          "playbackRate": 3
+        },
+        "metadataSha256": "31c858f7bb483c58dde50d7fbc7c19f30b2f775d3bb9b54e659838b172817a97",
+        "anchorRecordingId": "apple_music:1732078964",
+        "anchorArtistName": "Kerri Chandler",
+        "anchorTrackName": "All About Love"
+      }
+    },
+    {
+      "row": {
+        "style": "garage_house",
+        "artist": "Todd Edwards",
+        "song": "Winter Behavior",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/15/c8/29/15c82939-d018-7d96-58cc-f8bfd3faefac/mzaf_7989436354018680895.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8b/d8/49/8bd849de-9c6f-cbb9-a1c8-36a2746a9eb1/826194519797.png/600x600bb.jpg",
+        "release_date": "1996-04-01",
+        "duration_sec": "322.339",
+        "artist_genre": "garage house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/br/album/stronger/1783951298?i=1783951304&uo=4",
+        "source_url": "https://music.apple.com/br/album/winter-behavior/1783951298?i=1783951302&uo=4",
+        "recording_id": "apple_music:1783951302",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "garage_house",
+        "artist": "Todd Edwards",
+        "song": "Winter Behavior",
+        "recordingUrl": "https://music.apple.com/br/album/winter-behavior/1783951298?i=1783951302&uo=4",
+        "recordingId": "apple_music:1783951302",
+        "provider": "apple_music",
+        "appleTrackId": "1783951302",
+        "releaseTitle": "Prima Edizione",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/15/c8/29/15c82939-d018-7d96-58cc-f8bfd3faefac/mzaf_7989436354018680895.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/br/album/stronger/1783951298?i=1783951304&uo=4",
+        "evidenceLabel": "Prima Edizione",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1783951298",
+        "appleArtistId": "14142460",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/br/album/winter-behavior/1783951298",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Todd Edwards"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:28:29.736Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/15/c8/29/15c82939-d018-7d96-58cc-f8bfd3faefac/mzaf_7989436354018680895.plus.aac.p.m4a",
+          "sha256": "45b7d65371f964bbf7f8e3b898082c43f3b90cc4c9deec0d2a07c8b1d9adaea3",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.003537,
+            "pcmBytes": 5296720
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7e8ed5a9adc0af9d7b2b80d7f81ea621f7cf539983b53e3197cef08881a7d060",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1526550546517798,
+          "checkedAt": "2026-12-18T04:28:29.736Z",
+          "recordingId": "apple_music:1783951302",
+          "artist": "Todd Edwards",
+          "song": "Winter Behavior",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/15/c8/29/15c82939-d018-7d96-58cc-f8bfd3faefac/mzaf_7989436354018680895.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "691b10a5557e45709cefbec762314090812482f4537bd3c75644694b86142f04",
+          "playbackRate": 2
+        },
+        "metadataSha256": "49639a6768e6d71a6d019c76946940cdcc812342da6c863e2e5a4c3de6e95459",
+        "anchorRecordingId": "apple_music:1783951304",
+        "anchorArtistName": "Todd Edwards",
+        "anchorTrackName": "Stronger"
+      }
+    },
+    {
+      "row": {
+        "style": "garage_house",
+        "artist": "Todd Edwards",
+        "song": "Dancing for Heaven",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ed/fa/37/edfa37e7-a373-6ced-8e08-a91020cda91e/mzaf_6839941008481992238.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8b/d8/49/8bd849de-9c6f-cbb9-a1c8-36a2746a9eb1/826194519797.png/600x600bb.jpg",
+        "release_date": "1995-02-24",
+        "duration_sec": "349.624",
+        "artist_genre": "garage house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/br/album/stronger/1783951298?i=1783951304&uo=4",
+        "source_url": "https://music.apple.com/gb/album/dancing-for-heaven/1783951298?i=1783951303&uo=4",
+        "recording_id": "apple_music:1783951303",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "garage_house",
+        "artist": "Todd Edwards",
+        "song": "Dancing for Heaven",
+        "recordingUrl": "https://music.apple.com/gb/album/dancing-for-heaven/1783951298?i=1783951303&uo=4",
+        "recordingId": "apple_music:1783951303",
+        "provider": "apple_music",
+        "appleTrackId": "1783951303",
+        "releaseTitle": "Prima Edizione",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ed/fa/37/edfa37e7-a373-6ced-8e08-a91020cda91e/mzaf_6839941008481992238.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/br/album/stronger/1783951298?i=1783951304&uo=4",
+        "evidenceLabel": "Prima Edizione",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1783951298",
+        "appleArtistId": "14142460",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/dancing-for-heaven/1783951298",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Todd Edwards"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:50.442Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ed/fa/37/edfa37e7-a373-6ced-8e08-a91020cda91e/mzaf_6839941008481992238.plus.aac.p.m4a",
+          "sha256": "4978860317181307b70c1a2b3dff611fe0edfd137323ffa752f35a12b0d0df1d",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.003537,
+            "pcmBytes": 10585248
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7e8ed5a9adc0af9d7b2b80d7f81ea621f7cf539983b53e3197cef08881a7d060",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2650782490304113,
+          "checkedAt": "2026-12-18T04:59:50.442Z",
+          "recordingId": "apple_music:1783951303",
+          "artist": "Todd Edwards",
+          "song": "Dancing for Heaven",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ed/fa/37/edfa37e7-a373-6ced-8e08-a91020cda91e/mzaf_6839941008481992238.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7137314bc18fb79109dcac4a1c1161126f9705e48aaf2baea09ae20110d71696",
+          "playbackRate": 3
+        },
+        "metadataSha256": "c7fd47bf8ffabf924534eebf65f9f82cfd349de9c5cfe3aa3d9ab2791490ff5f",
+        "anchorRecordingId": "apple_music:1783951304",
+        "anchorArtistName": "Todd Edwards",
+        "anchorTrackName": "Stronger"
+      }
+    },
+    {
+      "row": {
+        "style": "garage_house",
+        "artist": "Aphrodisiac",
+        "song": "Your Love (Club)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c3/bf/06/c3bf0655-9c9e-a2db-55a0-91fc46fa476e/mzaf_6400222107718738021.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5b/4e/40/5b4e40ad-3a81-268e-96b9-442151fb2575/826194384791.png/600x600bb.jpg",
+        "release_date": "1988-11-04",
+        "duration_sec": "393.021",
+        "artist_genre": "garage house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/es/playlist/nyc-garage-imprescindibles/pl.73d5a049097945f28fbedb072f4e409e",
+        "source_url": "https://music.apple.com/us/album/your-love-club/1783966196?i=1783966197&uo=4",
+        "recording_id": "apple_music:1783966197",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "garage_house",
+        "artist": "Aphrodisiac",
+        "song": "Your Love (Club)",
+        "recordingUrl": "https://music.apple.com/us/album/your-love-club/1783966196?i=1783966197&uo=4",
+        "recordingId": "apple_music:1783966197",
+        "provider": "apple_music",
+        "appleTrackId": "1783966197",
+        "releaseTitle": "Your Love - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c3/bf/06/c3bf0655-9c9e-a2db-55a0-91fc46fa476e/mzaf_6400222107718738021.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/es/playlist/nyc-garage-imprescindibles/pl.73d5a049097945f28fbedb072f4e409e",
+        "evidenceLabel": "Apple Music Dance · NYC garage: imprescindibles · Your Love (Club)",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1783966196",
+        "appleArtistId": "211216867",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/your-love-club/1783966196",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Aphrodisiac"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:36:41.186Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c3/bf/06/c3bf0655-9c9e-a2db-55a0-91fc46fa476e/mzaf_6400222107718738021.plus.aac.p.m4a",
+          "sha256": "8f769ed37c81d1951a52b97480aef204a509c0951c1989c1f24c281b88a8ecac",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.003537,
+            "pcmBytes": 10585248
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3152acb528a9654f4d9f1f97e64cb47f47d6a27cb390b1eb1f58e06203640010",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 5.6537560550018,
+          "checkedAt": "2026-12-18T04:36:41.186Z",
+          "recordingId": "apple_music:1783966197",
+          "artist": "Aphrodisiac",
+          "song": "Your Love (Club)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c3/bf/06/c3bf0655-9c9e-a2db-55a0-91fc46fa476e/mzaf_6400222107718738021.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "42a7c88eb4f48348acc20821deab76b5bf1de3345199ce8dda0bc33be19f9f4a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "be0743f791e1b3f5f8d34be955643f906071ba94b396562ec8fe9b68a094b528",
+        "playlist": {
+          "name": "NYC garage: imprescindibles",
+          "position": 21,
+          "url": "https://music.apple.com/es/song/your-love-club/1783966197",
+          "observedAt": "2026-12-18T04:29:46.485Z",
+          "sha256": "d218da0fe1030292197219bf5e0ea4f87ac1269d4307f9348a736d5462137c8d"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "garage_house",
+        "artist": "Boyd Jarvis",
+        "song": "Blink Blink (New Shoes)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9c/2f/8f/9c2f8ff5-8a16-db2b-b3ce-4f20c17e8a6c/mzaf_11464083153144227881.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3d/98/5c/3d985c2f-c3c8-6dd8-870d-c48cee34e874/826194091194.png/600x600bb.jpg",
+        "release_date": "1991-01-11",
+        "duration_sec": "418.299",
+        "artist_genre": "garage house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/es/playlist/nyc-garage-imprescindibles/pl.73d5a049097945f28fbedb072f4e409e",
+        "source_url": "https://music.apple.com/us/album/blink-blink-new-shoes/1783970980?i=1783971173&uo=4",
+        "recording_id": "apple_music:1783971173",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "garage_house",
+        "artist": "Boyd Jarvis",
+        "song": "Blink Blink (New Shoes)",
+        "recordingUrl": "https://music.apple.com/us/album/blink-blink-new-shoes/1783970980?i=1783971173&uo=4",
+        "recordingId": "apple_music:1783971173",
+        "provider": "apple_music",
+        "appleTrackId": "1783971173",
+        "releaseTitle": "Boyd Jarvis at Last",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9c/2f/8f/9c2f8ff5-8a16-db2b-b3ce-4f20c17e8a6c/mzaf_11464083153144227881.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/es/playlist/nyc-garage-imprescindibles/pl.73d5a049097945f28fbedb072f4e409e",
+        "evidenceLabel": "Apple Music Dance · NYC garage: imprescindibles · Blink Blink (New Shoes)",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1783970980",
+        "appleArtistId": "15241379",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/blink-blink-new-shoes/1783970980",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Boyd Jarvis"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:36:41.134Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9c/2f/8f/9c2f8ff5-8a16-db2b-b3ce-4f20c17e8a6c/mzaf_11464083153144227881.plus.aac.p.m4a",
+          "sha256": "5cc557d777d9995591832c13995349f47d321b1ba9fb664ed6ede7d6c9c20268",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.003537,
+            "pcmBytes": 10585248
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c3471d5d7285f53d5632084d8dbfe258f5e0a0d300fd0af632e98191c2302532",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 6.893724931977479,
+          "checkedAt": "2026-12-18T04:36:41.134Z",
+          "recordingId": "apple_music:1783971173",
+          "artist": "Boyd Jarvis",
+          "song": "Blink Blink (New Shoes)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9c/2f/8f/9c2f8ff5-8a16-db2b-b3ce-4f20c17e8a6c/mzaf_11464083153144227881.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4866328e68c146d5ef3b4175ae9e5673ffd46f26ad7e889749b9de38315f0c16",
+          "playbackRate": 3
+        },
+        "metadataSha256": "be0743f791e1b3f5f8d34be955643f906071ba94b396562ec8fe9b68a094b528",
+        "playlist": {
+          "name": "NYC garage: imprescindibles",
+          "position": 20,
+          "url": "https://music.apple.com/es/song/blink-blink-new-shoes/1783971173",
+          "observedAt": "2026-12-18T04:29:46.485Z",
+          "sha256": "d218da0fe1030292197219bf5e0ea4f87ac1269d4307f9348a736d5462137c8d"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "garage_house",
+        "artist": "N.Y. House'n Authority",
+        "song": "APT. 3b",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/22/6c/a1/226ca1cf-9ce8-3891-1acc-247804bd0733/mzaf_14495005859130375911.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/33/d4/46/33d446f2-c34d-6ffa-4ffe-690146c51cbb/826194385293.png/600x600bb.jpg",
+        "release_date": "1989-08-04",
+        "duration_sec": "284.611",
+        "artist_genre": "garage house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/es/playlist/nyc-garage-imprescindibles/pl.73d5a049097945f28fbedb072f4e409e",
+        "source_url": "https://music.apple.com/us/album/apt-3b/1783985585?i=1783985591&uo=4",
+        "recording_id": "apple_music:1783985591",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "garage_house",
+        "artist": "N.Y. House'n Authority",
+        "song": "APT. 3b",
+        "recordingUrl": "https://music.apple.com/us/album/apt-3b/1783985585?i=1783985591&uo=4",
+        "recordingId": "apple_music:1783985591",
+        "provider": "apple_music",
+        "appleTrackId": "1783985591",
+        "releaseTitle": "APT. - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/22/6c/a1/226ca1cf-9ce8-3891-1acc-247804bd0733/mzaf_14495005859130375911.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/es/playlist/nyc-garage-imprescindibles/pl.73d5a049097945f28fbedb072f4e409e",
+        "evidenceLabel": "Apple Music Dance · NYC garage: imprescindibles · APT. 3b",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1783985585",
+        "appleArtistId": "478565639",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/apt-3b/1783985585",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "N.Y. House'n Authority"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:43:20.429Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/22/6c/a1/226ca1cf-9ce8-3891-1acc-247804bd0733/mzaf_14495005859130375911.plus.aac.p.m4a",
+          "sha256": "52ef0d6234d9ef46cd85ae0231b1b319c4e00a810758c121dfa2d9d41607698e",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.003537,
+            "pcmBytes": 10585248
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5e7d6b4dfddd3053a27c2fb0117a5d7d62159161bc8882ee5cf98eb73d300c97",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1923183540321025,
+          "checkedAt": "2026-12-18T04:43:20.429Z",
+          "recordingId": "apple_music:1783985591",
+          "artist": "N.Y. House'n Authority",
+          "song": "APT. 3b",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/22/6c/a1/226ca1cf-9ce8-3891-1acc-247804bd0733/mzaf_14495005859130375911.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "da728e791d9239d8ced101fc6f83ba29f97906c9021a16e648d1c1e9bc93f1fc",
+          "playbackRate": 3
+        },
+        "metadataSha256": "be0743f791e1b3f5f8d34be955643f906071ba94b396562ec8fe9b68a094b528",
+        "playlist": {
+          "name": "NYC garage: imprescindibles",
+          "position": 39,
+          "url": "https://music.apple.com/es/song/apt-3b/1783985591",
+          "observedAt": "2026-12-18T04:29:46.485Z",
+          "sha256": "d218da0fe1030292197219bf5e0ea4f87ac1269d4307f9348a736d5462137c8d"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "garage_house",
+        "artist": "NYC Peech Boys",
+        "song": "Don't Make Me Wait",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/da/e3/39/dae33941-adce-c207-6054-49b080054784/mzaf_2678162994883690633.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8b/a4/e6/8ba4e66a-e7fb-d4b1-5e9e-b831901d8d67/826194345884.png/600x600bb.jpg",
+        "release_date": "1982-10-01",
+        "duration_sec": "501.938",
+        "artist_genre": "garage house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/es/playlist/nyc-garage-imprescindibles/pl.73d5a049097945f28fbedb072f4e409e",
+        "source_url": "https://music.apple.com/us/album/dont-make-me-wait/1789593774?i=1789593921&uo=4",
+        "recording_id": "apple_music:1789593921",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "garage_house",
+        "artist": "NYC Peech Boys",
+        "song": "Don't Make Me Wait",
+        "recordingUrl": "https://music.apple.com/us/album/dont-make-me-wait/1789593774?i=1789593921&uo=4",
+        "recordingId": "apple_music:1789593921",
+        "provider": "apple_music",
+        "appleTrackId": "1789593921",
+        "releaseTitle": "Glitterbox - For Your Disco Pleasure",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/da/e3/39/dae33941-adce-c207-6054-49b080054784/mzaf_2678162994883690633.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/es/playlist/nyc-garage-imprescindibles/pl.73d5a049097945f28fbedb072f4e409e",
+        "evidenceLabel": "Apple Music Dance · NYC garage: imprescindibles · Don't Make Me Wait",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1789593774",
+        "appleArtistId": "208540234",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/dont-make-me-wait/1789593774",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "NYC Peech Boys"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:36:41.082Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/da/e3/39/dae33941-adce-c207-6054-49b080054784/mzaf_2678162994883690633.plus.aac.p.m4a",
+          "sha256": "850c477620975b763dcce27bfb9f99c18fb22f6c823545732eda8457e50946bf",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000726,
+            "pcmBytes": 10584256
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8e5c166b8e368c244f5718bae2af83beba13670bfcb3370ce7f22abbf3e20b24",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 5.228463728984899,
+          "checkedAt": "2026-12-18T04:36:41.082Z",
+          "recordingId": "apple_music:1789593921",
+          "artist": "NYC Peech Boys",
+          "song": "Don't Make Me Wait",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/da/e3/39/dae33941-adce-c207-6054-49b080054784/mzaf_2678162994883690633.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1ffd54c5c424f2681affed19dbd04875c26671dd3912b89be41557c7c5aff382",
+          "playbackRate": 3
+        },
+        "metadataSha256": "be0743f791e1b3f5f8d34be955643f906071ba94b396562ec8fe9b68a094b528",
+        "playlist": {
+          "name": "NYC garage: imprescindibles",
+          "position": 13,
+          "url": "https://music.apple.com/es/song/dont-make-me-wait/1789593921",
+          "observedAt": "2026-12-18T04:29:46.485Z",
+          "sha256": "d218da0fe1030292197219bf5e0ea4f87ac1269d4307f9348a736d5462137c8d"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "garage_house",
+        "artist": "François K.",
+        "song": "Enlightenment",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/05/f3/88/05f3880b-ae43-52d8-2b51-5b7fc7f508f4/mzaf_14373808754393300248.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/52/c0/1a/52c01a6c-f093-4d9a-d93c-033a158756ea/mzi.tsolwxml.jpg/600x600bb.jpg",
+        "release_date": "2007-06-05",
+        "duration_sec": "507.44",
+        "artist_genre": "garage house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/es/playlist/nyc-garage-imprescindibles/pl.73d5a049097945f28fbedb072f4e409e",
+        "source_url": "https://music.apple.com/us/album/enlightenment/256427246?i=256428416&uo=4",
+        "recording_id": "apple_music:256428416",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "garage_house",
+        "artist": "François K.",
+        "song": "Enlightenment",
+        "recordingUrl": "https://music.apple.com/us/album/enlightenment/256427246?i=256428416&uo=4",
+        "recordingId": "apple_music:256428416",
+        "provider": "apple_music",
+        "appleTrackId": "256428416",
+        "releaseTitle": "François K. - Collected Works 96-06",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/05/f3/88/05f3880b-ae43-52d8-2b51-5b7fc7f508f4/mzaf_14373808754393300248.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/es/playlist/nyc-garage-imprescindibles/pl.73d5a049097945f28fbedb072f4e409e",
+        "evidenceLabel": "Apple Music Dance · NYC garage: imprescindibles · Enlightenment",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "256427246",
+        "appleArtistId": "14944007",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/enlightenment/256427246",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "François K."
+          }
+        ],
+        "checkedAt": "2026-12-18T04:36:40.942Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/05/f3/88/05f3880b-ae43-52d8-2b51-5b7fc7f508f4/mzaf_14373808754393300248.plus.aac.p.m4a",
+          "sha256": "86bd01a1ab4019d1d7e828954418022ffcff3876c2f2bbf12e2c34c38d9527bd",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a071e4a95d0b81b330c164640fc194eee07351dc5b5ddf73d08d3dea85a0ee04",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 6.211734786967591,
+          "checkedAt": "2026-12-18T04:36:40.942Z",
+          "recordingId": "apple_music:256428416",
+          "artist": "François K.",
+          "song": "Enlightenment",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/05/f3/88/05f3880b-ae43-52d8-2b51-5b7fc7f508f4/mzaf_14373808754393300248.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "866a5bfdb43102e1a10d4765dafd164c8dff0dc84742ffc87dc48a7ad9085f65",
+          "playbackRate": 3
+        },
+        "metadataSha256": "be0743f791e1b3f5f8d34be955643f906071ba94b396562ec8fe9b68a094b528",
+        "playlist": {
+          "name": "NYC garage: imprescindibles",
+          "position": 15,
+          "url": "https://music.apple.com/es/song/enlightenment/256428416",
+          "observedAt": "2026-12-18T04:29:46.485Z",
+          "sha256": "d218da0fe1030292197219bf5e0ea4f87ac1269d4307f9348a736d5462137c8d"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "garage_house",
+        "artist": "Danny Tenaglia",
+        "song": "Yesterday & Today",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/db/88/e4/db88e493-35fc-48c9-3e69-3f0b7c527747/mzaf_17065285681626834646.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/ba/e6/35/mzi.kmjgofjh.jpg/600x600bb.jpg",
+        "release_date": "1995-01-01",
+        "duration_sec": "554.667",
+        "artist_genre": "garage house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/es/playlist/nyc-garage-imprescindibles/pl.73d5a049097945f28fbedb072f4e409e",
+        "source_url": "https://music.apple.com/us/album/yesterday-today/258125305?i=258125315&uo=4",
+        "recording_id": "apple_music:258125315",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "garage_house",
+        "artist": "Danny Tenaglia",
+        "song": "Yesterday & Today",
+        "recordingUrl": "https://music.apple.com/us/album/yesterday-today/258125305?i=258125315&uo=4",
+        "recordingId": "apple_music:258125315",
+        "provider": "apple_music",
+        "appleTrackId": "258125315",
+        "releaseTitle": "Hard & Soul",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/db/88/e4/db88e493-35fc-48c9-3e69-3f0b7c527747/mzaf_17065285681626834646.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/es/playlist/nyc-garage-imprescindibles/pl.73d5a049097945f28fbedb072f4e409e",
+        "evidenceLabel": "Apple Music Dance · NYC garage: imprescindibles · Yesterday & Today",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "258125305",
+        "appleArtistId": "1008754",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/yesterday-today/258125305",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Danny Tenaglia"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:43:20.605Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/db/88/e4/db88e493-35fc-48c9-3e69-3f0b7c527747/mzaf_17065285681626834646.plus.aac.p.m4a",
+          "sha256": "6668f2c23fc4645dc03e50647076c052dc9464e40365407567ed518d78b0b8f8",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ec9ad171a1029da38ffdb91ac9c8cb120cbc337388cb185be93c659e03f213f6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1083971580106113,
+          "checkedAt": "2026-12-18T04:43:20.605Z",
+          "recordingId": "apple_music:258125315",
+          "artist": "Danny Tenaglia",
+          "song": "Yesterday & Today",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/db/88/e4/db88e493-35fc-48c9-3e69-3f0b7c527747/mzaf_17065285681626834646.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "803578d0926a2fc17fbb8e9a6912cea29d765659bb96855c5a7b856038bf3c99",
+          "playbackRate": 3
+        },
+        "metadataSha256": "be0743f791e1b3f5f8d34be955643f906071ba94b396562ec8fe9b68a094b528",
+        "playlist": {
+          "name": "NYC garage: imprescindibles",
+          "position": 18,
+          "url": "https://music.apple.com/es/song/yesterday-today/258125315",
+          "observedAt": "2026-12-18T04:29:46.485Z",
+          "sha256": "d218da0fe1030292197219bf5e0ea4f87ac1269d4307f9348a736d5462137c8d"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "garage_house",
+        "artist": "Mood II Swing",
+        "song": "Move Me",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/07/d5/08/07d5084a-b619-4c95-cc23-7ef04904441b/mzaf_3441174217504956576.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/d9/a0/b7/mzi.esjcarlz.jpg/600x600bb.jpg",
+        "release_date": "2011-10-20",
+        "duration_sec": "381.806",
+        "artist_genre": "garage house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/es/playlist/nyc-garage-imprescindibles/pl.73d5a049097945f28fbedb072f4e409e",
+        "source_url": "https://music.apple.com/us/album/move-me/474730016?i=474730019&uo=4",
+        "recording_id": "apple_music:474730019",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "garage_house",
+        "artist": "Mood II Swing",
+        "song": "Move Me",
+        "recordingUrl": "https://music.apple.com/us/album/move-me/474730016?i=474730019&uo=4",
+        "recordingId": "apple_music:474730019",
+        "provider": "apple_music",
+        "appleTrackId": "474730019",
+        "releaseTitle": "The Lost Deep House Trax - Volume One",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/07/d5/08/07d5084a-b619-4c95-cc23-7ef04904441b/mzaf_3441174217504956576.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/es/playlist/nyc-garage-imprescindibles/pl.73d5a049097945f28fbedb072f4e409e",
+        "evidenceLabel": "Apple Music Dance · NYC garage: imprescindibles · Move Me",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "474730016",
+        "appleArtistId": "4513339",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/move-me/474730016",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Mood II Swing"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:36:39.898Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/07/d5/08/07d5084a-b619-4c95-cc23-7ef04904441b/mzaf_3441174217504956576.plus.aac.p.m4a",
+          "sha256": "add72eea6ef2e4fbd44ff7b110c2ee1f386a2e1f04bcc0a750bd3dc925ddf56a",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0921ed38881346eb949aa9be2e4a031c8d865be7af5754c6c4d4b76f9c1dbefc",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 4.075915461008044,
+          "checkedAt": "2026-12-18T04:36:39.898Z",
+          "recordingId": "apple_music:474730019",
+          "artist": "Mood II Swing",
+          "song": "Move Me",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/07/d5/08/07d5084a-b619-4c95-cc23-7ef04904441b/mzaf_3441174217504956576.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "27cf782c0358e1d8a1c52b3b200972dc34a352f896ab05d6ba0b75f88e8f9ea4",
+          "playbackRate": 3
+        },
+        "metadataSha256": "be0743f791e1b3f5f8d34be955643f906071ba94b396562ec8fe9b68a094b528",
+        "playlist": {
+          "name": "NYC garage: imprescindibles",
+          "position": 36,
+          "url": "https://music.apple.com/es/song/move-me/474730019",
+          "observedAt": "2026-12-18T04:29:46.485Z",
+          "sha256": "d218da0fe1030292197219bf5e0ea4f87ac1269d4307f9348a736d5462137c8d"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "garage_house",
+        "artist": "Felix da Housecat & Visionary",
+        "song": "My Life Is Music",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5d/9b/1e/5d9b1e08-e4cc-3315-e69f-10bed8c6ee83/mzaf_11299200391176784718.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/d9/a0/b7/mzi.esjcarlz.jpg/600x600bb.jpg",
+        "release_date": "2009-05-31",
+        "duration_sec": "174.054",
+        "artist_genre": "garage house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/es/playlist/nyc-garage-imprescindibles/pl.73d5a049097945f28fbedb072f4e409e",
+        "source_url": "https://music.apple.com/us/album/my-life-is-music/474730016?i=474730089&uo=4",
+        "recording_id": "apple_music:474730089",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "garage_house",
+        "artist": "Felix da Housecat & Visionary",
+        "song": "My Life Is Music",
+        "recordingUrl": "https://music.apple.com/us/album/my-life-is-music/474730016?i=474730089&uo=4",
+        "recordingId": "apple_music:474730089",
+        "provider": "apple_music",
+        "appleTrackId": "474730089",
+        "releaseTitle": "The Lost Deep House Trax - Volume One",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5d/9b/1e/5d9b1e08-e4cc-3315-e69f-10bed8c6ee83/mzaf_11299200391176784718.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/es/playlist/nyc-garage-imprescindibles/pl.73d5a049097945f28fbedb072f4e409e",
+        "evidenceLabel": "Apple Music Dance · NYC garage: imprescindibles · My Life Is Music",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "474730016",
+        "appleArtistId": "2236551",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/my-life-is-music/474730016",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Felix da Housecat & Visionary"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:43:20.597Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5d/9b/1e/5d9b1e08-e4cc-3315-e69f-10bed8c6ee83/mzaf_11299200391176784718.plus.aac.p.m4a",
+          "sha256": "d1b93afe720ba3fb5e7be28a23c26cededb10e4d6a4133ab7b281946291e26a4",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "851af805aaea36369d5998fd8c71f2218860e0725cfc0272908fed1906ce2b37",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.360835901004544,
+          "checkedAt": "2026-12-18T04:43:20.597Z",
+          "recordingId": "apple_music:474730089",
+          "artist": "Felix da Housecat & Visionary",
+          "song": "My Life Is Music",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5d/9b/1e/5d9b1e08-e4cc-3315-e69f-10bed8c6ee83/mzaf_11299200391176784718.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c8155e26d7d6d6924601ca28a1d6987d584129fe6917378dedbad655990bd914",
+          "playbackRate": 3
+        },
+        "metadataSha256": "be0743f791e1b3f5f8d34be955643f906071ba94b396562ec8fe9b68a094b528",
+        "playlist": {
+          "name": "NYC garage: imprescindibles",
+          "position": 22,
+          "url": "https://music.apple.com/es/song/my-life-is-music/474730089",
+          "observedAt": "2026-12-18T04:29:46.485Z",
+          "sha256": "d218da0fe1030292197219bf5e0ea4f87ac1269d4307f9348a736d5462137c8d"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "garage_house",
+        "artist": "Colonel Abrams",
+        "song": "Music Is the Answer (12\" Vocal)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/8c/b4/0a/8cb40a3a-18e3-8e62-758a-7471c18dd401/mzaf_2756629200577028480.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music5/v4/b6/8c/cd/b68ccd4c-21c4-ee9a-bb37-7d2ed3cecdd6/dj.wiegxsib.jpg/600x600bb.jpg",
+        "release_date": "1982-01-01",
+        "duration_sec": "404.227",
+        "artist_genre": "garage house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/es/playlist/nyc-garage-imprescindibles/pl.73d5a049097945f28fbedb072f4e409e",
+        "source_url": "https://music.apple.com/us/album/music-is-the-answer-12-vocal/48715498?i=48715474&uo=4",
+        "recording_id": "apple_music:48715474",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "garage_house",
+        "artist": "Colonel Abrams",
+        "song": "Music Is the Answer (12\" Vocal)",
+        "recordingUrl": "https://music.apple.com/us/album/music-is-the-answer-12-vocal/48715498?i=48715474&uo=4",
+        "recordingId": "apple_music:48715474",
+        "provider": "apple_music",
+        "appleTrackId": "48715474",
+        "releaseTitle": "Music Is the Answer",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/8c/b4/0a/8cb40a3a-18e3-8e62-758a-7471c18dd401/mzaf_2756629200577028480.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/es/playlist/nyc-garage-imprescindibles/pl.73d5a049097945f28fbedb072f4e409e",
+        "evidenceLabel": "Apple Music Dance · NYC garage: imprescindibles · Music Is the Answer (12\" Vocal)",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "48715498",
+        "appleArtistId": "2248975",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/music-is-the-answer-12-vocal/48715498",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Colonel Abrams"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:43:20.623Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/8c/b4/0a/8cb40a3a-18e3-8e62-758a-7471c18dd401/mzaf_2756629200577028480.plus.aac.p.m4a",
+          "sha256": "1e0ded169556cb1fa5f941ffb9c2c67c8500b72ebc1173a3ac499c2f6814210b",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "cf0e8b11dfc30773ea2ca68413848d8bdc21ad1e7328221194392a620f7dd62d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2147220709883277,
+          "checkedAt": "2026-12-18T04:43:20.623Z",
+          "recordingId": "apple_music:48715474",
+          "artist": "Colonel Abrams",
+          "song": "Music Is the Answer (12\" Vocal)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/8c/b4/0a/8cb40a3a-18e3-8e62-758a-7471c18dd401/mzaf_2756629200577028480.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4c287c491970429e30f6bc096037239cdd4856ea18b9641faa19db83ab030e8f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "be0743f791e1b3f5f8d34be955643f906071ba94b396562ec8fe9b68a094b528",
+        "playlist": {
+          "name": "NYC garage: imprescindibles",
+          "position": 38,
+          "url": "https://music.apple.com/es/song/music-is-the-answer-12-vocal/48715474",
+          "observedAt": "2026-12-18T04:29:46.485Z",
+          "sha256": "d218da0fe1030292197219bf5e0ea4f87ac1269d4307f9348a736d5462137c8d"
+        }
       }
     }
   ],

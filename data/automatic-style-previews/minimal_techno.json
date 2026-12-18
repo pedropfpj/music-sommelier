@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "minimal_techno",
-  "checkedAt": "2026-12-18T03:31:14.208Z",
+  "checkedAt": "2026-12-18T05:14:48.407Z",
   "records": [
     {
       "row": {
@@ -2031,6 +2031,1473 @@
           "observedAt": "2026-12-18T03:20:27.515Z",
           "sha256": "21f497eb5cde3b94cb718422cd50bbc2bfe7a82c930b353b5f2e77a68717e5f7"
         }
+      }
+    },
+    {
+      "row": {
+        "style": "minimal_techno",
+        "artist": "Joe Kendut",
+        "song": "Poseidon",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/b8/50/97/b8509762-d78d-47f6-6248-e16de1e1fce4/mzaf_5752166926092816242.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/36/fb/c3/36fbc38b-b814-4145-c4ab-307b4b296248/4059473217947_cover.jpg/600x600bb.jpg",
+        "release_date": "2012-07-02",
+        "duration_sec": "420.923",
+        "artist_genre": "minimal techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/poseidon/1477318688",
+        "source_url": "https://music.apple.com/us/album/poseidon/1477318688?i=1477318689&uo=4",
+        "recording_id": "apple_music:1477318689",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "minimal_techno",
+        "artist": "Joe Kendut",
+        "song": "Poseidon",
+        "recordingUrl": "https://music.apple.com/us/album/poseidon/1477318688?i=1477318689&uo=4",
+        "recordingId": "apple_music:1477318689",
+        "provider": "apple_music",
+        "appleTrackId": "1477318689",
+        "releaseTitle": "Minimal Techno",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/b8/50/97/b8509762-d78d-47f6-6248-e16de1e1fce4/mzaf_5752166926092816242.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/poseidon/1477318688",
+        "evidenceLabel": "Apple Music · Minimal Techno",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1477318688",
+        "appleArtistId": "442875805",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/poseidon/1477318688",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Joe Kendut"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:14:43.787Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/b8/50/97/b8509762-d78d-47f6-6248-e16de1e1fce4/mzaf_5752166926092816242.plus.aac.p.m4a",
+          "sha256": "e8b246938714d85b7b488fc6e2e3aa454d9655d637476d456cd79212770c2302",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f7269d9f16925f01fefae71a2f56492865d1c6fcb4d5e07299867896c416d7e6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1760876539930805,
+          "checkedAt": "2026-12-18T05:14:43.787Z",
+          "recordingId": "apple_music:1477318689",
+          "artist": "Joe Kendut",
+          "song": "Poseidon",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/b8/50/97/b8509762-d78d-47f6-6248-e16de1e1fce4/mzaf_5752166926092816242.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e822ea36726a076b0c783bd146b46bb7b90128b57a864d342ba84f9d4293b894",
+          "playbackRate": 3
+        },
+        "metadataSha256": "70610b7436f61ce227c67358767565b0ebc6f30873bf7780260aee2c3c50a120"
+      }
+    },
+    {
+      "row": {
+        "style": "minimal_techno",
+        "artist": "Selep",
+        "song": "I Like Easy",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/62/45/d2/6245d23c-729b-f42c-084f-766ae6693a48/mzaf_11347578856493486214.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/36/fb/c3/36fbc38b-b814-4145-c4ab-307b4b296248/4059473217947_cover.jpg/600x600bb.jpg",
+        "release_date": "2012-05-25",
+        "duration_sec": "438.755",
+        "artist_genre": "minimal techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/i-like-easy/1477318688",
+        "source_url": "https://music.apple.com/us/album/i-like-easy/1477318688?i=1477318692&uo=4",
+        "recording_id": "apple_music:1477318692",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "minimal_techno",
+        "artist": "Selep",
+        "song": "I Like Easy",
+        "recordingUrl": "https://music.apple.com/us/album/i-like-easy/1477318688?i=1477318692&uo=4",
+        "recordingId": "apple_music:1477318692",
+        "provider": "apple_music",
+        "appleTrackId": "1477318692",
+        "releaseTitle": "Minimal Techno",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/62/45/d2/6245d23c-729b-f42c-084f-766ae6693a48/mzaf_11347578856493486214.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/i-like-easy/1477318688",
+        "evidenceLabel": "Apple Music · Minimal Techno",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1477318688",
+        "appleArtistId": "480416543",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/i-like-easy/1477318688",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Selep"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:14:43.891Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/62/45/d2/6245d23c-729b-f42c-084f-766ae6693a48/mzaf_11347578856493486214.plus.aac.p.m4a",
+          "sha256": "586208317cf8cb9e5483aac17d607a25689abd5c6fffb73bd099591add13b1e7",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f7269d9f16925f01fefae71a2f56492865d1c6fcb4d5e07299867896c416d7e6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.230719305025587,
+          "checkedAt": "2026-12-18T05:14:43.891Z",
+          "recordingId": "apple_music:1477318692",
+          "artist": "Selep",
+          "song": "I Like Easy",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/62/45/d2/6245d23c-729b-f42c-084f-766ae6693a48/mzaf_11347578856493486214.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "755d4dbbd697ba30b1aa4fe4c738851edf4f18c6e9687557212ea9b229ae5ed4",
+          "playbackRate": 3
+        },
+        "metadataSha256": "70610b7436f61ce227c67358767565b0ebc6f30873bf7780260aee2c3c50a120"
+      }
+    },
+    {
+      "row": {
+        "style": "minimal_techno",
+        "artist": "Cronoxs",
+        "song": "Elementale",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/ae/e8/8b/aee88b8a-f712-e208-c468-b42e307ff0f1/mzaf_5576666140951519662.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/36/fb/c3/36fbc38b-b814-4145-c4ab-307b4b296248/4059473217947_cover.jpg/600x600bb.jpg",
+        "release_date": "2011-12-19",
+        "duration_sec": "495.0",
+        "artist_genre": "minimal techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/elementale/1477318688",
+        "source_url": "https://music.apple.com/us/album/elementale/1477318688?i=1477318693&uo=4",
+        "recording_id": "apple_music:1477318693",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "minimal_techno",
+        "artist": "Cronoxs",
+        "song": "Elementale",
+        "recordingUrl": "https://music.apple.com/us/album/elementale/1477318688?i=1477318693&uo=4",
+        "recordingId": "apple_music:1477318693",
+        "provider": "apple_music",
+        "appleTrackId": "1477318693",
+        "releaseTitle": "Minimal Techno",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/ae/e8/8b/aee88b8a-f712-e208-c468-b42e307ff0f1/mzaf_5576666140951519662.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/elementale/1477318688",
+        "evidenceLabel": "Apple Music · Minimal Techno",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1477318688",
+        "appleArtistId": "435954678",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/elementale/1477318688",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Cronoxs"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:14:45.651Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/ae/e8/8b/aee88b8a-f712-e208-c468-b42e307ff0f1/mzaf_5576666140951519662.plus.aac.p.m4a",
+          "sha256": "a293c7820ee2288ec2da850be33134b6064e8cf0de3971eb61353024fe070487",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f7269d9f16925f01fefae71a2f56492865d1c6fcb4d5e07299867896c416d7e6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.4077221489827583,
+          "checkedAt": "2026-12-18T05:14:45.651Z",
+          "recordingId": "apple_music:1477318693",
+          "artist": "Cronoxs",
+          "song": "Elementale",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/ae/e8/8b/aee88b8a-f712-e208-c468-b42e307ff0f1/mzaf_5576666140951519662.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a700f788731d12af2dee8ae30eb401f89c2d499cda184f36aa16ad8999ca4423",
+          "playbackRate": 3
+        },
+        "metadataSha256": "70610b7436f61ce227c67358767565b0ebc6f30873bf7780260aee2c3c50a120"
+      }
+    },
+    {
+      "row": {
+        "style": "minimal_techno",
+        "artist": "Mac Vaughn",
+        "song": "Static Dissonance",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/a9/22/4c/a9224c05-ddc0-4273-a2f8-11614e1e35b2/mzaf_1850212135751864978.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/36/fb/c3/36fbc38b-b814-4145-c4ab-307b4b296248/4059473217947_cover.jpg/600x600bb.jpg",
+        "release_date": "2012-10-22",
+        "duration_sec": "392.51",
+        "artist_genre": "minimal techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/static-dissonance/1477318688",
+        "source_url": "https://music.apple.com/us/album/static-dissonance/1477318688?i=1477318694&uo=4",
+        "recording_id": "apple_music:1477318694",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "minimal_techno",
+        "artist": "Mac Vaughn",
+        "song": "Static Dissonance",
+        "recordingUrl": "https://music.apple.com/us/album/static-dissonance/1477318688?i=1477318694&uo=4",
+        "recordingId": "apple_music:1477318694",
+        "provider": "apple_music",
+        "appleTrackId": "1477318694",
+        "releaseTitle": "Minimal Techno",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/a9/22/4c/a9224c05-ddc0-4273-a2f8-11614e1e35b2/mzaf_1850212135751864978.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/static-dissonance/1477318688",
+        "evidenceLabel": "Apple Music · Minimal Techno",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1477318688",
+        "appleArtistId": "366752442",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/static-dissonance/1477318688",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Mac Vaughn"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:14:46.492Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/a9/22/4c/a9224c05-ddc0-4273-a2f8-11614e1e35b2/mzaf_1850212135751864978.plus.aac.p.m4a",
+          "sha256": "70ef9fb68fa82bf4d5d78bd1110bd00ca8c7b13d410c1649f515277aa3415edb",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f7269d9f16925f01fefae71a2f56492865d1c6fcb4d5e07299867896c416d7e6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.356321240017061,
+          "checkedAt": "2026-12-18T05:14:46.492Z",
+          "recordingId": "apple_music:1477318694",
+          "artist": "Mac Vaughn",
+          "song": "Static Dissonance",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/a9/22/4c/a9224c05-ddc0-4273-a2f8-11614e1e35b2/mzaf_1850212135751864978.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "327a71e08c4941a5e17f9861872d3c7f3bdb129a686c32bddb4f7567a2c434e9",
+          "playbackRate": 3
+        },
+        "metadataSha256": "70610b7436f61ce227c67358767565b0ebc6f30873bf7780260aee2c3c50a120"
+      }
+    },
+    {
+      "row": {
+        "style": "minimal_techno",
+        "artist": "Italianbeat Guys",
+        "song": "Ak47",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/12/6d/c9/126dc99d-38a6-274d-fd76-3aa50d2116a3/mzaf_14490236769400426383.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/36/fb/c3/36fbc38b-b814-4145-c4ab-307b4b296248/4059473217947_cover.jpg/600x600bb.jpg",
+        "release_date": "2011-12-19",
+        "duration_sec": "498.466",
+        "artist_genre": "minimal techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/ak47/1477318688",
+        "source_url": "https://music.apple.com/us/album/ak47/1477318688?i=1477318695&uo=4",
+        "recording_id": "apple_music:1477318695",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "minimal_techno",
+        "artist": "Italianbeat Guys",
+        "song": "Ak47",
+        "recordingUrl": "https://music.apple.com/us/album/ak47/1477318688?i=1477318695&uo=4",
+        "recordingId": "apple_music:1477318695",
+        "provider": "apple_music",
+        "appleTrackId": "1477318695",
+        "releaseTitle": "Minimal Techno",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/12/6d/c9/126dc99d-38a6-274d-fd76-3aa50d2116a3/mzaf_14490236769400426383.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/ak47/1477318688",
+        "evidenceLabel": "Apple Music · Minimal Techno",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1477318688",
+        "appleArtistId": "415292867",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/ak47/1477318688",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Italianbeat Guys"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:14:46.935Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/12/6d/c9/126dc99d-38a6-274d-fd76-3aa50d2116a3/mzaf_14490236769400426383.plus.aac.p.m4a",
+          "sha256": "193c4d99c8741c038039aae904c16f3a1d5063ffe7f22de50c3ea862f0543986",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f7269d9f16925f01fefae71a2f56492865d1c6fcb4d5e07299867896c416d7e6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3936431480116265,
+          "checkedAt": "2026-12-18T05:14:46.935Z",
+          "recordingId": "apple_music:1477318695",
+          "artist": "Italianbeat Guys",
+          "song": "Ak47",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/12/6d/c9/126dc99d-38a6-274d-fd76-3aa50d2116a3/mzaf_14490236769400426383.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "34775e6baad807f3cef970b5698df727fd24cc6f7c823ec5716ea06b5028dfda",
+          "playbackRate": 3
+        },
+        "metadataSha256": "70610b7436f61ce227c67358767565b0ebc6f30873bf7780260aee2c3c50a120"
+      }
+    },
+    {
+      "row": {
+        "style": "minimal_techno",
+        "artist": "Bionex",
+        "song": "Vortex",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/bb/4f/cb/bb4fcb4e-505c-c988-b9d5-09c5bd24a126/mzaf_16726541064420505153.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/36/fb/c3/36fbc38b-b814-4145-c4ab-307b4b296248/4059473217947_cover.jpg/600x600bb.jpg",
+        "release_date": "2011-12-19",
+        "duration_sec": "394.219",
+        "artist_genre": "minimal techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/vortex/1477318688",
+        "source_url": "https://music.apple.com/us/album/vortex/1477318688?i=1477318699&uo=4",
+        "recording_id": "apple_music:1477318699",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "minimal_techno",
+        "artist": "Bionex",
+        "song": "Vortex",
+        "recordingUrl": "https://music.apple.com/us/album/vortex/1477318688?i=1477318699&uo=4",
+        "recordingId": "apple_music:1477318699",
+        "provider": "apple_music",
+        "appleTrackId": "1477318699",
+        "releaseTitle": "Minimal Techno",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/bb/4f/cb/bb4fcb4e-505c-c988-b9d5-09c5bd24a126/mzaf_16726541064420505153.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/vortex/1477318688",
+        "evidenceLabel": "Apple Music · Minimal Techno",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1477318688",
+        "appleArtistId": "420079258",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/vortex/1477318688",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Bionex"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:14:48.407Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/bb/4f/cb/bb4fcb4e-505c-c988-b9d5-09c5bd24a126/mzaf_16726541064420505153.plus.aac.p.m4a",
+          "sha256": "eff43d0e827821211fe06ae46b636ff2cda6d194a7fceb61a10b5cd932e5dc8d",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f7269d9f16925f01fefae71a2f56492865d1c6fcb4d5e07299867896c416d7e6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.211361775037942,
+          "checkedAt": "2026-12-18T05:14:48.407Z",
+          "recordingId": "apple_music:1477318699",
+          "artist": "Bionex",
+          "song": "Vortex",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/bb/4f/cb/bb4fcb4e-505c-c988-b9d5-09c5bd24a126/mzaf_16726541064420505153.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1aa5cc24e3a28b6a566b37ca861bdfdef475627b02ad83ebc63b3417ef1c0ee1",
+          "playbackRate": 3
+        },
+        "metadataSha256": "70610b7436f61ce227c67358767565b0ebc6f30873bf7780260aee2c3c50a120"
+      }
+    },
+    {
+      "row": {
+        "style": "minimal_techno",
+        "artist": "Mariano Santos",
+        "song": "Metro Noga",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/0d/8d/fb/0d8dfb73-d953-17a7-90f7-fe431b445a73/mzaf_3702982387020917970.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/36/fb/c3/36fbc38b-b814-4145-c4ab-307b4b296248/4059473217947_cover.jpg/600x600bb.jpg",
+        "release_date": "2012-07-02",
+        "duration_sec": "492.611",
+        "artist_genre": "minimal techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/metro-noga/1477318688",
+        "source_url": "https://music.apple.com/us/album/metro-noga/1477318688?i=1477318704&uo=4",
+        "recording_id": "apple_music:1477318704",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "minimal_techno",
+        "artist": "Mariano Santos",
+        "song": "Metro Noga",
+        "recordingUrl": "https://music.apple.com/us/album/metro-noga/1477318688?i=1477318704&uo=4",
+        "recordingId": "apple_music:1477318704",
+        "provider": "apple_music",
+        "appleTrackId": "1477318704",
+        "releaseTitle": "Minimal Techno",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/0d/8d/fb/0d8dfb73-d953-17a7-90f7-fe431b445a73/mzaf_3702982387020917970.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/metro-noga/1477318688",
+        "evidenceLabel": "Apple Music · Minimal Techno",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1477318688",
+        "appleArtistId": "302958747",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/metro-noga/1477318688",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Mariano Santos"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:14:48.202Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/0d/8d/fb/0d8dfb73-d953-17a7-90f7-fe431b445a73/mzaf_3702982387020917970.plus.aac.p.m4a",
+          "sha256": "9ba256c504ecbd0902bf13ce57af6c8abd5a31e51e3a7f7f1da69c19e8d1ff54",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f7269d9f16925f01fefae71a2f56492865d1c6fcb4d5e07299867896c416d7e6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.368530338001992,
+          "checkedAt": "2026-12-18T05:14:48.202Z",
+          "recordingId": "apple_music:1477318704",
+          "artist": "Mariano Santos",
+          "song": "Metro Noga",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/0d/8d/fb/0d8dfb73-d953-17a7-90f7-fe431b445a73/mzaf_3702982387020917970.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "176e1608c292c6b066bf45a6c68c95cebbf5753edd04d3edfa112e19f7e2977b",
+          "playbackRate": 3
+        },
+        "metadataSha256": "70610b7436f61ce227c67358767565b0ebc6f30873bf7780260aee2c3c50a120"
+      }
+    },
+    {
+      "row": {
+        "style": "minimal_techno",
+        "artist": "Plastikman",
+        "song": "Hypokondriak",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b8/35/57/b8355784-08c3-1b91-4e5c-b52d1ed7a63b/mzaf_15952211073765875942.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/d9/e6/4e/d9e64e50-5f4c-5720-fa13-ebccd203e308/192641482212_Cover.jpg/600x600bb.jpg",
+        "release_date": "1998-11-02",
+        "duration_sec": "634.6",
+        "artist_genre": "minimal techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/pakard/1508238359?i=1508238613&uo=4",
+        "source_url": "https://music.apple.com/gb/album/hypokondriak/1508238359?i=1508238617&uo=4",
+        "recording_id": "apple_music:1508238617",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "minimal_techno",
+        "artist": "Plastikman",
+        "song": "Hypokondriak",
+        "recordingUrl": "https://music.apple.com/gb/album/hypokondriak/1508238359?i=1508238617&uo=4",
+        "recordingId": "apple_music:1508238617",
+        "provider": "apple_music",
+        "appleTrackId": "1508238617",
+        "releaseTitle": "Artifakts (BC)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b8/35/57/b8355784-08c3-1b91-4e5c-b52d1ed7a63b/mzaf_15952211073765875942.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/pakard/1508238359?i=1508238613&uo=4",
+        "evidenceLabel": "Artifakts (BC)",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1508238359",
+        "appleArtistId": "19379976",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/gb/album/hypokondriak/1508238359",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Plastikman"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:56:17.824Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b8/35/57/b8355784-08c3-1b91-4e5c-b52d1ed7a63b/mzaf_15952211073765875942.plus.aac.p.m4a",
+          "sha256": "504bef6109083fb8586e4f7779a18368be3b16e62836f4629a3a838157ab5260",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6bf44476d09cb7f13a5b1a080cc2b67be2955eb5371df1c0b5b7570c8df74386",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2131225780258514,
+          "checkedAt": "2026-12-18T04:56:17.824Z",
+          "recordingId": "apple_music:1508238617",
+          "artist": "Plastikman",
+          "song": "Hypokondriak",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b8/35/57/b8355784-08c3-1b91-4e5c-b52d1ed7a63b/mzaf_15952211073765875942.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6e56fa4b1392a5afae9abd2c1f3bfb5813e7000c2ca2b84fd721970931a1cce0",
+          "playbackRate": 3
+        },
+        "metadataSha256": "8e43ab178082206d70649ba048d3f2e73912aa991532c1ff3a07046bfb75248e",
+        "anchorRecordingId": "apple_music:1508238613",
+        "anchorArtistName": "Plastikman",
+        "anchorTrackName": "Pakard"
+      }
+    },
+    {
+      "row": {
+        "style": "minimal_techno",
+        "artist": "Plastikman",
+        "song": "Rekall",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f6/ad/16/f6ad16e2-4bad-57b7-1ec7-041b71878f0f/mzaf_11947089674816607491.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/d9/e6/4e/d9e64e50-5f4c-5720-fa13-ebccd203e308/192641482212_Cover.jpg/600x600bb.jpg",
+        "release_date": "1998-11-02",
+        "duration_sec": "647.827",
+        "artist_genre": "minimal techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/pakard/1508238359?i=1508238613&uo=4",
+        "source_url": "https://music.apple.com/gb/album/rekall/1508238359?i=1508238624&uo=4",
+        "recording_id": "apple_music:1508238624",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "minimal_techno",
+        "artist": "Plastikman",
+        "song": "Rekall",
+        "recordingUrl": "https://music.apple.com/gb/album/rekall/1508238359?i=1508238624&uo=4",
+        "recordingId": "apple_music:1508238624",
+        "provider": "apple_music",
+        "appleTrackId": "1508238624",
+        "releaseTitle": "Artifakts (BC)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f6/ad/16/f6ad16e2-4bad-57b7-1ec7-041b71878f0f/mzaf_11947089674816607491.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/pakard/1508238359?i=1508238613&uo=4",
+        "evidenceLabel": "Artifakts (BC)",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1508238359",
+        "appleArtistId": "19379976",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/gb/album/rekall/1508238359",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Plastikman"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:35.336Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f6/ad/16/f6ad16e2-4bad-57b7-1ec7-041b71878f0f/mzaf_11947089674816607491.plus.aac.p.m4a",
+          "sha256": "f79c0f51d4ad3c128b98abdb48476c0d33ca86e1fd1dd1a06fa328acee4decb5",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6bf44476d09cb7f13a5b1a080cc2b67be2955eb5371df1c0b5b7570c8df74386",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.302362573026299,
+          "checkedAt": "2026-12-18T05:01:35.336Z",
+          "recordingId": "apple_music:1508238624",
+          "artist": "Plastikman",
+          "song": "Rekall",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f6/ad/16/f6ad16e2-4bad-57b7-1ec7-041b71878f0f/mzaf_11947089674816607491.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a12f0cffda42d4932e5fc38d3e135674c48232af8e25ed0d8ac6870909bac2cf",
+          "playbackRate": 3
+        },
+        "metadataSha256": "8e43ab178082206d70649ba048d3f2e73912aa991532c1ff3a07046bfb75248e",
+        "anchorRecordingId": "apple_music:1508238613",
+        "anchorArtistName": "Plastikman",
+        "anchorTrackName": "Pakard"
+      }
+    },
+    {
+      "row": {
+        "style": "minimal_techno",
+        "artist": "Plastikman",
+        "song": "Skizofrenik",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e7/a2/d2/e7a2d280-27a5-61e8-7873-07246ca971da/mzaf_16779124357457237803.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/d9/e6/4e/d9e64e50-5f4c-5720-fa13-ebccd203e308/192641482212_Cover.jpg/600x600bb.jpg",
+        "release_date": "1998-11-02",
+        "duration_sec": "299.933",
+        "artist_genre": "minimal techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/pakard/1508238359?i=1508238613&uo=4",
+        "source_url": "https://music.apple.com/gb/album/skizofrenik/1508238359?i=1508238766&uo=4",
+        "recording_id": "apple_music:1508238766",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "minimal_techno",
+        "artist": "Plastikman",
+        "song": "Skizofrenik",
+        "recordingUrl": "https://music.apple.com/gb/album/skizofrenik/1508238359?i=1508238766&uo=4",
+        "recordingId": "apple_music:1508238766",
+        "provider": "apple_music",
+        "appleTrackId": "1508238766",
+        "releaseTitle": "Artifakts (BC)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e7/a2/d2/e7a2d280-27a5-61e8-7873-07246ca971da/mzaf_16779124357457237803.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/pakard/1508238359?i=1508238613&uo=4",
+        "evidenceLabel": "Artifakts (BC)",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1508238359",
+        "appleArtistId": "19379976",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/gb/album/skizofrenik/1508238359",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Plastikman"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:43.312Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e7/a2/d2/e7a2d280-27a5-61e8-7873-07246ca971da/mzaf_16779124357457237803.plus.aac.p.m4a",
+          "sha256": "98adb547d390e150530063ed4fe178683ff0c80a199d041084ddab37df97bd44",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6bf44476d09cb7f13a5b1a080cc2b67be2955eb5371df1c0b5b7570c8df74386",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2105766299651872,
+          "checkedAt": "2026-12-18T05:05:43.312Z",
+          "recordingId": "apple_music:1508238766",
+          "artist": "Plastikman",
+          "song": "Skizofrenik",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e7/a2/d2/e7a2d280-27a5-61e8-7873-07246ca971da/mzaf_16779124357457237803.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f0c17bf4ab347bebed1095ba1317c3d425cc480af6b9cc24b032328f49e245e6",
+          "playbackRate": 3
+        },
+        "metadataSha256": "8e43ab178082206d70649ba048d3f2e73912aa991532c1ff3a07046bfb75248e",
+        "anchorRecordingId": "apple_music:1508238613",
+        "anchorArtistName": "Plastikman",
+        "anchorTrackName": "Pakard"
+      }
+    },
+    {
+      "row": {
+        "style": "minimal_techno",
+        "artist": "Plastikman",
+        "song": "Are Friends Electrik?",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/02/93/33/029333b2-0eae-9ea9-b450-502ef1937dcd/mzaf_2279150873382060480.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/d9/e6/4e/d9e64e50-5f4c-5720-fa13-ebccd203e308/192641482212_Cover.jpg/600x600bb.jpg",
+        "release_date": "1998-11-02",
+        "duration_sec": "780.724",
+        "artist_genre": "minimal techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/pakard/1508238359?i=1508238613&uo=4",
+        "source_url": "https://music.apple.com/gb/album/are-friends-electrik/1508238359?i=1508238782&uo=4",
+        "recording_id": "apple_music:1508238782",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "minimal_techno",
+        "artist": "Plastikman",
+        "song": "Are Friends Electrik?",
+        "recordingUrl": "https://music.apple.com/gb/album/are-friends-electrik/1508238359?i=1508238782&uo=4",
+        "recordingId": "apple_music:1508238782",
+        "provider": "apple_music",
+        "appleTrackId": "1508238782",
+        "releaseTitle": "Artifakts (BC)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/02/93/33/029333b2-0eae-9ea9-b450-502ef1937dcd/mzaf_2279150873382060480.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/pakard/1508238359?i=1508238613&uo=4",
+        "evidenceLabel": "Artifakts (BC)",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1508238359",
+        "appleArtistId": "19379976",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/gb/album/are-friends-electrik/1508238359",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Plastikman"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:09:25.016Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/02/93/33/029333b2-0eae-9ea9-b450-502ef1937dcd/mzaf_2279150873382060480.plus.aac.p.m4a",
+          "sha256": "47f5f6fe1b01c3bd04794e35cfcb42cc1fa312ab11ebd2931b86847917394e15",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6bf44476d09cb7f13a5b1a080cc2b67be2955eb5371df1c0b5b7570c8df74386",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3280063479664044,
+          "checkedAt": "2026-12-18T05:09:25.016Z",
+          "recordingId": "apple_music:1508238782",
+          "artist": "Plastikman",
+          "song": "Are Friends Electrik?",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/02/93/33/029333b2-0eae-9ea9-b450-502ef1937dcd/mzaf_2279150873382060480.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c4e488fc1e6b704900fb6b73c3dc301b5f7115193a16fff0b9104092f7384363",
+          "playbackRate": 3
+        },
+        "metadataSha256": "8e43ab178082206d70649ba048d3f2e73912aa991532c1ff3a07046bfb75248e",
+        "anchorRecordingId": "apple_music:1508238613",
+        "anchorArtistName": "Plastikman",
+        "anchorTrackName": "Pakard"
+      }
+    },
+    {
+      "row": {
+        "style": "minimal_techno",
+        "artist": "Plastikman",
+        "song": "Lodgikal Nonsense",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/df/e8/e6/dfe8e6c7-cf1b-66a3-b654-1590df7ef1ff/mzaf_15043533328469399744.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/d9/e6/4e/d9e64e50-5f4c-5720-fa13-ebccd203e308/192641482212_Cover.jpg/600x600bb.jpg",
+        "release_date": "1998-11-02",
+        "duration_sec": "139.044",
+        "artist_genre": "minimal techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/pakard/1508238359?i=1508238613&uo=4",
+        "source_url": "https://music.apple.com/gb/album/lodgikal-nonsense/1508238359?i=1508238785&uo=4",
+        "recording_id": "apple_music:1508238785",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "minimal_techno",
+        "artist": "Plastikman",
+        "song": "Lodgikal Nonsense",
+        "recordingUrl": "https://music.apple.com/gb/album/lodgikal-nonsense/1508238359?i=1508238785&uo=4",
+        "recordingId": "apple_music:1508238785",
+        "provider": "apple_music",
+        "appleTrackId": "1508238785",
+        "releaseTitle": "Artifakts (BC)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/df/e8/e6/dfe8e6c7-cf1b-66a3-b654-1590df7ef1ff/mzaf_15043533328469399744.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/pakard/1508238359?i=1508238613&uo=4",
+        "evidenceLabel": "Artifakts (BC)",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1508238359",
+        "appleArtistId": "19379976",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/gb/album/lodgikal-nonsense/1508238359",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Plastikman"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:18.215Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/df/e8/e6/dfe8e6c7-cf1b-66a3-b654-1590df7ef1ff/mzaf_15043533328469399744.plus.aac.p.m4a",
+          "sha256": "41c13b3780c8a23d351bd51d8240a45f19ee0d17ad5aa16cd8311810414cc5ae",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6bf44476d09cb7f13a5b1a080cc2b67be2955eb5371df1c0b5b7570c8df74386",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2524277979715315,
+          "checkedAt": "2026-12-18T05:13:18.215Z",
+          "recordingId": "apple_music:1508238785",
+          "artist": "Plastikman",
+          "song": "Lodgikal Nonsense",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/df/e8/e6/dfe8e6c7-cf1b-66a3-b654-1590df7ef1ff/mzaf_15043533328469399744.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "054ada874e2bd963682d08dc8705ca43504b34df4313af1d34e48d049cc91e05",
+          "playbackRate": 3
+        },
+        "metadataSha256": "8e43ab178082206d70649ba048d3f2e73912aa991532c1ff3a07046bfb75248e",
+        "anchorRecordingId": "apple_music:1508238613",
+        "anchorArtistName": "Plastikman",
+        "anchorTrackName": "Pakard"
+      }
+    },
+    {
+      "row": {
+        "style": "minimal_techno",
+        "artist": "Robert Hood",
+        "song": "Outlast",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/40/4e/e4/404ee4d6-ac77-08c9-83a1-4f8f264e01b2/mzaf_9926398190435827879.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/e6/cf/2d/e6cf2d52-657b-3e56-dee2-29364f954292/8718723189538.jpg/600x600bb.jpg",
+        "release_date": "2022-07-22",
+        "duration_sec": "301.678",
+        "artist_genre": "minimal techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/teflon/1627653771?i=1627653775&uo=4",
+        "source_url": "https://music.apple.com/gb/album/outlast/1627653771?i=1627653772&uo=4",
+        "recording_id": "apple_music:1627653772",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "minimal_techno",
+        "artist": "Robert Hood",
+        "song": "Outlast",
+        "recordingUrl": "https://music.apple.com/gb/album/outlast/1627653771?i=1627653772&uo=4",
+        "recordingId": "apple_music:1627653772",
+        "provider": "apple_music",
+        "appleTrackId": "1627653772",
+        "releaseTitle": "Technatural - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/40/4e/e4/404ee4d6-ac77-08c9-83a1-4f8f264e01b2/mzaf_9926398190435827879.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/teflon/1627653771?i=1627653775&uo=4",
+        "evidenceLabel": "Technatural - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1627653771",
+        "appleArtistId": "202614687",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/outlast/1627653771",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Robert Hood"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:56:41.072Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/40/4e/e4/404ee4d6-ac77-08c9-83a1-4f8f264e01b2/mzaf_9926398190435827879.plus.aac.p.m4a",
+          "sha256": "dcecdf367b6468e70a753778b329da7e85e85dc69c0ca669e360452966e6eadf",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bf0b1b82ad8b64ccd9f866cdf8720cce31cfa791469edf5e85d13d8ef2e47202",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.4162978680295852,
+          "checkedAt": "2026-12-18T04:56:41.072Z",
+          "recordingId": "apple_music:1627653772",
+          "artist": "Robert Hood",
+          "song": "Outlast",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/40/4e/e4/404ee4d6-ac77-08c9-83a1-4f8f264e01b2/mzaf_9926398190435827879.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "38c6fc2fe2274785d20c2e89958f113bedc68497bfb4f835b2b8d689daac3508",
+          "playbackRate": 3
+        },
+        "metadataSha256": "5827e09ee7efedaaf8c2968605eb17bf23a06d61951d959db82c441e50da39cd",
+        "anchorRecordingId": "apple_music:1627653775",
+        "anchorArtistName": "Robert Hood",
+        "anchorTrackName": "Teflon"
+      }
+    },
+    {
+      "row": {
+        "style": "minimal_techno",
+        "artist": "Robert Hood",
+        "song": "Tactel",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/54/4a/0b/544a0b72-0362-e6d2-d6c9-049b53103e16/mzaf_10925721990007864596.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/e6/cf/2d/e6cf2d52-657b-3e56-dee2-29364f954292/8718723189538.jpg/600x600bb.jpg",
+        "release_date": "2022-07-22",
+        "duration_sec": "244.782",
+        "artist_genre": "minimal techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/teflon/1627653771?i=1627653775&uo=4",
+        "source_url": "https://music.apple.com/us/album/tactel/1627653771?i=1627653773&uo=4",
+        "recording_id": "apple_music:1627653773",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "minimal_techno",
+        "artist": "Robert Hood",
+        "song": "Tactel",
+        "recordingUrl": "https://music.apple.com/us/album/tactel/1627653771?i=1627653773&uo=4",
+        "recordingId": "apple_music:1627653773",
+        "provider": "apple_music",
+        "appleTrackId": "1627653773",
+        "releaseTitle": "Technatural - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/54/4a/0b/544a0b72-0362-e6d2-d6c9-049b53103e16/mzaf_10925721990007864596.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/teflon/1627653771?i=1627653775&uo=4",
+        "evidenceLabel": "Technatural - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1627653771",
+        "appleArtistId": "202614687",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/tactel/1627653771",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Robert Hood"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:42.916Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/54/4a/0b/544a0b72-0362-e6d2-d6c9-049b53103e16/mzaf_10925721990007864596.plus.aac.p.m4a",
+          "sha256": "2e3f26cf3fa185b2c2287af0c9e8107d1a88c5a8183102e136f7f0df94a35531",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bf0b1b82ad8b64ccd9f866cdf8720cce31cfa791469edf5e85d13d8ef2e47202",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2562858130012535,
+          "checkedAt": "2026-12-18T05:01:42.916Z",
+          "recordingId": "apple_music:1627653773",
+          "artist": "Robert Hood",
+          "song": "Tactel",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/54/4a/0b/544a0b72-0362-e6d2-d6c9-049b53103e16/mzaf_10925721990007864596.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1537493acbb556f5409aef126f72aaef8752639d7f8febc8fdd7477f65d493c7",
+          "playbackRate": 3
+        },
+        "metadataSha256": "8b10fb8011d16aa9a3f0ecfc413ba6cc32a933f3e2856a918dab50e8275d3110",
+        "anchorRecordingId": "apple_music:1627653775",
+        "anchorArtistName": "Robert Hood",
+        "anchorTrackName": "Teflon"
+      }
+    },
+    {
+      "row": {
+        "style": "minimal_techno",
+        "artist": "Robert Hood",
+        "song": "Pattern St.",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/8d/e5/ce/8de5ce98-5fd8-5b9d-b50e-88815f75e87e/mzaf_14152555183975105610.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/e6/cf/2d/e6cf2d52-657b-3e56-dee2-29364f954292/8718723189538.jpg/600x600bb.jpg",
+        "release_date": "2022-07-22",
+        "duration_sec": "284.548",
+        "artist_genre": "minimal techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/teflon/1627653771?i=1627653775&uo=4",
+        "source_url": "https://music.apple.com/us/album/pattern-st/1627653771?i=1627653774&uo=4",
+        "recording_id": "apple_music:1627653774",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "minimal_techno",
+        "artist": "Robert Hood",
+        "song": "Pattern St.",
+        "recordingUrl": "https://music.apple.com/us/album/pattern-st/1627653771?i=1627653774&uo=4",
+        "recordingId": "apple_music:1627653774",
+        "provider": "apple_music",
+        "appleTrackId": "1627653774",
+        "releaseTitle": "Technatural - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/8d/e5/ce/8de5ce98-5fd8-5b9d-b50e-88815f75e87e/mzaf_14152555183975105610.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/teflon/1627653771?i=1627653775&uo=4",
+        "evidenceLabel": "Technatural - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1627653771",
+        "appleArtistId": "202614687",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/pattern-st/1627653771",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Robert Hood"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:50.159Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/8d/e5/ce/8de5ce98-5fd8-5b9d-b50e-88815f75e87e/mzaf_14152555183975105610.plus.aac.p.m4a",
+          "sha256": "b3b22cde9c0d5a1242e7cbec098829552684035ba636f847bc3be74fa9e93f7a",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bf0b1b82ad8b64ccd9f866cdf8720cce31cfa791469edf5e85d13d8ef2e47202",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2137766060021327,
+          "checkedAt": "2026-12-18T05:05:50.159Z",
+          "recordingId": "apple_music:1627653774",
+          "artist": "Robert Hood",
+          "song": "Pattern St.",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/8d/e5/ce/8de5ce98-5fd8-5b9d-b50e-88815f75e87e/mzaf_14152555183975105610.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4d51f929659d966a96b3a2741eee18d03575530252a3225088cac55790ca16aa",
+          "playbackRate": 3
+        },
+        "metadataSha256": "8b2e16ffa3344e467dbb8557ec6edc1f16633cb1bed8ca8640b032cc865e938a",
+        "anchorRecordingId": "apple_music:1627653775",
+        "anchorArtistName": "Robert Hood",
+        "anchorTrackName": "Teflon"
+      }
+    },
+    {
+      "row": {
+        "style": "minimal_techno",
+        "artist": "Robert Hood",
+        "song": "Fiber",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/0f/2f/c3/0f2fc310-ba69-37f8-a7fc-5f8cc0851c54/mzaf_5315252054908432560.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/e6/cf/2d/e6cf2d52-657b-3e56-dee2-29364f954292/8718723189538.jpg/600x600bb.jpg",
+        "release_date": "2022-07-22",
+        "duration_sec": "255.422",
+        "artist_genre": "minimal techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/teflon/1627653771?i=1627653775&uo=4",
+        "source_url": "https://music.apple.com/us/album/fiber/1627653771?i=1627653776&uo=4",
+        "recording_id": "apple_music:1627653776",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "minimal_techno",
+        "artist": "Robert Hood",
+        "song": "Fiber",
+        "recordingUrl": "https://music.apple.com/us/album/fiber/1627653771?i=1627653776&uo=4",
+        "recordingId": "apple_music:1627653776",
+        "provider": "apple_music",
+        "appleTrackId": "1627653776",
+        "releaseTitle": "Technatural - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/0f/2f/c3/0f2fc310-ba69-37f8-a7fc-5f8cc0851c54/mzaf_5315252054908432560.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/teflon/1627653771?i=1627653775&uo=4",
+        "evidenceLabel": "Technatural - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1627653771",
+        "appleArtistId": "202614687",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/fiber/1627653771",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Robert Hood"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:09:37.903Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/0f/2f/c3/0f2fc310-ba69-37f8-a7fc-5f8cc0851c54/mzaf_5315252054908432560.plus.aac.p.m4a",
+          "sha256": "7609f0f413bbecfbec73dd4adeb3c3fe19c5914d5818cb1f6d40746d8f12e180",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bf0b1b82ad8b64ccd9f866cdf8720cce31cfa791469edf5e85d13d8ef2e47202",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.258215664960668,
+          "checkedAt": "2026-12-18T05:09:37.903Z",
+          "recordingId": "apple_music:1627653776",
+          "artist": "Robert Hood",
+          "song": "Fiber",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/0f/2f/c3/0f2fc310-ba69-37f8-a7fc-5f8cc0851c54/mzaf_5315252054908432560.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6080f3e595bcb454516445b673a69d8740c1c777a799fd2067981018692030af",
+          "playbackRate": 3
+        },
+        "metadataSha256": "8b10fb8011d16aa9a3f0ecfc413ba6cc32a933f3e2856a918dab50e8275d3110",
+        "anchorRecordingId": "apple_music:1627653775",
+        "anchorArtistName": "Robert Hood",
+        "anchorTrackName": "Teflon"
       }
     }
   ],

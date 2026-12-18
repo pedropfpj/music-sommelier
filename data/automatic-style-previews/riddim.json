@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "riddim",
-  "checkedAt": "2026-12-18T03:28:38.976Z",
+  "checkedAt": "2026-12-18T05:19:23.484Z",
   "records": [
     {
       "row": {
@@ -2160,6 +2160,1296 @@
         "anchorRecordingId": "apple_music:1831855203",
         "anchorArtistName": "Izzy Vadim",
         "anchorTrackName": "Radioactive"
+      }
+    },
+    {
+      "row": {
+        "style": "riddim",
+        "artist": "Hi I'm Ghost",
+        "song": "Spooky Riddim",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/00/71/b2/0071b27d-a29e-2ae7-a6e3-01ea253ececb/mzaf_6712890619880845617.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/3b/69/bc/3b69bca7-d451-2858-9d36-bd6938835ff5/cover.jpg/600x600bb.jpg",
+        "release_date": "2017-11-17",
+        "duration_sec": "211.424",
+        "artist_genre": "riddim",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/spooky-riddim/1477513767",
+        "source_url": "https://music.apple.com/us/album/spooky-riddim/1477513767?i=1477513768&uo=4",
+        "recording_id": "apple_music:1477513768",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "riddim",
+        "artist": "Hi I'm Ghost",
+        "song": "Spooky Riddim",
+        "recordingUrl": "https://music.apple.com/us/album/spooky-riddim/1477513767?i=1477513768&uo=4",
+        "recordingId": "apple_music:1477513768",
+        "provider": "apple_music",
+        "appleTrackId": "1477513768",
+        "releaseTitle": "Spooky Riddim - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/00/71/b2/0071b27d-a29e-2ae7-a6e3-01ea253ececb/mzaf_6712890619880845617.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/spooky-riddim/1477513767",
+        "evidenceLabel": "Apple Music · Spooky Riddim - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1477513767",
+        "appleArtistId": "1143628136",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/spooky-riddim/1477513767",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Hi I'm Ghost"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:57:00.975Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/00/71/b2/0071b27d-a29e-2ae7-a6e3-01ea253ececb/mzaf_6712890619880845617.plus.aac.p.m4a",
+          "sha256": "702c84760060c94275658a2267efe0ff467d985fc9c82d442d9be311c58fa5d6",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "59b15d67f9b917e423832e80eb2ab7be3e269758990174e1b600ca699bf41d6e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2642110439594374,
+          "checkedAt": "2026-12-18T04:57:00.975Z",
+          "recordingId": "apple_music:1477513768",
+          "artist": "Hi I'm Ghost",
+          "song": "Spooky Riddim",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/00/71/b2/0071b27d-a29e-2ae7-a6e3-01ea253ececb/mzaf_6712890619880845617.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "55875255bcf305084147e7708f7152a269bfd4c18c2665c63757f73f752d552b",
+          "playbackRate": 3
+        },
+        "metadataSha256": "eb3eea389650d26b6eae7829382771d5b9c44e0e9d17a3d54893546c93a1745d"
+      }
+    },
+    {
+      "row": {
+        "style": "riddim",
+        "artist": "INFEKT",
+        "song": "Score",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7f/1f/e7/7f1fe736-d2e5-7a80-355b-94c8f52ae279/mzaf_17733154551175388992.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/b4/36/0e/b4360ed4-d61d-3bfb-d8d6-2d1253fc9342/cover.jpg/600x600bb.jpg",
+        "release_date": "2019-10-02",
+        "duration_sec": "172.8",
+        "artist_genre": "riddim",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/shoppe/1480733034?i=1480733371&uo=4",
+        "source_url": "https://music.apple.com/gb/album/score/1480733034?i=1480733035&uo=4",
+        "recording_id": "apple_music:1480733035",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "riddim",
+        "artist": "INFEKT",
+        "song": "Score",
+        "recordingUrl": "https://music.apple.com/gb/album/score/1480733034?i=1480733035&uo=4",
+        "recordingId": "apple_music:1480733035",
+        "provider": "apple_music",
+        "appleTrackId": "1480733035",
+        "releaseTitle": "High Score EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7f/1f/e7/7f1fe736-d2e5-7a80-355b-94c8f52ae279/mzaf_17733154551175388992.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/shoppe/1480733034?i=1480733371&uo=4",
+        "evidenceLabel": "High Score EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1480733034",
+        "appleArtistId": "329193923",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/score/1480733034",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "INFEKT"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:15:36.774Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7f/1f/e7/7f1fe736-d2e5-7a80-355b-94c8f52ae279/mzaf_17733154551175388992.plus.aac.p.m4a",
+          "sha256": "9f6bbdb15af0885e21cb905b6e9a410e6f4a783ebff8a7e0f0f73eaca78081f2",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "012a19fbc9e7776d14769f4cc547ece1d2bfd02322aa640d6a75599eb42d9d55",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1618793260218285,
+          "checkedAt": "2026-12-18T05:15:36.774Z",
+          "recordingId": "apple_music:1480733035",
+          "artist": "INFEKT",
+          "song": "Score",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7f/1f/e7/7f1fe736-d2e5-7a80-355b-94c8f52ae279/mzaf_17733154551175388992.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d36535a9ffa4fa0deb58d90c0689bacfa714145f3c45bf2d7ec8820bbb05f7d3",
+          "playbackRate": 3
+        },
+        "metadataSha256": "4edbfdd91fac9462a5468788388afd402dd95870700f8c5c967ac2184447739c",
+        "anchorRecordingId": "apple_music:1480733371",
+        "anchorArtistName": "INFEKT",
+        "anchorTrackName": "Shoppe"
+      }
+    },
+    {
+      "row": {
+        "style": "riddim",
+        "artist": "INFEKT",
+        "song": "Knockout",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/50/23/71/50237177-8472-b1cf-9cc3-64dab8d93462/mzaf_8018983218276538495.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/3c/56/cf/3c56cf66-eaa2-ff7e-f872-7ebfb7a69d86/cover.jpg/600x600bb.jpg",
+        "release_date": "2020-10-09",
+        "duration_sec": "188.723",
+        "artist_genre": "riddim",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/the-parasite/1533736787?i=1533736789&uo=4",
+        "source_url": "https://music.apple.com/us/album/knockout/1533736787?i=1533736790&uo=4",
+        "recording_id": "apple_music:1533736790",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "riddim",
+        "artist": "INFEKT",
+        "song": "Knockout",
+        "recordingUrl": "https://music.apple.com/us/album/knockout/1533736787?i=1533736790&uo=4",
+        "recordingId": "apple_music:1533736790",
+        "provider": "apple_music",
+        "appleTrackId": "1533736790",
+        "releaseTitle": "Kaizen EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/50/23/71/50237177-8472-b1cf-9cc3-64dab8d93462/mzaf_8018983218276538495.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/the-parasite/1533736787?i=1533736789&uo=4",
+        "evidenceLabel": "Kaizen EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1533736787",
+        "appleArtistId": "329193923",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/knockout/1533736787",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "INFEKT"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:25.514Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/50/23/71/50237177-8472-b1cf-9cc3-64dab8d93462/mzaf_8018983218276538495.plus.aac.p.m4a",
+          "sha256": "ab4f20fa65444846315dfe1ba926055bb839f1701b6d2ec2bb38a023628d118b",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "68c01bb9c76114109c0c460fce20a2805a798e166f098e6ca92153238fa78eb4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.207794544018851,
+          "checkedAt": "2026-12-18T04:59:25.514Z",
+          "recordingId": "apple_music:1533736790",
+          "artist": "INFEKT",
+          "song": "Knockout",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/50/23/71/50237177-8472-b1cf-9cc3-64dab8d93462/mzaf_8018983218276538495.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f5121d90cf6aee3d5ed2627ce63125c0a9025ff9ce140ce7c6e9f5128cb2862d",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d9e682569094fd89a3b5f9d2a3c0178ad164d277b5da80e8a51129b1d3e51a81",
+        "anchorRecordingId": "apple_music:1533736789",
+        "anchorArtistName": "INFEKT",
+        "anchorTrackName": "The Parasite"
+      }
+    },
+    {
+      "row": {
+        "style": "riddim",
+        "artist": "INFEKT",
+        "song": "Mecha",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/32/3a/2f/323a2f41-16ff-f83e-38bf-2306040d4e09/mzaf_13338555104160086599.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/3c/56/cf/3c56cf66-eaa2-ff7e-f872-7ebfb7a69d86/cover.jpg/600x600bb.jpg",
+        "release_date": "2020-10-09",
+        "duration_sec": "167.172",
+        "artist_genre": "riddim",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/the-parasite/1533736787?i=1533736789&uo=4",
+        "source_url": "https://music.apple.com/us/album/mecha/1533736787?i=1533736791&uo=4",
+        "recording_id": "apple_music:1533736791",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "riddim",
+        "artist": "INFEKT",
+        "song": "Mecha",
+        "recordingUrl": "https://music.apple.com/us/album/mecha/1533736787?i=1533736791&uo=4",
+        "recordingId": "apple_music:1533736791",
+        "provider": "apple_music",
+        "appleTrackId": "1533736791",
+        "releaseTitle": "Kaizen EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/32/3a/2f/323a2f41-16ff-f83e-38bf-2306040d4e09/mzaf_13338555104160086599.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/the-parasite/1533736787?i=1533736789&uo=4",
+        "evidenceLabel": "Kaizen EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1533736787",
+        "appleArtistId": "329193923",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/mecha/1533736787",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "INFEKT"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:03:09.196Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/32/3a/2f/323a2f41-16ff-f83e-38bf-2306040d4e09/mzaf_13338555104160086599.plus.aac.p.m4a",
+          "sha256": "386c8e3d1edba1495955a257703be6b2ebc4dd4fca472f9a7246d4a7531ca5cf",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "68c01bb9c76114109c0c460fce20a2805a798e166f098e6ca92153238fa78eb4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.283267949024468,
+          "checkedAt": "2026-12-18T05:03:09.196Z",
+          "recordingId": "apple_music:1533736791",
+          "artist": "INFEKT",
+          "song": "Mecha",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/32/3a/2f/323a2f41-16ff-f83e-38bf-2306040d4e09/mzaf_13338555104160086599.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "225584a54e923a5e83fbec2813a9aa73da2e0d90c533cd076916764ecc8d37af",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d9e682569094fd89a3b5f9d2a3c0178ad164d277b5da80e8a51129b1d3e51a81",
+        "anchorRecordingId": "apple_music:1533736789",
+        "anchorArtistName": "INFEKT",
+        "anchorTrackName": "The Parasite"
+      }
+    },
+    {
+      "row": {
+        "style": "riddim",
+        "artist": "INFEKT",
+        "song": "Looney Tune",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e9/d4/b5/e9d4b5f6-4d7e-31ba-3d2f-f075b4ae5bd4/mzaf_4098582662228031034.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/3c/56/cf/3c56cf66-eaa2-ff7e-f872-7ebfb7a69d86/cover.jpg/600x600bb.jpg",
+        "release_date": "2020-10-09",
+        "duration_sec": "171.429",
+        "artist_genre": "riddim",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/the-parasite/1533736787?i=1533736789&uo=4",
+        "source_url": "https://music.apple.com/gb/album/looney-tune/1533736787?i=1533736795&uo=4",
+        "recording_id": "apple_music:1533736795",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "riddim",
+        "artist": "INFEKT",
+        "song": "Looney Tune",
+        "recordingUrl": "https://music.apple.com/gb/album/looney-tune/1533736787?i=1533736795&uo=4",
+        "recordingId": "apple_music:1533736795",
+        "provider": "apple_music",
+        "appleTrackId": "1533736795",
+        "releaseTitle": "Kaizen EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e9/d4/b5/e9d4b5f6-4d7e-31ba-3d2f-f075b4ae5bd4/mzaf_4098582662228031034.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/the-parasite/1533736787?i=1533736789&uo=4",
+        "evidenceLabel": "Kaizen EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1533736787",
+        "appleArtistId": "329193923",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/looney-tune/1533736787",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "INFEKT"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:11:31.813Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e9/d4/b5/e9d4b5f6-4d7e-31ba-3d2f-f075b4ae5bd4/mzaf_4098582662228031034.plus.aac.p.m4a",
+          "sha256": "e17dd6a58a2c995d7d026249e708e11802d16d5fe852a574d736ce2358117494",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "68c01bb9c76114109c0c460fce20a2805a798e166f098e6ca92153238fa78eb4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.407277420961445,
+          "checkedAt": "2026-12-18T05:11:31.813Z",
+          "recordingId": "apple_music:1533736795",
+          "artist": "INFEKT",
+          "song": "Looney Tune",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e9/d4/b5/e9d4b5f6-4d7e-31ba-3d2f-f075b4ae5bd4/mzaf_4098582662228031034.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2f3bb515311ffea3671c7af56d32ab8cb884c7a69e698bed1790861fc322aeca",
+          "playbackRate": 3
+        },
+        "metadataSha256": "4edbfdd91fac9462a5468788388afd402dd95870700f8c5c967ac2184447739c",
+        "anchorRecordingId": "apple_music:1533736789",
+        "anchorArtistName": "INFEKT",
+        "anchorTrackName": "The Parasite"
+      }
+    },
+    {
+      "row": {
+        "style": "riddim",
+        "artist": "Punyaso",
+        "song": "Cyberglitch 2077 (Cyberpunk Riddim Dubstep)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/d2/8f/ea/d28feaf7-7784-a2fc-67ee-e039da7dd9cf/mzaf_2938972293063026976.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/2e/d6/00/2ed60075-464a-4827-b893-ad7a5f52ac53/artwork.jpg/600x600bb.jpg",
+        "release_date": "2020-12-23",
+        "duration_sec": "153.304",
+        "artist_genre": "riddim",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/cyberglitch-2077-cyberpunk-riddim-dubstep/1546175212",
+        "source_url": "https://music.apple.com/us/album/cyberglitch-2077-cyberpunk-riddim-dubstep/1546175212?i=1546175213&uo=4",
+        "recording_id": "apple_music:1546175213",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "riddim",
+        "artist": "Punyaso",
+        "song": "Cyberglitch 2077 (Cyberpunk Riddim Dubstep)",
+        "recordingUrl": "https://music.apple.com/us/album/cyberglitch-2077-cyberpunk-riddim-dubstep/1546175212?i=1546175213&uo=4",
+        "recordingId": "apple_music:1546175213",
+        "provider": "apple_music",
+        "appleTrackId": "1546175213",
+        "releaseTitle": "Cyberglitch 2077 (Cyberpunk Riddim Dubstep) - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/d2/8f/ea/d28feaf7-7784-a2fc-67ee-e039da7dd9cf/mzaf_2938972293063026976.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/cyberglitch-2077-cyberpunk-riddim-dubstep/1546175212",
+        "evidenceLabel": "Apple Music · Cyberglitch 2077 (Cyberpunk Riddim Dubstep) - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1546175212",
+        "appleArtistId": "1123544794",
+        "applePrimaryGenre": "Dubstep",
+        "metadataUrl": "https://music.apple.com/us/album/cyberglitch-2077-cyberpunk-riddim-dubstep/1546175212",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Punyaso"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:57:05.144Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/d2/8f/ea/d28feaf7-7784-a2fc-67ee-e039da7dd9cf/mzaf_2938972293063026976.plus.aac.p.m4a",
+          "sha256": "4f776ca60828361ad54ef053ac7a8b4d3b931a5ae1bb2eaf4e720bc6edcaa074",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "70cd24741b6d53b9383d8161e35d779a78b46e5f48004e4ba889abffc42944d5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.266297437999361,
+          "checkedAt": "2026-12-18T04:57:05.144Z",
+          "recordingId": "apple_music:1546175213",
+          "artist": "Punyaso",
+          "song": "Cyberglitch 2077 (Cyberpunk Riddim Dubstep)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/d2/8f/ea/d28feaf7-7784-a2fc-67ee-e039da7dd9cf/mzaf_2938972293063026976.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c58afcb6b2dcd0b7d90539f32b2212b04d6f40ec2e850ac1c659cd567551666b",
+          "playbackRate": 3
+        },
+        "metadataSha256": "eb3eea389650d26b6eae7829382771d5b9c44e0e9d17a3d54893546c93a1745d"
+      }
+    },
+    {
+      "row": {
+        "style": "riddim",
+        "artist": "INFEKT",
+        "song": "Nfk-137",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/66/71/84/66718496-7f85-e74e-db3a-788ed6534335/mzaf_2712579825048987899.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/48/e5/09/48e50959-8dc4-6adc-7187-3c481565fc11/cover.jpg/600x600bb.jpg",
+        "release_date": "2021-05-14",
+        "duration_sec": "188.69",
+        "artist_genre": "riddim",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/spitfire/1565621871?i=1565621880&uo=4",
+        "source_url": "https://music.apple.com/gb/album/nfk-137/1565621871?i=1565621872&uo=4",
+        "recording_id": "apple_music:1565621872",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "riddim",
+        "artist": "INFEKT",
+        "song": "Nfk-137",
+        "recordingUrl": "https://music.apple.com/gb/album/nfk-137/1565621871?i=1565621872&uo=4",
+        "recordingId": "apple_music:1565621872",
+        "provider": "apple_music",
+        "appleTrackId": "1565621872",
+        "releaseTitle": "137 EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/66/71/84/66718496-7f85-e74e-db3a-788ed6534335/mzaf_2712579825048987899.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/spitfire/1565621871?i=1565621880&uo=4",
+        "evidenceLabel": "137 EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1565621871",
+        "appleArtistId": "329193923",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/nfk-137/1565621871",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "INFEKT"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:19:23.484Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/66/71/84/66718496-7f85-e74e-db3a-788ed6534335/mzaf_2712579825048987899.plus.aac.p.m4a",
+          "sha256": "b886d824ca002c0fe560c4097bd0ad65570be8fbf6988bc5791acb6bb3c7d7b6",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "19b0f3e7b03d706435e068382e93ad56f603bc21b9e9f09b8689afa301878d24",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2937641859901086,
+          "checkedAt": "2026-12-18T05:19:23.484Z",
+          "recordingId": "apple_music:1565621872",
+          "artist": "INFEKT",
+          "song": "Nfk-137",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/66/71/84/66718496-7f85-e74e-db3a-788ed6534335/mzaf_2712579825048987899.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0b8fc59ccf816c76555660269236f528b8f79808f40e8ae37f456ed9b9510e42",
+          "playbackRate": 3
+        },
+        "metadataSha256": "4edbfdd91fac9462a5468788388afd402dd95870700f8c5c967ac2184447739c",
+        "anchorRecordingId": "apple_music:1565621880",
+        "anchorArtistName": "INFEKT",
+        "anchorTrackName": "Spitfire"
+      }
+    },
+    {
+      "row": {
+        "style": "riddim",
+        "artist": "INFEKT",
+        "song": "Accelerator",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/80/71/31/807131fd-a9a5-a5b6-8b5a-791daca6626d/mzaf_7549840175319532754.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/cd/7b/40/cd7b4074-cf6a-ed40-c6e8-3a7304589503/cover.jpg/600x600bb.jpg",
+        "release_date": "2022-02-04",
+        "duration_sec": "165.517",
+        "artist_genre": "riddim",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/expression/1606454681?i=1606454682&uo=4",
+        "source_url": "https://music.apple.com/gb/album/accelerator/1606454681?i=1606454685&uo=4",
+        "recording_id": "apple_music:1606454685",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "riddim",
+        "artist": "INFEKT",
+        "song": "Accelerator",
+        "recordingUrl": "https://music.apple.com/gb/album/accelerator/1606454681?i=1606454685&uo=4",
+        "recordingId": "apple_music:1606454685",
+        "provider": "apple_music",
+        "appleTrackId": "1606454685",
+        "releaseTitle": "Breakout EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/80/71/31/807131fd-a9a5-a5b6-8b5a-791daca6626d/mzaf_7549840175319532754.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/expression/1606454681?i=1606454682&uo=4",
+        "evidenceLabel": "Breakout EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1606454681",
+        "appleArtistId": "329193923",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/accelerator/1606454681",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "INFEKT"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:27:27.291Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/80/71/31/807131fd-a9a5-a5b6-8b5a-791daca6626d/mzaf_7549840175319532754.plus.aac.p.m4a",
+          "sha256": "23cf035a7ebce9f2626e4a7ecf9ac7511d4d523bc52ba14127f40c7e3027d070",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c69dd6b707adf3883bd9c77d679987f5c7758ca972893ca14b0249158833dbbd",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2483124979983926,
+          "checkedAt": "2026-12-18T04:27:27.291Z",
+          "recordingId": "apple_music:1606454685",
+          "artist": "INFEKT",
+          "song": "Accelerator",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/80/71/31/807131fd-a9a5-a5b6-8b5a-791daca6626d/mzaf_7549840175319532754.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2ece8051f8e68d8bfd1c26c2354239c7d00b36e464fb0c1108fa6018a551a642",
+          "playbackRate": 2
+        },
+        "metadataSha256": "4edbfdd91fac9462a5468788388afd402dd95870700f8c5c967ac2184447739c",
+        "anchorRecordingId": "apple_music:1606454682",
+        "anchorArtistName": "INFEKT",
+        "anchorTrackName": "Expression"
+      }
+    },
+    {
+      "row": {
+        "style": "riddim",
+        "artist": "INFEKT",
+        "song": "Orm",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/f4/55/af/f455af8a-3859-4fdf-f67b-494aba930af4/mzaf_5790749078391003833.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/cd/7b/40/cd7b4074-cf6a-ed40-c6e8-3a7304589503/cover.jpg/600x600bb.jpg",
+        "release_date": "2022-02-04",
+        "duration_sec": "165.517",
+        "artist_genre": "riddim",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/expression/1606454681?i=1606454682&uo=4",
+        "source_url": "https://music.apple.com/us/album/orm/1606454681?i=1606454689&uo=4",
+        "recording_id": "apple_music:1606454689",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "riddim",
+        "artist": "INFEKT",
+        "song": "Orm",
+        "recordingUrl": "https://music.apple.com/us/album/orm/1606454681?i=1606454689&uo=4",
+        "recordingId": "apple_music:1606454689",
+        "provider": "apple_music",
+        "appleTrackId": "1606454689",
+        "releaseTitle": "Breakout EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/f4/55/af/f455af8a-3859-4fdf-f67b-494aba930af4/mzaf_5790749078391003833.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/expression/1606454681?i=1606454682&uo=4",
+        "evidenceLabel": "Breakout EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1606454681",
+        "appleArtistId": "329193923",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/orm/1606454681",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "INFEKT"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:07:02.827Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/f4/55/af/f455af8a-3859-4fdf-f67b-494aba930af4/mzaf_5790749078391003833.plus.aac.p.m4a",
+          "sha256": "6f96c0976c298a819bb5555b9246410e29999ba820e9dff49196dbcb1299bc0c",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c69dd6b707adf3883bd9c77d679987f5c7758ca972893ca14b0249158833dbbd",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2325102789941567,
+          "checkedAt": "2026-12-18T05:07:02.827Z",
+          "recordingId": "apple_music:1606454689",
+          "artist": "INFEKT",
+          "song": "Orm",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/f4/55/af/f455af8a-3859-4fdf-f67b-494aba930af4/mzaf_5790749078391003833.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "49d8ded66838d795af021312816147d839948e9b84c2eb0dd76d14ce12f3fb05",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d9e682569094fd89a3b5f9d2a3c0178ad164d277b5da80e8a51129b1d3e51a81",
+        "anchorRecordingId": "apple_music:1606454682",
+        "anchorArtistName": "INFEKT",
+        "anchorTrackName": "Expression"
+      }
+    },
+    {
+      "row": {
+        "style": "riddim",
+        "artist": "INFEKT",
+        "song": "Split",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/13/ea/84/13ea84a8-2e0f-d8e4-d8a0-6e75701804bb/mzaf_6937463120423894103.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/cd/7b/40/cd7b4074-cf6a-ed40-c6e8-3a7304589503/cover.jpg/600x600bb.jpg",
+        "release_date": "2022-02-04",
+        "duration_sec": "150.857",
+        "artist_genre": "riddim",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/expression/1606454681?i=1606454682&uo=4",
+        "source_url": "https://music.apple.com/gb/album/split/1606454681?i=1606454690&uo=4",
+        "recording_id": "apple_music:1606454690",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "riddim",
+        "artist": "INFEKT",
+        "song": "Split",
+        "recordingUrl": "https://music.apple.com/gb/album/split/1606454681?i=1606454690&uo=4",
+        "recordingId": "apple_music:1606454690",
+        "provider": "apple_music",
+        "appleTrackId": "1606454690",
+        "releaseTitle": "Breakout EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/13/ea/84/13ea84a8-2e0f-d8e4-d8a0-6e75701804bb/mzaf_6937463120423894103.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/expression/1606454681?i=1606454682&uo=4",
+        "evidenceLabel": "Breakout EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1606454681",
+        "appleArtistId": "329193923",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/split/1606454681",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "INFEKT"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:55.331Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/13/ea/84/13ea84a8-2e0f-d8e4-d8a0-6e75701804bb/mzaf_6937463120423894103.plus.aac.p.m4a",
+          "sha256": "7b8d34dbe33ba2b2827492bb7fb609b9ff9de131833c8260148bcc46e82b735e",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c69dd6b707adf3883bd9c77d679987f5c7758ca972893ca14b0249158833dbbd",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2431938760110492,
+          "checkedAt": "2026-12-18T05:13:55.331Z",
+          "recordingId": "apple_music:1606454690",
+          "artist": "INFEKT",
+          "song": "Split",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/13/ea/84/13ea84a8-2e0f-d8e4-d8a0-6e75701804bb/mzaf_6937463120423894103.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e428d97b20cf50bc44c70c207a013cae5cbdf7d2ebaba45167232c960b5fffbb",
+          "playbackRate": 3
+        },
+        "metadataSha256": "4edbfdd91fac9462a5468788388afd402dd95870700f8c5c967ac2184447739c",
+        "anchorRecordingId": "apple_music:1606454682",
+        "anchorArtistName": "INFEKT",
+        "anchorTrackName": "Expression"
+      }
+    },
+    {
+      "row": {
+        "style": "riddim",
+        "artist": "HOL!",
+        "song": "Country Riddim",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0a/8c/6b/0a8c6bd9-ec0a-dadd-5fdd-6dd1af8ba74b/mzaf_9416167328513972897.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/ee/03/99/ee039993-4263-5ba5-3d2a-c55c65be5645/cover.jpg/600x600bb.jpg",
+        "release_date": "2022-08-05",
+        "duration_sec": "177.931",
+        "artist_genre": "riddim",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/country-riddim/1636353874",
+        "source_url": "https://music.apple.com/us/album/country-riddim/1636353874?i=1636353875&uo=4",
+        "recording_id": "apple_music:1636353875",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "riddim",
+        "artist": "HOL!",
+        "song": "Country Riddim",
+        "recordingUrl": "https://music.apple.com/us/album/country-riddim/1636353874?i=1636353875&uo=4",
+        "recordingId": "apple_music:1636353875",
+        "provider": "apple_music",
+        "appleTrackId": "1636353875",
+        "releaseTitle": "Country Riddim - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0a/8c/6b/0a8c6bd9-ec0a-dadd-5fdd-6dd1af8ba74b/mzaf_9416167328513972897.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/country-riddim/1636353874",
+        "evidenceLabel": "Apple Music · Country Riddim - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1636353874",
+        "appleArtistId": "432832346",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/country-riddim/1636353874",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "HOL!"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:57:02.563Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0a/8c/6b/0a8c6bd9-ec0a-dadd-5fdd-6dd1af8ba74b/mzaf_9416167328513972897.plus.aac.p.m4a",
+          "sha256": "96a9f76815fc991c401042122a9f84a63cbed2041df0cf2cecc408976990966e",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2a87294ba4b7b418dd7f06f3e64834fc52361587a1fa3ea40b168476d354d500",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2085027599950964,
+          "checkedAt": "2026-12-18T04:57:02.563Z",
+          "recordingId": "apple_music:1636353875",
+          "artist": "HOL!",
+          "song": "Country Riddim",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0a/8c/6b/0a8c6bd9-ec0a-dadd-5fdd-6dd1af8ba74b/mzaf_9416167328513972897.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1d35a5920cb3b8afced81efdd5e6ab05b48edd210859fc5cafe0449dd3b5c471",
+          "playbackRate": 3
+        },
+        "metadataSha256": "eb3eea389650d26b6eae7829382771d5b9c44e0e9d17a3d54893546c93a1745d"
+      }
+    },
+    {
+      "row": {
+        "style": "riddim",
+        "artist": "INFEKT",
+        "song": "BEAMS",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/98/1a/02/981a028e-ab81-ea68-c983-faf14d8cdc31/mzaf_2621753778695217989.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2b/b6/34/2bb6347f-9a28-60da-5c7f-a2af18072d9b/742779552495.png/600x600bb.jpg",
+        "release_date": "2024-03-20",
+        "duration_sec": "178.759",
+        "artist_genre": "riddim",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/read-only/1747809863?i=1747809873&uo=4",
+        "source_url": "https://music.apple.com/gb/album/beams/1747809863?i=1747809865&uo=4",
+        "recording_id": "apple_music:1747809865",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "riddim",
+        "artist": "INFEKT",
+        "song": "BEAMS",
+        "recordingUrl": "https://music.apple.com/gb/album/beams/1747809863?i=1747809865&uo=4",
+        "recordingId": "apple_music:1747809865",
+        "provider": "apple_music",
+        "appleTrackId": "1747809865",
+        "releaseTitle": "VEGGIE GAMES",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/98/1a/02/981a028e-ab81-ea68-c983-faf14d8cdc31/mzaf_2621753778695217989.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/read-only/1747809863?i=1747809873&uo=4",
+        "evidenceLabel": "VEGGIE GAMES",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1747809863",
+        "appleArtistId": "329193923",
+        "applePrimaryGenre": "Dubstep",
+        "metadataUrl": "https://music.apple.com/gb/album/beams/1747809863",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "INFEKT"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:18:25.431Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/98/1a/02/981a028e-ab81-ea68-c983-faf14d8cdc31/mzaf_2621753778695217989.plus.aac.p.m4a",
+          "sha256": "5bee5905d1a234d2ae4c62827f4848fc27c7c8e60eb6e3b61c6656ae6ee94d30",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f9822be01855b81563b30bedfa24bb8401d5f738d5c160d18dde44bdb100e651",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2109213889640817,
+          "checkedAt": "2026-12-18T05:18:25.431Z",
+          "recordingId": "apple_music:1747809865",
+          "artist": "INFEKT",
+          "song": "BEAMS",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/98/1a/02/981a028e-ab81-ea68-c983-faf14d8cdc31/mzaf_2621753778695217989.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7d07169eaf39e9ad12eb6e0d08c05f2767daa22767e1b142aca969edf1e070c5",
+          "playbackRate": 3
+        },
+        "metadataSha256": "4edbfdd91fac9462a5468788388afd402dd95870700f8c5c967ac2184447739c",
+        "anchorRecordingId": "apple_music:1747809873",
+        "anchorArtistName": "INFEKT",
+        "anchorTrackName": "READ-ONLY"
+      }
+    },
+    {
+      "row": {
+        "style": "riddim",
+        "artist": "INFEKT",
+        "song": "NO CAP",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ef/19/c0/ef19c0a3-1100-90d4-8bcb-124f8884f77c/mzaf_12380318317026030619.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6a/2e/c5/6a2ec5ad-8be1-c0db-cf3f-129ba3bcf8c7/dj.aqobbegt.png/600x600bb.jpg",
+        "release_date": "2024-09-20",
+        "duration_sec": "162.207",
+        "artist_genre": "riddim",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/doodle/1765340302?i=1765340306&uo=4",
+        "source_url": "https://music.apple.com/us/album/no-cap/1765340302?i=1765340303&uo=4",
+        "recording_id": "apple_music:1765340303",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "riddim",
+        "artist": "INFEKT",
+        "song": "NO CAP",
+        "recordingUrl": "https://music.apple.com/us/album/no-cap/1765340302?i=1765340303&uo=4",
+        "recordingId": "apple_music:1765340303",
+        "provider": "apple_music",
+        "appleTrackId": "1765340303",
+        "releaseTitle": "BACK TO BACK - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ef/19/c0/ef19c0a3-1100-90d4-8bcb-124f8884f77c/mzaf_12380318317026030619.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/doodle/1765340302?i=1765340306&uo=4",
+        "evidenceLabel": "BACK TO BACK - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1765340302",
+        "appleArtistId": "329193923",
+        "applePrimaryGenre": "Dubstep",
+        "metadataUrl": "https://music.apple.com/us/album/no-cap/1765340302",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "INFEKT"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:17:12.081Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ef/19/c0/ef19c0a3-1100-90d4-8bcb-124f8884f77c/mzaf_12380318317026030619.plus.aac.p.m4a",
+          "sha256": "62627817b74e622d7a37d0115070440c442bfc4fd249ac19892708f90dd92f34",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.007982,
+            "pcmBytes": 10586816
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ca0072351a1d4aa6d5aa6c59c6453845aa19980f9f2fc0739458b399f1480156",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3170908259859546,
+          "checkedAt": "2026-12-18T05:17:12.081Z",
+          "recordingId": "apple_music:1765340303",
+          "artist": "INFEKT",
+          "song": "NO CAP",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ef/19/c0/ef19c0a3-1100-90d4-8bcb-124f8884f77c/mzaf_12380318317026030619.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8d6e6f296a3c0a551cb6225f04fc7403104af3cdcd6f3576b009b452bea6fdb0",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d9e682569094fd89a3b5f9d2a3c0178ad164d277b5da80e8a51129b1d3e51a81",
+        "anchorRecordingId": "apple_music:1765340306",
+        "anchorArtistName": "INFEKT",
+        "anchorTrackName": "DOODLE"
+      }
+    },
+    {
+      "row": {
+        "style": "riddim",
+        "artist": "SnG",
+        "song": "BASSLASH",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/eb/0f/7d/eb0f7dd9-ea95-abe6-ac6f-d61101e8901b/mzaf_2117098721472868494.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4e/39/53/4e3953c2-4ca5-d268-34f9-8fb9a9b24a93/artwork.jpg/600x600bb.jpg",
+        "release_date": "2025-04-06",
+        "duration_sec": "222.96",
+        "artist_genre": "riddim",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/basslash/1806947919",
+        "source_url": "https://music.apple.com/us/album/basslash/1806947919?i=1806947920&uo=4",
+        "recording_id": "apple_music:1806947920",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "riddim",
+        "artist": "SnG",
+        "song": "BASSLASH",
+        "recordingUrl": "https://music.apple.com/us/album/basslash/1806947919?i=1806947920&uo=4",
+        "recordingId": "apple_music:1806947920",
+        "provider": "apple_music",
+        "appleTrackId": "1806947920",
+        "releaseTitle": "Riddim Dubstep (3)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/eb/0f/7d/eb0f7dd9-ea95-abe6-ac6f-d61101e8901b/mzaf_2117098721472868494.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/basslash/1806947919",
+        "evidenceLabel": "Apple Music · Riddim Dubstep (3)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1806947919",
+        "appleArtistId": "1793910396",
+        "applePrimaryGenre": "Dubstep",
+        "metadataUrl": "https://music.apple.com/us/album/basslash/1806947919",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "SnG"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:57:00.914Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/eb/0f/7d/eb0f7dd9-ea95-abe6-ac6f-d61101e8901b/mzaf_2117098721472868494.plus.aac.p.m4a",
+          "sha256": "cb280301392d2638bfb048ba689829d1641fbf5629e0fac053dd8e96720518af",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e95562092a3a91b9b7e7e1fb304943df89bfd59d813adfb8991aa9eb56ca9867",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3484490729982705,
+          "checkedAt": "2026-12-18T04:57:00.914Z",
+          "recordingId": "apple_music:1806947920",
+          "artist": "SnG",
+          "song": "BASSLASH",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/eb/0f/7d/eb0f7dd9-ea95-abe6-ac6f-d61101e8901b/mzaf_2117098721472868494.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "77f469ea796000b4f932c004417c36b182e761ed272017f0e0582c61d72a7da5",
+          "playbackRate": 3
+        },
+        "metadataSha256": "eb3eea389650d26b6eae7829382771d5b9c44e0e9d17a3d54893546c93a1745d"
       }
     }
   ],

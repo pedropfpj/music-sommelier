@@ -5127,6 +5127,1266 @@
           "referenceAlbumReceiptSha256": "03f3d1f0ab2b9509fc8419c85964ec975e26814f40fdf0963d9629671e9a293e"
         }
       }
+    },
+    {
+      "row": {
+        "style": "batida",
+        "artist": "DJ Cirofox",
+        "song": "Moments",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/93/4c/6b/934c6bfe-236e-94aa-8a9d-21c3c71c50e1/mzaf_16679801226034776113.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/12/bc/b0/12bcb0aa-671c-2650-5681-2fb8d2d86690/634457458567.jpg/600x600bb.jpg",
+        "release_date": "2016-03-01",
+        "duration_sec": "253.846",
+        "artist_genre": "batida",
+        "confidence": "high",
+        "genre_evidence_url": "https://daily.bandcamp.com/album-of-the-day/mambos-levis-doutro-mundo-review",
+        "source_url": "https://music.apple.com/us/album/moments/1348724648?i=1348724691&uo=4",
+        "recording_id": "apple_music:1348724691",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "batida",
+        "artist": "DJ Cirofox",
+        "song": "Moments",
+        "recordingUrl": "https://music.apple.com/us/album/moments/1348724648?i=1348724691&uo=4",
+        "recordingId": "apple_music:1348724691",
+        "provider": "apple_music",
+        "appleTrackId": "1348724691",
+        "releaseTitle": "Mambos Levis D'Outro Mundo",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/93/4c/6b/934c6bfe-236e-94aa-8a9d-21c3c71c50e1/mzaf_16679801226034776113.plus.aac.p.m4a",
+        "evidenceUrl": "https://daily.bandcamp.com/album-of-the-day/mambos-levis-doutro-mundo-review",
+        "evidenceLabel": "Bandcamp Daily • batida • Príncipe's Mambos Levis D'Outro Mundo • DJ Cirofox — Moments",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1348724648",
+        "appleArtistId": "1126901042",
+        "applePrimaryGenre": "Bass",
+        "metadataUrl": "https://music.apple.com/us/album/moments/1348724648",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Cirofox"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:18:05.282Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/93/4c/6b/934c6bfe-236e-94aa-8a9d-21c3c71c50e1/mzaf_16679801226034776113.plus.aac.p.m4a",
+          "sha256": "013a963972cc9d2a5138b4644f44db21ededb8895f0cf4a2b074d632c8e0a4f2",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a8987e9e0d8bcb8d6ed6ca8c7ac6a9bad5c78a69d30cf6c5487baaef7d491e0f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.4103313409985203,
+          "checkedAt": "2026-12-18T05:18:05.282Z",
+          "recordingId": "apple_music:1348724691",
+          "artist": "DJ Cirofox",
+          "song": "Moments",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/93/4c/6b/934c6bfe-236e-94aa-8a9d-21c3c71c50e1/mzaf_16679801226034776113.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c4c28502a0e365d23876676f942068c52d69faac3651b7d194bd7f52460695f3",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f503b72bbd8e4ac80d9f079498b0b4c9c25b1e7fe4dcf199686c1bde6a30bbc2"
+      }
+    },
+    {
+      "row": {
+        "style": "batida",
+        "artist": "DJ TL",
+        "song": "Deep House",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/5d/7c/1c/5d7c1c76-c50a-50e2-d544-3a26944d26a5/mzaf_10558573240507512426.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/12/bc/b0/12bcb0aa-671c-2650-5681-2fb8d2d86690/634457458567.jpg/600x600bb.jpg",
+        "release_date": "2016-03-01",
+        "duration_sec": "150.023",
+        "artist_genre": "batida",
+        "confidence": "high",
+        "genre_evidence_url": "https://daily.bandcamp.com/album-of-the-day/mambos-levis-doutro-mundo-review",
+        "source_url": "https://music.apple.com/us/album/deep-house/1348724648?i=1348724702&uo=4",
+        "recording_id": "apple_music:1348724702",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "batida",
+        "artist": "DJ TL",
+        "song": "Deep House",
+        "recordingUrl": "https://music.apple.com/us/album/deep-house/1348724648?i=1348724702&uo=4",
+        "recordingId": "apple_music:1348724702",
+        "provider": "apple_music",
+        "appleTrackId": "1348724702",
+        "releaseTitle": "Mambos Levis D'Outro Mundo",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/5d/7c/1c/5d7c1c76-c50a-50e2-d544-3a26944d26a5/mzaf_10558573240507512426.plus.aac.p.m4a",
+        "evidenceUrl": "https://daily.bandcamp.com/album-of-the-day/mambos-levis-doutro-mundo-review",
+        "evidenceLabel": "Bandcamp Daily • batida • Príncipe's Mambos Levis D'Outro Mundo • DJ TL — Deep House",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1348724648",
+        "appleArtistId": "1126901056",
+        "applePrimaryGenre": "Bass",
+        "metadataUrl": "https://music.apple.com/us/album/deep-house/1348724648",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ TL"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:18:05.284Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/5d/7c/1c/5d7c1c76-c50a-50e2-d544-3a26944d26a5/mzaf_10558573240507512426.plus.aac.p.m4a",
+          "sha256": "7b9fcd9160a04af85b07c5e502a6042f515698793931dd68e1af0c6c1c4edf53",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a8987e9e0d8bcb8d6ed6ca8c7ac6a9bad5c78a69d30cf6c5487baaef7d491e0f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1627088799787955,
+          "checkedAt": "2026-12-18T05:18:05.284Z",
+          "recordingId": "apple_music:1348724702",
+          "artist": "DJ TL",
+          "song": "Deep House",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/5d/7c/1c/5d7c1c76-c50a-50e2-d544-3a26944d26a5/mzaf_10558573240507512426.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "608bd6459748b5b1be25c411699af300d025a8ed7d4008fc5924e39d41e133c0",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f503b72bbd8e4ac80d9f079498b0b4c9c25b1e7fe4dcf199686c1bde6a30bbc2"
+      }
+    },
+    {
+      "row": {
+        "style": "batida",
+        "artist": "K30",
+        "song": "Hora Do FL",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/ce/3b/30/ce3b3066-74ab-c54d-f91d-2a81d3ed1632/mzaf_149525793709342119.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/12/bc/b0/12bcb0aa-671c-2650-5681-2fb8d2d86690/634457458567.jpg/600x600bb.jpg",
+        "release_date": "2016-03-01",
+        "duration_sec": "189.544",
+        "artist_genre": "batida",
+        "confidence": "high",
+        "genre_evidence_url": "https://daily.bandcamp.com/album-of-the-day/mambos-levis-doutro-mundo-review",
+        "source_url": "https://music.apple.com/us/album/hora-do-fl/1348724648?i=1348724708&uo=4",
+        "recording_id": "apple_music:1348724708",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "batida",
+        "artist": "K30",
+        "song": "Hora Do FL",
+        "recordingUrl": "https://music.apple.com/us/album/hora-do-fl/1348724648?i=1348724708&uo=4",
+        "recordingId": "apple_music:1348724708",
+        "provider": "apple_music",
+        "appleTrackId": "1348724708",
+        "releaseTitle": "Mambos Levis D'Outro Mundo",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/ce/3b/30/ce3b3066-74ab-c54d-f91d-2a81d3ed1632/mzaf_149525793709342119.plus.aac.p.m4a",
+        "evidenceUrl": "https://daily.bandcamp.com/album-of-the-day/mambos-levis-doutro-mundo-review",
+        "evidenceLabel": "Bandcamp Daily • batida • Príncipe's Mambos Levis D'Outro Mundo • K30 — Hora Do FL",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1348724648",
+        "appleArtistId": "1049038261",
+        "applePrimaryGenre": "Bass",
+        "metadataUrl": "https://music.apple.com/us/album/hora-do-fl/1348724648",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "K30"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:18:06.384Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/ce/3b/30/ce3b3066-74ab-c54d-f91d-2a81d3ed1632/mzaf_149525793709342119.plus.aac.p.m4a",
+          "sha256": "840f3abd88777b31dd0bc8f78064d1bd0d965799c269303ffddc16f9edd6680c",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a8987e9e0d8bcb8d6ed6ca8c7ac6a9bad5c78a69d30cf6c5487baaef7d491e0f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1724968379921212,
+          "checkedAt": "2026-12-18T05:18:06.384Z",
+          "recordingId": "apple_music:1348724708",
+          "artist": "K30",
+          "song": "Hora Do FL",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/ce/3b/30/ce3b3066-74ab-c54d-f91d-2a81d3ed1632/mzaf_149525793709342119.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "294c8d3d7357e320d3b95230aaee841c6cf6a3496af624b4f9170218c59a0c1b",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f503b72bbd8e4ac80d9f079498b0b4c9c25b1e7fe4dcf199686c1bde6a30bbc2"
+      }
+    },
+    {
+      "row": {
+        "style": "batida",
+        "artist": "Niagara",
+        "song": "Alexandrino",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/58/b5/d6/58b5d607-dd58-9e91-5d19-04f1275d6578/mzaf_2354527347531382887.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/12/bc/b0/12bcb0aa-671c-2650-5681-2fb8d2d86690/634457458567.jpg/600x600bb.jpg",
+        "release_date": "2016-03-01",
+        "duration_sec": "241.305",
+        "artist_genre": "batida",
+        "confidence": "high",
+        "genre_evidence_url": "https://daily.bandcamp.com/album-of-the-day/mambos-levis-doutro-mundo-review",
+        "source_url": "https://music.apple.com/us/album/alexandrino/1348724648?i=1348724709&uo=4",
+        "recording_id": "apple_music:1348724709",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "batida",
+        "artist": "Niagara",
+        "song": "Alexandrino",
+        "recordingUrl": "https://music.apple.com/us/album/alexandrino/1348724648?i=1348724709&uo=4",
+        "recordingId": "apple_music:1348724709",
+        "provider": "apple_music",
+        "appleTrackId": "1348724709",
+        "releaseTitle": "Mambos Levis D'Outro Mundo",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/58/b5/d6/58b5d607-dd58-9e91-5d19-04f1275d6578/mzaf_2354527347531382887.plus.aac.p.m4a",
+        "evidenceUrl": "https://daily.bandcamp.com/album-of-the-day/mambos-levis-doutro-mundo-review",
+        "evidenceLabel": "Bandcamp Daily • batida • Príncipe's Mambos Levis D'Outro Mundo • Niagara — Alexandrino",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1348724648",
+        "appleArtistId": "960829260",
+        "applePrimaryGenre": "Bass",
+        "metadataUrl": "https://music.apple.com/us/album/alexandrino/1348724648",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Niagara"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:18:07.984Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/58/b5/d6/58b5d607-dd58-9e91-5d19-04f1275d6578/mzaf_2354527347531382887.plus.aac.p.m4a",
+          "sha256": "7fb2d6f9bd6656bcbbdd91a950b0efe94f36b11c579792fc95b96ceea0a396ba",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a8987e9e0d8bcb8d6ed6ca8c7ac6a9bad5c78a69d30cf6c5487baaef7d491e0f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.364825424002591,
+          "checkedAt": "2026-12-18T05:18:07.984Z",
+          "recordingId": "apple_music:1348724709",
+          "artist": "Niagara",
+          "song": "Alexandrino",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/58/b5/d6/58b5d607-dd58-9e91-5d19-04f1275d6578/mzaf_2354527347531382887.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3a1f2f2c2bb8981664d5f71e9a1f341d8d9500cfc935d4fbbc748d5027568e90",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f503b72bbd8e4ac80d9f079498b0b4c9c25b1e7fe4dcf199686c1bde6a30bbc2"
+      }
+    },
+    {
+      "row": {
+        "style": "batida",
+        "artist": "Dadifox",
+        "song": "What Percusion",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/d6/ee/a9/d6eea9dd-92bf-592b-1f4a-f83f2c7802c8/mzaf_17170750706202732263.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/12/bc/b0/12bcb0aa-671c-2650-5681-2fb8d2d86690/634457458567.jpg/600x600bb.jpg",
+        "release_date": "2016-03-01",
+        "duration_sec": "230.687",
+        "artist_genre": "batida",
+        "confidence": "high",
+        "genre_evidence_url": "https://daily.bandcamp.com/album-of-the-day/mambos-levis-doutro-mundo-review",
+        "source_url": "https://music.apple.com/us/album/what-percusion/1348724648?i=1348724892&uo=4",
+        "recording_id": "apple_music:1348724892",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "batida",
+        "artist": "Dadifox",
+        "song": "What Percusion",
+        "recordingUrl": "https://music.apple.com/us/album/what-percusion/1348724648?i=1348724892&uo=4",
+        "recordingId": "apple_music:1348724892",
+        "provider": "apple_music",
+        "appleTrackId": "1348724892",
+        "releaseTitle": "Mambos Levis D'Outro Mundo",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/d6/ee/a9/d6eea9dd-92bf-592b-1f4a-f83f2c7802c8/mzaf_17170750706202732263.plus.aac.p.m4a",
+        "evidenceUrl": "https://daily.bandcamp.com/album-of-the-day/mambos-levis-doutro-mundo-review",
+        "evidenceLabel": "Bandcamp Daily • batida • Príncipe's Mambos Levis D'Outro Mundo • Dadifox — What Percusion",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1348724648",
+        "appleArtistId": "1126901112",
+        "applePrimaryGenre": "Bass",
+        "metadataUrl": "https://music.apple.com/us/album/what-percusion/1348724648",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dadifox"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:18:07.880Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/d6/ee/a9/d6eea9dd-92bf-592b-1f4a-f83f2c7802c8/mzaf_17170750706202732263.plus.aac.p.m4a",
+          "sha256": "205c340c40432811ed057586207fc1c39f8868bedcb13c1012ea3e7f76e3ac9c",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a8987e9e0d8bcb8d6ed6ca8c7ac6a9bad5c78a69d30cf6c5487baaef7d491e0f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3127014819846377,
+          "checkedAt": "2026-12-18T05:18:07.880Z",
+          "recordingId": "apple_music:1348724892",
+          "artist": "Dadifox",
+          "song": "What Percusion",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/d6/ee/a9/d6eea9dd-92bf-592b-1f4a-f83f2c7802c8/mzaf_17170750706202732263.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d54271f980fdc578f3f75ad2aabd8a65ba155178d983e944f9287ed3e7585b49",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f503b72bbd8e4ac80d9f079498b0b4c9c25b1e7fe4dcf199686c1bde6a30bbc2"
+      }
+    },
+    {
+      "row": {
+        "style": "batida",
+        "artist": "DJ Babaz Fox & Dj BeBeDeRa",
+        "song": "Tarraxeí No Box",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/17/ed/98/17ed9897-dc9b-0c61-15b5-c2f7feabd3ff/mzaf_972821042002928106.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/12/bc/b0/12bcb0aa-671c-2650-5681-2fb8d2d86690/634457458567.jpg/600x600bb.jpg",
+        "release_date": "2016-03-01",
+        "duration_sec": "213.459",
+        "artist_genre": "batida",
+        "confidence": "high",
+        "genre_evidence_url": "https://daily.bandcamp.com/album-of-the-day/mambos-levis-doutro-mundo-review",
+        "source_url": "https://music.apple.com/us/album/tarraxe%C3%AD-no-box/1348724648?i=1348724895&uo=4",
+        "recording_id": "apple_music:1348724895",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "batida",
+        "artist": "DJ Babaz Fox & Dj BeBeDeRa",
+        "song": "Tarraxeí No Box",
+        "recordingUrl": "https://music.apple.com/us/album/tarraxe%C3%AD-no-box/1348724648?i=1348724895&uo=4",
+        "recordingId": "apple_music:1348724895",
+        "provider": "apple_music",
+        "appleTrackId": "1348724895",
+        "releaseTitle": "Mambos Levis D'Outro Mundo",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/17/ed/98/17ed9897-dc9b-0c61-15b5-c2f7feabd3ff/mzaf_972821042002928106.plus.aac.p.m4a",
+        "evidenceUrl": "https://daily.bandcamp.com/album-of-the-day/mambos-levis-doutro-mundo-review",
+        "evidenceLabel": "Bandcamp Daily • batida • Príncipe's Mambos Levis D'Outro Mundo • DJ Babaz Fox & Dj BeBeDeRa — Tarraxeí No Box",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1348724648",
+        "appleArtistId": "1049038250",
+        "applePrimaryGenre": "Bass",
+        "metadataUrl": "https://music.apple.com/us/album/tarraxe%C3%AD-no-box/1348724648",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Babaz Fox & Dj BeBeDeRa"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:18:09.187Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/17/ed/98/17ed9897-dc9b-0c61-15b5-c2f7feabd3ff/mzaf_972821042002928106.plus.aac.p.m4a",
+          "sha256": "db8b74e803c171a73213ef64b8c1bad6e533c6a618ff61f16bbbaeddb5626b43",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a8987e9e0d8bcb8d6ed6ca8c7ac6a9bad5c78a69d30cf6c5487baaef7d491e0f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.380540164032255,
+          "checkedAt": "2026-12-18T05:18:09.187Z",
+          "recordingId": "apple_music:1348724895",
+          "artist": "DJ Babaz Fox & Dj BeBeDeRa",
+          "song": "Tarraxeí No Box",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/17/ed/98/17ed9897-dc9b-0c61-15b5-c2f7feabd3ff/mzaf_972821042002928106.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a1adf78f4c4f0d59f15292029be4834cc6d7726d75afb2b157f2891d97d8d951",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f503b72bbd8e4ac80d9f079498b0b4c9c25b1e7fe4dcf199686c1bde6a30bbc2"
+      }
+    },
+    {
+      "row": {
+        "style": "batida",
+        "artist": "DJ Maboku",
+        "song": "Ruba Soldja",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/74/e1/9a/74e19a4c-60aa-d7b2-1b8e-613ee28a9bbe/mzaf_10835417345776573988.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/12/bc/b0/12bcb0aa-671c-2650-5681-2fb8d2d86690/634457458567.jpg/600x600bb.jpg",
+        "release_date": "2016-03-01",
+        "duration_sec": "172.355",
+        "artist_genre": "batida",
+        "confidence": "high",
+        "genre_evidence_url": "https://daily.bandcamp.com/album-of-the-day/mambos-levis-doutro-mundo-review",
+        "source_url": "https://music.apple.com/us/album/ruba-soldja/1348724648?i=1348724902&uo=4",
+        "recording_id": "apple_music:1348724902",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "batida",
+        "artist": "DJ Maboku",
+        "song": "Ruba Soldja",
+        "recordingUrl": "https://music.apple.com/us/album/ruba-soldja/1348724648?i=1348724902&uo=4",
+        "recordingId": "apple_music:1348724902",
+        "provider": "apple_music",
+        "appleTrackId": "1348724902",
+        "releaseTitle": "Mambos Levis D'Outro Mundo",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/74/e1/9a/74e19a4c-60aa-d7b2-1b8e-613ee28a9bbe/mzaf_10835417345776573988.plus.aac.p.m4a",
+        "evidenceUrl": "https://daily.bandcamp.com/album-of-the-day/mambos-levis-doutro-mundo-review",
+        "evidenceLabel": "Bandcamp Daily • batida • Príncipe's Mambos Levis D'Outro Mundo • DJ Maboku — Ruba Soldja",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1348724648",
+        "appleArtistId": "773485798",
+        "applePrimaryGenre": "Bass",
+        "metadataUrl": "https://music.apple.com/us/album/ruba-soldja/1348724648",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Maboku"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:18:10.682Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/74/e1/9a/74e19a4c-60aa-d7b2-1b8e-613ee28a9bbe/mzaf_10835417345776573988.plus.aac.p.m4a",
+          "sha256": "33ad50ec8329d13b6fad197382acfca5781f80a83a2f57749c338db6fb576cc8",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a8987e9e0d8bcb8d6ed6ca8c7ac6a9bad5c78a69d30cf6c5487baaef7d491e0f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2613581229934194,
+          "checkedAt": "2026-12-18T05:18:10.682Z",
+          "recordingId": "apple_music:1348724902",
+          "artist": "DJ Maboku",
+          "song": "Ruba Soldja",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/74/e1/9a/74e19a4c-60aa-d7b2-1b8e-613ee28a9bbe/mzaf_10835417345776573988.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b00c8eaf01f06fa5695924706009092d95a34ec2a0c21d6538aaad15c37ca88a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f503b72bbd8e4ac80d9f079498b0b4c9c25b1e7fe4dcf199686c1bde6a30bbc2"
+      }
+    },
+    {
+      "row": {
+        "style": "batida",
+        "artist": "DJ SAFARI",
+        "song": "Tempo Do Xakazulu",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/c5/d5/e5/c5d5e52b-7377-e797-37d8-fe4e26b28e48/mzaf_8532678180745453218.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/12/bc/b0/12bcb0aa-671c-2650-5681-2fb8d2d86690/634457458567.jpg/600x600bb.jpg",
+        "release_date": "2016-03-01",
+        "duration_sec": "205.165",
+        "artist_genre": "batida",
+        "confidence": "high",
+        "genre_evidence_url": "https://daily.bandcamp.com/album-of-the-day/mambos-levis-doutro-mundo-review",
+        "source_url": "https://music.apple.com/us/album/tempo-do-xakazulu/1348724648?i=1348724903&uo=4",
+        "recording_id": "apple_music:1348724903",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "batida",
+        "artist": "DJ SAFARI",
+        "song": "Tempo Do Xakazulu",
+        "recordingUrl": "https://music.apple.com/us/album/tempo-do-xakazulu/1348724648?i=1348724903&uo=4",
+        "recordingId": "apple_music:1348724903",
+        "provider": "apple_music",
+        "appleTrackId": "1348724903",
+        "releaseTitle": "Mambos Levis D'Outro Mundo",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/c5/d5/e5/c5d5e52b-7377-e797-37d8-fe4e26b28e48/mzaf_8532678180745453218.plus.aac.p.m4a",
+        "evidenceUrl": "https://daily.bandcamp.com/album-of-the-day/mambos-levis-doutro-mundo-review",
+        "evidenceLabel": "Bandcamp Daily • batida • Príncipe's Mambos Levis D'Outro Mundo • DJ SAFARI — Tempo Do Xakazulu",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1348724648",
+        "appleArtistId": "902252591",
+        "applePrimaryGenre": "Bass",
+        "metadataUrl": "https://music.apple.com/us/album/tempo-do-xakazulu/1348724648",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ SAFARI"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:18:09.732Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/c5/d5/e5/c5d5e52b-7377-e797-37d8-fe4e26b28e48/mzaf_8532678180745453218.plus.aac.p.m4a",
+          "sha256": "591218e216e2f8c8f8b63f02549e76ba83b953091f10992c3ad1fcfc9d687627",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a8987e9e0d8bcb8d6ed6ca8c7ac6a9bad5c78a69d30cf6c5487baaef7d491e0f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2349900299988796,
+          "checkedAt": "2026-12-18T05:18:09.732Z",
+          "recordingId": "apple_music:1348724903",
+          "artist": "DJ SAFARI",
+          "song": "Tempo Do Xakazulu",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/c5/d5/e5/c5d5e52b-7377-e797-37d8-fe4e26b28e48/mzaf_8532678180745453218.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8a3632be4abf3c2b8cb638a25ce15ef70b11bb1fc5ca000078843c10232b03c8",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f503b72bbd8e4ac80d9f079498b0b4c9c25b1e7fe4dcf199686c1bde6a30bbc2"
+      }
+    },
+    {
+      "row": {
+        "style": "batida",
+        "artist": "Puto Anderson",
+        "song": "Domingo De Paz",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/dc/21/31/dc213150-935b-4387-2abd-81fa6746c1a5/mzaf_17221614562635787148.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/12/bc/b0/12bcb0aa-671c-2650-5681-2fb8d2d86690/634457458567.jpg/600x600bb.jpg",
+        "release_date": "2016-03-01",
+        "duration_sec": "145.266",
+        "artist_genre": "batida",
+        "confidence": "high",
+        "genre_evidence_url": "https://daily.bandcamp.com/album-of-the-day/mambos-levis-doutro-mundo-review",
+        "source_url": "https://music.apple.com/us/album/domingo-de-paz/1348724648?i=1348724906&uo=4",
+        "recording_id": "apple_music:1348724906",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "batida",
+        "artist": "Puto Anderson",
+        "song": "Domingo De Paz",
+        "recordingUrl": "https://music.apple.com/us/album/domingo-de-paz/1348724648?i=1348724906&uo=4",
+        "recordingId": "apple_music:1348724906",
+        "provider": "apple_music",
+        "appleTrackId": "1348724906",
+        "releaseTitle": "Mambos Levis D'Outro Mundo",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/dc/21/31/dc213150-935b-4387-2abd-81fa6746c1a5/mzaf_17221614562635787148.plus.aac.p.m4a",
+        "evidenceUrl": "https://daily.bandcamp.com/album-of-the-day/mambos-levis-doutro-mundo-review",
+        "evidenceLabel": "Bandcamp Daily • batida • Príncipe's Mambos Levis D'Outro Mundo • Puto Anderson — Domingo De Paz",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1348724648",
+        "appleArtistId": "969108697",
+        "applePrimaryGenre": "Bass",
+        "metadataUrl": "https://music.apple.com/us/album/domingo-de-paz/1348724648",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Puto Anderson"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:18:11.257Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/dc/21/31/dc213150-935b-4387-2abd-81fa6746c1a5/mzaf_17221614562635787148.plus.aac.p.m4a",
+          "sha256": "0d36e9dac3b661f0b2a2d058e28c88276eb22d4dff8485c10da2afa5b5c9b7c3",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a8987e9e0d8bcb8d6ed6ca8c7ac6a9bad5c78a69d30cf6c5487baaef7d491e0f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1869024360303144,
+          "checkedAt": "2026-12-18T05:18:11.257Z",
+          "recordingId": "apple_music:1348724906",
+          "artist": "Puto Anderson",
+          "song": "Domingo De Paz",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/dc/21/31/dc213150-935b-4387-2abd-81fa6746c1a5/mzaf_17221614562635787148.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9542448532af773763cc2a529de5fc41f0a36b7501b469e2cd2352e89ea3251c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f503b72bbd8e4ac80d9f079498b0b4c9c25b1e7fe4dcf199686c1bde6a30bbc2"
+      }
+    },
+    {
+      "row": {
+        "style": "batida",
+        "artist": "Puto Márcio",
+        "song": "Não Queiras Ser",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/c1/e7/74/c1e7748a-f1d7-4b9b-a4f1-128687ccecf0/mzaf_16126171931897989820.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/12/bc/b0/12bcb0aa-671c-2650-5681-2fb8d2d86690/634457458567.jpg/600x600bb.jpg",
+        "release_date": "2016-03-01",
+        "duration_sec": "187.559",
+        "artist_genre": "batida",
+        "confidence": "high",
+        "genre_evidence_url": "https://daily.bandcamp.com/album-of-the-day/mambos-levis-doutro-mundo-review",
+        "source_url": "https://music.apple.com/us/album/n%C3%A3o-queiras-ser/1348724648?i=1348724907&uo=4",
+        "recording_id": "apple_music:1348724907",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "batida",
+        "artist": "Puto Márcio",
+        "song": "Não Queiras Ser",
+        "recordingUrl": "https://music.apple.com/us/album/n%C3%A3o-queiras-ser/1348724648?i=1348724907&uo=4",
+        "recordingId": "apple_music:1348724907",
+        "provider": "apple_music",
+        "appleTrackId": "1348724907",
+        "releaseTitle": "Mambos Levis D'Outro Mundo",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/c1/e7/74/c1e7748a-f1d7-4b9b-a4f1-128687ccecf0/mzaf_16126171931897989820.plus.aac.p.m4a",
+        "evidenceUrl": "https://daily.bandcamp.com/album-of-the-day/mambos-levis-doutro-mundo-review",
+        "evidenceLabel": "Bandcamp Daily • batida • Príncipe's Mambos Levis D'Outro Mundo • Puto Márcio — Não Queiras Ser",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1348724648",
+        "appleArtistId": "893709708",
+        "applePrimaryGenre": "Bass",
+        "metadataUrl": "https://music.apple.com/us/album/n%C3%A3o-queiras-ser/1348724648",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Puto Márcio"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:18:11.564Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/c1/e7/74/c1e7748a-f1d7-4b9b-a4f1-128687ccecf0/mzaf_16126171931897989820.plus.aac.p.m4a",
+          "sha256": "27188978c510b8202f3bb80a620cdc1f06603686df142d42d8bdda814a32157b",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a8987e9e0d8bcb8d6ed6ca8c7ac6a9bad5c78a69d30cf6c5487baaef7d491e0f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.234327351969676,
+          "checkedAt": "2026-12-18T05:18:11.564Z",
+          "recordingId": "apple_music:1348724907",
+          "artist": "Puto Márcio",
+          "song": "Não Queiras Ser",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/c1/e7/74/c1e7748a-f1d7-4b9b-a4f1-128687ccecf0/mzaf_16126171931897989820.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "fc6e99690e7790c505e9fbe91749b32c4653b54e5364cb2ba674a6fa41f4c2bd",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f503b72bbd8e4ac80d9f079498b0b4c9c25b1e7fe4dcf199686c1bde6a30bbc2"
+      }
+    },
+    {
+      "row": {
+        "style": "batida",
+        "artist": "DJ Ninoo & DJ Wayne",
+        "song": "Cabrito",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/b5/89/a7/b589a74e-4d7a-2759-0413-e86083388dfe/mzaf_5959647526127161697.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/12/bc/b0/12bcb0aa-671c-2650-5681-2fb8d2d86690/634457458567.jpg/600x600bb.jpg",
+        "release_date": "2016-03-01",
+        "duration_sec": "160.084",
+        "artist_genre": "batida",
+        "confidence": "high",
+        "genre_evidence_url": "https://daily.bandcamp.com/album-of-the-day/mambos-levis-doutro-mundo-review",
+        "source_url": "https://music.apple.com/us/album/cabrito/1348724648?i=1348724908&uo=4",
+        "recording_id": "apple_music:1348724908",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "batida",
+        "artist": "DJ Ninoo & DJ Wayne",
+        "song": "Cabrito",
+        "recordingUrl": "https://music.apple.com/us/album/cabrito/1348724648?i=1348724908&uo=4",
+        "recordingId": "apple_music:1348724908",
+        "provider": "apple_music",
+        "appleTrackId": "1348724908",
+        "releaseTitle": "Mambos Levis D'Outro Mundo",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/b5/89/a7/b589a74e-4d7a-2759-0413-e86083388dfe/mzaf_5959647526127161697.plus.aac.p.m4a",
+        "evidenceUrl": "https://daily.bandcamp.com/album-of-the-day/mambos-levis-doutro-mundo-review",
+        "evidenceLabel": "Bandcamp Daily • batida • Príncipe's Mambos Levis D'Outro Mundo • DJ Ninoo & DJ Wayne — Cabrito",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1348724648",
+        "appleArtistId": "1126901136",
+        "applePrimaryGenre": "Bass",
+        "metadataUrl": "https://music.apple.com/us/album/cabrito/1348724648",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Ninoo & DJ Wayne"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:18:13.163Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/b5/89/a7/b589a74e-4d7a-2759-0413-e86083388dfe/mzaf_5959647526127161697.plus.aac.p.m4a",
+          "sha256": "48e6aac825bcf7b1d0fa29ff40db324e4c1d71221c176b3b11fbf4fb2ddbf4d6",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a8987e9e0d8bcb8d6ed6ca8c7ac6a9bad5c78a69d30cf6c5487baaef7d491e0f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2528363900040325,
+          "checkedAt": "2026-12-18T05:18:13.163Z",
+          "recordingId": "apple_music:1348724908",
+          "artist": "DJ Ninoo & DJ Wayne",
+          "song": "Cabrito",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/b5/89/a7/b589a74e-4d7a-2759-0413-e86083388dfe/mzaf_5959647526127161697.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e327a191b7964b0d4aca0adcfe4e6917c432a096118f2cd582e2229d7d15136c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f503b72bbd8e4ac80d9f079498b0b4c9c25b1e7fe4dcf199686c1bde6a30bbc2"
+      }
+    },
+    {
+      "row": {
+        "style": "batida",
+        "artist": "DJ Adifox",
+        "song": "Penso Em Ti",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/7d/93/92/7d9392eb-7ef1-40d7-894e-77213e372420/mzaf_33360276376702937.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/12/bc/b0/12bcb0aa-671c-2650-5681-2fb8d2d86690/634457458567.jpg/600x600bb.jpg",
+        "release_date": "2016-03-01",
+        "duration_sec": "146.652",
+        "artist_genre": "batida",
+        "confidence": "high",
+        "genre_evidence_url": "https://daily.bandcamp.com/album-of-the-day/mambos-levis-doutro-mundo-review",
+        "source_url": "https://music.apple.com/us/album/penso-em-ti/1348724648?i=1348724915&uo=4",
+        "recording_id": "apple_music:1348724915",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "batida",
+        "artist": "DJ Adifox",
+        "song": "Penso Em Ti",
+        "recordingUrl": "https://music.apple.com/us/album/penso-em-ti/1348724648?i=1348724915&uo=4",
+        "recordingId": "apple_music:1348724915",
+        "provider": "apple_music",
+        "appleTrackId": "1348724915",
+        "releaseTitle": "Mambos Levis D'Outro Mundo",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/7d/93/92/7d9392eb-7ef1-40d7-894e-77213e372420/mzaf_33360276376702937.plus.aac.p.m4a",
+        "evidenceUrl": "https://daily.bandcamp.com/album-of-the-day/mambos-levis-doutro-mundo-review",
+        "evidenceLabel": "Bandcamp Daily • batida • Príncipe's Mambos Levis D'Outro Mundo • DJ Adifox — Penso Em Ti",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1348724648",
+        "appleArtistId": "1126901149",
+        "applePrimaryGenre": "Bass",
+        "metadataUrl": "https://music.apple.com/us/album/penso-em-ti/1348724648",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Adifox"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:18:14.184Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/7d/93/92/7d9392eb-7ef1-40d7-894e-77213e372420/mzaf_33360276376702937.plus.aac.p.m4a",
+          "sha256": "5d73cbf023735959a433830b172b88c9e9c00a14953647b9f8802fe3e80ff9cb",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a8987e9e0d8bcb8d6ed6ca8c7ac6a9bad5c78a69d30cf6c5487baaef7d491e0f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2046898599865994,
+          "checkedAt": "2026-12-18T05:18:14.184Z",
+          "recordingId": "apple_music:1348724915",
+          "artist": "DJ Adifox",
+          "song": "Penso Em Ti",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/7d/93/92/7d9392eb-7ef1-40d7-894e-77213e372420/mzaf_33360276376702937.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1666bf773940909f41856b8944409b48d1065e57080266824784e1eabc7fc793",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f503b72bbd8e4ac80d9f079498b0b4c9c25b1e7fe4dcf199686c1bde6a30bbc2"
+      }
+    },
+    {
+      "row": {
+        "style": "batida",
+        "artist": "DJ Narciso",
+        "song": "Vai Estragar a Câmera",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4d/8f/d4/4d8fd4a7-d3bc-e1cc-0a87-80e71f955a84/mzaf_3167887082920766782.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2e/e6/29/2ee62941-3b4b-2f1b-2edc-e88ff5756b15/880918273280.jpg/600x600bb.jpg",
+        "release_date": "2025-02-14",
+        "duration_sec": "139.301",
+        "artist_genre": "batida",
+        "confidence": "high",
+        "genre_evidence_url": "https://principediscos.bandcamp.com/album/diferenciado",
+        "source_url": "https://music.apple.com/us/album/vai-estragar-a-c%C3%A2mera/1797396835?i=1797396851&uo=4",
+        "recording_id": "apple_music:1797396851",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "batida",
+        "artist": "DJ Narciso",
+        "song": "Vai Estragar a Câmera",
+        "recordingUrl": "https://music.apple.com/us/album/vai-estragar-a-c%C3%A2mera/1797396835?i=1797396851&uo=4",
+        "recordingId": "apple_music:1797396851",
+        "provider": "apple_music",
+        "appleTrackId": "1797396851",
+        "releaseTitle": "Diferenciado",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4d/8f/d4/4d8fd4a7-d3bc-e1cc-0a87-80e71f955a84/mzaf_3167887082920766782.plus.aac.p.m4a",
+        "evidenceUrl": "https://principediscos.bandcamp.com/album/diferenciado",
+        "evidenceLabel": "Príncipe Discos • Diferenciado • batida, Lisbon • DJ Narciso — Vai Estragar a Câmera",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1797396835",
+        "appleArtistId": "1441629859",
+        "applePrimaryGenre": "Bass",
+        "metadataUrl": "https://music.apple.com/us/album/vai-estragar-a-c%C3%A2mera/1797396835",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Narciso"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:28:55.193Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4d/8f/d4/4d8fd4a7-d3bc-e1cc-0a87-80e71f955a84/mzaf_3167887082920766782.plus.aac.p.m4a",
+          "sha256": "79640d4eb0405f403610b0ce104bc2d52ea3d79d02d647f4da0fa5b872f2e023",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.021995,
+            "pcmBytes": 10591760
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c7c9e0d71a70c62bd6b641ed28a4324f8c5d6152409ee448582b26cc6e36b140",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.4023305519791123,
+          "checkedAt": "2026-12-18T05:28:55.193Z",
+          "recordingId": "apple_music:1797396851",
+          "artist": "DJ Narciso",
+          "song": "Vai Estragar a Câmera",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4d/8f/d4/4d8fd4a7-d3bc-e1cc-0a87-80e71f955a84/mzaf_3167887082920766782.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e1c21830679b5ca3dc214768b980b0965b6e560974658df80ee88fc83fd91e51",
+          "playbackRate": 3
+        },
+        "metadataSha256": "5858c855d89bb9719aca2aed84baac89e2a0b91579362e574e0525d2eba495f1"
+      }
+    },
+    {
+      "row": {
+        "style": "batida",
+        "artist": "Puto Tito",
+        "song": "Carregando A Vida Atrás Das Costas",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/98/6d/cd/986dcdef-cd95-a95d-437e-584c5444f7a7/mzaf_12008219195585597861.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/b3/6e/92/b36e9226-e728-e0fb-2bb1-4b3b3a62ff66/880918232683.jpg/600x600bb.jpg",
+        "release_date": "2019-05-03",
+        "duration_sec": "339.017",
+        "artist_genre": "batida",
+        "confidence": "high",
+        "genre_evidence_url": "https://pan-african-music.com/en/principe-discos-dj-lycox-pt-musik/",
+        "source_url": "https://music.apple.com/us/album/carregando-a-vida-atr%C3%A1s-das-costas/1462265646?i=1462265660&uo=4",
+        "recording_id": "apple_music:1462265660",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "batida",
+        "artist": "Puto Tito",
+        "song": "Carregando A Vida Atrás Das Costas",
+        "recordingUrl": "https://music.apple.com/us/album/carregando-a-vida-atr%C3%A1s-das-costas/1462265646?i=1462265660&uo=4",
+        "recordingId": "apple_music:1462265660",
+        "provider": "apple_music",
+        "appleTrackId": "1462265660",
+        "releaseTitle": "Carregando A Vida Atrás Das Costas",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/98/6d/cd/986dcdef-cd95-a95d-437e-584c5444f7a7/mzaf_12008219195585597861.plus.aac.p.m4a",
+        "evidenceUrl": "https://pan-african-music.com/en/principe-discos-dj-lycox-pt-musik/",
+        "evidenceLabel": "Pan African Music • Príncipe • minimalist batida, Carregando a Vida Atrás das Costas • Puto Tito — Carregando A Vida Atrás Das Costas",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1462265646",
+        "appleArtistId": "1462265647",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/carregando-a-vida-atr%C3%A1s-das-costas/1462265646",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Puto Tito"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:29:11.735Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/98/6d/cd/986dcdef-cd95-a95d-437e-584c5444f7a7/mzaf_12008219195585597861.plus.aac.p.m4a",
+          "sha256": "af51a9a78e9b0bd88ede159906eafef985700b5ae5c19e33196ce5c807a8a0e5",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "785abf371cf5c6f6597fe5e86d41d9dcc79aa96cb4b60b13a4ffc4f3ac7a06c3",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3291902929792445,
+          "checkedAt": "2026-12-18T05:29:11.735Z",
+          "recordingId": "apple_music:1462265660",
+          "artist": "Puto Tito",
+          "song": "Carregando A Vida Atrás Das Costas",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/98/6d/cd/986dcdef-cd95-a95d-437e-584c5444f7a7/mzaf_12008219195585597861.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1d41f412810d8f65f85ea985cdaf40e96c35d9ab4095e3c5cc862b9ce9802572",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d5c08f8d29aeed995ec02b488f82fb9eec7458dd6acab01c6bdab8a9b44861c5"
+      }
     }
   ],
   "identityAliases": [
@@ -5484,7 +6744,7 @@
       ]
     }
   ],
-  "checkedAt": "2026-12-17T22:05:36.484Z",
+  "checkedAt": "2026-12-18T05:29:11.735Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:1441629856",

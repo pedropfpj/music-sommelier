@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "ambient_techno",
-  "checkedAt": "2026-12-18T03:31:38.462Z",
+  "checkedAt": "2026-12-18T05:18:58.103Z",
   "records": [
     {
       "row": {
@@ -2787,6 +2787,3909 @@
           "muted": true,
           "extraPlayCalls": 0,
           "receiptSha256": "db7af972a8c424661bf29652339be045d41c8373deee713ae5b58af0f63f66db"
+        },
+        "metadataSha256": "ee3da1eb288be88f094dff230bbbd209f7c137b5617f5e88c60da7f5fb802bcd",
+        "anchorRecordingId": "apple_music:925906287",
+        "anchorArtistName": "Ultramarine",
+        "anchorTrackName": "Stella"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_techno",
+        "artist": "Global Communication",
+        "song": "12:18",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dc/8e/4d/dc8e4d88-2228-15e6-91fe-a6791300ffa4/mzaf_10314069912350393155.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/52/a1/cd/52a1cdb5-d9a2-6b25-16e1-cdcd837bb959/196871096614.jpg/600x600bb.jpg",
+        "release_date": "1990-01-01",
+        "duration_sec": "738.227",
+        "artist_genre": "ambient techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/8-07/1687117665?i=1687118336&uo=4",
+        "source_url": "https://music.apple.com/us/album/12-18/1687117665?i=1687118350&uo=4",
+        "recording_id": "apple_music:1687118350",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_techno",
+        "artist": "Global Communication",
+        "song": "12:18",
+        "recordingUrl": "https://music.apple.com/us/album/12-18/1687117665?i=1687118350&uo=4",
+        "recordingId": "apple_music:1687118350",
+        "provider": "apple_music",
+        "appleTrackId": "1687118350",
+        "releaseTitle": "76:14",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dc/8e/4d/dc8e4d88-2228-15e6-91fe-a6791300ffa4/mzaf_10314069912350393155.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/8-07/1687117665?i=1687118336&uo=4",
+        "evidenceLabel": "76:14",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1687117665",
+        "appleArtistId": "367543",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/12-18/1687117665",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Global Communication"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:34:04.950Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dc/8e/4d/dc8e4d88-2228-15e6-91fe-a6791300ffa4/mzaf_10314069912350393155.plus.aac.p.m4a",
+          "sha256": "7befc92ca86fde3003474b518712f868450a02578e930ba364a7f519ca3452ea",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.01898,
+            "pcmBytes": 5299444
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "605e058f400eda53b0fff649394ed20a7fb5a15c92a80b7fe9c7afe73e259de9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.276594723979195,
+          "checkedAt": "2026-12-18T04:34:04.950Z",
+          "recordingId": "apple_music:1687118350",
+          "artist": "Global Communication",
+          "song": "12:18",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dc/8e/4d/dc8e4d88-2228-15e6-91fe-a6791300ffa4/mzaf_10314069912350393155.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1e0e1a14ace07b9f2c0bcf555f87c724300060336e1983fd68f0866b67c6d101",
+          "playbackRate": 3
+        },
+        "metadataSha256": "bba8bba39ec47803758a87881d782664e79781ab0d20a62477b8d5f2233ee76f",
+        "anchorRecordingId": "apple_music:1687118336",
+        "anchorArtistName": "Global Communication",
+        "anchorTrackName": "8:07"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_techno",
+        "artist": "ZoGo DarkAmbient",
+        "song": "Ambient techno",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/46/44/09/4644095f-2b75-a5bc-acbb-65f875f1f8ba/mzaf_17925855786860874743.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c2/b3/60/c2b36082-72fe-d20b-4e54-01ecccff753b/859716363318_cover.jpg/600x600bb.jpg",
+        "release_date": "2025-07-18",
+        "duration_sec": "244.96",
+        "artist_genre": "ambient techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/ambient-techno/1827813480",
+        "source_url": "https://music.apple.com/us/album/ambient-techno/1827813480?i=1827813481&uo=4",
+        "recording_id": "apple_music:1827813481",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_techno",
+        "artist": "ZoGo DarkAmbient",
+        "song": "Ambient techno",
+        "recordingUrl": "https://music.apple.com/us/album/ambient-techno/1827813480?i=1827813481&uo=4",
+        "recordingId": "apple_music:1827813481",
+        "provider": "apple_music",
+        "appleTrackId": "1827813481",
+        "releaseTitle": "Ambient techno - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/46/44/09/4644095f-2b75-a5bc-acbb-65f875f1f8ba/mzaf_17925855786860874743.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/ambient-techno/1827813480",
+        "evidenceLabel": "Apple Music · Ambient techno - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1827813480",
+        "appleArtistId": "1827689948",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/ambient-techno/1827813480",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "ZoGo DarkAmbient"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:14:27.179Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/46/44/09/4644095f-2b75-a5bc-acbb-65f875f1f8ba/mzaf_17925855786860874743.plus.aac.p.m4a",
+          "sha256": "057eea16049ddcac1aada1e1006b703d7de107ff8360e4f749f84f615c8e9e2d",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bc91c378f4e498be655868facba764856eda1da5eda3d39776c47d0d8800e250",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.260634728011814,
+          "checkedAt": "2026-12-18T05:14:27.179Z",
+          "recordingId": "apple_music:1827813481",
+          "artist": "ZoGo DarkAmbient",
+          "song": "Ambient techno",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/46/44/09/4644095f-2b75-a5bc-acbb-65f875f1f8ba/mzaf_17925855786860874743.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "965925087661f2e04bd2dbfa2ebdf6ac154146027c7fc464cb2b2bb9db1d9803",
+          "playbackRate": 3
+        },
+        "metadataSha256": "3b7c0843baf7434aee3dbedb63ad047d1d37e818c0f2a8e737da74bef008b058"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_techno",
+        "artist": "Boards of Canada",
+        "song": "Telephasic Workshop",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/80/63/6f/80636f15-b4e8-b31f-ca76-e456d3a356b0/mzaf_3468214693850366020.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/b5/4c/c2/b54cc20d-03f5-f2c4-4a0d-9b51ad65af89/dj.txuslqgv.jpg/600x600bb.jpg",
+        "release_date": "1998-04-20",
+        "duration_sec": "395.48",
+        "artist_genre": "ambient techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/an-eagle-in-your-mind/281116024?i=281116029&uo=4",
+        "source_url": "https://music.apple.com/us/album/telephasic-workshop/281116024?i=281116033&uo=4",
+        "recording_id": "apple_music:281116033",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_techno",
+        "artist": "Boards of Canada",
+        "song": "Telephasic Workshop",
+        "recordingUrl": "https://music.apple.com/us/album/telephasic-workshop/281116024?i=281116033&uo=4",
+        "recordingId": "apple_music:281116033",
+        "provider": "apple_music",
+        "appleTrackId": "281116033",
+        "releaseTitle": "Music Has the Right to Children",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/80/63/6f/80636f15-b4e8-b31f-ca76-e456d3a356b0/mzaf_3468214693850366020.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/an-eagle-in-your-mind/281116024?i=281116029&uo=4",
+        "evidenceLabel": "Music Has the Right to Children",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "281116024",
+        "appleArtistId": "2989314",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/telephasic-workshop/281116024",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Boards of Canada"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:56:03.245Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/80/63/6f/80636f15-b4e8-b31f-ca76-e456d3a356b0/mzaf_3468214693850366020.plus.aac.p.m4a",
+          "sha256": "c12ce107f9079527403be289e29d42ba518c5e59d9f54da027737de77ff34113",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a0ecb8bbf6e830d285089bec79257757c72d5bdb8c07f21b6fa6050a8ed21c1c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3300316720296457,
+          "checkedAt": "2026-12-18T04:56:03.245Z",
+          "recordingId": "apple_music:281116033",
+          "artist": "Boards of Canada",
+          "song": "Telephasic Workshop",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/80/63/6f/80636f15-b4e8-b31f-ca76-e456d3a356b0/mzaf_3468214693850366020.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "36a574ceed85e2e7e2f1cffecc8903ecc8ca190ef0826a2ed4069d842da31bb4",
+          "playbackRate": 3
+        },
+        "metadataSha256": "852b8d9f3a43d737c1160001d2f654f6666cd94f7681e2373935a79aa9c85157",
+        "anchorRecordingId": "apple_music:281116029",
+        "anchorArtistName": "Boards of Canada",
+        "anchorTrackName": "An Eagle In Your Mind"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_techno",
+        "artist": "Boards of Canada",
+        "song": "Sixtyten",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f2/ca/45/f2ca4586-9dbd-d462-e03f-16e324a4ad85/mzaf_3822842337666291184.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/b5/4c/c2/b54cc20d-03f5-f2c4-4a0d-9b51ad65af89/dj.txuslqgv.jpg/600x600bb.jpg",
+        "release_date": "1998-04-20",
+        "duration_sec": "348.347",
+        "artist_genre": "ambient techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/an-eagle-in-your-mind/281116024?i=281116029&uo=4",
+        "source_url": "https://music.apple.com/us/album/sixtyten/281116024?i=281116038&uo=4",
+        "recording_id": "apple_music:281116038",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_techno",
+        "artist": "Boards of Canada",
+        "song": "Sixtyten",
+        "recordingUrl": "https://music.apple.com/us/album/sixtyten/281116024?i=281116038&uo=4",
+        "recordingId": "apple_music:281116038",
+        "provider": "apple_music",
+        "appleTrackId": "281116038",
+        "releaseTitle": "Music Has the Right to Children",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f2/ca/45/f2ca4586-9dbd-d462-e03f-16e324a4ad85/mzaf_3822842337666291184.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/an-eagle-in-your-mind/281116024?i=281116029&uo=4",
+        "evidenceLabel": "Music Has the Right to Children",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "281116024",
+        "appleArtistId": "2989314",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/sixtyten/281116024",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Boards of Canada"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:26.387Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f2/ca/45/f2ca4586-9dbd-d462-e03f-16e324a4ad85/mzaf_3822842337666291184.plus.aac.p.m4a",
+          "sha256": "ef9ab917030c0899ab654f780abdd55c39121e5f9ab044bc830dd92dbaa7818d",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a0ecb8bbf6e830d285089bec79257757c72d5bdb8c07f21b6fa6050a8ed21c1c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3376784650354545,
+          "checkedAt": "2026-12-18T05:01:26.387Z",
+          "recordingId": "apple_music:281116038",
+          "artist": "Boards of Canada",
+          "song": "Sixtyten",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f2/ca/45/f2ca4586-9dbd-d462-e03f-16e324a4ad85/mzaf_3822842337666291184.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "45615e464dfb2ce21c111c9bc97aeb9630c1a1b524d6ab885e354c2d05e1bf30",
+          "playbackRate": 3
+        },
+        "metadataSha256": "852b8d9f3a43d737c1160001d2f654f6666cd94f7681e2373935a79aa9c85157",
+        "anchorRecordingId": "apple_music:281116029",
+        "anchorArtistName": "Boards of Canada",
+        "anchorTrackName": "An Eagle In Your Mind"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_techno",
+        "artist": "Boards of Canada",
+        "song": "Rue the Whirl",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a7/6c/16/a76c168d-5f58-aa1f-928e-1b37e5fc09f7/mzaf_14508790130421266658.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/b5/4c/c2/b54cc20d-03f5-f2c4-4a0d-9b51ad65af89/dj.txuslqgv.jpg/600x600bb.jpg",
+        "release_date": "1998-04-20",
+        "duration_sec": "399.493",
+        "artist_genre": "ambient techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/an-eagle-in-your-mind/281116024?i=281116029&uo=4",
+        "source_url": "https://music.apple.com/us/album/rue-the-whirl/281116024?i=281116085&uo=4",
+        "recording_id": "apple_music:281116085",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_techno",
+        "artist": "Boards of Canada",
+        "song": "Rue the Whirl",
+        "recordingUrl": "https://music.apple.com/us/album/rue-the-whirl/281116024?i=281116085&uo=4",
+        "recordingId": "apple_music:281116085",
+        "provider": "apple_music",
+        "appleTrackId": "281116085",
+        "releaseTitle": "Music Has the Right to Children",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a7/6c/16/a76c168d-5f58-aa1f-928e-1b37e5fc09f7/mzaf_14508790130421266658.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/an-eagle-in-your-mind/281116024?i=281116029&uo=4",
+        "evidenceLabel": "Music Has the Right to Children",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "281116024",
+        "appleArtistId": "2989314",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/rue-the-whirl/281116024",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Boards of Canada"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:32.219Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a7/6c/16/a76c168d-5f58-aa1f-928e-1b37e5fc09f7/mzaf_14508790130421266658.plus.aac.p.m4a",
+          "sha256": "af51d5415d374856a2f25108db5fee0d9b73157e1208c2711b8bfdb293af471f",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a0ecb8bbf6e830d285089bec79257757c72d5bdb8c07f21b6fa6050a8ed21c1c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1884685629946152,
+          "checkedAt": "2026-12-18T05:05:32.219Z",
+          "recordingId": "apple_music:281116085",
+          "artist": "Boards of Canada",
+          "song": "Rue the Whirl",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a7/6c/16/a76c168d-5f58-aa1f-928e-1b37e5fc09f7/mzaf_14508790130421266658.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c0b2ee45e8e8a06d44326e1d7601f7c0a377eb04946a66e0e5421147731b1b52",
+          "playbackRate": 3
+        },
+        "metadataSha256": "852b8d9f3a43d737c1160001d2f654f6666cd94f7681e2373935a79aa9c85157",
+        "anchorRecordingId": "apple_music:281116029",
+        "anchorArtistName": "Boards of Canada",
+        "anchorTrackName": "An Eagle In Your Mind"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_techno",
+        "artist": "Boards of Canada",
+        "song": "Aquarius",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/30/97/07/30970733-e131-4d78-ab8a-b501b2572f04/mzaf_10757745761663015312.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/b5/4c/c2/b54cc20d-03f5-f2c4-4a0d-9b51ad65af89/dj.txuslqgv.jpg/600x600bb.jpg",
+        "release_date": "1998-04-20",
+        "duration_sec": "358.08",
+        "artist_genre": "ambient techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/an-eagle-in-your-mind/281116024?i=281116029&uo=4",
+        "source_url": "https://music.apple.com/us/album/aquarius/281116024?i=281116087&uo=4",
+        "recording_id": "apple_music:281116087",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_techno",
+        "artist": "Boards of Canada",
+        "song": "Aquarius",
+        "recordingUrl": "https://music.apple.com/us/album/aquarius/281116024?i=281116087&uo=4",
+        "recordingId": "apple_music:281116087",
+        "provider": "apple_music",
+        "appleTrackId": "281116087",
+        "releaseTitle": "Music Has the Right to Children",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/30/97/07/30970733-e131-4d78-ab8a-b501b2572f04/mzaf_10757745761663015312.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/an-eagle-in-your-mind/281116024?i=281116029&uo=4",
+        "evidenceLabel": "Music Has the Right to Children",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "281116024",
+        "appleArtistId": "2989314",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/aquarius/281116024",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Boards of Canada"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:09:17.037Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/30/97/07/30970733-e131-4d78-ab8a-b501b2572f04/mzaf_10757745761663015312.plus.aac.p.m4a",
+          "sha256": "4361b65a205b0fbed75a189b9506a54a0e2ccd4b4e3e4a14fe09ce206775c8f2",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.016689,
+            "pcmBytes": 10589888
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a0ecb8bbf6e830d285089bec79257757c72d5bdb8c07f21b6fa6050a8ed21c1c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.197539687001178,
+          "checkedAt": "2026-12-18T05:09:17.037Z",
+          "recordingId": "apple_music:281116087",
+          "artist": "Boards of Canada",
+          "song": "Aquarius",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/30/97/07/30970733-e131-4d78-ab8a-b501b2572f04/mzaf_10757745761663015312.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c1109f222ae5fe267532042bcad76293877ea55da5517befa159dcc1c370643b",
+          "playbackRate": 3
+        },
+        "metadataSha256": "852b8d9f3a43d737c1160001d2f654f6666cd94f7681e2373935a79aa9c85157",
+        "anchorRecordingId": "apple_music:281116029",
+        "anchorArtistName": "Boards of Canada",
+        "anchorTrackName": "An Eagle In Your Mind"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_techno",
+        "artist": "Boards of Canada",
+        "song": "Pete Standing Alone",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ac/79/88/ac798890-f944-ca0c-509e-a79067b70cc9/mzaf_6085567412892859555.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/b5/4c/c2/b54cc20d-03f5-f2c4-4a0d-9b51ad65af89/dj.txuslqgv.jpg/600x600bb.jpg",
+        "release_date": "1998-04-20",
+        "duration_sec": "367.72",
+        "artist_genre": "ambient techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/an-eagle-in-your-mind/281116024?i=281116029&uo=4",
+        "source_url": "https://music.apple.com/us/album/pete-standing-alone/281116024?i=281116090&uo=4",
+        "recording_id": "apple_music:281116090",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_techno",
+        "artist": "Boards of Canada",
+        "song": "Pete Standing Alone",
+        "recordingUrl": "https://music.apple.com/us/album/pete-standing-alone/281116024?i=281116090&uo=4",
+        "recordingId": "apple_music:281116090",
+        "provider": "apple_music",
+        "appleTrackId": "281116090",
+        "releaseTitle": "Music Has the Right to Children",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ac/79/88/ac798890-f944-ca0c-509e-a79067b70cc9/mzaf_6085567412892859555.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/an-eagle-in-your-mind/281116024?i=281116029&uo=4",
+        "evidenceLabel": "Music Has the Right to Children",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "281116024",
+        "appleArtistId": "2989314",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/pete-standing-alone/281116024",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Boards of Canada"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:12.344Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ac/79/88/ac798890-f944-ca0c-509e-a79067b70cc9/mzaf_6085567412892859555.plus.aac.p.m4a",
+          "sha256": "56e91d74cae4462e294e76ba9f1d7aa495cb1629f79336dc5fccf9798226613e",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a0ecb8bbf6e830d285089bec79257757c72d5bdb8c07f21b6fa6050a8ed21c1c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3005411339988266,
+          "checkedAt": "2026-12-18T05:13:12.344Z",
+          "recordingId": "apple_music:281116090",
+          "artist": "Boards of Canada",
+          "song": "Pete Standing Alone",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ac/79/88/ac798890-f944-ca0c-509e-a79067b70cc9/mzaf_6085567412892859555.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "065fd14946d594d6917e77ca88ce0b624d700992e3b3b6aaf99e65b61a00bcb3",
+          "playbackRate": 3
+        },
+        "metadataSha256": "852b8d9f3a43d737c1160001d2f654f6666cd94f7681e2373935a79aa9c85157",
+        "anchorRecordingId": "apple_music:281116029",
+        "anchorArtistName": "Boards of Canada",
+        "anchorTrackName": "An Eagle In Your Mind"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_techno",
+        "artist": "Boards of Canada",
+        "song": "Smokes Quantity",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/62/e8/df/62e8df1d-63d5-50b4-c489-58d469fc7f27/mzaf_13325440771360543715.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/b5/4c/c2/b54cc20d-03f5-f2c4-4a0d-9b51ad65af89/dj.txuslqgv.jpg/600x600bb.jpg",
+        "release_date": "1998-04-20",
+        "duration_sec": "187.32",
+        "artist_genre": "ambient techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/an-eagle-in-your-mind/281116024?i=281116029&uo=4",
+        "source_url": "https://music.apple.com/us/album/smokes-quantity/281116024?i=281116091&uo=4",
+        "recording_id": "apple_music:281116091",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_techno",
+        "artist": "Boards of Canada",
+        "song": "Smokes Quantity",
+        "recordingUrl": "https://music.apple.com/us/album/smokes-quantity/281116024?i=281116091&uo=4",
+        "recordingId": "apple_music:281116091",
+        "provider": "apple_music",
+        "appleTrackId": "281116091",
+        "releaseTitle": "Music Has the Right to Children",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/62/e8/df/62e8df1d-63d5-50b4-c489-58d469fc7f27/mzaf_13325440771360543715.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/an-eagle-in-your-mind/281116024?i=281116029&uo=4",
+        "evidenceLabel": "Music Has the Right to Children",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "281116024",
+        "appleArtistId": "2989314",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/smokes-quantity/281116024",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Boards of Canada"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:15:03.315Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/62/e8/df/62e8df1d-63d5-50b4-c489-58d469fc7f27/mzaf_13325440771360543715.plus.aac.p.m4a",
+          "sha256": "e9b926602dc50f095b029e3c659dfdce5718dccc979d2191eaa9f53d32544194",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a0ecb8bbf6e830d285089bec79257757c72d5bdb8c07f21b6fa6050a8ed21c1c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.365756175992735,
+          "checkedAt": "2026-12-18T05:15:03.315Z",
+          "recordingId": "apple_music:281116091",
+          "artist": "Boards of Canada",
+          "song": "Smokes Quantity",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/62/e8/df/62e8df1d-63d5-50b4-c489-58d469fc7f27/mzaf_13325440771360543715.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e25f455ddb5f41339af33db7de6925fa226dd47d9e82731fd0ed142793055e68",
+          "playbackRate": 3
+        },
+        "metadataSha256": "852b8d9f3a43d737c1160001d2f654f6666cd94f7681e2373935a79aa9c85157",
+        "anchorRecordingId": "apple_music:281116029",
+        "anchorArtistName": "Boards of Canada",
+        "anchorTrackName": "An Eagle In Your Mind"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_techno",
+        "artist": "Boards of Canada",
+        "song": "Open the Light",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ba/a1/69/baa16904-e992-7a60-aec7-1d1837642c31/mzaf_13243436013067542687.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/b5/4c/c2/b54cc20d-03f5-f2c4-4a0d-9b51ad65af89/dj.txuslqgv.jpg/600x600bb.jpg",
+        "release_date": "1998-04-20",
+        "duration_sec": "265.027",
+        "artist_genre": "ambient techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/an-eagle-in-your-mind/281116024?i=281116029&uo=4",
+        "source_url": "https://music.apple.com/us/album/open-the-light/281116024?i=281116092&uo=4",
+        "recording_id": "apple_music:281116092",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_techno",
+        "artist": "Boards of Canada",
+        "song": "Open the Light",
+        "recordingUrl": "https://music.apple.com/us/album/open-the-light/281116024?i=281116092&uo=4",
+        "recordingId": "apple_music:281116092",
+        "provider": "apple_music",
+        "appleTrackId": "281116092",
+        "releaseTitle": "Music Has the Right to Children",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ba/a1/69/baa16904-e992-7a60-aec7-1d1837642c31/mzaf_13243436013067542687.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/an-eagle-in-your-mind/281116024?i=281116029&uo=4",
+        "evidenceLabel": "Music Has the Right to Children",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "281116024",
+        "appleArtistId": "2989314",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/open-the-light/281116024",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Boards of Canada"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:16:36.518Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ba/a1/69/baa16904-e992-7a60-aec7-1d1837642c31/mzaf_13243436013067542687.plus.aac.p.m4a",
+          "sha256": "34b551d4207e8facd5e64ab039e6bdd7437e259fd348cda25c2212fe0a0ce546",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a0ecb8bbf6e830d285089bec79257757c72d5bdb8c07f21b6fa6050a8ed21c1c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.307646081031064,
+          "checkedAt": "2026-12-18T05:16:36.518Z",
+          "recordingId": "apple_music:281116092",
+          "artist": "Boards of Canada",
+          "song": "Open the Light",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ba/a1/69/baa16904-e992-7a60-aec7-1d1837642c31/mzaf_13243436013067542687.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0eb86cca2668417f1ddaf107cb38b03315788b1699024a00a2f2cc7bac547ef2",
+          "playbackRate": 3
+        },
+        "metadataSha256": "852b8d9f3a43d737c1160001d2f654f6666cd94f7681e2373935a79aa9c85157",
+        "anchorRecordingId": "apple_music:281116029",
+        "anchorArtistName": "Boards of Canada",
+        "anchorTrackName": "An Eagle In Your Mind"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_techno",
+        "artist": "Boards of Canada",
+        "song": "Happy Cycling",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/df/ac/84/dfac84a1-48af-bf99-4f8d-4e3a58df7eab/mzaf_15044770400802195945.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/b5/4c/c2/b54cc20d-03f5-f2c4-4a0d-9b51ad65af89/dj.txuslqgv.jpg/600x600bb.jpg",
+        "release_date": "1998-08-20",
+        "duration_sec": "472.52",
+        "artist_genre": "ambient techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/an-eagle-in-your-mind/281116024?i=281116029&uo=4",
+        "source_url": "https://music.apple.com/us/album/happy-cycling/281116024?i=281116096&uo=4",
+        "recording_id": "apple_music:281116096",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_techno",
+        "artist": "Boards of Canada",
+        "song": "Happy Cycling",
+        "recordingUrl": "https://music.apple.com/us/album/happy-cycling/281116024?i=281116096&uo=4",
+        "recordingId": "apple_music:281116096",
+        "provider": "apple_music",
+        "appleTrackId": "281116096",
+        "releaseTitle": "Music Has the Right to Children",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/df/ac/84/dfac84a1-48af-bf99-4f8d-4e3a58df7eab/mzaf_15044770400802195945.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/an-eagle-in-your-mind/281116024?i=281116029&uo=4",
+        "evidenceLabel": "Music Has the Right to Children",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "281116024",
+        "appleArtistId": "2989314",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/happy-cycling/281116024",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Boards of Canada"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:18:06.028Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/df/ac/84/dfac84a1-48af-bf99-4f8d-4e3a58df7eab/mzaf_15044770400802195945.plus.aac.p.m4a",
+          "sha256": "f16b98a601197495bf76491300d3dbea50667abc1906bf493c174540e8c15bd3",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a0ecb8bbf6e830d285089bec79257757c72d5bdb8c07f21b6fa6050a8ed21c1c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3750097930155363,
+          "checkedAt": "2026-12-18T05:18:06.028Z",
+          "recordingId": "apple_music:281116096",
+          "artist": "Boards of Canada",
+          "song": "Happy Cycling",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/df/ac/84/dfac84a1-48af-bf99-4f8d-4e3a58df7eab/mzaf_15044770400802195945.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "fe4864e77f31932e64cb7cc22564ef2bf10bbc4254e494bfe4a555fdc6a51e1c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "852b8d9f3a43d737c1160001d2f654f6666cd94f7681e2373935a79aa9c85157",
+        "anchorRecordingId": "apple_music:281116029",
+        "anchorArtistName": "Boards of Canada",
+        "anchorTrackName": "An Eagle In Your Mind"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_techno",
+        "artist": "Gas",
+        "song": "Gas 3",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a0/6e/a3/a06ea3ff-d6b4-a887-458a-683aadbe4c0e/mzaf_12034720558022990253.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/83/53/ad/8353adb0-7be8-36a0-effa-7f8918fe11d8/880319035326_cover.jpg/600x600bb.jpg",
+        "release_date": "2008-06-02",
+        "duration_sec": "500.893",
+        "artist_genre": "ambient techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/gas-2/282927378?i=282927447&uo=4",
+        "source_url": "https://music.apple.com/gb/album/gas-3/282927378?i=282927463&uo=4",
+        "recording_id": "apple_music:282927463",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_techno",
+        "artist": "Gas",
+        "song": "Gas 3",
+        "recordingUrl": "https://music.apple.com/gb/album/gas-3/282927378?i=282927463&uo=4",
+        "recordingId": "apple_music:282927463",
+        "provider": "apple_music",
+        "appleTrackId": "282927463",
+        "releaseTitle": "Nah und fern",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a0/6e/a3/a06ea3ff-d6b4-a887-458a-683aadbe4c0e/mzaf_12034720558022990253.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/gas-2/282927378?i=282927447&uo=4",
+        "evidenceLabel": "Nah und fern",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "282927378",
+        "appleArtistId": "1215088727",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/gas-3/282927378",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Gas"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:13.687Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a0/6e/a3/a06ea3ff-d6b4-a887-458a-683aadbe4c0e/mzaf_12034720558022990253.plus.aac.p.m4a",
+          "sha256": "220de9d0d8f12966bdd0f7c86053beea12e3c9a6b9e4bde10753fc52a2e74103",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000726,
+            "pcmBytes": 10584256
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "18b43ef4cf38029acc9195f26427ad09e498f1633692a8ff9cea782a1e5b4665",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.287349844005154,
+          "checkedAt": "2026-12-18T05:05:13.687Z",
+          "recordingId": "apple_music:282927463",
+          "artist": "Gas",
+          "song": "Gas 3",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a0/6e/a3/a06ea3ff-d6b4-a887-458a-683aadbe4c0e/mzaf_12034720558022990253.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "cb12a5c70ee03c9a146e625ae7729c01e3d2f012e8207942ae1e85fb2c9590a6",
+          "playbackRate": 3
+        },
+        "metadataSha256": "aa5242cce65f7f9289d56fa4390e738e357d17d1b62fa4df01d6f25921bfb4c3",
+        "anchorRecordingId": "apple_music:282927447",
+        "anchorArtistName": "Gas",
+        "anchorTrackName": "Gas 2"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_techno",
+        "artist": "Gas",
+        "song": "Gas 4",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8c/d4/71/8cd47193-83ac-b8be-5864-363337993a9c/mzaf_4245467753183423244.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/83/53/ad/8353adb0-7be8-36a0-effa-7f8918fe11d8/880319035326_cover.jpg/600x600bb.jpg",
+        "release_date": "2008-06-02",
+        "duration_sec": "710.187",
+        "artist_genre": "ambient techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/gas-2/282927378?i=282927447&uo=4",
+        "source_url": "https://music.apple.com/gb/album/gas-4/282927378?i=282927502&uo=4",
+        "recording_id": "apple_music:282927502",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_techno",
+        "artist": "Gas",
+        "song": "Gas 4",
+        "recordingUrl": "https://music.apple.com/gb/album/gas-4/282927378?i=282927502&uo=4",
+        "recordingId": "apple_music:282927502",
+        "provider": "apple_music",
+        "appleTrackId": "282927502",
+        "releaseTitle": "Nah und fern",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8c/d4/71/8cd47193-83ac-b8be-5864-363337993a9c/mzaf_4245467753183423244.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/gas-2/282927378?i=282927447&uo=4",
+        "evidenceLabel": "Nah und fern",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "282927378",
+        "appleArtistId": "1215088727",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/gas-4/282927378",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Gas"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:18:53.439Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8c/d4/71/8cd47193-83ac-b8be-5864-363337993a9c/mzaf_4245467753183423244.plus.aac.p.m4a",
+          "sha256": "8073bf3d2c26281605691c418a88b0c12eaf9a53fad373414b2fb8f746d887b0",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000726,
+            "pcmBytes": 10584256
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "18b43ef4cf38029acc9195f26427ad09e498f1633692a8ff9cea782a1e5b4665",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1839344209919433,
+          "checkedAt": "2026-12-18T05:18:53.439Z",
+          "recordingId": "apple_music:282927502",
+          "artist": "Gas",
+          "song": "Gas 4",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8c/d4/71/8cd47193-83ac-b8be-5864-363337993a9c/mzaf_4245467753183423244.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9b8abdcfe54740a34fe4e430321abb83ed7a49b4adf4bdb3cb81eb850cb84f7e",
+          "playbackRate": 3
+        },
+        "metadataSha256": "aa5242cce65f7f9289d56fa4390e738e357d17d1b62fa4df01d6f25921bfb4c3",
+        "anchorRecordingId": "apple_music:282927447",
+        "anchorArtistName": "Gas",
+        "anchorTrackName": "Gas 2"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_techno",
+        "artist": "Gas",
+        "song": "Zauberberg 2",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ef/a6/2a/efa62a52-db9e-6dc0-d92c-8bfb96574f34/mzaf_17631726481596505715.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/83/53/ad/8353adb0-7be8-36a0-effa-7f8918fe11d8/880319035326_cover.jpg/600x600bb.jpg",
+        "release_date": "2008-06-02",
+        "duration_sec": "849.707",
+        "artist_genre": "ambient techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/gas-2/282927378?i=282927447&uo=4",
+        "source_url": "https://music.apple.com/gb/album/zauberberg-2/282927378?i=282927607&uo=4",
+        "recording_id": "apple_music:282927607",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_techno",
+        "artist": "Gas",
+        "song": "Zauberberg 2",
+        "recordingUrl": "https://music.apple.com/gb/album/zauberberg-2/282927378?i=282927607&uo=4",
+        "recordingId": "apple_music:282927607",
+        "provider": "apple_music",
+        "appleTrackId": "282927607",
+        "releaseTitle": "Nah und fern",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ef/a6/2a/efa62a52-db9e-6dc0-d92c-8bfb96574f34/mzaf_17631726481596505715.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/gas-2/282927378?i=282927447&uo=4",
+        "evidenceLabel": "Nah und fern",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "282927378",
+        "appleArtistId": "1215088727",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/zauberberg-2/282927378",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Gas"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:12.716Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ef/a6/2a/efa62a52-db9e-6dc0-d92c-8bfb96574f34/mzaf_17631726481596505715.plus.aac.p.m4a",
+          "sha256": "d246c5e899cd44ecacddd7cb606783aa98a8836575e933ed19aaa01ace28dfe9",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000726,
+            "pcmBytes": 10584256
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "18b43ef4cf38029acc9195f26427ad09e498f1633692a8ff9cea782a1e5b4665",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.293477912029818,
+          "checkedAt": "2026-12-18T05:01:12.716Z",
+          "recordingId": "apple_music:282927607",
+          "artist": "Gas",
+          "song": "Zauberberg 2",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ef/a6/2a/efa62a52-db9e-6dc0-d92c-8bfb96574f34/mzaf_17631726481596505715.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5b84df282c817550260f06e325c15223a94d0f259a66bd6cda87641d5cf94674",
+          "playbackRate": 3
+        },
+        "metadataSha256": "aa5242cce65f7f9289d56fa4390e738e357d17d1b62fa4df01d6f25921bfb4c3",
+        "anchorRecordingId": "apple_music:282927447",
+        "anchorArtistName": "Gas",
+        "anchorTrackName": "Gas 2"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_techno",
+        "artist": "Gas",
+        "song": "Zauberberg 3",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0f/34/bd/0f34bd55-09c3-0ecf-c5e0-3d234e3181be/mzaf_15617801897071450772.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/83/53/ad/8353adb0-7be8-36a0-effa-7f8918fe11d8/880319035326_cover.jpg/600x600bb.jpg",
+        "release_date": "2008-06-02",
+        "duration_sec": "767.107",
+        "artist_genre": "ambient techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/gas-2/282927378?i=282927447&uo=4",
+        "source_url": "https://music.apple.com/gb/album/zauberberg-3/282927378?i=282927614&uo=4",
+        "recording_id": "apple_music:282927614",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_techno",
+        "artist": "Gas",
+        "song": "Zauberberg 3",
+        "recordingUrl": "https://music.apple.com/gb/album/zauberberg-3/282927378?i=282927614&uo=4",
+        "recordingId": "apple_music:282927614",
+        "provider": "apple_music",
+        "appleTrackId": "282927614",
+        "releaseTitle": "Nah und fern",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0f/34/bd/0f34bd55-09c3-0ecf-c5e0-3d234e3181be/mzaf_15617801897071450772.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/gas-2/282927378?i=282927447&uo=4",
+        "evidenceLabel": "Nah und fern",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "282927378",
+        "appleArtistId": "1215088727",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/zauberberg-3/282927378",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Gas"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:14:54.134Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0f/34/bd/0f34bd55-09c3-0ecf-c5e0-3d234e3181be/mzaf_15617801897071450772.plus.aac.p.m4a",
+          "sha256": "4e7f45a1515294fcf4b99f506957841e453a60639658dde900e8aa0c23ef139b",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000726,
+            "pcmBytes": 10584256
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "18b43ef4cf38029acc9195f26427ad09e498f1633692a8ff9cea782a1e5b4665",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.26695764898491,
+          "checkedAt": "2026-12-18T05:14:54.134Z",
+          "recordingId": "apple_music:282927614",
+          "artist": "Gas",
+          "song": "Zauberberg 3",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0f/34/bd/0f34bd55-09c3-0ecf-c5e0-3d234e3181be/mzaf_15617801897071450772.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8ff74b2084e5e7743ff8a6db48824e2cbfe0d623ea37f34ac254c9831ea80fcd",
+          "playbackRate": 3
+        },
+        "metadataSha256": "aa5242cce65f7f9289d56fa4390e738e357d17d1b62fa4df01d6f25921bfb4c3",
+        "anchorRecordingId": "apple_music:282927447",
+        "anchorArtistName": "Gas",
+        "anchorTrackName": "Gas 2"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_techno",
+        "artist": "Gas",
+        "song": "Zauberberg 4",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/20/23/cb/2023cb85-b88d-e514-55c9-ae161757a329/mzaf_12440353358512833564.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/83/53/ad/8353adb0-7be8-36a0-effa-7f8918fe11d8/880319035326_cover.jpg/600x600bb.jpg",
+        "release_date": "2008-06-02",
+        "duration_sec": "359.68",
+        "artist_genre": "ambient techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/gas-2/282927378?i=282927447&uo=4",
+        "source_url": "https://music.apple.com/gb/album/zauberberg-4/282927378?i=282927616&uo=4",
+        "recording_id": "apple_music:282927616",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_techno",
+        "artist": "Gas",
+        "song": "Zauberberg 4",
+        "recordingUrl": "https://music.apple.com/gb/album/zauberberg-4/282927378?i=282927616&uo=4",
+        "recordingId": "apple_music:282927616",
+        "provider": "apple_music",
+        "appleTrackId": "282927616",
+        "releaseTitle": "Nah und fern",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/20/23/cb/2023cb85-b88d-e514-55c9-ae161757a329/mzaf_12440353358512833564.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/gas-2/282927378?i=282927447&uo=4",
+        "evidenceLabel": "Nah und fern",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "282927378",
+        "appleArtistId": "1215088727",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/zauberberg-4/282927378",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Gas"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:17:55.894Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/20/23/cb/2023cb85-b88d-e514-55c9-ae161757a329/mzaf_12440353358512833564.plus.aac.p.m4a",
+          "sha256": "b86832c5d057b2aee8e6345c730d517bce2c95b02e9c4f855b38fba826ff1302",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000726,
+            "pcmBytes": 10584256
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "18b43ef4cf38029acc9195f26427ad09e498f1633692a8ff9cea782a1e5b4665",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.303445704980975,
+          "checkedAt": "2026-12-18T05:17:55.894Z",
+          "recordingId": "apple_music:282927616",
+          "artist": "Gas",
+          "song": "Zauberberg 4",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/20/23/cb/2023cb85-b88d-e514-55c9-ae161757a329/mzaf_12440353358512833564.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3cd407f1516f779845b066a25a2e89683c2651e748875b93d82945d559d0b587",
+          "playbackRate": 3
+        },
+        "metadataSha256": "aa5242cce65f7f9289d56fa4390e738e357d17d1b62fa4df01d6f25921bfb4c3",
+        "anchorRecordingId": "apple_music:282927447",
+        "anchorArtistName": "Gas",
+        "anchorTrackName": "Gas 2"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_techno",
+        "artist": "Gas",
+        "song": "Königsforst 3",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/32/ff/61/32ff61d6-6604-fdfb-f1f1-87299f62ba04/mzaf_3724498472901749427.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/83/53/ad/8353adb0-7be8-36a0-effa-7f8918fe11d8/880319035326_cover.jpg/600x600bb.jpg",
+        "release_date": "2008-06-02",
+        "duration_sec": "541.68",
+        "artist_genre": "ambient techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/gas-2/282927378?i=282927447&uo=4",
+        "source_url": "https://music.apple.com/gb/album/k%C3%B6nigsforst-3/282927378?i=282927697&uo=4",
+        "recording_id": "apple_music:282927697",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_techno",
+        "artist": "Gas",
+        "song": "Königsforst 3",
+        "recordingUrl": "https://music.apple.com/gb/album/k%C3%B6nigsforst-3/282927378?i=282927697&uo=4",
+        "recordingId": "apple_music:282927697",
+        "provider": "apple_music",
+        "appleTrackId": "282927697",
+        "releaseTitle": "Nah und fern",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/32/ff/61/32ff61d6-6604-fdfb-f1f1-87299f62ba04/mzaf_3724498472901749427.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/gas-2/282927378?i=282927447&uo=4",
+        "evidenceLabel": "Nah und fern",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "282927378",
+        "appleArtistId": "1215088727",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/k%C3%B6nigsforst-3/282927378",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Gas"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:04.992Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/32/ff/61/32ff61d6-6604-fdfb-f1f1-87299f62ba04/mzaf_3724498472901749427.plus.aac.p.m4a",
+          "sha256": "cb979626f918849b9b1bf4e4c0a33351fd190bfafd83172ed3f4c2cfd98db0f9",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000726,
+            "pcmBytes": 10584256
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "18b43ef4cf38029acc9195f26427ad09e498f1633692a8ff9cea782a1e5b4665",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.7800460980092034,
+          "checkedAt": "2026-12-18T05:13:04.992Z",
+          "recordingId": "apple_music:282927697",
+          "artist": "Gas",
+          "song": "Königsforst 3",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/32/ff/61/32ff61d6-6604-fdfb-f1f1-87299f62ba04/mzaf_3724498472901749427.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "04c1fee97a4836f21ae3930d2c929f663f746cca3e6f582d55da4890eb1b3132",
+          "playbackRate": 3
+        },
+        "metadataSha256": "aa5242cce65f7f9289d56fa4390e738e357d17d1b62fa4df01d6f25921bfb4c3",
+        "anchorRecordingId": "apple_music:282927447",
+        "anchorArtistName": "Gas",
+        "anchorTrackName": "Gas 2"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_techno",
+        "artist": "Gas",
+        "song": "Königsforst 4",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/39/5f/1b/395f1be4-ab7a-2757-9334-c0a5ae141bb5/mzaf_6208275354139946818.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/83/53/ad/8353adb0-7be8-36a0-effa-7f8918fe11d8/880319035326_cover.jpg/600x600bb.jpg",
+        "release_date": "2008-06-02",
+        "duration_sec": "392.88",
+        "artist_genre": "ambient techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/gas-2/282927378?i=282927447&uo=4",
+        "source_url": "https://music.apple.com/gb/album/k%C3%B6nigsforst-4/282927378?i=282927698&uo=4",
+        "recording_id": "apple_music:282927698",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_techno",
+        "artist": "Gas",
+        "song": "Königsforst 4",
+        "recordingUrl": "https://music.apple.com/gb/album/k%C3%B6nigsforst-4/282927378?i=282927698&uo=4",
+        "recordingId": "apple_music:282927698",
+        "provider": "apple_music",
+        "appleTrackId": "282927698",
+        "releaseTitle": "Nah und fern",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/39/5f/1b/395f1be4-ab7a-2757-9334-c0a5ae141bb5/mzaf_6208275354139946818.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/gas-2/282927378?i=282927447&uo=4",
+        "evidenceLabel": "Nah und fern",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "282927378",
+        "appleArtistId": "1215088727",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/k%C3%B6nigsforst-4/282927378",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Gas"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:16:29.071Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/39/5f/1b/395f1be4-ab7a-2757-9334-c0a5ae141bb5/mzaf_6208275354139946818.plus.aac.p.m4a",
+          "sha256": "d723cf455da271a128bc257aeba2fe252fec2e80ab82e2c394658b9e2071bc9a",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000726,
+            "pcmBytes": 10584256
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "18b43ef4cf38029acc9195f26427ad09e498f1633692a8ff9cea782a1e5b4665",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.117573120996881,
+          "checkedAt": "2026-12-18T05:16:29.071Z",
+          "recordingId": "apple_music:282927698",
+          "artist": "Gas",
+          "song": "Königsforst 4",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/39/5f/1b/395f1be4-ab7a-2757-9334-c0a5ae141bb5/mzaf_6208275354139946818.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c8fea5c634bdb0e677a3c2b996c6d5db1714262090fd10bfb7927542e4346340",
+          "playbackRate": 3
+        },
+        "metadataSha256": "aa5242cce65f7f9289d56fa4390e738e357d17d1b62fa4df01d6f25921bfb4c3",
+        "anchorRecordingId": "apple_music:282927447",
+        "anchorArtistName": "Gas",
+        "anchorTrackName": "Gas 2"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_techno",
+        "artist": "Gas",
+        "song": "Pop 2",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1c/40/d9/1c40d99c-bee1-5159-0687-8f968373d475/mzaf_2304805916527525518.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/83/53/ad/8353adb0-7be8-36a0-effa-7f8918fe11d8/880319035326_cover.jpg/600x600bb.jpg",
+        "release_date": "2000-03-28",
+        "duration_sec": "516.533",
+        "artist_genre": "ambient techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/gas-2/282927378?i=282927447&uo=4",
+        "source_url": "https://music.apple.com/gb/album/pop-2/282927378?i=282927702&uo=4",
+        "recording_id": "apple_music:282927702",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_techno",
+        "artist": "Gas",
+        "song": "Pop 2",
+        "recordingUrl": "https://music.apple.com/gb/album/pop-2/282927378?i=282927702&uo=4",
+        "recordingId": "apple_music:282927702",
+        "provider": "apple_music",
+        "appleTrackId": "282927702",
+        "releaseTitle": "Nah und fern",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1c/40/d9/1c40d99c-bee1-5159-0687-8f968373d475/mzaf_2304805916527525518.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/gas-2/282927378?i=282927447&uo=4",
+        "evidenceLabel": "Nah und fern",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "282927378",
+        "appleArtistId": "1215088727",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/pop-2/282927378",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Gas"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:34:40.423Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1c/40/d9/1c40d99c-bee1-5159-0687-8f968373d475/mzaf_2304805916527525518.plus.aac.p.m4a",
+          "sha256": "3b85da923f434b43346e91bbe5aba001c9de516c9e512b22bc9872ff17a3c0c6",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000726,
+            "pcmBytes": 5296224
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "18b43ef4cf38029acc9195f26427ad09e498f1633692a8ff9cea782a1e5b4665",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.4010361559908535,
+          "checkedAt": "2026-12-18T04:34:40.423Z",
+          "recordingId": "apple_music:282927702",
+          "artist": "Gas",
+          "song": "Pop 2",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1c/40/d9/1c40d99c-bee1-5159-0687-8f968373d475/mzaf_2304805916527525518.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c474df1cba1ac33a610fb5233dbb47dad1dd5a2139644ddd892dd8465e361ffb",
+          "playbackRate": 3
+        },
+        "metadataSha256": "aa5242cce65f7f9289d56fa4390e738e357d17d1b62fa4df01d6f25921bfb4c3",
+        "anchorRecordingId": "apple_music:282927447",
+        "anchorArtistName": "Gas",
+        "anchorTrackName": "Gas 2"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_techno",
+        "artist": "Gas",
+        "song": "Pop 3",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/11/96/c1/1196c15c-c14a-3c38-5f97-7bcd5ccc5ec1/mzaf_2721326616353828076.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/83/53/ad/8353adb0-7be8-36a0-effa-7f8918fe11d8/880319035326_cover.jpg/600x600bb.jpg",
+        "release_date": "2008-06-02",
+        "duration_sec": "446.107",
+        "artist_genre": "ambient techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/gas-2/282927378?i=282927447&uo=4",
+        "source_url": "https://music.apple.com/gb/album/pop-3/282927378?i=282927703&uo=4",
+        "recording_id": "apple_music:282927703",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_techno",
+        "artist": "Gas",
+        "song": "Pop 3",
+        "recordingUrl": "https://music.apple.com/gb/album/pop-3/282927378?i=282927703&uo=4",
+        "recordingId": "apple_music:282927703",
+        "provider": "apple_music",
+        "appleTrackId": "282927703",
+        "releaseTitle": "Nah und fern",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/11/96/c1/1196c15c-c14a-3c38-5f97-7bcd5ccc5ec1/mzaf_2721326616353828076.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/gas-2/282927378?i=282927447&uo=4",
+        "evidenceLabel": "Nah und fern",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "282927378",
+        "appleArtistId": "1215088727",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/pop-3/282927378",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Gas"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:09:02.852Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/11/96/c1/1196c15c-c14a-3c38-5f97-7bcd5ccc5ec1/mzaf_2721326616353828076.plus.aac.p.m4a",
+          "sha256": "3df4fa9ca8f1c201ecc82dc66869de39bc4a128c9bd4ba6456449b9156836854",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000726,
+            "pcmBytes": 10584256
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "18b43ef4cf38029acc9195f26427ad09e498f1633692a8ff9cea782a1e5b4665",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3910263909785052,
+          "checkedAt": "2026-12-18T05:09:02.852Z",
+          "recordingId": "apple_music:282927703",
+          "artist": "Gas",
+          "song": "Pop 3",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/11/96/c1/1196c15c-c14a-3c38-5f97-7bcd5ccc5ec1/mzaf_2721326616353828076.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b594fc7c08524908deec1b0aaa8cf80b46a7a36c0102f2a81d37d4458a3e0f2a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "aa5242cce65f7f9289d56fa4390e738e357d17d1b62fa4df01d6f25921bfb4c3",
+        "anchorRecordingId": "apple_music:282927447",
+        "anchorArtistName": "Gas",
+        "anchorTrackName": "Gas 2"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_techno",
+        "artist": "B12",
+        "song": "Mondrin",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a0/bf/02/a0bf020b-00b6-2b50-52eb-b7bd15505992/mzaf_13647872506283056390.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/65/1d/90/mzi.lpjwwuut.jpg/600x600bb.jpg",
+        "release_date": "1993-03-29",
+        "duration_sec": "401.973",
+        "artist_genre": "ambient techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/telefone-529/305130854?i=305130873&uo=4",
+        "source_url": "https://music.apple.com/us/album/mondrin/305130854?i=305130857&uo=4",
+        "recording_id": "apple_music:305130857",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_techno",
+        "artist": "B12",
+        "song": "Mondrin",
+        "recordingUrl": "https://music.apple.com/us/album/mondrin/305130854?i=305130857&uo=4",
+        "recordingId": "apple_music:305130857",
+        "provider": "apple_music",
+        "appleTrackId": "305130857",
+        "releaseTitle": "Electro Soma",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a0/bf/02/a0bf020b-00b6-2b50-52eb-b7bd15505992/mzaf_13647872506283056390.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/telefone-529/305130854?i=305130873&uo=4",
+        "evidenceLabel": "Electro Soma",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "305130854",
+        "appleArtistId": "170792232",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/mondrin/305130854",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "B12"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:34:53.346Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a0/bf/02/a0bf020b-00b6-2b50-52eb-b7bd15505992/mzaf_13647872506283056390.plus.aac.p.m4a",
+          "sha256": "402fa070a5deb740f32fbc5a175e21eab29807b22fd995c88f4880cfdc458d29",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "50df4035003517368927169fcda26070f84ebbe350935943675d274003ae2890",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.271512372995448,
+          "checkedAt": "2026-12-18T04:34:53.346Z",
+          "recordingId": "apple_music:305130857",
+          "artist": "B12",
+          "song": "Mondrin",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a0/bf/02/a0bf020b-00b6-2b50-52eb-b7bd15505992/mzaf_13647872506283056390.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "91bf81ba82b576105869d0b4f609af98b3fa3d914e6cc162f38cc60335dde8ec",
+          "playbackRate": 3
+        },
+        "metadataSha256": "64ee226c4e90144b8cdd42f3090be1ea17279c135ae2d3c7f966f46629903196",
+        "anchorRecordingId": "apple_music:305130873",
+        "anchorArtistName": "B12",
+        "anchorTrackName": "Telefone 529"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_techno",
+        "artist": "B12",
+        "song": "Obsessed",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bf/bb/ec/bfbbecd2-c12a-5354-0478-c39c3d5c406d/mzaf_7468146718407066394.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/65/1d/90/mzi.lpjwwuut.jpg/600x600bb.jpg",
+        "release_date": "1993-03-29",
+        "duration_sec": "348.427",
+        "artist_genre": "ambient techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/telefone-529/305130854?i=305130873&uo=4",
+        "source_url": "https://music.apple.com/us/album/obsessed/305130854?i=305130858&uo=4",
+        "recording_id": "apple_music:305130858",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_techno",
+        "artist": "B12",
+        "song": "Obsessed",
+        "recordingUrl": "https://music.apple.com/us/album/obsessed/305130854?i=305130858&uo=4",
+        "recordingId": "apple_music:305130858",
+        "provider": "apple_music",
+        "appleTrackId": "305130858",
+        "releaseTitle": "Electro Soma",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bf/bb/ec/bfbbecd2-c12a-5354-0478-c39c3d5c406d/mzaf_7468146718407066394.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/telefone-529/305130854?i=305130873&uo=4",
+        "evidenceLabel": "Electro Soma",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "305130854",
+        "appleArtistId": "170792232",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/obsessed/305130854",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "B12"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:16.727Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bf/bb/ec/bfbbecd2-c12a-5354-0478-c39c3d5c406d/mzaf_7468146718407066394.plus.aac.p.m4a",
+          "sha256": "b74dcef0fe48856d877877c33f1863a287022562e7e05e4dd6090ea7b7c510c2",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "50df4035003517368927169fcda26070f84ebbe350935943675d274003ae2890",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.284610736016908,
+          "checkedAt": "2026-12-18T05:01:16.727Z",
+          "recordingId": "apple_music:305130858",
+          "artist": "B12",
+          "song": "Obsessed",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bf/bb/ec/bfbbecd2-c12a-5354-0478-c39c3d5c406d/mzaf_7468146718407066394.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "bd9bb75e17d8fb8581ad4c288cb14e714f373115bf50463a20c1c498a11aaafc",
+          "playbackRate": 3
+        },
+        "metadataSha256": "64ee226c4e90144b8cdd42f3090be1ea17279c135ae2d3c7f966f46629903196",
+        "anchorRecordingId": "apple_music:305130873",
+        "anchorArtistName": "B12",
+        "anchorTrackName": "Telefone 529"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_techno",
+        "artist": "B12",
+        "song": "Bio Dimension",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/52/c3/0e/52c30ed9-6788-1ea0-723c-1df858371609/mzaf_15657963363052972557.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/65/1d/90/mzi.lpjwwuut.jpg/600x600bb.jpg",
+        "release_date": "1993-03-29",
+        "duration_sec": "353.8",
+        "artist_genre": "ambient techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/telefone-529/305130854?i=305130873&uo=4",
+        "source_url": "https://music.apple.com/us/album/bio-dimension/305130854?i=305130859&uo=4",
+        "recording_id": "apple_music:305130859",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_techno",
+        "artist": "B12",
+        "song": "Bio Dimension",
+        "recordingUrl": "https://music.apple.com/us/album/bio-dimension/305130854?i=305130859&uo=4",
+        "recordingId": "apple_music:305130859",
+        "provider": "apple_music",
+        "appleTrackId": "305130859",
+        "releaseTitle": "Electro Soma",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/52/c3/0e/52c30ed9-6788-1ea0-723c-1df858371609/mzaf_15657963363052972557.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/telefone-529/305130854?i=305130873&uo=4",
+        "evidenceLabel": "Electro Soma",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "305130854",
+        "appleArtistId": "170792232",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/bio-dimension/305130854",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "B12"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:17.453Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/52/c3/0e/52c30ed9-6788-1ea0-723c-1df858371609/mzaf_15657963363052972557.plus.aac.p.m4a",
+          "sha256": "ed0132722a7c95271809c6086c471453a4b38563c6591bf1a1ca4f62ffec42e5",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "50df4035003517368927169fcda26070f84ebbe350935943675d274003ae2890",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2332833679696416,
+          "checkedAt": "2026-12-18T05:05:17.453Z",
+          "recordingId": "apple_music:305130859",
+          "artist": "B12",
+          "song": "Bio Dimension",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/52/c3/0e/52c30ed9-6788-1ea0-723c-1df858371609/mzaf_15657963363052972557.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "60848d8ee35dd63f7595c238b348d6a00077d756654490a570ed4c369301528d",
+          "playbackRate": 3
+        },
+        "metadataSha256": "3b7c0843baf7434aee3dbedb63ad047d1d37e818c0f2a8e737da74bef008b058",
+        "anchorRecordingId": "apple_music:305130873",
+        "anchorArtistName": "B12",
+        "anchorTrackName": "Telefone 529"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_techno",
+        "artist": "B12",
+        "song": "Basic Emotion",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/25/d0/77/25d077c1-b3c9-e074-009e-42f4c7a240ef/mzaf_4131629344082353348.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/65/1d/90/mzi.lpjwwuut.jpg/600x600bb.jpg",
+        "release_date": "1993-03-29",
+        "duration_sec": "291.267",
+        "artist_genre": "ambient techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/telefone-529/305130854?i=305130873&uo=4",
+        "source_url": "https://music.apple.com/us/album/basic-emotion/305130854?i=305130860&uo=4",
+        "recording_id": "apple_music:305130860",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_techno",
+        "artist": "B12",
+        "song": "Basic Emotion",
+        "recordingUrl": "https://music.apple.com/us/album/basic-emotion/305130854?i=305130860&uo=4",
+        "recordingId": "apple_music:305130860",
+        "provider": "apple_music",
+        "appleTrackId": "305130860",
+        "releaseTitle": "Electro Soma",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/25/d0/77/25d077c1-b3c9-e074-009e-42f4c7a240ef/mzaf_4131629344082353348.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/telefone-529/305130854?i=305130873&uo=4",
+        "evidenceLabel": "Electro Soma",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "305130854",
+        "appleArtistId": "170792232",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/basic-emotion/305130854",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "B12"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:09:08.260Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/25/d0/77/25d077c1-b3c9-e074-009e-42f4c7a240ef/mzaf_4131629344082353348.plus.aac.p.m4a",
+          "sha256": "4bf5ea8e1a1f32bfdaef650c02ed675d78a72e9fe1f4f79c9a69da0c72ee64b6",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "50df4035003517368927169fcda26070f84ebbe350935943675d274003ae2890",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.328026473012652,
+          "checkedAt": "2026-12-18T05:09:08.260Z",
+          "recordingId": "apple_music:305130860",
+          "artist": "B12",
+          "song": "Basic Emotion",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/25/d0/77/25d077c1-b3c9-e074-009e-42f4c7a240ef/mzaf_4131629344082353348.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "62ff89c8c688c8a38d8a4dcd2459368b61bc7fc6ede5666986a4d611bb6c5995",
+          "playbackRate": 3
+        },
+        "metadataSha256": "64ee226c4e90144b8cdd42f3090be1ea17279c135ae2d3c7f966f46629903196",
+        "anchorRecordingId": "apple_music:305130873",
+        "anchorArtistName": "B12",
+        "anchorTrackName": "Telefone 529"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_techno",
+        "artist": "B12",
+        "song": "Metropolis",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0d/8f/de/0d8fde5e-d5fa-b0a3-ba66-71df9845b50d/mzaf_3959659257466407350.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/65/1d/90/mzi.lpjwwuut.jpg/600x600bb.jpg",
+        "release_date": "1993-03-29",
+        "duration_sec": "296.467",
+        "artist_genre": "ambient techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/telefone-529/305130854?i=305130873&uo=4",
+        "source_url": "https://music.apple.com/us/album/metropolis/305130854?i=305130861&uo=4",
+        "recording_id": "apple_music:305130861",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_techno",
+        "artist": "B12",
+        "song": "Metropolis",
+        "recordingUrl": "https://music.apple.com/us/album/metropolis/305130854?i=305130861&uo=4",
+        "recordingId": "apple_music:305130861",
+        "provider": "apple_music",
+        "appleTrackId": "305130861",
+        "releaseTitle": "Electro Soma",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0d/8f/de/0d8fde5e-d5fa-b0a3-ba66-71df9845b50d/mzaf_3959659257466407350.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/telefone-529/305130854?i=305130873&uo=4",
+        "evidenceLabel": "Electro Soma",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "305130854",
+        "appleArtistId": "170792232",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/metropolis/305130854",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "B12"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:09.110Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0d/8f/de/0d8fde5e-d5fa-b0a3-ba66-71df9845b50d/mzaf_3959659257466407350.plus.aac.p.m4a",
+          "sha256": "07d4d4534f729f6de1a498b910a8562efeaf10cb8e960628c53e083028679ab4",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "50df4035003517368927169fcda26070f84ebbe350935943675d274003ae2890",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3189589249874953,
+          "checkedAt": "2026-12-18T05:13:09.110Z",
+          "recordingId": "apple_music:305130861",
+          "artist": "B12",
+          "song": "Metropolis",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0d/8f/de/0d8fde5e-d5fa-b0a3-ba66-71df9845b50d/mzaf_3959659257466407350.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "86a13854f04b1a5e71f5a1e5ee89909ab7ddf066a4911f4fcacf2a0a3ec59f3b",
+          "playbackRate": 3
+        },
+        "metadataSha256": "64ee226c4e90144b8cdd42f3090be1ea17279c135ae2d3c7f966f46629903196",
+        "anchorRecordingId": "apple_music:305130873",
+        "anchorArtistName": "B12",
+        "anchorTrackName": "Telefone 529"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_techno",
+        "artist": "B12",
+        "song": "Obtuse",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1e/a3/64/1ea36443-7a1e-0fc0-ff1c-a9084fc056c6/mzaf_9273976444206291114.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/65/1d/90/mzi.lpjwwuut.jpg/600x600bb.jpg",
+        "release_date": "1993-03-29",
+        "duration_sec": "442.507",
+        "artist_genre": "ambient techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/telefone-529/305130854?i=305130873&uo=4",
+        "source_url": "https://music.apple.com/us/album/obtuse/305130854?i=305130862&uo=4",
+        "recording_id": "apple_music:305130862",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_techno",
+        "artist": "B12",
+        "song": "Obtuse",
+        "recordingUrl": "https://music.apple.com/us/album/obtuse/305130854?i=305130862&uo=4",
+        "recordingId": "apple_music:305130862",
+        "provider": "apple_music",
+        "appleTrackId": "305130862",
+        "releaseTitle": "Electro Soma",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1e/a3/64/1ea36443-7a1e-0fc0-ff1c-a9084fc056c6/mzaf_9273976444206291114.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/telefone-529/305130854?i=305130873&uo=4",
+        "evidenceLabel": "Electro Soma",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "305130854",
+        "appleArtistId": "170792232",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/obtuse/305130854",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "B12"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:14:58.734Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1e/a3/64/1ea36443-7a1e-0fc0-ff1c-a9084fc056c6/mzaf_9273976444206291114.plus.aac.p.m4a",
+          "sha256": "51db46d6156ecbc515849fdae4475372177b7d4dba3ad0da56f19dd1f438a1e7",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "50df4035003517368927169fcda26070f84ebbe350935943675d274003ae2890",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.143118925982938,
+          "checkedAt": "2026-12-18T05:14:58.734Z",
+          "recordingId": "apple_music:305130862",
+          "artist": "B12",
+          "song": "Obtuse",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1e/a3/64/1ea36443-7a1e-0fc0-ff1c-a9084fc056c6/mzaf_9273976444206291114.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c99646e55540b53a83bacf33796ce39541955a12e57790dd74c0dffc2c817f7f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "64ee226c4e90144b8cdd42f3090be1ea17279c135ae2d3c7f966f46629903196",
+        "anchorRecordingId": "apple_music:305130873",
+        "anchorArtistName": "B12",
+        "anchorTrackName": "Telefone 529"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_techno",
+        "artist": "B12",
+        "song": "Debris",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/31/9e/68/319e68ac-2f0c-7a9e-ee56-f2c19febeca1/mzaf_12769761722580843254.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/65/1d/90/mzi.lpjwwuut.jpg/600x600bb.jpg",
+        "release_date": "1993-03-29",
+        "duration_sec": "519.227",
+        "artist_genre": "ambient techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/telefone-529/305130854?i=305130873&uo=4",
+        "source_url": "https://music.apple.com/us/album/debris/305130854?i=305130872&uo=4",
+        "recording_id": "apple_music:305130872",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_techno",
+        "artist": "B12",
+        "song": "Debris",
+        "recordingUrl": "https://music.apple.com/us/album/debris/305130854?i=305130872&uo=4",
+        "recordingId": "apple_music:305130872",
+        "provider": "apple_music",
+        "appleTrackId": "305130872",
+        "releaseTitle": "Electro Soma",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/31/9e/68/319e68ac-2f0c-7a9e-ee56-f2c19febeca1/mzaf_12769761722580843254.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/telefone-529/305130854?i=305130873&uo=4",
+        "evidenceLabel": "Electro Soma",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "305130854",
+        "appleArtistId": "170792232",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/debris/305130854",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "B12"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:16:32.700Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/31/9e/68/319e68ac-2f0c-7a9e-ee56-f2c19febeca1/mzaf_12769761722580843254.plus.aac.p.m4a",
+          "sha256": "55d4961159b8c0818b6ff8db8f547428b7fcb666f03e9ca09c7d264c4c9d76db",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "50df4035003517368927169fcda26070f84ebbe350935943675d274003ae2890",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.133367278015592,
+          "checkedAt": "2026-12-18T05:16:32.700Z",
+          "recordingId": "apple_music:305130872",
+          "artist": "B12",
+          "song": "Debris",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/31/9e/68/319e68ac-2f0c-7a9e-ee56-f2c19febeca1/mzaf_12769761722580843254.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "bbe0e69d7b371d02f63784965dc5459ff026d50d0621bea409f10b09a81645e4",
+          "playbackRate": 3
+        },
+        "metadataSha256": "64ee226c4e90144b8cdd42f3090be1ea17279c135ae2d3c7f966f46629903196",
+        "anchorRecordingId": "apple_music:305130873",
+        "anchorArtistName": "B12",
+        "anchorTrackName": "Telefone 529"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_techno",
+        "artist": "B12",
+        "song": "Satori",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/33/f8/a2/33f8a26d-4f04-39be-7365-91e4df0afa5a/mzaf_8905689612009505241.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/65/1d/90/mzi.lpjwwuut.jpg/600x600bb.jpg",
+        "release_date": "1993-03-29",
+        "duration_sec": "349.507",
+        "artist_genre": "ambient techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/telefone-529/305130854?i=305130873&uo=4",
+        "source_url": "https://music.apple.com/us/album/satori/305130854?i=305130874&uo=4",
+        "recording_id": "apple_music:305130874",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_techno",
+        "artist": "B12",
+        "song": "Satori",
+        "recordingUrl": "https://music.apple.com/us/album/satori/305130854?i=305130874&uo=4",
+        "recordingId": "apple_music:305130874",
+        "provider": "apple_music",
+        "appleTrackId": "305130874",
+        "releaseTitle": "Electro Soma",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/33/f8/a2/33f8a26d-4f04-39be-7365-91e4df0afa5a/mzaf_8905689612009505241.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/telefone-529/305130854?i=305130873&uo=4",
+        "evidenceLabel": "Electro Soma",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "305130854",
+        "appleArtistId": "170792232",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/satori/305130854",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "B12"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:18:01.469Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/33/f8/a2/33f8a26d-4f04-39be-7365-91e4df0afa5a/mzaf_8905689612009505241.plus.aac.p.m4a",
+          "sha256": "f0b8d0ecf7fd304a4bcb073ff159e2cc23679114243cfab05d269c3aee933495",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "50df4035003517368927169fcda26070f84ebbe350935943675d274003ae2890",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.267055251974166,
+          "checkedAt": "2026-12-18T05:18:01.469Z",
+          "recordingId": "apple_music:305130874",
+          "artist": "B12",
+          "song": "Satori",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/33/f8/a2/33f8a26d-4f04-39be-7365-91e4df0afa5a/mzaf_8905689612009505241.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "96e31711f17975b1c6a1831bf072086c5cd9186a8c2fd8d8fea633ecb5710cff",
+          "playbackRate": 3
+        },
+        "metadataSha256": "64ee226c4e90144b8cdd42f3090be1ea17279c135ae2d3c7f966f46629903196",
+        "anchorRecordingId": "apple_music:305130873",
+        "anchorArtistName": "B12",
+        "anchorTrackName": "Telefone 529"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_techno",
+        "artist": "B12",
+        "song": "Static Emotion",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/29/45/79/294579da-a429-3d5c-be4e-0653872ccb26/mzaf_9858275493125492828.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/65/1d/90/mzi.lpjwwuut.jpg/600x600bb.jpg",
+        "release_date": "1993-03-29",
+        "duration_sec": "148.96",
+        "artist_genre": "ambient techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/telefone-529/305130854?i=305130873&uo=4",
+        "source_url": "https://music.apple.com/us/album/static-emotion/305130854?i=305130875&uo=4",
+        "recording_id": "apple_music:305130875",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_techno",
+        "artist": "B12",
+        "song": "Static Emotion",
+        "recordingUrl": "https://music.apple.com/us/album/static-emotion/305130854?i=305130875&uo=4",
+        "recordingId": "apple_music:305130875",
+        "provider": "apple_music",
+        "appleTrackId": "305130875",
+        "releaseTitle": "Electro Soma",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/29/45/79/294579da-a429-3d5c-be4e-0653872ccb26/mzaf_9858275493125492828.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/telefone-529/305130854?i=305130873&uo=4",
+        "evidenceLabel": "Electro Soma",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "305130854",
+        "appleArtistId": "170792232",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/static-emotion/305130854",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "B12"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:18:56.390Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/29/45/79/294579da-a429-3d5c-be4e-0653872ccb26/mzaf_9858275493125492828.plus.aac.p.m4a",
+          "sha256": "760a91532845043b60d851498032d0ee21d17dbf3b8a79583c643c6e3babcc11",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "50df4035003517368927169fcda26070f84ebbe350935943675d274003ae2890",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3447030159987223,
+          "checkedAt": "2026-12-18T05:18:56.390Z",
+          "recordingId": "apple_music:305130875",
+          "artist": "B12",
+          "song": "Static Emotion",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/29/45/79/294579da-a429-3d5c-be4e-0653872ccb26/mzaf_9858275493125492828.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "cba7138da260cd3affb1788f39ff87dab179a42a6bf20ff368d47bcba9818560",
+          "playbackRate": 3
+        },
+        "metadataSha256": "64ee226c4e90144b8cdd42f3090be1ea17279c135ae2d3c7f966f46629903196",
+        "anchorRecordingId": "apple_music:305130873",
+        "anchorArtistName": "B12",
+        "anchorTrackName": "Telefone 529"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_techno",
+        "artist": "The Future Sound of London",
+        "song": "While Others Cry",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/11/ba/2c/11ba2c44-ba0a-a946-0c48-b0c94c0ea52a/mzaf_5702987140938322635.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/88/91/9c/88919c84-f787-2339-f1a4-376d7c3eb4bc/mzi.llbibfjj.jpg/600x600bb.jpg",
+        "release_date": "1991-01-01",
+        "duration_sec": "327.933",
+        "artist_genre": "ambient techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/calcium/307988427?i=307988440&uo=4",
+        "source_url": "https://music.apple.com/us/album/while-others-cry/307988427?i=307988439&uo=4",
+        "recording_id": "apple_music:307988439",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_techno",
+        "artist": "The Future Sound of London",
+        "song": "While Others Cry",
+        "recordingUrl": "https://music.apple.com/us/album/while-others-cry/307988427?i=307988439&uo=4",
+        "recordingId": "apple_music:307988439",
+        "provider": "apple_music",
+        "appleTrackId": "307988439",
+        "releaseTitle": "Accelerator",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/11/ba/2c/11ba2c44-ba0a-a946-0c48-b0c94c0ea52a/mzaf_5702987140938322635.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/calcium/307988427?i=307988440&uo=4",
+        "evidenceLabel": "Accelerator",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "307988427",
+        "appleArtistId": "6851631",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/while-others-cry/307988427",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "The Future Sound of London"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:35:00.478Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/11/ba/2c/11ba2c44-ba0a-a946-0c48-b0c94c0ea52a/mzaf_5702987140938322635.plus.aac.p.m4a",
+          "sha256": "fd173f4c354904090ff34b0cf78e6f1cde07a762ad5bad2dfbcb8a69e7183e9d",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2690080c43052f75ab239a9673f865a213f4c4c519e5b98fd5e824d7e49f7e1d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.4935818800255833,
+          "checkedAt": "2026-12-18T04:35:00.478Z",
+          "recordingId": "apple_music:307988439",
+          "artist": "The Future Sound of London",
+          "song": "While Others Cry",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/11/ba/2c/11ba2c44-ba0a-a946-0c48-b0c94c0ea52a/mzaf_5702987140938322635.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0118cdfd816cf6b2d7da1a771599acc25dfd86c528349ed073f68c3c53303413",
+          "playbackRate": 3
+        },
+        "metadataSha256": "bba8bba39ec47803758a87881d782664e79781ab0d20a62477b8d5f2233ee76f",
+        "anchorRecordingId": "apple_music:307988440",
+        "anchorArtistName": "The Future Sound of London",
+        "anchorTrackName": "Calcium"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_techno",
+        "artist": "The Future Sound of London",
+        "song": "It's Not My Problem",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cd/1e/5e/cd1e5ec2-0ae7-44bf-227c-ad41098533cc/mzaf_9000553236286608970.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/88/91/9c/88919c84-f787-2339-f1a4-376d7c3eb4bc/mzi.llbibfjj.jpg/600x600bb.jpg",
+        "release_date": "1991-01-01",
+        "duration_sec": "242.133",
+        "artist_genre": "ambient techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/calcium/307988427?i=307988440&uo=4",
+        "source_url": "https://music.apple.com/us/album/its-not-my-problem/307988427?i=307988441&uo=4",
+        "recording_id": "apple_music:307988441",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_techno",
+        "artist": "The Future Sound of London",
+        "song": "It's Not My Problem",
+        "recordingUrl": "https://music.apple.com/us/album/its-not-my-problem/307988427?i=307988441&uo=4",
+        "recordingId": "apple_music:307988441",
+        "provider": "apple_music",
+        "appleTrackId": "307988441",
+        "releaseTitle": "Accelerator",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cd/1e/5e/cd1e5ec2-0ae7-44bf-227c-ad41098533cc/mzaf_9000553236286608970.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/calcium/307988427?i=307988440&uo=4",
+        "evidenceLabel": "Accelerator",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "307988427",
+        "appleArtistId": "6851631",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/its-not-my-problem/307988427",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "The Future Sound of London"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:18.923Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cd/1e/5e/cd1e5ec2-0ae7-44bf-227c-ad41098533cc/mzaf_9000553236286608970.plus.aac.p.m4a",
+          "sha256": "2a63b11106771b55e066750ac626a4862f73e307ceebcb7f078bdf9d0c37a124",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2690080c43052f75ab239a9673f865a213f4c4c519e5b98fd5e824d7e49f7e1d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.218590295005097,
+          "checkedAt": "2026-12-18T05:01:18.923Z",
+          "recordingId": "apple_music:307988441",
+          "artist": "The Future Sound of London",
+          "song": "It's Not My Problem",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cd/1e/5e/cd1e5ec2-0ae7-44bf-227c-ad41098533cc/mzaf_9000553236286608970.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "032f13eeb8177a1b8cf79b0a319c24b5506a979b503439beb2b68ef7b0153474",
+          "playbackRate": 3
+        },
+        "metadataSha256": "bba8bba39ec47803758a87881d782664e79781ab0d20a62477b8d5f2233ee76f",
+        "anchorRecordingId": "apple_music:307988440",
+        "anchorArtistName": "The Future Sound of London",
+        "anchorTrackName": "Calcium"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_techno",
+        "artist": "The Future Sound of London",
+        "song": "Moscow",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/eb/73/89/eb738984-ddb9-b2d0-c04b-0bb9e7e9b1b9/mzaf_4260191241247106075.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/88/91/9c/88919c84-f787-2339-f1a4-376d7c3eb4bc/mzi.llbibfjj.jpg/600x600bb.jpg",
+        "release_date": "1991-01-01",
+        "duration_sec": "215.0",
+        "artist_genre": "ambient techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/calcium/307988427?i=307988440&uo=4",
+        "source_url": "https://music.apple.com/us/album/moscow/307988427?i=307988443&uo=4",
+        "recording_id": "apple_music:307988443",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_techno",
+        "artist": "The Future Sound of London",
+        "song": "Moscow",
+        "recordingUrl": "https://music.apple.com/us/album/moscow/307988427?i=307988443&uo=4",
+        "recordingId": "apple_music:307988443",
+        "provider": "apple_music",
+        "appleTrackId": "307988443",
+        "releaseTitle": "Accelerator",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/eb/73/89/eb738984-ddb9-b2d0-c04b-0bb9e7e9b1b9/mzaf_4260191241247106075.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/calcium/307988427?i=307988440&uo=4",
+        "evidenceLabel": "Accelerator",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "307988427",
+        "appleArtistId": "6851631",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/moscow/307988427",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "The Future Sound of London"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:20.776Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/eb/73/89/eb738984-ddb9-b2d0-c04b-0bb9e7e9b1b9/mzaf_4260191241247106075.plus.aac.p.m4a",
+          "sha256": "63a21a85412de28517bf65e40788b92a1814d27949bec2cb841bfdadcf52993c",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2690080c43052f75ab239a9673f865a213f4c4c519e5b98fd5e824d7e49f7e1d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.205174919997164,
+          "checkedAt": "2026-12-18T05:05:20.776Z",
+          "recordingId": "apple_music:307988443",
+          "artist": "The Future Sound of London",
+          "song": "Moscow",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/eb/73/89/eb738984-ddb9-b2d0-c04b-0bb9e7e9b1b9/mzaf_4260191241247106075.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "deab621af11cf5e8d12e0eaf9c0a890e5175dcb700032881c503a81a0407f564",
+          "playbackRate": 3
+        },
+        "metadataSha256": "bba8bba39ec47803758a87881d782664e79781ab0d20a62477b8d5f2233ee76f",
+        "anchorRecordingId": "apple_music:307988440",
+        "anchorArtistName": "The Future Sound of London",
+        "anchorTrackName": "Calcium"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_techno",
+        "artist": "The Future Sound of London",
+        "song": "1 In 8",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c4/7c/ec/c47cec72-76a1-899d-a70b-086c29756c1e/mzaf_834193204470575186.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/88/91/9c/88919c84-f787-2339-f1a4-376d7c3eb4bc/mzi.llbibfjj.jpg/600x600bb.jpg",
+        "release_date": "1991-01-01",
+        "duration_sec": "276.507",
+        "artist_genre": "ambient techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/calcium/307988427?i=307988440&uo=4",
+        "source_url": "https://music.apple.com/us/album/1-in-8/307988427?i=307988444&uo=4",
+        "recording_id": "apple_music:307988444",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_techno",
+        "artist": "The Future Sound of London",
+        "song": "1 In 8",
+        "recordingUrl": "https://music.apple.com/us/album/1-in-8/307988427?i=307988444&uo=4",
+        "recordingId": "apple_music:307988444",
+        "provider": "apple_music",
+        "appleTrackId": "307988444",
+        "releaseTitle": "Accelerator",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c4/7c/ec/c47cec72-76a1-899d-a70b-086c29756c1e/mzaf_834193204470575186.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/calcium/307988427?i=307988440&uo=4",
+        "evidenceLabel": "Accelerator",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "307988427",
+        "appleArtistId": "6851631",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/1-in-8/307988427",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "The Future Sound of London"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:09:12.389Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c4/7c/ec/c47cec72-76a1-899d-a70b-086c29756c1e/mzaf_834193204470575186.plus.aac.p.m4a",
+          "sha256": "6269081a9659a732088395d8591dae898297a951474932ccc7927c53def9a744",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2690080c43052f75ab239a9673f865a213f4c4c519e5b98fd5e824d7e49f7e1d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2282777880169204,
+          "checkedAt": "2026-12-18T05:09:12.389Z",
+          "recordingId": "apple_music:307988444",
+          "artist": "The Future Sound of London",
+          "song": "1 In 8",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c4/7c/ec/c47cec72-76a1-899d-a70b-086c29756c1e/mzaf_834193204470575186.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8d5154519f6858d00dd810cbe76e3c6ac5e376dabf5490ba7013017f33b02763",
+          "playbackRate": 3
+        },
+        "metadataSha256": "bba8bba39ec47803758a87881d782664e79781ab0d20a62477b8d5f2233ee76f",
+        "anchorRecordingId": "apple_music:307988440",
+        "anchorArtistName": "The Future Sound of London",
+        "anchorTrackName": "Calcium"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_techno",
+        "artist": "The Future Sound of London",
+        "song": "Pulse State",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/32/b1/be/32b1be68-5bcd-105b-82cf-5fa52b4c717f/mzaf_15009408068696128328.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/88/91/9c/88919c84-f787-2339-f1a4-376d7c3eb4bc/mzi.llbibfjj.jpg/600x600bb.jpg",
+        "release_date": "1991-01-01",
+        "duration_sec": "434.627",
+        "artist_genre": "ambient techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/calcium/307988427?i=307988440&uo=4",
+        "source_url": "https://music.apple.com/us/album/pulse-state/307988427?i=307988515&uo=4",
+        "recording_id": "apple_music:307988515",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_techno",
+        "artist": "The Future Sound of London",
+        "song": "Pulse State",
+        "recordingUrl": "https://music.apple.com/us/album/pulse-state/307988427?i=307988515&uo=4",
+        "recordingId": "apple_music:307988515",
+        "provider": "apple_music",
+        "appleTrackId": "307988515",
+        "releaseTitle": "Accelerator",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/32/b1/be/32b1be68-5bcd-105b-82cf-5fa52b4c717f/mzaf_15009408068696128328.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/calcium/307988427?i=307988440&uo=4",
+        "evidenceLabel": "Accelerator",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "307988427",
+        "appleArtistId": "6851631",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/pulse-state/307988427",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "The Future Sound of London"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:12.149Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/32/b1/be/32b1be68-5bcd-105b-82cf-5fa52b4c717f/mzaf_15009408068696128328.plus.aac.p.m4a",
+          "sha256": "d173d11f21cdb27c6c2f24570acac1357729fce4cd66a614a1d9592564612151",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2690080c43052f75ab239a9673f865a213f4c4c519e5b98fd5e824d7e49f7e1d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.182250737041419,
+          "checkedAt": "2026-12-18T05:13:12.149Z",
+          "recordingId": "apple_music:307988515",
+          "artist": "The Future Sound of London",
+          "song": "Pulse State",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/32/b1/be/32b1be68-5bcd-105b-82cf-5fa52b4c717f/mzaf_15009408068696128328.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b5744691b8798ef280c420320d6e0a38669817982d27d8f4f7395f8825529f4b",
+          "playbackRate": 3
+        },
+        "metadataSha256": "bba8bba39ec47803758a87881d782664e79781ab0d20a62477b8d5f2233ee76f",
+        "anchorRecordingId": "apple_music:307988440",
+        "anchorArtistName": "The Future Sound of London",
+        "anchorTrackName": "Calcium"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_techno",
+        "artist": "Ultramarine",
+        "song": "Honey",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/61/83/eb/6183ebb4-f13a-fc92-3dcf-21baaed10667/mzaf_4099641075232822739.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/8d/4b/45/8d4b4513-aab3-bbf0-2203-fefe717cf0a8/883870071567.png/600x600bb.jpg",
+        "release_date": "1992-01-01",
+        "duration_sec": "309.2",
+        "artist_genre": "ambient techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/stella/925906257?i=925906287&uo=4",
+        "source_url": "https://music.apple.com/gb/album/honey/925906257?i=925906286&uo=4",
+        "recording_id": "apple_music:925906286",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_techno",
+        "artist": "Ultramarine",
+        "song": "Honey",
+        "recordingUrl": "https://music.apple.com/gb/album/honey/925906257?i=925906286&uo=4",
+        "recordingId": "apple_music:925906286",
+        "provider": "apple_music",
+        "appleTrackId": "925906286",
+        "releaseTitle": "Every Man and Woman Is a Star",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/61/83/eb/6183ebb4-f13a-fc92-3dcf-21baaed10667/mzaf_4099641075232822739.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/stella/925906257?i=925906287&uo=4",
+        "evidenceLabel": "Every Man and Woman Is a Star",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "925906257",
+        "appleArtistId": "16473207",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/honey/925906257",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ultramarine"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:35:04.055Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/61/83/eb/6183ebb4-f13a-fc92-3dcf-21baaed10667/mzaf_4099641075232822739.plus.aac.p.m4a",
+          "sha256": "354e4b64d95ea61e66d924009fbc2ed807be964bc46ef298bb7d81fd4ec80cd1",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "15edfeadbff6082be5b7a92e59561ad5166031b209dc78f6b125a9ba508b6d7a",
+          "width": 600,
+          "height": 587,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.332438804028371,
+          "checkedAt": "2026-12-18T04:35:04.055Z",
+          "recordingId": "apple_music:925906286",
+          "artist": "Ultramarine",
+          "song": "Honey",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/61/83/eb/6183ebb4-f13a-fc92-3dcf-21baaed10667/mzaf_4099641075232822739.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a238678464f8b7f82debcb7be33d42635149921a096d32f6af6d66e79f57f750",
+          "playbackRate": 3
+        },
+        "metadataSha256": "ee3da1eb288be88f094dff230bbbd209f7c137b5617f5e88c60da7f5fb802bcd",
+        "anchorRecordingId": "apple_music:925906287",
+        "anchorArtistName": "Ultramarine",
+        "anchorTrackName": "Stella"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_techno",
+        "artist": "Ultramarine",
+        "song": "British Summertime",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/88/25/16/88251636-1b82-2453-59ee-3b496e17d6c9/mzaf_12090569475296150140.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/8d/4b/45/8d4b4513-aab3-bbf0-2203-fefe717cf0a8/883870071567.png/600x600bb.jpg",
+        "release_date": "1992-01-01",
+        "duration_sec": "405.24",
+        "artist_genre": "ambient techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/stella/925906257?i=925906287&uo=4",
+        "source_url": "https://music.apple.com/gb/album/british-summertime/925906257?i=925906289&uo=4",
+        "recording_id": "apple_music:925906289",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_techno",
+        "artist": "Ultramarine",
+        "song": "British Summertime",
+        "recordingUrl": "https://music.apple.com/gb/album/british-summertime/925906257?i=925906289&uo=4",
+        "recordingId": "apple_music:925906289",
+        "provider": "apple_music",
+        "appleTrackId": "925906289",
+        "releaseTitle": "Every Man and Woman Is a Star",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/88/25/16/88251636-1b82-2453-59ee-3b496e17d6c9/mzaf_12090569475296150140.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/stella/925906257?i=925906287&uo=4",
+        "evidenceLabel": "Every Man and Woman Is a Star",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "925906257",
+        "appleArtistId": "16473207",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/british-summertime/925906257",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ultramarine"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:21.741Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/88/25/16/88251636-1b82-2453-59ee-3b496e17d6c9/mzaf_12090569475296150140.plus.aac.p.m4a",
+          "sha256": "afcc958d76ab42722e4f251dcf884aacfa28596ce2a51305e4c77f4b534e75fa",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "15edfeadbff6082be5b7a92e59561ad5166031b209dc78f6b125a9ba508b6d7a",
+          "width": 600,
+          "height": 587,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2337246360251317,
+          "checkedAt": "2026-12-18T05:01:21.741Z",
+          "recordingId": "apple_music:925906289",
+          "artist": "Ultramarine",
+          "song": "British Summertime",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/88/25/16/88251636-1b82-2453-59ee-3b496e17d6c9/mzaf_12090569475296150140.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d3447e50bb81317b1fa2084a6a8026121eccaa050963ef215a280b5acdfaef7f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "ee3da1eb288be88f094dff230bbbd209f7c137b5617f5e88c60da7f5fb802bcd",
+        "anchorRecordingId": "apple_music:925906287",
+        "anchorArtistName": "Ultramarine",
+        "anchorTrackName": "Stella"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_techno",
+        "artist": "Ultramarine",
+        "song": "Saratoga",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1f/69/31/1f693134-d6e1-ae85-da60-f4bd436120a6/mzaf_11013966456401705528.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/8d/4b/45/8d4b4513-aab3-bbf0-2203-fefe717cf0a8/883870071567.png/600x600bb.jpg",
+        "release_date": "1992-01-01",
+        "duration_sec": "303.533",
+        "artist_genre": "ambient techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/stella/925906257?i=925906287&uo=4",
+        "source_url": "https://music.apple.com/gb/album/saratoga/925906257?i=925906290&uo=4",
+        "recording_id": "apple_music:925906290",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_techno",
+        "artist": "Ultramarine",
+        "song": "Saratoga",
+        "recordingUrl": "https://music.apple.com/gb/album/saratoga/925906257?i=925906290&uo=4",
+        "recordingId": "apple_music:925906290",
+        "provider": "apple_music",
+        "appleTrackId": "925906290",
+        "releaseTitle": "Every Man and Woman Is a Star",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1f/69/31/1f693134-d6e1-ae85-da60-f4bd436120a6/mzaf_11013966456401705528.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/stella/925906257?i=925906287&uo=4",
+        "evidenceLabel": "Every Man and Woman Is a Star",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "925906257",
+        "appleArtistId": "16473207",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/saratoga/925906257",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ultramarine"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:21.045Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1f/69/31/1f693134-d6e1-ae85-da60-f4bd436120a6/mzaf_11013966456401705528.plus.aac.p.m4a",
+          "sha256": "1f30a8af6ce4d46434012378d54226362b8b47c1db305904bfe6432474d11581",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "15edfeadbff6082be5b7a92e59561ad5166031b209dc78f6b125a9ba508b6d7a",
+          "width": 600,
+          "height": 587,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3619600559842366,
+          "checkedAt": "2026-12-18T05:05:21.045Z",
+          "recordingId": "apple_music:925906290",
+          "artist": "Ultramarine",
+          "song": "Saratoga",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1f/69/31/1f693134-d6e1-ae85-da60-f4bd436120a6/mzaf_11013966456401705528.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b95252ccc687b4b934e084ee57a9d759db45a3cbfb0b771db54e164424bdc040",
+          "playbackRate": 3
+        },
+        "metadataSha256": "ee3da1eb288be88f094dff230bbbd209f7c137b5617f5e88c60da7f5fb802bcd",
+        "anchorRecordingId": "apple_music:925906287",
+        "anchorArtistName": "Ultramarine",
+        "anchorTrackName": "Stella"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_techno",
+        "artist": "Ultramarine",
+        "song": "Geezer",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/25/b5/0a/25b50a49-15c9-0fe2-9f78-7894fe4df1a0/mzaf_14492403722859236714.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/8d/4b/45/8d4b4513-aab3-bbf0-2203-fefe717cf0a8/883870071567.png/600x600bb.jpg",
+        "release_date": "1992-01-01",
+        "duration_sec": "392.267",
+        "artist_genre": "ambient techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/stella/925906257?i=925906287&uo=4",
+        "source_url": "https://music.apple.com/gb/album/geezer/925906257?i=925906291&uo=4",
+        "recording_id": "apple_music:925906291",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_techno",
+        "artist": "Ultramarine",
+        "song": "Geezer",
+        "recordingUrl": "https://music.apple.com/gb/album/geezer/925906257?i=925906291&uo=4",
+        "recordingId": "apple_music:925906291",
+        "provider": "apple_music",
+        "appleTrackId": "925906291",
+        "releaseTitle": "Every Man and Woman Is a Star",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/25/b5/0a/25b50a49-15c9-0fe2-9f78-7894fe4df1a0/mzaf_14492403722859236714.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/stella/925906257?i=925906287&uo=4",
+        "evidenceLabel": "Every Man and Woman Is a Star",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "925906257",
+        "appleArtistId": "16473207",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/geezer/925906257",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ultramarine"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:09:08.250Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/25/b5/0a/25b50a49-15c9-0fe2-9f78-7894fe4df1a0/mzaf_14492403722859236714.plus.aac.p.m4a",
+          "sha256": "fe4312063f206eb4b881b9ddbe665b247ee617662844b21867481808ced4cfca",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "15edfeadbff6082be5b7a92e59561ad5166031b209dc78f6b125a9ba508b6d7a",
+          "width": 600,
+          "height": 587,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.583186982013898,
+          "checkedAt": "2026-12-18T05:09:08.250Z",
+          "recordingId": "apple_music:925906291",
+          "artist": "Ultramarine",
+          "song": "Geezer",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/25/b5/0a/25b50a49-15c9-0fe2-9f78-7894fe4df1a0/mzaf_14492403722859236714.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6f9994597fae67a5d1a189a945bf9f18f8c6c87536100307fb47315d12aafc2c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "ee3da1eb288be88f094dff230bbbd209f7c137b5617f5e88c60da7f5fb802bcd",
+        "anchorRecordingId": "apple_music:925906287",
+        "anchorArtistName": "Ultramarine",
+        "anchorTrackName": "Stella"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_techno",
+        "artist": "Ultramarine",
+        "song": "Nova Scotia",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3f/e5/60/3fe56078-8de3-3b6c-4244-fa526251bc8e/mzaf_1159794799998740819.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/8d/4b/45/8d4b4513-aab3-bbf0-2203-fefe717cf0a8/883870071567.png/600x600bb.jpg",
+        "release_date": "1992-01-01",
+        "duration_sec": "307.76",
+        "artist_genre": "ambient techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/stella/925906257?i=925906287&uo=4",
+        "source_url": "https://music.apple.com/gb/album/nova-scotia/925906257?i=925906292&uo=4",
+        "recording_id": "apple_music:925906292",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_techno",
+        "artist": "Ultramarine",
+        "song": "Nova Scotia",
+        "recordingUrl": "https://music.apple.com/gb/album/nova-scotia/925906257?i=925906292&uo=4",
+        "recordingId": "apple_music:925906292",
+        "provider": "apple_music",
+        "appleTrackId": "925906292",
+        "releaseTitle": "Every Man and Woman Is a Star",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3f/e5/60/3fe56078-8de3-3b6c-4244-fa526251bc8e/mzaf_1159794799998740819.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/stella/925906257?i=925906287&uo=4",
+        "evidenceLabel": "Every Man and Woman Is a Star",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "925906257",
+        "appleArtistId": "16473207",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/nova-scotia/925906257",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ultramarine"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:09.915Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3f/e5/60/3fe56078-8de3-3b6c-4244-fa526251bc8e/mzaf_1159794799998740819.plus.aac.p.m4a",
+          "sha256": "4bdfad918dc91813b3a95c3a106745b2fc9654220cb61a12cd315071213e069d",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "15edfeadbff6082be5b7a92e59561ad5166031b209dc78f6b125a9ba508b6d7a",
+          "width": 600,
+          "height": 587,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.185917360001167,
+          "checkedAt": "2026-12-18T05:13:09.915Z",
+          "recordingId": "apple_music:925906292",
+          "artist": "Ultramarine",
+          "song": "Nova Scotia",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3f/e5/60/3fe56078-8de3-3b6c-4244-fa526251bc8e/mzaf_1159794799998740819.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "44d28be59aa1e36bab5590aaf35f1341e04a0e1405b13546ef195aa8d7807d1e",
+          "playbackRate": 3
+        },
+        "metadataSha256": "ee3da1eb288be88f094dff230bbbd209f7c137b5617f5e88c60da7f5fb802bcd",
+        "anchorRecordingId": "apple_music:925906287",
+        "anchorArtistName": "Ultramarine",
+        "anchorTrackName": "Stella"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_techno",
+        "artist": "Ultramarine",
+        "song": "Panther",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/77/0a/4c/770a4c5f-2f07-9100-ce33-cdc05f92084c/mzaf_7458092469770789658.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/8d/4b/45/8d4b4513-aab3-bbf0-2203-fefe717cf0a8/883870071567.png/600x600bb.jpg",
+        "release_date": "1992-01-01",
+        "duration_sec": "286.773",
+        "artist_genre": "ambient techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/stella/925906257?i=925906287&uo=4",
+        "source_url": "https://music.apple.com/gb/album/panther/925906257?i=925906293&uo=4",
+        "recording_id": "apple_music:925906293",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_techno",
+        "artist": "Ultramarine",
+        "song": "Panther",
+        "recordingUrl": "https://music.apple.com/gb/album/panther/925906257?i=925906293&uo=4",
+        "recordingId": "apple_music:925906293",
+        "provider": "apple_music",
+        "appleTrackId": "925906293",
+        "releaseTitle": "Every Man and Woman Is a Star",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/77/0a/4c/770a4c5f-2f07-9100-ce33-cdc05f92084c/mzaf_7458092469770789658.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/stella/925906257?i=925906287&uo=4",
+        "evidenceLabel": "Every Man and Woman Is a Star",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "925906257",
+        "appleArtistId": "16473207",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/panther/925906257",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ultramarine"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:14:59.343Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/77/0a/4c/770a4c5f-2f07-9100-ce33-cdc05f92084c/mzaf_7458092469770789658.plus.aac.p.m4a",
+          "sha256": "5ad85851c832ad26aeeabf275206ab84cd4f2e2f76f58036071539ef83ed8972",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "15edfeadbff6082be5b7a92e59561ad5166031b209dc78f6b125a9ba508b6d7a",
+          "width": 600,
+          "height": 587,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2628921720037884,
+          "checkedAt": "2026-12-18T05:14:59.343Z",
+          "recordingId": "apple_music:925906293",
+          "artist": "Ultramarine",
+          "song": "Panther",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/77/0a/4c/770a4c5f-2f07-9100-ce33-cdc05f92084c/mzaf_7458092469770789658.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0e4466492b0e98c51422a43b9bcf9e43ceed2284a0e9668160981586abde968a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "ee3da1eb288be88f094dff230bbbd209f7c137b5617f5e88c60da7f5fb802bcd",
+        "anchorRecordingId": "apple_music:925906287",
+        "anchorArtistName": "Ultramarine",
+        "anchorTrackName": "Stella"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_techno",
+        "artist": "Ultramarine",
+        "song": "Lights in My Brain",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/40/95/84/409584ef-6f36-8f0b-745e-c54ef7bdf93c/mzaf_15569092774460773371.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/8d/4b/45/8d4b4513-aab3-bbf0-2203-fefe717cf0a8/883870071567.png/600x600bb.jpg",
+        "release_date": "1992-01-01",
+        "duration_sec": "334.333",
+        "artist_genre": "ambient techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/stella/925906257?i=925906287&uo=4",
+        "source_url": "https://music.apple.com/gb/album/lights-in-my-brain/925906257?i=925906294&uo=4",
+        "recording_id": "apple_music:925906294",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_techno",
+        "artist": "Ultramarine",
+        "song": "Lights in My Brain",
+        "recordingUrl": "https://music.apple.com/gb/album/lights-in-my-brain/925906257?i=925906294&uo=4",
+        "recordingId": "apple_music:925906294",
+        "provider": "apple_music",
+        "appleTrackId": "925906294",
+        "releaseTitle": "Every Man and Woman Is a Star",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/40/95/84/409584ef-6f36-8f0b-745e-c54ef7bdf93c/mzaf_15569092774460773371.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/stella/925906257?i=925906287&uo=4",
+        "evidenceLabel": "Every Man and Woman Is a Star",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "925906257",
+        "appleArtistId": "16473207",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/lights-in-my-brain/925906257",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ultramarine"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:16:32.762Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/40/95/84/409584ef-6f36-8f0b-745e-c54ef7bdf93c/mzaf_15569092774460773371.plus.aac.p.m4a",
+          "sha256": "6495e230bdc7b10e6b153580080ca6c9a54890a69d6e32444e43423a56fc6cdc",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "15edfeadbff6082be5b7a92e59561ad5166031b209dc78f6b125a9ba508b6d7a",
+          "width": 600,
+          "height": 587,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.168016311966547,
+          "checkedAt": "2026-12-18T05:16:32.762Z",
+          "recordingId": "apple_music:925906294",
+          "artist": "Ultramarine",
+          "song": "Lights in My Brain",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/40/95/84/409584ef-6f36-8f0b-745e-c54ef7bdf93c/mzaf_15569092774460773371.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0747fa11e2edc3819bdceea3c593dd11dddcc8f8ec467aeb651419736ee3f7f6",
+          "playbackRate": 3
+        },
+        "metadataSha256": "ee3da1eb288be88f094dff230bbbd209f7c137b5617f5e88c60da7f5fb802bcd",
+        "anchorRecordingId": "apple_music:925906287",
+        "anchorArtistName": "Ultramarine",
+        "anchorTrackName": "Stella"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_techno",
+        "artist": "Ultramarine",
+        "song": "Gravity",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/db/1e/7d/db1e7d67-736c-dfdd-3397-8bba7ecc493b/mzaf_10695826550698505495.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/8d/4b/45/8d4b4513-aab3-bbf0-2203-fefe717cf0a8/883870071567.png/600x600bb.jpg",
+        "release_date": "1992-01-01",
+        "duration_sec": "276.96",
+        "artist_genre": "ambient techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/stella/925906257?i=925906287&uo=4",
+        "source_url": "https://music.apple.com/gb/album/gravity/925906257?i=925906295&uo=4",
+        "recording_id": "apple_music:925906295",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_techno",
+        "artist": "Ultramarine",
+        "song": "Gravity",
+        "recordingUrl": "https://music.apple.com/gb/album/gravity/925906257?i=925906295&uo=4",
+        "recordingId": "apple_music:925906295",
+        "provider": "apple_music",
+        "appleTrackId": "925906295",
+        "releaseTitle": "Every Man and Woman Is a Star",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/db/1e/7d/db1e7d67-736c-dfdd-3397-8bba7ecc493b/mzaf_10695826550698505495.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/stella/925906257?i=925906287&uo=4",
+        "evidenceLabel": "Every Man and Woman Is a Star",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "925906257",
+        "appleArtistId": "16473207",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/gravity/925906257",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ultramarine"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:18:02.427Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/db/1e/7d/db1e7d67-736c-dfdd-3397-8bba7ecc493b/mzaf_10695826550698505495.plus.aac.p.m4a",
+          "sha256": "669b0dc2839dd304787f14a4e0546188cc649c4c79ba1b6833aa758399e9072c",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "15edfeadbff6082be5b7a92e59561ad5166031b209dc78f6b125a9ba508b6d7a",
+          "width": 600,
+          "height": 587,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2807882569946645,
+          "checkedAt": "2026-12-18T05:18:02.427Z",
+          "recordingId": "apple_music:925906295",
+          "artist": "Ultramarine",
+          "song": "Gravity",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/db/1e/7d/db1e7d67-736c-dfdd-3397-8bba7ecc493b/mzaf_10695826550698505495.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "579f1e3aafd5b19277532a23a7e0e7034db381c7f247dbd2bc8010290716972a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "ee3da1eb288be88f094dff230bbbd209f7c137b5617f5e88c60da7f5fb802bcd",
+        "anchorRecordingId": "apple_music:925906287",
+        "anchorArtistName": "Ultramarine",
+        "anchorTrackName": "Stella"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_techno",
+        "artist": "Ultramarine",
+        "song": "Canoe Trip",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f6/76/62/f6766210-f117-2ab5-3c91-39df934292cd/mzaf_2989031982303413506.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/8d/4b/45/8d4b4513-aab3-bbf0-2203-fefe717cf0a8/883870071567.png/600x600bb.jpg",
+        "release_date": "1992-01-01",
+        "duration_sec": "161.507",
+        "artist_genre": "ambient techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/stella/925906257?i=925906287&uo=4",
+        "source_url": "https://music.apple.com/gb/album/canoe-trip/925906257?i=925906297&uo=4",
+        "recording_id": "apple_music:925906297",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_techno",
+        "artist": "Ultramarine",
+        "song": "Canoe Trip",
+        "recordingUrl": "https://music.apple.com/gb/album/canoe-trip/925906257?i=925906297&uo=4",
+        "recordingId": "apple_music:925906297",
+        "provider": "apple_music",
+        "appleTrackId": "925906297",
+        "releaseTitle": "Every Man and Woman Is a Star",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f6/76/62/f6766210-f117-2ab5-3c91-39df934292cd/mzaf_2989031982303413506.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/stella/925906257?i=925906287&uo=4",
+        "evidenceLabel": "Every Man and Woman Is a Star",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "925906257",
+        "appleArtistId": "16473207",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/canoe-trip/925906257",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ultramarine"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:18:58.103Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f6/76/62/f6766210-f117-2ab5-3c91-39df934292cd/mzaf_2989031982303413506.plus.aac.p.m4a",
+          "sha256": "1484879ed97ac06f546b1ab20702938b6950c647a7c098128be2981d44d7457d",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "15edfeadbff6082be5b7a92e59561ad5166031b209dc78f6b125a9ba508b6d7a",
+          "width": 600,
+          "height": 587,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.174680014988423,
+          "checkedAt": "2026-12-18T05:18:58.103Z",
+          "recordingId": "apple_music:925906297",
+          "artist": "Ultramarine",
+          "song": "Canoe Trip",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f6/76/62/f6766210-f117-2ab5-3c91-39df934292cd/mzaf_2989031982303413506.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "86626fc66c403a7cb5c1fab3f25255e83c9d1847862f51c698f60167ef7ff926",
+          "playbackRate": 3
         },
         "metadataSha256": "ee3da1eb288be88f094dff230bbbd209f7c137b5617f5e88c60da7f5fb802bcd",
         "anchorRecordingId": "apple_music:925906287",

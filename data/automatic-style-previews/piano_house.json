@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "piano_house",
-  "checkedAt": "2026-12-15T01:05:07.265Z",
+  "checkedAt": "2026-12-18T05:04:09.806Z",
   "records": [
     {
       "row": {
@@ -1039,6 +1039,1626 @@
           "receiptSha256": "e0ab65724ea5b0edd891231e6ba49a13456bcd6880ee9ac3932022fd9c82724d",
           "approvedInputRecordSha256": "779528e184646c40be0ff645a5ce7f1e107af937986a93d8bea037f514951816"
         }
+      }
+    },
+    {
+      "row": {
+        "style": "piano_house",
+        "artist": "SUPERfreak",
+        "song": "My Life",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/7b/1b/a2/7b1ba203-b74f-39d6-4c9e-af38b3839b2a/mzaf_1568051986679221167.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/72/50/8c/72508c4f-7542-8d0c-225b-8684c5e02d8f/4680960573903.jpg/600x600bb.jpg",
+        "release_date": "2017-09-27",
+        "duration_sec": "237.611",
+        "artist_genre": "piano house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/my-life/1368627542",
+        "source_url": "https://music.apple.com/us/album/my-life/1368627542?i=1368628443&uo=4",
+        "recording_id": "apple_music:1368628443",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "piano_house",
+        "artist": "SUPERfreak",
+        "song": "My Life",
+        "recordingUrl": "https://music.apple.com/us/album/my-life/1368627542?i=1368628443&uo=4",
+        "recordingId": "apple_music:1368628443",
+        "provider": "apple_music",
+        "appleTrackId": "1368628443",
+        "releaseTitle": "Piano House (Spring '18)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/7b/1b/a2/7b1ba203-b74f-39d6-4c9e-af38b3839b2a/mzaf_1568051986679221167.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/my-life/1368627542",
+        "evidenceLabel": "Apple Music · Piano House (Spring '18)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1368627542",
+        "appleArtistId": "423263030",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/my-life/1368627542",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "SUPERfreak"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:03:45.066Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/7b/1b/a2/7b1ba203-b74f-39d6-4c9e-af38b3839b2a/mzaf_1568051986679221167.plus.aac.p.m4a",
+          "sha256": "45b874de3bd8907c424db00ad8aa6519b549ca809ddedd2d3610a17682ce8bda",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9c652d54824eed4b73f811f54cf59ec518c8d02d434ef9024cb0bd14bf7d6861",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3577975409936074,
+          "checkedAt": "2026-12-18T05:03:45.066Z",
+          "recordingId": "apple_music:1368628443",
+          "artist": "SUPERfreak",
+          "song": "My Life",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/7b/1b/a2/7b1ba203-b74f-39d6-4c9e-af38b3839b2a/mzaf_1568051986679221167.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3b18c4f7ca04a5c190d53b387e7bcbf39f731cc342332753ff742c2a2abd2cfc",
+          "playbackRate": 3
+        },
+        "metadataSha256": "0f30e377caf6f21940e2c7cf4f9d2bda18b3cf15a9ab3a766ba291c6ec5f20b3"
+      }
+    },
+    {
+      "row": {
+        "style": "piano_house",
+        "artist": "Freaky Heroes",
+        "song": "Old Days",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/32/4c/1d/324c1da4-2b42-304a-94df-025903889225/mzaf_5622931471371071242.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/72/50/8c/72508c4f-7542-8d0c-225b-8684c5e02d8f/4680960573903.jpg/600x600bb.jpg",
+        "release_date": "2017-10-20",
+        "duration_sec": "220.952",
+        "artist_genre": "piano house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/old-days/1368627542",
+        "source_url": "https://music.apple.com/us/album/old-days/1368627542?i=1368628444&uo=4",
+        "recording_id": "apple_music:1368628444",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "piano_house",
+        "artist": "Freaky Heroes",
+        "song": "Old Days",
+        "recordingUrl": "https://music.apple.com/us/album/old-days/1368627542?i=1368628444&uo=4",
+        "recordingId": "apple_music:1368628444",
+        "provider": "apple_music",
+        "appleTrackId": "1368628444",
+        "releaseTitle": "Piano House (Spring '18)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/32/4c/1d/324c1da4-2b42-304a-94df-025903889225/mzaf_5622931471371071242.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/old-days/1368627542",
+        "evidenceLabel": "Apple Music · Piano House (Spring '18)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1368627542",
+        "appleArtistId": "1287154807",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/old-days/1368627542",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Freaky Heroes"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:03:44.985Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/32/4c/1d/324c1da4-2b42-304a-94df-025903889225/mzaf_5622931471371071242.plus.aac.p.m4a",
+          "sha256": "21a063552dbcac8945415ca2396c9a27962e8f18a8beb94159708a94aece929a",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9c652d54824eed4b73f811f54cf59ec518c8d02d434ef9024cb0bd14bf7d6861",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3732733249958042,
+          "checkedAt": "2026-12-18T05:03:44.985Z",
+          "recordingId": "apple_music:1368628444",
+          "artist": "Freaky Heroes",
+          "song": "Old Days",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/32/4c/1d/324c1da4-2b42-304a-94df-025903889225/mzaf_5622931471371071242.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "670b6cfa5fb74968a7982f5d4d45d4ce26894c8686138accdefd851082e7fea5",
+          "playbackRate": 3
+        },
+        "metadataSha256": "0f30e377caf6f21940e2c7cf4f9d2bda18b3cf15a9ab3a766ba291c6ec5f20b3"
+      }
+    },
+    {
+      "row": {
+        "style": "piano_house",
+        "artist": "Tom Bekker",
+        "song": "To the Clab",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/10/00/84/100084c9-cc2d-8c1f-a61e-3a86bcded824/mzaf_2846074232837633177.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/72/50/8c/72508c4f-7542-8d0c-225b-8684c5e02d8f/4680960573903.jpg/600x600bb.jpg",
+        "release_date": "2018-02-22",
+        "duration_sec": "253.44",
+        "artist_genre": "piano house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/to-the-clab/1368627542",
+        "source_url": "https://music.apple.com/us/album/to-the-clab/1368627542?i=1368628445&uo=4",
+        "recording_id": "apple_music:1368628445",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "piano_house",
+        "artist": "Tom Bekker",
+        "song": "To the Clab",
+        "recordingUrl": "https://music.apple.com/us/album/to-the-clab/1368627542?i=1368628445&uo=4",
+        "recordingId": "apple_music:1368628445",
+        "provider": "apple_music",
+        "appleTrackId": "1368628445",
+        "releaseTitle": "Piano House (Spring '18)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/10/00/84/100084c9-cc2d-8c1f-a61e-3a86bcded824/mzaf_2846074232837633177.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/to-the-clab/1368627542",
+        "evidenceLabel": "Apple Music · Piano House (Spring '18)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1368627542",
+        "appleArtistId": "1345971251",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/to-the-clab/1368627542",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Tom Bekker"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:03:49.984Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/10/00/84/100084c9-cc2d-8c1f-a61e-3a86bcded824/mzaf_2846074232837633177.plus.aac.p.m4a",
+          "sha256": "ec1062b358b54ca92033e4397efbf404e60ed792b0bb13c08db9a71f598c6779",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9c652d54824eed4b73f811f54cf59ec518c8d02d434ef9024cb0bd14bf7d6861",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.4002589220175246,
+          "checkedAt": "2026-12-18T05:03:49.984Z",
+          "recordingId": "apple_music:1368628445",
+          "artist": "Tom Bekker",
+          "song": "To the Clab",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/10/00/84/100084c9-cc2d-8c1f-a61e-3a86bcded824/mzaf_2846074232837633177.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3cc07213087ec9e8fb150a7882b628daed89baf6269e0fe154b9b6f6dd3a944b",
+          "playbackRate": 3
+        },
+        "metadataSha256": "0f30e377caf6f21940e2c7cf4f9d2bda18b3cf15a9ab3a766ba291c6ec5f20b3"
+      }
+    },
+    {
+      "row": {
+        "style": "piano_house",
+        "artist": "The Coachella",
+        "song": "Imagination",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/53/13/0b/53130b86-9bd1-3d68-1438-74cae78f41fa/mzaf_8285296389674858794.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/72/50/8c/72508c4f-7542-8d0c-225b-8684c5e02d8f/4680960573903.jpg/600x600bb.jpg",
+        "release_date": "2017-02-20",
+        "duration_sec": "312.468",
+        "artist_genre": "piano house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/imagination/1368627542",
+        "source_url": "https://music.apple.com/us/album/imagination/1368627542?i=1368628446&uo=4",
+        "recording_id": "apple_music:1368628446",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "piano_house",
+        "artist": "The Coachella",
+        "song": "Imagination",
+        "recordingUrl": "https://music.apple.com/us/album/imagination/1368627542?i=1368628446&uo=4",
+        "recordingId": "apple_music:1368628446",
+        "provider": "apple_music",
+        "appleTrackId": "1368628446",
+        "releaseTitle": "Piano House (Spring '18)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/53/13/0b/53130b86-9bd1-3d68-1438-74cae78f41fa/mzaf_8285296389674858794.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/imagination/1368627542",
+        "evidenceLabel": "Apple Music · Piano House (Spring '18)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1368627542",
+        "appleArtistId": "1195680328",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/imagination/1368627542",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "The Coachella"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:03:49.890Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/53/13/0b/53130b86-9bd1-3d68-1438-74cae78f41fa/mzaf_8285296389674858794.plus.aac.p.m4a",
+          "sha256": "89ce69d9277a16470c5319870852eca261eac3120c5115aa5247ebf5acc01da2",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9c652d54824eed4b73f811f54cf59ec518c8d02d434ef9024cb0bd14bf7d6861",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1339050339901924,
+          "checkedAt": "2026-12-18T05:03:49.890Z",
+          "recordingId": "apple_music:1368628446",
+          "artist": "The Coachella",
+          "song": "Imagination",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/53/13/0b/53130b86-9bd1-3d68-1438-74cae78f41fa/mzaf_8285296389674858794.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2b754c2da68a82c5210bc4745953e5650aa2e7781b706ebf4064b74a125dc807",
+          "playbackRate": 3
+        },
+        "metadataSha256": "0f30e377caf6f21940e2c7cf4f9d2bda18b3cf15a9ab3a766ba291c6ec5f20b3"
+      }
+    },
+    {
+      "row": {
+        "style": "piano_house",
+        "artist": "Lykov & Murrell",
+        "song": "Heartbeat",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/9f/52/8b/9f528b39-8011-e883-9537-d83efc916e19/mzaf_7385332468666010603.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/72/50/8c/72508c4f-7542-8d0c-225b-8684c5e02d8f/4680960573903.jpg/600x600bb.jpg",
+        "release_date": "2016-11-10",
+        "duration_sec": "347.602",
+        "artist_genre": "piano house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/heartbeat/1368627542",
+        "source_url": "https://music.apple.com/us/album/heartbeat/1368627542?i=1368628447&uo=4",
+        "recording_id": "apple_music:1368628447",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "piano_house",
+        "artist": "Lykov & Murrell",
+        "song": "Heartbeat",
+        "recordingUrl": "https://music.apple.com/us/album/heartbeat/1368627542?i=1368628447&uo=4",
+        "recordingId": "apple_music:1368628447",
+        "provider": "apple_music",
+        "appleTrackId": "1368628447",
+        "releaseTitle": "Piano House (Spring '18)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/9f/52/8b/9f528b39-8011-e883-9537-d83efc916e19/mzaf_7385332468666010603.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/heartbeat/1368627542",
+        "evidenceLabel": "Apple Music · Piano House (Spring '18)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1368627542",
+        "appleArtistId": "986373239",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/heartbeat/1368627542",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Lykov & Murrell"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:04:09.110Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/9f/52/8b/9f528b39-8011-e883-9537-d83efc916e19/mzaf_7385332468666010603.plus.aac.p.m4a",
+          "sha256": "ee47fdd08f0b243bf14976502aca8bb3106e717593f10cc3053db3301f23654d",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9c652d54824eed4b73f811f54cf59ec518c8d02d434ef9024cb0bd14bf7d6861",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.360361274994739,
+          "checkedAt": "2026-12-18T05:04:09.110Z",
+          "recordingId": "apple_music:1368628447",
+          "artist": "Lykov & Murrell",
+          "song": "Heartbeat",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/9f/52/8b/9f528b39-8011-e883-9537-d83efc916e19/mzaf_7385332468666010603.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e7052692df39b21362d719c0f1fadd315685e11ce129905422fc4e6cb42f37ab",
+          "playbackRate": 3
+        },
+        "metadataSha256": "0f30e377caf6f21940e2c7cf4f9d2bda18b3cf15a9ab3a766ba291c6ec5f20b3"
+      }
+    },
+    {
+      "row": {
+        "style": "piano_house",
+        "artist": "Danny Vegas",
+        "song": "Hold Me Down",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/bc/9a/bd/bc9abd65-d842-cc22-8c77-24255e8c5b1c/mzaf_8006512298281831180.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/72/50/8c/72508c4f-7542-8d0c-225b-8684c5e02d8f/4680960573903.jpg/600x600bb.jpg",
+        "release_date": "2017-02-10",
+        "duration_sec": "296.129",
+        "artist_genre": "piano house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/hold-me-down/1368627542",
+        "source_url": "https://music.apple.com/us/album/hold-me-down/1368627542?i=1368628448&uo=4",
+        "recording_id": "apple_music:1368628448",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "piano_house",
+        "artist": "Danny Vegas",
+        "song": "Hold Me Down",
+        "recordingUrl": "https://music.apple.com/us/album/hold-me-down/1368627542?i=1368628448&uo=4",
+        "recordingId": "apple_music:1368628448",
+        "provider": "apple_music",
+        "appleTrackId": "1368628448",
+        "releaseTitle": "Piano House (Spring '18)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/bc/9a/bd/bc9abd65-d842-cc22-8c77-24255e8c5b1c/mzaf_8006512298281831180.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/hold-me-down/1368627542",
+        "evidenceLabel": "Apple Music · Piano House (Spring '18)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1368627542",
+        "appleArtistId": "929721364",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/hold-me-down/1368627542",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Danny Vegas"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:03:52.549Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/bc/9a/bd/bc9abd65-d842-cc22-8c77-24255e8c5b1c/mzaf_8006512298281831180.plus.aac.p.m4a",
+          "sha256": "00db332a6fff6b9eaa566001b6e0ed2edcaa8eeb83a97765904de12cc18ae641",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9c652d54824eed4b73f811f54cf59ec518c8d02d434ef9024cb0bd14bf7d6861",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2965121330136133,
+          "checkedAt": "2026-12-18T05:03:52.549Z",
+          "recordingId": "apple_music:1368628448",
+          "artist": "Danny Vegas",
+          "song": "Hold Me Down",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/bc/9a/bd/bc9abd65-d842-cc22-8c77-24255e8c5b1c/mzaf_8006512298281831180.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a0720d2804813f5e1983c2fc84401b1485b539a298a9d867d5ed3415f297addf",
+          "playbackRate": 3
+        },
+        "metadataSha256": "0f30e377caf6f21940e2c7cf4f9d2bda18b3cf15a9ab3a766ba291c6ec5f20b3"
+      }
+    },
+    {
+      "row": {
+        "style": "piano_house",
+        "artist": "Plastik Night",
+        "song": "Bono",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/59/76/02/5976020d-b236-c202-6431-8f1f3dc1f204/mzaf_6536255473000176264.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/72/50/8c/72508c4f-7542-8d0c-225b-8684c5e02d8f/4680960573903.jpg/600x600bb.jpg",
+        "release_date": "2017-02-09",
+        "duration_sec": "254.767",
+        "artist_genre": "piano house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/bono/1368627542",
+        "source_url": "https://music.apple.com/us/album/bono/1368627542?i=1368628449&uo=4",
+        "recording_id": "apple_music:1368628449",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "piano_house",
+        "artist": "Plastik Night",
+        "song": "Bono",
+        "recordingUrl": "https://music.apple.com/us/album/bono/1368627542?i=1368628449&uo=4",
+        "recordingId": "apple_music:1368628449",
+        "provider": "apple_music",
+        "appleTrackId": "1368628449",
+        "releaseTitle": "Piano House (Spring '18)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/59/76/02/5976020d-b236-c202-6431-8f1f3dc1f204/mzaf_6536255473000176264.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/bono/1368627542",
+        "evidenceLabel": "Apple Music · Piano House (Spring '18)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1368627542",
+        "appleArtistId": "1190950996",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/bono/1368627542",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Plastik Night"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:03:44.895Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/59/76/02/5976020d-b236-c202-6431-8f1f3dc1f204/mzaf_6536255473000176264.plus.aac.p.m4a",
+          "sha256": "38656a4e010be6996219f9f0a48199805ac0e393b813436a752d3616dc595195",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9c652d54824eed4b73f811f54cf59ec518c8d02d434ef9024cb0bd14bf7d6861",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2856074799849453,
+          "checkedAt": "2026-12-18T05:03:44.895Z",
+          "recordingId": "apple_music:1368628449",
+          "artist": "Plastik Night",
+          "song": "Bono",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/59/76/02/5976020d-b236-c202-6431-8f1f3dc1f204/mzaf_6536255473000176264.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b58573f184a909c693498c8c8ba0ffe159869f1f0ded171b41da78417284679e",
+          "playbackRate": 3
+        },
+        "metadataSha256": "0f30e377caf6f21940e2c7cf4f9d2bda18b3cf15a9ab3a766ba291c6ec5f20b3"
+      }
+    },
+    {
+      "row": {
+        "style": "piano_house",
+        "artist": "DJ Favorite & Theory",
+        "song": "Beautiful Night",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/d6/45/b2/d645b203-c1a7-e648-5028-cd63d42e363e/mzaf_2452912337031689445.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/72/50/8c/72508c4f-7542-8d0c-225b-8684c5e02d8f/4680960573903.jpg/600x600bb.jpg",
+        "release_date": "2012-05-07",
+        "duration_sec": "348.75",
+        "artist_genre": "piano house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/beautiful-night/1368627542",
+        "source_url": "https://music.apple.com/us/album/beautiful-night/1368627542?i=1368628450&uo=4",
+        "recording_id": "apple_music:1368628450",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "piano_house",
+        "artist": "DJ Favorite & Theory",
+        "song": "Beautiful Night",
+        "recordingUrl": "https://music.apple.com/us/album/beautiful-night/1368627542?i=1368628450&uo=4",
+        "recordingId": "apple_music:1368628450",
+        "provider": "apple_music",
+        "appleTrackId": "1368628450",
+        "releaseTitle": "Piano House (Spring '18)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/d6/45/b2/d645b203-c1a7-e648-5028-cd63d42e363e/mzaf_2452912337031689445.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/beautiful-night/1368627542",
+        "evidenceLabel": "Apple Music · Piano House (Spring '18)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1368627542",
+        "appleArtistId": "380433740",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/beautiful-night/1368627542",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Favorite & Theory"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:04:09.806Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/d6/45/b2/d645b203-c1a7-e648-5028-cd63d42e363e/mzaf_2452912337031689445.plus.aac.p.m4a",
+          "sha256": "3555ab3d11de77ec3b26217d1815737d757db3319f299504ab546cc0b521d33c",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9c652d54824eed4b73f811f54cf59ec518c8d02d434ef9024cb0bd14bf7d6861",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3770471110179896,
+          "checkedAt": "2026-12-18T05:04:09.806Z",
+          "recordingId": "apple_music:1368628450",
+          "artist": "DJ Favorite & Theory",
+          "song": "Beautiful Night",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/d6/45/b2/d645b203-c1a7-e648-5028-cd63d42e363e/mzaf_2452912337031689445.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7aa01374ba04adc47aabccb365a559d5e7eb79532940490e1b14ed7123c76fda",
+          "playbackRate": 3
+        },
+        "metadataSha256": "0f30e377caf6f21940e2c7cf4f9d2bda18b3cf15a9ab3a766ba291c6ec5f20b3"
+      }
+    },
+    {
+      "row": {
+        "style": "piano_house",
+        "artist": "Stephen Nicholls",
+        "song": "Need Some 1",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/ac/c6/99/acc699dd-4893-50fd-2b99-ad92dfe9aeba/mzaf_1742419533731338772.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/ed/2c/68/ed2c6820-3a09-4389-30bc-412f0ee1b992/cover.jpg/600x600bb.jpg",
+        "release_date": "2016-07-08",
+        "duration_sec": "344.56",
+        "artist_genre": "piano house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/need-some-1/1449792332",
+        "source_url": "https://music.apple.com/us/album/need-some-1/1449792332?i=1449792333&uo=4",
+        "recording_id": "apple_music:1449792333",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "piano_house",
+        "artist": "Stephen Nicholls",
+        "song": "Need Some 1",
+        "recordingUrl": "https://music.apple.com/us/album/need-some-1/1449792332?i=1449792333&uo=4",
+        "recordingId": "apple_music:1449792333",
+        "provider": "apple_music",
+        "appleTrackId": "1449792333",
+        "releaseTitle": "Piano House",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/ac/c6/99/acc699dd-4893-50fd-2b99-ad92dfe9aeba/mzaf_1742419533731338772.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/need-some-1/1449792332",
+        "evidenceLabel": "Apple Music · Piano House",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1449792332",
+        "appleArtistId": "1805009978",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/need-some-1/1449792332",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Stephen Nicholls"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:03:41.878Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/ac/c6/99/acc699dd-4893-50fd-2b99-ad92dfe9aeba/mzaf_1742419533731338772.plus.aac.p.m4a",
+          "sha256": "ffe07a3d7ddd86a098d710a291c5a4ff86ebd6a8fa70f3eb5f741f94cda8248a",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2c502949745c144a18e53bbdbc18c53755f04f6dcfbb78923fda9b5ca3cb5f14",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3750299279846865,
+          "checkedAt": "2026-12-18T05:03:41.878Z",
+          "recordingId": "apple_music:1449792333",
+          "artist": "Stephen Nicholls",
+          "song": "Need Some 1",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/ac/c6/99/acc699dd-4893-50fd-2b99-ad92dfe9aeba/mzaf_1742419533731338772.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5434e1adc8d429b24f84fa25a020d9b29388d25a00f1a76f67851c76eab045c4",
+          "playbackRate": 3
+        },
+        "metadataSha256": "1ed3ae47fc6addecfc25ea99b4349f3f3fe6a50c47268d9e02180e2305e71e8c"
+      }
+    },
+    {
+      "row": {
+        "style": "piano_house",
+        "artist": "Da Silva Gunn",
+        "song": "Keep Rockin'",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/82/5c/b1/825cb125-944f-8df8-dbdb-29969fc2c256/mzaf_5173451168454382726.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/ed/2c/68/ed2c6820-3a09-4389-30bc-412f0ee1b992/cover.jpg/600x600bb.jpg",
+        "release_date": "2013-08-23",
+        "duration_sec": "354.375",
+        "artist_genre": "piano house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/keep-rockin/1449792332",
+        "source_url": "https://music.apple.com/us/album/keep-rockin/1449792332?i=1449792334&uo=4",
+        "recording_id": "apple_music:1449792334",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "piano_house",
+        "artist": "Da Silva Gunn",
+        "song": "Keep Rockin'",
+        "recordingUrl": "https://music.apple.com/us/album/keep-rockin/1449792332?i=1449792334&uo=4",
+        "recordingId": "apple_music:1449792334",
+        "provider": "apple_music",
+        "appleTrackId": "1449792334",
+        "releaseTitle": "Piano House",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/82/5c/b1/825cb125-944f-8df8-dbdb-29969fc2c256/mzaf_5173451168454382726.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/keep-rockin/1449792332",
+        "evidenceLabel": "Apple Music · Piano House",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1449792332",
+        "appleArtistId": "677990436",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/keep-rockin/1449792332",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Da Silva Gunn"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:03:41.886Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/82/5c/b1/825cb125-944f-8df8-dbdb-29969fc2c256/mzaf_5173451168454382726.plus.aac.p.m4a",
+          "sha256": "35bbfd257fe7d38f276b9f375891d4ba66ab9028a73a765c202c556f58e32a4e",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2c502949745c144a18e53bbdbc18c53755f04f6dcfbb78923fda9b5ca3cb5f14",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.347829936014311,
+          "checkedAt": "2026-12-18T05:03:41.886Z",
+          "recordingId": "apple_music:1449792334",
+          "artist": "Da Silva Gunn",
+          "song": "Keep Rockin'",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/82/5c/b1/825cb125-944f-8df8-dbdb-29969fc2c256/mzaf_5173451168454382726.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4d1c439a5860eaf4f082e862978b0f04732e4c27bb868392f12b105462d0b034",
+          "playbackRate": 3
+        },
+        "metadataSha256": "1ed3ae47fc6addecfc25ea99b4349f3f3fe6a50c47268d9e02180e2305e71e8c"
+      }
+    },
+    {
+      "row": {
+        "style": "piano_house",
+        "artist": "Carl Shawn",
+        "song": "I Believe",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/9a/3e/51/9a3e51b3-1ae5-4383-e09d-a746682e9b05/mzaf_3477601533781797160.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/ed/2c/68/ed2c6820-3a09-4389-30bc-412f0ee1b992/cover.jpg/600x600bb.jpg",
+        "release_date": "2015-05-08",
+        "duration_sec": "390.476",
+        "artist_genre": "piano house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/i-believe/1449792332",
+        "source_url": "https://music.apple.com/us/album/i-believe/1449792332?i=1449792338&uo=4",
+        "recording_id": "apple_music:1449792338",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "piano_house",
+        "artist": "Carl Shawn",
+        "song": "I Believe",
+        "recordingUrl": "https://music.apple.com/us/album/i-believe/1449792332?i=1449792338&uo=4",
+        "recordingId": "apple_music:1449792338",
+        "provider": "apple_music",
+        "appleTrackId": "1449792338",
+        "releaseTitle": "Piano House",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/9a/3e/51/9a3e51b3-1ae5-4383-e09d-a746682e9b05/mzaf_3477601533781797160.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/i-believe/1449792332",
+        "evidenceLabel": "Apple Music · Piano House",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1449792332",
+        "appleArtistId": "545905542",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/i-believe/1449792332",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Carl Shawn"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:03:39.084Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/9a/3e/51/9a3e51b3-1ae5-4383-e09d-a746682e9b05/mzaf_3477601533781797160.plus.aac.p.m4a",
+          "sha256": "c4837f6b19b9d0dd186b6eb872f89a181e5158be6bbb34c8c3a00ed839602549",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2c502949745c144a18e53bbdbc18c53755f04f6dcfbb78923fda9b5ca3cb5f14",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.250044470976377,
+          "checkedAt": "2026-12-18T05:03:39.084Z",
+          "recordingId": "apple_music:1449792338",
+          "artist": "Carl Shawn",
+          "song": "I Believe",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/9a/3e/51/9a3e51b3-1ae5-4383-e09d-a746682e9b05/mzaf_3477601533781797160.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8ccafe0a557ed6ca3f614d8f9381baa3d2a8484a5908472c69eae761bfe8822f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "1ed3ae47fc6addecfc25ea99b4349f3f3fe6a50c47268d9e02180e2305e71e8c"
+      }
+    },
+    {
+      "row": {
+        "style": "piano_house",
+        "artist": "Freezeout",
+        "song": "Move My Body",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/45/c5/f2/45c5f226-df8a-e435-a8cb-1f3fd47126d1/mzaf_13810800687264540521.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f6/c3/a7/f6c3a77b-b144-663a-baff-6846a23a7a27/cover.jpg/600x600bb.jpg",
+        "release_date": "2024-04-14",
+        "duration_sec": "263.218",
+        "artist_genre": "piano house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/move-my-body/1798615939",
+        "source_url": "https://music.apple.com/us/album/move-my-body/1798615939?i=1798615940&uo=4",
+        "recording_id": "apple_music:1798615940",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "piano_house",
+        "artist": "Freezeout",
+        "song": "Move My Body",
+        "recordingUrl": "https://music.apple.com/us/album/move-my-body/1798615939?i=1798615940&uo=4",
+        "recordingId": "apple_music:1798615940",
+        "provider": "apple_music",
+        "appleTrackId": "1798615940",
+        "releaseTitle": "Piano House - Mega Collection 2025",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/45/c5/f2/45c5f226-df8a-e435-a8cb-1f3fd47126d1/mzaf_13810800687264540521.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/move-my-body/1798615939",
+        "evidenceLabel": "Apple Music · Piano House - Mega Collection 2025",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1798615939",
+        "appleArtistId": "1441076224",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/move-my-body/1798615939",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Freezeout"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:04:09.010Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/45/c5/f2/45c5f226-df8a-e435-a8cb-1f3fd47126d1/mzaf_13810800687264540521.plus.aac.p.m4a",
+          "sha256": "03c44c7bfd5f20d4b157cfa1d9a9d83913ed14a4ee45465c138d019fdd3d0c89",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.004989,
+            "pcmBytes": 10585760
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "073ce2ddce8d9339cbe845830f8a0a37c6dc72bf7dfe233cab20c66e8f6714fd",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2685885630199487,
+          "checkedAt": "2026-12-18T05:04:09.010Z",
+          "recordingId": "apple_music:1798615940",
+          "artist": "Freezeout",
+          "song": "Move My Body",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/45/c5/f2/45c5f226-df8a-e435-a8cb-1f3fd47126d1/mzaf_13810800687264540521.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "fb3b270cdc8969d5f641261c909a1730df73e2e9e26529280254d369c7b25216",
+          "playbackRate": 3
+        },
+        "metadataSha256": "1ed3ae47fc6addecfc25ea99b4349f3f3fe6a50c47268d9e02180e2305e71e8c"
+      }
+    },
+    {
+      "row": {
+        "style": "piano_house",
+        "artist": "Miami Shakers",
+        "song": "Next to Me",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ec/b4/87/ecb48761-fac9-1d79-50b3-5e451aa32c6a/mzaf_3702453298878700463.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f6/c3/a7/f6c3a77b-b144-663a-baff-6846a23a7a27/cover.jpg/600x600bb.jpg",
+        "release_date": "2025-01-24",
+        "duration_sec": "140.909",
+        "artist_genre": "piano house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/next-to-me/1798615939",
+        "source_url": "https://music.apple.com/us/album/next-to-me/1798615939?i=1798615945&uo=4",
+        "recording_id": "apple_music:1798615945",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "piano_house",
+        "artist": "Miami Shakers",
+        "song": "Next to Me",
+        "recordingUrl": "https://music.apple.com/us/album/next-to-me/1798615939?i=1798615945&uo=4",
+        "recordingId": "apple_music:1798615945",
+        "provider": "apple_music",
+        "appleTrackId": "1798615945",
+        "releaseTitle": "Piano House - Mega Collection 2025",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ec/b4/87/ecb48761-fac9-1d79-50b3-5e451aa32c6a/mzaf_3702453298878700463.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/next-to-me/1798615939",
+        "evidenceLabel": "Apple Music · Piano House - Mega Collection 2025",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1798615939",
+        "appleArtistId": "1325335779",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/next-to-me/1798615939",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Miami Shakers"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:04:05.439Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ec/b4/87/ecb48761-fac9-1d79-50b3-5e451aa32c6a/mzaf_3702453298878700463.plus.aac.p.m4a",
+          "sha256": "d3c6a75559f87208234ded3acd58ce021996f228a447698d4192d3b122adf036",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.006531,
+            "pcmBytes": 10586304
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "073ce2ddce8d9339cbe845830f8a0a37c6dc72bf7dfe233cab20c66e8f6714fd",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.690490693989856,
+          "checkedAt": "2026-12-18T05:04:05.439Z",
+          "recordingId": "apple_music:1798615945",
+          "artist": "Miami Shakers",
+          "song": "Next to Me",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ec/b4/87/ecb48761-fac9-1d79-50b3-5e451aa32c6a/mzaf_3702453298878700463.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3bf769a10bd8dda5e4d82d3e1f4d9187f8c3347b4152e2733e70fa36952e9803",
+          "playbackRate": 3
+        },
+        "metadataSha256": "1ed3ae47fc6addecfc25ea99b4349f3f3fe6a50c47268d9e02180e2305e71e8c"
+      }
+    },
+    {
+      "row": {
+        "style": "piano_house",
+        "artist": "House Anatomy",
+        "song": "Over",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/31/43/d8/3143d862-1d30-ff69-9dcc-a8cf50de03ba/mzaf_10416304235870794651.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f6/c3/a7/f6c3a77b-b144-663a-baff-6846a23a7a27/cover.jpg/600x600bb.jpg",
+        "release_date": "2024-05-14",
+        "duration_sec": "171.13",
+        "artist_genre": "piano house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/over/1798615939",
+        "source_url": "https://music.apple.com/us/album/over/1798615939?i=1798615947&uo=4",
+        "recording_id": "apple_music:1798615947",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "piano_house",
+        "artist": "House Anatomy",
+        "song": "Over",
+        "recordingUrl": "https://music.apple.com/us/album/over/1798615939?i=1798615947&uo=4",
+        "recordingId": "apple_music:1798615947",
+        "provider": "apple_music",
+        "appleTrackId": "1798615947",
+        "releaseTitle": "Piano House - Mega Collection 2025",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/31/43/d8/3143d862-1d30-ff69-9dcc-a8cf50de03ba/mzaf_10416304235870794651.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/over/1798615939",
+        "evidenceLabel": "Apple Music · Piano House - Mega Collection 2025",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1798615939",
+        "appleArtistId": "1153062752",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/over/1798615939",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "House Anatomy"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:03:58.372Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/31/43/d8/3143d862-1d30-ff69-9dcc-a8cf50de03ba/mzaf_10416304235870794651.plus.aac.p.m4a",
+          "sha256": "2e13f8f61350d15ed60afc06ae8236596680b923472d3f076e2f456cdab3d8b8",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.006621,
+            "pcmBytes": 10586336
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "073ce2ddce8d9339cbe845830f8a0a37c6dc72bf7dfe233cab20c66e8f6714fd",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1814666960013196,
+          "checkedAt": "2026-12-18T05:03:58.372Z",
+          "recordingId": "apple_music:1798615947",
+          "artist": "House Anatomy",
+          "song": "Over",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/31/43/d8/3143d862-1d30-ff69-9dcc-a8cf50de03ba/mzaf_10416304235870794651.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "cc052a5aeb678f028e09b21405f34234ae9bfd98c5402d26e58a4d32d995d067",
+          "playbackRate": 3
+        },
+        "metadataSha256": "1ed3ae47fc6addecfc25ea99b4349f3f3fe6a50c47268d9e02180e2305e71e8c"
+      }
+    },
+    {
+      "row": {
+        "style": "piano_house",
+        "artist": "Stefano Sorge",
+        "song": "Move It",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1c/38/27/1c3827cd-67e2-0ad2-6099-89d5386e08bd/mzaf_12095982106596619166.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f6/c3/a7/f6c3a77b-b144-663a-baff-6846a23a7a27/cover.jpg/600x600bb.jpg",
+        "release_date": "2024-07-10",
+        "duration_sec": "216.774",
+        "artist_genre": "piano house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/move-it/1798615939",
+        "source_url": "https://music.apple.com/us/album/move-it/1798615939?i=1798615951&uo=4",
+        "recording_id": "apple_music:1798615951",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "piano_house",
+        "artist": "Stefano Sorge",
+        "song": "Move It",
+        "recordingUrl": "https://music.apple.com/us/album/move-it/1798615939?i=1798615951&uo=4",
+        "recordingId": "apple_music:1798615951",
+        "provider": "apple_music",
+        "appleTrackId": "1798615951",
+        "releaseTitle": "Piano House - Mega Collection 2025",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1c/38/27/1c3827cd-67e2-0ad2-6099-89d5386e08bd/mzaf_12095982106596619166.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/move-it/1798615939",
+        "evidenceLabel": "Apple Music · Piano House - Mega Collection 2025",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1798615939",
+        "appleArtistId": "542203323",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/move-it/1798615939",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Stefano Sorge"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:04:05.193Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1c/38/27/1c3827cd-67e2-0ad2-6099-89d5386e08bd/mzaf_12095982106596619166.plus.aac.p.m4a",
+          "sha256": "eeda602ddc852acd11b0f57ccab59cec8bae4ecd82837967fb2c9ddddf7c349e",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.017596,
+            "pcmBytes": 10590208
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "073ce2ddce8d9339cbe845830f8a0a37c6dc72bf7dfe233cab20c66e8f6714fd",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2762878090012366,
+          "checkedAt": "2026-12-18T05:04:05.193Z",
+          "recordingId": "apple_music:1798615951",
+          "artist": "Stefano Sorge",
+          "song": "Move It",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1c/38/27/1c3827cd-67e2-0ad2-6099-89d5386e08bd/mzaf_12095982106596619166.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d9b119f1539950b0e9eb471dd59ae8db37081e22513847d221a8f51aa11d441a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "1ed3ae47fc6addecfc25ea99b4349f3f3fe6a50c47268d9e02180e2305e71e8c"
+      }
+    },
+    {
+      "row": {
+        "style": "piano_house",
+        "artist": "Kidd Island",
+        "song": "Not Love",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a7/12/d0/a712d083-4435-b864-ba94-784d5d82d011/mzaf_8969263055444413446.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f6/c3/a7/f6c3a77b-b144-663a-baff-6846a23a7a27/cover.jpg/600x600bb.jpg",
+        "release_date": "2025-01-24",
+        "duration_sec": "138.305",
+        "artist_genre": "piano house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/not-love/1798615939",
+        "source_url": "https://music.apple.com/us/album/not-love/1798615939?i=1798615954&uo=4",
+        "recording_id": "apple_music:1798615954",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "piano_house",
+        "artist": "Kidd Island",
+        "song": "Not Love",
+        "recordingUrl": "https://music.apple.com/us/album/not-love/1798615939?i=1798615954&uo=4",
+        "recordingId": "apple_music:1798615954",
+        "provider": "apple_music",
+        "appleTrackId": "1798615954",
+        "releaseTitle": "Piano House - Mega Collection 2025",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a7/12/d0/a712d083-4435-b864-ba94-784d5d82d011/mzaf_8969263055444413446.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/not-love/1798615939",
+        "evidenceLabel": "Apple Music · Piano House - Mega Collection 2025",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1798615939",
+        "appleArtistId": "1527688652",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/not-love/1798615939",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kidd Island"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:04:05.242Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a7/12/d0/a712d083-4435-b864-ba94-784d5d82d011/mzaf_8969263055444413446.plus.aac.p.m4a",
+          "sha256": "11bf8bff2b2b5cf48afd02460dbf8dd7e90cea37509d05de7cfe3a30d8053f17",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.009615,
+            "pcmBytes": 10587392
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "073ce2ddce8d9339cbe845830f8a0a37c6dc72bf7dfe233cab20c66e8f6714fd",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.919976247004015,
+          "checkedAt": "2026-12-18T05:04:05.242Z",
+          "recordingId": "apple_music:1798615954",
+          "artist": "Kidd Island",
+          "song": "Not Love",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a7/12/d0/a712d083-4435-b864-ba94-784d5d82d011/mzaf_8969263055444413446.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "001310792ccbc158b91312b4cbc72dd39a2cf3c52603235fe5867eb06485dabe",
+          "playbackRate": 3
+        },
+        "metadataSha256": "1ed3ae47fc6addecfc25ea99b4349f3f3fe6a50c47268d9e02180e2305e71e8c"
+      }
+    },
+    {
+      "row": {
+        "style": "piano_house",
+        "artist": "STI Project",
+        "song": "About U",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8a/50/f8/8a50f893-8e58-c196-4aca-cd5ba83158b9/mzaf_10133598847095996538.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/96/7a/d3/967ad3e7-e2e1-e1c2-f0b4-1bbb9aa65bc8/cover.jpg/600x600bb.jpg",
+        "release_date": "2025-05-02",
+        "duration_sec": "237.757",
+        "artist_genre": "piano house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/about-u/1894971492",
+        "source_url": "https://music.apple.com/us/album/about-u/1894971492?i=6762702046&uo=4",
+        "recording_id": "apple_music:6762702046",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "piano_house",
+        "artist": "STI Project",
+        "song": "About U",
+        "recordingUrl": "https://music.apple.com/us/album/about-u/1894971492?i=6762702046&uo=4",
+        "recordingId": "apple_music:6762702046",
+        "provider": "apple_music",
+        "appleTrackId": "6762702046",
+        "releaseTitle": "Piano House - Mega Collection 2026",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8a/50/f8/8a50f893-8e58-c196-4aca-cd5ba83158b9/mzaf_10133598847095996538.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/about-u/1894971492",
+        "evidenceLabel": "Apple Music · Piano House - Mega Collection 2026",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1894971492",
+        "appleArtistId": "1325336535",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/about-u/1894971492",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "STI Project"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:03:58.645Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8a/50/f8/8a50f893-8e58-c196-4aca-cd5ba83158b9/mzaf_10133598847095996538.plus.aac.p.m4a",
+          "sha256": "0f0cf182dbbf16436264d6f5d84a2821b265e7bbab89733d7c652832b7643ef3",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.001995,
+            "pcmBytes": 10584704
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6ca27ff8fb64cabee9de0755e00c2be80401969c7cd82815fb583c40b0052083",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.244573008984973,
+          "checkedAt": "2026-12-18T05:03:58.645Z",
+          "recordingId": "apple_music:6762702046",
+          "artist": "STI Project",
+          "song": "About U",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8a/50/f8/8a50f893-8e58-c196-4aca-cd5ba83158b9/mzaf_10133598847095996538.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5037885428f1cbd28137a2f1a3d8894471eed33e012bd22b269f0d8adfb4c102",
+          "playbackRate": 3
+        },
+        "metadataSha256": "1ed3ae47fc6addecfc25ea99b4349f3f3fe6a50c47268d9e02180e2305e71e8c"
+      }
+    },
+    {
+      "row": {
+        "style": "piano_house",
+        "artist": "House Legion",
+        "song": "Fire",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/80/eb/c6/80ebc693-7299-2295-3341-69b4b87823b0/mzaf_3828584919089353693.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/96/7a/d3/967ad3e7-e2e1-e1c2-f0b4-1bbb9aa65bc8/cover.jpg/600x600bb.jpg",
+        "release_date": "2023-03-03",
+        "duration_sec": "185.0",
+        "artist_genre": "piano house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/fire/1894971492",
+        "source_url": "https://music.apple.com/us/album/fire/1894971492?i=6762702047&uo=4",
+        "recording_id": "apple_music:6762702047",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "piano_house",
+        "artist": "House Legion",
+        "song": "Fire",
+        "recordingUrl": "https://music.apple.com/us/album/fire/1894971492?i=6762702047&uo=4",
+        "recordingId": "apple_music:6762702047",
+        "provider": "apple_music",
+        "appleTrackId": "6762702047",
+        "releaseTitle": "Piano House - Mega Collection 2026",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/80/eb/c6/80ebc693-7299-2295-3341-69b4b87823b0/mzaf_3828584919089353693.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/fire/1894971492",
+        "evidenceLabel": "Apple Music · Piano House - Mega Collection 2026",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1894971492",
+        "appleArtistId": "1278390310",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/fire/1894971492",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "House Legion"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:03:57.906Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/80/eb/c6/80ebc693-7299-2295-3341-69b4b87823b0/mzaf_3828584919089353693.plus.aac.p.m4a",
+          "sha256": "fc8e61ba3137a083c9daeaf51731cd30704c4dd4be9dea84638671fb8a094f05",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.01898,
+            "pcmBytes": 10590696
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6ca27ff8fb64cabee9de0755e00c2be80401969c7cd82815fb583c40b0052083",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2908368100385474,
+          "checkedAt": "2026-12-18T05:03:57.906Z",
+          "recordingId": "apple_music:6762702047",
+          "artist": "House Legion",
+          "song": "Fire",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/80/eb/c6/80ebc693-7299-2295-3341-69b4b87823b0/mzaf_3828584919089353693.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "efa794244517e2537df769ba1b838d0abcdbbb29fadc1d34aee9ee7bfc902e16",
+          "playbackRate": 3
+        },
+        "metadataSha256": "1ed3ae47fc6addecfc25ea99b4349f3f3fe6a50c47268d9e02180e2305e71e8c"
       }
     }
   ],

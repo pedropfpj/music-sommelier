@@ -5013,7 +5013,7 @@ const VIBE_THEME_CONFIG = {
   hard: { density: 28, minSize: 1.04, maxSize: 1.84, minDuration: 7.8, maxDuration: 14.2 }
 };
 
-const EXTERNAL_DATASET_CACHE_VERSION = "20261218discovery47";
+const EXTERNAL_DATASET_CACHE_VERSION = "20261218depth48";
 const EXTERNAL_DATASET_RUNTIME_CORE_PATH = "data/runtime-catalog-v1/core.json";
 const EXTERNAL_DATASET_RUNTIME_STYLE_PATH = "data/runtime-catalog-v1/styles";
 const AUTOMATIC_REVIEWED_CATALOG_SOURCE = "style_depth_reviewed_20261210";
@@ -5042,7 +5042,7 @@ const AUTOMATIC_REVIEWED_STYLE_CATALOG_PATHS = Object.fromEntries(
     "progressive_house", "progressive_psy", "progressive_trance", "psy_comercial", "psybient", "psybreaks",
     "psycore", "psytrance", "ragga_jungle", "raw_techno", "rawstyle", "retrowave",
     "reverse_bass", "riddim", "sambass", "schranz", "shangaan_electro", "singeli",
-    "slambient", "slap_house", "soulful_house", "space_ambient", "synthwave", "tech_house",
+    "slambient", "slap_house", "soulful_house", "space_ambient", "speedcore", "synthwave", "tech_house", "techno",
     "tech_trance", "techstep", "terrorcore", "trance_uplifting", "trap", "tribal_house",
     "tribal_techno", "trip_hop", "tropical_house", "twilight_psy", "uk_bass", "uk_garage",
     "uk_hardcore", "vocal_trance", "wave", "wonky"
@@ -5111,7 +5111,7 @@ const SURPRISE_FAST_TRACKS_PER_STYLE = 12;
 const SURPRISE_FAST_POOL_LIMIT = 96;
 const SURPRISE_SEARCH_BUDGET_MS = 8000;
 const SURPRISE_PREVIEW_LOOKUP_MS = 1200;
-const SONIC_APP_BUILD_ID = "20261218discovery47";
+const SONIC_APP_BUILD_ID = "20261218depth48";
 
 if (typeof window !== "undefined") {
   window.__sonicAppBuild = SONIC_APP_BUILD_ID;

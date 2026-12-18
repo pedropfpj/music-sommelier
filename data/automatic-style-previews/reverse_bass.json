@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "reverse_bass",
-  "checkedAt": "2026-12-18T03:23:29.964Z",
+  "checkedAt": "2026-12-18T05:16:01.078Z",
   "records": [
     {
       "row": {
@@ -1606,6 +1606,837 @@
           "muted": true,
           "extraPlayCalls": 0,
           "receiptSha256": "c615572c66c2695f4693a3e1b6ee3d80cf258af5e31c0bfe037c1ab2e49c16b2"
+        },
+        "metadataSha256": "11c3a76c490cdbec6d7a14db6d986fd181303b6ac822b205e1905ff839a0b1b1",
+        "anchorRecordingId": "apple_music:440663900",
+        "anchorArtistName": "TNT",
+        "anchorTrackName": "First Match 2011"
+      }
+    },
+    {
+      "row": {
+        "style": "reverse_bass",
+        "artist": "Bass Squad",
+        "song": "Reverse Bass",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/da/dc/44/dadc4486-0533-5a43-d925-7ec5a8c90d26/mzaf_14743381991059227168.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/6c/e0/cc/6ce0cce2-6aa5-3ea5-591c-795eceddd9f3/609003487018.png/600x600bb.jpg",
+        "release_date": "2020-09-04",
+        "duration_sec": "148.088",
+        "artist_genre": "reverse bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/reverse-bass/1529438954",
+        "source_url": "https://music.apple.com/us/album/reverse-bass/1529438954?i=1529438955&uo=4",
+        "recording_id": "apple_music:1529438955",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "reverse_bass",
+        "artist": "Bass Squad",
+        "song": "Reverse Bass",
+        "recordingUrl": "https://music.apple.com/us/album/reverse-bass/1529438954?i=1529438955&uo=4",
+        "recordingId": "apple_music:1529438955",
+        "provider": "apple_music",
+        "appleTrackId": "1529438955",
+        "releaseTitle": "Reverse Bass - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/da/dc/44/dadc4486-0533-5a43-d925-7ec5a8c90d26/mzaf_14743381991059227168.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/reverse-bass/1529438954",
+        "evidenceLabel": "Apple Music · Reverse Bass - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1529438954",
+        "appleArtistId": "893513448",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/reverse-bass/1529438954",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Bass Squad"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:11:51.335Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/da/dc/44/dadc4486-0533-5a43-d925-7ec5a8c90d26/mzaf_14743381991059227168.plus.aac.p.m4a",
+          "sha256": "de4fb47cf3c6aeaa228a634f1118adb2ff47f99aab471c4072370804f126cdee",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "de149ea28870bddba8fac43eec6a783beba3107ea29a82aa2dd1824478e3bcae",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1430430279743393,
+          "checkedAt": "2026-12-18T05:11:51.335Z",
+          "recordingId": "apple_music:1529438955",
+          "artist": "Bass Squad",
+          "song": "Reverse Bass",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/da/dc/44/dadc4486-0533-5a43-d925-7ec5a8c90d26/mzaf_14743381991059227168.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "638ea03247003fb3eb83669eb51d3e5031a3d05c932a4567c91304be29f384cd",
+          "playbackRate": 3
+        },
+        "metadataSha256": "720222ef31a7ebbbb67a6fb9831bf6605f194157ae54259420f06b648f72699a"
+      }
+    },
+    {
+      "row": {
+        "style": "reverse_bass",
+        "artist": "Cantal Goyave",
+        "song": "BOUNCE [Reverse Bass]",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/de/7c/9f/de7c9fec-5000-2f62-4413-a909b712bb28/mzaf_1802773650392092471.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c9/1c/bf/c91cbf11-84f1-60c8-d304-a3eeee46d85d/725336261443_cover.jpg/600x600bb.jpg",
+        "release_date": "2023-11-24",
+        "duration_sec": "364.054",
+        "artist_genre": "reverse bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/bounce-reverse-bass/1716217818",
+        "source_url": "https://music.apple.com/us/album/bounce-reverse-bass/1716217818?i=1716217819&uo=4",
+        "recording_id": "apple_music:1716217819",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "reverse_bass",
+        "artist": "Cantal Goyave",
+        "song": "BOUNCE [Reverse Bass]",
+        "recordingUrl": "https://music.apple.com/us/album/bounce-reverse-bass/1716217818?i=1716217819&uo=4",
+        "recordingId": "apple_music:1716217819",
+        "provider": "apple_music",
+        "appleTrackId": "1716217819",
+        "releaseTitle": "BOUNCE [Reverse Bass] - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/de/7c/9f/de7c9fec-5000-2f62-4413-a909b712bb28/mzaf_1802773650392092471.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/bounce-reverse-bass/1716217818",
+        "evidenceLabel": "Apple Music · BOUNCE [Reverse Bass] - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1716217818",
+        "appleArtistId": "1696495011",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/bounce-reverse-bass/1716217818",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Cantal Goyave"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:11:52.093Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/de/7c/9f/de7c9fec-5000-2f62-4413-a909b712bb28/mzaf_1802773650392092471.plus.aac.p.m4a",
+          "sha256": "89b324a1423267ef864b5360fc89fb558eceb037340bee7a8465187edba7ffbe",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "cf7d97b42db49862b3655d62f2065247b011ff00148465be305af849cdbeeb5b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.142387232016991,
+          "checkedAt": "2026-12-18T05:11:52.093Z",
+          "recordingId": "apple_music:1716217819",
+          "artist": "Cantal Goyave",
+          "song": "BOUNCE [Reverse Bass]",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/de/7c/9f/de7c9fec-5000-2f62-4413-a909b712bb28/mzaf_1802773650392092471.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "102360027c0ae15c497d065dd5d5cce32fd6810df1e4b4ae6477e346d1eae3bc",
+          "playbackRate": 3
+        },
+        "metadataSha256": "720222ef31a7ebbbb67a6fb9831bf6605f194157ae54259420f06b648f72699a"
+      }
+    },
+    {
+      "row": {
+        "style": "reverse_bass",
+        "artist": "TNT",
+        "song": "Dial T For TNT",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/80/0d/46/800d46b6-266a-f981-c87d-4c0817a39c29/mzaf_12486363679135750377.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/ca/98/e5/mzi.qyqgqqti.jpg/600x600bb.jpg",
+        "release_date": "2011-05-27",
+        "duration_sec": "218.732",
+        "artist_genre": "reverse bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/first-match-2011/440663621?i=440663900&uo=4",
+        "source_url": "https://music.apple.com/gb/album/dial-t-for-tnt/440663621?i=440663822&uo=4",
+        "recording_id": "apple_music:440663822",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "reverse_bass",
+        "artist": "TNT",
+        "song": "Dial T For TNT",
+        "recordingUrl": "https://music.apple.com/gb/album/dial-t-for-tnt/440663621?i=440663822&uo=4",
+        "recordingId": "apple_music:440663822",
+        "provider": "apple_music",
+        "appleTrackId": "440663822",
+        "releaseTitle": "The Album",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/80/0d/46/800d46b6-266a-f981-c87d-4c0817a39c29/mzaf_12486363679135750377.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/first-match-2011/440663621?i=440663900&uo=4",
+        "evidenceLabel": "The Album",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "440663621",
+        "appleArtistId": "81348",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/dial-t-for-tnt/440663621",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "TNT"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:29:44.551Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/80/0d/46/800d46b6-266a-f981-c87d-4c0817a39c29/mzaf_12486363679135750377.plus.aac.p.m4a",
+          "sha256": "8335d7c5c15597a048923ae49f379e411d7f84d7c25c3a5a5c45677fa652bb4d",
+          "decode": {
+            "succeeded": true,
+            "method": "WebKit OfflineAudioContext",
+            "durationSec": 29.92907029478458,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9731fbc1ca7a472b2c5056231a57fa0801d50e0eb465d79a0bbd12a9cc7d84fa",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3907394359857657,
+          "checkedAt": "2026-12-18T04:29:44.551Z",
+          "recordingId": "apple_music:440663822",
+          "artist": "TNT",
+          "song": "Dial T For TNT",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/80/0d/46/800d46b6-266a-f981-c87d-4c0817a39c29/mzaf_12486363679135750377.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "852b9417dc0b4951928f524fbca5320513d6389f1ab93571b4781806bc3a98a2",
+          "playbackRate": 3
+        },
+        "metadataSha256": "11c3a76c490cdbec6d7a14db6d986fd181303b6ac822b205e1905ff839a0b1b1",
+        "anchorRecordingId": "apple_music:440663900",
+        "anchorArtistName": "TNT",
+        "anchorTrackName": "First Match 2011"
+      }
+    },
+    {
+      "row": {
+        "style": "reverse_bass",
+        "artist": "TNT",
+        "song": "Countdown",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a0/95/1c/a0951c6d-32bc-4387-a17b-ca05d6d56859/mzaf_13376517870387982515.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/ca/98/e5/mzi.qyqgqqti.jpg/600x600bb.jpg",
+        "release_date": "2011-05-27",
+        "duration_sec": "203.035",
+        "artist_genre": "reverse bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/first-match-2011/440663621?i=440663900&uo=4",
+        "source_url": "https://music.apple.com/gb/album/countdown/440663621?i=440663829&uo=4",
+        "recording_id": "apple_music:440663829",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "reverse_bass",
+        "artist": "TNT",
+        "song": "Countdown",
+        "recordingUrl": "https://music.apple.com/gb/album/countdown/440663621?i=440663829&uo=4",
+        "recordingId": "apple_music:440663829",
+        "provider": "apple_music",
+        "appleTrackId": "440663829",
+        "releaseTitle": "The Album",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a0/95/1c/a0951c6d-32bc-4387-a17b-ca05d6d56859/mzaf_13376517870387982515.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/first-match-2011/440663621?i=440663900&uo=4",
+        "evidenceLabel": "The Album",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "440663621",
+        "appleArtistId": "81348",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/countdown/440663621",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "TNT"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:00:05.770Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a0/95/1c/a0951c6d-32bc-4387-a17b-ca05d6d56859/mzaf_13376517870387982515.plus.aac.p.m4a",
+          "sha256": "113bc0d13d13626ac677263ba303734d9499393c6a3c0747c2af8aea3d49ba7b",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9731fbc1ca7a472b2c5056231a57fa0801d50e0eb465d79a0bbd12a9cc7d84fa",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.4018703519973905,
+          "checkedAt": "2026-12-18T05:00:05.770Z",
+          "recordingId": "apple_music:440663829",
+          "artist": "TNT",
+          "song": "Countdown",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a0/95/1c/a0951c6d-32bc-4387-a17b-ca05d6d56859/mzaf_13376517870387982515.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8f8a7e6beaefdf1c9bffa4f115c05fe65bd5f0f087d7f4adb139947ffce83937",
+          "playbackRate": 3
+        },
+        "metadataSha256": "11c3a76c490cdbec6d7a14db6d986fd181303b6ac822b205e1905ff839a0b1b1",
+        "anchorRecordingId": "apple_music:440663900",
+        "anchorArtistName": "TNT",
+        "anchorTrackName": "First Match 2011"
+      }
+    },
+    {
+      "row": {
+        "style": "reverse_bass",
+        "artist": "TNT",
+        "song": "TN... Who?",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/44/28/c7/4428c74f-05b2-53ee-3c9d-65f4bff66838/mzaf_3742096633108283353.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/ca/98/e5/mzi.qyqgqqti.jpg/600x600bb.jpg",
+        "release_date": "2011-05-27",
+        "duration_sec": "200.04",
+        "artist_genre": "reverse bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/first-match-2011/440663621?i=440663900&uo=4",
+        "source_url": "https://music.apple.com/gb/album/tn-who/440663621?i=440663902&uo=4",
+        "recording_id": "apple_music:440663902",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "reverse_bass",
+        "artist": "TNT",
+        "song": "TN... Who?",
+        "recordingUrl": "https://music.apple.com/gb/album/tn-who/440663621?i=440663902&uo=4",
+        "recordingId": "apple_music:440663902",
+        "provider": "apple_music",
+        "appleTrackId": "440663902",
+        "releaseTitle": "The Album",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/44/28/c7/4428c74f-05b2-53ee-3c9d-65f4bff66838/mzaf_3742096633108283353.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/first-match-2011/440663621?i=440663900&uo=4",
+        "evidenceLabel": "The Album",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "440663621",
+        "appleArtistId": "81348",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/tn-who/440663621",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "TNT"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:04:09.414Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/44/28/c7/4428c74f-05b2-53ee-3c9d-65f4bff66838/mzaf_3742096633108283353.plus.aac.p.m4a",
+          "sha256": "1b1d58bf810ba8d0b9cf88a0c537cb1e972d83a44d881ef7022973060a77e9ca",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9731fbc1ca7a472b2c5056231a57fa0801d50e0eb465d79a0bbd12a9cc7d84fa",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2247343549846983,
+          "checkedAt": "2026-12-18T05:04:09.414Z",
+          "recordingId": "apple_music:440663902",
+          "artist": "TNT",
+          "song": "TN... Who?",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/44/28/c7/4428c74f-05b2-53ee-3c9d-65f4bff66838/mzaf_3742096633108283353.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1f8604e2b85ad0c5b400b064461954f255001d2cbbfc24bf7115312a3747ec36",
+          "playbackRate": 3
+        },
+        "metadataSha256": "11c3a76c490cdbec6d7a14db6d986fd181303b6ac822b205e1905ff839a0b1b1",
+        "anchorRecordingId": "apple_music:440663900",
+        "anchorArtistName": "TNT",
+        "anchorTrackName": "First Match 2011"
+      }
+    },
+    {
+      "row": {
+        "style": "reverse_bass",
+        "artist": "TNT",
+        "song": "Naked",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/11/57/fb/1157fb1c-fd0c-4d8d-14db-772c00b1aa13/mzaf_4548615355054601000.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/ca/98/e5/mzi.qyqgqqti.jpg/600x600bb.jpg",
+        "release_date": "2011-05-27",
+        "duration_sec": "214.274",
+        "artist_genre": "reverse bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/first-match-2011/440663621?i=440663900&uo=4",
+        "source_url": "https://music.apple.com/gb/album/naked/440663621?i=440663905&uo=4",
+        "recording_id": "apple_music:440663905",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "reverse_bass",
+        "artist": "TNT",
+        "song": "Naked",
+        "recordingUrl": "https://music.apple.com/gb/album/naked/440663621?i=440663905&uo=4",
+        "recordingId": "apple_music:440663905",
+        "provider": "apple_music",
+        "appleTrackId": "440663905",
+        "releaseTitle": "The Album",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/11/57/fb/1157fb1c-fd0c-4d8d-14db-772c00b1aa13/mzaf_4548615355054601000.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/first-match-2011/440663621?i=440663900&uo=4",
+        "evidenceLabel": "The Album",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "440663621",
+        "appleArtistId": "81348",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/naked/440663621",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "TNT"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:07:51.520Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/11/57/fb/1157fb1c-fd0c-4d8d-14db-772c00b1aa13/mzaf_4548615355054601000.plus.aac.p.m4a",
+          "sha256": "5f01c1f4f499f5a4e5c87fae29350bb5b39abcdd84cb027e756ada2dcb592b8b",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9731fbc1ca7a472b2c5056231a57fa0801d50e0eb465d79a0bbd12a9cc7d84fa",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.284160286983849,
+          "checkedAt": "2026-12-18T05:07:51.520Z",
+          "recordingId": "apple_music:440663905",
+          "artist": "TNT",
+          "song": "Naked",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/11/57/fb/1157fb1c-fd0c-4d8d-14db-772c00b1aa13/mzaf_4548615355054601000.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "fbc721a9e787948c5694f5b4de1b96914cc7d66a442c063933d7190495769675",
+          "playbackRate": 3
+        },
+        "metadataSha256": "11c3a76c490cdbec6d7a14db6d986fd181303b6ac822b205e1905ff839a0b1b1",
+        "anchorRecordingId": "apple_music:440663900",
+        "anchorArtistName": "TNT",
+        "anchorTrackName": "First Match 2011"
+      }
+    },
+    {
+      "row": {
+        "style": "reverse_bass",
+        "artist": "TNT",
+        "song": "The Eighth Note",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ec/f1/bf/ecf1bfc4-f985-0f20-10f8-a39a7dd86c1a/mzaf_9784357696361125411.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/ca/98/e5/mzi.qyqgqqti.jpg/600x600bb.jpg",
+        "release_date": "2011-05-27",
+        "duration_sec": "235.775",
+        "artist_genre": "reverse bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/first-match-2011/440663621?i=440663900&uo=4",
+        "source_url": "https://music.apple.com/gb/album/the-eighth-note/440663621?i=440663914&uo=4",
+        "recording_id": "apple_music:440663914",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "reverse_bass",
+        "artist": "TNT",
+        "song": "The Eighth Note",
+        "recordingUrl": "https://music.apple.com/gb/album/the-eighth-note/440663621?i=440663914&uo=4",
+        "recordingId": "apple_music:440663914",
+        "provider": "apple_music",
+        "appleTrackId": "440663914",
+        "releaseTitle": "The Album",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ec/f1/bf/ecf1bfc4-f985-0f20-10f8-a39a7dd86c1a/mzaf_9784357696361125411.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/first-match-2011/440663621?i=440663900&uo=4",
+        "evidenceLabel": "The Album",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "440663621",
+        "appleArtistId": "81348",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/the-eighth-note/440663621",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "TNT"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:12:19.359Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ec/f1/bf/ecf1bfc4-f985-0f20-10f8-a39a7dd86c1a/mzaf_9784357696361125411.plus.aac.p.m4a",
+          "sha256": "d03fb8b10db7ec959952870dd0c88d7695fe6f058155237ef91b6a5288f24738",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9731fbc1ca7a472b2c5056231a57fa0801d50e0eb465d79a0bbd12a9cc7d84fa",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.925370550000953,
+          "checkedAt": "2026-12-18T05:12:19.359Z",
+          "recordingId": "apple_music:440663914",
+          "artist": "TNT",
+          "song": "The Eighth Note",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ec/f1/bf/ecf1bfc4-f985-0f20-10f8-a39a7dd86c1a/mzaf_9784357696361125411.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "582e6fe115cd2a68b52b85b71bbf934d2217d99394df1650e76e70c98664b3c9",
+          "playbackRate": 3
+        },
+        "metadataSha256": "11c3a76c490cdbec6d7a14db6d986fd181303b6ac822b205e1905ff839a0b1b1",
+        "anchorRecordingId": "apple_music:440663900",
+        "anchorArtistName": "TNT",
+        "anchorTrackName": "First Match 2011"
+      }
+    },
+    {
+      "row": {
+        "style": "reverse_bass",
+        "artist": "TNT",
+        "song": "Good Times",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/89/85/93/89859380-3586-142e-e365-2a65ef83cc54/mzaf_10553641134044357031.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/ca/98/e5/mzi.qyqgqqti.jpg/600x600bb.jpg",
+        "release_date": "2011-05-27",
+        "duration_sec": "268.19",
+        "artist_genre": "reverse bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/first-match-2011/440663621?i=440663900&uo=4",
+        "source_url": "https://music.apple.com/br/album/good-times/440663621?i=440663917&uo=4",
+        "recording_id": "apple_music:440663917",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "reverse_bass",
+        "artist": "TNT",
+        "song": "Good Times",
+        "recordingUrl": "https://music.apple.com/br/album/good-times/440663621?i=440663917&uo=4",
+        "recordingId": "apple_music:440663917",
+        "provider": "apple_music",
+        "appleTrackId": "440663917",
+        "releaseTitle": "The Album",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/89/85/93/89859380-3586-142e-e365-2a65ef83cc54/mzaf_10553641134044357031.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/first-match-2011/440663621?i=440663900&uo=4",
+        "evidenceLabel": "The Album",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "440663621",
+        "appleArtistId": "81348",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/br/album/good-times/440663621",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "TNT"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:14:25.054Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/89/85/93/89859380-3586-142e-e365-2a65ef83cc54/mzaf_10553641134044357031.plus.aac.p.m4a",
+          "sha256": "de0dfd96346df99ee5299fe1a48818910fe5d183eb84898aa3788967001d8072",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9731fbc1ca7a472b2c5056231a57fa0801d50e0eb465d79a0bbd12a9cc7d84fa",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2020339310391024,
+          "checkedAt": "2026-12-18T05:14:25.054Z",
+          "recordingId": "apple_music:440663917",
+          "artist": "TNT",
+          "song": "Good Times",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/89/85/93/89859380-3586-142e-e365-2a65ef83cc54/mzaf_10553641134044357031.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f0b7ebd051109d4f39a5d22b7491047a99cc65cf4a20439d4992e433179e77d5",
+          "playbackRate": 3
+        },
+        "metadataSha256": "8190711a6448e92e8a212c02800651e1715fa99799031aae9d1a59a140621b9c",
+        "anchorRecordingId": "apple_music:440663900",
+        "anchorArtistName": "TNT",
+        "anchorTrackName": "First Match 2011"
+      }
+    },
+    {
+      "row": {
+        "style": "reverse_bass",
+        "artist": "TNT",
+        "song": "Utta Wanka",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/fd/96/79/fd96797d-0d9c-bc30-5485-d868c7ce2fa3/mzaf_4206876526919879055.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/ca/98/e5/mzi.qyqgqqti.jpg/600x600bb.jpg",
+        "release_date": "2011-05-27",
+        "duration_sec": "259.878",
+        "artist_genre": "reverse bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/first-match-2011/440663621?i=440663900&uo=4",
+        "source_url": "https://music.apple.com/gb/album/utta-wanka/440663621?i=440663919&uo=4",
+        "recording_id": "apple_music:440663919",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "reverse_bass",
+        "artist": "TNT",
+        "song": "Utta Wanka",
+        "recordingUrl": "https://music.apple.com/gb/album/utta-wanka/440663621?i=440663919&uo=4",
+        "recordingId": "apple_music:440663919",
+        "provider": "apple_music",
+        "appleTrackId": "440663919",
+        "releaseTitle": "The Album",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/fd/96/79/fd96797d-0d9c-bc30-5485-d868c7ce2fa3/mzaf_4206876526919879055.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/first-match-2011/440663621?i=440663900&uo=4",
+        "evidenceLabel": "The Album",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "440663621",
+        "appleArtistId": "81348",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/utta-wanka/440663621",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "TNT"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:16:01.078Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/fd/96/79/fd96797d-0d9c-bc30-5485-d868c7ce2fa3/mzaf_4206876526919879055.plus.aac.p.m4a",
+          "sha256": "b637b0653db920e6b2a947f9a126545f9186913b92f53c670265b3a6a8587480",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9731fbc1ca7a472b2c5056231a57fa0801d50e0eb465d79a0bbd12a9cc7d84fa",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3876954350111546,
+          "checkedAt": "2026-12-18T05:16:01.078Z",
+          "recordingId": "apple_music:440663919",
+          "artist": "TNT",
+          "song": "Utta Wanka",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/fd/96/79/fd96797d-0d9c-bc30-5485-d868c7ce2fa3/mzaf_4206876526919879055.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "cb1e70e645637aaa9a8fa22906e9dbd9afac7a6341faf89518c8d6506a7dccf5",
+          "playbackRate": 3
         },
         "metadataSha256": "11c3a76c490cdbec6d7a14db6d986fd181303b6ac822b205e1905ff839a0b1b1",
         "anchorRecordingId": "apple_music:440663900",

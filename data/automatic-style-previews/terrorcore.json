@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "terrorcore",
-  "checkedAt": "2026-12-18T03:30:38.811Z",
+  "checkedAt": "2026-12-18T04:59:33.973Z",
   "records": [
     {
       "row": {
@@ -1271,6 +1271,192 @@
         "anchorRecordingId": "apple_music:702795358",
         "anchorArtistName": "Noisekick",
         "anchorTrackName": "Ik Schiet Je Kapot"
+      }
+    },
+    {
+      "row": {
+        "style": "terrorcore",
+        "artist": "Hypervuur",
+        "song": "Extensión Comunicación",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/a1/e9/3b/a1e93b1b-b38a-dadc-6792-3ae6e7f22172/mzaf_5771573813952764342.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/44/ce/98/44ce9857-d217-dfc6-1ce5-6a233ceb8022/artwork.jpg/600x600bb.jpg",
+        "release_date": "2021-08-12",
+        "duration_sec": "217.0",
+        "artist_genre": "terrorcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/industrial-death-terrorcore/1622331400?i=1622331402&uo=4",
+        "source_url": "https://music.apple.com/us/album/extensi%C3%B3n-comunicaci%C3%B3n/1622331400?i=1622331405&uo=4",
+        "recording_id": "apple_music:1622331405",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "terrorcore",
+        "artist": "Hypervuur",
+        "song": "Extensión Comunicación",
+        "recordingUrl": "https://music.apple.com/us/album/extensi%C3%B3n-comunicaci%C3%B3n/1622331400?i=1622331405&uo=4",
+        "recordingId": "apple_music:1622331405",
+        "provider": "apple_music",
+        "appleTrackId": "1622331405",
+        "releaseTitle": "Industrial Death Terrorcore",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/a1/e9/3b/a1e93b1b-b38a-dadc-6792-3ae6e7f22172/mzaf_5771573813952764342.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/industrial-death-terrorcore/1622331400?i=1622331402&uo=4",
+        "evidenceLabel": "Industrial Death Terrorcore",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1622331400",
+        "appleArtistId": "1621894250",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/us/album/extensi%C3%B3n-comunicaci%C3%B3n/1622331400",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Hypervuur"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:27:59.035Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/a1/e9/3b/a1e93b1b-b38a-dadc-6792-3ae6e7f22172/mzaf_5771573813952764342.plus.aac.p.m4a",
+          "sha256": "739be4dc31216bf901357157c45952187ccb9d75008f493cc2b7cc6f830bab65",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8c134d130b9600ac1b59c31fcc615e47867da9672aaa119401934edd3e0fd3ea",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1974575420077898,
+          "checkedAt": "2026-12-18T04:27:59.035Z",
+          "recordingId": "apple_music:1622331405",
+          "artist": "Hypervuur",
+          "song": "Extensión Comunicación",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/a1/e9/3b/a1e93b1b-b38a-dadc-6792-3ae6e7f22172/mzaf_5771573813952764342.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3e20ef85bec73cdc6828a8ef9c88c32f693d08b4dc9b3dd0ce3614f1d2101cb6",
+          "playbackRate": 2
+        },
+        "metadataSha256": "dcddbd921e4b1791cd98dd8748a2b1e8a7ed3860dff864076f580d431bed934c",
+        "anchorRecordingId": "apple_music:1622331402",
+        "anchorArtistName": "Hypervuur",
+        "anchorTrackName": "Industrial Death Terrorcore"
+      }
+    },
+    {
+      "row": {
+        "style": "terrorcore",
+        "artist": "Hypervuur",
+        "song": "Sam's Song",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/7a/b2/f7/7ab2f751-df22-bbff-b02c-7b01ae54e351/mzaf_4307319618618408202.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/44/ce/98/44ce9857-d217-dfc6-1ce5-6a233ceb8022/artwork.jpg/600x600bb.jpg",
+        "release_date": "2021-08-12",
+        "duration_sec": "149.684",
+        "artist_genre": "terrorcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/industrial-death-terrorcore/1622331400?i=1622331402&uo=4",
+        "source_url": "https://music.apple.com/us/album/sams-song/1622331400?i=1622331407&uo=4",
+        "recording_id": "apple_music:1622331407",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "terrorcore",
+        "artist": "Hypervuur",
+        "song": "Sam's Song",
+        "recordingUrl": "https://music.apple.com/us/album/sams-song/1622331400?i=1622331407&uo=4",
+        "recordingId": "apple_music:1622331407",
+        "provider": "apple_music",
+        "appleTrackId": "1622331407",
+        "releaseTitle": "Industrial Death Terrorcore",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/7a/b2/f7/7ab2f751-df22-bbff-b02c-7b01ae54e351/mzaf_4307319618618408202.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/industrial-death-terrorcore/1622331400?i=1622331402&uo=4",
+        "evidenceLabel": "Industrial Death Terrorcore",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1622331400",
+        "appleArtistId": "1621894250",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/us/album/sams-song/1622331400",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Hypervuur"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:33.973Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/7a/b2/f7/7ab2f751-df22-bbff-b02c-7b01ae54e351/mzaf_4307319618618408202.plus.aac.p.m4a",
+          "sha256": "e915abf69e1135700658c1d6657c545a30eaf581b08099f20d23747faacdcf17",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8c134d130b9600ac1b59c31fcc615e47867da9672aaa119401934edd3e0fd3ea",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2640321510150985,
+          "checkedAt": "2026-12-18T04:59:33.973Z",
+          "recordingId": "apple_music:1622331407",
+          "artist": "Hypervuur",
+          "song": "Sam's Song",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/7a/b2/f7/7ab2f751-df22-bbff-b02c-7b01ae54e351/mzaf_4307319618618408202.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6bb1d67f73a3093cee431ea0c18b95204b6ca32ceb735fea6c367a794a8d296c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "dcddbd921e4b1791cd98dd8748a2b1e8a7ed3860dff864076f580d431bed934c",
+        "anchorRecordingId": "apple_music:1622331402",
+        "anchorArtistName": "Hypervuur",
+        "anchorTrackName": "Industrial Death Terrorcore"
       }
     }
   ],

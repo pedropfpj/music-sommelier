@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "hi_tech",
-  "checkedAt": "2026-12-18T03:31:07.355Z",
+  "checkedAt": "2026-12-18T05:06:27.103Z",
   "records": [
     {
       "row": {
@@ -2763,6 +2763,285 @@
         "anchorRecordingId": "apple_music:6794662446",
         "anchorArtistName": "Marambá",
         "anchorTrackName": "Passageiro"
+      }
+    },
+    {
+      "row": {
+        "style": "hi_tech",
+        "artist": "Alien Chaos",
+        "song": "Chaos Meteor",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/fc/0e/d5/fc0ed52b-81d2-0848-86d4-38f78194dd3f/mzaf_772604966905979987.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/d6/15/79/d6157929-cbda-55aa-b86e-96df48c55496/053000111382_cover.jpg/600x600bb.jpg",
+        "release_date": "2019-04-01",
+        "duration_sec": "390.0",
+        "artist_genre": "hi tech",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/facefuck-193-feat-critical-freak/1458020740?i=1458021407&uo=4",
+        "source_url": "https://music.apple.com/gb/album/chaos-meteor/1458020740?i=1458021410&uo=4",
+        "recording_id": "apple_music:1458021410",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hi_tech",
+        "artist": "Alien Chaos",
+        "song": "Chaos Meteor",
+        "recordingUrl": "https://music.apple.com/gb/album/chaos-meteor/1458020740?i=1458021410&uo=4",
+        "recordingId": "apple_music:1458021410",
+        "provider": "apple_music",
+        "appleTrackId": "1458021410",
+        "releaseTitle": "Distortion - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/fc/0e/d5/fc0ed52b-81d2-0848-86d4-38f78194dd3f/mzaf_772604966905979987.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/facefuck-193-feat-critical-freak/1458020740?i=1458021407&uo=4",
+        "evidenceLabel": "Distortion - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1458020740",
+        "appleArtistId": "690311816",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/chaos-meteor/1458020740",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Alien Chaos"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:02:24.102Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/fc/0e/d5/fc0ed52b-81d2-0848-86d4-38f78194dd3f/mzaf_772604966905979987.plus.aac.p.m4a",
+          "sha256": "bfaf77f2443e6381d871cdee203faa4e19bca8937ab304903e4b143ac8fe7d06",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "16314324d451eacc34e84a730d998a8f6f9c1b9b88ed85082db6e6e3a8664781",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.358394802979039,
+          "checkedAt": "2026-12-18T05:02:24.102Z",
+          "recordingId": "apple_music:1458021410",
+          "artist": "Alien Chaos",
+          "song": "Chaos Meteor",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/fc/0e/d5/fc0ed52b-81d2-0848-86d4-38f78194dd3f/mzaf_772604966905979987.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9accb65e387fe30905b844705097d8af2acc9a7872777df0d59cc9915a486b5c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "8885c1a1d004e986f3aaa01cf29964d2e598ec7fa12b785bc1decaa3654a977c",
+        "anchorRecordingId": "apple_music:1458021407",
+        "anchorArtistName": "Alien Chaos",
+        "anchorTrackName": "Facefuck - 193"
+      }
+    },
+    {
+      "row": {
+        "style": "hi_tech",
+        "artist": "Alien Chaos",
+        "song": "Interplanetary Experiment",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/7a/7a/51/7a7a5196-2265-214d-7daa-ea045caef2a0/mzaf_6105047987671035114.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/da/55/c2/da55c2d1-3d54-fbcc-3307-cf1474a0d088/192641295966_Cover.jpg/600x600bb.jpg",
+        "release_date": "2019-04-25",
+        "duration_sec": "349.098",
+        "artist_genre": "hi tech",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/torus-generator/1459467393?i=1459467399&uo=4",
+        "source_url": "https://music.apple.com/gb/album/interplanetary-experiment/1459467393?i=1459467398&uo=4",
+        "recording_id": "apple_music:1459467398",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hi_tech",
+        "artist": "Alien Chaos",
+        "song": "Interplanetary Experiment",
+        "recordingUrl": "https://music.apple.com/gb/album/interplanetary-experiment/1459467393?i=1459467398&uo=4",
+        "recordingId": "apple_music:1459467398",
+        "provider": "apple_music",
+        "appleTrackId": "1459467398",
+        "releaseTitle": "Mind of the Universe",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/7a/7a/51/7a7a5196-2265-214d-7daa-ea045caef2a0/mzaf_6105047987671035114.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/torus-generator/1459467393?i=1459467399&uo=4",
+        "evidenceLabel": "Mind of the Universe",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1459467393",
+        "appleArtistId": "690311816",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/interplanetary-experiment/1459467393",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Alien Chaos"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:04.498Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/7a/7a/51/7a7a5196-2265-214d-7daa-ea045caef2a0/mzaf_6105047987671035114.plus.aac.p.m4a",
+          "sha256": "8e437bb4284c07560ac536af16b402824a1211bc3531c675c8ce6924d5dd40ca",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "86d801a8f56e8fa33d89d8b5cc073659f0e89618c82e35a3f5e0199a0506ddd6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.221335003000636,
+          "checkedAt": "2026-12-18T04:58:04.498Z",
+          "recordingId": "apple_music:1459467398",
+          "artist": "Alien Chaos",
+          "song": "Interplanetary Experiment",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/7a/7a/51/7a7a5196-2265-214d-7daa-ea045caef2a0/mzaf_6105047987671035114.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c3f95d2032c734f917638daa43e1fe004a5d5ccb778951a1a6a28c1b7583f148",
+          "playbackRate": 3
+        },
+        "metadataSha256": "8885c1a1d004e986f3aaa01cf29964d2e598ec7fa12b785bc1decaa3654a977c",
+        "anchorRecordingId": "apple_music:1459467399",
+        "anchorArtistName": "Alien Chaos",
+        "anchorTrackName": "Torus Generator"
+      }
+    },
+    {
+      "row": {
+        "style": "hi_tech",
+        "artist": "Alien Chaos",
+        "song": "Conscious Hallucination",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/d4/df/04/d4df044a-4263-4020-b52d-616d2d84b417/mzaf_430431743706992568.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/da/55/c2/da55c2d1-3d54-fbcc-3307-cf1474a0d088/192641295966_Cover.jpg/600x600bb.jpg",
+        "release_date": "2019-04-25",
+        "duration_sec": "377.869",
+        "artist_genre": "hi tech",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/torus-generator/1459467393?i=1459467399&uo=4",
+        "source_url": "https://music.apple.com/gb/album/conscious-hallucination/1459467393?i=1459467413&uo=4",
+        "recording_id": "apple_music:1459467413",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hi_tech",
+        "artist": "Alien Chaos",
+        "song": "Conscious Hallucination",
+        "recordingUrl": "https://music.apple.com/gb/album/conscious-hallucination/1459467393?i=1459467413&uo=4",
+        "recordingId": "apple_music:1459467413",
+        "provider": "apple_music",
+        "appleTrackId": "1459467413",
+        "releaseTitle": "Mind of the Universe",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/d4/df/04/d4df044a-4263-4020-b52d-616d2d84b417/mzaf_430431743706992568.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/torus-generator/1459467393?i=1459467399&uo=4",
+        "evidenceLabel": "Mind of the Universe",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1459467393",
+        "appleArtistId": "690311816",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/conscious-hallucination/1459467393",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Alien Chaos"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:06:27.103Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/d4/df/04/d4df044a-4263-4020-b52d-616d2d84b417/mzaf_430431743706992568.plus.aac.p.m4a",
+          "sha256": "db67253f0c21377c7f565b4b23ab1bdc6f52f5c242b8235095b98bd571af6e3c",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "86d801a8f56e8fa33d89d8b5cc073659f0e89618c82e35a3f5e0199a0506ddd6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.23715921502456,
+          "checkedAt": "2026-12-18T05:06:27.103Z",
+          "recordingId": "apple_music:1459467413",
+          "artist": "Alien Chaos",
+          "song": "Conscious Hallucination",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/d4/df/04/d4df044a-4263-4020-b52d-616d2d84b417/mzaf_430431743706992568.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "cbba7f3a951b4053042df8bedddf3d1301d377ec4bcf0910c3394678c276fabb",
+          "playbackRate": 3
+        },
+        "metadataSha256": "8885c1a1d004e986f3aaa01cf29964d2e598ec7fa12b785bc1decaa3654a977c",
+        "anchorRecordingId": "apple_music:1459467399",
+        "anchorArtistName": "Alien Chaos",
+        "anchorTrackName": "Torus Generator"
       }
     }
   ],

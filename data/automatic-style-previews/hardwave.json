@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "hardwave",
-  "checkedAt": "2026-12-17T20:07:11.354Z",
+  "checkedAt": "2026-12-18T05:01:20.610Z",
   "records": [
     {
       "row": {
@@ -1815,6 +1815,906 @@
           "extraPlayCalls": 0,
           "receiptSha256": "05549e94b4eaeb66e94093a1ffe49abcfe2261c55357f231e551022538aa218f"
         }
+      }
+    },
+    {
+      "row": {
+        "style": "hardwave",
+        "artist": "ETMello",
+        "song": "Hardwave Boy",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/af/5c/5e/af5c5ee5-e084-2d5a-9ac2-17eab8aff0e9/mzaf_5989318364074265598.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/ac/d7/b9/acd7b9e1-670f-112e-2963-e57913ffc2ed/01526dce-6000-49bf-ae66-897c71e31f6a.jpg/600x600bb.jpg",
+        "release_date": "2022-07-01",
+        "duration_sec": "408.414",
+        "artist_genre": "hardwave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/hardwave-boy/1630318768",
+        "source_url": "https://music.apple.com/us/album/hardwave-boy/1630318768?i=1630318770&uo=4",
+        "recording_id": "apple_music:1630318770",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardwave",
+        "artist": "ETMello",
+        "song": "Hardwave Boy",
+        "recordingUrl": "https://music.apple.com/us/album/hardwave-boy/1630318768?i=1630318770&uo=4",
+        "recordingId": "apple_music:1630318770",
+        "provider": "apple_music",
+        "appleTrackId": "1630318770",
+        "releaseTitle": "Hardwave Boy - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/af/5c/5e/af5c5ee5-e084-2d5a-9ac2-17eab8aff0e9/mzaf_5989318364074265598.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/hardwave-boy/1630318768",
+        "evidenceLabel": "Apple Music · Hardwave Boy - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1630318768",
+        "appleArtistId": "1598652003",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/hardwave-boy/1630318768",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "ETMello"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:12.939Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/af/5c/5e/af5c5ee5-e084-2d5a-9ac2-17eab8aff0e9/mzaf_5989318364074265598.plus.aac.p.m4a",
+          "sha256": "7312a38256f1b98b386f882ae4afc6eb1d531fbe804909d23bbe63a1d3b13667",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4b05b3e9d20c98bf2ea0d70c70ba9c56babed98163f62aa0331beab53402d13c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.21135141802758,
+          "checkedAt": "2026-12-18T05:01:12.939Z",
+          "recordingId": "apple_music:1630318770",
+          "artist": "ETMello",
+          "song": "Hardwave Boy",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/af/5c/5e/af5c5ee5-e084-2d5a-9ac2-17eab8aff0e9/mzaf_5989318364074265598.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7a2a99031ceed5ee55d5f5560e34fe5f0608349337b8e9e111979a735c69159c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "2b40d535c568a25b2314efb912513e77a271e596691f313d4cd99572f90ea352"
+      }
+    },
+    {
+      "row": {
+        "style": "hardwave",
+        "artist": "Infraction",
+        "song": "Hardwave",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/08/05/d4/0805d40a-3b01-b0a3-562b-2528de072382/mzaf_9747109049480931059.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/1a/0c/c5/1a0cc5f4-ea77-2619-d418-61ed56d42f3e/672985693098_cover.jpg/600x600bb.jpg",
+        "release_date": "2021-03-18",
+        "duration_sec": "219.375",
+        "artist_genre": "hardwave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/hardwave/1710486122",
+        "source_url": "https://music.apple.com/us/album/hardwave/1710486122?i=1710486559&uo=4",
+        "recording_id": "apple_music:1710486559",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardwave",
+        "artist": "Infraction",
+        "song": "Hardwave",
+        "recordingUrl": "https://music.apple.com/us/album/hardwave/1710486122?i=1710486559&uo=4",
+        "recordingId": "apple_music:1710486559",
+        "provider": "apple_music",
+        "appleTrackId": "1710486559",
+        "releaseTitle": "Hardwave - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/08/05/d4/0805d40a-3b01-b0a3-562b-2528de072382/mzaf_9747109049480931059.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/hardwave/1710486122",
+        "evidenceLabel": "Apple Music · Hardwave - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1710486122",
+        "appleArtistId": "1500451852",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/hardwave/1710486122",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Infraction"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:10.631Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/08/05/d4/0805d40a-3b01-b0a3-562b-2528de072382/mzaf_9747109049480931059.plus.aac.p.m4a",
+          "sha256": "f5b3805ce60a39f6fbb5309f1d2a3b9fc0d6b62690ec90091834a1dc8d193e48",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2df115085f363f7f13fff7a4408cf932df3541aafc31bef9bc3c5d825b50d3bc",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.200672323985668,
+          "checkedAt": "2026-12-18T05:01:10.631Z",
+          "recordingId": "apple_music:1710486559",
+          "artist": "Infraction",
+          "song": "Hardwave",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/08/05/d4/0805d40a-3b01-b0a3-562b-2528de072382/mzaf_9747109049480931059.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d33b59faaf0fc7e9560eb68e03778fa31f95bfe390024f0c011a360600e086e9",
+          "playbackRate": 3
+        },
+        "metadataSha256": "2b40d535c568a25b2314efb912513e77a271e596691f313d4cd99572f90ea352"
+      }
+    },
+    {
+      "row": {
+        "style": "hardwave",
+        "artist": "Ivoryghost",
+        "song": "Toxic",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/36/05/70/36057068-2a9d-58bd-ffc3-b67d204698cc/mzaf_13390459500009959036.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/2c/fe/98/2cfe98ed-d494-2cc7-1dd6-346e3d9800aa/cover.jpg/600x600bb.jpg",
+        "release_date": "2021-07-02",
+        "duration_sec": "207.875",
+        "artist_genre": "hardwave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/toxic/1713243167",
+        "source_url": "https://music.apple.com/us/album/toxic/1713243167?i=1713243171&uo=4",
+        "recording_id": "apple_music:1713243171",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardwave",
+        "artist": "Ivoryghost",
+        "song": "Toxic",
+        "recordingUrl": "https://music.apple.com/us/album/toxic/1713243167?i=1713243171&uo=4",
+        "recordingId": "apple_music:1713243171",
+        "provider": "apple_music",
+        "appleTrackId": "1713243171",
+        "releaseTitle": "Hardwave: Chapter 4",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/36/05/70/36057068-2a9d-58bd-ffc3-b67d204698cc/mzaf_13390459500009959036.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/toxic/1713243167",
+        "evidenceLabel": "Apple Music · Hardwave: Chapter 4",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1713243167",
+        "appleArtistId": "1506614131",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/toxic/1713243167",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ivoryghost"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:13.958Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/36/05/70/36057068-2a9d-58bd-ffc3-b67d204698cc/mzaf_13390459500009959036.plus.aac.p.m4a",
+          "sha256": "e3c96d4fe6a80985180bc7678e7b7fd9f73430e3284dc52d22eb31a04a8f9e88",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5f55ee537b2e220982fe4e6f4bfad8f7ed33120627fd61135dcefb6c4926377c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.21057283197503,
+          "checkedAt": "2026-12-18T05:01:13.958Z",
+          "recordingId": "apple_music:1713243171",
+          "artist": "Ivoryghost",
+          "song": "Toxic",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/36/05/70/36057068-2a9d-58bd-ffc3-b67d204698cc/mzaf_13390459500009959036.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "aa47744a63b455f9e99ace1bf2614f37e6e50098f3ec7495eca0c8eab46941a3",
+          "playbackRate": 3
+        },
+        "metadataSha256": "2b40d535c568a25b2314efb912513e77a271e596691f313d4cd99572f90ea352"
+      }
+    },
+    {
+      "row": {
+        "style": "hardwave",
+        "artist": "Xaron",
+        "song": "Acastus",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/ce/5b/0f/ce5b0f17-c2fe-6819-d92b-c7873908bd65/mzaf_8788953587179394460.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/2c/fe/98/2cfe98ed-d494-2cc7-1dd6-346e3d9800aa/cover.jpg/600x600bb.jpg",
+        "release_date": "2021-07-02",
+        "duration_sec": "134.4",
+        "artist_genre": "hardwave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/acastus/1713243167",
+        "source_url": "https://music.apple.com/us/album/acastus/1713243167?i=1713243173&uo=4",
+        "recording_id": "apple_music:1713243173",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardwave",
+        "artist": "Xaron",
+        "song": "Acastus",
+        "recordingUrl": "https://music.apple.com/us/album/acastus/1713243167?i=1713243173&uo=4",
+        "recordingId": "apple_music:1713243173",
+        "provider": "apple_music",
+        "appleTrackId": "1713243173",
+        "releaseTitle": "Hardwave: Chapter 4",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/ce/5b/0f/ce5b0f17-c2fe-6819-d92b-c7873908bd65/mzaf_8788953587179394460.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/acastus/1713243167",
+        "evidenceLabel": "Apple Music · Hardwave: Chapter 4",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1713243167",
+        "appleArtistId": "1272459540",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/acastus/1713243167",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Xaron"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:15.618Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/ce/5b/0f/ce5b0f17-c2fe-6819-d92b-c7873908bd65/mzaf_8788953587179394460.plus.aac.p.m4a",
+          "sha256": "fb8871f3fadaddd2ea62d8a46305167abda47dabc0e9f1ba9438dcee4dc9dfd3",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5f55ee537b2e220982fe4e6f4bfad8f7ed33120627fd61135dcefb6c4926377c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3243252520286455,
+          "checkedAt": "2026-12-18T05:01:15.618Z",
+          "recordingId": "apple_music:1713243173",
+          "artist": "Xaron",
+          "song": "Acastus",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/ce/5b/0f/ce5b0f17-c2fe-6819-d92b-c7873908bd65/mzaf_8788953587179394460.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "278565260fa5b2f075ce13e12635ffeb5788fbe0f0777a180470f9f44e1d478d",
+          "playbackRate": 3
+        },
+        "metadataSha256": "2b40d535c568a25b2314efb912513e77a271e596691f313d4cd99572f90ea352"
+      }
+    },
+    {
+      "row": {
+        "style": "hardwave",
+        "artist": "bøe",
+        "song": "Cyberna",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/8f/a1/c7/8fa1c712-5d1a-fe9c-2df4-b134d460e57c/mzaf_3167753443474656559.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/2c/fe/98/2cfe98ed-d494-2cc7-1dd6-346e3d9800aa/cover.jpg/600x600bb.jpg",
+        "release_date": "2021-07-02",
+        "duration_sec": "198.857",
+        "artist_genre": "hardwave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/cyberna/1713243167",
+        "source_url": "https://music.apple.com/us/album/cyberna/1713243167?i=1713243175&uo=4",
+        "recording_id": "apple_music:1713243175",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardwave",
+        "artist": "bøe",
+        "song": "Cyberna",
+        "recordingUrl": "https://music.apple.com/us/album/cyberna/1713243167?i=1713243175&uo=4",
+        "recordingId": "apple_music:1713243175",
+        "provider": "apple_music",
+        "appleTrackId": "1713243175",
+        "releaseTitle": "Hardwave: Chapter 4",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/8f/a1/c7/8fa1c712-5d1a-fe9c-2df4-b134d460e57c/mzaf_3167753443474656559.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/cyberna/1713243167",
+        "evidenceLabel": "Apple Music · Hardwave: Chapter 4",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1713243167",
+        "appleArtistId": "1566073874",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/cyberna/1713243167",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "bøe"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:19.067Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/8f/a1/c7/8fa1c712-5d1a-fe9c-2df4-b134d460e57c/mzaf_3167753443474656559.plus.aac.p.m4a",
+          "sha256": "2748e9195a12444751b0f82f1c07157c83931bbb8d3edacd9102a4cb11317d43",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5f55ee537b2e220982fe4e6f4bfad8f7ed33120627fd61135dcefb6c4926377c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1737963579928046,
+          "checkedAt": "2026-12-18T05:01:19.067Z",
+          "recordingId": "apple_music:1713243175",
+          "artist": "bøe",
+          "song": "Cyberna",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/8f/a1/c7/8fa1c712-5d1a-fe9c-2df4-b134d460e57c/mzaf_3167753443474656559.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4b52f3aa2eecf44f3a57888c42ff0b220e2d5f9027240fb7cd3764fb84fbb88a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "2b40d535c568a25b2314efb912513e77a271e596691f313d4cd99572f90ea352"
+      }
+    },
+    {
+      "row": {
+        "style": "hardwave",
+        "artist": "Affectwave",
+        "song": "Love and Pain",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/2a/39/49/2a3949ec-7b8b-00d2-43f3-6c0b85d43c12/mzaf_9801644030094923303.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/2c/fe/98/2cfe98ed-d494-2cc7-1dd6-346e3d9800aa/cover.jpg/600x600bb.jpg",
+        "release_date": "2021-07-02",
+        "duration_sec": "230.806",
+        "artist_genre": "hardwave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/love-and-pain/1713243167",
+        "source_url": "https://music.apple.com/us/album/love-and-pain/1713243167?i=1713243176&uo=4",
+        "recording_id": "apple_music:1713243176",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardwave",
+        "artist": "Affectwave",
+        "song": "Love and Pain",
+        "recordingUrl": "https://music.apple.com/us/album/love-and-pain/1713243167?i=1713243176&uo=4",
+        "recordingId": "apple_music:1713243176",
+        "provider": "apple_music",
+        "appleTrackId": "1713243176",
+        "releaseTitle": "Hardwave: Chapter 4",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/2a/39/49/2a3949ec-7b8b-00d2-43f3-6c0b85d43c12/mzaf_9801644030094923303.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/love-and-pain/1713243167",
+        "evidenceLabel": "Apple Music · Hardwave: Chapter 4",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1713243167",
+        "appleArtistId": "1495806157",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/love-and-pain/1713243167",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Affectwave"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:20.610Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/2a/39/49/2a3949ec-7b8b-00d2-43f3-6c0b85d43c12/mzaf_9801644030094923303.plus.aac.p.m4a",
+          "sha256": "df540550143e0e4646b7092cd4c3aca5652767097cdb16ddd57fdc081a656cda",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5f55ee537b2e220982fe4e6f4bfad8f7ed33120627fd61135dcefb6c4926377c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.187298326028109,
+          "checkedAt": "2026-12-18T05:01:20.610Z",
+          "recordingId": "apple_music:1713243176",
+          "artist": "Affectwave",
+          "song": "Love and Pain",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/2a/39/49/2a3949ec-7b8b-00d2-43f3-6c0b85d43c12/mzaf_9801644030094923303.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7ad698174b5bf2b9ac2b482d1d1ea44924afda2a6f8ab8db2855d0c9e825dbc7",
+          "playbackRate": 3
+        },
+        "metadataSha256": "2b40d535c568a25b2314efb912513e77a271e596691f313d4cd99572f90ea352"
+      }
+    },
+    {
+      "row": {
+        "style": "hardwave",
+        "artist": "Memphis",
+        "song": "Nexus",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/04/09/10/04091066-d662-c7ad-caec-885320d49dc2/mzaf_1750529006217291266.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/3d/90/51/3d9051be-4c68-747c-cd09-2852f71a6b16/cover.jpg/600x600bb.jpg",
+        "release_date": "2020-07-25",
+        "duration_sec": "200.784",
+        "artist_genre": "hardwave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/nexus/1713753535",
+        "source_url": "https://music.apple.com/us/album/nexus/1713753535?i=1713753537&uo=4",
+        "recording_id": "apple_music:1713753537",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardwave",
+        "artist": "Memphis",
+        "song": "Nexus",
+        "recordingUrl": "https://music.apple.com/us/album/nexus/1713753535?i=1713753537&uo=4",
+        "recordingId": "apple_music:1713753537",
+        "provider": "apple_music",
+        "appleTrackId": "1713753537",
+        "releaseTitle": "Hardwave: Chapter 2",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/04/09/10/04091066-d662-c7ad-caec-885320d49dc2/mzaf_1750529006217291266.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/nexus/1713753535",
+        "evidenceLabel": "Apple Music · Hardwave: Chapter 2",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1713753535",
+        "appleArtistId": "1236625747",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/nexus/1713753535",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Memphis"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:13.838Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/04/09/10/04091066-d662-c7ad-caec-885320d49dc2/mzaf_1750529006217291266.plus.aac.p.m4a",
+          "sha256": "0a211508e47149852762ce810324d74a2dc452b4f8a36e846e5dfdd75a73d71a",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "fff2ea4c621a60708603a4768ef0ab22805ea0f6147a6c7f5db1a0e50749eef2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3590279519929953,
+          "checkedAt": "2026-12-18T05:01:13.838Z",
+          "recordingId": "apple_music:1713753537",
+          "artist": "Memphis",
+          "song": "Nexus",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/04/09/10/04091066-d662-c7ad-caec-885320d49dc2/mzaf_1750529006217291266.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ec9fceeb338a508e04b37a335fdbe4a4a31e2043686320e4175003e105cbd7c9",
+          "playbackRate": 3
+        },
+        "metadataSha256": "2b40d535c568a25b2314efb912513e77a271e596691f313d4cd99572f90ea352"
+      }
+    },
+    {
+      "row": {
+        "style": "hardwave",
+        "artist": "shxde",
+        "song": "Netrunner",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/24/c1/6d/24c16df3-2fb3-df25-b22f-8003b1c1618f/mzaf_1771646232015171019.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/3d/90/51/3d9051be-4c68-747c-cd09-2852f71a6b16/cover.jpg/600x600bb.jpg",
+        "release_date": "2020-11-16",
+        "duration_sec": "226.286",
+        "artist_genre": "hardwave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/netrunner/1713753535",
+        "source_url": "https://music.apple.com/us/album/netrunner/1713753535?i=1713753540&uo=4",
+        "recording_id": "apple_music:1713753540",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardwave",
+        "artist": "shxde",
+        "song": "Netrunner",
+        "recordingUrl": "https://music.apple.com/us/album/netrunner/1713753535?i=1713753540&uo=4",
+        "recordingId": "apple_music:1713753540",
+        "provider": "apple_music",
+        "appleTrackId": "1713753540",
+        "releaseTitle": "Hardwave: Chapter 2",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/24/c1/6d/24c16df3-2fb3-df25-b22f-8003b1c1618f/mzaf_1771646232015171019.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/netrunner/1713753535",
+        "evidenceLabel": "Apple Music · Hardwave: Chapter 2",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1713753535",
+        "appleArtistId": "1268489866",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/netrunner/1713753535",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "shxde"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:18.658Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/24/c1/6d/24c16df3-2fb3-df25-b22f-8003b1c1618f/mzaf_1771646232015171019.plus.aac.p.m4a",
+          "sha256": "0e8085c15afc78467aa0e15d26927b3ad24adb7ca371f98c080157443db408e4",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "fff2ea4c621a60708603a4768ef0ab22805ea0f6147a6c7f5db1a0e50749eef2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2292418339879587,
+          "checkedAt": "2026-12-18T05:01:18.658Z",
+          "recordingId": "apple_music:1713753540",
+          "artist": "shxde",
+          "song": "Netrunner",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/24/c1/6d/24c16df3-2fb3-df25-b22f-8003b1c1618f/mzaf_1771646232015171019.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ae0b4b927e2a21fe3550509790c21e996b1ec97a7fa352d575c89b14a6e315a6",
+          "playbackRate": 3
+        },
+        "metadataSha256": "2b40d535c568a25b2314efb912513e77a271e596691f313d4cd99572f90ea352"
+      }
+    },
+    {
+      "row": {
+        "style": "hardwave",
+        "artist": "Willix",
+        "song": "Hyperion",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/61/dd/7d/61dd7d4d-e734-dbb2-a16e-df2541e31347/mzaf_14201671767311855120.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/b9/25/27/b925275d-3ce3-d6a2-33fb-cf25859f6e4b/cover.jpg/600x600bb.jpg",
+        "release_date": "2021-03-12",
+        "duration_sec": "224.0",
+        "artist_genre": "hardwave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/hyperion/1713806759",
+        "source_url": "https://music.apple.com/us/album/hyperion/1713806759?i=1713806761&uo=4",
+        "recording_id": "apple_music:1713806761",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardwave",
+        "artist": "Willix",
+        "song": "Hyperion",
+        "recordingUrl": "https://music.apple.com/us/album/hyperion/1713806759?i=1713806761&uo=4",
+        "recordingId": "apple_music:1713806761",
+        "provider": "apple_music",
+        "appleTrackId": "1713806761",
+        "releaseTitle": "Hardwave: Chapter 3",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/61/dd/7d/61dd7d4d-e734-dbb2-a16e-df2541e31347/mzaf_14201671767311855120.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/hyperion/1713806759",
+        "evidenceLabel": "Apple Music · Hardwave: Chapter 3",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1713806759",
+        "appleArtistId": "1623410206",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/hyperion/1713806759",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Willix"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:10.971Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/61/dd/7d/61dd7d4d-e734-dbb2-a16e-df2541e31347/mzaf_14201671767311855120.plus.aac.p.m4a",
+          "sha256": "7b19fde9f1884dd958fd5fe357a3b7ebf3e3b31d2a93e8f26ced0303179c1eae",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c09a7f68e1d05876c9a12d25112c3a5bc7a844fce3e3c023802a389c33acc271",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.207234972990969,
+          "checkedAt": "2026-12-18T05:01:10.971Z",
+          "recordingId": "apple_music:1713806761",
+          "artist": "Willix",
+          "song": "Hyperion",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/61/dd/7d/61dd7d4d-e734-dbb2-a16e-df2541e31347/mzaf_14201671767311855120.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3516260103f69b7e908a795c454175c8f238a526e2c156417bfe22760d48256c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "2b40d535c568a25b2314efb912513e77a271e596691f313d4cd99572f90ea352"
+      }
+    },
+    {
+      "row": {
+        "style": "hardwave",
+        "artist": "TIGERBLOOD",
+        "song": "Midnight Hour",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/77/cf/87/77cf87c1-422e-41ab-6758-e9a8b9ad901f/mzaf_6734692406262535451.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/b9/25/27/b925275d-3ce3-d6a2-33fb-cf25859f6e4b/cover.jpg/600x600bb.jpg",
+        "release_date": "2021-03-12",
+        "duration_sec": "197.35",
+        "artist_genre": "hardwave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/midnight-hour/1713806759",
+        "source_url": "https://music.apple.com/us/album/midnight-hour/1713806759?i=1713806766&uo=4",
+        "recording_id": "apple_music:1713806766",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardwave",
+        "artist": "TIGERBLOOD",
+        "song": "Midnight Hour",
+        "recordingUrl": "https://music.apple.com/us/album/midnight-hour/1713806759?i=1713806766&uo=4",
+        "recordingId": "apple_music:1713806766",
+        "provider": "apple_music",
+        "appleTrackId": "1713806766",
+        "releaseTitle": "Hardwave: Chapter 3",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/77/cf/87/77cf87c1-422e-41ab-6758-e9a8b9ad901f/mzaf_6734692406262535451.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/midnight-hour/1713806759",
+        "evidenceLabel": "Apple Music · Hardwave: Chapter 3",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1713806759",
+        "appleArtistId": "1388418102",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/midnight-hour/1713806759",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "TIGERBLOOD"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:17.125Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/77/cf/87/77cf87c1-422e-41ab-6758-e9a8b9ad901f/mzaf_6734692406262535451.plus.aac.p.m4a",
+          "sha256": "05c10dc695302fd67fb41ec119e03dd16d49e91b2f688a3c5a06d8a37872ac12",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c09a7f68e1d05876c9a12d25112c3a5bc7a844fce3e3c023802a389c33acc271",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.227686581014445,
+          "checkedAt": "2026-12-18T05:01:17.125Z",
+          "recordingId": "apple_music:1713806766",
+          "artist": "TIGERBLOOD",
+          "song": "Midnight Hour",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/77/cf/87/77cf87c1-422e-41ab-6758-e9a8b9ad901f/mzaf_6734692406262535451.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "dd63369027ae5ac861af75ec47dfd712774b234948fb4cc041adda6ab0b48591",
+          "playbackRate": 3
+        },
+        "metadataSha256": "2b40d535c568a25b2314efb912513e77a271e596691f313d4cd99572f90ea352"
       }
     }
   ],

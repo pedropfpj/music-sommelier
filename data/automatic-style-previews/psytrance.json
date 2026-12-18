@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "psytrance",
-  "checkedAt": "2026-12-18T03:31:50.899Z",
+  "checkedAt": "2026-12-18T05:19:47.994Z",
   "records": [
     {
       "row": {
@@ -2233,6 +2233,3516 @@
           "muted": true,
           "extraPlayCalls": 0,
           "receiptSha256": "aff80e47db6a9b848eedf833f30bb3a9718bb73a9bfcb8e1d2ff45094d35cf34"
+        },
+        "metadataSha256": "d35f39849a370a3ef462498553160fc449e8c521d6dbf706ac3ad97f77383bc1",
+        "anchorRecordingId": "apple_music:893695669",
+        "anchorArtistName": "1200 Micrograms",
+        "anchorTrackName": "Acid For Nothing"
+      }
+    },
+    {
+      "row": {
+        "style": "psytrance",
+        "artist": "Twisted Reaction",
+        "song": "This Way",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/93/82/84/93828431-f48b-bbde-a339-9fc6be4410c8/mzaf_2497455833869291208.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music49/v4/1b/82/80/1b8280bd-f297-d3ee-03b2-66617446befe/811868885001_cover.jpg/600x600bb.jpg",
+        "release_date": "2011-12-12",
+        "duration_sec": "434.109",
+        "artist_genre": "psytrance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/this-way/1067035981",
+        "source_url": "https://music.apple.com/us/album/this-way/1067035981?i=1067036889&uo=4",
+        "recording_id": "apple_music:1067036889",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psytrance",
+        "artist": "Twisted Reaction",
+        "song": "This Way",
+        "recordingUrl": "https://music.apple.com/us/album/this-way/1067035981?i=1067036889&uo=4",
+        "recordingId": "apple_music:1067036889",
+        "provider": "apple_music",
+        "appleTrackId": "1067036889",
+        "releaseTitle": "Psytrance",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/93/82/84/93828431-f48b-bbde-a339-9fc6be4410c8/mzaf_2497455833869291208.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/this-way/1067035981",
+        "evidenceLabel": "Apple Music · Psytrance",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1067035981",
+        "appleArtistId": "189948149",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/this-way/1067035981",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Twisted Reaction"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:42.220Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/93/82/84/93828431-f48b-bbde-a339-9fc6be4410c8/mzaf_2497455833869291208.plus.aac.p.m4a",
+          "sha256": "72dd703712fffdca7b7e8da0965ea88e6dc6fbf834be04c473e99ea914be6250",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "784f369b90a6d5dab1d39eb1127655e0980f9586845a84647e2a05091bae62b8",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2923555669784146,
+          "checkedAt": "2026-12-18T05:13:42.220Z",
+          "recordingId": "apple_music:1067036889",
+          "artist": "Twisted Reaction",
+          "song": "This Way",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/93/82/84/93828431-f48b-bbde-a339-9fc6be4410c8/mzaf_2497455833869291208.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c3cca3795d964be3168c37397c6ecd86a97e3cabf872d613212f573de7194a89",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7d87da9add529eea3db7d2fe83f5773ff4797390825d0b4bee139015cd493f24"
+      }
+    },
+    {
+      "row": {
+        "style": "psytrance",
+        "artist": "The Antidote",
+        "song": "Syncopath",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/24/7a/dc/247adcb3-3b7f-7ef2-c988-6b7b196e6f83/mzaf_4634272219760563494.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music49/v4/1b/82/80/1b8280bd-f297-d3ee-03b2-66617446befe/811868885001_cover.jpg/600x600bb.jpg",
+        "release_date": "2009-04-20",
+        "duration_sec": "452.958",
+        "artist_genre": "psytrance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/syncopath/1067035981",
+        "source_url": "https://music.apple.com/us/album/syncopath/1067035981?i=1067036929&uo=4",
+        "recording_id": "apple_music:1067036929",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psytrance",
+        "artist": "The Antidote",
+        "song": "Syncopath",
+        "recordingUrl": "https://music.apple.com/us/album/syncopath/1067035981?i=1067036929&uo=4",
+        "recordingId": "apple_music:1067036929",
+        "provider": "apple_music",
+        "appleTrackId": "1067036929",
+        "releaseTitle": "Psytrance",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/24/7a/dc/247adcb3-3b7f-7ef2-c988-6b7b196e6f83/mzaf_4634272219760563494.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/syncopath/1067035981",
+        "evidenceLabel": "Apple Music · Psytrance",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1067035981",
+        "appleArtistId": "171100108",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/syncopath/1067035981",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "The Antidote"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:44.056Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/24/7a/dc/247adcb3-3b7f-7ef2-c988-6b7b196e6f83/mzaf_4634272219760563494.plus.aac.p.m4a",
+          "sha256": "c18c71be5488390c01720b1dca75aaa0da8dca4f9880d2c740427ba96299cac3",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "784f369b90a6d5dab1d39eb1127655e0980f9586845a84647e2a05091bae62b8",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1664209860331254,
+          "checkedAt": "2026-12-18T05:13:44.056Z",
+          "recordingId": "apple_music:1067036929",
+          "artist": "The Antidote",
+          "song": "Syncopath",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/24/7a/dc/247adcb3-3b7f-7ef2-c988-6b7b196e6f83/mzaf_4634272219760563494.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b137ce140da91a6024e69784ea838be7bbeedf01ad86a95e4ad4697f411f1e78",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7d87da9add529eea3db7d2fe83f5773ff4797390825d0b4bee139015cd493f24"
+      }
+    },
+    {
+      "row": {
+        "style": "psytrance",
+        "artist": "Hujaboy",
+        "song": "Universo Paralello",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bf/b0/f6/bfb0f62f-a2ae-0754-b147-19d705ffc12b/mzaf_17153619115919462169.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music49/v4/1b/82/80/1b8280bd-f297-d3ee-03b2-66617446befe/811868885001_cover.jpg/600x600bb.jpg",
+        "release_date": "2011-10-19",
+        "duration_sec": "422.429",
+        "artist_genre": "psytrance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/universo-paralello/1067035981",
+        "source_url": "https://music.apple.com/us/album/universo-paralello/1067035981?i=1067036932&uo=4",
+        "recording_id": "apple_music:1067036932",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psytrance",
+        "artist": "Hujaboy",
+        "song": "Universo Paralello",
+        "recordingUrl": "https://music.apple.com/us/album/universo-paralello/1067035981?i=1067036932&uo=4",
+        "recordingId": "apple_music:1067036932",
+        "provider": "apple_music",
+        "appleTrackId": "1067036932",
+        "releaseTitle": "Psytrance",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bf/b0/f6/bfb0f62f-a2ae-0754-b147-19d705ffc12b/mzaf_17153619115919462169.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/universo-paralello/1067035981",
+        "evidenceLabel": "Apple Music · Psytrance",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1067035981",
+        "appleArtistId": "133515250",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/universo-paralello/1067035981",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Hujaboy"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:44.763Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bf/b0/f6/bfb0f62f-a2ae-0754-b147-19d705ffc12b/mzaf_17153619115919462169.plus.aac.p.m4a",
+          "sha256": "94382e5a9aaecda204ba57cfa6d3e1cb011069e37306d69393db205033f18718",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "784f369b90a6d5dab1d39eb1127655e0980f9586845a84647e2a05091bae62b8",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.255281394017144,
+          "checkedAt": "2026-12-18T05:13:44.763Z",
+          "recordingId": "apple_music:1067036932",
+          "artist": "Hujaboy",
+          "song": "Universo Paralello",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bf/b0/f6/bfb0f62f-a2ae-0754-b147-19d705ffc12b/mzaf_17153619115919462169.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e44a65d7b7ef27ff96b60668607593b44a488f811562e049408c63c2f9556faa",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7d87da9add529eea3db7d2fe83f5773ff4797390825d0b4bee139015cd493f24"
+      }
+    },
+    {
+      "row": {
+        "style": "psytrance",
+        "artist": "Unique",
+        "song": "Serious Problem",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/db/12/f0/db12f0e5-ec09-939e-5a61-ef843e925b5a/mzaf_7285903279748001542.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music49/v4/1b/82/80/1b8280bd-f297-d3ee-03b2-66617446befe/811868885001_cover.jpg/600x600bb.jpg",
+        "release_date": "2012-09-04",
+        "duration_sec": "419.155",
+        "artist_genre": "psytrance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/serious-problem/1067035981",
+        "source_url": "https://music.apple.com/us/album/serious-problem/1067035981?i=1067036933&uo=4",
+        "recording_id": "apple_music:1067036933",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psytrance",
+        "artist": "Unique",
+        "song": "Serious Problem",
+        "recordingUrl": "https://music.apple.com/us/album/serious-problem/1067035981?i=1067036933&uo=4",
+        "recordingId": "apple_music:1067036933",
+        "provider": "apple_music",
+        "appleTrackId": "1067036933",
+        "releaseTitle": "Psytrance",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/db/12/f0/db12f0e5-ec09-939e-5a61-ef843e925b5a/mzaf_7285903279748001542.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/serious-problem/1067035981",
+        "evidenceLabel": "Apple Music · Psytrance",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1067035981",
+        "appleArtistId": "1435005866",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/serious-problem/1067035981",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Unique"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:45.881Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/db/12/f0/db12f0e5-ec09-939e-5a61-ef843e925b5a/mzaf_7285903279748001542.plus.aac.p.m4a",
+          "sha256": "d6686a37f01ea7ce0e931f871f42ba048f60dc73db87c1f3d075ef9fc8d98dc7",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "784f369b90a6d5dab1d39eb1127655e0980f9586845a84647e2a05091bae62b8",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2781649590076554,
+          "checkedAt": "2026-12-18T05:13:45.881Z",
+          "recordingId": "apple_music:1067036933",
+          "artist": "Unique",
+          "song": "Serious Problem",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/db/12/f0/db12f0e5-ec09-939e-5a61-ef843e925b5a/mzaf_7285903279748001542.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "640ac72e037688ddd4e7541fe829b133b008e06abf74c204582898d0c3179308",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7d87da9add529eea3db7d2fe83f5773ff4797390825d0b4bee139015cd493f24"
+      }
+    },
+    {
+      "row": {
+        "style": "psytrance",
+        "artist": "Pop Stream",
+        "song": "Pc Software",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/41/e6/dd/41e6dd46-1514-6bbc-d6cf-18e72797e223/mzaf_7218080326135828780.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music49/v4/1b/82/80/1b8280bd-f297-d3ee-03b2-66617446befe/811868885001_cover.jpg/600x600bb.jpg",
+        "release_date": "2011-02-26",
+        "duration_sec": "435.566",
+        "artist_genre": "psytrance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/pc-software/1067035981",
+        "source_url": "https://music.apple.com/us/album/pc-software/1067035981?i=1067036945&uo=4",
+        "recording_id": "apple_music:1067036945",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psytrance",
+        "artist": "Pop Stream",
+        "song": "Pc Software",
+        "recordingUrl": "https://music.apple.com/us/album/pc-software/1067035981?i=1067036945&uo=4",
+        "recordingId": "apple_music:1067036945",
+        "provider": "apple_music",
+        "appleTrackId": "1067036945",
+        "releaseTitle": "Psytrance",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/41/e6/dd/41e6dd46-1514-6bbc-d6cf-18e72797e223/mzaf_7218080326135828780.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/pc-software/1067035981",
+        "evidenceLabel": "Apple Music · Psytrance",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1067035981",
+        "appleArtistId": "83338464",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/pc-software/1067035981",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Pop Stream"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:47.185Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/41/e6/dd/41e6dd46-1514-6bbc-d6cf-18e72797e223/mzaf_7218080326135828780.plus.aac.p.m4a",
+          "sha256": "5525cf030dbfb8a484fb8cede95e38b6a873fd4f070dcb91acd4fd4c62fdc3cd",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "784f369b90a6d5dab1d39eb1127655e0980f9586845a84647e2a05091bae62b8",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3595497799917617,
+          "checkedAt": "2026-12-18T05:13:47.185Z",
+          "recordingId": "apple_music:1067036945",
+          "artist": "Pop Stream",
+          "song": "Pc Software",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/41/e6/dd/41e6dd46-1514-6bbc-d6cf-18e72797e223/mzaf_7218080326135828780.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ea373dfb4da8c618511393d9e9659b64958823f8f69b92a974997f2d9c03c093",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7d87da9add529eea3db7d2fe83f5773ff4797390825d0b4bee139015cd493f24"
+      }
+    },
+    {
+      "row": {
+        "style": "psytrance",
+        "artist": "Atomic Pulse",
+        "song": "Amino Acid",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2a/26/29/2a2629e2-d0f9-ebc1-e80e-02d106e2deac/mzaf_10486741953861291543.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music49/v4/1b/82/80/1b8280bd-f297-d3ee-03b2-66617446befe/811868885001_cover.jpg/600x600bb.jpg",
+        "release_date": "2006-02-01",
+        "duration_sec": "476.746",
+        "artist_genre": "psytrance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/amino-acid/1067035981",
+        "source_url": "https://music.apple.com/us/album/amino-acid/1067035981?i=1067036947&uo=4",
+        "recording_id": "apple_music:1067036947",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psytrance",
+        "artist": "Atomic Pulse",
+        "song": "Amino Acid",
+        "recordingUrl": "https://music.apple.com/us/album/amino-acid/1067035981?i=1067036947&uo=4",
+        "recordingId": "apple_music:1067036947",
+        "provider": "apple_music",
+        "appleTrackId": "1067036947",
+        "releaseTitle": "Psytrance",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2a/26/29/2a2629e2-d0f9-ebc1-e80e-02d106e2deac/mzaf_10486741953861291543.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/amino-acid/1067035981",
+        "evidenceLabel": "Apple Music · Psytrance",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1067035981",
+        "appleArtistId": "267414103",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/amino-acid/1067035981",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Atomic Pulse"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:47.532Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2a/26/29/2a2629e2-d0f9-ebc1-e80e-02d106e2deac/mzaf_10486741953861291543.plus.aac.p.m4a",
+          "sha256": "984f2063c807c9d8d52284a8ed8594363e710084063212014fdb4f5a5eaf2a52",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "784f369b90a6d5dab1d39eb1127655e0980f9586845a84647e2a05091bae62b8",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3587277380083886,
+          "checkedAt": "2026-12-18T05:13:47.532Z",
+          "recordingId": "apple_music:1067036947",
+          "artist": "Atomic Pulse",
+          "song": "Amino Acid",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2a/26/29/2a2629e2-d0f9-ebc1-e80e-02d106e2deac/mzaf_10486741953861291543.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2c53216adc6901e4dcaf4992c64e4160c8557686935fd3aaf059ee92c809c9ed",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7d87da9add529eea3db7d2fe83f5773ff4797390825d0b4bee139015cd493f24"
+      }
+    },
+    {
+      "row": {
+        "style": "psytrance",
+        "artist": "Atyss",
+        "song": "Nocturn",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/78/ab/1b/78ab1b39-432d-ef5e-90c8-d312965b48f8/mzaf_14920790070865406311.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music49/v4/1b/82/80/1b8280bd-f297-d3ee-03b2-66617446befe/811868885001_cover.jpg/600x600bb.jpg",
+        "release_date": "2012-09-23",
+        "duration_sec": "470.796",
+        "artist_genre": "psytrance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/nocturn/1067035981",
+        "source_url": "https://music.apple.com/us/album/nocturn/1067035981?i=1067036948&uo=4",
+        "recording_id": "apple_music:1067036948",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psytrance",
+        "artist": "Atyss",
+        "song": "Nocturn",
+        "recordingUrl": "https://music.apple.com/us/album/nocturn/1067035981?i=1067036948&uo=4",
+        "recordingId": "apple_music:1067036948",
+        "provider": "apple_music",
+        "appleTrackId": "1067036948",
+        "releaseTitle": "Psytrance",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/78/ab/1b/78ab1b39-432d-ef5e-90c8-d312965b48f8/mzaf_14920790070865406311.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/nocturn/1067035981",
+        "evidenceLabel": "Apple Music · Psytrance",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1067035981",
+        "appleArtistId": "271904404",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/nocturn/1067035981",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Atyss"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:49.078Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/78/ab/1b/78ab1b39-432d-ef5e-90c8-d312965b48f8/mzaf_14920790070865406311.plus.aac.p.m4a",
+          "sha256": "67b385c38224ed0e8d2d4770f60052ee9c9349f669032de5ab269206e75c547a",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "784f369b90a6d5dab1d39eb1127655e0980f9586845a84647e2a05091bae62b8",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.148462270999389,
+          "checkedAt": "2026-12-18T05:13:49.078Z",
+          "recordingId": "apple_music:1067036948",
+          "artist": "Atyss",
+          "song": "Nocturn",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/78/ab/1b/78ab1b39-432d-ef5e-90c8-d312965b48f8/mzaf_14920790070865406311.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "fd3efd21ee37b31ab86cdc272a750c7eae68ee8ef14f20e09583f61675c3bbe6",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7d87da9add529eea3db7d2fe83f5773ff4797390825d0b4bee139015cd493f24"
+      }
+    },
+    {
+      "row": {
+        "style": "psytrance",
+        "artist": "Artsense",
+        "song": "Octopus",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ab/68/9a/ab689ab8-cc13-349c-ef9f-f6179f3da1e2/mzaf_5854334284023827991.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music49/v4/1b/82/80/1b8280bd-f297-d3ee-03b2-66617446befe/811868885001_cover.jpg/600x600bb.jpg",
+        "release_date": "2011-09-30",
+        "duration_sec": "422.332",
+        "artist_genre": "psytrance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/octopus/1067035981",
+        "source_url": "https://music.apple.com/us/album/octopus/1067035981?i=1067037254&uo=4",
+        "recording_id": "apple_music:1067037254",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psytrance",
+        "artist": "Artsense",
+        "song": "Octopus",
+        "recordingUrl": "https://music.apple.com/us/album/octopus/1067035981?i=1067037254&uo=4",
+        "recordingId": "apple_music:1067037254",
+        "provider": "apple_music",
+        "appleTrackId": "1067037254",
+        "releaseTitle": "Psytrance",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ab/68/9a/ab689ab8-cc13-349c-ef9f-f6179f3da1e2/mzaf_5854334284023827991.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/octopus/1067035981",
+        "evidenceLabel": "Apple Music · Psytrance",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1067035981",
+        "appleArtistId": "296387727",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/octopus/1067035981",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Artsense"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:50.880Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ab/68/9a/ab689ab8-cc13-349c-ef9f-f6179f3da1e2/mzaf_5854334284023827991.plus.aac.p.m4a",
+          "sha256": "d7f914b0e100369d042b564ce0f7fe81aee8e14ca6c364bd743c30a063d11489",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "784f369b90a6d5dab1d39eb1127655e0980f9586845a84647e2a05091bae62b8",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1761270770090952,
+          "checkedAt": "2026-12-18T05:13:50.880Z",
+          "recordingId": "apple_music:1067037254",
+          "artist": "Artsense",
+          "song": "Octopus",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ab/68/9a/ab689ab8-cc13-349c-ef9f-f6179f3da1e2/mzaf_5854334284023827991.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2d03be1c701f9553347ed23c3b4a97d8e8c448ab7c6837a00aa0056eec4ae7a2",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7d87da9add529eea3db7d2fe83f5773ff4797390825d0b4bee139015cd493f24"
+      }
+    },
+    {
+      "row": {
+        "style": "psytrance",
+        "artist": "Koxbox",
+        "song": "Color Rain",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/17/7f/b0/177fb0cd-8ce8-4fcf-1bf7-a11bd08a3698/mzaf_16396619952181117661.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music60/v4/34/80/da/3480dad2-0c02-83bb-fb47-d3d7b0bb01e3/cover.jpg/600x600bb.jpg",
+        "release_date": "2015-05-18",
+        "duration_sec": "523.036",
+        "artist_genre": "psytrance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/were-not-who-we-think-we-are/1138410524?i=1138410608&uo=4",
+        "source_url": "https://music.apple.com/gb/album/color-rain/1138410524?i=1138410609&uo=4",
+        "recording_id": "apple_music:1138410609",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psytrance",
+        "artist": "Koxbox",
+        "song": "Color Rain",
+        "recordingUrl": "https://music.apple.com/gb/album/color-rain/1138410524?i=1138410609&uo=4",
+        "recordingId": "apple_music:1138410609",
+        "provider": "apple_music",
+        "appleTrackId": "1138410609",
+        "releaseTitle": "The Scanner",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/17/7f/b0/177fb0cd-8ce8-4fcf-1bf7-a11bd08a3698/mzaf_16396619952181117661.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/were-not-who-we-think-we-are/1138410524?i=1138410608&uo=4",
+        "evidenceLabel": "The Scanner",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1138410524",
+        "appleArtistId": "101738872",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/color-rain/1138410524",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Koxbox"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:56:51.428Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/17/7f/b0/177fb0cd-8ce8-4fcf-1bf7-a11bd08a3698/mzaf_16396619952181117661.plus.aac.p.m4a",
+          "sha256": "118755b527b6d07ac24d4499444003f6f28a702ee2f76ac4fb48b6ddfd2c3d1c",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "72ca257bdff92f8b5201034ef3548f870e687d749462073481c08df5d922bdaf",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2589904569630574,
+          "checkedAt": "2026-12-18T04:56:51.428Z",
+          "recordingId": "apple_music:1138410609",
+          "artist": "Koxbox",
+          "song": "Color Rain",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/17/7f/b0/177fb0cd-8ce8-4fcf-1bf7-a11bd08a3698/mzaf_16396619952181117661.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b2b800a66780d57879bdfe19cea7d0167b5106136dac80bee7ca68413c87e588",
+          "playbackRate": 3
+        },
+        "metadataSha256": "29f0426256b8c3c7cfa784fc9cf741249f9f67284a505eb42d9ab777b72fa08c",
+        "anchorRecordingId": "apple_music:1138410608",
+        "anchorArtistName": "Koxbox",
+        "anchorTrackName": "We're Not Who We Think We Are"
+      }
+    },
+    {
+      "row": {
+        "style": "psytrance",
+        "artist": "Koxbox",
+        "song": "Little Grays",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/69/ae/d2/69aed26b-7d61-69e3-8002-268ebae66394/mzaf_2936096766589880774.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music60/v4/34/80/da/3480dad2-0c02-83bb-fb47-d3d7b0bb01e3/cover.jpg/600x600bb.jpg",
+        "release_date": "2015-05-18",
+        "duration_sec": "545.994",
+        "artist_genre": "psytrance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/were-not-who-we-think-we-are/1138410524?i=1138410608&uo=4",
+        "source_url": "https://music.apple.com/gb/album/little-grays/1138410524?i=1138410610&uo=4",
+        "recording_id": "apple_music:1138410610",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psytrance",
+        "artist": "Koxbox",
+        "song": "Little Grays",
+        "recordingUrl": "https://music.apple.com/gb/album/little-grays/1138410524?i=1138410610&uo=4",
+        "recordingId": "apple_music:1138410610",
+        "provider": "apple_music",
+        "appleTrackId": "1138410610",
+        "releaseTitle": "The Scanner",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/69/ae/d2/69aed26b-7d61-69e3-8002-268ebae66394/mzaf_2936096766589880774.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/were-not-who-we-think-we-are/1138410524?i=1138410608&uo=4",
+        "evidenceLabel": "The Scanner",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1138410524",
+        "appleArtistId": "101738872",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/little-grays/1138410524",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Koxbox"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:49.867Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/69/ae/d2/69aed26b-7d61-69e3-8002-268ebae66394/mzaf_2936096766589880774.plus.aac.p.m4a",
+          "sha256": "96ef0bc95b020e22e9d328e9cf3c6150b2fe5840a7f81d283242b2e1e40720b9",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "72ca257bdff92f8b5201034ef3548f870e687d749462073481c08df5d922bdaf",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.370371196022784,
+          "checkedAt": "2026-12-18T05:01:49.867Z",
+          "recordingId": "apple_music:1138410610",
+          "artist": "Koxbox",
+          "song": "Little Grays",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/69/ae/d2/69aed26b-7d61-69e3-8002-268ebae66394/mzaf_2936096766589880774.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9e824a2c33034783a8244d55b6e0d0a4ba09e1cad8069fb940178e594be86763",
+          "playbackRate": 3
+        },
+        "metadataSha256": "29f0426256b8c3c7cfa784fc9cf741249f9f67284a505eb42d9ab777b72fa08c",
+        "anchorRecordingId": "apple_music:1138410608",
+        "anchorArtistName": "Koxbox",
+        "anchorTrackName": "We're Not Who We Think We Are"
+      }
+    },
+    {
+      "row": {
+        "style": "psytrance",
+        "artist": "Koxbox",
+        "song": "Sky Candy",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/9d/42/ab/9d42ab5f-e229-43e2-6d18-349f27332ad5/mzaf_2671494592540683476.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music60/v4/34/80/da/3480dad2-0c02-83bb-fb47-d3d7b0bb01e3/cover.jpg/600x600bb.jpg",
+        "release_date": "2015-05-18",
+        "duration_sec": "513.068",
+        "artist_genre": "psytrance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/were-not-who-we-think-we-are/1138410524?i=1138410608&uo=4",
+        "source_url": "https://music.apple.com/gb/album/sky-candy/1138410524?i=1138410641&uo=4",
+        "recording_id": "apple_music:1138410641",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psytrance",
+        "artist": "Koxbox",
+        "song": "Sky Candy",
+        "recordingUrl": "https://music.apple.com/gb/album/sky-candy/1138410524?i=1138410641&uo=4",
+        "recordingId": "apple_music:1138410641",
+        "provider": "apple_music",
+        "appleTrackId": "1138410641",
+        "releaseTitle": "The Scanner",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/9d/42/ab/9d42ab5f-e229-43e2-6d18-349f27332ad5/mzaf_2671494592540683476.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/were-not-who-we-think-we-are/1138410524?i=1138410608&uo=4",
+        "evidenceLabel": "The Scanner",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1138410524",
+        "appleArtistId": "101738872",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/sky-candy/1138410524",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Koxbox"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:50.098Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/9d/42/ab/9d42ab5f-e229-43e2-6d18-349f27332ad5/mzaf_2671494592540683476.plus.aac.p.m4a",
+          "sha256": "6bd8a776057ba4521e81ce67cb8619c701971e9dd37a56e85802514e279bdffa",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "72ca257bdff92f8b5201034ef3548f870e687d749462073481c08df5d922bdaf",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.348226326995473,
+          "checkedAt": "2026-12-18T05:05:50.098Z",
+          "recordingId": "apple_music:1138410641",
+          "artist": "Koxbox",
+          "song": "Sky Candy",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/9d/42/ab/9d42ab5f-e229-43e2-6d18-349f27332ad5/mzaf_2671494592540683476.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "976b15de9774636b6a313d213807bb2091c5ee53c747e07e610be4d33614e784",
+          "playbackRate": 3
+        },
+        "metadataSha256": "29f0426256b8c3c7cfa784fc9cf741249f9f67284a505eb42d9ab777b72fa08c",
+        "anchorRecordingId": "apple_music:1138410608",
+        "anchorArtistName": "Koxbox",
+        "anchorTrackName": "We're Not Who We Think We Are"
+      }
+    },
+    {
+      "row": {
+        "style": "psytrance",
+        "artist": "Koxbox",
+        "song": "Bubble Frog",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/38/b4/d6/38b4d667-84fc-619e-b7f3-5031e6ff9b0b/mzaf_5145090855796457961.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music60/v4/34/80/da/3480dad2-0c02-83bb-fb47-d3d7b0bb01e3/cover.jpg/600x600bb.jpg",
+        "release_date": "2015-05-18",
+        "duration_sec": "514.789",
+        "artist_genre": "psytrance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/were-not-who-we-think-we-are/1138410524?i=1138410608&uo=4",
+        "source_url": "https://music.apple.com/gb/album/bubble-frog/1138410524?i=1138410642&uo=4",
+        "recording_id": "apple_music:1138410642",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psytrance",
+        "artist": "Koxbox",
+        "song": "Bubble Frog",
+        "recordingUrl": "https://music.apple.com/gb/album/bubble-frog/1138410524?i=1138410642&uo=4",
+        "recordingId": "apple_music:1138410642",
+        "provider": "apple_music",
+        "appleTrackId": "1138410642",
+        "releaseTitle": "The Scanner",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/38/b4/d6/38b4d667-84fc-619e-b7f3-5031e6ff9b0b/mzaf_5145090855796457961.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/were-not-who-we-think-we-are/1138410524?i=1138410608&uo=4",
+        "evidenceLabel": "The Scanner",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1138410524",
+        "appleArtistId": "101738872",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/bubble-frog/1138410524",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Koxbox"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:09:37.920Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/38/b4/d6/38b4d667-84fc-619e-b7f3-5031e6ff9b0b/mzaf_5145090855796457961.plus.aac.p.m4a",
+          "sha256": "c3b4f5b11fb97eea24599a7f4ad4acd065ef6d1af3fb41512787ecc3ded0a6b5",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "72ca257bdff92f8b5201034ef3548f870e687d749462073481c08df5d922bdaf",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.315353619994601,
+          "checkedAt": "2026-12-18T05:09:37.920Z",
+          "recordingId": "apple_music:1138410642",
+          "artist": "Koxbox",
+          "song": "Bubble Frog",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/38/b4/d6/38b4d667-84fc-619e-b7f3-5031e6ff9b0b/mzaf_5145090855796457961.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ef4326054d089ef99441248f9da7efbac0636be58ad0b6413957b76fcfe5e4bf",
+          "playbackRate": 3
+        },
+        "metadataSha256": "29f0426256b8c3c7cfa784fc9cf741249f9f67284a505eb42d9ab777b72fa08c",
+        "anchorRecordingId": "apple_music:1138410608",
+        "anchorArtistName": "Koxbox",
+        "anchorTrackName": "We're Not Who We Think We Are"
+      }
+    },
+    {
+      "row": {
+        "style": "psytrance",
+        "artist": "Koxbox",
+        "song": "Inside Outside",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/11/23/02/11230267-e4c8-3273-d105-3a293cadad71/mzaf_3110645859097221196.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music60/v4/34/80/da/3480dad2-0c02-83bb-fb47-d3d7b0bb01e3/cover.jpg/600x600bb.jpg",
+        "release_date": "2015-05-18",
+        "duration_sec": "565.406",
+        "artist_genre": "psytrance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/were-not-who-we-think-we-are/1138410524?i=1138410608&uo=4",
+        "source_url": "https://music.apple.com/gb/album/inside-outside/1138410524?i=1138410643&uo=4",
+        "recording_id": "apple_music:1138410643",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psytrance",
+        "artist": "Koxbox",
+        "song": "Inside Outside",
+        "recordingUrl": "https://music.apple.com/gb/album/inside-outside/1138410524?i=1138410643&uo=4",
+        "recordingId": "apple_music:1138410643",
+        "provider": "apple_music",
+        "appleTrackId": "1138410643",
+        "releaseTitle": "The Scanner",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/11/23/02/11230267-e4c8-3273-d105-3a293cadad71/mzaf_3110645859097221196.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/were-not-who-we-think-we-are/1138410524?i=1138410608&uo=4",
+        "evidenceLabel": "The Scanner",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1138410524",
+        "appleArtistId": "101738872",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/inside-outside/1138410524",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Koxbox"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:22.283Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/11/23/02/11230267-e4c8-3273-d105-3a293cadad71/mzaf_3110645859097221196.plus.aac.p.m4a",
+          "sha256": "34f80aaa156596c18302c98d62f35d7c6525ee7955e8d3420b4f64b18b796697",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "72ca257bdff92f8b5201034ef3548f870e687d749462073481c08df5d922bdaf",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1677176919821175,
+          "checkedAt": "2026-12-18T05:13:22.283Z",
+          "recordingId": "apple_music:1138410643",
+          "artist": "Koxbox",
+          "song": "Inside Outside",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/11/23/02/11230267-e4c8-3273-d105-3a293cadad71/mzaf_3110645859097221196.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "38405f0cf8fe17a77e4871550cca66d7a54b3a39a3f6dba4d00104a3237453e0",
+          "playbackRate": 3
+        },
+        "metadataSha256": "29f0426256b8c3c7cfa784fc9cf741249f9f67284a505eb42d9ab777b72fa08c",
+        "anchorRecordingId": "apple_music:1138410608",
+        "anchorArtistName": "Koxbox",
+        "anchorTrackName": "We're Not Who We Think We Are"
+      }
+    },
+    {
+      "row": {
+        "style": "psytrance",
+        "artist": "Hilight Tribe",
+        "song": "Rainbow Serpent",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/89/3a/57/893a57fd-0ffe-c04b-706e-1838f077c91b/mzaf_9323199389485779743.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/1b/76/9e/1b769ebb-d474-5376-6526-c5b62a9b5780/cover.jpg/600x600bb.jpg",
+        "release_date": "2016-11-15",
+        "duration_sec": "522.093",
+        "artist_genre": "psytrance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/esperanza/1175354287?i=1175354585&uo=4",
+        "source_url": "https://music.apple.com/gb/album/rainbow-serpent/1175354287?i=1175354569&uo=4",
+        "recording_id": "apple_music:1175354569",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psytrance",
+        "artist": "Hilight Tribe",
+        "song": "Rainbow Serpent",
+        "recordingUrl": "https://music.apple.com/gb/album/rainbow-serpent/1175354287?i=1175354569&uo=4",
+        "recordingId": "apple_music:1175354569",
+        "provider": "apple_music",
+        "appleTrackId": "1175354569",
+        "releaseTitle": "Temple of Light",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/89/3a/57/893a57fd-0ffe-c04b-706e-1838f077c91b/mzaf_9323199389485779743.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/esperanza/1175354287?i=1175354585&uo=4",
+        "evidenceLabel": "Temple of Light",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1175354287",
+        "appleArtistId": "120612070",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/rainbow-serpent/1175354287",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Hilight Tribe"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:57:05.205Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/89/3a/57/893a57fd-0ffe-c04b-706e-1838f077c91b/mzaf_9323199389485779743.plus.aac.p.m4a",
+          "sha256": "5257d268785f6b0664d07c6310ab327ac4e5d18208fe08d470e73389d5b46019",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ae16292712f54fac6ed4c571a9121975d14ace4365f4747e9c45531c25a20830",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1699428810288754,
+          "checkedAt": "2026-12-18T04:57:05.205Z",
+          "recordingId": "apple_music:1175354569",
+          "artist": "Hilight Tribe",
+          "song": "Rainbow Serpent",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/89/3a/57/893a57fd-0ffe-c04b-706e-1838f077c91b/mzaf_9323199389485779743.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d99a850fdcf5d8e1b110581375d6de091bf27df44c68c93ebd9487c0050b673a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "0ce3b4ada09b6738abbc2a38d46510ab4a8bb76e935dad189363de4d42656f54",
+        "anchorRecordingId": "apple_music:1175354585",
+        "anchorArtistName": "Hilight Tribe",
+        "anchorTrackName": "Esperanza"
+      }
+    },
+    {
+      "row": {
+        "style": "psytrance",
+        "artist": "Hilight Tribe",
+        "song": "Inti Raymi",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/85/df/ef/85dfefb2-e8f5-dde8-7db3-96598778f485/mzaf_11117110903403688698.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/1b/76/9e/1b769ebb-d474-5376-6526-c5b62a9b5780/cover.jpg/600x600bb.jpg",
+        "release_date": "2016-11-15",
+        "duration_sec": "439.413",
+        "artist_genre": "psytrance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/esperanza/1175354287?i=1175354585&uo=4",
+        "source_url": "https://music.apple.com/us/album/inti-raymi/1175354287?i=1175354592&uo=4",
+        "recording_id": "apple_music:1175354592",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psytrance",
+        "artist": "Hilight Tribe",
+        "song": "Inti Raymi",
+        "recordingUrl": "https://music.apple.com/us/album/inti-raymi/1175354287?i=1175354592&uo=4",
+        "recordingId": "apple_music:1175354592",
+        "provider": "apple_music",
+        "appleTrackId": "1175354592",
+        "releaseTitle": "Temple of Light",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/85/df/ef/85dfefb2-e8f5-dde8-7db3-96598778f485/mzaf_11117110903403688698.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/esperanza/1175354287?i=1175354585&uo=4",
+        "evidenceLabel": "Temple of Light",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1175354287",
+        "appleArtistId": "120612070",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/inti-raymi/1175354287",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Hilight Tribe"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:54.769Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/85/df/ef/85dfefb2-e8f5-dde8-7db3-96598778f485/mzaf_11117110903403688698.plus.aac.p.m4a",
+          "sha256": "b7137843e8807887e38f38304be93e8b47cc82a9a07534e806865f721e847c0c",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ae16292712f54fac6ed4c571a9121975d14ace4365f4747e9c45531c25a20830",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.242483090999271,
+          "checkedAt": "2026-12-18T05:01:54.769Z",
+          "recordingId": "apple_music:1175354592",
+          "artist": "Hilight Tribe",
+          "song": "Inti Raymi",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/85/df/ef/85dfefb2-e8f5-dde8-7db3-96598778f485/mzaf_11117110903403688698.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e464071336853ad4eecf97438eae23f42efd4deb137a6ee1700cad6595c29db8",
+          "playbackRate": 3
+        },
+        "metadataSha256": "fbc134dea845d1f6ad4429a565c8a78ca6ed17aea5c762cfe3e4699cbffb03f0",
+        "anchorRecordingId": "apple_music:1175354585",
+        "anchorArtistName": "Hilight Tribe",
+        "anchorTrackName": "Esperanza"
+      }
+    },
+    {
+      "row": {
+        "style": "psytrance",
+        "artist": "Hilight Tribe",
+        "song": "Gayatri",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/01/b6/13/01b613cc-5d79-2193-f04c-8f30d0636d8f/mzaf_5032015700366545117.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/1b/76/9e/1b769ebb-d474-5376-6526-c5b62a9b5780/cover.jpg/600x600bb.jpg",
+        "release_date": "2016-11-15",
+        "duration_sec": "458.013",
+        "artist_genre": "psytrance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/esperanza/1175354287?i=1175354585&uo=4",
+        "source_url": "https://music.apple.com/gb/album/gayatri/1175354287?i=1175354602&uo=4",
+        "recording_id": "apple_music:1175354602",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psytrance",
+        "artist": "Hilight Tribe",
+        "song": "Gayatri",
+        "recordingUrl": "https://music.apple.com/gb/album/gayatri/1175354287?i=1175354602&uo=4",
+        "recordingId": "apple_music:1175354602",
+        "provider": "apple_music",
+        "appleTrackId": "1175354602",
+        "releaseTitle": "Temple of Light",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/01/b6/13/01b613cc-5d79-2193-f04c-8f30d0636d8f/mzaf_5032015700366545117.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/esperanza/1175354287?i=1175354585&uo=4",
+        "evidenceLabel": "Temple of Light",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1175354287",
+        "appleArtistId": "120612070",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/gayatri/1175354287",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Hilight Tribe"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:57.595Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/01/b6/13/01b613cc-5d79-2193-f04c-8f30d0636d8f/mzaf_5032015700366545117.plus.aac.p.m4a",
+          "sha256": "8faae9f49eaed2900f6649a65494a78f5165f102f6c933375719146de7e5249f",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ae16292712f54fac6ed4c571a9121975d14ace4365f4747e9c45531c25a20830",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3057880669904316,
+          "checkedAt": "2026-12-18T05:05:57.595Z",
+          "recordingId": "apple_music:1175354602",
+          "artist": "Hilight Tribe",
+          "song": "Gayatri",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/01/b6/13/01b613cc-5d79-2193-f04c-8f30d0636d8f/mzaf_5032015700366545117.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "29704ce40810f1dba797fbf982da7ad8b924b80197daa94f12d0f5fae7cf4634",
+          "playbackRate": 3
+        },
+        "metadataSha256": "0ce3b4ada09b6738abbc2a38d46510ab4a8bb76e935dad189363de4d42656f54",
+        "anchorRecordingId": "apple_music:1175354585",
+        "anchorArtistName": "Hilight Tribe",
+        "anchorTrackName": "Esperanza"
+      }
+    },
+    {
+      "row": {
+        "style": "psytrance",
+        "artist": "Hilight Tribe",
+        "song": "High Jump",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/0c/33/1f/0c331fe4-c431-2622-2366-e8076269ef79/mzaf_11242257941772112833.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/1b/76/9e/1b769ebb-d474-5376-6526-c5b62a9b5780/cover.jpg/600x600bb.jpg",
+        "release_date": "2016-11-15",
+        "duration_sec": "325.173",
+        "artist_genre": "psytrance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/esperanza/1175354287?i=1175354585&uo=4",
+        "source_url": "https://music.apple.com/gb/album/high-jump/1175354287?i=1175354721&uo=4",
+        "recording_id": "apple_music:1175354721",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psytrance",
+        "artist": "Hilight Tribe",
+        "song": "High Jump",
+        "recordingUrl": "https://music.apple.com/gb/album/high-jump/1175354287?i=1175354721&uo=4",
+        "recordingId": "apple_music:1175354721",
+        "provider": "apple_music",
+        "appleTrackId": "1175354721",
+        "releaseTitle": "Temple of Light",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/0c/33/1f/0c331fe4-c431-2622-2366-e8076269ef79/mzaf_11242257941772112833.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/esperanza/1175354287?i=1175354585&uo=4",
+        "evidenceLabel": "Temple of Light",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1175354287",
+        "appleArtistId": "120612070",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/high-jump/1175354287",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Hilight Tribe"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:09:49.297Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/0c/33/1f/0c331fe4-c431-2622-2366-e8076269ef79/mzaf_11242257941772112833.plus.aac.p.m4a",
+          "sha256": "cf0b03aea52e7c3afbed9d98ef6ef07d15d095b9198c2feb4c419894e2748a87",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ae16292712f54fac6ed4c571a9121975d14ace4365f4747e9c45531c25a20830",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.358534682018399,
+          "checkedAt": "2026-12-18T05:09:49.297Z",
+          "recordingId": "apple_music:1175354721",
+          "artist": "Hilight Tribe",
+          "song": "High Jump",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/0c/33/1f/0c331fe4-c431-2622-2366-e8076269ef79/mzaf_11242257941772112833.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "21fb4a8a3225b8a9211aef1502171df17ab991f79ab9df5bc8415eda5a6d99e8",
+          "playbackRate": 3
+        },
+        "metadataSha256": "0ce3b4ada09b6738abbc2a38d46510ab4a8bb76e935dad189363de4d42656f54",
+        "anchorRecordingId": "apple_music:1175354585",
+        "anchorArtistName": "Hilight Tribe",
+        "anchorTrackName": "Esperanza"
+      }
+    },
+    {
+      "row": {
+        "style": "psytrance",
+        "artist": "Hilight Tribe",
+        "song": "Didge Kaida",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/93/f6/d3/93f6d3b6-25d5-ec95-f1e2-1edc863e3e7e/mzaf_17940962974631481041.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/1b/76/9e/1b769ebb-d474-5376-6526-c5b62a9b5780/cover.jpg/600x600bb.jpg",
+        "release_date": "2016-11-15",
+        "duration_sec": "375.08",
+        "artist_genre": "psytrance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/esperanza/1175354287?i=1175354585&uo=4",
+        "source_url": "https://music.apple.com/gb/album/didge-kaida/1175354287?i=1175354743&uo=4",
+        "recording_id": "apple_music:1175354743",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psytrance",
+        "artist": "Hilight Tribe",
+        "song": "Didge Kaida",
+        "recordingUrl": "https://music.apple.com/gb/album/didge-kaida/1175354287?i=1175354743&uo=4",
+        "recordingId": "apple_music:1175354743",
+        "provider": "apple_music",
+        "appleTrackId": "1175354743",
+        "releaseTitle": "Temple of Light",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/93/f6/d3/93f6d3b6-25d5-ec95-f1e2-1edc863e3e7e/mzaf_17940962974631481041.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/esperanza/1175354287?i=1175354585&uo=4",
+        "evidenceLabel": "Temple of Light",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1175354287",
+        "appleArtistId": "120612070",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/didge-kaida/1175354287",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Hilight Tribe"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:27.094Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/93/f6/d3/93f6d3b6-25d5-ec95-f1e2-1edc863e3e7e/mzaf_17940962974631481041.plus.aac.p.m4a",
+          "sha256": "bf1b873d2d54b3a13df6234d55e8fcaf483ecc399423f070a988673b3d37d0c2",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ae16292712f54fac6ed4c571a9121975d14ace4365f4747e9c45531c25a20830",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.265297971028381,
+          "checkedAt": "2026-12-18T05:13:27.094Z",
+          "recordingId": "apple_music:1175354743",
+          "artist": "Hilight Tribe",
+          "song": "Didge Kaida",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/93/f6/d3/93f6d3b6-25d5-ec95-f1e2-1edc863e3e7e/mzaf_17940962974631481041.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "cdf8586f8a0c2eee7a0c1b84d5f10ac949acb103b93beec681a0554ba150b11c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "0ce3b4ada09b6738abbc2a38d46510ab4a8bb76e935dad189363de4d42656f54",
+        "anchorRecordingId": "apple_music:1175354585",
+        "anchorArtistName": "Hilight Tribe",
+        "anchorTrackName": "Esperanza"
+      }
+    },
+    {
+      "row": {
+        "style": "psytrance",
+        "artist": "Hilight Tribe",
+        "song": "Temple of Light",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/79/8c/80/798c80c1-76a1-fa46-e55d-12d6abaa49d0/mzaf_992487742996222763.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/1b/76/9e/1b769ebb-d474-5376-6526-c5b62a9b5780/cover.jpg/600x600bb.jpg",
+        "release_date": "2016-11-15",
+        "duration_sec": "559.453",
+        "artist_genre": "psytrance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/esperanza/1175354287?i=1175354585&uo=4",
+        "source_url": "https://music.apple.com/gb/album/temple-of-light/1175354287?i=1175354762&uo=4",
+        "recording_id": "apple_music:1175354762",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psytrance",
+        "artist": "Hilight Tribe",
+        "song": "Temple of Light",
+        "recordingUrl": "https://music.apple.com/gb/album/temple-of-light/1175354287?i=1175354762&uo=4",
+        "recordingId": "apple_music:1175354762",
+        "provider": "apple_music",
+        "appleTrackId": "1175354762",
+        "releaseTitle": "Temple of Light",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/79/8c/80/798c80c1-76a1-fa46-e55d-12d6abaa49d0/mzaf_992487742996222763.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/esperanza/1175354287?i=1175354585&uo=4",
+        "evidenceLabel": "Temple of Light",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1175354287",
+        "appleArtistId": "120612070",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/temple-of-light/1175354287",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Hilight Tribe"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:15:14.604Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/79/8c/80/798c80c1-76a1-fa46-e55d-12d6abaa49d0/mzaf_992487742996222763.plus.aac.p.m4a",
+          "sha256": "f2c57db8921881b5f5fcb5e39dc5ba6a15735e68bd7e89f1f877f4f6d3c5c465",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ae16292712f54fac6ed4c571a9121975d14ace4365f4747e9c45531c25a20830",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.232802533976909,
+          "checkedAt": "2026-12-18T05:15:14.604Z",
+          "recordingId": "apple_music:1175354762",
+          "artist": "Hilight Tribe",
+          "song": "Temple of Light",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/79/8c/80/798c80c1-76a1-fa46-e55d-12d6abaa49d0/mzaf_992487742996222763.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "19d197ce358956ef057bdfafcbd0d805a2b870eff9e084abe9f392b835f16006",
+          "playbackRate": 3
+        },
+        "metadataSha256": "0ce3b4ada09b6738abbc2a38d46510ab4a8bb76e935dad189363de4d42656f54",
+        "anchorRecordingId": "apple_music:1175354585",
+        "anchorArtistName": "Hilight Tribe",
+        "anchorTrackName": "Esperanza"
+      }
+    },
+    {
+      "row": {
+        "style": "psytrance",
+        "artist": "Astrix",
+        "song": "Alien Turned Human",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2e/72/80/2e728077-afcd-1e92-a9a6-9fc7afa64638/mzaf_12629326509580570632.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/60/e7/2e/60e72e7a-e4fc-2bc9-8eb9-c7eba3260d3f/192641279355_Cover.jpg/600x600bb.jpg",
+        "release_date": "2016-02-29",
+        "duration_sec": "488.824",
+        "artist_genre": "psytrance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/shamanic-tales/1455444398?i=1455444399&uo=4",
+        "source_url": "https://music.apple.com/us/album/alien-turned-human/1455444398?i=1455444401&uo=4",
+        "recording_id": "apple_music:1455444401",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psytrance",
+        "artist": "Astrix",
+        "song": "Alien Turned Human",
+        "recordingUrl": "https://music.apple.com/us/album/alien-turned-human/1455444398?i=1455444401&uo=4",
+        "recordingId": "apple_music:1455444401",
+        "provider": "apple_music",
+        "appleTrackId": "1455444401",
+        "releaseTitle": "He.Art",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2e/72/80/2e728077-afcd-1e92-a9a6-9fc7afa64638/mzaf_12629326509580570632.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/shamanic-tales/1455444398?i=1455444399&uo=4",
+        "evidenceLabel": "He.Art",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1455444398",
+        "appleArtistId": "71080670",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/alien-turned-human/1455444398",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Astrix"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:53.097Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2e/72/80/2e728077-afcd-1e92-a9a6-9fc7afa64638/mzaf_12629326509580570632.plus.aac.p.m4a",
+          "sha256": "ba4d10383052485cd952b3edf25ddaad9a3a6b00ce4a18c962bd429ca1d35f2c",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.001995,
+            "pcmBytes": 10584704
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e30be8318eaabc064556c64aed6de6b2435da2da0caadb659032b825d3e62a6a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3918343110100277,
+          "checkedAt": "2026-12-18T05:05:53.097Z",
+          "recordingId": "apple_music:1455444401",
+          "artist": "Astrix",
+          "song": "Alien Turned Human",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2e/72/80/2e728077-afcd-1e92-a9a6-9fc7afa64638/mzaf_12629326509580570632.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "bc8b55ffbf0ebbde7642832842f61ce6236f86b7d07a086b0ec4b21c62f72b5c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "79d1e3ed0f21cb53da5cd74eb548b2e2fa92145ba595f22d85e6b6eaf00c2d1f",
+        "anchorRecordingId": "apple_music:1455444399",
+        "anchorArtistName": "Astrix",
+        "anchorTrackName": "Shamanic Tales"
+      }
+    },
+    {
+      "row": {
+        "style": "psytrance",
+        "artist": "Astrix",
+        "song": "Sapana",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dc/0d/a8/dc0da862-7b09-beb1-bcf0-91cd538d5a10/mzaf_4600063423444877447.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/60/e7/2e/60e72e7a-e4fc-2bc9-8eb9-c7eba3260d3f/192641279355_Cover.jpg/600x600bb.jpg",
+        "release_date": "2016-02-29",
+        "duration_sec": "517.714",
+        "artist_genre": "psytrance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/shamanic-tales/1455444398?i=1455444399&uo=4",
+        "source_url": "https://music.apple.com/us/album/sapana/1455444398?i=1455444569&uo=4",
+        "recording_id": "apple_music:1455444569",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psytrance",
+        "artist": "Astrix",
+        "song": "Sapana",
+        "recordingUrl": "https://music.apple.com/us/album/sapana/1455444398?i=1455444569&uo=4",
+        "recordingId": "apple_music:1455444569",
+        "provider": "apple_music",
+        "appleTrackId": "1455444569",
+        "releaseTitle": "He.Art",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dc/0d/a8/dc0da862-7b09-beb1-bcf0-91cd538d5a10/mzaf_4600063423444877447.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/shamanic-tales/1455444398?i=1455444399&uo=4",
+        "evidenceLabel": "He.Art",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1455444398",
+        "appleArtistId": "71080670",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/sapana/1455444398",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Astrix"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:09:42.552Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dc/0d/a8/dc0da862-7b09-beb1-bcf0-91cd538d5a10/mzaf_4600063423444877447.plus.aac.p.m4a",
+          "sha256": "781e23f5f0ed44eeee6ae156ff6bae1bc4e2704e5a9e764627c5c458fd6ba88d",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.001995,
+            "pcmBytes": 10584704
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e30be8318eaabc064556c64aed6de6b2435da2da0caadb659032b825d3e62a6a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.5549283299827303,
+          "checkedAt": "2026-12-18T05:09:42.552Z",
+          "recordingId": "apple_music:1455444569",
+          "artist": "Astrix",
+          "song": "Sapana",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dc/0d/a8/dc0da862-7b09-beb1-bcf0-91cd538d5a10/mzaf_4600063423444877447.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "20a3e2621b9a414d3640580f05de9cfcb95c01f17b2f78572a45262d07b9783e",
+          "playbackRate": 3
+        },
+        "metadataSha256": "79d1e3ed0f21cb53da5cd74eb548b2e2fa92145ba595f22d85e6b6eaf00c2d1f",
+        "anchorRecordingId": "apple_music:1455444399",
+        "anchorArtistName": "Astrix",
+        "anchorTrackName": "Shamanic Tales"
+      }
+    },
+    {
+      "row": {
+        "style": "psytrance",
+        "artist": "Astrix",
+        "song": "Underbeat",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ec/34/5c/ec345c14-cc16-f341-133c-9a0ce8d4c5dd/mzaf_7089157624196331702.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/07/00/ea/0700ea2b-6251-a374-ea13-08d23c27a04f/192641281105_Cover.jpg/600x600bb.jpg",
+        "release_date": "2004-09-01",
+        "duration_sec": "407.96",
+        "artist_genre": "psytrance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/de/album/poison/1455693634?i=1455693640&uo=4",
+        "source_url": "https://music.apple.com/us/album/underbeat/1455693634?i=1455693897&uo=4",
+        "recording_id": "apple_music:1455693897",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psytrance",
+        "artist": "Astrix",
+        "song": "Underbeat",
+        "recordingUrl": "https://music.apple.com/us/album/underbeat/1455693634?i=1455693897&uo=4",
+        "recordingId": "apple_music:1455693897",
+        "provider": "apple_music",
+        "appleTrackId": "1455693897",
+        "releaseTitle": "Artcore",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ec/34/5c/ec345c14-cc16-f341-133c-9a0ce8d4c5dd/mzaf_7089157624196331702.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/de/album/poison/1455693634?i=1455693640&uo=4",
+        "evidenceLabel": "Artcore",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1455693634",
+        "appleArtistId": "71080670",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/underbeat/1455693634",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Astrix"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:56:45.529Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ec/34/5c/ec345c14-cc16-f341-133c-9a0ce8d4c5dd/mzaf_7089157624196331702.plus.aac.p.m4a",
+          "sha256": "05c4790e334e4a967137a33d4bc1ca1ceaf7b12d7950fffcdfd5130f5e7f7039",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.003447,
+            "pcmBytes": 10585216
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5d3e602da3b50e7fd1b0d79e2f064779c352929533f94704bed826ee43bba952",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.266666713996919,
+          "checkedAt": "2026-12-18T04:56:45.529Z",
+          "recordingId": "apple_music:1455693897",
+          "artist": "Astrix",
+          "song": "Underbeat",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ec/34/5c/ec345c14-cc16-f341-133c-9a0ce8d4c5dd/mzaf_7089157624196331702.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7ce8b4cc85fd972048a65da968d2e8e70a164f2fa47d9c1494728099eb562054",
+          "playbackRate": 3
+        },
+        "metadataSha256": "a8c44e8bdbeac7c55780341a61bc29efc4f145b1250c17628bed964513c0362f",
+        "anchorRecordingId": "apple_music:1455693640",
+        "anchorArtistName": "Astrix",
+        "anchorTrackName": "Poison"
+      }
+    },
+    {
+      "row": {
+        "style": "psytrance",
+        "artist": "Astrix",
+        "song": "Beyond the Senses",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/90/59/4c/90594ccb-311d-5396-c1ad-71ad944f1634/mzaf_10290880307184898338.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/07/00/ea/0700ea2b-6251-a374-ea13-08d23c27a04f/192641281105_Cover.jpg/600x600bb.jpg",
+        "release_date": "2004-09-01",
+        "duration_sec": "465.0",
+        "artist_genre": "psytrance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/de/album/poison/1455693634?i=1455693640&uo=4",
+        "source_url": "https://music.apple.com/br/album/beyond-the-senses/1455693634?i=1455693908&uo=4",
+        "recording_id": "apple_music:1455693908",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psytrance",
+        "artist": "Astrix",
+        "song": "Beyond the Senses",
+        "recordingUrl": "https://music.apple.com/br/album/beyond-the-senses/1455693634?i=1455693908&uo=4",
+        "recordingId": "apple_music:1455693908",
+        "provider": "apple_music",
+        "appleTrackId": "1455693908",
+        "releaseTitle": "Artcore",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/90/59/4c/90594ccb-311d-5396-c1ad-71ad944f1634/mzaf_10290880307184898338.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/de/album/poison/1455693634?i=1455693640&uo=4",
+        "evidenceLabel": "Artcore",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1455693634",
+        "appleArtistId": "71080670",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/br/album/beyond-the-senses/1455693634",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Astrix"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:44.773Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/90/59/4c/90594ccb-311d-5396-c1ad-71ad944f1634/mzaf_10290880307184898338.plus.aac.p.m4a",
+          "sha256": "0269d47f7227545c6d18799cc4f690df9ca548c6c26bc9979bda1d2f905e46e1",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.001633,
+            "pcmBytes": 10584576
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5d3e602da3b50e7fd1b0d79e2f064779c352929533f94704bed826ee43bba952",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.20515320102384,
+          "checkedAt": "2026-12-18T05:01:44.773Z",
+          "recordingId": "apple_music:1455693908",
+          "artist": "Astrix",
+          "song": "Beyond the Senses",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/90/59/4c/90594ccb-311d-5396-c1ad-71ad944f1634/mzaf_10290880307184898338.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "614943bddf239505e4074ba2805f28289a9368d0948a4c055d662c0a2ab1c6cd",
+          "playbackRate": 3
+        },
+        "metadataSha256": "aded9b0f71fea03e84022e965dfbec5dc34d94755eecdf3f2698fcfe7eb46c7e",
+        "anchorRecordingId": "apple_music:1455693640",
+        "anchorArtistName": "Astrix",
+        "anchorTrackName": "Poison"
+      }
+    },
+    {
+      "row": {
+        "style": "psytrance",
+        "artist": "Cosmosis",
+        "song": "Metaphysical Worlds",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e0/c5/6f/e0c56f33-98aa-7bf2-b503-b6a1ac15670e/mzaf_16847347075797497494.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/28/e5/e1/28e5e162-2515-42c2-f29e-0e1473a701e7/mzi.atqavmlm.jpg/600x600bb.jpg",
+        "release_date": "2007-06-06",
+        "duration_sec": "436.233",
+        "artist_genre": "psytrance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/spanish-gypsy/306040180?i=306040200&uo=4",
+        "source_url": "https://music.apple.com/us/album/metaphysical-worlds/306040180?i=306040184&uo=4",
+        "recording_id": "apple_music:306040184",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psytrance",
+        "artist": "Cosmosis",
+        "song": "Metaphysical Worlds",
+        "recordingUrl": "https://music.apple.com/us/album/metaphysical-worlds/306040180?i=306040184&uo=4",
+        "recordingId": "apple_music:306040184",
+        "provider": "apple_music",
+        "appleTrackId": "306040184",
+        "releaseTitle": "Psychedelica Melodica",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e0/c5/6f/e0c56f33-98aa-7bf2-b503-b6a1ac15670e/mzaf_16847347075797497494.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/spanish-gypsy/306040180?i=306040200&uo=4",
+        "evidenceLabel": "Psychedelica Melodica",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "306040180",
+        "appleArtistId": "80409406",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/metaphysical-worlds/306040180",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Cosmosis"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:59.813Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e0/c5/6f/e0c56f33-98aa-7bf2-b503-b6a1ac15670e/mzaf_16847347075797497494.plus.aac.p.m4a",
+          "sha256": "c63ee6ac25867535c64cca04583b6f965d808e7bb703889dd3b5cb5e15ec2468",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "afcf7f637027896909a15a4c44343265e8e914d75f2da0cc983f83416d85c6d9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2488463770039835,
+          "checkedAt": "2026-12-18T05:01:59.813Z",
+          "recordingId": "apple_music:306040184",
+          "artist": "Cosmosis",
+          "song": "Metaphysical Worlds",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e0/c5/6f/e0c56f33-98aa-7bf2-b503-b6a1ac15670e/mzaf_16847347075797497494.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7e0d4a1cfcec3b5593c1f4d2bb4db00eb9a6c7d5271e822dd82da3ae7bc8c43f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "5abf4d5e9c337e4573a1387164699aae8f98ac010efb64e77c37900735b2e142",
+        "anchorRecordingId": "apple_music:306040200",
+        "anchorArtistName": "Cosmosis",
+        "anchorTrackName": "Spanish Gypsy"
+      }
+    },
+    {
+      "row": {
+        "style": "psytrance",
+        "artist": "Cosmosis",
+        "song": "The Other Side",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/68/e4/24/68e424e9-0dcb-cf1b-af8f-713388ad6c31/mzaf_7988115897110709560.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/28/e5/e1/28e5e162-2515-42c2-f29e-0e1473a701e7/mzi.atqavmlm.jpg/600x600bb.jpg",
+        "release_date": "2007-06-06",
+        "duration_sec": "540.912",
+        "artist_genre": "psytrance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/spanish-gypsy/306040180?i=306040200&uo=4",
+        "source_url": "https://music.apple.com/us/album/the-other-side/306040180?i=306040187&uo=4",
+        "recording_id": "apple_music:306040187",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psytrance",
+        "artist": "Cosmosis",
+        "song": "The Other Side",
+        "recordingUrl": "https://music.apple.com/us/album/the-other-side/306040180?i=306040187&uo=4",
+        "recordingId": "apple_music:306040187",
+        "provider": "apple_music",
+        "appleTrackId": "306040187",
+        "releaseTitle": "Psychedelica Melodica",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/68/e4/24/68e424e9-0dcb-cf1b-af8f-713388ad6c31/mzaf_7988115897110709560.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/spanish-gypsy/306040180?i=306040200&uo=4",
+        "evidenceLabel": "Psychedelica Melodica",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "306040180",
+        "appleArtistId": "80409406",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/the-other-side/306040180",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Cosmosis"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:31.264Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/68/e4/24/68e424e9-0dcb-cf1b-af8f-713388ad6c31/mzaf_7988115897110709560.plus.aac.p.m4a",
+          "sha256": "522c33d98a1480532611e5343e87ecfe71cb192889f557d1fb1d6f922cd75dbc",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "afcf7f637027896909a15a4c44343265e8e914d75f2da0cc983f83416d85c6d9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2145203060030156,
+          "checkedAt": "2026-12-18T05:13:31.264Z",
+          "recordingId": "apple_music:306040187",
+          "artist": "Cosmosis",
+          "song": "The Other Side",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/68/e4/24/68e424e9-0dcb-cf1b-af8f-713388ad6c31/mzaf_7988115897110709560.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0388ba5573e321281cb34eb6b2fcb28f5c8d3aa8443d08d35f055b06119ce9f7",
+          "playbackRate": 3
+        },
+        "metadataSha256": "5abf4d5e9c337e4573a1387164699aae8f98ac010efb64e77c37900735b2e142",
+        "anchorRecordingId": "apple_music:306040200",
+        "anchorArtistName": "Cosmosis",
+        "anchorTrackName": "Spanish Gypsy"
+      }
+    },
+    {
+      "row": {
+        "style": "psytrance",
+        "artist": "Cosmosis",
+        "song": "Martian Blues",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/84/23/9e/84239e6d-70d7-3c44-d9e0-a356e148ebb3/mzaf_599748530215854197.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/28/e5/e1/28e5e162-2515-42c2-f29e-0e1473a701e7/mzi.atqavmlm.jpg/600x600bb.jpg",
+        "release_date": "2007-06-06",
+        "duration_sec": "498.723",
+        "artist_genre": "psytrance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/spanish-gypsy/306040180?i=306040200&uo=4",
+        "source_url": "https://music.apple.com/us/album/martian-blues/306040180?i=306040197&uo=4",
+        "recording_id": "apple_music:306040197",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psytrance",
+        "artist": "Cosmosis",
+        "song": "Martian Blues",
+        "recordingUrl": "https://music.apple.com/us/album/martian-blues/306040180?i=306040197&uo=4",
+        "recordingId": "apple_music:306040197",
+        "provider": "apple_music",
+        "appleTrackId": "306040197",
+        "releaseTitle": "Psychedelica Melodica",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/84/23/9e/84239e6d-70d7-3c44-d9e0-a356e148ebb3/mzaf_599748530215854197.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/spanish-gypsy/306040180?i=306040200&uo=4",
+        "evidenceLabel": "Psychedelica Melodica",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "306040180",
+        "appleArtistId": "80409406",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/martian-blues/306040180",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Cosmosis"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:16:53.352Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/84/23/9e/84239e6d-70d7-3c44-d9e0-a356e148ebb3/mzaf_599748530215854197.plus.aac.p.m4a",
+          "sha256": "b0eeaeae742761eae71cf9673219805d25ce140582faf22f5f254f7f6bcc9545",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "afcf7f637027896909a15a4c44343265e8e914d75f2da0cc983f83416d85c6d9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.39053617200169,
+          "checkedAt": "2026-12-18T05:16:53.352Z",
+          "recordingId": "apple_music:306040197",
+          "artist": "Cosmosis",
+          "song": "Martian Blues",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/84/23/9e/84239e6d-70d7-3c44-d9e0-a356e148ebb3/mzaf_599748530215854197.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a6a1c2dbe2c76faafa379df15a7b015998a43c500b114c9a6012aa7fc94b9f8c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "5abf4d5e9c337e4573a1387164699aae8f98ac010efb64e77c37900735b2e142",
+        "anchorRecordingId": "apple_music:306040200",
+        "anchorArtistName": "Cosmosis",
+        "anchorTrackName": "Spanish Gypsy"
+      }
+    },
+    {
+      "row": {
+        "style": "psytrance",
+        "artist": "Cosmosis",
+        "song": "Journey of the Soul",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dd/88/b1/dd88b17f-158c-c1e8-0565-3f7fb408ec54/mzaf_18318073703411601492.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/28/e5/e1/28e5e162-2515-42c2-f29e-0e1473a701e7/mzi.atqavmlm.jpg/600x600bb.jpg",
+        "release_date": "2007-06-06",
+        "duration_sec": "544.615",
+        "artist_genre": "psytrance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/spanish-gypsy/306040180?i=306040200&uo=4",
+        "source_url": "https://music.apple.com/us/album/journey-of-the-soul/306040180?i=306040199&uo=4",
+        "recording_id": "apple_music:306040199",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psytrance",
+        "artist": "Cosmosis",
+        "song": "Journey of the Soul",
+        "recordingUrl": "https://music.apple.com/us/album/journey-of-the-soul/306040180?i=306040199&uo=4",
+        "recordingId": "apple_music:306040199",
+        "provider": "apple_music",
+        "appleTrackId": "306040199",
+        "releaseTitle": "Psychedelica Melodica",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dd/88/b1/dd88b17f-158c-c1e8-0565-3f7fb408ec54/mzaf_18318073703411601492.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/spanish-gypsy/306040180?i=306040200&uo=4",
+        "evidenceLabel": "Psychedelica Melodica",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "306040180",
+        "appleArtistId": "80409406",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/journey-of-the-soul/306040180",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Cosmosis"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:19:08.649Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dd/88/b1/dd88b17f-158c-c1e8-0565-3f7fb408ec54/mzaf_18318073703411601492.plus.aac.p.m4a",
+          "sha256": "b34e637958ada28b24a8fcca79dce0f30e8f86a60a61cb00eb6dfce89a0dff13",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "afcf7f637027896909a15a4c44343265e8e914d75f2da0cc983f83416d85c6d9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3370299169994198,
+          "checkedAt": "2026-12-18T05:19:08.649Z",
+          "recordingId": "apple_music:306040199",
+          "artist": "Cosmosis",
+          "song": "Journey of the Soul",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dd/88/b1/dd88b17f-158c-c1e8-0565-3f7fb408ec54/mzaf_18318073703411601492.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "146f24a5d3bc1c789abbfa5c9b74c68503c5f2fe7df6bb39cb251e40fb7012c1",
+          "playbackRate": 3
+        },
+        "metadataSha256": "5abf4d5e9c337e4573a1387164699aae8f98ac010efb64e77c37900735b2e142",
+        "anchorRecordingId": "apple_music:306040200",
+        "anchorArtistName": "Cosmosis",
+        "anchorTrackName": "Spanish Gypsy"
+      }
+    },
+    {
+      "row": {
+        "style": "psytrance",
+        "artist": "Cosmosis",
+        "song": "Find Your Own Divinity",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/68/92/28/689228c7-422c-0a76-cb25-59a2a7ec40c5/mzaf_5917448488062275031.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/e7/1f/86/mzi.jwnanqky.jpg/600x600bb.jpg",
+        "release_date": "2002-09-01",
+        "duration_sec": "477.213",
+        "artist_genre": "psytrance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/skankadelic/307136680?i=307136694&uo=4",
+        "source_url": "https://music.apple.com/us/album/find-your-own-divinity/307136680?i=307136682&uo=4",
+        "recording_id": "apple_music:307136682",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psytrance",
+        "artist": "Cosmosis",
+        "song": "Find Your Own Divinity",
+        "recordingUrl": "https://music.apple.com/us/album/find-your-own-divinity/307136680?i=307136682&uo=4",
+        "recordingId": "apple_music:307136682",
+        "provider": "apple_music",
+        "appleTrackId": "307136682",
+        "releaseTitle": "Contact",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/68/92/28/689228c7-422c-0a76-cb25-59a2a7ec40c5/mzaf_5917448488062275031.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/skankadelic/307136680?i=307136694&uo=4",
+        "evidenceLabel": "Contact",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "307136680",
+        "appleArtistId": "80409406",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/find-your-own-divinity/307136680",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Cosmosis"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:57:12.032Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/68/92/28/689228c7-422c-0a76-cb25-59a2a7ec40c5/mzaf_5917448488062275031.plus.aac.p.m4a",
+          "sha256": "88a7b7554e4c3a082d3f75719140dbd21cca9f15d23468571a3443420e778b84",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "dee4e7e22e3aa0cdb5c3bc30a1aea0da468e9adade50f9ae3712941d547f1f96",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.14434138998412,
+          "checkedAt": "2026-12-18T04:57:12.032Z",
+          "recordingId": "apple_music:307136682",
+          "artist": "Cosmosis",
+          "song": "Find Your Own Divinity",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/68/92/28/689228c7-422c-0a76-cb25-59a2a7ec40c5/mzaf_5917448488062275031.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "fb3277a97d9553e72014db3e6be07f0c03c6f85ae2d171225810d78c377468ff",
+          "playbackRate": 3
+        },
+        "metadataSha256": "5abf4d5e9c337e4573a1387164699aae8f98ac010efb64e77c37900735b2e142",
+        "anchorRecordingId": "apple_music:307136694",
+        "anchorArtistName": "Cosmosis",
+        "anchorTrackName": "Skankadelic"
+      }
+    },
+    {
+      "row": {
+        "style": "psytrance",
+        "artist": "Cosmosis",
+        "song": "Holographic (Time Space Illusion)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/bf/96/ba/bf96ba7c-e5cf-9c29-a556-4f5600fff11d/mzaf_5945713716422312700.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/e7/1f/86/mzi.jwnanqky.jpg/600x600bb.jpg",
+        "release_date": "2002-09-01",
+        "duration_sec": "437.58",
+        "artist_genre": "psytrance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/skankadelic/307136680?i=307136694&uo=4",
+        "source_url": "https://music.apple.com/us/album/holographic-time-space-illusion/307136680?i=307136683&uo=4",
+        "recording_id": "apple_music:307136683",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psytrance",
+        "artist": "Cosmosis",
+        "song": "Holographic (Time Space Illusion)",
+        "recordingUrl": "https://music.apple.com/us/album/holographic-time-space-illusion/307136680?i=307136683&uo=4",
+        "recordingId": "apple_music:307136683",
+        "provider": "apple_music",
+        "appleTrackId": "307136683",
+        "releaseTitle": "Contact",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/bf/96/ba/bf96ba7c-e5cf-9c29-a556-4f5600fff11d/mzaf_5945713716422312700.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/skankadelic/307136680?i=307136694&uo=4",
+        "evidenceLabel": "Contact",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "307136680",
+        "appleArtistId": "80409406",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/holographic-time-space-illusion/307136680",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Cosmosis"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:06:04.437Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/bf/96/ba/bf96ba7c-e5cf-9c29-a556-4f5600fff11d/mzaf_5945713716422312700.plus.aac.p.m4a",
+          "sha256": "01ec0923cd0cc24d5ef5f4b4c9bf6c838db3682a391b1b86f8385b6a52afd368",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "dee4e7e22e3aa0cdb5c3bc30a1aea0da468e9adade50f9ae3712941d547f1f96",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.6239122629800726,
+          "checkedAt": "2026-12-18T05:06:04.437Z",
+          "recordingId": "apple_music:307136683",
+          "artist": "Cosmosis",
+          "song": "Holographic (Time Space Illusion)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/bf/96/ba/bf96ba7c-e5cf-9c29-a556-4f5600fff11d/mzaf_5945713716422312700.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7731750d2909152cd95fa919317cf5ad2bdfb81697bb962fa915d0557e995934",
+          "playbackRate": 3
+        },
+        "metadataSha256": "5abf4d5e9c337e4573a1387164699aae8f98ac010efb64e77c37900735b2e142",
+        "anchorRecordingId": "apple_music:307136694",
+        "anchorArtistName": "Cosmosis",
+        "anchorTrackName": "Skankadelic"
+      }
+    },
+    {
+      "row": {
+        "style": "psytrance",
+        "artist": "Cosmosis",
+        "song": "The First Step",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f2/d1/28/f2d128c3-73b7-f944-e46c-238610e251cb/mzaf_1447723431685092076.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/e7/1f/86/mzi.jwnanqky.jpg/600x600bb.jpg",
+        "release_date": "2002-09-01",
+        "duration_sec": "483.068",
+        "artist_genre": "psytrance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/skankadelic/307136680?i=307136694&uo=4",
+        "source_url": "https://music.apple.com/us/album/the-first-step/307136680?i=307136685&uo=4",
+        "recording_id": "apple_music:307136685",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psytrance",
+        "artist": "Cosmosis",
+        "song": "The First Step",
+        "recordingUrl": "https://music.apple.com/us/album/the-first-step/307136680?i=307136685&uo=4",
+        "recordingId": "apple_music:307136685",
+        "provider": "apple_music",
+        "appleTrackId": "307136685",
+        "releaseTitle": "Contact",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f2/d1/28/f2d128c3-73b7-f944-e46c-238610e251cb/mzaf_1447723431685092076.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/skankadelic/307136680?i=307136694&uo=4",
+        "evidenceLabel": "Contact",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "307136680",
+        "appleArtistId": "80409406",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/the-first-step/307136680",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Cosmosis"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:09:59.244Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f2/d1/28/f2d128c3-73b7-f944-e46c-238610e251cb/mzaf_1447723431685092076.plus.aac.p.m4a",
+          "sha256": "cdc45928cec96b7fec909c99c2f36232ed0d855405ddc33c62e9ee38f616e5a3",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "dee4e7e22e3aa0cdb5c3bc30a1aea0da468e9adade50f9ae3712941d547f1f96",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.9654792539713033,
+          "checkedAt": "2026-12-18T05:09:59.244Z",
+          "recordingId": "apple_music:307136685",
+          "artist": "Cosmosis",
+          "song": "The First Step",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f2/d1/28/f2d128c3-73b7-f944-e46c-238610e251cb/mzaf_1447723431685092076.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8ddc8cb4f48fd7dea0f581d1612c365842cd11ef866b4cf0c48b5474d77abf3c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "5abf4d5e9c337e4573a1387164699aae8f98ac010efb64e77c37900735b2e142",
+        "anchorRecordingId": "apple_music:307136694",
+        "anchorArtistName": "Cosmosis",
+        "anchorTrackName": "Skankadelic"
+      }
+    },
+    {
+      "row": {
+        "style": "psytrance",
+        "artist": "Cosmosis",
+        "song": "Inner Space",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/13/1b/17/131b1701-275b-8801-d402-f0343106d367/mzaf_668470281242439457.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/e7/1f/86/mzi.jwnanqky.jpg/600x600bb.jpg",
+        "release_date": "2002-09-01",
+        "duration_sec": "492.9",
+        "artist_genre": "psytrance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/skankadelic/307136680?i=307136694&uo=4",
+        "source_url": "https://music.apple.com/us/album/inner-space/307136680?i=307136688&uo=4",
+        "recording_id": "apple_music:307136688",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psytrance",
+        "artist": "Cosmosis",
+        "song": "Inner Space",
+        "recordingUrl": "https://music.apple.com/us/album/inner-space/307136680?i=307136688&uo=4",
+        "recordingId": "apple_music:307136688",
+        "provider": "apple_music",
+        "appleTrackId": "307136688",
+        "releaseTitle": "Contact",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/13/1b/17/131b1701-275b-8801-d402-f0343106d367/mzaf_668470281242439457.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/skankadelic/307136680?i=307136694&uo=4",
+        "evidenceLabel": "Contact",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "307136680",
+        "appleArtistId": "80409406",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/inner-space/307136680",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Cosmosis"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:15:17.940Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/13/1b/17/131b1701-275b-8801-d402-f0343106d367/mzaf_668470281242439457.plus.aac.p.m4a",
+          "sha256": "906f972d7951936a2e4450d2dfb23f4b79932528e3ae816ab5ebeb278f60b610",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "dee4e7e22e3aa0cdb5c3bc30a1aea0da468e9adade50f9ae3712941d547f1f96",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 4.023860812009068,
+          "checkedAt": "2026-12-18T05:15:17.940Z",
+          "recordingId": "apple_music:307136688",
+          "artist": "Cosmosis",
+          "song": "Inner Space",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/13/1b/17/131b1701-275b-8801-d402-f0343106d367/mzaf_668470281242439457.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e33635f51667546a377cf4f063036c23bb67827d12bd694bbe167ea33f3bd774",
+          "playbackRate": 3
+        },
+        "metadataSha256": "5abf4d5e9c337e4573a1387164699aae8f98ac010efb64e77c37900735b2e142",
+        "anchorRecordingId": "apple_music:307136694",
+        "anchorArtistName": "Cosmosis",
+        "anchorTrackName": "Skankadelic"
+      }
+    },
+    {
+      "row": {
+        "style": "psytrance",
+        "artist": "Cosmosis",
+        "song": "Supernatural",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a8/20/a7/a820a7f6-56e4-6eb5-0a1a-414efd215dde/mzaf_11852015058432946871.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/e7/1f/86/mzi.jwnanqky.jpg/600x600bb.jpg",
+        "release_date": "2002-09-01",
+        "duration_sec": "488.214",
+        "artist_genre": "psytrance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/skankadelic/307136680?i=307136694&uo=4",
+        "source_url": "https://music.apple.com/us/album/supernatural/307136680?i=307136690&uo=4",
+        "recording_id": "apple_music:307136690",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psytrance",
+        "artist": "Cosmosis",
+        "song": "Supernatural",
+        "recordingUrl": "https://music.apple.com/us/album/supernatural/307136680?i=307136690&uo=4",
+        "recordingId": "apple_music:307136690",
+        "provider": "apple_music",
+        "appleTrackId": "307136690",
+        "releaseTitle": "Contact",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a8/20/a7/a820a7f6-56e4-6eb5-0a1a-414efd215dde/mzaf_11852015058432946871.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/skankadelic/307136680?i=307136694&uo=4",
+        "evidenceLabel": "Contact",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "307136680",
+        "appleArtistId": "80409406",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/supernatural/307136680",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Cosmosis"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:18:14.778Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a8/20/a7/a820a7f6-56e4-6eb5-0a1a-414efd215dde/mzaf_11852015058432946871.plus.aac.p.m4a",
+          "sha256": "16902880cac42d7d84f2f31ed8dc6083a8b88d0aadb19ff0cfab70b7ba6d0724",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "dee4e7e22e3aa0cdb5c3bc30a1aea0da468e9adade50f9ae3712941d547f1f96",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2317510640352776,
+          "checkedAt": "2026-12-18T05:18:14.778Z",
+          "recordingId": "apple_music:307136690",
+          "artist": "Cosmosis",
+          "song": "Supernatural",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a8/20/a7/a820a7f6-56e4-6eb5-0a1a-414efd215dde/mzaf_11852015058432946871.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "be632f74cd3efd4855b96d70c86b61b18550a6f878a66234ba29852ea74d7479",
+          "playbackRate": 3
+        },
+        "metadataSha256": "5abf4d5e9c337e4573a1387164699aae8f98ac010efb64e77c37900735b2e142",
+        "anchorRecordingId": "apple_music:307136694",
+        "anchorArtistName": "Cosmosis",
+        "anchorTrackName": "Skankadelic"
+      }
+    },
+    {
+      "row": {
+        "style": "psytrance",
+        "artist": "Cosmosis",
+        "song": "Human Evolution (Also Sprach Zarathustra)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/cc/d3/bc/ccd3bc6d-407a-0d53-a4e2-0b0013d33f7b/mzaf_1659675813022546405.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/e7/1f/86/mzi.jwnanqky.jpg/600x600bb.jpg",
+        "release_date": "2002-09-01",
+        "duration_sec": "359.081",
+        "artist_genre": "psytrance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/skankadelic/307136680?i=307136694&uo=4",
+        "source_url": "https://music.apple.com/us/album/human-evolution-also-sprach-zarathustra/307136680?i=307136693&uo=4",
+        "recording_id": "apple_music:307136693",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psytrance",
+        "artist": "Cosmosis",
+        "song": "Human Evolution (Also Sprach Zarathustra)",
+        "recordingUrl": "https://music.apple.com/us/album/human-evolution-also-sprach-zarathustra/307136680?i=307136693&uo=4",
+        "recordingId": "apple_music:307136693",
+        "provider": "apple_music",
+        "appleTrackId": "307136693",
+        "releaseTitle": "Contact",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/cc/d3/bc/ccd3bc6d-407a-0d53-a4e2-0b0013d33f7b/mzaf_1659675813022546405.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/skankadelic/307136680?i=307136694&uo=4",
+        "evidenceLabel": "Contact",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "307136680",
+        "appleArtistId": "80409406",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/human-evolution-also-sprach-zarathustra/307136680",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Cosmosis"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:19:47.994Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/cc/d3/bc/ccd3bc6d-407a-0d53-a4e2-0b0013d33f7b/mzaf_1659675813022546405.plus.aac.p.m4a",
+          "sha256": "1501e8e46de4494f8066a2a6a88f66e05c4450023c4f1f693636966c5e572a18",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "dee4e7e22e3aa0cdb5c3bc30a1aea0da468e9adade50f9ae3712941d547f1f96",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1536386209828122,
+          "checkedAt": "2026-12-18T05:19:47.994Z",
+          "recordingId": "apple_music:307136693",
+          "artist": "Cosmosis",
+          "song": "Human Evolution (Also Sprach Zarathustra)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/cc/d3/bc/ccd3bc6d-407a-0d53-a4e2-0b0013d33f7b/mzaf_1659675813022546405.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e808cd41089db7e618b935bd07c62ea179a124189df060dfe2147dc186f9e1c6",
+          "playbackRate": 3
+        },
+        "metadataSha256": "5abf4d5e9c337e4573a1387164699aae8f98ac010efb64e77c37900735b2e142",
+        "anchorRecordingId": "apple_music:307136694",
+        "anchorArtistName": "Cosmosis",
+        "anchorTrackName": "Skankadelic"
+      }
+    },
+    {
+      "row": {
+        "style": "psytrance",
+        "artist": "1200 Micrograms",
+        "song": "Speed of Light",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4e/b6/e0/4eb6e0c5-2b17-2bf6-8356-17c74a93ec63/mzaf_5582860237586784896.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/7f/62/ad/7f62ad00-4056-4d97-6aba-73da26d216fa/cover.jpg/600x600bb.jpg",
+        "release_date": "2003-01-01",
+        "duration_sec": "468.667",
+        "artist_genre": "psytrance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/acid-for-nothing/893695657?i=893695669&uo=4",
+        "source_url": "https://music.apple.com/us/album/speed-of-light/893695657?i=893695666&uo=4",
+        "recording_id": "apple_music:893695666",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psytrance",
+        "artist": "1200 Micrograms",
+        "song": "Speed of Light",
+        "recordingUrl": "https://music.apple.com/us/album/speed-of-light/893695657?i=893695666&uo=4",
+        "recordingId": "apple_music:893695666",
+        "provider": "apple_music",
+        "appleTrackId": "893695666",
+        "releaseTitle": "Heroes of the Imagination",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4e/b6/e0/4eb6e0c5-2b17-2bf6-8356-17c74a93ec63/mzaf_5582860237586784896.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/acid-for-nothing/893695657?i=893695669&uo=4",
+        "evidenceLabel": "Heroes of the Imagination",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "893695657",
+        "appleArtistId": "122183620",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/speed-of-light/893695657",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "1200 Micrograms"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:57:12.619Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4e/b6/e0/4eb6e0c5-2b17-2bf6-8356-17c74a93ec63/mzaf_5582860237586784896.plus.aac.p.m4a",
+          "sha256": "de7640e24896c27d1ea8d72b112f23c931b6b70f8acc6fb9239e20ea6ed0b5b8",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.00898,
+            "pcmBytes": 10587168
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b26fc4d6ef8739a6c28505c4f2d01ac771054ee7f87a9685e47499f1b3796422",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.343293808972693,
+          "checkedAt": "2026-12-18T04:57:12.619Z",
+          "recordingId": "apple_music:893695666",
+          "artist": "1200 Micrograms",
+          "song": "Speed of Light",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4e/b6/e0/4eb6e0c5-2b17-2bf6-8356-17c74a93ec63/mzaf_5582860237586784896.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "94e6346b27bc7eea57baa3d5a69cebd7a60511725548f355fdeb44842f3aac34",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d35f39849a370a3ef462498553160fc449e8c521d6dbf706ac3ad97f77383bc1",
+        "anchorRecordingId": "apple_music:893695669",
+        "anchorArtistName": "1200 Micrograms",
+        "anchorTrackName": "Acid For Nothing"
+      }
+    },
+    {
+      "row": {
+        "style": "psytrance",
+        "artist": "1200 Micrograms",
+        "song": "E=Mc2",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8f/41/cf/8f41cf8d-3bf8-3503-ebcf-943f12512a94/mzaf_12529153359544113475.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/7f/62/ad/7f62ad00-4056-4d97-6aba-73da26d216fa/cover.jpg/600x600bb.jpg",
+        "release_date": "2003-01-01",
+        "duration_sec": "485.84",
+        "artist_genre": "psytrance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/acid-for-nothing/893695657?i=893695669&uo=4",
+        "source_url": "https://music.apple.com/us/album/e-mc2/893695657?i=893695667&uo=4",
+        "recording_id": "apple_music:893695667",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psytrance",
+        "artist": "1200 Micrograms",
+        "song": "E=Mc2",
+        "recordingUrl": "https://music.apple.com/us/album/e-mc2/893695657?i=893695667&uo=4",
+        "recordingId": "apple_music:893695667",
+        "provider": "apple_music",
+        "appleTrackId": "893695667",
+        "releaseTitle": "Heroes of the Imagination",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8f/41/cf/8f41cf8d-3bf8-3503-ebcf-943f12512a94/mzaf_12529153359544113475.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/acid-for-nothing/893695657?i=893695669&uo=4",
+        "evidenceLabel": "Heroes of the Imagination",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "893695657",
+        "appleArtistId": "122183620",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/e-mc2/893695657",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "1200 Micrograms"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:02:01.352Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8f/41/cf/8f41cf8d-3bf8-3503-ebcf-943f12512a94/mzaf_12529153359544113475.plus.aac.p.m4a",
+          "sha256": "1488b51221a1e04ec3d258e07f0a804626ecc499cadb0c7c2ccbc6a91bcde2bc",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.019955,
+            "pcmBytes": 10591040
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b26fc4d6ef8739a6c28505c4f2d01ac771054ee7f87a9685e47499f1b3796422",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.272499085010225,
+          "checkedAt": "2026-12-18T05:02:01.352Z",
+          "recordingId": "apple_music:893695667",
+          "artist": "1200 Micrograms",
+          "song": "E=Mc2",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8f/41/cf/8f41cf8d-3bf8-3503-ebcf-943f12512a94/mzaf_12529153359544113475.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "269a818e6d1649496ea8594c02808f8c5acec47a6496d8fb7ee0680265f1b313",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d35f39849a370a3ef462498553160fc449e8c521d6dbf706ac3ad97f77383bc1",
+        "anchorRecordingId": "apple_music:893695669",
+        "anchorArtistName": "1200 Micrograms",
+        "anchorTrackName": "Acid For Nothing"
+      }
+    },
+    {
+      "row": {
+        "style": "psytrance",
+        "artist": "1200 Micrograms",
+        "song": "Language of the Future",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/db/34/c3/db34c3f7-0c1b-3641-49d3-199f71740899/mzaf_17622319986859897651.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/7f/62/ad/7f62ad00-4056-4d97-6aba-73da26d216fa/cover.jpg/600x600bb.jpg",
+        "release_date": "2003-01-01",
+        "duration_sec": "468.493",
+        "artist_genre": "psytrance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/acid-for-nothing/893695657?i=893695669&uo=4",
+        "source_url": "https://music.apple.com/us/album/language-of-the-future/893695657?i=893695668&uo=4",
+        "recording_id": "apple_music:893695668",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psytrance",
+        "artist": "1200 Micrograms",
+        "song": "Language of the Future",
+        "recordingUrl": "https://music.apple.com/us/album/language-of-the-future/893695657?i=893695668&uo=4",
+        "recordingId": "apple_music:893695668",
+        "provider": "apple_music",
+        "appleTrackId": "893695668",
+        "releaseTitle": "Heroes of the Imagination",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/db/34/c3/db34c3f7-0c1b-3641-49d3-199f71740899/mzaf_17622319986859897651.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/acid-for-nothing/893695657?i=893695669&uo=4",
+        "evidenceLabel": "Heroes of the Imagination",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "893695657",
+        "appleArtistId": "122183620",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/language-of-the-future/893695657",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "1200 Micrograms"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:06:05.855Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/db/34/c3/db34c3f7-0c1b-3641-49d3-199f71740899/mzaf_17622319986859897651.plus.aac.p.m4a",
+          "sha256": "847e5cc17a694c5431afa749d14e20698352f0a3070a986f16b665aac6e3f595",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.010612,
+            "pcmBytes": 10587744
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b26fc4d6ef8739a6c28505c4f2d01ac771054ee7f87a9685e47499f1b3796422",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2678584310082877,
+          "checkedAt": "2026-12-18T05:06:05.855Z",
+          "recordingId": "apple_music:893695668",
+          "artist": "1200 Micrograms",
+          "song": "Language of the Future",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/db/34/c3/db34c3f7-0c1b-3641-49d3-199f71740899/mzaf_17622319986859897651.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "96359c8aabc63f06ad687cde7637249845278c2d1e14cb1ec51a1fa8d3b3ae0c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d35f39849a370a3ef462498553160fc449e8c521d6dbf706ac3ad97f77383bc1",
+        "anchorRecordingId": "apple_music:893695669",
+        "anchorArtistName": "1200 Micrograms",
+        "anchorTrackName": "Acid For Nothing"
+      }
+    },
+    {
+      "row": {
+        "style": "psytrance",
+        "artist": "1200 Micrograms",
+        "song": "Dna",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0c/ce/04/0cce0440-3b05-ed4b-7130-d20c28af8d4e/mzaf_18364920959837178508.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/7f/62/ad/7f62ad00-4056-4d97-6aba-73da26d216fa/cover.jpg/600x600bb.jpg",
+        "release_date": "2003-01-01",
+        "duration_sec": "484.8",
+        "artist_genre": "psytrance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/acid-for-nothing/893695657?i=893695669&uo=4",
+        "source_url": "https://music.apple.com/us/album/dna/893695657?i=893695670&uo=4",
+        "recording_id": "apple_music:893695670",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psytrance",
+        "artist": "1200 Micrograms",
+        "song": "Dna",
+        "recordingUrl": "https://music.apple.com/us/album/dna/893695657?i=893695670&uo=4",
+        "recordingId": "apple_music:893695670",
+        "provider": "apple_music",
+        "appleTrackId": "893695670",
+        "releaseTitle": "Heroes of the Imagination",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0c/ce/04/0cce0440-3b05-ed4b-7130-d20c28af8d4e/mzaf_18364920959837178508.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/acid-for-nothing/893695657?i=893695669&uo=4",
+        "evidenceLabel": "Heroes of the Imagination",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "893695657",
+        "appleArtistId": "122183620",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/dna/893695657",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "1200 Micrograms"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:10:07.128Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0c/ce/04/0cce0440-3b05-ed4b-7130-d20c28af8d4e/mzaf_18364920959837178508.plus.aac.p.m4a",
+          "sha256": "4b44ea17d69651f18fdf84c7d78db6622de86665c081c932535f81e8233647fc",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.019955,
+            "pcmBytes": 10591040
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b26fc4d6ef8739a6c28505c4f2d01ac771054ee7f87a9685e47499f1b3796422",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.282695303006533,
+          "checkedAt": "2026-12-18T05:10:07.128Z",
+          "recordingId": "apple_music:893695670",
+          "artist": "1200 Micrograms",
+          "song": "Dna",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0c/ce/04/0cce0440-3b05-ed4b-7130-d20c28af8d4e/mzaf_18364920959837178508.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2697cd006257ee3439f8b2ecacac303b2b1ce73243b829da5e713e8bbd726560",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d35f39849a370a3ef462498553160fc449e8c521d6dbf706ac3ad97f77383bc1",
+        "anchorRecordingId": "apple_music:893695669",
+        "anchorArtistName": "1200 Micrograms",
+        "anchorTrackName": "Acid For Nothing"
+      }
+    },
+    {
+      "row": {
+        "style": "psytrance",
+        "artist": "1200 Micrograms",
+        "song": "Www",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/69/fb/16/69fb16ec-6de1-d45f-5da3-47c796e93c7f/mzaf_12139172310414906603.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/7f/62/ad/7f62ad00-4056-4d97-6aba-73da26d216fa/cover.jpg/600x600bb.jpg",
+        "release_date": "2003-01-01",
+        "duration_sec": "484.4",
+        "artist_genre": "psytrance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/acid-for-nothing/893695657?i=893695669&uo=4",
+        "source_url": "https://music.apple.com/us/album/www/893695657?i=893695671&uo=4",
+        "recording_id": "apple_music:893695671",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psytrance",
+        "artist": "1200 Micrograms",
+        "song": "Www",
+        "recordingUrl": "https://music.apple.com/us/album/www/893695657?i=893695671&uo=4",
+        "recordingId": "apple_music:893695671",
+        "provider": "apple_music",
+        "appleTrackId": "893695671",
+        "releaseTitle": "Heroes of the Imagination",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/69/fb/16/69fb16ec-6de1-d45f-5da3-47c796e93c7f/mzaf_12139172310414906603.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/acid-for-nothing/893695657?i=893695669&uo=4",
+        "evidenceLabel": "Heroes of the Imagination",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "893695657",
+        "appleArtistId": "122183620",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/www/893695657",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "1200 Micrograms"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:31.495Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/69/fb/16/69fb16ec-6de1-d45f-5da3-47c796e93c7f/mzaf_12139172310414906603.plus.aac.p.m4a",
+          "sha256": "4f5fe1b22a04654ff50a2fb31fd70943028c7b1e5055038a7b4c15eb665bcd42",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.021497,
+            "pcmBytes": 10591584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b26fc4d6ef8739a6c28505c4f2d01ac771054ee7f87a9685e47499f1b3796422",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1534283180271414,
+          "checkedAt": "2026-12-18T05:13:31.495Z",
+          "recordingId": "apple_music:893695671",
+          "artist": "1200 Micrograms",
+          "song": "Www",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/69/fb/16/69fb16ec-6de1-d45f-5da3-47c796e93c7f/mzaf_12139172310414906603.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "48b441249a653e419c3e6b68229ca7da0d4f44b3f0719e492f64ea9becdb1127",
+          "playbackRate": 3
         },
         "metadataSha256": "d35f39849a370a3ef462498553160fc449e8c521d6dbf706ac3ad97f77383bc1",
         "anchorRecordingId": "apple_music:893695669",

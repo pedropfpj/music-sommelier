@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "synthwave",
-  "checkedAt": "2026-12-18T03:20:30.916Z",
+  "checkedAt": "2026-12-18T05:02:47.721Z",
   "records": [
     {
       "row": {
@@ -1980,6 +1980,1401 @@
         "anchorRecordingId": "apple_music:1406634592",
         "anchorArtistName": "GUNSHIP",
         "anchorTrackName": "When You Grow Up, Your Heart Dies"
+      }
+    },
+    {
+      "row": {
+        "style": "synthwave",
+        "artist": "Waveshaper",
+        "song": "Endless Journey",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/17/35/c4/1735c45f-0c2d-e20c-aadb-ce7c1eb73183/mzaf_2912417947405385713.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music60/v4/30/ab/a6/30aba626-3d9e-7c53-7f57-09ad1e73ac37/859716737928_cover.jpg/600x600bb.jpg",
+        "release_date": "2016-05-13",
+        "duration_sec": "151.467",
+        "artist_genre": "synthwave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/escape-to-eternity/1104698868?i=1104699201&uo=4",
+        "source_url": "https://music.apple.com/us/album/endless-journey/1104698868?i=1104699050&uo=4",
+        "recording_id": "apple_music:1104699050",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "synthwave",
+        "artist": "Waveshaper",
+        "song": "Endless Journey",
+        "recordingUrl": "https://music.apple.com/us/album/endless-journey/1104698868?i=1104699050&uo=4",
+        "recordingId": "apple_music:1104699050",
+        "provider": "apple_music",
+        "appleTrackId": "1104699050",
+        "releaseTitle": "Station Nova",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/17/35/c4/1735c45f-0c2d-e20c-aadb-ce7c1eb73183/mzaf_2912417947405385713.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/escape-to-eternity/1104698868?i=1104699201&uo=4",
+        "evidenceLabel": "Station Nova",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1104698868",
+        "appleArtistId": "700923401",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/endless-journey/1104698868",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Waveshaper"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:29.305Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/17/35/c4/1735c45f-0c2d-e20c-aadb-ce7c1eb73183/mzaf_2912417947405385713.plus.aac.p.m4a",
+          "sha256": "771a8181bb3b5d8fe7cd6c94053562a446bbfff936feb0a8260eecfbca3d32ca",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6c3116feaa9ca74a9a8054c3647444bde8c3214218d75028928fcea3b8bd39f2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.273357636979849,
+          "checkedAt": "2026-12-18T04:58:29.305Z",
+          "recordingId": "apple_music:1104699050",
+          "artist": "Waveshaper",
+          "song": "Endless Journey",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/17/35/c4/1735c45f-0c2d-e20c-aadb-ce7c1eb73183/mzaf_2912417947405385713.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "bc19b4cba247b354fc2616b1c2124cde07bf28b16c6d875a515e9145a4d629c0",
+          "playbackRate": 3
+        },
+        "metadataSha256": "c04c2941dbe398c33abe8f2f768d2b9402c80ce919ebac654c60e2a13176dd43",
+        "anchorRecordingId": "apple_music:1104699201",
+        "anchorArtistName": "Waveshaper",
+        "anchorTrackName": "Escape to Eternity"
+      }
+    },
+    {
+      "row": {
+        "style": "synthwave",
+        "artist": "Lazerhawk",
+        "song": "Skull and Shark",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/4a/63/c7/4a63c7dc-c117-b296-85de-f13fb474e6be/mzaf_16865840455287585399.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/47/82/8d/47828d77-31e4-4750-1f68-e7739b858a94/887158630248.png/600x600bb.jpg",
+        "release_date": "2013-10-24",
+        "duration_sec": "290.028",
+        "artist_genre": "synthwave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/king-of-the-streets/1268950219?i=1268950226&uo=4",
+        "source_url": "https://music.apple.com/us/album/skull-and-shark/1268950219?i=1268950223&uo=4",
+        "recording_id": "apple_music:1268950223",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "synthwave",
+        "artist": "Lazerhawk",
+        "song": "Skull and Shark",
+        "recordingUrl": "https://music.apple.com/us/album/skull-and-shark/1268950219?i=1268950223&uo=4",
+        "recordingId": "apple_music:1268950223",
+        "provider": "apple_music",
+        "appleTrackId": "1268950223",
+        "releaseTitle": "Skull and Shark",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/4a/63/c7/4a63c7dc-c117-b296-85de-f13fb474e6be/mzaf_16865840455287585399.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/king-of-the-streets/1268950219?i=1268950226&uo=4",
+        "evidenceLabel": "Skull and Shark",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1268950219",
+        "appleArtistId": "353725388",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/skull-and-shark/1268950219",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Lazerhawk"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:32.370Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/4a/63/c7/4a63c7dc-c117-b296-85de-f13fb474e6be/mzaf_16865840455287585399.plus.aac.p.m4a",
+          "sha256": "dcf50a1c7de621461d9ecaa9eeb64d363b95ffcd4ba087d542d39e08a4b29567",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "89fee5a583e9ef4feefdc5e13a72f97f84d8de9bac2e3cf0eed4323d47299de5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2883956899814266,
+          "checkedAt": "2026-12-18T04:58:32.370Z",
+          "recordingId": "apple_music:1268950223",
+          "artist": "Lazerhawk",
+          "song": "Skull and Shark",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/4a/63/c7/4a63c7dc-c117-b296-85de-f13fb474e6be/mzaf_16865840455287585399.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "02a02d314bd42b03c4c08a2fd079c94c88b19886d8ace2e2d257579f393cbe48",
+          "playbackRate": 3
+        },
+        "metadataSha256": "0bcefeec909fc9aafaed3a5fae9c29ad39849a0b7f3c9012639c0cfeea29ce68",
+        "anchorRecordingId": "apple_music:1268950226",
+        "anchorArtistName": "Lazerhawk",
+        "anchorTrackName": "King of the Streets"
+      }
+    },
+    {
+      "row": {
+        "style": "synthwave",
+        "artist": "Robert Parker",
+        "song": "Rock n Roll",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0e/94/5e/0e945e16-8a56-7b79-86e5-3367962803f9/mzaf_13784991872419560658.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/b4/ad/fb/b4adfb89-836c-3e81-9682-2d7d60974bb9/859725281238_cover.jpg/600x600bb.jpg",
+        "release_date": "2018-04-27",
+        "duration_sec": "237.714",
+        "artist_genre": "synthwave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/end-of-the-night-feat-doubleboy/1366309082?i=1366309541&uo=4",
+        "source_url": "https://music.apple.com/us/album/rock-n-roll/1366309082?i=1366309545&uo=4",
+        "recording_id": "apple_music:1366309545",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "synthwave",
+        "artist": "Robert Parker",
+        "song": "Rock n Roll",
+        "recordingUrl": "https://music.apple.com/us/album/rock-n-roll/1366309082?i=1366309545&uo=4",
+        "recordingId": "apple_music:1366309545",
+        "provider": "apple_music",
+        "appleTrackId": "1366309545",
+        "releaseTitle": "End of the Night",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0e/94/5e/0e945e16-8a56-7b79-86e5-3367962803f9/mzaf_13784991872419560658.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/end-of-the-night-feat-doubleboy/1366309082?i=1366309541&uo=4",
+        "evidenceLabel": "End of the Night",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1366309082",
+        "appleArtistId": "1240412587",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/rock-n-roll/1366309082",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Robert Parker"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:29.487Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0e/94/5e/0e945e16-8a56-7b79-86e5-3367962803f9/mzaf_13784991872419560658.plus.aac.p.m4a",
+          "sha256": "bcbc6733c72a0fa5b6d3f8eef86af1601ed2a57c6b27437d3b6670ed1875327b",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "29128cd125c7fb1ee5974290b16f10e830265e5ed4f328e84ebc2c388797f5b8",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.336388122973747,
+          "checkedAt": "2026-12-18T04:58:29.487Z",
+          "recordingId": "apple_music:1366309545",
+          "artist": "Robert Parker",
+          "song": "Rock n Roll",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0e/94/5e/0e945e16-8a56-7b79-86e5-3367962803f9/mzaf_13784991872419560658.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "34bf694f5051b90a2a17f90796a604b0dcd7b4be2303294b08874cf8bf83a199",
+          "playbackRate": 3
+        },
+        "metadataSha256": "8c9db0f9d4bbaa7e45e02d9157497da72309c68da31cf84cb4307529e7cb542a",
+        "anchorRecordingId": "apple_music:1366309541",
+        "anchorArtistName": "Robert Parker",
+        "anchorTrackName": "End of the Night (feat. Doubleboy)"
+      }
+    },
+    {
+      "row": {
+        "style": "synthwave",
+        "artist": "Timecop1983",
+        "song": "Cruise",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dc/9c/e9/dc9ce94f-e5eb-add9-a684-da7dcba04cc4/mzaf_9696791580355246777.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/5a/44/68/5a4468ef-ce33-9aea-1062-a6e9600b1321/859726345762_cover.jpg/600x600bb.jpg",
+        "release_date": "2018-05-04",
+        "duration_sec": "354.015",
+        "artist_genre": "synthwave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/static-feat-the-midnight/1373807924?i=1373807926&uo=4",
+        "source_url": "https://music.apple.com/gb/album/cruise/1373807924?i=1373807931&uo=4",
+        "recording_id": "apple_music:1373807931",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "synthwave",
+        "artist": "Timecop1983",
+        "song": "Cruise",
+        "recordingUrl": "https://music.apple.com/gb/album/cruise/1373807924?i=1373807931&uo=4",
+        "recordingId": "apple_music:1373807931",
+        "provider": "apple_music",
+        "appleTrackId": "1373807931",
+        "releaseTitle": "Night Drive",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dc/9c/e9/dc9ce94f-e5eb-add9-a684-da7dcba04cc4/mzaf_9696791580355246777.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/static-feat-the-midnight/1373807924?i=1373807926&uo=4",
+        "evidenceLabel": "Night Drive",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1373807924",
+        "appleArtistId": "827647533",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/cruise/1373807924",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Timecop1983"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:25.436Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dc/9c/e9/dc9ce94f-e5eb-add9-a684-da7dcba04cc4/mzaf_9696791580355246777.plus.aac.p.m4a",
+          "sha256": "d41d2de0b8af7a21c71872fc118b3fcd679c7db99cfa2300cdd16b54ed3dd133",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "76ae029e5434ea6242e8bd9f50b0c62a97456bf5f098549e1685650eb6021a21",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.189279398019078,
+          "checkedAt": "2026-12-18T04:58:25.436Z",
+          "recordingId": "apple_music:1373807931",
+          "artist": "Timecop1983",
+          "song": "Cruise",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dc/9c/e9/dc9ce94f-e5eb-add9-a684-da7dcba04cc4/mzaf_9696791580355246777.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "aa8fc5615328f6f1bf778a15c05d29798024144793f9d88c9a890838b2f85766",
+          "playbackRate": 3
+        },
+        "metadataSha256": "ff00a0bdea01fc1147309edd6d3d8a5b6a825853ea47f234d816c7c0a475ff4b",
+        "anchorRecordingId": "apple_music:1373807926",
+        "anchorArtistName": "Timecop1983",
+        "anchorTrackName": "Static"
+      }
+    },
+    {
+      "row": {
+        "style": "synthwave",
+        "artist": "Timecop1983",
+        "song": "Afterglow",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a7/70/88/a7708823-a533-e603-7042-a22208ecc52a/mzaf_15313313190116700182.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/5a/44/68/5a4468ef-ce33-9aea-1062-a6e9600b1321/859726345762_cover.jpg/600x600bb.jpg",
+        "release_date": "2018-05-04",
+        "duration_sec": "303.515",
+        "artist_genre": "synthwave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/static-feat-the-midnight/1373807924?i=1373807926&uo=4",
+        "source_url": "https://music.apple.com/gb/album/afterglow/1373807924?i=1373807939&uo=4",
+        "recording_id": "apple_music:1373807939",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "synthwave",
+        "artist": "Timecop1983",
+        "song": "Afterglow",
+        "recordingUrl": "https://music.apple.com/gb/album/afterglow/1373807924?i=1373807939&uo=4",
+        "recordingId": "apple_music:1373807939",
+        "provider": "apple_music",
+        "appleTrackId": "1373807939",
+        "releaseTitle": "Night Drive",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a7/70/88/a7708823-a533-e603-7042-a22208ecc52a/mzaf_15313313190116700182.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/static-feat-the-midnight/1373807924?i=1373807926&uo=4",
+        "evidenceLabel": "Night Drive",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1373807924",
+        "appleArtistId": "827647533",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/afterglow/1373807924",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Timecop1983"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:02:45.164Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a7/70/88/a7708823-a533-e603-7042-a22208ecc52a/mzaf_15313313190116700182.plus.aac.p.m4a",
+          "sha256": "edb0f9bec951323bde006be60b3d745508814f1cbccaf3c7245e7701d3a9b20b",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "76ae029e5434ea6242e8bd9f50b0c62a97456bf5f098549e1685650eb6021a21",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.235801794996146,
+          "checkedAt": "2026-12-18T05:02:45.164Z",
+          "recordingId": "apple_music:1373807939",
+          "artist": "Timecop1983",
+          "song": "Afterglow",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a7/70/88/a7708823-a533-e603-7042-a22208ecc52a/mzaf_15313313190116700182.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2e5e7c4de49e328450393734f29c8f70b0021fdbd456e1fed507ca62993a99b3",
+          "playbackRate": 3
+        },
+        "metadataSha256": "ff00a0bdea01fc1147309edd6d3d8a5b6a825853ea47f234d816c7c0a475ff4b",
+        "anchorRecordingId": "apple_music:1373807926",
+        "anchorArtistName": "Timecop1983",
+        "anchorTrackName": "Static"
+      }
+    },
+    {
+      "row": {
+        "style": "synthwave",
+        "artist": "Droid Bishop",
+        "song": "Vanisher",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c8/ca/77/c8ca773d-2fd5-bb00-11b9-7271e0f8ecbd/mzaf_3568813907793000342.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/6a/2a/78/6a2a78ce-29d5-c931-eb64-9a9caf1c8e91/artwork.jpg/600x600bb.jpg",
+        "release_date": "2014-09-23",
+        "duration_sec": "236.356",
+        "artist_genre": "synthwave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/in-my-delorean/1405265772?i=1405265779&uo=4",
+        "source_url": "https://music.apple.com/us/album/vanisher/1405265772?i=1405265774&uo=4",
+        "recording_id": "apple_music:1405265774",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "synthwave",
+        "artist": "Droid Bishop",
+        "song": "Vanisher",
+        "recordingUrl": "https://music.apple.com/us/album/vanisher/1405265772?i=1405265774&uo=4",
+        "recordingId": "apple_music:1405265774",
+        "provider": "apple_music",
+        "appleTrackId": "1405265774",
+        "releaseTitle": "Beyond the Blue",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c8/ca/77/c8ca773d-2fd5-bb00-11b9-7271e0f8ecbd/mzaf_3568813907793000342.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/in-my-delorean/1405265772?i=1405265779&uo=4",
+        "evidenceLabel": "Beyond the Blue",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1405265772",
+        "appleArtistId": "763546384",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/vanisher/1405265772",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Droid Bishop"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:27.400Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c8/ca/77/c8ca773d-2fd5-bb00-11b9-7271e0f8ecbd/mzaf_3568813907793000342.plus.aac.p.m4a",
+          "sha256": "9e1f59f2c039af4fd709712049ebffdd79c7eee600221f144439e27e3625dcda",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "38ba719f9fab6dad19755bf43a249a1fdeb3c15ec4fd08be3c3395d878a02ed5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.193101243000084,
+          "checkedAt": "2026-12-18T04:58:27.400Z",
+          "recordingId": "apple_music:1405265774",
+          "artist": "Droid Bishop",
+          "song": "Vanisher",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c8/ca/77/c8ca773d-2fd5-bb00-11b9-7271e0f8ecbd/mzaf_3568813907793000342.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0d46e054c000c234a9d7218cde8e5f6e9e370d11505e16c68a95dc287136d2bc",
+          "playbackRate": 3
+        },
+        "metadataSha256": "b0bc8f992eaa52e0c2e60def517863c9370778be8bd8a09645a26bd9e59c0b2b",
+        "anchorRecordingId": "apple_music:1405265779",
+        "anchorArtistName": "Droid Bishop",
+        "anchorTrackName": "In My Delorean"
+      }
+    },
+    {
+      "row": {
+        "style": "synthwave",
+        "artist": "GUNSHIP",
+        "song": "Thrasher",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/05/bd/0b/05bd0b8d-93e3-b0f8-dfab-babba3b41da4/mzaf_17046341107235755242.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/d6/fa/e8/d6fae8a6-e964-13ba-ee25-d238399da8a2/192641133589_Cover.jpg/600x600bb.jpg",
+        "release_date": "2018-10-05",
+        "duration_sec": "315.08",
+        "artist_genre": "synthwave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/when-you-grow-up-your-heart-dies/1406634586?i=1406634592&uo=4",
+        "source_url": "https://music.apple.com/us/album/thrasher/1406634586?i=1406634595&uo=4",
+        "recording_id": "apple_music:1406634595",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "synthwave",
+        "artist": "GUNSHIP",
+        "song": "Thrasher",
+        "recordingUrl": "https://music.apple.com/us/album/thrasher/1406634586?i=1406634595&uo=4",
+        "recordingId": "apple_music:1406634595",
+        "provider": "apple_music",
+        "appleTrackId": "1406634595",
+        "releaseTitle": "Dark All Day",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/05/bd/0b/05bd0b8d-93e3-b0f8-dfab-babba3b41da4/mzaf_17046341107235755242.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/when-you-grow-up-your-heart-dies/1406634586?i=1406634592&uo=4",
+        "evidenceLabel": "Dark All Day",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1406634586",
+        "appleArtistId": "988231070",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/thrasher/1406634586",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "GUNSHIP"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:25.909Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/05/bd/0b/05bd0b8d-93e3-b0f8-dfab-babba3b41da4/mzaf_17046341107235755242.plus.aac.p.m4a",
+          "sha256": "d64cf2c170e70a831d42e7dc0b961c6ae74ca6c30e9033c09b7fd68306e7d540",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.015986,
+            "pcmBytes": 10589640
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f0bede8dd5880e62f78f5ce40742412705f7108c574c981f3893519200c2bb4e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1058354120076843,
+          "checkedAt": "2026-12-18T04:58:25.909Z",
+          "recordingId": "apple_music:1406634595",
+          "artist": "GUNSHIP",
+          "song": "Thrasher",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/05/bd/0b/05bd0b8d-93e3-b0f8-dfab-babba3b41da4/mzaf_17046341107235755242.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c086f97211bb6dcc81f3603f98038b1b38d78a161d33e721352ba603b2ef7565",
+          "playbackRate": 3
+        },
+        "metadataSha256": "c04c2941dbe398c33abe8f2f768d2b9402c80ce919ebac654c60e2a13176dd43",
+        "anchorRecordingId": "apple_music:1406634592",
+        "anchorArtistName": "GUNSHIP",
+        "anchorTrackName": "When You Grow Up, Your Heart Dies"
+      }
+    },
+    {
+      "row": {
+        "style": "synthwave",
+        "artist": "GUNSHIP",
+        "song": "Honour Among Thieves",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e5/85/4e/e5854ea5-d365-35fa-e181-ba2db0083371/mzaf_6357190833509390847.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/d6/fa/e8/d6fae8a6-e964-13ba-ee25-d238399da8a2/192641133589_Cover.jpg/600x600bb.jpg",
+        "release_date": "2018-10-05",
+        "duration_sec": "280.973",
+        "artist_genre": "synthwave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/when-you-grow-up-your-heart-dies/1406634586?i=1406634592&uo=4",
+        "source_url": "https://music.apple.com/us/album/honour-among-thieves/1406634586?i=1406634600&uo=4",
+        "recording_id": "apple_music:1406634600",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "synthwave",
+        "artist": "GUNSHIP",
+        "song": "Honour Among Thieves",
+        "recordingUrl": "https://music.apple.com/us/album/honour-among-thieves/1406634586?i=1406634600&uo=4",
+        "recordingId": "apple_music:1406634600",
+        "provider": "apple_music",
+        "appleTrackId": "1406634600",
+        "releaseTitle": "Dark All Day",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e5/85/4e/e5854ea5-d365-35fa-e181-ba2db0083371/mzaf_6357190833509390847.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/when-you-grow-up-your-heart-dies/1406634586?i=1406634592&uo=4",
+        "evidenceLabel": "Dark All Day",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1406634586",
+        "appleArtistId": "988231070",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/honour-among-thieves/1406634586",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "GUNSHIP"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:02:44.424Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e5/85/4e/e5854ea5-d365-35fa-e181-ba2db0083371/mzaf_6357190833509390847.plus.aac.p.m4a",
+          "sha256": "4458968b329294aeb3f2d4a1dbf44d4b751e2ab6ac0fb7a41483ebfd9f67beb7",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.003719,
+            "pcmBytes": 10585312
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f0bede8dd5880e62f78f5ce40742412705f7108c574c981f3893519200c2bb4e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2059967520192223,
+          "checkedAt": "2026-12-18T05:02:44.424Z",
+          "recordingId": "apple_music:1406634600",
+          "artist": "GUNSHIP",
+          "song": "Honour Among Thieves",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e5/85/4e/e5854ea5-d365-35fa-e181-ba2db0083371/mzaf_6357190833509390847.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "49c3cdd9180a5db0d4bbad2fdc9f6b742e468f6c1b4b254fc3df49e88ca27636",
+          "playbackRate": 3
+        },
+        "metadataSha256": "c04c2941dbe398c33abe8f2f768d2b9402c80ce919ebac654c60e2a13176dd43",
+        "anchorRecordingId": "apple_music:1406634592",
+        "anchorArtistName": "GUNSHIP",
+        "anchorTrackName": "When You Grow Up, Your Heart Dies"
+      }
+    },
+    {
+      "row": {
+        "style": "synthwave",
+        "artist": "Power Glove",
+        "song": "Playback",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a1/9f/ed/a19fedb0-b5e9-aa14-7c0d-ab85a3d5f5ed/mzaf_8752417373160663941.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/a0/4a/45/a04a45e6-81a8-3e0b-6847-76217185b7c2/artwork.jpg/600x600bb.jpg",
+        "release_date": "2019-05-17",
+        "duration_sec": "260.75",
+        "artist_genre": "synthwave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/secrets-feat-ella-thompson/1461766474?i=1461766496&uo=4",
+        "source_url": "https://music.apple.com/us/album/playback/1461766474?i=1461766477&uo=4",
+        "recording_id": "apple_music:1461766477",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "synthwave",
+        "artist": "Power Glove",
+        "song": "Playback",
+        "recordingUrl": "https://music.apple.com/us/album/playback/1461766474?i=1461766477&uo=4",
+        "recordingId": "apple_music:1461766477",
+        "provider": "apple_music",
+        "appleTrackId": "1461766477",
+        "releaseTitle": "Playback",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a1/9f/ed/a19fedb0-b5e9-aa14-7c0d-ab85a3d5f5ed/mzaf_8752417373160663941.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/secrets-feat-ella-thompson/1461766474?i=1461766496&uo=4",
+        "evidenceLabel": "Playback",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1461766474",
+        "appleArtistId": "525970553",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/playback/1461766474",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Power Glove"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:29.418Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a1/9f/ed/a19fedb0-b5e9-aa14-7c0d-ab85a3d5f5ed/mzaf_8752417373160663941.plus.aac.p.m4a",
+          "sha256": "4a0a0671f70c3c066d40a4eadaa96c3e2284e9d023813293e43b58334d6c77d5",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5d37c059933e107904693276ab837cbea7f7df85cc3eb789974dbb4f817ab904",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.378129344986762,
+          "checkedAt": "2026-12-18T04:58:29.418Z",
+          "recordingId": "apple_music:1461766477",
+          "artist": "Power Glove",
+          "song": "Playback",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a1/9f/ed/a19fedb0-b5e9-aa14-7c0d-ab85a3d5f5ed/mzaf_8752417373160663941.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6587ed852f6070bdeb26efcdca899b1b0af9b442c149a3f7d5197961e8c8c731",
+          "playbackRate": 3
+        },
+        "metadataSha256": "1c43cc1ae1dff70afea31b8d4ef2ce6fad04a3d5c33415c29c7f8c5c0abf58bd",
+        "anchorRecordingId": "apple_music:1461766496",
+        "anchorArtistName": "Power Glove",
+        "anchorTrackName": "Secrets (feat. Ella Thompson)"
+      }
+    },
+    {
+      "row": {
+        "style": "synthwave",
+        "artist": "Scandroid",
+        "song": "Salvation Code",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/40/58/9d/40589de4-5483-dd75-e01f-98317e92f183/mzaf_14223480115860501418.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9b/bb/50/9bbb503b-cd5e-0532-6024-59c633813809/699618550771.png/600x600bb.jpg",
+        "release_date": "2013-08-06",
+        "duration_sec": "350.878",
+        "artist_genre": "synthwave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/shout/1523944522?i=1523944526&uo=4",
+        "source_url": "https://music.apple.com/us/album/salvation-code/1523944522?i=1523944524&uo=4",
+        "recording_id": "apple_music:1523944524",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "synthwave",
+        "artist": "Scandroid",
+        "song": "Salvation Code",
+        "recordingUrl": "https://music.apple.com/us/album/salvation-code/1523944522?i=1523944524&uo=4",
+        "recordingId": "apple_music:1523944524",
+        "provider": "apple_music",
+        "appleTrackId": "1523944524",
+        "releaseTitle": "Scandroid",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/40/58/9d/40589de4-5483-dd75-e01f-98317e92f183/mzaf_14223480115860501418.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/shout/1523944522?i=1523944526&uo=4",
+        "evidenceLabel": "Scandroid",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1523944522",
+        "appleArtistId": "679482798",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/salvation-code/1523944522",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Scandroid"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:26.728Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/40/58/9d/40589de4-5483-dd75-e01f-98317e92f183/mzaf_14223480115860501418.plus.aac.p.m4a",
+          "sha256": "e0eca337093b2ad1122ad39e875647305d34bbd22f82ef1af3526f461aa6cbde",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "82a5277db749774cb0a60de5f9fb46059ddc8bc0f2118ba38b12eea6e1b0ab71",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.200193862993614,
+          "checkedAt": "2026-12-18T04:58:26.728Z",
+          "recordingId": "apple_music:1523944524",
+          "artist": "Scandroid",
+          "song": "Salvation Code",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/40/58/9d/40589de4-5483-dd75-e01f-98317e92f183/mzaf_14223480115860501418.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "30701d8a50656c41f33328cd76bec93d51d79efef287ec841b4d2ffb4cfd527d",
+          "playbackRate": 3
+        },
+        "metadataSha256": "97c7fbabcac5cdf95838629a8b058726e42d21b52bfc2c95fcb6bca00883e279",
+        "anchorRecordingId": "apple_music:1523944526",
+        "anchorArtistName": "Scandroid",
+        "anchorTrackName": "Shout"
+      }
+    },
+    {
+      "row": {
+        "style": "synthwave",
+        "artist": "Scandroid",
+        "song": "Aphelion",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/3a/1c/33/3a1c3305-c743-5bc4-fdbd-c40c26d2bb6c/mzaf_4138712666024443955.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9b/bb/50/9bbb503b-cd5e-0532-6024-59c633813809/699618550771.png/600x600bb.jpg",
+        "release_date": "2014-10-21",
+        "duration_sec": "334.909",
+        "artist_genre": "synthwave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/shout/1523944522?i=1523944526&uo=4",
+        "source_url": "https://music.apple.com/us/album/aphelion/1523944522?i=1523944525&uo=4",
+        "recording_id": "apple_music:1523944525",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "synthwave",
+        "artist": "Scandroid",
+        "song": "Aphelion",
+        "recordingUrl": "https://music.apple.com/us/album/aphelion/1523944522?i=1523944525&uo=4",
+        "recordingId": "apple_music:1523944525",
+        "provider": "apple_music",
+        "appleTrackId": "1523944525",
+        "releaseTitle": "Scandroid",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/3a/1c/33/3a1c3305-c743-5bc4-fdbd-c40c26d2bb6c/mzaf_4138712666024443955.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/shout/1523944522?i=1523944526&uo=4",
+        "evidenceLabel": "Scandroid",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1523944522",
+        "appleArtistId": "679482798",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/aphelion/1523944522",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Scandroid"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:02:46.059Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/3a/1c/33/3a1c3305-c743-5bc4-fdbd-c40c26d2bb6c/mzaf_4138712666024443955.plus.aac.p.m4a",
+          "sha256": "17ca4fcdb3aac076a1420b87048d07f3965d6a97bbe16f5cfb1a5e769d76a132",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "82a5277db749774cb0a60de5f9fb46059ddc8bc0f2118ba38b12eea6e1b0ab71",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2305389960135757,
+          "checkedAt": "2026-12-18T05:02:46.059Z",
+          "recordingId": "apple_music:1523944525",
+          "artist": "Scandroid",
+          "song": "Aphelion",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/3a/1c/33/3a1c3305-c743-5bc4-fdbd-c40c26d2bb6c/mzaf_4138712666024443955.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0342edf128f7979ee52357639638b995f56d52e70a2ca67cbea71a7bac315a37",
+          "playbackRate": 3
+        },
+        "metadataSha256": "97c7fbabcac5cdf95838629a8b058726e42d21b52bfc2c95fcb6bca00883e279",
+        "anchorRecordingId": "apple_music:1523944526",
+        "anchorArtistName": "Scandroid",
+        "anchorTrackName": "Shout"
+      }
+    },
+    {
+      "row": {
+        "style": "synthwave",
+        "artist": "Carpenter Brut",
+        "song": "Leather Temple",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6f/96/47/6f964739-74c9-64bd-188d-5ef3d515f36c/mzaf_2964961262713515568.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/82/d0/02/82d002c7-7951-b1f7-a6b4-1e75a645b8f9/25UM1IM72906.rgb.jpg/600x600bb.jpg",
+        "release_date": "2025-12-05",
+        "duration_sec": "215.973",
+        "artist_genre": "synthwave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/major-threat/1857651780?i=1857651784&uo=4",
+        "source_url": "https://music.apple.com/us/album/leather-temple/1857651780?i=1857651786&uo=4",
+        "recording_id": "apple_music:1857651786",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "synthwave",
+        "artist": "Carpenter Brut",
+        "song": "Leather Temple",
+        "recordingUrl": "https://music.apple.com/us/album/leather-temple/1857651780?i=1857651786&uo=4",
+        "recordingId": "apple_music:1857651786",
+        "provider": "apple_music",
+        "appleTrackId": "1857651786",
+        "releaseTitle": "Leather Temple",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6f/96/47/6f964739-74c9-64bd-188d-5ef3d515f36c/mzaf_2964961262713515568.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/major-threat/1857651780?i=1857651784&uo=4",
+        "evidenceLabel": "Leather Temple",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1857651780",
+        "appleArtistId": "593656958",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/leather-temple/1857651780",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Carpenter Brut"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:32.471Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6f/96/47/6f964739-74c9-64bd-188d-5ef3d515f36c/mzaf_2964961262713515568.plus.aac.p.m4a",
+          "sha256": "0c63b6eefa7b503e96fd484816b2824f21608db22c16ab3a500412053f6d3181",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000816,
+            "pcmBytes": 10584288
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5e8427ea09d7783f043df31407973b18748921c7ca0eabedde0d7cbac7915544",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3169643539776885,
+          "checkedAt": "2026-12-18T04:58:32.471Z",
+          "recordingId": "apple_music:1857651786",
+          "artist": "Carpenter Brut",
+          "song": "Leather Temple",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6f/96/47/6f964739-74c9-64bd-188d-5ef3d515f36c/mzaf_2964961262713515568.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6b5fe7dc0aabca543817a3eed97a2c453de76e5f0ba5aadd76495943a37e7cf5",
+          "playbackRate": 3
+        },
+        "metadataSha256": "2af786f6c7326656cc46f3adba51d7e95e8201944d034a95f613e088b35e3c0f",
+        "anchorRecordingId": "apple_music:1857651784",
+        "anchorArtistName": "Carpenter Brut",
+        "anchorTrackName": "Major Threat"
+      }
+    },
+    {
+      "row": {
+        "style": "synthwave",
+        "artist": "Le Matos",
+        "song": "King's Filth",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6d/c2/bf/6dc2bf78-05dc-3bc4-f072-48fe803a7ac1/mzaf_17168158771431198217.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/27/a5/79/27a579f8-6094-4f26-f381-6276cf2a1641/057914238579.png/600x600bb.jpg",
+        "release_date": "2013-05-16",
+        "duration_sec": "487.007",
+        "artist_genre": "synthwave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/la-mer-des-possibilit%C3%A9s/1859418465?i=1859418655&uo=4",
+        "source_url": "https://music.apple.com/us/album/kings-filth/1859418465?i=1859418466&uo=4",
+        "recording_id": "apple_music:1859418466",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "synthwave",
+        "artist": "Le Matos",
+        "song": "King's Filth",
+        "recordingUrl": "https://music.apple.com/us/album/kings-filth/1859418465?i=1859418466&uo=4",
+        "recordingId": "apple_music:1859418466",
+        "provider": "apple_music",
+        "appleTrackId": "1859418466",
+        "releaseTitle": "Join Us",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6d/c2/bf/6dc2bf78-05dc-3bc4-f072-48fe803a7ac1/mzaf_17168158771431198217.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/la-mer-des-possibilit%C3%A9s/1859418465?i=1859418655&uo=4",
+        "evidenceLabel": "Join Us",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1859418465",
+        "appleArtistId": "271770392",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/kings-filth/1859418465",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Le Matos"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:28.174Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6d/c2/bf/6dc2bf78-05dc-3bc4-f072-48fe803a7ac1/mzaf_17168158771431198217.plus.aac.p.m4a",
+          "sha256": "bf5ad18589c02a05629bd5be67f25944375f374cb68fb2f97e4735a84686b50d",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7728a9e888ef03ba0d10c373998a62b9011b8b86e42f2fd2b6b14ab80cd88089",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.242632042969301,
+          "checkedAt": "2026-12-18T04:58:28.174Z",
+          "recordingId": "apple_music:1859418466",
+          "artist": "Le Matos",
+          "song": "King's Filth",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6d/c2/bf/6dc2bf78-05dc-3bc4-f072-48fe803a7ac1/mzaf_17168158771431198217.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c3cfd76369cd4ddd820de4daeb9a60d026f70536c2c023b74455e720ab987f2f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "97c7fbabcac5cdf95838629a8b058726e42d21b52bfc2c95fcb6bca00883e279",
+        "anchorRecordingId": "apple_music:1859418655",
+        "anchorArtistName": "Le Matos",
+        "anchorTrackName": "La Mer Des Possibilités"
+      }
+    },
+    {
+      "row": {
+        "style": "synthwave",
+        "artist": "Le Matos",
+        "song": "Interceptor",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ba/4a/60/ba4a60a1-9a46-ab37-431f-c151a6da8516/mzaf_16461016410244146738.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/27/a5/79/27a579f8-6094-4f26-f381-6276cf2a1641/057914238579.png/600x600bb.jpg",
+        "release_date": "2013-05-16",
+        "duration_sec": "483.717",
+        "artist_genre": "synthwave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/la-mer-des-possibilit%C3%A9s/1859418465?i=1859418655&uo=4",
+        "source_url": "https://music.apple.com/us/album/interceptor/1859418465?i=1859418467&uo=4",
+        "recording_id": "apple_music:1859418467",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "synthwave",
+        "artist": "Le Matos",
+        "song": "Interceptor",
+        "recordingUrl": "https://music.apple.com/us/album/interceptor/1859418465?i=1859418467&uo=4",
+        "recordingId": "apple_music:1859418467",
+        "provider": "apple_music",
+        "appleTrackId": "1859418467",
+        "releaseTitle": "Join Us",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ba/4a/60/ba4a60a1-9a46-ab37-431f-c151a6da8516/mzaf_16461016410244146738.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/la-mer-des-possibilit%C3%A9s/1859418465?i=1859418655&uo=4",
+        "evidenceLabel": "Join Us",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1859418465",
+        "appleArtistId": "271770392",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/interceptor/1859418465",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Le Matos"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:02:47.721Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ba/4a/60/ba4a60a1-9a46-ab37-431f-c151a6da8516/mzaf_16461016410244146738.plus.aac.p.m4a",
+          "sha256": "e949500bd508bc8f633b278a3923fccdedc3e598274d61bba40640d59dd3c7e6",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7728a9e888ef03ba0d10c373998a62b9011b8b86e42f2fd2b6b14ab80cd88089",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3532878160090682,
+          "checkedAt": "2026-12-18T05:02:47.721Z",
+          "recordingId": "apple_music:1859418467",
+          "artist": "Le Matos",
+          "song": "Interceptor",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ba/4a/60/ba4a60a1-9a46-ab37-431f-c151a6da8516/mzaf_16461016410244146738.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c09032311e12ee16c709e6d6cbde5c276b579078c11bc5f88dda26633b7b0d6f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "97c7fbabcac5cdf95838629a8b058726e42d21b52bfc2c95fcb6bca00883e279",
+        "anchorRecordingId": "apple_music:1859418655",
+        "anchorArtistName": "Le Matos",
+        "anchorTrackName": "La Mer Des Possibilités"
+      }
+    },
+    {
+      "row": {
+        "style": "synthwave",
+        "artist": "Electric Youth",
+        "song": "Before Life",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f9/59/db/f959db42-0e1a-d833-e905-e703f37689aa/mzaf_11092325977916858386.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/39/2c/bb/392cbb44-0cea-2e8b-2b6b-dfdbcf3462c8/68409.jpg/600x600bb.jpg",
+        "release_date": "2014-06-27",
+        "duration_sec": "131.067",
+        "artist_genre": "synthwave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/innocence/890597506?i=890597617&uo=4",
+        "source_url": "https://music.apple.com/gb/album/before-life/890597506?i=890597600&uo=4",
+        "recording_id": "apple_music:890597600",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "synthwave",
+        "artist": "Electric Youth",
+        "song": "Before Life",
+        "recordingUrl": "https://music.apple.com/gb/album/before-life/890597506?i=890597600&uo=4",
+        "recordingId": "apple_music:890597600",
+        "provider": "apple_music",
+        "appleTrackId": "890597600",
+        "releaseTitle": "Innerworld (Deluxe Edition)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f9/59/db/f959db42-0e1a-d833-e905-e703f37689aa/mzaf_11092325977916858386.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/innocence/890597506?i=890597617&uo=4",
+        "evidenceLabel": "Innerworld (Deluxe Edition)",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "890597506",
+        "appleArtistId": "313962807",
+        "applePrimaryGenre": "Alternative",
+        "metadataUrl": "https://music.apple.com/gb/album/before-life/890597506",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Electric Youth"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:27.802Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f9/59/db/f959db42-0e1a-d833-e905-e703f37689aa/mzaf_11092325977916858386.plus.aac.p.m4a",
+          "sha256": "7228005a020ba36e0201a76db63be394b5fe30e492d603a6284d15dd8099e95f",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d83163e7125dcd534311605f5529cc57a45347089e719a98c21937fb7293f358",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.124296330024643,
+          "checkedAt": "2026-12-18T04:58:27.802Z",
+          "recordingId": "apple_music:890597600",
+          "artist": "Electric Youth",
+          "song": "Before Life",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f9/59/db/f959db42-0e1a-d833-e905-e703f37689aa/mzaf_11092325977916858386.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "482a1c2a529494992bfdd37d0bf0e36869af2e9a8e0726e36de810e6a7bccb6e",
+          "playbackRate": 3
+        },
+        "metadataSha256": "469d75b4ff6f7bc610ce373898d8ba3c1ea7580dfb90daac68f5b70c99f0dbc7",
+        "anchorRecordingId": "apple_music:890597617",
+        "anchorArtistName": "Electric Youth",
+        "anchorTrackName": "Innocence"
       }
     }
   ],

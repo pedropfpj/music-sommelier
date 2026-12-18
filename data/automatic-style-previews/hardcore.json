@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "hardcore",
-  "checkedAt": "2026-12-18T03:31:57.238Z",
+  "checkedAt": "2026-12-18T05:08:29.051Z",
   "records": [
     {
       "row": {
@@ -1331,6 +1331,3830 @@
         "anchorRecordingId": "apple_music:6765636872",
         "anchorArtistName": "Floxytek",
         "anchorTrackName": "Real Villains"
+      }
+    },
+    {
+      "row": {
+        "style": "hardcore",
+        "artist": "Promo",
+        "song": "Een en Al Blijheid",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e5/ab/c7/e5abc7ee-74b4-a1ed-fd5e-ff0c13561ebd/mzaf_16789066580173108933.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music7/v4/65/4a/f1/654af180-b1ba-b359-0881-299a41adfc9e/8717472374813.jpg/600x600bb.jpg",
+        "release_date": "2015-06-29",
+        "duration_sec": "231.587",
+        "artist_genre": "hardcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/phreak-ya-speaka-n-vitral-re-phreak/1002002915?i=1002002939&uo=4",
+        "source_url": "https://music.apple.com/gb/album/een-en-al-blijheid/1002002915?i=1002002940&uo=4",
+        "recording_id": "apple_music:1002002940",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardcore",
+        "artist": "Promo",
+        "song": "Een en Al Blijheid",
+        "recordingUrl": "https://music.apple.com/gb/album/een-en-al-blijheid/1002002915?i=1002002940&uo=4",
+        "recordingId": "apple_music:1002002940",
+        "provider": "apple_music",
+        "appleTrackId": "1002002940",
+        "releaseTitle": "Analog Mind in a Digital World",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e5/ab/c7/e5abc7ee-74b4-a1ed-fd5e-ff0c13561ebd/mzaf_16789066580173108933.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/phreak-ya-speaka-n-vitral-re-phreak/1002002915?i=1002002939&uo=4",
+        "evidenceLabel": "Analog Mind in a Digital World",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1002002915",
+        "appleArtistId": "179885065",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/een-en-al-blijheid/1002002915",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Promo"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:00:51.191Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e5/ab/c7/e5abc7ee-74b4-a1ed-fd5e-ff0c13561ebd/mzaf_16789066580173108933.plus.aac.p.m4a",
+          "sha256": "66bae3ba624487fceaf6f94e4a2d269dcaea3e308eec560196ec413177a75d1d",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e6084341810bf7fc9ac6e391252201463ff28d455ec5f0366ccdd3896cb67397",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2240244610157514,
+          "checkedAt": "2026-12-18T05:00:51.191Z",
+          "recordingId": "apple_music:1002002940",
+          "artist": "Promo",
+          "song": "Een en Al Blijheid",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e5/ab/c7/e5abc7ee-74b4-a1ed-fd5e-ff0c13561ebd/mzaf_16789066580173108933.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0c0286d706f7f56b5c8cad897912cbb0e66306d48b6f056eb6eb5aa8c5f60cf4",
+          "playbackRate": 3
+        },
+        "metadataSha256": "793099adb328cbcc91a8a5eb6c186e49de149e5622cd436588a21583b094b0f5",
+        "anchorRecordingId": "apple_music:1002002939",
+        "anchorArtistName": "Promo",
+        "anchorTrackName": "Phreak Ya Speaka (N-Vitral Re-Phreak)"
+      }
+    },
+    {
+      "row": {
+        "style": "hardcore",
+        "artist": "Promo",
+        "song": "Rip Shit",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4b/4e/87/4b4e879a-331c-2afa-dda2-be6bbeadbd09/mzaf_14806572697350384842.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music7/v4/65/4a/f1/654af180-b1ba-b359-0881-299a41adfc9e/8717472374813.jpg/600x600bb.jpg",
+        "release_date": "2015-06-29",
+        "duration_sec": "287.947",
+        "artist_genre": "hardcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/phreak-ya-speaka-n-vitral-re-phreak/1002002915?i=1002002939&uo=4",
+        "source_url": "https://music.apple.com/gb/album/rip-shit/1002002915?i=1002003075&uo=4",
+        "recording_id": "apple_music:1002003075",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardcore",
+        "artist": "Promo",
+        "song": "Rip Shit",
+        "recordingUrl": "https://music.apple.com/gb/album/rip-shit/1002002915?i=1002003075&uo=4",
+        "recordingId": "apple_music:1002003075",
+        "provider": "apple_music",
+        "appleTrackId": "1002003075",
+        "releaseTitle": "Analog Mind in a Digital World",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4b/4e/87/4b4e879a-331c-2afa-dda2-be6bbeadbd09/mzaf_14806572697350384842.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/phreak-ya-speaka-n-vitral-re-phreak/1002002915?i=1002002939&uo=4",
+        "evidenceLabel": "Analog Mind in a Digital World",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1002002915",
+        "appleArtistId": "179885065",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/rip-shit/1002002915",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Promo"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:32:37.846Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4b/4e/87/4b4e879a-331c-2afa-dda2-be6bbeadbd09/mzaf_14806572697350384842.plus.aac.p.m4a",
+          "sha256": "3f3aff4829e733850201003cf3134142b4d25339a2e74baca4625effdae6978c",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e6084341810bf7fc9ac6e391252201463ff28d455ec5f0366ccdd3896cb67397",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3926757119907855,
+          "checkedAt": "2026-12-18T04:32:37.846Z",
+          "recordingId": "apple_music:1002003075",
+          "artist": "Promo",
+          "song": "Rip Shit",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4b/4e/87/4b4e879a-331c-2afa-dda2-be6bbeadbd09/mzaf_14806572697350384842.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7f1d304b50cb2c646a37f64da18acd7a4a26a8e9ad1e9666bc5bfd9c0b955470",
+          "playbackRate": 3
+        },
+        "metadataSha256": "793099adb328cbcc91a8a5eb6c186e49de149e5622cd436588a21583b094b0f5",
+        "anchorRecordingId": "apple_music:1002002939",
+        "anchorArtistName": "Promo",
+        "anchorTrackName": "Phreak Ya Speaka (N-Vitral Re-Phreak)"
+      }
+    },
+    {
+      "row": {
+        "style": "hardcore",
+        "artist": "Noize Suppressor",
+        "song": "Fingerz",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fa/96/bb/fa96bb9f-9b25-b848-fc21-f0f76b9b19de/mzaf_7957858178306216884.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/5b/73/16/5b7316c5-1c08-e06f-6b6d-73599f08fc9b/190374887182.jpg/600x600bb.jpg",
+        "release_date": "2016-07-19",
+        "duration_sec": "320.0",
+        "artist_genre": "hardcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/gabber-hardcore-thunderdome-classics/pl.a6da807e4db04728a4357b168ddba678",
+        "source_url": "https://music.apple.com/us/album/fingerz/1131714557?i=1131715386&uo=4",
+        "recording_id": "apple_music:1131715386",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardcore",
+        "artist": "Noize Suppressor",
+        "song": "Fingerz",
+        "recordingUrl": "https://music.apple.com/us/album/fingerz/1131714557?i=1131715386&uo=4",
+        "recordingId": "apple_music:1131715386",
+        "provider": "apple_music",
+        "appleTrackId": "1131715386",
+        "releaseTitle": "Legacy of Noize",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fa/96/bb/fa96bb9f-9b25-b848-fc21-f0f76b9b19de/mzaf_7957858178306216884.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/gabber-hardcore-thunderdome-classics/pl.a6da807e4db04728a4357b168ddba678",
+        "evidenceLabel": "Be Yourself Music · GABBER / HARDCORE / THUNDERDOME CLASSICS · Fingerz",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1131714557",
+        "appleArtistId": "9484377",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/fingerz/1131714557",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Noize Suppressor"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:00:42.781Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fa/96/bb/fa96bb9f-9b25-b848-fc21-f0f76b9b19de/mzaf_7957858178306216884.plus.aac.p.m4a",
+          "sha256": "b6041f03786478b82fb509c5bc262c0d7b96cdaddb0392e96bf73a9e310067c1",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "61b861e86332a4b1cd7e47d6473d516686cba91683b825be07f1734440938bba",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.368180358014118,
+          "checkedAt": "2026-12-18T05:00:42.781Z",
+          "recordingId": "apple_music:1131715386",
+          "artist": "Noize Suppressor",
+          "song": "Fingerz",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fa/96/bb/fa96bb9f-9b25-b848-fc21-f0f76b9b19de/mzaf_7957858178306216884.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2a1a8aec76e5826e4798e7df68e678d9096ea0e18bf59c8aaf57181ef671015a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "264ada89c45f67f881bd2271e13ee6fcd1456336e08fcb300f7d918213078076",
+        "playlist": {
+          "name": "GABBER / HARDCORE / THUNDERDOME CLASSICS",
+          "position": 13,
+          "url": "https://music.apple.com/us/song/fingerz/1131715386",
+          "observedAt": "2026-12-18T04:30:40.199Z",
+          "sha256": "aad9063dfbc5168b33665c07bbc1b8cdb8ed3ec73b37eb66c5b09c91582aaa11"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "hardcore",
+        "artist": "Base Alert",
+        "song": "Zoo",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cc/41/9a/cc419add-960f-c53f-61b7-6e2557ae7d7e/mzaf_3494019762841852518.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music19/v4/d6/10/c2/d610c20e-5c20-28d7-85dd-3709dd9986fb/8717472375254.jpg/600x600bb.jpg",
+        "release_date": "2012-12-17",
+        "duration_sec": "316.253",
+        "artist_genre": "hardcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/gabber-hardcore-thunderdome-classics/pl.a6da807e4db04728a4357b168ddba678",
+        "source_url": "https://music.apple.com/us/album/zoo/1177000229?i=1177000427&uo=4",
+        "recording_id": "apple_music:1177000427",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardcore",
+        "artist": "Base Alert",
+        "song": "Zoo",
+        "recordingUrl": "https://music.apple.com/us/album/zoo/1177000229?i=1177000427&uo=4",
+        "recordingId": "apple_music:1177000427",
+        "provider": "apple_music",
+        "appleTrackId": "1177000427",
+        "releaseTitle": "Classics",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cc/41/9a/cc419add-960f-c53f-61b7-6e2557ae7d7e/mzaf_3494019762841852518.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/gabber-hardcore-thunderdome-classics/pl.a6da807e4db04728a4357b168ddba678",
+        "evidenceLabel": "Be Yourself Music · GABBER / HARDCORE / THUNDERDOME CLASSICS · Zoo",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1177000229",
+        "appleArtistId": "587228776",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/zoo/1177000229",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Base Alert"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:00.096Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cc/41/9a/cc419add-960f-c53f-61b7-6e2557ae7d7e/mzaf_3494019762841852518.plus.aac.p.m4a",
+          "sha256": "594aa33e6025f2a20b6b7fd3304f78f10810fbc07a7ab2a29dea8190fd591389",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "23fde5c0a5b18606c422daa57578207ab0c1eb8bafe50aa73dc67b41ccc56147",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3378393869749634,
+          "checkedAt": "2026-12-18T05:01:00.096Z",
+          "recordingId": "apple_music:1177000427",
+          "artist": "Base Alert",
+          "song": "Zoo",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cc/41/9a/cc419add-960f-c53f-61b7-6e2557ae7d7e/mzaf_3494019762841852518.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "41718a6832910014f1f8d2373c139f3c34dc8f5674ef24fefe62de29a6872a9b",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7d1043210de5611a4767eab6998547656f28583b691adab9fcb2adda3b366d32",
+        "playlist": {
+          "name": "GABBER / HARDCORE / THUNDERDOME CLASSICS",
+          "position": 89,
+          "url": "https://music.apple.com/us/song/zoo/1177000427",
+          "observedAt": "2026-12-18T04:30:40.199Z",
+          "sha256": "aad9063dfbc5168b33665c07bbc1b8cdb8ed3ec73b37eb66c5b09c91582aaa11"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "hardcore",
+        "artist": "Dj Delirium & Omar Santana",
+        "song": "Drop Da Beat",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/8a/17/ea/8a17eab3-5601-b28c-0393-8da132b00152/mzaf_17707792194473933194.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/ac/bb/d2/acbbd29c-5fe9-c4e8-3dae-c3ee2d31d615/8715576169687_cover.jpg/600x600bb.jpg",
+        "release_date": "2016-12-09",
+        "duration_sec": "315.118",
+        "artist_genre": "hardcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/gabber-hardcore-thunderdome-classics/pl.a6da807e4db04728a4357b168ddba678",
+        "source_url": "https://music.apple.com/us/album/drop-da-beat/1181034374?i=1181035090&uo=4",
+        "recording_id": "apple_music:1181035090",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardcore",
+        "artist": "Dj Delirium & Omar Santana",
+        "song": "Drop Da Beat",
+        "recordingUrl": "https://music.apple.com/us/album/drop-da-beat/1181034374?i=1181035090&uo=4",
+        "recordingId": "apple_music:1181035090",
+        "provider": "apple_music",
+        "appleTrackId": "1181035090",
+        "releaseTitle": "Thunderdome Die Hard II",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/8a/17/ea/8a17eab3-5601-b28c-0393-8da132b00152/mzaf_17707792194473933194.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/gabber-hardcore-thunderdome-classics/pl.a6da807e4db04728a4357b168ddba678",
+        "evidenceLabel": "Be Yourself Music · GABBER / HARDCORE / THUNDERDOME CLASSICS · Drop Da Beat",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1181034374",
+        "appleArtistId": "257741885",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/us/album/drop-da-beat/1181034374",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dj Delirium & Omar Santana"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:07.451Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/8a/17/ea/8a17eab3-5601-b28c-0393-8da132b00152/mzaf_17707792194473933194.plus.aac.p.m4a",
+          "sha256": "8ae6bf57eec9151a9780cdc18607cc7794a4ef81569d80ebef977257b6c2c866",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1f8f1a3a524db3145d4b646180727042a2e40e610a62d2912013e7c285b898bb",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.4003182240106113,
+          "checkedAt": "2026-12-18T05:01:07.451Z",
+          "recordingId": "apple_music:1181035090",
+          "artist": "Dj Delirium & Omar Santana",
+          "song": "Drop Da Beat",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/8a/17/ea/8a17eab3-5601-b28c-0393-8da132b00152/mzaf_17707792194473933194.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c700c33bc177013b8bd53e46d265e429d8b8928463d86ad07df3e7b5aa57e287",
+          "playbackRate": 3
+        },
+        "metadataSha256": "264ada89c45f67f881bd2271e13ee6fcd1456336e08fcb300f7d918213078076",
+        "playlist": {
+          "name": "GABBER / HARDCORE / THUNDERDOME CLASSICS",
+          "position": 68,
+          "url": "https://music.apple.com/us/song/drop-da-beat/1181035090",
+          "observedAt": "2026-12-18T04:30:40.199Z",
+          "sha256": "aad9063dfbc5168b33665c07bbc1b8cdb8ed3ec73b37eb66c5b09c91582aaa11"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "hardcore",
+        "artist": "Rotterdam Terror Corps",
+        "song": "Sound of Madness",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/85/7d/ae/857daef5-504b-fa98-cc08-3ad835ddb85f/mzaf_17651227600158893100.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/cc/3c/92/cc3c92f8-7e51-c3d3-c7a4-d29a97c3d488/8715576176364_cover.jpg/600x600bb.jpg",
+        "release_date": "2017-10-27",
+        "duration_sec": "291.413",
+        "artist_genre": "hardcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/gabber-hardcore-thunderdome-classics/pl.a6da807e4db04728a4357b168ddba678",
+        "source_url": "https://music.apple.com/us/album/sound-of-madness/1302345414?i=1302372980&uo=4",
+        "recording_id": "apple_music:1302372980",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardcore",
+        "artist": "Rotterdam Terror Corps",
+        "song": "Sound of Madness",
+        "recordingUrl": "https://music.apple.com/us/album/sound-of-madness/1302345414?i=1302372980&uo=4",
+        "recordingId": "apple_music:1302372980",
+        "provider": "apple_music",
+        "appleTrackId": "1302372980",
+        "releaseTitle": "Thunderdome 25 Years of Hardcore",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/85/7d/ae/857daef5-504b-fa98-cc08-3ad835ddb85f/mzaf_17651227600158893100.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/gabber-hardcore-thunderdome-classics/pl.a6da807e4db04728a4357b168ddba678",
+        "evidenceLabel": "Be Yourself Music · GABBER / HARDCORE / THUNDERDOME CLASSICS · Sound of Madness",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1302345414",
+        "appleArtistId": "293637577",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/us/album/sound-of-madness/1302345414",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Rotterdam Terror Corps"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:15.803Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/85/7d/ae/857daef5-504b-fa98-cc08-3ad835ddb85f/mzaf_17651227600158893100.plus.aac.p.m4a",
+          "sha256": "06ec9504df9b1e022cc2345d4ef5780ce6c3628c967e6b307744f14a524d1c1f",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "458623aab7f79f7c3d94efcadf9d824e164c306f07ac80e60977ff49819d365d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3559030070306006,
+          "checkedAt": "2026-12-18T05:01:15.803Z",
+          "recordingId": "apple_music:1302372980",
+          "artist": "Rotterdam Terror Corps",
+          "song": "Sound of Madness",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/85/7d/ae/857daef5-504b-fa98-cc08-3ad835ddb85f/mzaf_17651227600158893100.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d983588ee0c11a7a78dbc05563cc4bc87e19d24e4ee5302b0132a57eb352faad",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7d1043210de5611a4767eab6998547656f28583b691adab9fcb2adda3b366d32",
+        "playlist": {
+          "name": "GABBER / HARDCORE / THUNDERDOME CLASSICS",
+          "position": 83,
+          "url": "https://music.apple.com/us/song/sound-of-madness/1302372980",
+          "observedAt": "2026-12-18T04:30:40.199Z",
+          "sha256": "aad9063dfbc5168b33665c07bbc1b8cdb8ed3ec73b37eb66c5b09c91582aaa11"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "hardcore",
+        "artist": "Tha Playah",
+        "song": "Noise in the Void",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/13/9d/f0/139df051-12d9-4909-f12d-8466d24a6463/mzaf_6053577584057888382.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/3d/68/da/3d68da8f-d193-a875-dddf-e1bc4af4c190/8719632133384.png/600x600bb.jpg",
+        "release_date": "2019-08-23",
+        "duration_sec": "261.453",
+        "artist_genre": "hardcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/vigilance/1474074080?i=1474074361&uo=4",
+        "source_url": "https://music.apple.com/us/album/noise-in-the-void/1474074080?i=1474074373&uo=4",
+        "recording_id": "apple_music:1474074373",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardcore",
+        "artist": "Tha Playah",
+        "song": "Noise in the Void",
+        "recordingUrl": "https://music.apple.com/us/album/noise-in-the-void/1474074080?i=1474074373&uo=4",
+        "recordingId": "apple_music:1474074373",
+        "provider": "apple_music",
+        "appleTrackId": "1474074373",
+        "releaseTitle": "Sick and Twisted",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/13/9d/f0/139df051-12d9-4909-f12d-8466d24a6463/mzaf_6053577584057888382.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/vigilance/1474074080?i=1474074361&uo=4",
+        "evidenceLabel": "Sick and Twisted",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1474074080",
+        "appleArtistId": "205781649",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/us/album/noise-in-the-void/1474074080",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Tha Playah"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:32:37.942Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/13/9d/f0/139df051-12d9-4909-f12d-8466d24a6463/mzaf_6053577584057888382.plus.aac.p.m4a",
+          "sha256": "b11119f10ee898597305f2b169023b1b0cb9dc6caeae3a8b3e71f964e30220dc",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "079261142d8af20018d1be413bcfb553f3b7fc84593b263a84e68906c54ff5fe",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.18264900598919,
+          "checkedAt": "2026-12-18T04:32:37.942Z",
+          "recordingId": "apple_music:1474074373",
+          "artist": "Tha Playah",
+          "song": "Noise in the Void",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/13/9d/f0/139df051-12d9-4909-f12d-8466d24a6463/mzaf_6053577584057888382.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "629444817e798924a338531be357bfdde133e0df9c2f77f8f4bc15cfb75530ea",
+          "playbackRate": 3
+        },
+        "metadataSha256": "83fe036cf1a32c3338ff936174388497a053a3e2d54e7cad79852880ff3fbb60",
+        "anchorRecordingId": "apple_music:1474074361",
+        "anchorArtistName": "Tha Playah",
+        "anchorTrackName": "Vigilance"
+      }
+    },
+    {
+      "row": {
+        "style": "hardcore",
+        "artist": "Tha Playah",
+        "song": "Journey of Life",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/16/db/b6/16dbb64d-b1a0-97c9-55e1-ef896b59bc8e/mzaf_8831310758710707471.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/3d/68/da/3d68da8f-d193-a875-dddf-e1bc4af4c190/8719632133384.png/600x600bb.jpg",
+        "release_date": "2019-08-23",
+        "duration_sec": "199.75",
+        "artist_genre": "hardcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/vigilance/1474074080?i=1474074361&uo=4",
+        "source_url": "https://music.apple.com/us/album/journey-of-life/1474074080?i=1474074374&uo=4",
+        "recording_id": "apple_music:1474074374",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardcore",
+        "artist": "Tha Playah",
+        "song": "Journey of Life",
+        "recordingUrl": "https://music.apple.com/us/album/journey-of-life/1474074080?i=1474074374&uo=4",
+        "recordingId": "apple_music:1474074374",
+        "provider": "apple_music",
+        "appleTrackId": "1474074374",
+        "releaseTitle": "Sick and Twisted",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/16/db/b6/16dbb64d-b1a0-97c9-55e1-ef896b59bc8e/mzaf_8831310758710707471.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/vigilance/1474074080?i=1474074361&uo=4",
+        "evidenceLabel": "Sick and Twisted",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1474074080",
+        "appleArtistId": "205781649",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/us/album/journey-of-life/1474074080",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Tha Playah"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:00:52.869Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/16/db/b6/16dbb64d-b1a0-97c9-55e1-ef896b59bc8e/mzaf_8831310758710707471.plus.aac.p.m4a",
+          "sha256": "4e9316c47a2fb1712e3249d4d3efc2d592ce7b3cbddfd777c1186afdddaa1bd6",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "079261142d8af20018d1be413bcfb553f3b7fc84593b263a84e68906c54ff5fe",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3906775180240047,
+          "checkedAt": "2026-12-18T05:00:52.869Z",
+          "recordingId": "apple_music:1474074374",
+          "artist": "Tha Playah",
+          "song": "Journey of Life",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/16/db/b6/16dbb64d-b1a0-97c9-55e1-ef896b59bc8e/mzaf_8831310758710707471.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8e81f4b99214d7388bb553969e65170ae14c7ecbf07b382763e59cc302ae974b",
+          "playbackRate": 3
+        },
+        "metadataSha256": "83fe036cf1a32c3338ff936174388497a053a3e2d54e7cad79852880ff3fbb60",
+        "anchorRecordingId": "apple_music:1474074361",
+        "anchorArtistName": "Tha Playah",
+        "anchorTrackName": "Vigilance"
+      }
+    },
+    {
+      "row": {
+        "style": "hardcore",
+        "artist": "Le Bask",
+        "song": "Spider Dark",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/28/6f/f3/286ff3ad-b83a-717b-780e-0ff02137c226/mzaf_1749099605716229493.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/78/02/dc/7802dcfc-cc87-a71c-2b04-48cf8a085f76/cover.jpg/600x600bb.jpg",
+        "release_date": "2009-02-11",
+        "duration_sec": "307.212",
+        "artist_genre": "hardcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/shepper-armada/1518845501?i=1518845505&uo=4",
+        "source_url": "https://music.apple.com/gb/album/spider-dark/1518845501?i=1518845504&uo=4",
+        "recording_id": "apple_music:1518845504",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardcore",
+        "artist": "Le Bask",
+        "song": "Spider Dark",
+        "recordingUrl": "https://music.apple.com/gb/album/spider-dark/1518845501?i=1518845504&uo=4",
+        "recordingId": "apple_music:1518845504",
+        "provider": "apple_music",
+        "appleTrackId": "1518845504",
+        "releaseTitle": "Shepper Armada \\ Experience 01 - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/28/6f/f3/286ff3ad-b83a-717b-780e-0ff02137c226/mzaf_1749099605716229493.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/shepper-armada/1518845501?i=1518845505&uo=4",
+        "evidenceLabel": "Shepper Armada \\ Experience 01 - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1518845501",
+        "appleArtistId": "689692099",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/gb/album/spider-dark/1518845501",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Le Bask"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:32:24.834Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/28/6f/f3/286ff3ad-b83a-717b-780e-0ff02137c226/mzaf_1749099605716229493.plus.aac.p.m4a",
+          "sha256": "03bbf39d67682c5377497bc02fa4e0e639211bf1d7e8fed9eceaf4119692312a",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "16bf77083944dc83d8815b8dcfc9338a1f54fadb26bbe5aba99d6e4199e0a3fc",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2535368220117484,
+          "checkedAt": "2026-12-18T04:32:24.834Z",
+          "recordingId": "apple_music:1518845504",
+          "artist": "Le Bask",
+          "song": "Spider Dark",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/28/6f/f3/286ff3ad-b83a-717b-780e-0ff02137c226/mzaf_1749099605716229493.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0a727599de4bf7ddae553a0cf63d4a2a1882bc9fa21e9ba2d3c19053facde5e4",
+          "playbackRate": 3
+        },
+        "metadataSha256": "57808881e34d4bda034005163a2a534745397999005446318e58f1bd8e43f63d",
+        "anchorRecordingId": "apple_music:1518845505",
+        "anchorArtistName": "Le Bask",
+        "anchorTrackName": "Shepper Armada"
+      }
+    },
+    {
+      "row": {
+        "style": "hardcore",
+        "artist": "Le Bask",
+        "song": "Abalam",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c4/3b/54/c43b548d-f999-11be-395f-1f6cdf0590bf/mzaf_9875543260179924361.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/78/02/dc/7802dcfc-cc87-a71c-2b04-48cf8a085f76/cover.jpg/600x600bb.jpg",
+        "release_date": "2009-02-11",
+        "duration_sec": "312.003",
+        "artist_genre": "hardcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/shepper-armada/1518845501?i=1518845505&uo=4",
+        "source_url": "https://music.apple.com/gb/album/abalam/1518845501?i=1518845506&uo=4",
+        "recording_id": "apple_music:1518845506",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardcore",
+        "artist": "Le Bask",
+        "song": "Abalam",
+        "recordingUrl": "https://music.apple.com/gb/album/abalam/1518845501?i=1518845506&uo=4",
+        "recordingId": "apple_music:1518845506",
+        "provider": "apple_music",
+        "appleTrackId": "1518845506",
+        "releaseTitle": "Shepper Armada \\ Experience 01 - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c4/3b/54/c43b548d-f999-11be-395f-1f6cdf0590bf/mzaf_9875543260179924361.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/shepper-armada/1518845501?i=1518845505&uo=4",
+        "evidenceLabel": "Shepper Armada \\ Experience 01 - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1518845501",
+        "appleArtistId": "689692099",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/gb/album/abalam/1518845501",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Le Bask"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:00:49.961Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c4/3b/54/c43b548d-f999-11be-395f-1f6cdf0590bf/mzaf_9875543260179924361.plus.aac.p.m4a",
+          "sha256": "c3f91f36e7685ac28b0f08d424324ab842297832a1a9420af52d5953bc34254a",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "16bf77083944dc83d8815b8dcfc9338a1f54fadb26bbe5aba99d6e4199e0a3fc",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1225497499972574,
+          "checkedAt": "2026-12-18T05:00:49.961Z",
+          "recordingId": "apple_music:1518845506",
+          "artist": "Le Bask",
+          "song": "Abalam",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c4/3b/54/c43b548d-f999-11be-395f-1f6cdf0590bf/mzaf_9875543260179924361.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c29cb03362d9e3bc54a17f159af2e703bc05163d23b3d8f9d1ff08e062c11bbd",
+          "playbackRate": 3
+        },
+        "metadataSha256": "57808881e34d4bda034005163a2a534745397999005446318e58f1bd8e43f63d",
+        "anchorRecordingId": "apple_music:1518845505",
+        "anchorArtistName": "Le Bask",
+        "anchorTrackName": "Shepper Armada"
+      }
+    },
+    {
+      "row": {
+        "style": "hardcore",
+        "artist": "Drokz",
+        "song": "Ode Aan de Gabber",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/90/9c/73/909c73fd-f801-aefa-7989-06e1c3366ce3/mzaf_6295751780482662737.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/82/de/73/82de7344-5a7a-b8c7-8b07-aef7f011cb60/artwork.jpg/600x600bb.jpg",
+        "release_date": "2020-07-07",
+        "duration_sec": "254.407",
+        "artist_genre": "hardcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/gabber-hardcore-thunderdome-classics/pl.a6da807e4db04728a4357b168ddba678",
+        "source_url": "https://music.apple.com/us/album/ode-aan-de-gabber/1522519000?i=1522519004&uo=4",
+        "recording_id": "apple_music:1522519004",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardcore",
+        "artist": "Drokz",
+        "song": "Ode Aan de Gabber",
+        "recordingUrl": "https://music.apple.com/us/album/ode-aan-de-gabber/1522519000?i=1522519004&uo=4",
+        "recordingId": "apple_music:1522519004",
+        "provider": "apple_music",
+        "appleTrackId": "1522519004",
+        "releaseTitle": "Drokz Digital 022 - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/90/9c/73/909c73fd-f801-aefa-7989-06e1c3366ce3/mzaf_6295751780482662737.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/gabber-hardcore-thunderdome-classics/pl.a6da807e4db04728a4357b168ddba678",
+        "evidenceLabel": "Be Yourself Music · GABBER / HARDCORE / THUNDERDOME CLASSICS · Ode Aan de Gabber",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1522519000",
+        "appleArtistId": "204023584",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/us/album/ode-aan-de-gabber/1522519000",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Drokz"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:17.397Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/90/9c/73/909c73fd-f801-aefa-7989-06e1c3366ce3/mzaf_6295751780482662737.plus.aac.p.m4a",
+          "sha256": "84c34c49991a85a975058bdea22fc0feac01e64481a6fee992fecc704adc71b8",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4856c8dea14709fca629feacad15e9d06975e3fcb6c17850ea9d011cbbabaa78",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2132823590055413,
+          "checkedAt": "2026-12-18T05:01:17.397Z",
+          "recordingId": "apple_music:1522519004",
+          "artist": "Drokz",
+          "song": "Ode Aan de Gabber",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/90/9c/73/909c73fd-f801-aefa-7989-06e1c3366ce3/mzaf_6295751780482662737.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "bfbe3c7e09fa7b12bba3539872859cb8236af7e85d095ab0fc4ec23bf39a419e",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7d1043210de5611a4767eab6998547656f28583b691adab9fcb2adda3b366d32",
+        "playlist": {
+          "name": "GABBER / HARDCORE / THUNDERDOME CLASSICS",
+          "position": 88,
+          "url": "https://music.apple.com/us/song/ode-aan-de-gabber/1522519004",
+          "observedAt": "2026-12-18T04:30:40.199Z",
+          "sha256": "aad9063dfbc5168b33665c07bbc1b8cdb8ed3ec73b37eb66c5b09c91582aaa11"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "hardcore",
+        "artist": "DJ Waxweazle & Guitar Rob",
+        "song": "This Is How It Started",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ec/de/ca/ecdecab8-deba-3d5d-1bbb-ff8a42e285b9/mzaf_15830365315907616654.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ca/5f/c3/ca5fc37b-ef4a-8849-7f6c-047a352fee65/8715576160493_cover.jpg/600x600bb.jpg",
+        "release_date": "1995-01-01",
+        "duration_sec": "211.5",
+        "artist_genre": "hardcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/gabber-hardcore-thunderdome-classics/pl.a6da807e4db04728a4357b168ddba678",
+        "source_url": "https://music.apple.com/us/album/this-is-how-it-started/1522660499?i=1522660867&uo=4",
+        "recording_id": "apple_music:1522660867",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardcore",
+        "artist": "DJ Waxweazle & Guitar Rob",
+        "song": "This Is How It Started",
+        "recordingUrl": "https://music.apple.com/us/album/this-is-how-it-started/1522660499?i=1522660867&uo=4",
+        "recordingId": "apple_music:1522660867",
+        "provider": "apple_music",
+        "appleTrackId": "1522660867",
+        "releaseTitle": "Pump It, DJ! - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ec/de/ca/ecdecab8-deba-3d5d-1bbb-ff8a42e285b9/mzaf_15830365315907616654.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/gabber-hardcore-thunderdome-classics/pl.a6da807e4db04728a4357b168ddba678",
+        "evidenceLabel": "Be Yourself Music · GABBER / HARDCORE / THUNDERDOME CLASSICS · This Is How It Started",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1522660499",
+        "appleArtistId": "323496417",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/us/album/this-is-how-it-started/1522660499",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Waxweazle & Guitar Rob"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:09.194Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ec/de/ca/ecdecab8-deba-3d5d-1bbb-ff8a42e285b9/mzaf_15830365315907616654.plus.aac.p.m4a",
+          "sha256": "c9d6b09f9a2d8b06b6a7aca428b00ccc3e4fd07a27270ee8872bffb3f389de57",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.00381,
+            "pcmBytes": 10585344
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "cb558030f4fdf659414ab5090e49cb592c96c62904c2ffd2eda4064c54509758",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2484917349795195,
+          "checkedAt": "2026-12-18T05:01:09.194Z",
+          "recordingId": "apple_music:1522660867",
+          "artist": "DJ Waxweazle & Guitar Rob",
+          "song": "This Is How It Started",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ec/de/ca/ecdecab8-deba-3d5d-1bbb-ff8a42e285b9/mzaf_15830365315907616654.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9b23201f6aa8097001ec32ff7cac73301fcfb4abf457b2e5a27eb768bebe91fb",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7d1043210de5611a4767eab6998547656f28583b691adab9fcb2adda3b366d32",
+        "playlist": {
+          "name": "GABBER / HARDCORE / THUNDERDOME CLASSICS",
+          "position": 86,
+          "url": "https://music.apple.com/us/song/this-is-how-it-started/1522660867",
+          "observedAt": "2026-12-18T04:30:40.199Z",
+          "sha256": "aad9063dfbc5168b33665c07bbc1b8cdb8ed3ec73b37eb66c5b09c91582aaa11"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "hardcore",
+        "artist": "Tears Of Fury & Expulze",
+        "song": "Till We Die!",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/9d/51/35/9d513583-373e-0d9d-c07f-5d28cd12c5af/mzaf_725636319327890246.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ef/c7/95/efc7953e-60b0-4e5f-7754-d4640cd1b5d9/8720174725326.png/600x600bb.jpg",
+        "release_date": "2021-03-11",
+        "duration_sec": "234.099",
+        "artist_genre": "hardcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/gabber-hardcore-thunderdome-classics/pl.a6da807e4db04728a4357b168ddba678",
+        "source_url": "https://music.apple.com/us/album/till-we-die/1557225968?i=1557225970&uo=4",
+        "recording_id": "apple_music:1557225970",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardcore",
+        "artist": "Tears Of Fury & Expulze",
+        "song": "Till We Die!",
+        "recordingUrl": "https://music.apple.com/us/album/till-we-die/1557225968?i=1557225970&uo=4",
+        "recordingId": "apple_music:1557225970",
+        "provider": "apple_music",
+        "appleTrackId": "1557225970",
+        "releaseTitle": "Till We Die! - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/9d/51/35/9d513583-373e-0d9d-c07f-5d28cd12c5af/mzaf_725636319327890246.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/gabber-hardcore-thunderdome-classics/pl.a6da807e4db04728a4357b168ddba678",
+        "evidenceLabel": "Be Yourself Music · GABBER / HARDCORE / THUNDERDOME CLASSICS · Till We Die!",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1557225968",
+        "appleArtistId": "807406612",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/us/album/till-we-die/1557225968",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Tears Of Fury & Expulze"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:09.733Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/9d/51/35/9d513583-373e-0d9d-c07f-5d28cd12c5af/mzaf_725636319327890246.plus.aac.p.m4a",
+          "sha256": "b1ed26bf5614e1d350fb6950931f70a1ed2ef725a5f09835d80254090a21ff49",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "687bfcd30114ebe8e9283566005d9097797d8ddc74b02fb4f138358d90053090",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3314805989982146,
+          "checkedAt": "2026-12-18T05:01:09.733Z",
+          "recordingId": "apple_music:1557225970",
+          "artist": "Tears Of Fury & Expulze",
+          "song": "Till We Die!",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/9d/51/35/9d513583-373e-0d9d-c07f-5d28cd12c5af/mzaf_725636319327890246.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "de71ab5b03f26eb9e94475c3efd6f86f69bafa26e981224eb2602f4c42a03bf5",
+          "playbackRate": 3
+        },
+        "metadataSha256": "264ada89c45f67f881bd2271e13ee6fcd1456336e08fcb300f7d918213078076",
+        "playlist": {
+          "name": "GABBER / HARDCORE / THUNDERDOME CLASSICS",
+          "position": 69,
+          "url": "https://music.apple.com/us/song/till-we-die/1557225970",
+          "observedAt": "2026-12-18T04:30:40.199Z",
+          "sha256": "aad9063dfbc5168b33665c07bbc1b8cdb8ed3ec73b37eb66c5b09c91582aaa11"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "hardcore",
+        "artist": "Miro",
+        "song": "Shining (2021 Remastered Version)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c4/fe/24/c4fe241c-11c5-8dd5-05a8-b5c905d895be/mzaf_650838875447210201.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/5b/b4/4c/5bb44c2b-b3f8-9920-559c-001516a988c3/cover.jpg/600x600bb.jpg",
+        "release_date": "2017-10-27",
+        "duration_sec": "486.0",
+        "artist_genre": "hardcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/gabber-hardcore-thunderdome-classics/pl.a6da807e4db04728a4357b168ddba678",
+        "source_url": "https://music.apple.com/us/album/shining-2021-remastered-version/1570772586?i=1570772589&uo=4",
+        "recording_id": "apple_music:1570772589",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardcore",
+        "artist": "Miro",
+        "song": "Shining (2021 Remastered Version)",
+        "recordingUrl": "https://music.apple.com/us/album/shining-2021-remastered-version/1570772586?i=1570772589&uo=4",
+        "recordingId": "apple_music:1570772589",
+        "provider": "apple_music",
+        "appleTrackId": "1570772589",
+        "releaseTitle": "Forgotten Seasons S1 (2021 Remastered Version)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c4/fe/24/c4fe241c-11c5-8dd5-05a8-b5c905d895be/mzaf_650838875447210201.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/gabber-hardcore-thunderdome-classics/pl.a6da807e4db04728a4357b168ddba678",
+        "evidenceLabel": "Be Yourself Music · GABBER / HARDCORE / THUNDERDOME CLASSICS · Shining (2021 Remastered Version)",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1570772586",
+        "appleArtistId": "60715799",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/shining-2021-remastered-version/1570772586",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Miro"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:00:52.887Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c4/fe/24/c4fe241c-11c5-8dd5-05a8-b5c905d895be/mzaf_650838875447210201.plus.aac.p.m4a",
+          "sha256": "32e716f0e59a603ed5db0535ddc94797b5f378abcccfd22a8a62b53f535b3b13",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "acf5a4b3b412cfb4ef1a44d3205fc16cd82950d5e3f757ceb4f6da8c0ac0bcd0",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.206354646973392,
+          "checkedAt": "2026-12-18T05:00:52.887Z",
+          "recordingId": "apple_music:1570772589",
+          "artist": "Miro",
+          "song": "Shining (2021 Remastered Version)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c4/fe/24/c4fe241c-11c5-8dd5-05a8-b5c905d895be/mzaf_650838875447210201.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ec28c19a6e7b9691a13c9cae26d2cbe9e5e362eb08d9f9a57c40afacc16d635f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "264ada89c45f67f881bd2271e13ee6fcd1456336e08fcb300f7d918213078076",
+        "playlist": {
+          "name": "GABBER / HARDCORE / THUNDERDOME CLASSICS",
+          "position": 44,
+          "url": "https://music.apple.com/us/song/shining-2021-remastered-version/1570772589",
+          "observedAt": "2026-12-18T04:30:40.199Z",
+          "sha256": "aad9063dfbc5168b33665c07bbc1b8cdb8ed3ec73b37eb66c5b09c91582aaa11"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "hardcore",
+        "artist": "Namara",
+        "song": "Inner Demons",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e7/3f/4a/e73f4ab0-00be-099c-2cb1-ec2730b7d10f/mzaf_6449942956265811577.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ae/55/ad/ae55ad2c-a70e-5838-a69f-cfee4488eb6e/9008798420599_cover.jpg/600x600bb.jpg",
+        "release_date": "2021-08-13",
+        "duration_sec": "269.142",
+        "artist_genre": "hardcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/gabber-hardcore-thunderdome-classics/pl.a6da807e4db04728a4357b168ddba678",
+        "source_url": "https://music.apple.com/us/album/inner-demons/1579282724?i=1579282725&uo=4",
+        "recording_id": "apple_music:1579282725",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardcore",
+        "artist": "Namara",
+        "song": "Inner Demons",
+        "recordingUrl": "https://music.apple.com/us/album/inner-demons/1579282724?i=1579282725&uo=4",
+        "recordingId": "apple_music:1579282725",
+        "provider": "apple_music",
+        "appleTrackId": "1579282725",
+        "releaseTitle": "Inner Demons - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e7/3f/4a/e73f4ab0-00be-099c-2cb1-ec2730b7d10f/mzaf_6449942956265811577.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/gabber-hardcore-thunderdome-classics/pl.a6da807e4db04728a4357b168ddba678",
+        "evidenceLabel": "Be Yourself Music · GABBER / HARDCORE / THUNDERDOME CLASSICS · Inner Demons",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1579282724",
+        "appleArtistId": "1663814220",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/us/album/inner-demons/1579282724",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Namara"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:00:51.436Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e7/3f/4a/e73f4ab0-00be-099c-2cb1-ec2730b7d10f/mzaf_6449942956265811577.plus.aac.p.m4a",
+          "sha256": "c716bea1614724da77fab18b8d07b1109d861e13d1203d8eeec41ff55430e400",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f7b2a99047c2c66bb9783bdc3103e5708bbfd971d718dfe3de40fcbfdc36ebfa",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.210276236978238,
+          "checkedAt": "2026-12-18T05:00:51.436Z",
+          "recordingId": "apple_music:1579282725",
+          "artist": "Namara",
+          "song": "Inner Demons",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e7/3f/4a/e73f4ab0-00be-099c-2cb1-ec2730b7d10f/mzaf_6449942956265811577.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8d49ca825b461a1d481ddf28a1ebcd19b963781e4f664a0cedbfbd1af04a9bc0",
+          "playbackRate": 3
+        },
+        "metadataSha256": "264ada89c45f67f881bd2271e13ee6fcd1456336e08fcb300f7d918213078076",
+        "playlist": {
+          "name": "GABBER / HARDCORE / THUNDERDOME CLASSICS",
+          "position": 36,
+          "url": "https://music.apple.com/us/song/inner-demons/1579282725",
+          "observedAt": "2026-12-18T04:30:40.199Z",
+          "sha256": "aad9063dfbc5168b33665c07bbc1b8cdb8ed3ec73b37eb66c5b09c91582aaa11"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "hardcore",
+        "artist": "Mad-E-Fact",
+        "song": "The Hustle",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/dc/50/88/dc5088d4-419b-0ad4-06ec-585ce35509cb/mzaf_15893303928940209336.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f5/97/6e/f5976e45-bedd-c465-2c68-0e6ecf3018d1/8715576206405_cover.jpg/600x600bb.jpg",
+        "release_date": "2022-12-09",
+        "duration_sec": "365.203",
+        "artist_genre": "hardcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/gabber-hardcore-thunderdome-classics/pl.a6da807e4db04728a4357b168ddba678",
+        "source_url": "https://music.apple.com/us/album/the-hustle/1686488559?i=1686493733&uo=4",
+        "recording_id": "apple_music:1686493733",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardcore",
+        "artist": "Mad-E-Fact",
+        "song": "The Hustle",
+        "recordingUrl": "https://music.apple.com/us/album/the-hustle/1686488559?i=1686493733&uo=4",
+        "recordingId": "apple_music:1686493733",
+        "provider": "apple_music",
+        "appleTrackId": "1686493733",
+        "releaseTitle": "Thunderdome 2022",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/dc/50/88/dc5088d4-419b-0ad4-06ec-585ce35509cb/mzaf_15893303928940209336.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/gabber-hardcore-thunderdome-classics/pl.a6da807e4db04728a4357b168ddba678",
+        "evidenceLabel": "Be Yourself Music · GABBER / HARDCORE / THUNDERDOME CLASSICS · The Hustle",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1686488559",
+        "appleArtistId": "383904963",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/us/album/the-hustle/1686488559",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Mad-E-Fact"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:01.944Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/dc/50/88/dc5088d4-419b-0ad4-06ec-585ce35509cb/mzaf_15893303928940209336.plus.aac.p.m4a",
+          "sha256": "a12033b8843d25fc004e0124c7fa9378eca02af8c8c955ce124f9492a8488cac",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4960b6581bb9719be009c21d562bc38db5aba8785f9c080309d8b7b6832cb71e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.187535386991253,
+          "checkedAt": "2026-12-18T05:01:01.944Z",
+          "recordingId": "apple_music:1686493733",
+          "artist": "Mad-E-Fact",
+          "song": "The Hustle",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/dc/50/88/dc5088d4-419b-0ad4-06ec-585ce35509cb/mzaf_15893303928940209336.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "08b25980c574e9d000ccf981f1e66a7b117b3c95268593e65eb5ac3ccdadd70f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7d1043210de5611a4767eab6998547656f28583b691adab9fcb2adda3b366d32",
+        "playlist": {
+          "name": "GABBER / HARDCORE / THUNDERDOME CLASSICS",
+          "position": 109,
+          "url": "https://music.apple.com/us/song/the-hustle/1686493733",
+          "observedAt": "2026-12-18T04:30:40.199Z",
+          "sha256": "aad9063dfbc5168b33665c07bbc1b8cdb8ed3ec73b37eb66c5b09c91582aaa11"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "hardcore",
+        "artist": "Negative A",
+        "song": "White Fluids of DNA",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1e/2b/6c/1e2b6c7d-fbcb-22ab-afcf-6025391d5284/mzaf_6969300326849650707.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f5/97/6e/f5976e45-bedd-c465-2c68-0e6ecf3018d1/8715576206405_cover.jpg/600x600bb.jpg",
+        "release_date": "2022-12-09",
+        "duration_sec": "278.653",
+        "artist_genre": "hardcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/gabber-hardcore-thunderdome-classics/pl.a6da807e4db04728a4357b168ddba678",
+        "source_url": "https://music.apple.com/us/album/white-fluids-of-dna/1686488559?i=1686497464&uo=4",
+        "recording_id": "apple_music:1686497464",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardcore",
+        "artist": "Negative A",
+        "song": "White Fluids of DNA",
+        "recordingUrl": "https://music.apple.com/us/album/white-fluids-of-dna/1686488559?i=1686497464&uo=4",
+        "recordingId": "apple_music:1686497464",
+        "provider": "apple_music",
+        "appleTrackId": "1686497464",
+        "releaseTitle": "Thunderdome 2022",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1e/2b/6c/1e2b6c7d-fbcb-22ab-afcf-6025391d5284/mzaf_6969300326849650707.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/gabber-hardcore-thunderdome-classics/pl.a6da807e4db04728a4357b168ddba678",
+        "evidenceLabel": "Be Yourself Music · GABBER / HARDCORE / THUNDERDOME CLASSICS · White Fluids of DNA",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1686488559",
+        "appleArtistId": "307764954",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/us/album/white-fluids-of-dna/1686488559",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Negative A"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:00:56.749Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1e/2b/6c/1e2b6c7d-fbcb-22ab-afcf-6025391d5284/mzaf_6969300326849650707.plus.aac.p.m4a",
+          "sha256": "94078f3b8244070c426b31fdc5888cc2dc2494fe823af05b602e8a5f06af399a",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4960b6581bb9719be009c21d562bc38db5aba8785f9c080309d8b7b6832cb71e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.276737292964971,
+          "checkedAt": "2026-12-18T05:00:56.749Z",
+          "recordingId": "apple_music:1686497464",
+          "artist": "Negative A",
+          "song": "White Fluids of DNA",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1e/2b/6c/1e2b6c7d-fbcb-22ab-afcf-6025391d5284/mzaf_6969300326849650707.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e81e0e87ab34220752c2ff8b81510d30fbb1b949bf1e6323c82960c40f3556a1",
+          "playbackRate": 3
+        },
+        "metadataSha256": "264ada89c45f67f881bd2271e13ee6fcd1456336e08fcb300f7d918213078076",
+        "playlist": {
+          "name": "GABBER / HARDCORE / THUNDERDOME CLASSICS",
+          "position": 74,
+          "url": "https://music.apple.com/us/song/white-fluids-of-dna/1686497464",
+          "observedAt": "2026-12-18T04:30:40.199Z",
+          "sha256": "aad9063dfbc5168b33665c07bbc1b8cdb8ed3ec73b37eb66c5b09c91582aaa11"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "hardcore",
+        "artist": "Rayvolt, Recype & Sedutchion",
+        "song": "New Era",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/c8/df/34/c8df342e-81f7-bbd4-c1bb-11a32902bcfc/mzaf_1943222782935494131.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/ac/64/85/ac64858f-a087-5f56-3d46-583f5739306d/8720996041970.png/600x600bb.jpg",
+        "release_date": "2023-06-16",
+        "duration_sec": "257.684",
+        "artist_genre": "hardcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/gabber-hardcore-thunderdome-classics/pl.a6da807e4db04728a4357b168ddba678",
+        "source_url": "https://music.apple.com/us/album/new-era/1691087039?i=1691087040&uo=4",
+        "recording_id": "apple_music:1691087040",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardcore",
+        "artist": "Rayvolt, Recype & Sedutchion",
+        "song": "New Era",
+        "recordingUrl": "https://music.apple.com/us/album/new-era/1691087039?i=1691087040&uo=4",
+        "recordingId": "apple_music:1691087040",
+        "provider": "apple_music",
+        "appleTrackId": "1691087040",
+        "releaseTitle": "New Era - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/c8/df/34/c8df342e-81f7-bbd4-c1bb-11a32902bcfc/mzaf_1943222782935494131.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/gabber-hardcore-thunderdome-classics/pl.a6da807e4db04728a4357b168ddba678",
+        "evidenceLabel": "Be Yourself Music · GABBER / HARDCORE / THUNDERDOME CLASSICS · New Era",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1691087039",
+        "appleArtistId": "1501168488",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/us/album/new-era/1691087039",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Rayvolt, Recype & Sedutchion"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:20.098Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/c8/df/34/c8df342e-81f7-bbd4-c1bb-11a32902bcfc/mzaf_1943222782935494131.plus.aac.p.m4a",
+          "sha256": "5efce0fefd5b071713ffaeccc7cc438a1fbf479a71f7e8c65eab35257a6959fe",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a4ac6e47aab80aa4046be874bc4a6b61885bd9f21ce8fa2c85fe2a7ca6e75e92",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.190451140986118,
+          "checkedAt": "2026-12-18T05:01:20.098Z",
+          "recordingId": "apple_music:1691087040",
+          "artist": "Rayvolt, Recype & Sedutchion",
+          "song": "New Era",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/c8/df/34/c8df342e-81f7-bbd4-c1bb-11a32902bcfc/mzaf_1943222782935494131.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "43fb29554ee73ba9386507a4a4cf50a7476d411bbb1ea5fdaa49a5085be0bce0",
+          "playbackRate": 3
+        },
+        "metadataSha256": "264ada89c45f67f881bd2271e13ee6fcd1456336e08fcb300f7d918213078076",
+        "playlist": {
+          "name": "GABBER / HARDCORE / THUNDERDOME CLASSICS",
+          "position": 43,
+          "url": "https://music.apple.com/us/song/new-era/1691087040",
+          "observedAt": "2026-12-18T04:30:40.199Z",
+          "sha256": "aad9063dfbc5168b33665c07bbc1b8cdb8ed3ec73b37eb66c5b09c91582aaa11"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "hardcore",
+        "artist": "DJ Weirdo & Dr. Phil Omanski",
+        "song": "Young Birds",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/19/bf/8b/19bf8b4e-e680-4a5d-e0e1-0f6a131327d1/mzaf_13606602115153961250.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/16/0d/be/160dbe78-05f5-b112-a915-e5565d042e74/8715576208294_cover.jpg/600x600bb.jpg",
+        "release_date": "1996-01-01",
+        "duration_sec": "336.0",
+        "artist_genre": "hardcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/gabber-hardcore-thunderdome-classics/pl.a6da807e4db04728a4357b168ddba678",
+        "source_url": "https://music.apple.com/us/album/young-birds/1692933818?i=1692933947&uo=4",
+        "recording_id": "apple_music:1692933947",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardcore",
+        "artist": "DJ Weirdo & Dr. Phil Omanski",
+        "song": "Young Birds",
+        "recordingUrl": "https://music.apple.com/us/album/young-birds/1692933818?i=1692933947&uo=4",
+        "recordingId": "apple_music:1692933947",
+        "provider": "apple_music",
+        "appleTrackId": "1692933947",
+        "releaseTitle": "Young Birds - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/19/bf/8b/19bf8b4e-e680-4a5d-e0e1-0f6a131327d1/mzaf_13606602115153961250.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/gabber-hardcore-thunderdome-classics/pl.a6da807e4db04728a4357b168ddba678",
+        "evidenceLabel": "Be Yourself Music · GABBER / HARDCORE / THUNDERDOME CLASSICS · Young Birds",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1692933818",
+        "appleArtistId": "147839814",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/us/album/young-birds/1692933818",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Weirdo & Dr. Phil Omanski"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:03.976Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/19/bf/8b/19bf8b4e-e680-4a5d-e0e1-0f6a131327d1/mzaf_13606602115153961250.plus.aac.p.m4a",
+          "sha256": "2f6cb011ca9ceb898a3307b3783909dd94c32307fac58a6f241331c56aada8a6",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b2689efd6305a6a24dff98c9dbfee64b15de3563a593c26ceda636c5c8ea8f31",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.212787027968595,
+          "checkedAt": "2026-12-18T05:01:03.976Z",
+          "recordingId": "apple_music:1692933947",
+          "artist": "DJ Weirdo & Dr. Phil Omanski",
+          "song": "Young Birds",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/19/bf/8b/19bf8b4e-e680-4a5d-e0e1-0f6a131327d1/mzaf_13606602115153961250.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1f8f9334ab564bd0b3ef3c2f7c150765105c4ae9cdc3d36c8dc58827586a8bd3",
+          "playbackRate": 3
+        },
+        "metadataSha256": "c4f3d6e8f33678c35086cd380b4d79693426752ef26f495955c9b289954893cf",
+        "playlist": {
+          "name": "GABBER / HARDCORE / THUNDERDOME CLASSICS",
+          "position": 9,
+          "url": "https://music.apple.com/us/song/young-birds/1692933947",
+          "observedAt": "2026-12-18T04:30:40.199Z",
+          "sha256": "aad9063dfbc5168b33665c07bbc1b8cdb8ed3ec73b37eb66c5b09c91582aaa11"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "hardcore",
+        "artist": "Robotics",
+        "song": "Feel the Pain",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/94/76/9a/94769ac5-29ce-2ad1-0cb4-5dfefcc3e53c/mzaf_7617513369260042207.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/7e/3c/d6/7e3cd63d-d079-b142-a7e3-8f834c51783c/cover.jpg/600x600bb.jpg",
+        "release_date": "2023-12-08",
+        "duration_sec": "242.5",
+        "artist_genre": "hardcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/gabber-hardcore-thunderdome-classics/pl.a6da807e4db04728a4357b168ddba678",
+        "source_url": "https://music.apple.com/us/album/feel-the-pain/1717448819?i=1717448822&uo=4",
+        "recording_id": "apple_music:1717448822",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardcore",
+        "artist": "Robotics",
+        "song": "Feel the Pain",
+        "recordingUrl": "https://music.apple.com/us/album/feel-the-pain/1717448819?i=1717448822&uo=4",
+        "recordingId": "apple_music:1717448822",
+        "provider": "apple_music",
+        "appleTrackId": "1717448822",
+        "releaseTitle": "Feel the Pain - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/94/76/9a/94769ac5-29ce-2ad1-0cb4-5dfefcc3e53c/mzaf_7617513369260042207.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/gabber-hardcore-thunderdome-classics/pl.a6da807e4db04728a4357b168ddba678",
+        "evidenceLabel": "Be Yourself Music · GABBER / HARDCORE / THUNDERDOME CLASSICS · Feel the Pain",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1717448819",
+        "appleArtistId": "297521150",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/us/album/feel-the-pain/1717448819",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Robotics"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:00:53.735Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/94/76/9a/94769ac5-29ce-2ad1-0cb4-5dfefcc3e53c/mzaf_7617513369260042207.plus.aac.p.m4a",
+          "sha256": "c919d68343adf024cc6fa21d19ae75ec453159be5786c08ed546452bc2c7ce58",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.020771,
+            "pcmBytes": 10591328
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5ca12f8e3c154e3cb88b00f13d6a7098f367143358370d2e8e8d27352fcf105d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.203254547024507,
+          "checkedAt": "2026-12-18T05:00:53.735Z",
+          "recordingId": "apple_music:1717448822",
+          "artist": "Robotics",
+          "song": "Feel the Pain",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/94/76/9a/94769ac5-29ce-2ad1-0cb4-5dfefcc3e53c/mzaf_7617513369260042207.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "356291d4bb0b868016c7953774e70697790bf770b350f2cd69d61b454784ba41",
+          "playbackRate": 3
+        },
+        "metadataSha256": "264ada89c45f67f881bd2271e13ee6fcd1456336e08fcb300f7d918213078076",
+        "playlist": {
+          "name": "GABBER / HARDCORE / THUNDERDOME CLASSICS",
+          "position": 58,
+          "url": "https://music.apple.com/us/song/feel-the-pain/1717448822",
+          "observedAt": "2026-12-18T04:30:40.199Z",
+          "sha256": "aad9063dfbc5168b33665c07bbc1b8cdb8ed3ec73b37eb66c5b09c91582aaa11"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "hardcore",
+        "artist": "D'ort",
+        "song": "Odyssey",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/f1/c6/fd/f1c6fd09-7b30-2d96-1774-074c4c8571d7/mzaf_1475184622011046913.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/a3/2e/21/a32e21e5-3bbb-c809-e059-1c8658c8ab0e/8715576210556_cover.jpg/600x600bb.jpg",
+        "release_date": "2024-03-07",
+        "duration_sec": "237.529",
+        "artist_genre": "hardcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/gabber-hardcore-thunderdome-classics/pl.a6da807e4db04728a4357b168ddba678",
+        "source_url": "https://music.apple.com/us/album/odyssey/1728883046?i=1728883053&uo=4",
+        "recording_id": "apple_music:1728883053",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardcore",
+        "artist": "D'ort",
+        "song": "Odyssey",
+        "recordingUrl": "https://music.apple.com/us/album/odyssey/1728883046?i=1728883053&uo=4",
+        "recordingId": "apple_music:1728883053",
+        "provider": "apple_music",
+        "appleTrackId": "1728883053",
+        "releaseTitle": "Odyssey - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/f1/c6/fd/f1c6fd09-7b30-2d96-1774-074c4c8571d7/mzaf_1475184622011046913.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/gabber-hardcore-thunderdome-classics/pl.a6da807e4db04728a4357b168ddba678",
+        "evidenceLabel": "Be Yourself Music · GABBER / HARDCORE / THUNDERDOME CLASSICS · Odyssey",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1728883046",
+        "appleArtistId": "1476390752",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/us/album/odyssey/1728883046",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "D'ort"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:00:58.515Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/f1/c6/fd/f1c6fd09-7b30-2d96-1774-074c4c8571d7/mzaf_1475184622011046913.plus.aac.p.m4a",
+          "sha256": "6f0f23be30bf5fde6f4a295b3b4b546471203338bc90fdd3c0a3368cd44d275e",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.021859,
+            "pcmBytes": 10591712
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d06f180e4ced76dff234d2f245a0e152a258c784da8cb1fcf0fd0096cfb638b4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.34398485198347,
+          "checkedAt": "2026-12-18T05:00:58.515Z",
+          "recordingId": "apple_music:1728883053",
+          "artist": "D'ort",
+          "song": "Odyssey",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/f1/c6/fd/f1c6fd09-7b30-2d96-1774-074c4c8571d7/mzaf_1475184622011046913.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c1832354652eb9bda80f3b5333144b3774136b3fe874150dacc630b187157939",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7d1043210de5611a4767eab6998547656f28583b691adab9fcb2adda3b366d32",
+        "playlist": {
+          "name": "GABBER / HARDCORE / THUNDERDOME CLASSICS",
+          "position": 80,
+          "url": "https://music.apple.com/us/song/odyssey/1728883053",
+          "observedAt": "2026-12-18T04:30:40.199Z",
+          "sha256": "aad9063dfbc5168b33665c07bbc1b8cdb8ed3ec73b37eb66c5b09c91582aaa11"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "hardcore",
+        "artist": "Gabbaheads",
+        "song": "I'm a Thunderdome Baby",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/16/7a/89/167a892f-22e0-cdb3-3faa-959c1646fd11/mzaf_565610533469715631.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6c/b8/d3/6cb8d35d-db7a-97b9-7cf7-1da23727e5f8/8715576211447_cover.jpg/600x600bb.jpg",
+        "release_date": "1995-01-01",
+        "duration_sec": "300.675",
+        "artist_genre": "hardcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/gabber-hardcore-thunderdome-classics/pl.a6da807e4db04728a4357b168ddba678",
+        "source_url": "https://music.apple.com/us/album/im-a-thunderdome-baby/1735361513?i=1735361867&uo=4",
+        "recording_id": "apple_music:1735361867",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardcore",
+        "artist": "Gabbaheads",
+        "song": "I'm a Thunderdome Baby",
+        "recordingUrl": "https://music.apple.com/us/album/im-a-thunderdome-baby/1735361513?i=1735361867&uo=4",
+        "recordingId": "apple_music:1735361867",
+        "provider": "apple_music",
+        "appleTrackId": "1735361867",
+        "releaseTitle": "Euro Happy Hardcore Hits",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/16/7a/89/167a892f-22e0-cdb3-3faa-959c1646fd11/mzaf_565610533469715631.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/gabber-hardcore-thunderdome-classics/pl.a6da807e4db04728a4357b168ddba678",
+        "evidenceLabel": "Be Yourself Music · GABBER / HARDCORE / THUNDERDOME CLASSICS · I'm a Thunderdome Baby",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1735361513",
+        "appleArtistId": "1215437823",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/us/album/im-a-thunderdome-baby/1735361513",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Gabbaheads"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:00:36.500Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/16/7a/89/167a892f-22e0-cdb3-3faa-959c1646fd11/mzaf_565610533469715631.plus.aac.p.m4a",
+          "sha256": "598b01cc75ed06dbed6f768ab8c51e2b1ea71b87f87b28a63f98f4386f709fde",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ad60e9c481fdad50ac3ce909523ac24948982ed3b1bfc368852f457ed8f433c9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2060600879832504,
+          "checkedAt": "2026-12-18T05:00:36.500Z",
+          "recordingId": "apple_music:1735361867",
+          "artist": "Gabbaheads",
+          "song": "I'm a Thunderdome Baby",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/16/7a/89/167a892f-22e0-cdb3-3faa-959c1646fd11/mzaf_565610533469715631.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "dca7f30a157a6047453575e5615dd3f2a0371e13e3be8ce244930d276d1b540c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "c4f3d6e8f33678c35086cd380b4d79693426752ef26f495955c9b289954893cf",
+        "playlist": {
+          "name": "GABBER / HARDCORE / THUNDERDOME CLASSICS",
+          "position": 5,
+          "url": "https://music.apple.com/us/song/im-a-thunderdome-baby/1735361867",
+          "observedAt": "2026-12-18T04:30:40.199Z",
+          "sha256": "aad9063dfbc5168b33665c07bbc1b8cdb8ed3ec73b37eb66c5b09c91582aaa11"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "hardcore",
+        "artist": "Endymion",
+        "song": "Back to Life",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/47/3a/2f/473a2f63-97f0-b42a-ca09-2c5091b78bdb/mzaf_16727673286938163648.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/79/89/f5/7989f5d9-168f-f84b-e98d-1ebcb3e1ebef/8718522480782.png/600x600bb.jpg",
+        "release_date": "2014-03-14",
+        "duration_sec": "221.818",
+        "artist_genre": "hardcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/reload-feat-feral-is-kinky/1749637324?i=1749637330&uo=4",
+        "source_url": "https://music.apple.com/us/album/back-to-life/1749637324?i=1749637333&uo=4",
+        "recording_id": "apple_music:1749637333",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardcore",
+        "artist": "Endymion",
+        "song": "Back to Life",
+        "recordingUrl": "https://music.apple.com/us/album/back-to-life/1749637324?i=1749637333&uo=4",
+        "recordingId": "apple_music:1749637333",
+        "provider": "apple_music",
+        "appleTrackId": "1749637333",
+        "releaseTitle": "Be a Voice, Not an Echo",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/47/3a/2f/473a2f63-97f0-b42a-ca09-2c5091b78bdb/mzaf_16727673286938163648.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/reload-feat-feral-is-kinky/1749637324?i=1749637330&uo=4",
+        "evidenceLabel": "Be a Voice, Not an Echo",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1749637324",
+        "appleArtistId": "217793138",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/us/album/back-to-life/1749637324",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Endymion"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:32:37.737Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/47/3a/2f/473a2f63-97f0-b42a-ca09-2c5091b78bdb/mzaf_16727673286938163648.plus.aac.p.m4a",
+          "sha256": "3244f1dc2a5f050fd30d6be0697144b9cc9220ea162f7633840c5ea6b0edf638",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e6e1abb8370f9b6fb0cbaf5e43ed6b21206deb1e6634029436c632f6e9357f34",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3145779799995427,
+          "checkedAt": "2026-12-18T04:32:37.737Z",
+          "recordingId": "apple_music:1749637333",
+          "artist": "Endymion",
+          "song": "Back to Life",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/47/3a/2f/473a2f63-97f0-b42a-ca09-2c5091b78bdb/mzaf_16727673286938163648.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0b9c65a62854a0161a4a9679234b228668f765d60c166824f665fce7d26f7377",
+          "playbackRate": 3
+        },
+        "metadataSha256": "a8c44e8bdbeac7c55780341a61bc29efc4f145b1250c17628bed964513c0362f",
+        "anchorRecordingId": "apple_music:1749637330",
+        "anchorArtistName": "Endymion",
+        "anchorTrackName": "Reload"
+      }
+    },
+    {
+      "row": {
+        "style": "hardcore",
+        "artist": "Endymion",
+        "song": "Make Some Noise",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f7/bc/ae/f7bcae17-2a96-6be1-4b25-1970410bddde/mzaf_3663117739317845665.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/79/89/f5/7989f5d9-168f-f84b-e98d-1ebcb3e1ebef/8718522480782.png/600x600bb.jpg",
+        "release_date": "2013-02-21",
+        "duration_sec": "185.379",
+        "artist_genre": "hardcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/reload-feat-feral-is-kinky/1749637324?i=1749637330&uo=4",
+        "source_url": "https://music.apple.com/us/album/make-some-noise/1749637324?i=1749637614&uo=4",
+        "recording_id": "apple_music:1749637614",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardcore",
+        "artist": "Endymion",
+        "song": "Make Some Noise",
+        "recordingUrl": "https://music.apple.com/us/album/make-some-noise/1749637324?i=1749637614&uo=4",
+        "recordingId": "apple_music:1749637614",
+        "provider": "apple_music",
+        "appleTrackId": "1749637614",
+        "releaseTitle": "Be a Voice, Not an Echo",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f7/bc/ae/f7bcae17-2a96-6be1-4b25-1970410bddde/mzaf_3663117739317845665.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/reload-feat-feral-is-kinky/1749637324?i=1749637330&uo=4",
+        "evidenceLabel": "Be a Voice, Not an Echo",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1749637324",
+        "appleArtistId": "217793138",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/us/album/make-some-noise/1749637324",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Endymion"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:00:53.434Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f7/bc/ae/f7bcae17-2a96-6be1-4b25-1970410bddde/mzaf_3663117739317845665.plus.aac.p.m4a",
+          "sha256": "3872f2cec7d6dc810d9cf85c9ada8408c50486ad61cadd4783ca2a4552d40c54",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e6e1abb8370f9b6fb0cbaf5e43ed6b21206deb1e6634029436c632f6e9357f34",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.229160343010184,
+          "checkedAt": "2026-12-18T05:00:53.434Z",
+          "recordingId": "apple_music:1749637614",
+          "artist": "Endymion",
+          "song": "Make Some Noise",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f7/bc/ae/f7bcae17-2a96-6be1-4b25-1970410bddde/mzaf_3663117739317845665.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a2e93db1936610c056859f3a634d191c6c3b75a652b3a6429def2c18311c8c59",
+          "playbackRate": 3
+        },
+        "metadataSha256": "a8c44e8bdbeac7c55780341a61bc29efc4f145b1250c17628bed964513c0362f",
+        "anchorRecordingId": "apple_music:1749637330",
+        "anchorArtistName": "Endymion",
+        "anchorTrackName": "Reload"
+      }
+    },
+    {
+      "row": {
+        "style": "hardcore",
+        "artist": "Endymion",
+        "song": "Close Your Eyes",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a8/2c/eb/a82ceb8e-e5ff-8758-39b4-abdd141e7191/mzaf_14132923414336212555.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/79/89/f5/7989f5d9-168f-f84b-e98d-1ebcb3e1ebef/8718522480782.png/600x600bb.jpg",
+        "release_date": "2013-02-21",
+        "duration_sec": "224.347",
+        "artist_genre": "hardcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/reload-feat-feral-is-kinky/1749637324?i=1749637330&uo=4",
+        "source_url": "https://music.apple.com/us/album/close-your-eyes/1749637324?i=1749637616&uo=4",
+        "recording_id": "apple_music:1749637616",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardcore",
+        "artist": "Endymion",
+        "song": "Close Your Eyes",
+        "recordingUrl": "https://music.apple.com/us/album/close-your-eyes/1749637324?i=1749637616&uo=4",
+        "recordingId": "apple_music:1749637616",
+        "provider": "apple_music",
+        "appleTrackId": "1749637616",
+        "releaseTitle": "Be a Voice, Not an Echo",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a8/2c/eb/a82ceb8e-e5ff-8758-39b4-abdd141e7191/mzaf_14132923414336212555.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/reload-feat-feral-is-kinky/1749637324?i=1749637330&uo=4",
+        "evidenceLabel": "Be a Voice, Not an Echo",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1749637324",
+        "appleArtistId": "217793138",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/us/album/close-your-eyes/1749637324",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Endymion"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:04:54.777Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a8/2c/eb/a82ceb8e-e5ff-8758-39b4-abdd141e7191/mzaf_14132923414336212555.plus.aac.p.m4a",
+          "sha256": "53383b646ad0a93ec5d530c6aaee964b42e463d514e763487d3106a9c417af9d",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e6e1abb8370f9b6fb0cbaf5e43ed6b21206deb1e6634029436c632f6e9357f34",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.281775247990454,
+          "checkedAt": "2026-12-18T05:04:54.777Z",
+          "recordingId": "apple_music:1749637616",
+          "artist": "Endymion",
+          "song": "Close Your Eyes",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a8/2c/eb/a82ceb8e-e5ff-8758-39b4-abdd141e7191/mzaf_14132923414336212555.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "987b549aac3cf051827437e8d37fe6a3cc1dd00a7320403841307b3ad2b68619",
+          "playbackRate": 3
+        },
+        "metadataSha256": "a8c44e8bdbeac7c55780341a61bc29efc4f145b1250c17628bed964513c0362f",
+        "anchorRecordingId": "apple_music:1749637330",
+        "anchorArtistName": "Endymion",
+        "anchorTrackName": "Reload"
+      }
+    },
+    {
+      "row": {
+        "style": "hardcore",
+        "artist": "Endymion",
+        "song": "Progress",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a4/c6/72/a4c672fd-ad1f-13e5-b5f3-bc3e202447d7/mzaf_12560000679071460985.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/79/89/f5/7989f5d9-168f-f84b-e98d-1ebcb3e1ebef/8718522480782.png/600x600bb.jpg",
+        "release_date": "2013-02-21",
+        "duration_sec": "288.0",
+        "artist_genre": "hardcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/reload-feat-feral-is-kinky/1749637324?i=1749637330&uo=4",
+        "source_url": "https://music.apple.com/us/album/progress/1749637324?i=1749637618&uo=4",
+        "recording_id": "apple_music:1749637618",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardcore",
+        "artist": "Endymion",
+        "song": "Progress",
+        "recordingUrl": "https://music.apple.com/us/album/progress/1749637324?i=1749637618&uo=4",
+        "recordingId": "apple_music:1749637618",
+        "provider": "apple_music",
+        "appleTrackId": "1749637618",
+        "releaseTitle": "Be a Voice, Not an Echo",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a4/c6/72/a4c672fd-ad1f-13e5-b5f3-bc3e202447d7/mzaf_12560000679071460985.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/reload-feat-feral-is-kinky/1749637324?i=1749637330&uo=4",
+        "evidenceLabel": "Be a Voice, Not an Echo",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1749637324",
+        "appleArtistId": "217793138",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/us/album/progress/1749637324",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Endymion"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:08:29.051Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a4/c6/72/a4c672fd-ad1f-13e5-b5f3-bc3e202447d7/mzaf_12560000679071460985.plus.aac.p.m4a",
+          "sha256": "c9f1909ff95e72aadb3b8976cf0e9c0cb8db254ba80822ffbc37ab136a55e522",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e6e1abb8370f9b6fb0cbaf5e43ed6b21206deb1e6634029436c632f6e9357f34",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.320035873983497,
+          "checkedAt": "2026-12-18T05:08:29.051Z",
+          "recordingId": "apple_music:1749637618",
+          "artist": "Endymion",
+          "song": "Progress",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a4/c6/72/a4c672fd-ad1f-13e5-b5f3-bc3e202447d7/mzaf_12560000679071460985.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "19da77b04489341f1c761d6f8574c81f7b08ecaeed92dd00cf436f0a812cbc8b",
+          "playbackRate": 3
+        },
+        "metadataSha256": "a8c44e8bdbeac7c55780341a61bc29efc4f145b1250c17628bed964513c0362f",
+        "anchorRecordingId": "apple_music:1749637330",
+        "anchorArtistName": "Endymion",
+        "anchorTrackName": "Reload"
+      }
+    },
+    {
+      "row": {
+        "style": "hardcore",
+        "artist": "Tommyknocker",
+        "song": "Criminal",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ff/b9/2d/ffb92d94-bc2d-e622-6ede-b6a95e9b6527/mzaf_5903612065090912243.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9a/41/d7/9a41d76d-51ab-24ff-6d1b-e0462317a806/artwork.jpg/600x600bb.jpg",
+        "release_date": "2009-04-10",
+        "duration_sec": "343.978",
+        "artist_genre": "hardcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/gabber-hardcore-thunderdome-classics/pl.a6da807e4db04728a4357b168ddba678",
+        "source_url": "https://music.apple.com/us/album/criminal/1760229589?i=1760229591&uo=4",
+        "recording_id": "apple_music:1760229591",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardcore",
+        "artist": "Tommyknocker",
+        "song": "Criminal",
+        "recordingUrl": "https://music.apple.com/us/album/criminal/1760229589?i=1760229591&uo=4",
+        "recordingId": "apple_music:1760229591",
+        "provider": "apple_music",
+        "appleTrackId": "1760229591",
+        "releaseTitle": "Criminal - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ff/b9/2d/ffb92d94-bc2d-e622-6ede-b6a95e9b6527/mzaf_5903612065090912243.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/gabber-hardcore-thunderdome-classics/pl.a6da807e4db04728a4357b168ddba678",
+        "evidenceLabel": "Be Yourself Music · GABBER / HARDCORE / THUNDERDOME CLASSICS · Criminal",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1760229589",
+        "appleArtistId": "258331728",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/criminal/1760229589",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Tommyknocker"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:14.962Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ff/b9/2d/ffb92d94-bc2d-e622-6ede-b6a95e9b6527/mzaf_5903612065090912243.plus.aac.p.m4a",
+          "sha256": "42fd21b53ceb8a933bd97d9bd8f9cd99ced32ca1ea93cd344fec000c3dde14d8",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7fb4a65cd04ccdc0f4c34bf786ee493602cf6c1cefb99dc8384a07a1111f3967",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1443071559694302,
+          "checkedAt": "2026-12-18T05:01:14.962Z",
+          "recordingId": "apple_music:1760229591",
+          "artist": "Tommyknocker",
+          "song": "Criminal",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ff/b9/2d/ffb92d94-bc2d-e622-6ede-b6a95e9b6527/mzaf_5903612065090912243.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0b5b000af4036e22c53de51343674f82110c116239a8d99905bd08521d68bb72",
+          "playbackRate": 3
+        },
+        "metadataSha256": "264ada89c45f67f881bd2271e13ee6fcd1456336e08fcb300f7d918213078076",
+        "playlist": {
+          "name": "GABBER / HARDCORE / THUNDERDOME CLASSICS",
+          "position": 77,
+          "url": "https://music.apple.com/us/song/criminal/1760229591",
+          "observedAt": "2026-12-18T04:30:40.199Z",
+          "sha256": "aad9063dfbc5168b33665c07bbc1b8cdb8ed3ec73b37eb66c5b09c91582aaa11"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "hardcore",
+        "artist": "Amnesys",
+        "song": "The purest #TiH",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b2/e2/38/b2e23861-914e-8bdf-cc07-1dbb9072e1e4/mzaf_508958615623199315.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b6/09/65/b609654a-0f02-b38f-3d1a-394bc2e2e757/artwork.jpg/600x600bb.jpg",
+        "release_date": "2013-09-03",
+        "duration_sec": "268.111",
+        "artist_genre": "hardcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/gabber-hardcore-thunderdome-classics/pl.a6da807e4db04728a4357b168ddba678",
+        "source_url": "https://music.apple.com/us/album/the-purest-tih/1804138182?i=1804138185&uo=4",
+        "recording_id": "apple_music:1804138185",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardcore",
+        "artist": "Amnesys",
+        "song": "The purest #TiH",
+        "recordingUrl": "https://music.apple.com/us/album/the-purest-tih/1804138182?i=1804138185&uo=4",
+        "recordingId": "apple_music:1804138185",
+        "provider": "apple_music",
+        "appleTrackId": "1804138185",
+        "releaseTitle": "We stand united - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b2/e2/38/b2e23861-914e-8bdf-cc07-1dbb9072e1e4/mzaf_508958615623199315.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/gabber-hardcore-thunderdome-classics/pl.a6da807e4db04728a4357b168ddba678",
+        "evidenceLabel": "Be Yourself Music · GABBER / HARDCORE / THUNDERDOME CLASSICS · The purest #TiH",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1804138182",
+        "appleArtistId": "215921527",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/us/album/the-purest-tih/1804138182",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Amnesys"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:00:49.823Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b2/e2/38/b2e23861-914e-8bdf-cc07-1dbb9072e1e4/mzaf_508958615623199315.plus.aac.p.m4a",
+          "sha256": "bc13053804506fa778a74b82a74a547fb20370545ec6b30e476766cd613cec21",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000726,
+            "pcmBytes": 10584256
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2668784150416e8ae4285e26b9f7c9d90209941fd6cdfcfec39a9a3ea93a1686",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.216477653008707,
+          "checkedAt": "2026-12-18T05:00:49.823Z",
+          "recordingId": "apple_music:1804138185",
+          "artist": "Amnesys",
+          "song": "The purest #TiH",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b2/e2/38/b2e23861-914e-8bdf-cc07-1dbb9072e1e4/mzaf_508958615623199315.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b43631f49b3b0b3aaaa5e7a4f78f18bc9c1a4911351f1a4baaf68266c4f79fb2",
+          "playbackRate": 3
+        },
+        "metadataSha256": "264ada89c45f67f881bd2271e13ee6fcd1456336e08fcb300f7d918213078076",
+        "playlist": {
+          "name": "GABBER / HARDCORE / THUNDERDOME CLASSICS",
+          "position": 21,
+          "url": "https://music.apple.com/us/song/the-purest-tih/1804138185",
+          "observedAt": "2026-12-18T04:30:40.199Z",
+          "sha256": "aad9063dfbc5168b33665c07bbc1b8cdb8ed3ec73b37eb66c5b09c91582aaa11"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "hardcore",
+        "artist": "The Headbanger",
+        "song": "Sweet Dreams (You Bastard)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/86/06/8a/86068a1e-f7fb-660f-18cd-f8022ce6f0d5/mzaf_3706457217960037440.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/cb/6a/57/mzi.ymweiffd.jpg/600x600bb.jpg",
+        "release_date": "1998-01-01",
+        "duration_sec": "422.243",
+        "artist_genre": "hardcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/gabber-hardcore-thunderdome-classics/pl.a6da807e4db04728a4357b168ddba678",
+        "source_url": "https://music.apple.com/us/album/sweet-dreams-you-bastard/268551372?i=268551542&uo=4",
+        "recording_id": "apple_music:268551542",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardcore",
+        "artist": "The Headbanger",
+        "song": "Sweet Dreams (You Bastard)",
+        "recordingUrl": "https://music.apple.com/us/album/sweet-dreams-you-bastard/268551372?i=268551542&uo=4",
+        "recordingId": "apple_music:268551542",
+        "provider": "apple_music",
+        "appleTrackId": "268551542",
+        "releaseTitle": "The Headbanger EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/86/06/8a/86068a1e-f7fb-660f-18cd-f8022ce6f0d5/mzaf_3706457217960037440.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/gabber-hardcore-thunderdome-classics/pl.a6da807e4db04728a4357b168ddba678",
+        "evidenceLabel": "Be Yourself Music · GABBER / HARDCORE / THUNDERDOME CLASSICS · Sweet Dreams (You Bastard)",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "268551372",
+        "appleArtistId": "268551375",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/sweet-dreams-you-bastard/268551372",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "The Headbanger"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:00:53.357Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/86/06/8a/86068a1e-f7fb-660f-18cd-f8022ce6f0d5/mzaf_3706457217960037440.plus.aac.p.m4a",
+          "sha256": "6ec916099460718cedd1c5c20e0affb2ca6a536d8f9223b21c09b688bf039d4d",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "67168541f1796ce4ea2a657251cf42efbc917a10d7d76eac1b47ab29c362c1af",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3625088200048467,
+          "checkedAt": "2026-12-18T05:00:53.357Z",
+          "recordingId": "apple_music:268551542",
+          "artist": "The Headbanger",
+          "song": "Sweet Dreams (You Bastard)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/86/06/8a/86068a1e-f7fb-660f-18cd-f8022ce6f0d5/mzaf_3706457217960037440.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "469991305fbe101e0c3a55816113d651680c0031cfdfb7dd1d056886feb2c738",
+          "playbackRate": 3
+        },
+        "metadataSha256": "264ada89c45f67f881bd2271e13ee6fcd1456336e08fcb300f7d918213078076",
+        "playlist": {
+          "name": "GABBER / HARDCORE / THUNDERDOME CLASSICS",
+          "position": 60,
+          "url": "https://music.apple.com/us/song/sweet-dreams-you-bastard/268551542",
+          "observedAt": "2026-12-18T04:30:40.199Z",
+          "sha256": "aad9063dfbc5168b33665c07bbc1b8cdb8ed3ec73b37eb66c5b09c91582aaa11"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "hardcore",
+        "artist": "The Mover & Rave Creator",
+        "song": "Atmos-Fear (Remastered)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ab/c7/b0/abc7b043-1e62-b299-1ccf-63d9466a268c/mzaf_17297442149458572864.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Features/ad/81/0a/dj.fgissttj.jpg/600x600bb.jpg",
+        "release_date": "1994-01-01",
+        "duration_sec": "193.013",
+        "artist_genre": "hardcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/gabber-hardcore-thunderdome-classics/pl.a6da807e4db04728a4357b168ddba678",
+        "source_url": "https://music.apple.com/us/album/atmos-fear-remastered/269345103?i=269345318&uo=4",
+        "recording_id": "apple_music:269345318",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardcore",
+        "artist": "The Mover & Rave Creator",
+        "song": "Atmos-Fear (Remastered)",
+        "recordingUrl": "https://music.apple.com/us/album/atmos-fear-remastered/269345103?i=269345318&uo=4",
+        "recordingId": "apple_music:269345318",
+        "provider": "apple_music",
+        "appleTrackId": "269345318",
+        "releaseTitle": "Classic Hardcore, Vol. 1 - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ab/c7/b0/abc7b043-1e62-b299-1ccf-63d9466a268c/mzaf_17297442149458572864.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/gabber-hardcore-thunderdome-classics/pl.a6da807e4db04728a4357b168ddba678",
+        "evidenceLabel": "Be Yourself Music · GABBER / HARDCORE / THUNDERDOME CLASSICS · Atmos-Fear (Remastered)",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "269345103",
+        "appleArtistId": "79536439",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/atmos-fear-remastered/269345103",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "The Mover & Rave Creator"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:07.359Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ab/c7/b0/abc7b043-1e62-b299-1ccf-63d9466a268c/mzaf_17297442149458572864.plus.aac.p.m4a",
+          "sha256": "a3537740216bd960f758c686e6ec2f1b2cfa33970335587a06e291fc87bdf7c8",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7e1ffcf14448389310eec9e294d7051c5b0f7b3d0f12cb12988076fd851bc891",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.379588630008406,
+          "checkedAt": "2026-12-18T05:01:07.359Z",
+          "recordingId": "apple_music:269345318",
+          "artist": "The Mover & Rave Creator",
+          "song": "Atmos-Fear (Remastered)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ab/c7/b0/abc7b043-1e62-b299-1ccf-63d9466a268c/mzaf_17297442149458572864.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1397bdb4816254c6a2f605aa170906642964ec9de7792f505960422661a9b974",
+          "playbackRate": 3
+        },
+        "metadataSha256": "264ada89c45f67f881bd2271e13ee6fcd1456336e08fcb300f7d918213078076",
+        "playlist": {
+          "name": "GABBER / HARDCORE / THUNDERDOME CLASSICS",
+          "position": 34,
+          "url": "https://music.apple.com/us/song/atmos-fear-remastered/269345318",
+          "observedAt": "2026-12-18T04:30:40.199Z",
+          "sha256": "aad9063dfbc5168b33665c07bbc1b8cdb8ed3ec73b37eb66c5b09c91582aaa11"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "hardcore",
+        "artist": "Armageddon Project",
+        "song": "Floatin' In Acheron",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/5c/b6/22/5cb62211-10a7-9be6-a441-4a4d4d268af1/mzaf_206397992228286014.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/39/e7/8d/mzi.hqnmslpl.jpg/600x600bb.jpg",
+        "release_date": "2002-06-14",
+        "duration_sec": "303.6",
+        "artist_genre": "hardcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/gabber-hardcore-thunderdome-classics/pl.a6da807e4db04728a4357b168ddba678",
+        "source_url": "https://music.apple.com/us/album/floatin-in-acheron/302490757?i=302490759&uo=4",
+        "recording_id": "apple_music:302490759",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardcore",
+        "artist": "Armageddon Project",
+        "song": "Floatin' In Acheron",
+        "recordingUrl": "https://music.apple.com/us/album/floatin-in-acheron/302490757?i=302490759&uo=4",
+        "recordingId": "apple_music:302490759",
+        "provider": "apple_music",
+        "appleTrackId": "302490759",
+        "releaseTitle": "Feeding the Demons Breed - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/5c/b6/22/5cb62211-10a7-9be6-a441-4a4d4d268af1/mzaf_206397992228286014.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/gabber-hardcore-thunderdome-classics/pl.a6da807e4db04728a4357b168ddba678",
+        "evidenceLabel": "Be Yourself Music · GABBER / HARDCORE / THUNDERDOME CLASSICS · Floatin' In Acheron",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "302490757",
+        "appleArtistId": "181245150",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/floatin-in-acheron/302490757",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Armageddon Project"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:00:54.796Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/5c/b6/22/5cb62211-10a7-9be6-a441-4a4d4d268af1/mzaf_206397992228286014.plus.aac.p.m4a",
+          "sha256": "8b5ef1c94cb226e245219b93fc6708d96d7f0dcac1f3da82760210088390ae65",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "19d8c7b7784453a4421b2368664d8c1e0d63f714a25ba534e259204cd5b83655",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.288493359019784,
+          "checkedAt": "2026-12-18T05:00:54.796Z",
+          "recordingId": "apple_music:302490759",
+          "artist": "Armageddon Project",
+          "song": "Floatin' In Acheron",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/5c/b6/22/5cb62211-10a7-9be6-a441-4a4d4d268af1/mzaf_206397992228286014.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "582034c2b53599ecd79cd72818a16526634dae7707122c63cb9ee64ce8bcfd6c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "264ada89c45f67f881bd2271e13ee6fcd1456336e08fcb300f7d918213078076",
+        "playlist": {
+          "name": "GABBER / HARDCORE / THUNDERDOME CLASSICS",
+          "position": 63,
+          "url": "https://music.apple.com/us/song/floatin-in-acheron/302490759",
+          "observedAt": "2026-12-18T04:30:40.199Z",
+          "sha256": "aad9063dfbc5168b33665c07bbc1b8cdb8ed3ec73b37eb66c5b09c91582aaa11"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "hardcore",
+        "artist": "Nitrogenetics",
+        "song": "Pledge of Resistance",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/dd/56/7c/dd567cde-4aa4-bd33-74e9-4e136af0dd88/mzaf_13323995439026663756.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cd/ee/2c/cdee2ca4-de20-4592-a50f-5bd13c33df59/cover.jpg/600x600bb.jpg",
+        "release_date": "2007-09-15",
+        "duration_sec": "291.0",
+        "artist_genre": "hardcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/gabber-hardcore-thunderdome-classics/pl.a6da807e4db04728a4357b168ddba678",
+        "source_url": "https://music.apple.com/us/album/pledge-of-resistance/346323303?i=346323502&uo=4",
+        "recording_id": "apple_music:346323502",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardcore",
+        "artist": "Nitrogenetics",
+        "song": "Pledge of Resistance",
+        "recordingUrl": "https://music.apple.com/us/album/pledge-of-resistance/346323303?i=346323502&uo=4",
+        "recordingId": "apple_music:346323502",
+        "provider": "apple_music",
+        "appleTrackId": "346323502",
+        "releaseTitle": "Pledge of Resistance - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/dd/56/7c/dd567cde-4aa4-bd33-74e9-4e136af0dd88/mzaf_13323995439026663756.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/gabber-hardcore-thunderdome-classics/pl.a6da807e4db04728a4357b168ddba678",
+        "evidenceLabel": "Be Yourself Music · GABBER / HARDCORE / THUNDERDOME CLASSICS · Pledge of Resistance",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "346323303",
+        "appleArtistId": "268981830",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/pledge-of-resistance/346323303",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Nitrogenetics"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:00.027Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/dd/56/7c/dd567cde-4aa4-bd33-74e9-4e136af0dd88/mzaf_13323995439026663756.plus.aac.p.m4a",
+          "sha256": "48bde9917c442494201344d19d383273b6c5c82e5ee4c68d647b27ce993e55d9",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.012993,
+            "pcmBytes": 10588584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "25e0f8336881e61f5d6600ee57f80d9d905b011ff141a15a861acc8f7c49d820",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2371829959804628,
+          "checkedAt": "2026-12-18T05:01:00.027Z",
+          "recordingId": "apple_music:346323502",
+          "artist": "Nitrogenetics",
+          "song": "Pledge of Resistance",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/dd/56/7c/dd567cde-4aa4-bd33-74e9-4e136af0dd88/mzaf_13323995439026663756.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e925016097ae2b6dd9a2de73c64f9a14e51e594f0455f3f5e1afab23ecf8d8dc",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7d1043210de5611a4767eab6998547656f28583b691adab9fcb2adda3b366d32",
+        "playlist": {
+          "name": "GABBER / HARDCORE / THUNDERDOME CLASSICS",
+          "position": 81,
+          "url": "https://music.apple.com/us/song/pledge-of-resistance/346323502",
+          "observedAt": "2026-12-18T04:30:40.199Z",
+          "sha256": "aad9063dfbc5168b33665c07bbc1b8cdb8ed3ec73b37eb66c5b09c91582aaa11"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "hardcore",
+        "artist": "Catscan",
+        "song": "Wo Iii (Remastered)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/99/61/f2/9961f2b9-0083-6242-0ec8-5c959dabc266/mzaf_15065842986614268361.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f6/88/24/f6882414-6aa7-2314-632a-c02a4c0e5328/8715576130373_cover.jpg/600x600bb.jpg",
+        "release_date": "2010-02-15",
+        "duration_sec": "247.901",
+        "artist_genre": "hardcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/gabber-hardcore-thunderdome-classics/pl.a6da807e4db04728a4357b168ddba678",
+        "source_url": "https://music.apple.com/us/album/wo-iii-remastered/355322477?i=355322489&uo=4",
+        "recording_id": "apple_music:355322489",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardcore",
+        "artist": "Catscan",
+        "song": "Wo Iii (Remastered)",
+        "recordingUrl": "https://music.apple.com/us/album/wo-iii-remastered/355322477?i=355322489&uo=4",
+        "recordingId": "apple_music:355322489",
+        "provider": "apple_music",
+        "appleTrackId": "355322489",
+        "releaseTitle": "Wo Iii / Stricly Buisness - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/99/61/f2/9961f2b9-0083-6242-0ec8-5c959dabc266/mzaf_15065842986614268361.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/gabber-hardcore-thunderdome-classics/pl.a6da807e4db04728a4357b168ddba678",
+        "evidenceLabel": "Be Yourself Music · GABBER / HARDCORE / THUNDERDOME CLASSICS · Wo Iii (Remastered)",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "355322477",
+        "appleArtistId": "302537576",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/wo-iii-remastered/355322477",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Catscan"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:00:45.249Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/99/61/f2/9961f2b9-0083-6242-0ec8-5c959dabc266/mzaf_15065842986614268361.plus.aac.p.m4a",
+          "sha256": "814be24a7945c5031a57f3de37e0f2e3d4e8235130cc75c5c7386ed74c5e2827",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000726,
+            "pcmBytes": 10584256
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "df0b4d827bb87dd2cf6ed1b484e13d43d104ebd97f82bbfa4681b7b0164dc68a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3281542840082357,
+          "checkedAt": "2026-12-18T05:00:45.249Z",
+          "recordingId": "apple_music:355322489",
+          "artist": "Catscan",
+          "song": "Wo Iii (Remastered)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/99/61/f2/9961f2b9-0083-6242-0ec8-5c959dabc266/mzaf_15065842986614268361.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c05135360b1e22f006d6dcb1e64424387e65ee51b220f65eb61a637e9e9fd851",
+          "playbackRate": 3
+        },
+        "metadataSha256": "264ada89c45f67f881bd2271e13ee6fcd1456336e08fcb300f7d918213078076",
+        "playlist": {
+          "name": "GABBER / HARDCORE / THUNDERDOME CLASSICS",
+          "position": 15,
+          "url": "https://music.apple.com/us/song/wo-iii-remastered/355322489",
+          "observedAt": "2026-12-18T04:30:40.199Z",
+          "sha256": "aad9063dfbc5168b33665c07bbc1b8cdb8ed3ec73b37eb66c5b09c91582aaa11"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "hardcore",
+        "artist": "Enzyme X",
+        "song": "Dissonant poetry",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c7/8b/1f/c78b1f01-d95e-1ae6-a4da-afa9ad89a284/mzaf_455147637462928714.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e7/c0/4a/e7c04a3b-fdaf-9069-e4f9-9cbbc5bdd7ec/cover.jpg/600x600bb.jpg",
+        "release_date": "2004-01-01",
+        "duration_sec": "247.36",
+        "artist_genre": "hardcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/gabber-hardcore-thunderdome-classics/pl.a6da807e4db04728a4357b168ddba678",
+        "source_url": "https://music.apple.com/us/album/dissonant-poetry/1895140111?i=6763054150&uo=4",
+        "recording_id": "apple_music:6763054150",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardcore",
+        "artist": "Enzyme X",
+        "song": "Dissonant poetry",
+        "recordingUrl": "https://music.apple.com/us/album/dissonant-poetry/1895140111?i=6763054150&uo=4",
+        "recordingId": "apple_music:6763054150",
+        "provider": "apple_music",
+        "appleTrackId": "6763054150",
+        "releaseTitle": "Enzyme X 016 - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c7/8b/1f/c78b1f01-d95e-1ae6-a4da-afa9ad89a284/mzaf_455147637462928714.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/gabber-hardcore-thunderdome-classics/pl.a6da807e4db04728a4357b168ddba678",
+        "evidenceLabel": "Be Yourself Music · GABBER / HARDCORE / THUNDERDOME CLASSICS · Dissonant poetry",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1895140111",
+        "appleArtistId": "308573029",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/dissonant-poetry/1895140111",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Enzyme X"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:00:57.244Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c7/8b/1f/c78b1f01-d95e-1ae6-a4da-afa9ad89a284/mzaf_455147637462928714.plus.aac.p.m4a",
+          "sha256": "2227a676d7822b839edd7e916b830e63b6cb7ed70504dfcdde9351c47edc4c8a",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.017687,
+            "pcmBytes": 10590240
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bd8337ab80addb43556897006a29b41d2e6799a1a681f6d6ec86427d8237d50a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2290344260163653,
+          "checkedAt": "2026-12-18T05:00:57.244Z",
+          "recordingId": "apple_music:6763054150",
+          "artist": "Enzyme X",
+          "song": "Dissonant poetry",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c7/8b/1f/c78b1f01-d95e-1ae6-a4da-afa9ad89a284/mzaf_455147637462928714.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "070cde1f342c23ae344c09d2354929611a523b1e2926dd29d72e5a1e32d9adf4",
+          "playbackRate": 3
+        },
+        "metadataSha256": "264ada89c45f67f881bd2271e13ee6fcd1456336e08fcb300f7d918213078076",
+        "playlist": {
+          "name": "GABBER / HARDCORE / THUNDERDOME CLASSICS",
+          "position": 75,
+          "url": "https://music.apple.com/us/song/dissonant-poetry/6763054150",
+          "observedAt": "2026-12-18T04:30:40.199Z",
+          "sha256": "aad9063dfbc5168b33665c07bbc1b8cdb8ed3ec73b37eb66c5b09c91582aaa11"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "hardcore",
+        "artist": "Floxytek",
+        "song": "The Fugue",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/96/e2/61/96e2611d-2459-ae4d-f582-67c76a45068c/mzaf_12265010491397684917.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/60/00/53/60005374-dc29-a627-a8c6-62aee9468bca/8721466830476.png/600x600bb.jpg",
+        "release_date": "2018-12-10",
+        "duration_sec": "249.6",
+        "artist_genre": "hardcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/real-villains/1896019047?i=6765636872&uo=4",
+        "source_url": "https://music.apple.com/us/album/the-fugue/1896019047?i=6765636870&uo=4",
+        "recording_id": "apple_music:6765636870",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardcore",
+        "artist": "Floxytek",
+        "song": "The Fugue",
+        "recordingUrl": "https://music.apple.com/us/album/the-fugue/1896019047?i=6765636870&uo=4",
+        "recordingId": "apple_music:6765636870",
+        "provider": "apple_music",
+        "appleTrackId": "6765636870",
+        "releaseTitle": "Fear",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/96/e2/61/96e2611d-2459-ae4d-f582-67c76a45068c/mzaf_12265010491397684917.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/real-villains/1896019047?i=6765636872&uo=4",
+        "evidenceLabel": "Fear",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1896019047",
+        "appleArtistId": "284737648",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/the-fugue/1896019047",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Floxytek"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:32:37.842Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/96/e2/61/96e2611d-2459-ae4d-f582-67c76a45068c/mzaf_12265010491397684917.plus.aac.p.m4a",
+          "sha256": "c54b563bf9d77d5f7b9f9ae3fefa4224c62283922f02c5c035355240398c6a9c",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.01898,
+            "pcmBytes": 5299444
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bcff647c5c24a98ce459977cf85a863e09cef5ff032780c8a10c1d329c59299f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1341461599999647,
+          "checkedAt": "2026-12-18T04:32:37.842Z",
+          "recordingId": "apple_music:6765636870",
+          "artist": "Floxytek",
+          "song": "The Fugue",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/96/e2/61/96e2611d-2459-ae4d-f582-67c76a45068c/mzaf_12265010491397684917.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "06b85e26863fed84a06e409940e26de1941afdafa92480871509a6d2b18d3cf9",
+          "playbackRate": 3
+        },
+        "metadataSha256": "52d2221c451f9ef2b1d3d3edeecedb7bf34f09496f0f0d90a7d18d0b9c325e30",
+        "anchorRecordingId": "apple_music:6765636872",
+        "anchorArtistName": "Floxytek",
+        "anchorTrackName": "Real Villains"
+      }
+    },
+    {
+      "row": {
+        "style": "hardcore",
+        "artist": "Floxytek",
+        "song": "Nightmare",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bb/1e/85/bb1e8572-bf25-9618-14ca-d2db5fe79b49/mzaf_7786708590922717807.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/60/00/53/60005374-dc29-a627-a8c6-62aee9468bca/8721466830476.png/600x600bb.jpg",
+        "release_date": "2018-12-10",
+        "duration_sec": "235.2",
+        "artist_genre": "hardcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/real-villains/1896019047?i=6765636872&uo=4",
+        "source_url": "https://music.apple.com/us/album/nightmare/1896019047?i=6765636874&uo=4",
+        "recording_id": "apple_music:6765636874",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardcore",
+        "artist": "Floxytek",
+        "song": "Nightmare",
+        "recordingUrl": "https://music.apple.com/us/album/nightmare/1896019047?i=6765636874&uo=4",
+        "recordingId": "apple_music:6765636874",
+        "provider": "apple_music",
+        "appleTrackId": "6765636874",
+        "releaseTitle": "Fear",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bb/1e/85/bb1e8572-bf25-9618-14ca-d2db5fe79b49/mzaf_7786708590922717807.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/real-villains/1896019047?i=6765636872&uo=4",
+        "evidenceLabel": "Fear",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1896019047",
+        "appleArtistId": "284737648",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/nightmare/1896019047",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Floxytek"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:00:51.657Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bb/1e/85/bb1e8572-bf25-9618-14ca-d2db5fe79b49/mzaf_7786708590922717807.plus.aac.p.m4a",
+          "sha256": "1af5777022dc15e0042feeba75abc17264f5ac807e7ab1586c855b5fa56d2435",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.01288,
+            "pcmBytes": 10588544
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bcff647c5c24a98ce459977cf85a863e09cef5ff032780c8a10c1d329c59299f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3461710260017323,
+          "checkedAt": "2026-12-18T05:00:51.657Z",
+          "recordingId": "apple_music:6765636874",
+          "artist": "Floxytek",
+          "song": "Nightmare",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bb/1e/85/bb1e8572-bf25-9618-14ca-d2db5fe79b49/mzaf_7786708590922717807.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4e763b27e1b3d3ebc6eac41d97b9eabb269d141606794a3d0b03e70c6bde01f8",
+          "playbackRate": 3
+        },
+        "metadataSha256": "52d2221c451f9ef2b1d3d3edeecedb7bf34f09496f0f0d90a7d18d0b9c325e30",
+        "anchorRecordingId": "apple_music:6765636872",
+        "anchorArtistName": "Floxytek",
+        "anchorTrackName": "Real Villains"
+      }
+    },
+    {
+      "row": {
+        "style": "hardcore",
+        "artist": "Floxytek",
+        "song": "Bull Rider",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/66/d5/73/66d57362-f83d-3188-888a-6e55cf4db739/mzaf_11781892867109573756.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/60/00/53/60005374-dc29-a627-a8c6-62aee9468bca/8721466830476.png/600x600bb.jpg",
+        "release_date": "2018-05-30",
+        "duration_sec": "208.8",
+        "artist_genre": "hardcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/real-villains/1896019047?i=6765636872&uo=4",
+        "source_url": "https://music.apple.com/gb/album/bull-rider/1896019047?i=6765636875&uo=4",
+        "recording_id": "apple_music:6765636875",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardcore",
+        "artist": "Floxytek",
+        "song": "Bull Rider",
+        "recordingUrl": "https://music.apple.com/gb/album/bull-rider/1896019047?i=6765636875&uo=4",
+        "recordingId": "apple_music:6765636875",
+        "provider": "apple_music",
+        "appleTrackId": "6765636875",
+        "releaseTitle": "Fear",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/66/d5/73/66d57362-f83d-3188-888a-6e55cf4db739/mzaf_11781892867109573756.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/real-villains/1896019047?i=6765636872&uo=4",
+        "evidenceLabel": "Fear",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1896019047",
+        "appleArtistId": "284737648",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/bull-rider/1896019047",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Floxytek"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:04:54.563Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/66/d5/73/66d57362-f83d-3188-888a-6e55cf4db739/mzaf_11781892867109573756.plus.aac.p.m4a",
+          "sha256": "39cd49acc3dbb51935ce481aa0c596801b394f945c00e86d3a6d3d273c1bedd4",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.00381,
+            "pcmBytes": 10585344
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bcff647c5c24a98ce459977cf85a863e09cef5ff032780c8a10c1d329c59299f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2340466950023776,
+          "checkedAt": "2026-12-18T05:04:54.563Z",
+          "recordingId": "apple_music:6765636875",
+          "artist": "Floxytek",
+          "song": "Bull Rider",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/66/d5/73/66d57362-f83d-3188-888a-6e55cf4db739/mzaf_11781892867109573756.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7a9619b51cb9e99d246983cbb7a3395049fea5c7448414ee4dcf6c009213b574",
+          "playbackRate": 3
+        },
+        "metadataSha256": "402997320989d79c61b1c1859dfb4cd05281f344a9ce65a262d23e47ddb843a6",
+        "anchorRecordingId": "apple_music:6765636872",
+        "anchorArtistName": "Floxytek",
+        "anchorTrackName": "Real Villains"
+      }
+    },
+    {
+      "row": {
+        "style": "hardcore",
+        "artist": "Floxytek",
+        "song": "Mocking Elephant",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3d/83/f9/3d83f905-5a6e-c4e7-958f-a2df0bd26fd9/mzaf_9906437054035912599.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/60/00/53/60005374-dc29-a627-a8c6-62aee9468bca/8721466830476.png/600x600bb.jpg",
+        "release_date": "2018-12-10",
+        "duration_sec": "211.2",
+        "artist_genre": "hardcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/real-villains/1896019047?i=6765636872&uo=4",
+        "source_url": "https://music.apple.com/gb/album/mocking-elephant/1896019047?i=6765636877&uo=4",
+        "recording_id": "apple_music:6765636877",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardcore",
+        "artist": "Floxytek",
+        "song": "Mocking Elephant",
+        "recordingUrl": "https://music.apple.com/gb/album/mocking-elephant/1896019047?i=6765636877&uo=4",
+        "recordingId": "apple_music:6765636877",
+        "provider": "apple_music",
+        "appleTrackId": "6765636877",
+        "releaseTitle": "Fear",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3d/83/f9/3d83f905-5a6e-c4e7-958f-a2df0bd26fd9/mzaf_9906437054035912599.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/real-villains/1896019047?i=6765636872&uo=4",
+        "evidenceLabel": "Fear",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1896019047",
+        "appleArtistId": "284737648",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/mocking-elephant/1896019047",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Floxytek"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:08:28.886Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3d/83/f9/3d83f905-5a6e-c4e7-958f-a2df0bd26fd9/mzaf_9906437054035912599.plus.aac.p.m4a",
+          "sha256": "ed2b86638d08ee4cb22835206adb81e2011f8ef217f13e2d61422236298813a9",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.01898,
+            "pcmBytes": 10590696
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bcff647c5c24a98ce459977cf85a863e09cef5ff032780c8a10c1d329c59299f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.422046459028166,
+          "checkedAt": "2026-12-18T05:08:28.886Z",
+          "recordingId": "apple_music:6765636877",
+          "artist": "Floxytek",
+          "song": "Mocking Elephant",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3d/83/f9/3d83f905-5a6e-c4e7-958f-a2df0bd26fd9/mzaf_9906437054035912599.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "164a2224c0301282a3e90465b50fdec679c3bc65c67a5e89111d89a869223699",
+          "playbackRate": 3
+        },
+        "metadataSha256": "402997320989d79c61b1c1859dfb4cd05281f344a9ce65a262d23e47ddb843a6",
+        "anchorRecordingId": "apple_music:6765636872",
+        "anchorArtistName": "Floxytek",
+        "anchorTrackName": "Real Villains"
+      }
+    },
+    {
+      "row": {
+        "style": "hardcore",
+        "artist": "The Darkraver & DJ Vince",
+        "song": "Intelligent Hardcore",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/40/41/c4/4041c40b-4a59-9b5a-2201-828d9c2d5fa1/mzaf_11879478334437578633.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cf/38/fc/cf38fc9e-ba57-e88d-1fad-290ae43f5bbd/8715576176326_cover.jpg/600x600bb.jpg",
+        "release_date": "2008-03-10",
+        "duration_sec": "389.068",
+        "artist_genre": "hardcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/gabber-hardcore-thunderdome-classics/pl.a6da807e4db04728a4357b168ddba678",
+        "source_url": "https://music.apple.com/us/album/intelligent-hardcore/6806966530?i=6806972400&uo=4",
+        "recording_id": "apple_music:6806972400",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardcore",
+        "artist": "The Darkraver & DJ Vince",
+        "song": "Intelligent Hardcore",
+        "recordingUrl": "https://music.apple.com/us/album/intelligent-hardcore/6806966530?i=6806972400&uo=4",
+        "recordingId": "apple_music:6806972400",
+        "provider": "apple_music",
+        "appleTrackId": "6806972400",
+        "releaseTitle": "Thunderdome 25 Years Of Hardcore",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/40/41/c4/4041c40b-4a59-9b5a-2201-828d9c2d5fa1/mzaf_11879478334437578633.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/gabber-hardcore-thunderdome-classics/pl.a6da807e4db04728a4357b168ddba678",
+        "evidenceLabel": "Be Yourself Music · GABBER / HARDCORE / THUNDERDOME CLASSICS · Intelligent Hardcore",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6806966530",
+        "appleArtistId": "251704172",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/us/album/intelligent-hardcore/6806966530",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "The Darkraver & DJ Vince"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:05.632Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/40/41/c4/4041c40b-4a59-9b5a-2201-828d9c2d5fa1/mzaf_11879478334437578633.plus.aac.p.m4a",
+          "sha256": "2cfdedc8b90ce0015ccb7e517f3663b43240050753b87afd80ebef838b3838ec",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1bf85634c0e704be09539c025f4cfbda03abb8693b673ec960883a91877d5f0b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3192826369825807,
+          "checkedAt": "2026-12-18T05:01:05.632Z",
+          "recordingId": "apple_music:6806972400",
+          "artist": "The Darkraver & DJ Vince",
+          "song": "Intelligent Hardcore",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/40/41/c4/4041c40b-4a59-9b5a-2201-828d9c2d5fa1/mzaf_11879478334437578633.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2e67bc4f2a1af5c9808de83177f76653a6fc4ad4e170dca01b3f527cf8b30f05",
+          "playbackRate": 3
+        },
+        "metadataSha256": "c4f3d6e8f33678c35086cd380b4d79693426752ef26f495955c9b289954893cf",
+        "playlist": {
+          "name": "GABBER / HARDCORE / THUNDERDOME CLASSICS",
+          "position": 12,
+          "url": "https://music.apple.com/us/song/intelligent-hardcore/6806972400",
+          "observedAt": "2026-12-18T04:30:40.199Z",
+          "sha256": "aad9063dfbc5168b33665c07bbc1b8cdb8ed3ec73b37eb66c5b09c91582aaa11"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "hardcore",
+        "artist": "Dj Niel",
+        "song": "Under My Skin",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/bf/f7/9f/bff79fb8-1043-e574-cb1c-b1e3e8aa26a4/mzaf_15877271289074429782.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/e2/ba/58/e2ba58cb-135b-8d37-96c6-bb2cb1de54d0/cover_10062124.jpg/600x600bb.jpg",
+        "release_date": "2013-10-01",
+        "duration_sec": "318.955",
+        "artist_genre": "hardcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/gabber-hardcore-thunderdome-classics/pl.a6da807e4db04728a4357b168ddba678",
+        "source_url": "https://music.apple.com/us/album/under-my-skin/705903350?i=705903576&uo=4",
+        "recording_id": "apple_music:705903576",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardcore",
+        "artist": "Dj Niel",
+        "song": "Under My Skin",
+        "recordingUrl": "https://music.apple.com/us/album/under-my-skin/705903350?i=705903576&uo=4",
+        "recordingId": "apple_music:705903576",
+        "provider": "apple_music",
+        "appleTrackId": "705903576",
+        "releaseTitle": "Under My Skin - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/bf/f7/9f/bff79fb8-1043-e574-cb1c-b1e3e8aa26a4/mzaf_15877271289074429782.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/gabber-hardcore-thunderdome-classics/pl.a6da807e4db04728a4357b168ddba678",
+        "evidenceLabel": "Be Yourself Music · GABBER / HARDCORE / THUNDERDOME CLASSICS · Under My Skin",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "705903350",
+        "appleArtistId": "281733764",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/us/album/under-my-skin/705903350",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dj Niel"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:00:47.932Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/bf/f7/9f/bff79fb8-1043-e574-cb1c-b1e3e8aa26a4/mzaf_15877271289074429782.plus.aac.p.m4a",
+          "sha256": "ae98799d437f60bf55707450f5ba74855e5e7d2820ad76ff7c760d49e9c373ff",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e43f30cc6ab72a968fdae5fb4f64b2eaae0b4fbf08c45edfaf7664c58dd2e044",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1999897399890207,
+          "checkedAt": "2026-12-18T05:00:47.932Z",
+          "recordingId": "apple_music:705903576",
+          "artist": "Dj Niel",
+          "song": "Under My Skin",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/bf/f7/9f/bff79fb8-1043-e574-cb1c-b1e3e8aa26a4/mzaf_15877271289074429782.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "dea9ec5420e2e52d81482ef3ff93ad7037385af79ec3551f47ac7d5e830bc678",
+          "playbackRate": 3
+        },
+        "metadataSha256": "264ada89c45f67f881bd2271e13ee6fcd1456336e08fcb300f7d918213078076",
+        "playlist": {
+          "name": "GABBER / HARDCORE / THUNDERDOME CLASSICS",
+          "position": 17,
+          "url": "https://music.apple.com/us/song/under-my-skin/705903576",
+          "observedAt": "2026-12-18T04:30:40.199Z",
+          "sha256": "aad9063dfbc5168b33665c07bbc1b8cdb8ed3ec73b37eb66c5b09c91582aaa11"
+        }
       }
     }
   ],

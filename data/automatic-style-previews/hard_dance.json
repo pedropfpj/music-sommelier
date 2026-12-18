@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "hard_dance",
-  "checkedAt": "2026-12-18T03:24:16.186Z",
+  "checkedAt": "2026-12-18T05:15:15.087Z",
   "records": [
     {
       "row": {
@@ -2074,6 +2074,366 @@
           "receiptSha256": "98ec1fe0a83e2ef5e110ae7823bbddff3a6e8080293c67c8d744dcba5373ee37"
         },
         "metadataSha256": "24c8ff148f66297685bd31e36a513c053e4dca9def770cd9a0c98ea7f87ebf78"
+      }
+    },
+    {
+      "row": {
+        "style": "hard_dance",
+        "artist": "1200 Micrograms",
+        "song": "Rock Into the Future",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/77/83/f3/7783f3c4-52d5-6e0f-8700-caeb933ea981/mzaf_17173537056718137039.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f8/32/b0/f832b0c9-2fee-2d58-7fa8-01ad7bb2347a/859708768459_cover.jpg/600x600bb.jpg",
+        "release_date": "2008-10-30",
+        "duration_sec": "383.45",
+        "artist_genre": "hard dance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/rock-into-the-future/1533219813",
+        "source_url": "https://music.apple.com/us/album/rock-into-the-future/1533219813?i=1533220227&uo=4",
+        "recording_id": "apple_music:1533220227",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hard_dance",
+        "artist": "1200 Micrograms",
+        "song": "Rock Into the Future",
+        "recordingUrl": "https://music.apple.com/us/album/rock-into-the-future/1533219813?i=1533220227&uo=4",
+        "recordingId": "apple_music:1533220227",
+        "provider": "apple_music",
+        "appleTrackId": "1533220227",
+        "releaseTitle": "101 Hard Dance 2012 Hits",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/77/83/f3/7783f3c4-52d5-6e0f-8700-caeb933ea981/mzaf_17173537056718137039.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/rock-into-the-future/1533219813",
+        "evidenceLabel": "Apple Music · 101 Hard Dance 2012 Hits",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1533219813",
+        "appleArtistId": "122183620",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/rock-into-the-future/1533219813",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "1200 Micrograms"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:15:14.778Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/77/83/f3/7783f3c4-52d5-6e0f-8700-caeb933ea981/mzaf_17173537056718137039.plus.aac.p.m4a",
+          "sha256": "9dc122eb8cf567e5f310c09d9914167518842f6dfbdea019ea241310f01206df",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4c5d2ba74497ebb96fe20f13fd54de4bb106597681b33008e964f4210eaae6ab",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1127320369906997,
+          "checkedAt": "2026-12-18T05:15:14.778Z",
+          "recordingId": "apple_music:1533220227",
+          "artist": "1200 Micrograms",
+          "song": "Rock Into the Future",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/77/83/f3/7783f3c4-52d5-6e0f-8700-caeb933ea981/mzaf_17173537056718137039.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "fc5a8fd8d80a05c35a28c3f1e5f4f241ed259bbb373635d578c0460f77f3af4c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d35f39849a370a3ef462498553160fc449e8c521d6dbf706ac3ad97f77383bc1"
+      }
+    },
+    {
+      "row": {
+        "style": "hard_dance",
+        "artist": "OFETA",
+        "song": "Hard Dance",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/47/0b/20/470b2008-ba89-3202-be04-c8dce5ba2b40/mzaf_17052756376614666462.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/bd/97/4f/bd974fe0-9134-4372-2919-16e26b47e354/artwork.jpg/600x600bb.jpg",
+        "release_date": "2022-10-18",
+        "duration_sec": "310.204",
+        "artist_genre": "hard dance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/hard-dance/1650323528",
+        "source_url": "https://music.apple.com/us/album/hard-dance/1650323528?i=1650323529&uo=4",
+        "recording_id": "apple_music:1650323529",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hard_dance",
+        "artist": "OFETA",
+        "song": "Hard Dance",
+        "recordingUrl": "https://music.apple.com/us/album/hard-dance/1650323528?i=1650323529&uo=4",
+        "recordingId": "apple_music:1650323529",
+        "provider": "apple_music",
+        "appleTrackId": "1650323529",
+        "releaseTitle": "Hard Dance - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/47/0b/20/470b2008-ba89-3202-be04-c8dce5ba2b40/mzaf_17052756376614666462.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/hard-dance/1650323528",
+        "evidenceLabel": "Apple Music · Hard Dance - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1650323528",
+        "appleArtistId": "1542476901",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/hard-dance/1650323528",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "OFETA"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:15:07.507Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/47/0b/20/470b2008-ba89-3202-be04-c8dce5ba2b40/mzaf_17052756376614666462.plus.aac.p.m4a",
+          "sha256": "e403876ffb480781cb38b8eb452b30036b791716ba6d2ff51c73452edc1bbfe4",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bc089b2ce25e53290fae2e89ff67f66258014e504a5e08668f5b29b965cd4107",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2313778109662152,
+          "checkedAt": "2026-12-18T05:15:07.507Z",
+          "recordingId": "apple_music:1650323529",
+          "artist": "OFETA",
+          "song": "Hard Dance",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/47/0b/20/470b2008-ba89-3202-be04-c8dce5ba2b40/mzaf_17052756376614666462.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "04d3630a5e2d8f446bc69a2ced3c8d61fccdb753c48a37f9c05d58c0589b18a0",
+          "playbackRate": 3
+        },
+        "metadataSha256": "cde1b3bfee3aaf8eda7b2cc993ecccfb3e832b113db04b572d6ef49f4be3d565"
+      }
+    },
+    {
+      "row": {
+        "style": "hard_dance",
+        "artist": "Fright Rate",
+        "song": "Spinal",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/a8/1f/54/a81f54a1-d580-fe29-fcc2-810818e9755f/mzaf_7682583560798864814.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/9d/1b/48/9d1b481e-4933-b816-637e-95027083fe37/811868337661_cover.jpg/600x600bb.jpg",
+        "release_date": "2010-10-05",
+        "duration_sec": "395.947",
+        "artist_genre": "hard dance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/spinal/732997820",
+        "source_url": "https://music.apple.com/us/album/spinal/732997820?i=732999026&uo=4",
+        "recording_id": "apple_music:732999026",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hard_dance",
+        "artist": "Fright Rate",
+        "song": "Spinal",
+        "recordingUrl": "https://music.apple.com/us/album/spinal/732997820?i=732999026&uo=4",
+        "recordingId": "apple_music:732999026",
+        "provider": "apple_music",
+        "appleTrackId": "732999026",
+        "releaseTitle": "40 Top Hard Dance Hits",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/a8/1f/54/a81f54a1-d580-fe29-fcc2-810818e9755f/mzaf_7682583560798864814.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/spinal/732997820",
+        "evidenceLabel": "Apple Music · 40 Top Hard Dance Hits",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "732997820",
+        "appleArtistId": "320721248",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/spinal/732997820",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Fright Rate"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:15:15.087Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/a8/1f/54/a81f54a1-d580-fe29-fcc2-810818e9755f/mzaf_7682583560798864814.plus.aac.p.m4a",
+          "sha256": "b20afeba520ac8ccf6a86d4c4b5f0fa737a683d865d4a6a8801285ab236867ad",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5064357d49447fe20439f9cb31547606a234aebef9f22c5e21de70344864296d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2895444819869373,
+          "checkedAt": "2026-12-18T05:15:15.087Z",
+          "recordingId": "apple_music:732999026",
+          "artist": "Fright Rate",
+          "song": "Spinal",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/a8/1f/54/a81f54a1-d580-fe29-fcc2-810818e9755f/mzaf_7682583560798864814.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9c4076f7f43bffbc3644eb7c4260c959702ee52afe32b28a31a2b543bcc075bf",
+          "playbackRate": 3
+        },
+        "metadataSha256": "808bafafb4599b2c1a4d56fc66a7b02c889642bac78f35b142d1bb42df3f46ee"
+      }
+    },
+    {
+      "row": {
+        "style": "hard_dance",
+        "artist": "Psychoz",
+        "song": "Diadora",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview111/v4/fa/b2/bd/fab2bd69-86da-3ae2-656c-2381e082475d/mzaf_6919561501760619110.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/9d/1b/48/9d1b481e-4933-b816-637e-95027083fe37/811868337661_cover.jpg/600x600bb.jpg",
+        "release_date": "2010-10-12",
+        "duration_sec": "325.736",
+        "artist_genre": "hard dance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/diadora/732997820",
+        "source_url": "https://music.apple.com/gb/album/diadora/732997820?i=732999027&uo=4",
+        "recording_id": "apple_music:732999027",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hard_dance",
+        "artist": "Psychoz",
+        "song": "Diadora",
+        "recordingUrl": "https://music.apple.com/gb/album/diadora/732997820?i=732999027&uo=4",
+        "recordingId": "apple_music:732999027",
+        "provider": "apple_music",
+        "appleTrackId": "732999027",
+        "releaseTitle": "40 Top Hard Dance Hits",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview111/v4/fa/b2/bd/fab2bd69-86da-3ae2-656c-2381e082475d/mzaf_6919561501760619110.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/diadora/732997820",
+        "evidenceLabel": "Apple Music · 40 Top Hard Dance Hits",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "732997820",
+        "appleArtistId": "182243634",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/diadora/732997820",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Psychoz"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:15:14.983Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview111/v4/fa/b2/bd/fab2bd69-86da-3ae2-656c-2381e082475d/mzaf_6919561501760619110.plus.aac.p.m4a",
+          "sha256": "e997f85ba835eb768717f3e604506203fa20cfa15aeebc24aefb3cc965e028ab",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5064357d49447fe20439f9cb31547606a234aebef9f22c5e21de70344864296d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.223649195003474,
+          "checkedAt": "2026-12-18T05:15:14.983Z",
+          "recordingId": "apple_music:732999027",
+          "artist": "Psychoz",
+          "song": "Diadora",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview111/v4/fa/b2/bd/fab2bd69-86da-3ae2-656c-2381e082475d/mzaf_6919561501760619110.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "45b5640844a0f5c4cf09b3076773c42563b0fce21e88583a438863f2efff0625",
+          "playbackRate": 3
+        },
+        "metadataSha256": "2a1bb8c948bd93e60950a7c4989ab17a340b37f9bcd55c93c1e7f22a8a4ed062"
       }
     }
   ],

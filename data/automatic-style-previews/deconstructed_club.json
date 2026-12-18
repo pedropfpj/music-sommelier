@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "deconstructed_club",
-  "checkedAt": "2026-12-18T03:28:08.995Z",
+  "checkedAt": "2026-12-18T05:19:28.488Z",
   "records": [
     {
       "row": {
@@ -1928,6 +1928,2421 @@
         "anchorRecordingId": "apple_music:6819761623",
         "anchorArtistName": "RITCHRD",
         "anchorTrackName": "Got That"
+      }
+    },
+    {
+      "row": {
+        "style": "deconstructed_club",
+        "artist": "Arca",
+        "song": "Mutant",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/48/e0/1f/48e01f86-f60e-2e2a-4a2f-bfd29831f49d/mzaf_9301865164111954609.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/ff/70/0d/ff700d2c-7a0a-453d-0762-d649af6bf771/dj.imqowmqx.jpg/600x600bb.jpg",
+        "release_date": "2015-11-18",
+        "duration_sec": "447.195",
+        "artist_genre": "deconstructed club",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/alive/1049134484?i=1049134881&uo=4",
+        "source_url": "https://music.apple.com/us/album/mutant/1049134484?i=1049134882&uo=4",
+        "recording_id": "apple_music:1049134882",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deconstructed_club",
+        "artist": "Arca",
+        "song": "Mutant",
+        "recordingUrl": "https://music.apple.com/us/album/mutant/1049134484?i=1049134882&uo=4",
+        "recordingId": "apple_music:1049134882",
+        "provider": "apple_music",
+        "appleTrackId": "1049134882",
+        "releaseTitle": "Mutant",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/48/e0/1f/48e01f86-f60e-2e2a-4a2f-bfd29831f49d/mzaf_9301865164111954609.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/alive/1049134484?i=1049134881&uo=4",
+        "evidenceLabel": "Mutant",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1049134484",
+        "appleArtistId": "948498542",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/mutant/1049134484",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Arca"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:14:02.905Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/48/e0/1f/48e01f86-f60e-2e2a-4a2f-bfd29831f49d/mzaf_9301865164111954609.plus.aac.p.m4a",
+          "sha256": "368d63670c326ba76044d9648de96aa4f1d38e040592120a9f907338e49f3a06",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.003537,
+            "pcmBytes": 10585248
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ed76bbcddbb8b5c9263ba8564995e9abeb3bd8937fb88871eda2561e85d2eeb0",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.18157563998466,
+          "checkedAt": "2026-12-18T05:14:02.905Z",
+          "recordingId": "apple_music:1049134882",
+          "artist": "Arca",
+          "song": "Mutant",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/48/e0/1f/48e01f86-f60e-2e2a-4a2f-bfd29831f49d/mzaf_9301865164111954609.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2ee712a69e10984691e577789c2e08e62129c52caeb9489a0c490f735357e241",
+          "playbackRate": 3
+        },
+        "metadataSha256": "82770ebae5065c4edf34dfed8dc7995400d6c5a42de848630b6516e59733648a",
+        "anchorRecordingId": "apple_music:1049134881",
+        "anchorArtistName": "Arca",
+        "anchorTrackName": "Alive"
+      }
+    },
+    {
+      "row": {
+        "style": "deconstructed_club",
+        "artist": "Arca",
+        "song": "Vanity",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/46/c9/96/46c99689-6435-74cb-a383-356043abee64/mzaf_236824886000667362.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/ff/70/0d/ff700d2c-7a0a-453d-0762-d649af6bf771/dj.imqowmqx.jpg/600x600bb.jpg",
+        "release_date": "2015-05-31",
+        "duration_sec": "256.468",
+        "artist_genre": "deconstructed club",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/alive/1049134484?i=1049134881&uo=4",
+        "source_url": "https://music.apple.com/us/album/vanity/1049134484?i=1049134883&uo=4",
+        "recording_id": "apple_music:1049134883",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deconstructed_club",
+        "artist": "Arca",
+        "song": "Vanity",
+        "recordingUrl": "https://music.apple.com/us/album/vanity/1049134484?i=1049134883&uo=4",
+        "recordingId": "apple_music:1049134883",
+        "provider": "apple_music",
+        "appleTrackId": "1049134883",
+        "releaseTitle": "Mutant",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/46/c9/96/46c99689-6435-74cb-a383-356043abee64/mzaf_236824886000667362.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/alive/1049134484?i=1049134881&uo=4",
+        "evidenceLabel": "Mutant",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1049134484",
+        "appleArtistId": "948498542",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/vanity/1049134484",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Arca"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:15:41.733Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/46/c9/96/46c99689-6435-74cb-a383-356043abee64/mzaf_236824886000667362.plus.aac.p.m4a",
+          "sha256": "26453f38a11f8588fc5e7743644542a5d75823bd2c672b39d7086dd6ec03cc32",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.003537,
+            "pcmBytes": 10585248
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ed76bbcddbb8b5c9263ba8564995e9abeb3bd8937fb88871eda2561e85d2eeb0",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1280595949974583,
+          "checkedAt": "2026-12-18T05:15:41.733Z",
+          "recordingId": "apple_music:1049134883",
+          "artist": "Arca",
+          "song": "Vanity",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/46/c9/96/46c99689-6435-74cb-a383-356043abee64/mzaf_236824886000667362.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c24d486ac06bd7af75aa1e37485a66b58d48018bccd4844338c5d30048001c04",
+          "playbackRate": 3
+        },
+        "metadataSha256": "82770ebae5065c4edf34dfed8dc7995400d6c5a42de848630b6516e59733648a",
+        "anchorRecordingId": "apple_music:1049134881",
+        "anchorArtistName": "Arca",
+        "anchorTrackName": "Alive"
+      }
+    },
+    {
+      "row": {
+        "style": "deconstructed_club",
+        "artist": "Arca",
+        "song": "Sinner",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/dd/b5/3d/ddb53dc1-e47b-92b1-6360-704b8dc2caf9/mzaf_9546955055330186142.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/ff/70/0d/ff700d2c-7a0a-453d-0762-d649af6bf771/dj.imqowmqx.jpg/600x600bb.jpg",
+        "release_date": "2015-11-18",
+        "duration_sec": "215.971",
+        "artist_genre": "deconstructed club",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/alive/1049134484?i=1049134881&uo=4",
+        "source_url": "https://music.apple.com/us/album/sinner/1049134484?i=1049134884&uo=4",
+        "recording_id": "apple_music:1049134884",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deconstructed_club",
+        "artist": "Arca",
+        "song": "Sinner",
+        "recordingUrl": "https://music.apple.com/us/album/sinner/1049134484?i=1049134884&uo=4",
+        "recordingId": "apple_music:1049134884",
+        "provider": "apple_music",
+        "appleTrackId": "1049134884",
+        "releaseTitle": "Mutant",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/dd/b5/3d/ddb53dc1-e47b-92b1-6360-704b8dc2caf9/mzaf_9546955055330186142.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/alive/1049134484?i=1049134881&uo=4",
+        "evidenceLabel": "Mutant",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1049134484",
+        "appleArtistId": "948498542",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/sinner/1049134484",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Arca"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:18:31.147Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/dd/b5/3d/ddb53dc1-e47b-92b1-6360-704b8dc2caf9/mzaf_9546955055330186142.plus.aac.p.m4a",
+          "sha256": "fdf07438c2407edbe030405581de64e30b41af86f8464790186b3de1a24bfd57",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.003537,
+            "pcmBytes": 10585248
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ed76bbcddbb8b5c9263ba8564995e9abeb3bd8937fb88871eda2561e85d2eeb0",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2076290080087806,
+          "checkedAt": "2026-12-18T05:18:31.147Z",
+          "recordingId": "apple_music:1049134884",
+          "artist": "Arca",
+          "song": "Sinner",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/dd/b5/3d/ddb53dc1-e47b-92b1-6360-704b8dc2caf9/mzaf_9546955055330186142.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d69350e4b251d946780dc932e28112acaf5cb5fc29f4c508781cb4479a7ac37e",
+          "playbackRate": 3
+        },
+        "metadataSha256": "82770ebae5065c4edf34dfed8dc7995400d6c5a42de848630b6516e59733648a",
+        "anchorRecordingId": "apple_music:1049134881",
+        "anchorArtistName": "Arca",
+        "anchorTrackName": "Alive"
+      }
+    },
+    {
+      "row": {
+        "style": "deconstructed_club",
+        "artist": "Lotic",
+        "song": "Solace",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/48/2b/59/482b5917-f023-1854-7783-d7079bff53a3/mzaf_4811331174226708324.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/7b/6a/77/7b6a7746-47f8-b549-3ac0-a1a194e9205e/656605373362.png/600x600bb.jpg",
+        "release_date": "2018-07-13",
+        "duration_sec": "278.0",
+        "artist_genre": "deconstructed club",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/hunted/1371012650?i=1371012668&uo=4",
+        "source_url": "https://music.apple.com/us/album/solace/1371012650?i=1371012888&uo=4",
+        "recording_id": "apple_music:1371012888",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deconstructed_club",
+        "artist": "Lotic",
+        "song": "Solace",
+        "recordingUrl": "https://music.apple.com/us/album/solace/1371012650?i=1371012888&uo=4",
+        "recordingId": "apple_music:1371012888",
+        "provider": "apple_music",
+        "appleTrackId": "1371012888",
+        "releaseTitle": "Power",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/48/2b/59/482b5917-f023-1854-7783-d7079bff53a3/mzaf_4811331174226708324.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/hunted/1371012650?i=1371012668&uo=4",
+        "evidenceLabel": "Power",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1371012650",
+        "appleArtistId": "524504963",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/solace/1371012650",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Lotic"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:28:04.305Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/48/2b/59/482b5917-f023-1854-7783-d7079bff53a3/mzaf_4811331174226708324.plus.aac.p.m4a",
+          "sha256": "09675f71c7a1f988a03cb793ac299e31d7df7e8dd042b7dbec9788180f66db1e",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9ff3aa35bdf64bc56b3d07638bc23e5b47289dd04b2e518afeab0482f75c47ef",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2673188473110866,
+          "checkedAt": "2026-12-18T04:28:04.305Z",
+          "recordingId": "apple_music:1371012888",
+          "artist": "Lotic",
+          "song": "Solace",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/48/2b/59/482b5917-f023-1854-7783-d7079bff53a3/mzaf_4811331174226708324.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "cc11e29c2e23a7af155c4edbd9b599712f8f5147484e6db8da6d8588601209f4",
+          "playbackRate": 2
+        },
+        "metadataSha256": "1f0a94d5849e7621920240fddfba3fea64db306e474a7c743e28796f17ad1e99",
+        "anchorRecordingId": "apple_music:1371012668",
+        "anchorArtistName": "Lotic",
+        "anchorTrackName": "Hunted"
+      }
+    },
+    {
+      "row": {
+        "style": "deconstructed_club",
+        "artist": "Arca",
+        "song": "Prada",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a0/9b/7c/a09b7c83-198c-1baa-17cc-d07818283fa8/mzaf_8992906559090727520.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3c/9e/3d/3c9e3d3a-23a9-7d8a-8f75-3cdde42945b1/191404121252.png/600x600bb.jpg",
+        "release_date": "2021-11-03",
+        "duration_sec": "163.348",
+        "artist_genre": "deconstructed club",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/rakata/1585538713?i=1585538720&uo=4",
+        "source_url": "https://music.apple.com/us/album/prada/1585538713?i=1585538716&uo=4",
+        "recording_id": "apple_music:1585538716",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deconstructed_club",
+        "artist": "Arca",
+        "song": "Prada",
+        "recordingUrl": "https://music.apple.com/us/album/prada/1585538713?i=1585538716&uo=4",
+        "recordingId": "apple_music:1585538716",
+        "provider": "apple_music",
+        "appleTrackId": "1585538716",
+        "releaseTitle": "KICK ii",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a0/9b/7c/a09b7c83-198c-1baa-17cc-d07818283fa8/mzaf_8992906559090727520.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/rakata/1585538713?i=1585538720&uo=4",
+        "evidenceLabel": "KICK ii",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1585538713",
+        "appleArtistId": "948498542",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/prada/1585538713",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Arca"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:11:41.314Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a0/9b/7c/a09b7c83-198c-1baa-17cc-d07818283fa8/mzaf_8992906559090727520.plus.aac.p.m4a",
+          "sha256": "4bc9184f1d4f2ac75b4d69bf75c6dae02b98bf4e8d9e12398ef8091d5b5cbbd4",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.006803,
+            "pcmBytes": 10586400
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ec37ff94a253f689667e1ad484d655d1c14780aab40c4c94402ccb8165d7a184",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.4075923430161983,
+          "checkedAt": "2026-12-18T05:11:41.314Z",
+          "recordingId": "apple_music:1585538716",
+          "artist": "Arca",
+          "song": "Prada",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a0/9b/7c/a09b7c83-198c-1baa-17cc-d07818283fa8/mzaf_8992906559090727520.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a3feaa835c61804070b07d0efd3234de2c54b362bba4f5a0ec57c735a8097f83",
+          "playbackRate": 3
+        },
+        "metadataSha256": "82770ebae5065c4edf34dfed8dc7995400d6c5a42de848630b6516e59733648a",
+        "anchorRecordingId": "apple_music:1585538720",
+        "anchorArtistName": "Arca",
+        "anchorTrackName": "Rakata"
+      }
+    },
+    {
+      "row": {
+        "style": "deconstructed_club",
+        "artist": "Arca",
+        "song": "Tiro",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a7/63/cd/a763cd00-ef9d-6e83-5839-b7936fb97e94/mzaf_1206305788343011669.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3c/9e/3d/3c9e3d3a-23a9-7d8a-8f75-3cdde42945b1/191404121252.png/600x600bb.jpg",
+        "release_date": "2021-11-30",
+        "duration_sec": "138.631",
+        "artist_genre": "deconstructed club",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/rakata/1585538713?i=1585538720&uo=4",
+        "source_url": "https://music.apple.com/us/album/tiro/1585538713?i=1585538721&uo=4",
+        "recording_id": "apple_music:1585538721",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deconstructed_club",
+        "artist": "Arca",
+        "song": "Tiro",
+        "recordingUrl": "https://music.apple.com/us/album/tiro/1585538713?i=1585538721&uo=4",
+        "recordingId": "apple_music:1585538721",
+        "provider": "apple_music",
+        "appleTrackId": "1585538721",
+        "releaseTitle": "KICK ii",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a7/63/cd/a763cd00-ef9d-6e83-5839-b7936fb97e94/mzaf_1206305788343011669.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/rakata/1585538713?i=1585538720&uo=4",
+        "evidenceLabel": "KICK ii",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1585538713",
+        "appleArtistId": "948498542",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/tiro/1585538713",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Arca"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:17:14.919Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a7/63/cd/a763cd00-ef9d-6e83-5839-b7936fb97e94/mzaf_1206305788343011669.plus.aac.p.m4a",
+          "sha256": "2422c3a3f9aee4f9cb0605c2871e45deee520c14cdfa1a1e4f0f9ed714cb0450",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.009887,
+            "pcmBytes": 10587488
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ec37ff94a253f689667e1ad484d655d1c14780aab40c4c94402ccb8165d7a184",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.367960383961012,
+          "checkedAt": "2026-12-18T05:17:14.919Z",
+          "recordingId": "apple_music:1585538721",
+          "artist": "Arca",
+          "song": "Tiro",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a7/63/cd/a763cd00-ef9d-6e83-5839-b7936fb97e94/mzaf_1206305788343011669.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a0ff579065347e802853b831b52c9cba865767e341b552800eea78f731d83734",
+          "playbackRate": 3
+        },
+        "metadataSha256": "82770ebae5065c4edf34dfed8dc7995400d6c5a42de848630b6516e59733648a",
+        "anchorRecordingId": "apple_music:1585538720",
+        "anchorArtistName": "Arca",
+        "anchorTrackName": "Rakata"
+      }
+    },
+    {
+      "row": {
+        "style": "deconstructed_club",
+        "artist": "Arca",
+        "song": "Luna Llena",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0c/a1/e8/0ca1e83a-d0d8-8aff-06f4-e5c9ca7cd40d/mzaf_2810365356865714859.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3c/9e/3d/3c9e3d3a-23a9-7d8a-8f75-3cdde42945b1/191404121252.png/600x600bb.jpg",
+        "release_date": "2021-11-30",
+        "duration_sec": "199.0",
+        "artist_genre": "deconstructed club",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/rakata/1585538713?i=1585538720&uo=4",
+        "source_url": "https://music.apple.com/us/album/luna-llena/1585538713?i=1585538722&uo=4",
+        "recording_id": "apple_music:1585538722",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deconstructed_club",
+        "artist": "Arca",
+        "song": "Luna Llena",
+        "recordingUrl": "https://music.apple.com/us/album/luna-llena/1585538713?i=1585538722&uo=4",
+        "recordingId": "apple_music:1585538722",
+        "provider": "apple_music",
+        "appleTrackId": "1585538722",
+        "releaseTitle": "KICK ii",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0c/a1/e8/0ca1e83a-d0d8-8aff-06f4-e5c9ca7cd40d/mzaf_2810365356865714859.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/rakata/1585538713?i=1585538720&uo=4",
+        "evidenceLabel": "KICK ii",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1585538713",
+        "appleArtistId": "948498542",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/luna-llena/1585538713",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Arca"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:19:28.488Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0c/a1/e8/0ca1e83a-d0d8-8aff-06f4-e5c9ca7cd40d/mzaf_2810365356865714859.plus.aac.p.m4a",
+          "sha256": "9f1769d8466e10c9f7493fd1bd1a3cdfd9788ca6f57fb1ce254e34704f31b09b",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.007982,
+            "pcmBytes": 10586816
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ec37ff94a253f689667e1ad484d655d1c14780aab40c4c94402ccb8165d7a184",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.261505895999511,
+          "checkedAt": "2026-12-18T05:19:28.488Z",
+          "recordingId": "apple_music:1585538722",
+          "artist": "Arca",
+          "song": "Luna Llena",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0c/a1/e8/0ca1e83a-d0d8-8aff-06f4-e5c9ca7cd40d/mzaf_2810365356865714859.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "afa381c5666854a57c374ed2359a0e2ef6d4775aa91d973b961a0701e9b47296",
+          "playbackRate": 3
+        },
+        "metadataSha256": "82770ebae5065c4edf34dfed8dc7995400d6c5a42de848630b6516e59733648a",
+        "anchorRecordingId": "apple_music:1585538720",
+        "anchorArtistName": "Arca",
+        "anchorTrackName": "Rakata"
+      }
+    },
+    {
+      "row": {
+        "style": "deconstructed_club",
+        "artist": "Neukrapsio",
+        "song": "Deconstructed Club",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/be/42/03/be4203fd-344c-f97a-8c34-22a7af8ef90b/mzaf_2675976750662741217.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/92/c6/6f/92c66ffc-10d8-3698-81e9-f9cfb88bbbe5/99d0d6c4-fc34-4878-ac87-fcd2af1bf03c.jpg/600x600bb.jpg",
+        "release_date": "2022-05-20",
+        "duration_sec": "138.8",
+        "artist_genre": "deconstructed club",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/deconstructed-club/1687806867",
+        "source_url": "https://music.apple.com/us/album/deconstructed-club/1687806867?i=1687806868&uo=4",
+        "recording_id": "apple_music:1687806868",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deconstructed_club",
+        "artist": "Neukrapsio",
+        "song": "Deconstructed Club",
+        "recordingUrl": "https://music.apple.com/us/album/deconstructed-club/1687806867?i=1687806868&uo=4",
+        "recordingId": "apple_music:1687806868",
+        "provider": "apple_music",
+        "appleTrackId": "1687806868",
+        "releaseTitle": "Deconstructed Club - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/be/42/03/be4203fd-344c-f97a-8c34-22a7af8ef90b/mzaf_2675976750662741217.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/deconstructed-club/1687806867",
+        "evidenceLabel": "Apple Music · Deconstructed Club - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1687806867",
+        "appleArtistId": "1441519857",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/deconstructed-club/1687806867",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Neukrapsio"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:11:27.987Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/be/42/03/be4203fd-344c-f97a-8c34-22a7af8ef90b/mzaf_2675976750662741217.plus.aac.p.m4a",
+          "sha256": "ff096292a85697e5d20ada345e2a3b0dff12f6663b8360d6354f42732a3967a6",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4d32d811912fb80fdf560779cc4c09e9d3915d6654f8e52245f46b33ea460e7a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1481124940345353,
+          "checkedAt": "2026-12-18T05:11:27.987Z",
+          "recordingId": "apple_music:1687806868",
+          "artist": "Neukrapsio",
+          "song": "Deconstructed Club",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/be/42/03/be4203fd-344c-f97a-8c34-22a7af8ef90b/mzaf_2675976750662741217.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "48da5686968e46fef43cfda5def6c75886b1b6c0d53968d62120f302fec10399",
+          "playbackRate": 3
+        },
+        "metadataSha256": "57424bb9d27f4f045afb047aa5039d8a3da1ebfa5391b3b40a646c91d97196f9"
+      }
+    },
+    {
+      "row": {
+        "style": "deconstructed_club",
+        "artist": "Rabit",
+        "song": "Fetal",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9f/bc/8a/9fbc8af8-e6b6-55cf-cdf5-ec22468758d5/mzaf_9559641234063198085.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e6/a6/34/e6a634ab-2a69-7570-ff8c-85974dadc381/5056688853266.png/600x600bb.jpg",
+        "release_date": "2015-10-30",
+        "duration_sec": "215.48",
+        "artist_genre": "deconstructed club",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/glass-harp-interlude/1849366606?i=1849366707&uo=4",
+        "source_url": "https://music.apple.com/br/album/fetal/1849366606?i=1849366609&uo=4",
+        "recording_id": "apple_music:1849366609",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deconstructed_club",
+        "artist": "Rabit",
+        "song": "Fetal",
+        "recordingUrl": "https://music.apple.com/br/album/fetal/1849366606?i=1849366609&uo=4",
+        "recordingId": "apple_music:1849366609",
+        "provider": "apple_music",
+        "appleTrackId": "1849366609",
+        "releaseTitle": "Communion (Decennium Edition)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9f/bc/8a/9fbc8af8-e6b6-55cf-cdf5-ec22468758d5/mzaf_9559641234063198085.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/glass-harp-interlude/1849366606?i=1849366707&uo=4",
+        "evidenceLabel": "Communion (Decennium Edition)",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1849366606",
+        "appleArtistId": "1499159282",
+        "applePrimaryGenre": "Industrial",
+        "metadataUrl": "https://music.apple.com/br/album/fetal/1849366606",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Rabit"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:38.429Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9f/bc/8a/9fbc8af8-e6b6-55cf-cdf5-ec22468758d5/mzaf_9559641234063198085.plus.aac.p.m4a",
+          "sha256": "37bff43491e3a362da6491b60cc83ab1fdd29d93697b714521a0d50ad60f4357",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5ccfa6caf62b89693bdcf282fec3eafd0dd10fcae6eb0f642c3f7c86c12defe7",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.26690260399486,
+          "checkedAt": "2026-12-18T04:59:38.429Z",
+          "recordingId": "apple_music:1849366609",
+          "artist": "Rabit",
+          "song": "Fetal",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9f/bc/8a/9fbc8af8-e6b6-55cf-cdf5-ec22468758d5/mzaf_9559641234063198085.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "757b78aa72a4d686edbfbe2b44cd39f077276fb38b04a40dd19b97be2d1bd3d3",
+          "playbackRate": 3
+        },
+        "metadataSha256": "47cc3f267eb35695711877e3b87b5d2d036cfabe9f4ddbdc3ff345ad50a8b958",
+        "anchorRecordingId": "apple_music:1849366707",
+        "anchorArtistName": "Rabit",
+        "anchorTrackName": "Glass Harp Interlude"
+      }
+    },
+    {
+      "row": {
+        "style": "deconstructed_club",
+        "artist": "Rabit",
+        "song": "Artemis",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a0/a9/d0/a0a9d07d-c65a-f225-d59c-e3ab78de6a84/mzaf_9085682232933664666.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e6/a6/34/e6a634ab-2a69-7570-ff8c-85974dadc381/5056688853266.png/600x600bb.jpg",
+        "release_date": "2015-10-30",
+        "duration_sec": "160.196",
+        "artist_genre": "deconstructed club",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/glass-harp-interlude/1849366606?i=1849366707&uo=4",
+        "source_url": "https://music.apple.com/br/album/artemis/1849366606?i=1849366610&uo=4",
+        "recording_id": "apple_music:1849366610",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deconstructed_club",
+        "artist": "Rabit",
+        "song": "Artemis",
+        "recordingUrl": "https://music.apple.com/br/album/artemis/1849366606?i=1849366610&uo=4",
+        "recordingId": "apple_music:1849366610",
+        "provider": "apple_music",
+        "appleTrackId": "1849366610",
+        "releaseTitle": "Communion (Decennium Edition)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a0/a9/d0/a0a9d07d-c65a-f225-d59c-e3ab78de6a84/mzaf_9085682232933664666.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/glass-harp-interlude/1849366606?i=1849366707&uo=4",
+        "evidenceLabel": "Communion (Decennium Edition)",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1849366606",
+        "appleArtistId": "1499159282",
+        "applePrimaryGenre": "Industrial",
+        "metadataUrl": "https://music.apple.com/br/album/artemis/1849366606",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Rabit"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:07:14.669Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a0/a9/d0/a0a9d07d-c65a-f225-d59c-e3ab78de6a84/mzaf_9085682232933664666.plus.aac.p.m4a",
+          "sha256": "2e3e7767dea984d30a1896c75a7671b4901b2dcaeee933f4f6d8a88f40db01ed",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5ccfa6caf62b89693bdcf282fec3eafd0dd10fcae6eb0f642c3f7c86c12defe7",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1851431089707787,
+          "checkedAt": "2026-12-18T05:07:14.669Z",
+          "recordingId": "apple_music:1849366610",
+          "artist": "Rabit",
+          "song": "Artemis",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a0/a9/d0/a0a9d07d-c65a-f225-d59c-e3ab78de6a84/mzaf_9085682232933664666.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1bb8ef252609d9fed3a94daee824e01a8fe710b782ec4d48f67d9c370ede2f13",
+          "playbackRate": 3
+        },
+        "metadataSha256": "47cc3f267eb35695711877e3b87b5d2d036cfabe9f4ddbdc3ff345ad50a8b958",
+        "anchorRecordingId": "apple_music:1849366707",
+        "anchorArtistName": "Rabit",
+        "anchorTrackName": "Glass Harp Interlude"
+      }
+    },
+    {
+      "row": {
+        "style": "deconstructed_club",
+        "artist": "Rabit",
+        "song": "Flesh Covers the Bone",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/42/51/8e/42518e2c-8681-06db-6d3d-53392d065c72/mzaf_17016912861350016495.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e6/a6/34/e6a634ab-2a69-7570-ff8c-85974dadc381/5056688853266.png/600x600bb.jpg",
+        "release_date": "2015-10-30",
+        "duration_sec": "137.274",
+        "artist_genre": "deconstructed club",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/glass-harp-interlude/1849366606?i=1849366707&uo=4",
+        "source_url": "https://music.apple.com/br/album/flesh-covers-the-bone/1849366606?i=1849366613&uo=4",
+        "recording_id": "apple_music:1849366613",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deconstructed_club",
+        "artist": "Rabit",
+        "song": "Flesh Covers the Bone",
+        "recordingUrl": "https://music.apple.com/br/album/flesh-covers-the-bone/1849366606?i=1849366613&uo=4",
+        "recordingId": "apple_music:1849366613",
+        "provider": "apple_music",
+        "appleTrackId": "1849366613",
+        "releaseTitle": "Communion (Decennium Edition)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/42/51/8e/42518e2c-8681-06db-6d3d-53392d065c72/mzaf_17016912861350016495.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/glass-harp-interlude/1849366606?i=1849366707&uo=4",
+        "evidenceLabel": "Communion (Decennium Edition)",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1849366606",
+        "appleArtistId": "1499159282",
+        "applePrimaryGenre": "Industrial",
+        "metadataUrl": "https://music.apple.com/br/album/flesh-covers-the-bone/1849366606",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Rabit"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:14:05.482Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/42/51/8e/42518e2c-8681-06db-6d3d-53392d065c72/mzaf_17016912861350016495.plus.aac.p.m4a",
+          "sha256": "51b6da9e54a6b50c61344bca0ac3d97c8bb950526f93f8d2ec25441d8b2d08a4",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5ccfa6caf62b89693bdcf282fec3eafd0dd10fcae6eb0f642c3f7c86c12defe7",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.171612925003008,
+          "checkedAt": "2026-12-18T05:14:05.482Z",
+          "recordingId": "apple_music:1849366613",
+          "artist": "Rabit",
+          "song": "Flesh Covers the Bone",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/42/51/8e/42518e2c-8681-06db-6d3d-53392d065c72/mzaf_17016912861350016495.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "dafb2cb1e9ff67a7d5c820d24621259c88a00a4bdcf685d1bc2994895838d8b7",
+          "playbackRate": 3
+        },
+        "metadataSha256": "47cc3f267eb35695711877e3b87b5d2d036cfabe9f4ddbdc3ff345ad50a8b958",
+        "anchorRecordingId": "apple_music:1849366707",
+        "anchorArtistName": "Rabit",
+        "anchorTrackName": "Glass Harp Interlude"
+      }
+    },
+    {
+      "row": {
+        "style": "deconstructed_club",
+        "artist": "Rabit",
+        "song": "Pandemic",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/29/35/f9/2935f979-7833-c4fe-4a57-a1cb19db5f5f/mzaf_6524645777067210192.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e6/a6/34/e6a634ab-2a69-7570-ff8c-85974dadc381/5056688853266.png/600x600bb.jpg",
+        "release_date": "2015-10-30",
+        "duration_sec": "204.593",
+        "artist_genre": "deconstructed club",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/glass-harp-interlude/1849366606?i=1849366707&uo=4",
+        "source_url": "https://music.apple.com/br/album/pandemic/1849366606?i=1849366614&uo=4",
+        "recording_id": "apple_music:1849366614",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deconstructed_club",
+        "artist": "Rabit",
+        "song": "Pandemic",
+        "recordingUrl": "https://music.apple.com/br/album/pandemic/1849366606?i=1849366614&uo=4",
+        "recordingId": "apple_music:1849366614",
+        "provider": "apple_music",
+        "appleTrackId": "1849366614",
+        "releaseTitle": "Communion (Decennium Edition)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/29/35/f9/2935f979-7833-c4fe-4a57-a1cb19db5f5f/mzaf_6524645777067210192.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/glass-harp-interlude/1849366606?i=1849366707&uo=4",
+        "evidenceLabel": "Communion (Decennium Edition)",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1849366606",
+        "appleArtistId": "1499159282",
+        "applePrimaryGenre": "Industrial",
+        "metadataUrl": "https://music.apple.com/br/album/pandemic/1849366606",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Rabit"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:15:43.517Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/29/35/f9/2935f979-7833-c4fe-4a57-a1cb19db5f5f/mzaf_6524645777067210192.plus.aac.p.m4a",
+          "sha256": "97fd9f600bbc7bd2f54132dc8636fbbe9f112de650f7663a2e331d9b4c14df15",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5ccfa6caf62b89693bdcf282fec3eafd0dd10fcae6eb0f642c3f7c86c12defe7",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.123995176983723,
+          "checkedAt": "2026-12-18T05:15:43.517Z",
+          "recordingId": "apple_music:1849366614",
+          "artist": "Rabit",
+          "song": "Pandemic",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/29/35/f9/2935f979-7833-c4fe-4a57-a1cb19db5f5f/mzaf_6524645777067210192.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "43a79fa6973c733183586ac6acfa15ed1dc370c95af67b003c064cbe54baecb5",
+          "playbackRate": 3
+        },
+        "metadataSha256": "47cc3f267eb35695711877e3b87b5d2d036cfabe9f4ddbdc3ff345ad50a8b958",
+        "anchorRecordingId": "apple_music:1849366707",
+        "anchorArtistName": "Rabit",
+        "anchorTrackName": "Glass Harp Interlude"
+      }
+    },
+    {
+      "row": {
+        "style": "deconstructed_club",
+        "artist": "Rabit",
+        "song": "Burnerz",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/74/e9/87/74e98713-8752-b14e-4574-8827cb1ec89d/mzaf_13018064235681565458.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e6/a6/34/e6a634ab-2a69-7570-ff8c-85974dadc381/5056688853266.png/600x600bb.jpg",
+        "release_date": "2015-10-30",
+        "duration_sec": "199.313",
+        "artist_genre": "deconstructed club",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/glass-harp-interlude/1849366606?i=1849366707&uo=4",
+        "source_url": "https://music.apple.com/br/album/burnerz/1849366606?i=1849366706&uo=4",
+        "recording_id": "apple_music:1849366706",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deconstructed_club",
+        "artist": "Rabit",
+        "song": "Burnerz",
+        "recordingUrl": "https://music.apple.com/br/album/burnerz/1849366606?i=1849366706&uo=4",
+        "recordingId": "apple_music:1849366706",
+        "provider": "apple_music",
+        "appleTrackId": "1849366706",
+        "releaseTitle": "Communion (Decennium Edition)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/74/e9/87/74e98713-8752-b14e-4574-8827cb1ec89d/mzaf_13018064235681565458.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/glass-harp-interlude/1849366606?i=1849366707&uo=4",
+        "evidenceLabel": "Communion (Decennium Edition)",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1849366606",
+        "appleArtistId": "1499159282",
+        "applePrimaryGenre": "Industrial",
+        "metadataUrl": "https://music.apple.com/br/album/burnerz/1849366606",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Rabit"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:17:17.492Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/74/e9/87/74e98713-8752-b14e-4574-8827cb1ec89d/mzaf_13018064235681565458.plus.aac.p.m4a",
+          "sha256": "9b212762b5b2f8430168bcf2def42a934e83019d865cdf10dd9894206c629634",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5ccfa6caf62b89693bdcf282fec3eafd0dd10fcae6eb0f642c3f7c86c12defe7",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.392481957016448,
+          "checkedAt": "2026-12-18T05:17:17.492Z",
+          "recordingId": "apple_music:1849366706",
+          "artist": "Rabit",
+          "song": "Burnerz",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/74/e9/87/74e98713-8752-b14e-4574-8827cb1ec89d/mzaf_13018064235681565458.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "848f5ec89aff67635a4abe0f773d772bc95ffa28ec15f240db6e8348d6377cd2",
+          "playbackRate": 3
+        },
+        "metadataSha256": "47cc3f267eb35695711877e3b87b5d2d036cfabe9f4ddbdc3ff345ad50a8b958",
+        "anchorRecordingId": "apple_music:1849366707",
+        "anchorArtistName": "Rabit",
+        "anchorTrackName": "Glass Harp Interlude"
+      }
+    },
+    {
+      "row": {
+        "style": "deconstructed_club",
+        "artist": "Rabit",
+        "song": "Black Gates",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/25/cd/49/25cd496b-29f4-f164-0c76-d94cf743eec8/mzaf_9023434566434902864.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e6/a6/34/e6a634ab-2a69-7570-ff8c-85974dadc381/5056688853266.png/600x600bb.jpg",
+        "release_date": "2015-10-30",
+        "duration_sec": "196.929",
+        "artist_genre": "deconstructed club",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/glass-harp-interlude/1849366606?i=1849366707&uo=4",
+        "source_url": "https://music.apple.com/br/album/black-gates/1849366606?i=1849366709&uo=4",
+        "recording_id": "apple_music:1849366709",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deconstructed_club",
+        "artist": "Rabit",
+        "song": "Black Gates",
+        "recordingUrl": "https://music.apple.com/br/album/black-gates/1849366606?i=1849366709&uo=4",
+        "recordingId": "apple_music:1849366709",
+        "provider": "apple_music",
+        "appleTrackId": "1849366709",
+        "releaseTitle": "Communion (Decennium Edition)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/25/cd/49/25cd496b-29f4-f164-0c76-d94cf743eec8/mzaf_9023434566434902864.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/glass-harp-interlude/1849366606?i=1849366707&uo=4",
+        "evidenceLabel": "Communion (Decennium Edition)",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1849366606",
+        "appleArtistId": "1499159282",
+        "applePrimaryGenre": "Industrial",
+        "metadataUrl": "https://music.apple.com/br/album/black-gates/1849366606",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Rabit"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:18:31.594Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/25/cd/49/25cd496b-29f4-f164-0c76-d94cf743eec8/mzaf_9023434566434902864.plus.aac.p.m4a",
+          "sha256": "1c6e6fa644ccdda278db49c4a17867c6a97422fe3a3789a04eb0a773dc43ed7f",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5ccfa6caf62b89693bdcf282fec3eafd0dd10fcae6eb0f642c3f7c86c12defe7",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.271702179973836,
+          "checkedAt": "2026-12-18T05:18:31.594Z",
+          "recordingId": "apple_music:1849366709",
+          "artist": "Rabit",
+          "song": "Black Gates",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/25/cd/49/25cd496b-29f4-f164-0c76-d94cf743eec8/mzaf_9023434566434902864.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "676dcc32a9504e9202477e2e8e5ea2246139fa9e41cf1c9265971fc5d78c1c88",
+          "playbackRate": 3
+        },
+        "metadataSha256": "47cc3f267eb35695711877e3b87b5d2d036cfabe9f4ddbdc3ff345ad50a8b958",
+        "anchorRecordingId": "apple_music:1849366707",
+        "anchorArtistName": "Rabit",
+        "anchorTrackName": "Glass Harp Interlude"
+      }
+    },
+    {
+      "row": {
+        "style": "deconstructed_club",
+        "artist": "Rabit",
+        "song": "Lostfile2",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6b/1d/a0/6b1da0ce-df77-d1b1-a635-8fd1fb592e44/mzaf_7146702501035510066.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e6/a6/34/e6a634ab-2a69-7570-ff8c-85974dadc381/5056688853266.png/600x600bb.jpg",
+        "release_date": "2025-10-30",
+        "duration_sec": "219.494",
+        "artist_genre": "deconstructed club",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/glass-harp-interlude/1849366606?i=1849366707&uo=4",
+        "source_url": "https://music.apple.com/br/album/lostfile2/1849366606?i=1849366712&uo=4",
+        "recording_id": "apple_music:1849366712",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deconstructed_club",
+        "artist": "Rabit",
+        "song": "Lostfile2",
+        "recordingUrl": "https://music.apple.com/br/album/lostfile2/1849366606?i=1849366712&uo=4",
+        "recordingId": "apple_music:1849366712",
+        "provider": "apple_music",
+        "appleTrackId": "1849366712",
+        "releaseTitle": "Communion (Decennium Edition)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6b/1d/a0/6b1da0ce-df77-d1b1-a635-8fd1fb592e44/mzaf_7146702501035510066.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/glass-harp-interlude/1849366606?i=1849366707&uo=4",
+        "evidenceLabel": "Communion (Decennium Edition)",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1849366606",
+        "appleArtistId": "1499159282",
+        "applePrimaryGenre": "Industrial",
+        "metadataUrl": "https://music.apple.com/br/album/lostfile2/1849366606",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Rabit"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:28:09.489Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6b/1d/a0/6b1da0ce-df77-d1b1-a635-8fd1fb592e44/mzaf_7146702501035510066.plus.aac.p.m4a",
+          "sha256": "582f66d9fad745ccc4b4414516c208759718009d03dbc55ece113cee68181ed0",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5ccfa6caf62b89693bdcf282fec3eafd0dd10fcae6eb0f642c3f7c86c12defe7",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1898323386603313,
+          "checkedAt": "2026-12-18T04:28:09.489Z",
+          "recordingId": "apple_music:1849366712",
+          "artist": "Rabit",
+          "song": "Lostfile2",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6b/1d/a0/6b1da0ce-df77-d1b1-a635-8fd1fb592e44/mzaf_7146702501035510066.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3d25f4785217a56b1b20b5919d2dd4158c2adaeca5199d30da13a85d8fe11171",
+          "playbackRate": 2
+        },
+        "metadataSha256": "47cc3f267eb35695711877e3b87b5d2d036cfabe9f4ddbdc3ff345ad50a8b958",
+        "anchorRecordingId": "apple_music:1849366707",
+        "anchorArtistName": "Rabit",
+        "anchorTrackName": "Glass Harp Interlude"
+      }
+    },
+    {
+      "row": {
+        "style": "deconstructed_club",
+        "artist": "Rabit",
+        "song": "The Daughter of the Firmament",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7e/84/97/7e8497ba-1907-1dc4-a084-aaa053a32b6d/mzaf_8968975039919679213.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e6/a6/34/e6a634ab-2a69-7570-ff8c-85974dadc381/5056688853266.png/600x600bb.jpg",
+        "release_date": "2025-10-30",
+        "duration_sec": "244.883",
+        "artist_genre": "deconstructed club",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/glass-harp-interlude/1849366606?i=1849366707&uo=4",
+        "source_url": "https://music.apple.com/br/album/the-daughter-of-the-firmament/1849366606?i=1849366713&uo=4",
+        "recording_id": "apple_music:1849366713",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deconstructed_club",
+        "artist": "Rabit",
+        "song": "The Daughter of the Firmament",
+        "recordingUrl": "https://music.apple.com/br/album/the-daughter-of-the-firmament/1849366606?i=1849366713&uo=4",
+        "recordingId": "apple_music:1849366713",
+        "provider": "apple_music",
+        "appleTrackId": "1849366713",
+        "releaseTitle": "Communion (Decennium Edition)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7e/84/97/7e8497ba-1907-1dc4-a084-aaa053a32b6d/mzaf_8968975039919679213.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/glass-harp-interlude/1849366606?i=1849366707&uo=4",
+        "evidenceLabel": "Communion (Decennium Edition)",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1849366606",
+        "appleArtistId": "1499159282",
+        "applePrimaryGenre": "Industrial",
+        "metadataUrl": "https://music.apple.com/br/album/the-daughter-of-the-firmament/1849366606",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Rabit"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:03:23.174Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7e/84/97/7e8497ba-1907-1dc4-a084-aaa053a32b6d/mzaf_8968975039919679213.plus.aac.p.m4a",
+          "sha256": "9a3add1a00818b577400feef9ed0dcf20554ff21f60b4e95d586041081ddcea2",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5ccfa6caf62b89693bdcf282fec3eafd0dd10fcae6eb0f642c3f7c86c12defe7",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2684836530019585,
+          "checkedAt": "2026-12-18T05:03:23.174Z",
+          "recordingId": "apple_music:1849366713",
+          "artist": "Rabit",
+          "song": "The Daughter of the Firmament",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7e/84/97/7e8497ba-1907-1dc4-a084-aaa053a32b6d/mzaf_8968975039919679213.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "96153a162c3abf1ecbcd41aa9fa906124b7b113d9576864cb0f6f72284c75d01",
+          "playbackRate": 3
+        },
+        "metadataSha256": "47cc3f267eb35695711877e3b87b5d2d036cfabe9f4ddbdc3ff345ad50a8b958",
+        "anchorRecordingId": "apple_music:1849366707",
+        "anchorArtistName": "Rabit",
+        "anchorTrackName": "Glass Harp Interlude"
+      }
+    },
+    {
+      "row": {
+        "style": "deconstructed_club",
+        "artist": "Rabit",
+        "song": "Epidemikkk",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/69/a3/9d/69a39d7a-b98e-435a-e7a3-589331f7a4c6/mzaf_5891758891076334456.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e6/a6/34/e6a634ab-2a69-7570-ff8c-85974dadc381/5056688853266.png/600x600bb.jpg",
+        "release_date": "2025-10-30",
+        "duration_sec": "187.906",
+        "artist_genre": "deconstructed club",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/glass-harp-interlude/1849366606?i=1849366707&uo=4",
+        "source_url": "https://music.apple.com/br/album/epidemikkk/1849366606?i=1849366714&uo=4",
+        "recording_id": "apple_music:1849366714",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deconstructed_club",
+        "artist": "Rabit",
+        "song": "Epidemikkk",
+        "recordingUrl": "https://music.apple.com/br/album/epidemikkk/1849366606?i=1849366714&uo=4",
+        "recordingId": "apple_music:1849366714",
+        "provider": "apple_music",
+        "appleTrackId": "1849366714",
+        "releaseTitle": "Communion (Decennium Edition)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/69/a3/9d/69a39d7a-b98e-435a-e7a3-589331f7a4c6/mzaf_5891758891076334456.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/glass-harp-interlude/1849366606?i=1849366707&uo=4",
+        "evidenceLabel": "Communion (Decennium Edition)",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1849366606",
+        "appleArtistId": "1499159282",
+        "applePrimaryGenre": "Industrial",
+        "metadataUrl": "https://music.apple.com/br/album/epidemikkk/1849366606",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Rabit"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:11:45.554Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/69/a3/9d/69a39d7a-b98e-435a-e7a3-589331f7a4c6/mzaf_5891758891076334456.plus.aac.p.m4a",
+          "sha256": "50a036d0a1830ec6b0c470343c83818c06904edf5579401cf008d2867cc17c77",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5ccfa6caf62b89693bdcf282fec3eafd0dd10fcae6eb0f642c3f7c86c12defe7",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3212620689978394,
+          "checkedAt": "2026-12-18T05:11:45.554Z",
+          "recordingId": "apple_music:1849366714",
+          "artist": "Rabit",
+          "song": "Epidemikkk",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/69/a3/9d/69a39d7a-b98e-435a-e7a3-589331f7a4c6/mzaf_5891758891076334456.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "26ab5a8c150ec8f6635bcd21f694ec1bbfdc8f902609435a9052a982ffeae8d4",
+          "playbackRate": 3
+        },
+        "metadataSha256": "47cc3f267eb35695711877e3b87b5d2d036cfabe9f4ddbdc3ff345ad50a8b958",
+        "anchorRecordingId": "apple_music:1849366707",
+        "anchorArtistName": "Rabit",
+        "anchorTrackName": "Glass Harp Interlude"
+      }
+    },
+    {
+      "row": {
+        "style": "deconstructed_club",
+        "artist": "Eisebelle",
+        "song": "zumbido.exe",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/45/b6/e7/45b6e7b0-5f0f-11f1-314d-ec00f2b3584d/mzaf_15128065166326702121.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b9/74/b2/b974b258-17a2-8898-2f4d-37d66fd8f632/840200576574_cover.jpg/600x600bb.jpg",
+        "release_date": "2026-03-05",
+        "duration_sec": "207.552",
+        "artist_genre": "deconstructed club",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/darbukas-sync/1875783397?i=1875783398&uo=4",
+        "source_url": "https://music.apple.com/us/album/zumbido-exe/1875783397?i=1875783584&uo=4",
+        "recording_id": "apple_music:1875783584",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deconstructed_club",
+        "artist": "Eisebelle",
+        "song": "zumbido.exe",
+        "recordingUrl": "https://music.apple.com/us/album/zumbido-exe/1875783397?i=1875783584&uo=4",
+        "recordingId": "apple_music:1875783584",
+        "provider": "apple_music",
+        "appleTrackId": "1875783584",
+        "releaseTitle": "Mechabatuca - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/45/b6/e7/45b6e7b0-5f0f-11f1-314d-ec00f2b3584d/mzaf_15128065166326702121.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/darbukas-sync/1875783397?i=1875783398&uo=4",
+        "evidenceLabel": "Mechabatuca - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1875783397",
+        "appleArtistId": "1597226904",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/zumbido-exe/1875783397",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Eisebelle"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:28:16.480Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/45/b6/e7/45b6e7b0-5f0f-11f1-314d-ec00f2b3584d/mzaf_15128065166326702121.plus.aac.p.m4a",
+          "sha256": "cea52cec1882b70a452589de183f8fec282d18b157bc65860a84bfa33153126b",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8544e755777ff9cfd69c668f8214a2b63a7ad625f1264cc5c02e2caefdaac117",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.271611282008052,
+          "checkedAt": "2026-12-18T04:28:16.480Z",
+          "recordingId": "apple_music:1875783584",
+          "artist": "Eisebelle",
+          "song": "zumbido.exe",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/45/b6/e7/45b6e7b0-5f0f-11f1-314d-ec00f2b3584d/mzaf_15128065166326702121.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5b0790c53f1386bf5c24b6c52d66b5c62c8915e8c49f071b4d35017ca3873c9d",
+          "playbackRate": 2
+        },
+        "metadataSha256": "08cda8ffc4141edbddacc94612381db6b9c867d12f6e5f4bf0469c8c23f19ffe",
+        "anchorRecordingId": "apple_music:1875783398",
+        "anchorArtistName": "Eisebelle",
+        "anchorTrackName": "darbukas sync"
+      }
+    },
+    {
+      "row": {
+        "style": "deconstructed_club",
+        "artist": "Arca",
+        "song": "Taconeando",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f9/9a/f7/f99af707-d9ef-012b-3ed0-84025dc008ea/mzaf_6033422289574343853.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e8/d9/a5/e8d9a50a-70a4-fdd4-3994-0bc8d4435389/191404166277.png/600x600bb.jpg",
+        "release_date": "2026-07-31",
+        "duration_sec": "138.118",
+        "artist_genre": "deconstructed club",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/fxck/6771049554?i=6771049783&uo=4",
+        "source_url": "https://music.apple.com/us/album/taconeando/6771049554?i=6771049792&uo=4",
+        "recording_id": "apple_music:6771049792",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deconstructed_club",
+        "artist": "Arca",
+        "song": "Taconeando",
+        "recordingUrl": "https://music.apple.com/us/album/taconeando/6771049554?i=6771049792&uo=4",
+        "recordingId": "apple_music:6771049792",
+        "provider": "apple_music",
+        "appleTrackId": "6771049792",
+        "releaseTitle": "XXXXX",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f9/9a/f7/f99af707-d9ef-012b-3ed0-84025dc008ea/mzaf_6033422289574343853.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/fxck/6771049554?i=6771049783&uo=4",
+        "evidenceLabel": "XXXXX",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6771049554",
+        "appleArtistId": "948498542",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/taconeando/6771049554",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Arca"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:28:04.301Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f9/9a/f7/f99af707-d9ef-012b-3ed0-84025dc008ea/mzaf_6033422289574343853.plus.aac.p.m4a",
+          "sha256": "b428fe707367ff338c87bf48f17c08d7bff4dbda273954780ebf9194864911e3",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.007982,
+            "pcmBytes": 5297504
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1926efcf756519c52cdbefb682521e4bb48fbfbce96b22798be294d0bc1d4f97",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.224762287317561,
+          "checkedAt": "2026-12-18T04:28:04.301Z",
+          "recordingId": "apple_music:6771049792",
+          "artist": "Arca",
+          "song": "Taconeando",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f9/9a/f7/f99af707-d9ef-012b-3ed0-84025dc008ea/mzaf_6033422289574343853.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4d9e25ad64014be4047caa95e3cd1721814fba458bc40b6b8bd945bfb919addd",
+          "playbackRate": 2
+        },
+        "metadataSha256": "82770ebae5065c4edf34dfed8dc7995400d6c5a42de848630b6516e59733648a",
+        "anchorRecordingId": "apple_music:6771049783",
+        "anchorArtistName": "Arca",
+        "anchorTrackName": "Fxck"
+      }
+    },
+    {
+      "row": {
+        "style": "deconstructed_club",
+        "artist": "Arca",
+        "song": "Grip",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/11/7b/e6/117be6a8-45bc-c122-4e50-c25f71c563cb/mzaf_11523535001594818928.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e8/d9/a5/e8d9a50a-70a4-fdd4-3994-0bc8d4435389/191404166277.png/600x600bb.jpg",
+        "release_date": "2026-07-31",
+        "duration_sec": "190.339",
+        "artist_genre": "deconstructed club",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/fxck/6771049554?i=6771049783&uo=4",
+        "source_url": "https://music.apple.com/us/album/grip/6771049554?i=6771049796&uo=4",
+        "recording_id": "apple_music:6771049796",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deconstructed_club",
+        "artist": "Arca",
+        "song": "Grip",
+        "recordingUrl": "https://music.apple.com/us/album/grip/6771049554?i=6771049796&uo=4",
+        "recordingId": "apple_music:6771049796",
+        "provider": "apple_music",
+        "appleTrackId": "6771049796",
+        "releaseTitle": "XXXXX",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/11/7b/e6/117be6a8-45bc-c122-4e50-c25f71c563cb/mzaf_11523535001594818928.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/fxck/6771049554?i=6771049783&uo=4",
+        "evidenceLabel": "XXXXX",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6771049554",
+        "appleArtistId": "948498542",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/grip/6771049554",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Arca"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:35.504Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/11/7b/e6/117be6a8-45bc-c122-4e50-c25f71c563cb/mzaf_11523535001594818928.plus.aac.p.m4a",
+          "sha256": "5dc1f1aec144e7e16f82ac1242a01566b068e6f48189e4ab7dfe2db5f227cd91",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.001995,
+            "pcmBytes": 10584704
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1926efcf756519c52cdbefb682521e4bb48fbfbce96b22798be294d0bc1d4f97",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.216564947027108,
+          "checkedAt": "2026-12-18T04:59:35.504Z",
+          "recordingId": "apple_music:6771049796",
+          "artist": "Arca",
+          "song": "Grip",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/11/7b/e6/117be6a8-45bc-c122-4e50-c25f71c563cb/mzaf_11523535001594818928.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "dc928129cc7d7ee6fbbd79d03d0149ff882f373272db5cfa49ebf43b80edc267",
+          "playbackRate": 3
+        },
+        "metadataSha256": "82770ebae5065c4edf34dfed8dc7995400d6c5a42de848630b6516e59733648a",
+        "anchorRecordingId": "apple_music:6771049783",
+        "anchorArtistName": "Arca",
+        "anchorTrackName": "Fxck"
+      }
+    },
+    {
+      "row": {
+        "style": "deconstructed_club",
+        "artist": "Arca",
+        "song": "Enraptured",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5b/c3/a1/5bc3a1ce-fd5b-2f80-0f33-40dd3946caaf/mzaf_17074815982168212183.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e8/d9/a5/e8d9a50a-70a4-fdd4-3994-0bc8d4435389/191404166277.png/600x600bb.jpg",
+        "release_date": "2026-07-31",
+        "duration_sec": "131.304",
+        "artist_genre": "deconstructed club",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/fxck/6771049554?i=6771049783&uo=4",
+        "source_url": "https://music.apple.com/us/album/enraptured/6771049554?i=6771049798&uo=4",
+        "recording_id": "apple_music:6771049798",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deconstructed_club",
+        "artist": "Arca",
+        "song": "Enraptured",
+        "recordingUrl": "https://music.apple.com/us/album/enraptured/6771049554?i=6771049798&uo=4",
+        "recordingId": "apple_music:6771049798",
+        "provider": "apple_music",
+        "appleTrackId": "6771049798",
+        "releaseTitle": "XXXXX",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5b/c3/a1/5bc3a1ce-fd5b-2f80-0f33-40dd3946caaf/mzaf_17074815982168212183.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/fxck/6771049554?i=6771049783&uo=4",
+        "evidenceLabel": "XXXXX",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6771049554",
+        "appleArtistId": "948498542",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/enraptured/6771049554",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Arca"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:03:18.787Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5b/c3/a1/5bc3a1ce-fd5b-2f80-0f33-40dd3946caaf/mzaf_17074815982168212183.plus.aac.p.m4a",
+          "sha256": "cb4d0d9670405a9d32af4109d9106ea1b0b858bb4205efc73e9f5d0245702369",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.020408,
+            "pcmBytes": 10591200
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1926efcf756519c52cdbefb682521e4bb48fbfbce96b22798be294d0bc1d4f97",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.242614447019789,
+          "checkedAt": "2026-12-18T05:03:18.787Z",
+          "recordingId": "apple_music:6771049798",
+          "artist": "Arca",
+          "song": "Enraptured",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5b/c3/a1/5bc3a1ce-fd5b-2f80-0f33-40dd3946caaf/mzaf_17074815982168212183.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "fda147571f19682242b07049fb7875eb57b77dfb20abada99347c2c797e7a121",
+          "playbackRate": 3
+        },
+        "metadataSha256": "82770ebae5065c4edf34dfed8dc7995400d6c5a42de848630b6516e59733648a",
+        "anchorRecordingId": "apple_music:6771049783",
+        "anchorArtistName": "Arca",
+        "anchorTrackName": "Fxck"
+      }
+    },
+    {
+      "row": {
+        "style": "deconstructed_club",
+        "artist": "Arca",
+        "song": "Sueño",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/98/2a/8b/982a8b42-81a1-4e69-5697-c1699c444c4a/mzaf_16329771103154231858.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e8/d9/a5/e8d9a50a-70a4-fdd4-3994-0bc8d4435389/191404166277.png/600x600bb.jpg",
+        "release_date": "2026-07-31",
+        "duration_sec": "254.798",
+        "artist_genre": "deconstructed club",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/fxck/6771049554?i=6771049783&uo=4",
+        "source_url": "https://music.apple.com/us/album/sue%C3%B1o/6771049554?i=6771049997&uo=4",
+        "recording_id": "apple_music:6771049997",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deconstructed_club",
+        "artist": "Arca",
+        "song": "Sueño",
+        "recordingUrl": "https://music.apple.com/us/album/sue%C3%B1o/6771049554?i=6771049997&uo=4",
+        "recordingId": "apple_music:6771049997",
+        "provider": "apple_music",
+        "appleTrackId": "6771049997",
+        "releaseTitle": "XXXXX",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/98/2a/8b/982a8b42-81a1-4e69-5697-c1699c444c4a/mzaf_16329771103154231858.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/fxck/6771049554?i=6771049783&uo=4",
+        "evidenceLabel": "XXXXX",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6771049554",
+        "appleArtistId": "948498542",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/sue%C3%B1o/6771049554",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Arca"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:07:11.591Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/98/2a/8b/982a8b42-81a1-4e69-5697-c1699c444c4a/mzaf_16329771103154231858.plus.aac.p.m4a",
+          "sha256": "3de609358f6bd938992898be62a59b206e4a3b02b0d9b48ee404dfd61ad1f664",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000635,
+            "pcmBytes": 10584224
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1926efcf756519c52cdbefb682521e4bb48fbfbce96b22798be294d0bc1d4f97",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3893111749895852,
+          "checkedAt": "2026-12-18T05:07:11.591Z",
+          "recordingId": "apple_music:6771049997",
+          "artist": "Arca",
+          "song": "Sueño",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/98/2a/8b/982a8b42-81a1-4e69-5697-c1699c444c4a/mzaf_16329771103154231858.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "33ebf188e939ccf7a6aaa62b3517574bc8f2eca379d2449d7b0b9ea41dfd7e39",
+          "playbackRate": 3
+        },
+        "metadataSha256": "82770ebae5065c4edf34dfed8dc7995400d6c5a42de848630b6516e59733648a",
+        "anchorRecordingId": "apple_music:6771049783",
+        "anchorArtistName": "Arca",
+        "anchorTrackName": "Fxck"
+      }
+    },
+    {
+      "row": {
+        "style": "deconstructed_club",
+        "artist": "Lotic",
+        "song": "Suspension",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/67/2b/7c/672b7c27-fdaa-390f-d96b-e5390ddb3419/mzaf_12688299234144314858.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/80/a1/62/80a16200-15e0-0308-e929-0a2adcf098e8/cover.jpg/600x600bb.jpg",
+        "release_date": "2015-03-02",
+        "duration_sec": "139.781",
+        "artist_genre": "deconstructed club",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/heterocetera/965640889?i=965640891&uo=4",
+        "source_url": "https://music.apple.com/us/album/suspension/965640889?i=965640890&uo=4",
+        "recording_id": "apple_music:965640890",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deconstructed_club",
+        "artist": "Lotic",
+        "song": "Suspension",
+        "recordingUrl": "https://music.apple.com/us/album/suspension/965640889?i=965640890&uo=4",
+        "recordingId": "apple_music:965640890",
+        "provider": "apple_music",
+        "appleTrackId": "965640890",
+        "releaseTitle": "Heterocetera - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/67/2b/7c/672b7c27-fdaa-390f-d96b-e5390ddb3419/mzaf_12688299234144314858.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/heterocetera/965640889?i=965640891&uo=4",
+        "evidenceLabel": "Heterocetera - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "965640889",
+        "appleArtistId": "524504963",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/suspension/965640889",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Lotic"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:37.729Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/67/2b/7c/672b7c27-fdaa-390f-d96b-e5390ddb3419/mzaf_12688299234144314858.plus.aac.p.m4a",
+          "sha256": "3ca38737bacc1c1ed3ea9bc16538c595985a6d0a6f1b0178fd9950ca073ee6ec",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e1924cf22879db430286db76b893a36df29c02ad19f12e0d6c585731dfdafc94",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2484151349740134,
+          "checkedAt": "2026-12-18T04:59:37.729Z",
+          "recordingId": "apple_music:965640890",
+          "artist": "Lotic",
+          "song": "Suspension",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/67/2b/7c/672b7c27-fdaa-390f-d96b-e5390ddb3419/mzaf_12688299234144314858.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3f5bb89e543e0a1da3e1de65a1ffa5f78d0771e71d18255ae255086e8e015e1a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "1f0a94d5849e7621920240fddfba3fea64db306e474a7c743e28796f17ad1e99",
+        "anchorRecordingId": "apple_music:965640891",
+        "anchorArtistName": "Lotic",
+        "anchorTrackName": "Heterocetera"
+      }
+    },
+    {
+      "row": {
+        "style": "deconstructed_club",
+        "artist": "Lotic",
+        "song": "Slay",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/6a/57/d7/6a57d7ed-20b6-7d13-8d8c-27ab07824b6d/mzaf_4629171551446494503.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/80/a1/62/80a16200-15e0-0308-e929-0a2adcf098e8/cover.jpg/600x600bb.jpg",
+        "release_date": "2015-03-02",
+        "duration_sec": "188.024",
+        "artist_genre": "deconstructed club",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/heterocetera/965640889?i=965640891&uo=4",
+        "source_url": "https://music.apple.com/us/album/slay/965640889?i=965640892&uo=4",
+        "recording_id": "apple_music:965640892",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deconstructed_club",
+        "artist": "Lotic",
+        "song": "Slay",
+        "recordingUrl": "https://music.apple.com/us/album/slay/965640889?i=965640892&uo=4",
+        "recordingId": "apple_music:965640892",
+        "provider": "apple_music",
+        "appleTrackId": "965640892",
+        "releaseTitle": "Heterocetera - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/6a/57/d7/6a57d7ed-20b6-7d13-8d8c-27ab07824b6d/mzaf_4629171551446494503.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/heterocetera/965640889?i=965640891&uo=4",
+        "evidenceLabel": "Heterocetera - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "965640889",
+        "appleArtistId": "524504963",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/slay/965640889",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Lotic"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:03:23.221Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/6a/57/d7/6a57d7ed-20b6-7d13-8d8c-27ab07824b6d/mzaf_4629171551446494503.plus.aac.p.m4a",
+          "sha256": "1e264af7ad68cf8972e5c140d4a6b48792709f68b851f36b953a1932fc4d19e6",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e1924cf22879db430286db76b893a36df29c02ad19f12e0d6c585731dfdafc94",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.105000621000207,
+          "checkedAt": "2026-12-18T05:03:23.221Z",
+          "recordingId": "apple_music:965640892",
+          "artist": "Lotic",
+          "song": "Slay",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/6a/57/d7/6a57d7ed-20b6-7d13-8d8c-27ab07824b6d/mzaf_4629171551446494503.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "dbc8a430e41671f985ac04c50d9ba79bd595e85d6b4b3ca90566a3cb9d77ad0d",
+          "playbackRate": 3
+        },
+        "metadataSha256": "1f0a94d5849e7621920240fddfba3fea64db306e474a7c743e28796f17ad1e99",
+        "anchorRecordingId": "apple_music:965640891",
+        "anchorArtistName": "Lotic",
+        "anchorTrackName": "Heterocetera"
+      }
+    },
+    {
+      "row": {
+        "style": "deconstructed_club",
+        "artist": "Lotic",
+        "song": "Phlegm",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/38/60/58/386058fd-be0d-b45c-288e-6a18a522494c/mzaf_5456230773818041065.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/80/a1/62/80a16200-15e0-0308-e929-0a2adcf098e8/cover.jpg/600x600bb.jpg",
+        "release_date": "2015-03-02",
+        "duration_sec": "244.014",
+        "artist_genre": "deconstructed club",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/heterocetera/965640889?i=965640891&uo=4",
+        "source_url": "https://music.apple.com/us/album/phlegm/965640889?i=965640893&uo=4",
+        "recording_id": "apple_music:965640893",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deconstructed_club",
+        "artist": "Lotic",
+        "song": "Phlegm",
+        "recordingUrl": "https://music.apple.com/us/album/phlegm/965640889?i=965640893&uo=4",
+        "recordingId": "apple_music:965640893",
+        "provider": "apple_music",
+        "appleTrackId": "965640893",
+        "releaseTitle": "Heterocetera - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/38/60/58/386058fd-be0d-b45c-288e-6a18a522494c/mzaf_5456230773818041065.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/heterocetera/965640889?i=965640891&uo=4",
+        "evidenceLabel": "Heterocetera - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "965640889",
+        "appleArtistId": "524504963",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/phlegm/965640889",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Lotic"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:07:20.259Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/38/60/58/386058fd-be0d-b45c-288e-6a18a522494c/mzaf_5456230773818041065.plus.aac.p.m4a",
+          "sha256": "bfc6e315a68e4ee1eec9b561f52580543cf6ecb83da16b82354c5421db015536",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e1924cf22879db430286db76b893a36df29c02ad19f12e0d6c585731dfdafc94",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 4.719974118022354,
+          "checkedAt": "2026-12-18T05:07:20.259Z",
+          "recordingId": "apple_music:965640893",
+          "artist": "Lotic",
+          "song": "Phlegm",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/38/60/58/386058fd-be0d-b45c-288e-6a18a522494c/mzaf_5456230773818041065.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "762ac1aee9c91d77c6e5ee4d5af77f34616b0d00733d188ef82547dc7453fba7",
+          "playbackRate": 3
+        },
+        "metadataSha256": "1f0a94d5849e7621920240fddfba3fea64db306e474a7c743e28796f17ad1e99",
+        "anchorRecordingId": "apple_music:965640891",
+        "anchorArtistName": "Lotic",
+        "anchorTrackName": "Heterocetera"
+      }
+    },
+    {
+      "row": {
+        "style": "deconstructed_club",
+        "artist": "Lotic",
+        "song": "Underneath",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e0/29/09/e02909d6-21b0-993f-2622-0252e4a20e10/mzaf_7621946558537613353.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/80/a1/62/80a16200-15e0-0308-e929-0a2adcf098e8/cover.jpg/600x600bb.jpg",
+        "release_date": "2015-03-02",
+        "duration_sec": "231.085",
+        "artist_genre": "deconstructed club",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/heterocetera/965640889?i=965640891&uo=4",
+        "source_url": "https://music.apple.com/us/album/underneath/965640889?i=965640894&uo=4",
+        "recording_id": "apple_music:965640894",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deconstructed_club",
+        "artist": "Lotic",
+        "song": "Underneath",
+        "recordingUrl": "https://music.apple.com/us/album/underneath/965640889?i=965640894&uo=4",
+        "recordingId": "apple_music:965640894",
+        "provider": "apple_music",
+        "appleTrackId": "965640894",
+        "releaseTitle": "Heterocetera - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e0/29/09/e02909d6-21b0-993f-2622-0252e4a20e10/mzaf_7621946558537613353.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/heterocetera/965640889?i=965640891&uo=4",
+        "evidenceLabel": "Heterocetera - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "965640889",
+        "appleArtistId": "524504963",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/underneath/965640889",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Lotic"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:11:45.650Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e0/29/09/e02909d6-21b0-993f-2622-0252e4a20e10/mzaf_7621946558537613353.plus.aac.p.m4a",
+          "sha256": "440e671922d267a252bfb1dac2216af78af865be6a0d56698b533c4e4ad7a864",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e1924cf22879db430286db76b893a36df29c02ad19f12e0d6c585731dfdafc94",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2783385229834074,
+          "checkedAt": "2026-12-18T05:11:45.650Z",
+          "recordingId": "apple_music:965640894",
+          "artist": "Lotic",
+          "song": "Underneath",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e0/29/09/e02909d6-21b0-993f-2622-0252e4a20e10/mzaf_7621946558537613353.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3df7aa6cecb03d2b535c101994a99eb540b0d5cea0575d0148d1f9b3bb3ec084",
+          "playbackRate": 3
+        },
+        "metadataSha256": "1f0a94d5849e7621920240fddfba3fea64db306e474a7c743e28796f17ad1e99",
+        "anchorRecordingId": "apple_music:965640891",
+        "anchorArtistName": "Lotic",
+        "anchorTrackName": "Heterocetera"
       }
     }
   ],

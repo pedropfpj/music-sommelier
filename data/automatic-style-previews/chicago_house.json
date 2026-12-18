@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "chicago_house",
-  "checkedAt": "2026-12-18T03:23:46.605Z",
+  "checkedAt": "2026-12-18T05:17:04.961Z",
   "records": [
     {
       "row": {
@@ -4141,6 +4141,1308 @@
           "observedAt": "2026-12-18T03:19:00.085Z",
           "sha256": "556c0d7e51dac23de99a16f9f352911e84c3f9af834a1002b27f67c2120d81d2"
         }
+      }
+    },
+    {
+      "row": {
+        "style": "chicago_house",
+        "artist": "Frankie Knuckles",
+        "song": "Bad Boy",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/af/b8/d4/afb8d471-8198-99bd-8b1a-d4bbdffd6395/mzaf_2079401672192949547.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/1c/bb/46/1cbb4605-c0c8-beda-3863-b9dad58bcf03/196626105103.jpg/600x600bb.jpg",
+        "release_date": "2004-09-28",
+        "duration_sec": "376.173",
+        "artist_genre": "chicago house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/baby-wants-to-ride/1601915102?i=1601915321&uo=4",
+        "source_url": "https://music.apple.com/gb/album/bad-boy/1601915102?i=1601915317&uo=4",
+        "recording_id": "apple_music:1601915317",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chicago_house",
+        "artist": "Frankie Knuckles",
+        "song": "Bad Boy",
+        "recordingUrl": "https://music.apple.com/gb/album/bad-boy/1601915102?i=1601915317&uo=4",
+        "recordingId": "apple_music:1601915317",
+        "provider": "apple_music",
+        "appleTrackId": "1601915317",
+        "releaseTitle": "Baby Wants to Ride - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/af/b8/d4/afb8d471-8198-99bd-8b1a-d4bbdffd6395/mzaf_2079401672192949547.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/baby-wants-to-ride/1601915102?i=1601915321&uo=4",
+        "evidenceLabel": "Baby Wants to Ride - Single",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1601915102",
+        "appleArtistId": "4325666",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/bad-boy/1601915102",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Frankie Knuckles"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:17:04.961Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/af/b8/d4/afb8d471-8198-99bd-8b1a-d4bbdffd6395/mzaf_2079401672192949547.plus.aac.p.m4a",
+          "sha256": "ac8ed16a6ecd36353a91ce36041ca79784836155b8bcf34c42fec9a02e0c9903",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7e8dfea2ea25f74e59f29d973028d7f51942979bacaccd43e2bfa89e851e54ad",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.205283384007827,
+          "checkedAt": "2026-12-18T05:17:04.961Z",
+          "recordingId": "apple_music:1601915317",
+          "artist": "Frankie Knuckles",
+          "song": "Bad Boy",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/af/b8/d4/afb8d471-8198-99bd-8b1a-d4bbdffd6395/mzaf_2079401672192949547.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "533d25eb6e191179d58b33ca5de1287ad2d6feddcfee8617a23946b5b87afc1b",
+          "playbackRate": 3
+        },
+        "metadataSha256": "135bc265016309060076a28c915c961c5330f3012eab55caed30ad12e5ccb356",
+        "anchorRecordingId": "apple_music:1601915321",
+        "anchorArtistName": "Frankie Knuckles",
+        "anchorTrackName": "Baby Wants to Ride"
+      }
+    },
+    {
+      "row": {
+        "style": "chicago_house",
+        "artist": "Farley \"Jackmaster\" Funk",
+        "song": "Jackin' the Trax",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/66/44/db/6644db2e-a8ba-cebf-227e-c6e4d55c7716/mzaf_15443921192888926359.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/8b/ac/8a/8bac8a52-7e0e-5884-8cf3-e350d5246d67/196626184863.jpg/600x600bb.jpg",
+        "release_date": "1985-01-01",
+        "duration_sec": "304.973",
+        "artist_genre": "chicago house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/give-yourself-to-me/1601916237?i=1601916464&uo=4",
+        "source_url": "https://music.apple.com/us/album/jackin-the-trax/1601916237?i=1601916473&uo=4",
+        "recording_id": "apple_music:1601916473",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chicago_house",
+        "artist": "Farley \"Jackmaster\" Funk",
+        "song": "Jackin' the Trax",
+        "recordingUrl": "https://music.apple.com/us/album/jackin-the-trax/1601916237?i=1601916473&uo=4",
+        "recordingId": "apple_music:1601916473",
+        "provider": "apple_music",
+        "appleTrackId": "1601916473",
+        "releaseTitle": "Farley \"Jackmaster\" Funk",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/66/44/db/6644db2e-a8ba-cebf-227e-c6e4d55c7716/mzaf_15443921192888926359.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/give-yourself-to-me/1601916237?i=1601916464&uo=4",
+        "evidenceLabel": "Farley \"Jackmaster\" Funk",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1601916237",
+        "appleArtistId": "56377814",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/jackin-the-trax/1601916237",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Farley \"Jackmaster\" Funk"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:46.868Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/66/44/db/6644db2e-a8ba-cebf-227e-c6e4d55c7716/mzaf_15443921192888926359.plus.aac.p.m4a",
+          "sha256": "cbc29d84531e87a5f9f6ebce273f91a768d27c545d20958d9f825e819540f995",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "095c629499f6297831f52ba338c3b9933e743e362f866cbf55fc11264860b4e5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.245786660020894,
+          "checkedAt": "2026-12-18T04:58:46.868Z",
+          "recordingId": "apple_music:1601916473",
+          "artist": "Farley \"Jackmaster\" Funk",
+          "song": "Jackin' the Trax",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/66/44/db/6644db2e-a8ba-cebf-227e-c6e4d55c7716/mzaf_15443921192888926359.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a73112b7441cad762dc2c29f1cb630b17c84330eda636facbd46fa70deae8a40",
+          "playbackRate": 3
+        },
+        "metadataSha256": "808bafafb4599b2c1a4d56fc66a7b02c889642bac78f35b142d1bb42df3f46ee",
+        "anchorRecordingId": "apple_music:1601916464",
+        "anchorArtistName": "Farley \"Jackmaster\" Funk",
+        "anchorTrackName": "Give Yourself to Me"
+      }
+    },
+    {
+      "row": {
+        "style": "chicago_house",
+        "artist": "Farley \"Jackmaster\" Funk",
+        "song": "Clap'n the Pella",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/00/38/62/00386251-0a22-2f21-1cff-9d2c3cf8d0e6/mzaf_1339564849981107272.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/8b/ac/8a/8bac8a52-7e0e-5884-8cf3-e350d5246d67/196626184863.jpg/600x600bb.jpg",
+        "release_date": "2005-03-08",
+        "duration_sec": "149.613",
+        "artist_genre": "chicago house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/give-yourself-to-me/1601916237?i=1601916464&uo=4",
+        "source_url": "https://music.apple.com/us/album/clapn-the-pella/1601916237?i=1601916480&uo=4",
+        "recording_id": "apple_music:1601916480",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chicago_house",
+        "artist": "Farley \"Jackmaster\" Funk",
+        "song": "Clap'n the Pella",
+        "recordingUrl": "https://music.apple.com/us/album/clapn-the-pella/1601916237?i=1601916480&uo=4",
+        "recordingId": "apple_music:1601916480",
+        "provider": "apple_music",
+        "appleTrackId": "1601916480",
+        "releaseTitle": "Farley \"Jackmaster\" Funk",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/00/38/62/00386251-0a22-2f21-1cff-9d2c3cf8d0e6/mzaf_1339564849981107272.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/give-yourself-to-me/1601916237?i=1601916464&uo=4",
+        "evidenceLabel": "Farley \"Jackmaster\" Funk",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1601916237",
+        "appleArtistId": "56377814",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/clapn-the-pella/1601916237",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Farley \"Jackmaster\" Funk"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:02:56.371Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/00/38/62/00386251-0a22-2f21-1cff-9d2c3cf8d0e6/mzaf_1339564849981107272.plus.aac.p.m4a",
+          "sha256": "ad4c6fb9a99e8a658efe46cf4577d5b43ac9a698f10b9836258901cc854c0ee2",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "095c629499f6297831f52ba338c3b9933e743e362f866cbf55fc11264860b4e5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1741258399736427,
+          "checkedAt": "2026-12-18T05:02:56.371Z",
+          "recordingId": "apple_music:1601916480",
+          "artist": "Farley \"Jackmaster\" Funk",
+          "song": "Clap'n the Pella",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/00/38/62/00386251-0a22-2f21-1cff-9d2c3cf8d0e6/mzaf_1339564849981107272.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "68059912afbae7d8dc06db24a17dbfae4659bd4df975eb2cd9eb1a35e30cb3d8",
+          "playbackRate": 3
+        },
+        "metadataSha256": "808bafafb4599b2c1a4d56fc66a7b02c889642bac78f35b142d1bb42df3f46ee",
+        "anchorRecordingId": "apple_music:1601916464",
+        "anchorArtistName": "Farley \"Jackmaster\" Funk",
+        "anchorTrackName": "Give Yourself to Me"
+      }
+    },
+    {
+      "row": {
+        "style": "chicago_house",
+        "artist": "Farley \"Jackmaster\" Funk",
+        "song": "Farley Farley",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/92/28/f6/9228f66b-d5dd-ee1d-c897-516a02f5aec9/mzaf_1757658718538755034.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/8b/ac/8a/8bac8a52-7e0e-5884-8cf3-e350d5246d67/196626184863.jpg/600x600bb.jpg",
+        "release_date": "2005-01-01",
+        "duration_sec": "302.787",
+        "artist_genre": "chicago house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/give-yourself-to-me/1601916237?i=1601916464&uo=4",
+        "source_url": "https://music.apple.com/us/album/farley-farley/1601916237?i=1601916483&uo=4",
+        "recording_id": "apple_music:1601916483",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chicago_house",
+        "artist": "Farley \"Jackmaster\" Funk",
+        "song": "Farley Farley",
+        "recordingUrl": "https://music.apple.com/us/album/farley-farley/1601916237?i=1601916483&uo=4",
+        "recordingId": "apple_music:1601916483",
+        "provider": "apple_music",
+        "appleTrackId": "1601916483",
+        "releaseTitle": "Farley \"Jackmaster\" Funk",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/92/28/f6/9228f66b-d5dd-ee1d-c897-516a02f5aec9/mzaf_1757658718538755034.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/give-yourself-to-me/1601916237?i=1601916464&uo=4",
+        "evidenceLabel": "Farley \"Jackmaster\" Funk",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1601916237",
+        "appleArtistId": "56377814",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/farley-farley/1601916237",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Farley \"Jackmaster\" Funk"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:06:52.620Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/92/28/f6/9228f66b-d5dd-ee1d-c897-516a02f5aec9/mzaf_1757658718538755034.plus.aac.p.m4a",
+          "sha256": "022a0379bec0185307cb6ac35ec92300b20849be6f86cf5bca8dc995f6f64547",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "095c629499f6297831f52ba338c3b9933e743e362f866cbf55fc11264860b4e5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.341008146993464,
+          "checkedAt": "2026-12-18T05:06:52.620Z",
+          "recordingId": "apple_music:1601916483",
+          "artist": "Farley \"Jackmaster\" Funk",
+          "song": "Farley Farley",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/92/28/f6/9228f66b-d5dd-ee1d-c897-516a02f5aec9/mzaf_1757658718538755034.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f063cc53a685f3fb494ce9064f004b61980ef49724344951dcf25a078f8a23b1",
+          "playbackRate": 3
+        },
+        "metadataSha256": "808bafafb4599b2c1a4d56fc66a7b02c889642bac78f35b142d1bb42df3f46ee",
+        "anchorRecordingId": "apple_music:1601916464",
+        "anchorArtistName": "Farley \"Jackmaster\" Funk",
+        "anchorTrackName": "Give Yourself to Me"
+      }
+    },
+    {
+      "row": {
+        "style": "chicago_house",
+        "artist": "Farley \"Jackmaster\" Funk",
+        "song": "Beat That Kitchen with a Bat",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/40/00/8b/40008bcc-b6b6-244b-b53c-477504f11883/mzaf_17929321808472890511.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/8b/ac/8a/8bac8a52-7e0e-5884-8cf3-e350d5246d67/196626184863.jpg/600x600bb.jpg",
+        "release_date": "2005-03-08",
+        "duration_sec": "465.653",
+        "artist_genre": "chicago house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/give-yourself-to-me/1601916237?i=1601916464&uo=4",
+        "source_url": "https://music.apple.com/us/album/beat-that-kitchen-with-a-bat/1601916237?i=1601916485&uo=4",
+        "recording_id": "apple_music:1601916485",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chicago_house",
+        "artist": "Farley \"Jackmaster\" Funk",
+        "song": "Beat That Kitchen with a Bat",
+        "recordingUrl": "https://music.apple.com/us/album/beat-that-kitchen-with-a-bat/1601916237?i=1601916485&uo=4",
+        "recordingId": "apple_music:1601916485",
+        "provider": "apple_music",
+        "appleTrackId": "1601916485",
+        "releaseTitle": "Farley \"Jackmaster\" Funk",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/40/00/8b/40008bcc-b6b6-244b-b53c-477504f11883/mzaf_17929321808472890511.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/give-yourself-to-me/1601916237?i=1601916464&uo=4",
+        "evidenceLabel": "Farley \"Jackmaster\" Funk",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1601916237",
+        "appleArtistId": "56377814",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/beat-that-kitchen-with-a-bat/1601916237",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Farley \"Jackmaster\" Funk"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:11:23.455Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/40/00/8b/40008bcc-b6b6-244b-b53c-477504f11883/mzaf_17929321808472890511.plus.aac.p.m4a",
+          "sha256": "d7ac720e4b586750dfac21ec85b259ac59b31a106da8b1c000606914e98afd71",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "095c629499f6297831f52ba338c3b9933e743e362f866cbf55fc11264860b4e5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3785052519902368,
+          "checkedAt": "2026-12-18T05:11:23.455Z",
+          "recordingId": "apple_music:1601916485",
+          "artist": "Farley \"Jackmaster\" Funk",
+          "song": "Beat That Kitchen with a Bat",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/40/00/8b/40008bcc-b6b6-244b-b53c-477504f11883/mzaf_17929321808472890511.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "19dc74335ded89dbb0ea25b6b8d0aac760c22c002b10432006e47370c252c8ed",
+          "playbackRate": 3
+        },
+        "metadataSha256": "808bafafb4599b2c1a4d56fc66a7b02c889642bac78f35b142d1bb42df3f46ee",
+        "anchorRecordingId": "apple_music:1601916464",
+        "anchorArtistName": "Farley \"Jackmaster\" Funk",
+        "anchorTrackName": "Give Yourself to Me"
+      }
+    },
+    {
+      "row": {
+        "style": "chicago_house",
+        "artist": "Dj Split",
+        "song": "Nite Dive",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bf/8b/29/bf8b29f4-f2b6-f7b0-6c9a-3f85a421e26a/mzaf_10858569069569345075.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/46/a1/d8/46a1d8d5-5ce4-9c78-cde5-230d26b36b4c/199806759042.jpg/600x600bb.jpg",
+        "release_date": "2026-03-06",
+        "duration_sec": "316.0",
+        "artist_genre": "chicago house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/de-freak/1862544888?i=1862545314&uo=4",
+        "source_url": "https://music.apple.com/us/album/nite-dive/1862544888?i=1862545056&uo=4",
+        "recording_id": "apple_music:1862545056",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chicago_house",
+        "artist": "Dj Split",
+        "song": "Nite Dive",
+        "recordingUrl": "https://music.apple.com/us/album/nite-dive/1862544888?i=1862545056&uo=4",
+        "recordingId": "apple_music:1862545056",
+        "provider": "apple_music",
+        "appleTrackId": "1862545056",
+        "releaseTitle": "Your Thingz EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bf/8b/29/bf8b29f4-f2b6-f7b0-6c9a-3f85a421e26a/mzaf_10858569069569345075.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/de-freak/1862544888?i=1862545314&uo=4",
+        "evidenceLabel": "Your Thingz EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1862544888",
+        "appleArtistId": "1694711252",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/nite-dive/1862544888",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dj Split"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:48.959Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bf/8b/29/bf8b29f4-f2b6-f7b0-6c9a-3f85a421e26a/mzaf_10858569069569345075.plus.aac.p.m4a",
+          "sha256": "9537414bdf10e905ec6540390bcca8f775c28c44f5df60e1213510f5cd15a97b",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c79a47e6fe6cf9eed925be8f0dcfda6575bd0d2e4a3f3bfefbbcc3c414999639",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.389428708022144,
+          "checkedAt": "2026-12-18T04:58:48.959Z",
+          "recordingId": "apple_music:1862545056",
+          "artist": "Dj Split",
+          "song": "Nite Dive",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bf/8b/29/bf8b29f4-f2b6-f7b0-6c9a-3f85a421e26a/mzaf_10858569069569345075.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "03cb734b6407caddad638d85a81776531b18dd2f263daf3ef0d87f5ee90d0f4e",
+          "playbackRate": 3
+        },
+        "metadataSha256": "de38cb822d956ab93b98be76722443c3243d61608f2b496a41e661404ca1fb1e",
+        "anchorRecordingId": "apple_music:1862545314",
+        "anchorArtistName": "Dj Split",
+        "anchorTrackName": "De Freak"
+      }
+    },
+    {
+      "row": {
+        "style": "chicago_house",
+        "artist": "Dj Split",
+        "song": "Mac Fly",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/93/2d/dc/932ddc40-4d5e-2b50-ee36-55ac9f763d1a/mzaf_17036946576484233401.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/46/a1/d8/46a1d8d5-5ce4-9c78-cde5-230d26b36b4c/199806759042.jpg/600x600bb.jpg",
+        "release_date": "2026-03-06",
+        "duration_sec": "369.222",
+        "artist_genre": "chicago house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/de-freak/1862544888?i=1862545314&uo=4",
+        "source_url": "https://music.apple.com/us/album/mac-fly/1862544888?i=1862545063&uo=4",
+        "recording_id": "apple_music:1862545063",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chicago_house",
+        "artist": "Dj Split",
+        "song": "Mac Fly",
+        "recordingUrl": "https://music.apple.com/us/album/mac-fly/1862544888?i=1862545063&uo=4",
+        "recordingId": "apple_music:1862545063",
+        "provider": "apple_music",
+        "appleTrackId": "1862545063",
+        "releaseTitle": "Your Thingz EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/93/2d/dc/932ddc40-4d5e-2b50-ee36-55ac9f763d1a/mzaf_17036946576484233401.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/de-freak/1862544888?i=1862545314&uo=4",
+        "evidenceLabel": "Your Thingz EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1862544888",
+        "appleArtistId": "1694711252",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/mac-fly/1862544888",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dj Split"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:02:58.548Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/93/2d/dc/932ddc40-4d5e-2b50-ee36-55ac9f763d1a/mzaf_17036946576484233401.plus.aac.p.m4a",
+          "sha256": "f31b8a317e37bdcc6a6a5677b956836928a71d6ac351ec4142243605c9f27f1f",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c79a47e6fe6cf9eed925be8f0dcfda6575bd0d2e4a3f3bfefbbcc3c414999639",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.345120060999281,
+          "checkedAt": "2026-12-18T05:02:58.548Z",
+          "recordingId": "apple_music:1862545063",
+          "artist": "Dj Split",
+          "song": "Mac Fly",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/93/2d/dc/932ddc40-4d5e-2b50-ee36-55ac9f763d1a/mzaf_17036946576484233401.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7d30ebac23d51761b1d2f8c62841fdefa78dc416d481e96dd17f9aceba703e1a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "de38cb822d956ab93b98be76722443c3243d61608f2b496a41e661404ca1fb1e",
+        "anchorRecordingId": "apple_music:1862545314",
+        "anchorArtistName": "Dj Split",
+        "anchorTrackName": "De Freak"
+      }
+    },
+    {
+      "row": {
+        "style": "chicago_house",
+        "artist": "Dj Split",
+        "song": "Like This Like That",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ce/84/c4/ce84c4e1-87f8-1f4d-7da3-069b133c805c/mzaf_390828865634950997.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/46/a1/d8/46a1d8d5-5ce4-9c78-cde5-230d26b36b4c/199806759042.jpg/600x600bb.jpg",
+        "release_date": "2026-03-06",
+        "duration_sec": "306.62",
+        "artist_genre": "chicago house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/de-freak/1862544888?i=1862545314&uo=4",
+        "source_url": "https://music.apple.com/us/album/like-this-like-that/1862544888?i=1862545319&uo=4",
+        "recording_id": "apple_music:1862545319",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chicago_house",
+        "artist": "Dj Split",
+        "song": "Like This Like That",
+        "recordingUrl": "https://music.apple.com/us/album/like-this-like-that/1862544888?i=1862545319&uo=4",
+        "recordingId": "apple_music:1862545319",
+        "provider": "apple_music",
+        "appleTrackId": "1862545319",
+        "releaseTitle": "Your Thingz EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ce/84/c4/ce84c4e1-87f8-1f4d-7da3-069b133c805c/mzaf_390828865634950997.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/de-freak/1862544888?i=1862545314&uo=4",
+        "evidenceLabel": "Your Thingz EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1862544888",
+        "appleArtistId": "1694711252",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/like-this-like-that/1862544888",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dj Split"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:06:53.368Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ce/84/c4/ce84c4e1-87f8-1f4d-7da3-069b133c805c/mzaf_390828865634950997.plus.aac.p.m4a",
+          "sha256": "dfea00c8c9445a777fd97a9755f3c6ac1f171affbc8b3e7de5dbd57484fe91c4",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c79a47e6fe6cf9eed925be8f0dcfda6575bd0d2e4a3f3bfefbbcc3c414999639",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2798785010048457,
+          "checkedAt": "2026-12-18T05:06:53.368Z",
+          "recordingId": "apple_music:1862545319",
+          "artist": "Dj Split",
+          "song": "Like This Like That",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ce/84/c4/ce84c4e1-87f8-1f4d-7da3-069b133c805c/mzaf_390828865634950997.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "bb1a79294974f637f1c774b166604c564ae851bed76c06fe1828ca215f778bcc",
+          "playbackRate": 3
+        },
+        "metadataSha256": "de38cb822d956ab93b98be76722443c3243d61608f2b496a41e661404ca1fb1e",
+        "anchorRecordingId": "apple_music:1862545314",
+        "anchorArtistName": "Dj Split",
+        "anchorTrackName": "De Freak"
+      }
+    },
+    {
+      "row": {
+        "style": "chicago_house",
+        "artist": "Frankie Knuckles",
+        "song": "Sacrifice",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8b/57/40/8b5740be-e06f-527d-3088-f8f4dcec164a/mzaf_7322147558489641727.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/9d/65/21/9d6521c3-fc50-8d5a-6ddc-7628ff7d307f/05099909472952.jpg/600x600bb.jpg",
+        "release_date": "1991-08-06",
+        "duration_sec": "265.067",
+        "artist_genre": "chicago house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/the-whistle-song/713019783?i=713019930&uo=4",
+        "source_url": "https://music.apple.com/gb/album/sacrifice/713019783?i=713019934&uo=4",
+        "recording_id": "apple_music:713019934",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chicago_house",
+        "artist": "Frankie Knuckles",
+        "song": "Sacrifice",
+        "recordingUrl": "https://music.apple.com/gb/album/sacrifice/713019783?i=713019934&uo=4",
+        "recordingId": "apple_music:713019934",
+        "provider": "apple_music",
+        "appleTrackId": "713019934",
+        "releaseTitle": "Beyond the Mix",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8b/57/40/8b5740be-e06f-527d-3088-f8f4dcec164a/mzaf_7322147558489641727.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/the-whistle-song/713019783?i=713019930&uo=4",
+        "evidenceLabel": "Beyond the Mix",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "713019783",
+        "appleArtistId": "4325666",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/sacrifice/713019783",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Frankie Knuckles"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:48.151Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8b/57/40/8b5740be-e06f-527d-3088-f8f4dcec164a/mzaf_7322147558489641727.plus.aac.p.m4a",
+          "sha256": "4ccc65b5d07e4b433ab8aced6ee9322127a88254d76522552998517aad4978d8",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8f0b9b977500bc7dde726a46f92c61477b34d8d554257cb95488d85db73a0187",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.254722833016965,
+          "checkedAt": "2026-12-18T04:58:48.151Z",
+          "recordingId": "apple_music:713019934",
+          "artist": "Frankie Knuckles",
+          "song": "Sacrifice",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8b/57/40/8b5740be-e06f-527d-3088-f8f4dcec164a/mzaf_7322147558489641727.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f91d9526faf2de6a870dd040e3fdbb1f5da20cab12ca47ca80f5bc50b5308c97",
+          "playbackRate": 3
+        },
+        "metadataSha256": "135bc265016309060076a28c915c961c5330f3012eab55caed30ad12e5ccb356",
+        "anchorRecordingId": "apple_music:713019930",
+        "anchorArtistName": "Frankie Knuckles",
+        "anchorTrackName": "The Whistle Song"
+      }
+    },
+    {
+      "row": {
+        "style": "chicago_house",
+        "artist": "Frankie Knuckles",
+        "song": "Party At My House",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6b/ed/d1/6bedd168-c666-69c2-2b6b-5665ca4c7b34/mzaf_3827813516898163316.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/9d/65/21/9d6521c3-fc50-8d5a-6ddc-7628ff7d307f/05099909472952.jpg/600x600bb.jpg",
+        "release_date": "1991-08-06",
+        "duration_sec": "305.333",
+        "artist_genre": "chicago house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/the-whistle-song/713019783?i=713019930&uo=4",
+        "source_url": "https://music.apple.com/gb/album/party-at-my-house/713019783?i=713019936&uo=4",
+        "recording_id": "apple_music:713019936",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chicago_house",
+        "artist": "Frankie Knuckles",
+        "song": "Party At My House",
+        "recordingUrl": "https://music.apple.com/gb/album/party-at-my-house/713019783?i=713019936&uo=4",
+        "recordingId": "apple_music:713019936",
+        "provider": "apple_music",
+        "appleTrackId": "713019936",
+        "releaseTitle": "Beyond the Mix",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6b/ed/d1/6bedd168-c666-69c2-2b6b-5665ca4c7b34/mzaf_3827813516898163316.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/the-whistle-song/713019783?i=713019930&uo=4",
+        "evidenceLabel": "Beyond the Mix",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "713019783",
+        "appleArtistId": "4325666",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/party-at-my-house/713019783",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Frankie Knuckles"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:02:58.540Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6b/ed/d1/6bedd168-c666-69c2-2b6b-5665ca4c7b34/mzaf_3827813516898163316.plus.aac.p.m4a",
+          "sha256": "8b02ef0addf0c24a6426671be15c5e2089708cdd46db9118afb38da39c0dcc2d",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8f0b9b977500bc7dde726a46f92c61477b34d8d554257cb95488d85db73a0187",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3408220599943776,
+          "checkedAt": "2026-12-18T05:02:58.540Z",
+          "recordingId": "apple_music:713019936",
+          "artist": "Frankie Knuckles",
+          "song": "Party At My House",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6b/ed/d1/6bedd168-c666-69c2-2b6b-5665ca4c7b34/mzaf_3827813516898163316.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "35d0d76c745e62686078e0eed36b9706842d62ef08f089a589b9e7315dbecae5",
+          "playbackRate": 3
+        },
+        "metadataSha256": "135bc265016309060076a28c915c961c5330f3012eab55caed30ad12e5ccb356",
+        "anchorRecordingId": "apple_music:713019930",
+        "anchorArtistName": "Frankie Knuckles",
+        "anchorTrackName": "The Whistle Song"
+      }
+    },
+    {
+      "row": {
+        "style": "chicago_house",
+        "artist": "Frankie Knuckles",
+        "song": "Right Thing",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cd/91/b5/cd91b5c9-cda2-4ede-a781-534c03400f1e/mzaf_11986846795620857288.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/9d/65/21/9d6521c3-fc50-8d5a-6ddc-7628ff7d307f/05099909472952.jpg/600x600bb.jpg",
+        "release_date": "1991-08-06",
+        "duration_sec": "307.467",
+        "artist_genre": "chicago house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/the-whistle-song/713019783?i=713019930&uo=4",
+        "source_url": "https://music.apple.com/gb/album/right-thing/713019783?i=713019938&uo=4",
+        "recording_id": "apple_music:713019938",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chicago_house",
+        "artist": "Frankie Knuckles",
+        "song": "Right Thing",
+        "recordingUrl": "https://music.apple.com/gb/album/right-thing/713019783?i=713019938&uo=4",
+        "recordingId": "apple_music:713019938",
+        "provider": "apple_music",
+        "appleTrackId": "713019938",
+        "releaseTitle": "Beyond the Mix",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cd/91/b5/cd91b5c9-cda2-4ede-a781-534c03400f1e/mzaf_11986846795620857288.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/the-whistle-song/713019783?i=713019930&uo=4",
+        "evidenceLabel": "Beyond the Mix",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "713019783",
+        "appleArtistId": "4325666",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/right-thing/713019783",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Frankie Knuckles"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:06:52.554Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cd/91/b5/cd91b5c9-cda2-4ede-a781-534c03400f1e/mzaf_11986846795620857288.plus.aac.p.m4a",
+          "sha256": "1f20bf3aaaf7ecfd6e66fa72cfe718af48791252cee45c42e9792c6fb466b291",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8f0b9b977500bc7dde726a46f92c61477b34d8d554257cb95488d85db73a0187",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.403425655989331,
+          "checkedAt": "2026-12-18T05:06:52.554Z",
+          "recordingId": "apple_music:713019938",
+          "artist": "Frankie Knuckles",
+          "song": "Right Thing",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cd/91/b5/cd91b5c9-cda2-4ede-a781-534c03400f1e/mzaf_11986846795620857288.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9f0028adab723fbcba06018df5b0e67ad4aee9e86dfd5d2610cc73245e633d14",
+          "playbackRate": 3
+        },
+        "metadataSha256": "135bc265016309060076a28c915c961c5330f3012eab55caed30ad12e5ccb356",
+        "anchorRecordingId": "apple_music:713019930",
+        "anchorArtistName": "Frankie Knuckles",
+        "anchorTrackName": "The Whistle Song"
+      }
+    },
+    {
+      "row": {
+        "style": "chicago_house",
+        "artist": "Frankie Knuckles",
+        "song": "Workout",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ee/40/f3/ee40f38f-beed-2c04-5af8-3457c6a8f854/mzaf_18033743211741932744.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/9d/65/21/9d6521c3-fc50-8d5a-6ddc-7628ff7d307f/05099909472952.jpg/600x600bb.jpg",
+        "release_date": "1991-08-06",
+        "duration_sec": "255.2",
+        "artist_genre": "chicago house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/the-whistle-song/713019783?i=713019930&uo=4",
+        "source_url": "https://music.apple.com/gb/album/workout/713019783?i=713019940&uo=4",
+        "recording_id": "apple_music:713019940",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chicago_house",
+        "artist": "Frankie Knuckles",
+        "song": "Workout",
+        "recordingUrl": "https://music.apple.com/gb/album/workout/713019783?i=713019940&uo=4",
+        "recordingId": "apple_music:713019940",
+        "provider": "apple_music",
+        "appleTrackId": "713019940",
+        "releaseTitle": "Beyond the Mix",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ee/40/f3/ee40f38f-beed-2c04-5af8-3457c6a8f854/mzaf_18033743211741932744.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/the-whistle-song/713019783?i=713019930&uo=4",
+        "evidenceLabel": "Beyond the Mix",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "713019783",
+        "appleArtistId": "4325666",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/workout/713019783",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Frankie Knuckles"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:11:25.165Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ee/40/f3/ee40f38f-beed-2c04-5af8-3457c6a8f854/mzaf_18033743211741932744.plus.aac.p.m4a",
+          "sha256": "9d772380d9605838a3667bc9f28c19275c490bee95f2d188b064ab089b8ad499",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8f0b9b977500bc7dde726a46f92c61477b34d8d554257cb95488d85db73a0187",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.283097756996178,
+          "checkedAt": "2026-12-18T05:11:25.165Z",
+          "recordingId": "apple_music:713019940",
+          "artist": "Frankie Knuckles",
+          "song": "Workout",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ee/40/f3/ee40f38f-beed-2c04-5af8-3457c6a8f854/mzaf_18033743211741932744.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "db2169cce961aa9db91534f239803daafe4558f5a1b186b1526505652bc8c552",
+          "playbackRate": 3
+        },
+        "metadataSha256": "135bc265016309060076a28c915c961c5330f3012eab55caed30ad12e5ccb356",
+        "anchorRecordingId": "apple_music:713019930",
+        "anchorArtistName": "Frankie Knuckles",
+        "anchorTrackName": "The Whistle Song"
+      }
+    },
+    {
+      "row": {
+        "style": "chicago_house",
+        "artist": "Frankie Knuckles",
+        "song": "Sold On Love",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/88/c8/20/88c82005-93eb-46e0-3cf8-310f88a7c475/mzaf_13358544709784882017.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/9d/65/21/9d6521c3-fc50-8d5a-6ddc-7628ff7d307f/05099909472952.jpg/600x600bb.jpg",
+        "release_date": "1991-08-06",
+        "duration_sec": "249.093",
+        "artist_genre": "chicago house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/the-whistle-song/713019783?i=713019930&uo=4",
+        "source_url": "https://music.apple.com/gb/album/sold-on-love/713019783?i=713019942&uo=4",
+        "recording_id": "apple_music:713019942",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chicago_house",
+        "artist": "Frankie Knuckles",
+        "song": "Sold On Love",
+        "recordingUrl": "https://music.apple.com/gb/album/sold-on-love/713019783?i=713019942&uo=4",
+        "recordingId": "apple_music:713019942",
+        "provider": "apple_music",
+        "appleTrackId": "713019942",
+        "releaseTitle": "Beyond the Mix",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/88/c8/20/88c82005-93eb-46e0-3cf8-310f88a7c475/mzaf_13358544709784882017.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/the-whistle-song/713019783?i=713019930&uo=4",
+        "evidenceLabel": "Beyond the Mix",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "713019783",
+        "appleArtistId": "4325666",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/sold-on-love/713019783",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Frankie Knuckles"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:48.762Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/88/c8/20/88c82005-93eb-46e0-3cf8-310f88a7c475/mzaf_13358544709784882017.plus.aac.p.m4a",
+          "sha256": "3b1d6dd252b897f999bae709af536bdec6e9ed4572557832dea8840c1d57d099",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8f0b9b977500bc7dde726a46f92c61477b34d8d554257cb95488d85db73a0187",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.247255650992053,
+          "checkedAt": "2026-12-18T05:13:48.762Z",
+          "recordingId": "apple_music:713019942",
+          "artist": "Frankie Knuckles",
+          "song": "Sold On Love",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/88/c8/20/88c82005-93eb-46e0-3cf8-310f88a7c475/mzaf_13358544709784882017.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f85ea9f7bca5c2298b7442d464fb3e988c3de5b61266b5363721f424b998ab10",
+          "playbackRate": 3
+        },
+        "metadataSha256": "135bc265016309060076a28c915c961c5330f3012eab55caed30ad12e5ccb356",
+        "anchorRecordingId": "apple_music:713019930",
+        "anchorArtistName": "Frankie Knuckles",
+        "anchorTrackName": "The Whistle Song"
+      }
+    },
+    {
+      "row": {
+        "style": "chicago_house",
+        "artist": "Frankie Knuckles",
+        "song": "Soon I Will Be Done",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/46/e7/48/46e74843-264c-708e-d800-7a2f7bad38d9/mzaf_2162658354886124850.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/9d/65/21/9d6521c3-fc50-8d5a-6ddc-7628ff7d307f/05099909472952.jpg/600x600bb.jpg",
+        "release_date": "1991-08-06",
+        "duration_sec": "293.04",
+        "artist_genre": "chicago house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/the-whistle-song/713019783?i=713019930&uo=4",
+        "source_url": "https://music.apple.com/gb/album/soon-i-will-be-done/713019783?i=713019944&uo=4",
+        "recording_id": "apple_music:713019944",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chicago_house",
+        "artist": "Frankie Knuckles",
+        "song": "Soon I Will Be Done",
+        "recordingUrl": "https://music.apple.com/gb/album/soon-i-will-be-done/713019783?i=713019944&uo=4",
+        "recordingId": "apple_music:713019944",
+        "provider": "apple_music",
+        "appleTrackId": "713019944",
+        "releaseTitle": "Beyond the Mix",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/46/e7/48/46e74843-264c-708e-d800-7a2f7bad38d9/mzaf_2162658354886124850.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/the-whistle-song/713019783?i=713019930&uo=4",
+        "evidenceLabel": "Beyond the Mix",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "713019783",
+        "appleArtistId": "4325666",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/soon-i-will-be-done/713019783",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Frankie Knuckles"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:15:29.806Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/46/e7/48/46e74843-264c-708e-d800-7a2f7bad38d9/mzaf_2162658354886124850.plus.aac.p.m4a",
+          "sha256": "f9845db7ffd9a434e09005544b9143e666cc48073a7f8b5f3b01f1548e9b3c05",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8f0b9b977500bc7dde726a46f92c61477b34d8d554257cb95488d85db73a0187",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.274411682974703,
+          "checkedAt": "2026-12-18T05:15:29.806Z",
+          "recordingId": "apple_music:713019944",
+          "artist": "Frankie Knuckles",
+          "song": "Soon I Will Be Done",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/46/e7/48/46e74843-264c-708e-d800-7a2f7bad38d9/mzaf_2162658354886124850.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "cbdbef4752d8ef8a938c2389a8c30b9608524494d817027fef691af533d2b827",
+          "playbackRate": 3
+        },
+        "metadataSha256": "135bc265016309060076a28c915c961c5330f3012eab55caed30ad12e5ccb356",
+        "anchorRecordingId": "apple_music:713019930",
+        "anchorArtistName": "Frankie Knuckles",
+        "anchorTrackName": "The Whistle Song"
       }
     }
   ],

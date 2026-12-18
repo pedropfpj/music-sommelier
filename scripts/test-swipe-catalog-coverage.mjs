@@ -62,10 +62,11 @@ for (const [id, [style]] of quarantined) {
   assert.ok(binding && expected.delete(key(binding)), id);
   assert.ok(app.trackBlockedForStyle(style, { recording_id: id }));
 }
-const all = [];
+const all = [], depth = new Map();
 for (const style of styles) {
   const ready = app.styleScopedEligibleTracks({ style, bpm: '' }).filter(app.trackHasAutomaticDiscoveryPreview);
   assert.ok(ready.length, 'No direct playback in ' + style);
+  depth.set(style, new Set(ready.map(track => app.artistMatchKey(track.artist)).filter(Boolean)).size);
   const ids = new Set(), urls = new Set();
   for (const track of ready) {
     assert.equal(track.style, style);
@@ -98,11 +99,20 @@ for (const [style, control] of quarantined.values()) {
   const controlStyle = style === 'psytrance' ? 'full_on_night' : style;
   assert.ok(all.some(t => t.style === controlStyle && app.catalogTrackRecordingIds(t).includes(control)), control);
 }
+// Alternate releases and tracks shared by two styles must not inflate the target.
+const automaticTitles = new Set(all.map(track => app.recommendationTrackKey(track)));
+const recordings = new Set(all.map(track => app.catalogTrackRecordingIds(track)[0]));
+const atLeastThirty = [...depth.values()].filter(count => count >= 30).length;
+assert.ok(automaticTitles.size >= 15000 && recordings.size >= 15000, 'Automatic catalog below 15,000');
+assert.ok(atLeastThirty >= 142, 'Artist depth regression');
+for (const style of ['slambient', 'psycore', 'batida', 'microsound']) {
+  assert.ok(depth.get(style) >= 30, style + ' needs at least 30 distinct artist credits');
+}
 assert.equal(styles.length, manifest.catalogSummary.styleCount);
 assert.equal(expected.size, 0, 'Unreachable verified bindings: ' + [...expected.keys()].slice(0, 8).join(', '));
 console.log(JSON.stringify({
   styles: styles.length, memberships: all.length, verifiedBindings: bindings.length - quarantined.size, quarantined: quarantined.size,
   artistCredits: new Set(all.map(track => app.artistMatchKey(track.artist))).size,
-  artistAndTitle: new Set(all.map(track => app.recommendationTrackKey(track))).size,
+  artistAndTitle: automaticTitles.size, recordingIds: recordings.size, stylesWithThirtyCredits: atLeastThirty,
   scope: 'automatic playback eligibility across all loaded styles, no media requests'
 }));

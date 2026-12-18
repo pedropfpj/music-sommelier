@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "hardgroove_techno",
-  "checkedAt": "2026-12-18T03:23:50.694Z",
+  "checkedAt": "2026-12-18T05:19:42.232Z",
   "records": [
     {
       "row": {
@@ -2673,6 +2673,3330 @@
         "anchorRecordingId": "apple_music:1674810537",
         "anchorArtistName": "Samuel L Session",
         "anchorTrackName": "Velvet"
+      }
+    },
+    {
+      "row": {
+        "style": "hardgroove_techno",
+        "artist": "Paul Mac",
+        "song": "A Different Path",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview18/v4/ad/01/79/ad01797c-9ffe-e01d-7230-2c17bf3a04a0/mzaf_5371802121580164117.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music49/v4/ae/91/19/ae911926-65e6-8893-d714-4d468b4964e0/8718723067553.jpg/600x600bb.jpg",
+        "release_date": "2014-12-22",
+        "duration_sec": "293.101",
+        "artist_genre": "hardgroove techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/binary-cycle/1103911421?i=1103911437&uo=4",
+        "source_url": "https://music.apple.com/us/album/a-different-path/1103911421?i=1103911434&uo=4",
+        "recording_id": "apple_music:1103911434",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardgroove_techno",
+        "artist": "Paul Mac",
+        "song": "A Different Path",
+        "recordingUrl": "https://music.apple.com/us/album/a-different-path/1103911421?i=1103911434&uo=4",
+        "recordingId": "apple_music:1103911434",
+        "provider": "apple_music",
+        "appleTrackId": "1103911434",
+        "releaseTitle": "Compiled Archives, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview18/v4/ad/01/79/ad01797c-9ffe-e01d-7230-2c17bf3a04a0/mzaf_5371802121580164117.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/binary-cycle/1103911421?i=1103911437&uo=4",
+        "evidenceLabel": "Compiled Archives, Vol. 1",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1103911421",
+        "appleArtistId": "1361739954",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/a-different-path/1103911421",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Paul Mac"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:35:16.614Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview18/v4/ad/01/79/ad01797c-9ffe-e01d-7230-2c17bf3a04a0/mzaf_5371802121580164117.plus.aac.p.m4a",
+          "sha256": "ca8a1a5c7adcfea1b23afdfba4a19f54c8b1d2f36d4fa9f0aafc51fc50e3e695",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6d04df2d6e98cfd881645860331367a7c517991ef443c2147ecbc4fd8e64890e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.8507052070169445,
+          "checkedAt": "2026-12-18T04:35:16.614Z",
+          "recordingId": "apple_music:1103911434",
+          "artist": "Paul Mac",
+          "song": "A Different Path",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview18/v4/ad/01/79/ad01797c-9ffe-e01d-7230-2c17bf3a04a0/mzaf_5371802121580164117.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b83ffd3b7565a99a6b4068b15901d7bce6671a2798b5b2b996fd00bdd862d728",
+          "playbackRate": 3
+        },
+        "metadataSha256": "b12f7ba92cefd46d952e7b5b3ccc27987bdb9e04dcdb4f4dce5b2410faa7059c",
+        "anchorRecordingId": "apple_music:1103911437",
+        "anchorArtistName": "Paul Mac",
+        "anchorTrackName": "Binary Cycle"
+      }
+    },
+    {
+      "row": {
+        "style": "hardgroove_techno",
+        "artist": "Paul Mac",
+        "song": "All Tolled",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview20/v4/59/07/32/590732b2-4136-c77a-90b1-3f80db9ab5e5/mzaf_1088894134943445796.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music49/v4/ae/91/19/ae911926-65e6-8893-d714-4d468b4964e0/8718723067553.jpg/600x600bb.jpg",
+        "release_date": "2015-02-23",
+        "duration_sec": "306.675",
+        "artist_genre": "hardgroove techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/binary-cycle/1103911421?i=1103911437&uo=4",
+        "source_url": "https://music.apple.com/gb/album/all-tolled/1103911421?i=1103911435&uo=4",
+        "recording_id": "apple_music:1103911435",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardgroove_techno",
+        "artist": "Paul Mac",
+        "song": "All Tolled",
+        "recordingUrl": "https://music.apple.com/gb/album/all-tolled/1103911421?i=1103911435&uo=4",
+        "recordingId": "apple_music:1103911435",
+        "provider": "apple_music",
+        "appleTrackId": "1103911435",
+        "releaseTitle": "Compiled Archives, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview20/v4/59/07/32/590732b2-4136-c77a-90b1-3f80db9ab5e5/mzaf_1088894134943445796.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/binary-cycle/1103911421?i=1103911437&uo=4",
+        "evidenceLabel": "Compiled Archives, Vol. 1",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1103911421",
+        "appleArtistId": "1361739954",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/all-tolled/1103911421",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Paul Mac"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:23.437Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview20/v4/59/07/32/590732b2-4136-c77a-90b1-3f80db9ab5e5/mzaf_1088894134943445796.plus.aac.p.m4a",
+          "sha256": "a9c20a902e065cae505e5e6da8a8d5b32d06404782a690f61c0fcdc2ad6f7a25",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6d04df2d6e98cfd881645860331367a7c517991ef443c2147ecbc4fd8e64890e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1865215609979614,
+          "checkedAt": "2026-12-18T05:01:23.437Z",
+          "recordingId": "apple_music:1103911435",
+          "artist": "Paul Mac",
+          "song": "All Tolled",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview20/v4/59/07/32/590732b2-4136-c77a-90b1-3f80db9ab5e5/mzaf_1088894134943445796.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7bd4083e2d52126e805d9cc107d3438ababb5d1758d9740d47747f64abf5975e",
+          "playbackRate": 3
+        },
+        "metadataSha256": "01227e9c01400c892a7c6cf71dd7d235c2320e7adb498a8dfe2dda702f955f2a",
+        "anchorRecordingId": "apple_music:1103911437",
+        "anchorArtistName": "Paul Mac",
+        "anchorTrackName": "Binary Cycle"
+      }
+    },
+    {
+      "row": {
+        "style": "hardgroove_techno",
+        "artist": "Paul Mac",
+        "song": "Because of That",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview60/v4/53/a4/e9/53a4e92a-dc92-c561-e418-d9c82a0bfb92/mzaf_7769571309982565449.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music49/v4/ae/91/19/ae911926-65e6-8893-d714-4d468b4964e0/8718723067553.jpg/600x600bb.jpg",
+        "release_date": "2015-08-10",
+        "duration_sec": "334.348",
+        "artist_genre": "hardgroove techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/binary-cycle/1103911421?i=1103911437&uo=4",
+        "source_url": "https://music.apple.com/gb/album/because-of-that/1103911421?i=1103911436&uo=4",
+        "recording_id": "apple_music:1103911436",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardgroove_techno",
+        "artist": "Paul Mac",
+        "song": "Because of That",
+        "recordingUrl": "https://music.apple.com/gb/album/because-of-that/1103911421?i=1103911436&uo=4",
+        "recordingId": "apple_music:1103911436",
+        "provider": "apple_music",
+        "appleTrackId": "1103911436",
+        "releaseTitle": "Compiled Archives, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview60/v4/53/a4/e9/53a4e92a-dc92-c561-e418-d9c82a0bfb92/mzaf_7769571309982565449.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/binary-cycle/1103911421?i=1103911437&uo=4",
+        "evidenceLabel": "Compiled Archives, Vol. 1",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1103911421",
+        "appleArtistId": "1361739954",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/because-of-that/1103911421",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Paul Mac"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:23.825Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview60/v4/53/a4/e9/53a4e92a-dc92-c561-e418-d9c82a0bfb92/mzaf_7769571309982565449.plus.aac.p.m4a",
+          "sha256": "07a05997fa9efe16d1c24144d9a729ebc25aa45b3f65e9e7c00b94f1c7b92060",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6d04df2d6e98cfd881645860331367a7c517991ef443c2147ecbc4fd8e64890e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.500561320997914,
+          "checkedAt": "2026-12-18T05:05:23.825Z",
+          "recordingId": "apple_music:1103911436",
+          "artist": "Paul Mac",
+          "song": "Because of That",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview60/v4/53/a4/e9/53a4e92a-dc92-c561-e418-d9c82a0bfb92/mzaf_7769571309982565449.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c37d61e698d007bafecb002769e77aac60cd4357369b5f491574725b38f6de60",
+          "playbackRate": 3
+        },
+        "metadataSha256": "01227e9c01400c892a7c6cf71dd7d235c2320e7adb498a8dfe2dda702f955f2a",
+        "anchorRecordingId": "apple_music:1103911437",
+        "anchorArtistName": "Paul Mac",
+        "anchorTrackName": "Binary Cycle"
+      }
+    },
+    {
+      "row": {
+        "style": "hardgroove_techno",
+        "artist": "Paul Mac",
+        "song": "Chances Are",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview20/v4/34/f9/e7/34f9e76a-8567-f91c-5445-10eadb29dfa3/mzaf_290338563620518464.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music49/v4/ae/91/19/ae911926-65e6-8893-d714-4d468b4964e0/8718723067553.jpg/600x600bb.jpg",
+        "release_date": "2016-02-15",
+        "duration_sec": "298.798",
+        "artist_genre": "hardgroove techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/binary-cycle/1103911421?i=1103911437&uo=4",
+        "source_url": "https://music.apple.com/gb/album/chances-are/1103911421?i=1103911438&uo=4",
+        "recording_id": "apple_music:1103911438",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardgroove_techno",
+        "artist": "Paul Mac",
+        "song": "Chances Are",
+        "recordingUrl": "https://music.apple.com/gb/album/chances-are/1103911421?i=1103911438&uo=4",
+        "recordingId": "apple_music:1103911438",
+        "provider": "apple_music",
+        "appleTrackId": "1103911438",
+        "releaseTitle": "Compiled Archives, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview20/v4/34/f9/e7/34f9e76a-8567-f91c-5445-10eadb29dfa3/mzaf_290338563620518464.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/binary-cycle/1103911421?i=1103911437&uo=4",
+        "evidenceLabel": "Compiled Archives, Vol. 1",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1103911421",
+        "appleArtistId": "1361739954",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/chances-are/1103911421",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Paul Mac"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:09:12.336Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview20/v4/34/f9/e7/34f9e76a-8567-f91c-5445-10eadb29dfa3/mzaf_290338563620518464.plus.aac.p.m4a",
+          "sha256": "890707e4070f41e77031975312f072ff599374a0398794154629a66837428abd",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6d04df2d6e98cfd881645860331367a7c517991ef443c2147ecbc4fd8e64890e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3664922890284195,
+          "checkedAt": "2026-12-18T05:09:12.336Z",
+          "recordingId": "apple_music:1103911438",
+          "artist": "Paul Mac",
+          "song": "Chances Are",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview20/v4/34/f9/e7/34f9e76a-8567-f91c-5445-10eadb29dfa3/mzaf_290338563620518464.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ebc531fda66ef2be31f98f811560b78be035d5e0a887f88d4588f1d7a85ed180",
+          "playbackRate": 3
+        },
+        "metadataSha256": "01227e9c01400c892a7c6cf71dd7d235c2320e7adb498a8dfe2dda702f955f2a",
+        "anchorRecordingId": "apple_music:1103911437",
+        "anchorArtistName": "Paul Mac",
+        "anchorTrackName": "Binary Cycle"
+      }
+    },
+    {
+      "row": {
+        "style": "hardgroove_techno",
+        "artist": "Paul Mac",
+        "song": "Cherry Picker",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview60/v4/8a/f0/ad/8af0adbc-75f9-6c87-eb0b-cfeed86c4385/mzaf_3954418370192491066.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music49/v4/ae/91/19/ae911926-65e6-8893-d714-4d468b4964e0/8718723067553.jpg/600x600bb.jpg",
+        "release_date": "2014-01-06",
+        "duration_sec": "388.734",
+        "artist_genre": "hardgroove techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/binary-cycle/1103911421?i=1103911437&uo=4",
+        "source_url": "https://music.apple.com/gb/album/cherry-picker/1103911421?i=1103911439&uo=4",
+        "recording_id": "apple_music:1103911439",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardgroove_techno",
+        "artist": "Paul Mac",
+        "song": "Cherry Picker",
+        "recordingUrl": "https://music.apple.com/gb/album/cherry-picker/1103911421?i=1103911439&uo=4",
+        "recordingId": "apple_music:1103911439",
+        "provider": "apple_music",
+        "appleTrackId": "1103911439",
+        "releaseTitle": "Compiled Archives, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview60/v4/8a/f0/ad/8af0adbc-75f9-6c87-eb0b-cfeed86c4385/mzaf_3954418370192491066.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/binary-cycle/1103911421?i=1103911437&uo=4",
+        "evidenceLabel": "Compiled Archives, Vol. 1",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1103911421",
+        "appleArtistId": "1361739954",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/cherry-picker/1103911421",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Paul Mac"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:12.420Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview60/v4/8a/f0/ad/8af0adbc-75f9-6c87-eb0b-cfeed86c4385/mzaf_3954418370192491066.plus.aac.p.m4a",
+          "sha256": "d998143f76e16e126c209d6d792ebc1ad26c998461022ff7b7414a1aa0908d14",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6d04df2d6e98cfd881645860331367a7c517991ef443c2147ecbc4fd8e64890e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2739954499641626,
+          "checkedAt": "2026-12-18T05:13:12.420Z",
+          "recordingId": "apple_music:1103911439",
+          "artist": "Paul Mac",
+          "song": "Cherry Picker",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview60/v4/8a/f0/ad/8af0adbc-75f9-6c87-eb0b-cfeed86c4385/mzaf_3954418370192491066.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b4a25f2491b2b36877e44bd32838498ce0e4966f33f9e58d2f48b27f1fb1bc05",
+          "playbackRate": 3
+        },
+        "metadataSha256": "01227e9c01400c892a7c6cf71dd7d235c2320e7adb498a8dfe2dda702f955f2a",
+        "anchorRecordingId": "apple_music:1103911437",
+        "anchorArtistName": "Paul Mac",
+        "anchorTrackName": "Binary Cycle"
+      }
+    },
+    {
+      "row": {
+        "style": "hardgroove_techno",
+        "artist": "Paul Mac",
+        "song": "Choke Poke",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview18/v4/eb/2b/5e/eb2b5e71-2e99-d466-bfd2-ded27e685de4/mzaf_1983641476799206701.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music49/v4/ae/91/19/ae911926-65e6-8893-d714-4d468b4964e0/8718723067553.jpg/600x600bb.jpg",
+        "release_date": "2014-12-22",
+        "duration_sec": "328.448",
+        "artist_genre": "hardgroove techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/binary-cycle/1103911421?i=1103911437&uo=4",
+        "source_url": "https://music.apple.com/us/album/choke-poke/1103911421?i=1103911440&uo=4",
+        "recording_id": "apple_music:1103911440",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardgroove_techno",
+        "artist": "Paul Mac",
+        "song": "Choke Poke",
+        "recordingUrl": "https://music.apple.com/us/album/choke-poke/1103911421?i=1103911440&uo=4",
+        "recordingId": "apple_music:1103911440",
+        "provider": "apple_music",
+        "appleTrackId": "1103911440",
+        "releaseTitle": "Compiled Archives, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview18/v4/eb/2b/5e/eb2b5e71-2e99-d466-bfd2-ded27e685de4/mzaf_1983641476799206701.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/binary-cycle/1103911421?i=1103911437&uo=4",
+        "evidenceLabel": "Compiled Archives, Vol. 1",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1103911421",
+        "appleArtistId": "1361739954",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/choke-poke/1103911421",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Paul Mac"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:15:01.304Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview18/v4/eb/2b/5e/eb2b5e71-2e99-d466-bfd2-ded27e685de4/mzaf_1983641476799206701.plus.aac.p.m4a",
+          "sha256": "490a16f353cf2271aa63b3a748798271eb5bfeaeced759fa26d77cbdddb6af8f",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6d04df2d6e98cfd881645860331367a7c517991ef443c2147ecbc4fd8e64890e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1698079459830697,
+          "checkedAt": "2026-12-18T05:15:01.304Z",
+          "recordingId": "apple_music:1103911440",
+          "artist": "Paul Mac",
+          "song": "Choke Poke",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview18/v4/eb/2b/5e/eb2b5e71-2e99-d466-bfd2-ded27e685de4/mzaf_1983641476799206701.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "28425631605f089b6eb50de4bdb0a0b159dbe86f7ace9e12ef6f845e9e78bf3c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "b12f7ba92cefd46d952e7b5b3ccc27987bdb9e04dcdb4f4dce5b2410faa7059c",
+        "anchorRecordingId": "apple_music:1103911437",
+        "anchorArtistName": "Paul Mac",
+        "anchorTrackName": "Binary Cycle"
+      }
+    },
+    {
+      "row": {
+        "style": "hardgroove_techno",
+        "artist": "Paul Mac",
+        "song": "Evidence",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview30/v4/bf/c6/fa/bfc6fa7c-146a-d7ad-2999-115a136dcb80/mzaf_7087431467887275785.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music49/v4/ae/91/19/ae911926-65e6-8893-d714-4d468b4964e0/8718723067553.jpg/600x600bb.jpg",
+        "release_date": "2014-01-06",
+        "duration_sec": "325.973",
+        "artist_genre": "hardgroove techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/binary-cycle/1103911421?i=1103911437&uo=4",
+        "source_url": "https://music.apple.com/gb/album/evidence/1103911421?i=1103911442&uo=4",
+        "recording_id": "apple_music:1103911442",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardgroove_techno",
+        "artist": "Paul Mac",
+        "song": "Evidence",
+        "recordingUrl": "https://music.apple.com/gb/album/evidence/1103911421?i=1103911442&uo=4",
+        "recordingId": "apple_music:1103911442",
+        "provider": "apple_music",
+        "appleTrackId": "1103911442",
+        "releaseTitle": "Compiled Archives, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview30/v4/bf/c6/fa/bfc6fa7c-146a-d7ad-2999-115a136dcb80/mzaf_7087431467887275785.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/binary-cycle/1103911421?i=1103911437&uo=4",
+        "evidenceLabel": "Compiled Archives, Vol. 1",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1103911421",
+        "appleArtistId": "1361739954",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/evidence/1103911421",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Paul Mac"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:16:36.247Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview30/v4/bf/c6/fa/bfc6fa7c-146a-d7ad-2999-115a136dcb80/mzaf_7087431467887275785.plus.aac.p.m4a",
+          "sha256": "945dde3b320f61fb1e277088b151b893a59f26c5b47accad66d8365169cfdb8d",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6d04df2d6e98cfd881645860331367a7c517991ef443c2147ecbc4fd8e64890e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.293710751004885,
+          "checkedAt": "2026-12-18T05:16:36.247Z",
+          "recordingId": "apple_music:1103911442",
+          "artist": "Paul Mac",
+          "song": "Evidence",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview30/v4/bf/c6/fa/bfc6fa7c-146a-d7ad-2999-115a136dcb80/mzaf_7087431467887275785.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d82238e1de97b0a9b9e47797e51080488411b58e8946c7e00aeef690faa4f0a4",
+          "playbackRate": 3
+        },
+        "metadataSha256": "01227e9c01400c892a7c6cf71dd7d235c2320e7adb498a8dfe2dda702f955f2a",
+        "anchorRecordingId": "apple_music:1103911437",
+        "anchorArtistName": "Paul Mac",
+        "anchorTrackName": "Binary Cycle"
+      }
+    },
+    {
+      "row": {
+        "style": "hardgroove_techno",
+        "artist": "Paul Mac",
+        "song": "F10 Filter",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview18/v4/be/3f/65/be3f6519-1d5d-1e6f-c963-4690b12532d8/mzaf_2781080600630915639.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music49/v4/ae/91/19/ae911926-65e6-8893-d714-4d468b4964e0/8718723067553.jpg/600x600bb.jpg",
+        "release_date": "2014-01-06",
+        "duration_sec": "287.165",
+        "artist_genre": "hardgroove techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/binary-cycle/1103911421?i=1103911437&uo=4",
+        "source_url": "https://music.apple.com/gb/album/f10-filter/1103911421?i=1103911443&uo=4",
+        "recording_id": "apple_music:1103911443",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardgroove_techno",
+        "artist": "Paul Mac",
+        "song": "F10 Filter",
+        "recordingUrl": "https://music.apple.com/gb/album/f10-filter/1103911421?i=1103911443&uo=4",
+        "recordingId": "apple_music:1103911443",
+        "provider": "apple_music",
+        "appleTrackId": "1103911443",
+        "releaseTitle": "Compiled Archives, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview18/v4/be/3f/65/be3f6519-1d5d-1e6f-c963-4690b12532d8/mzaf_2781080600630915639.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/binary-cycle/1103911421?i=1103911437&uo=4",
+        "evidenceLabel": "Compiled Archives, Vol. 1",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1103911421",
+        "appleArtistId": "1361739954",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/f10-filter/1103911421",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Paul Mac"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:18:04.694Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview18/v4/be/3f/65/be3f6519-1d5d-1e6f-c963-4690b12532d8/mzaf_2781080600630915639.plus.aac.p.m4a",
+          "sha256": "2402b75cd93c160e91ce76e73152cb5434d269a7da475690a93a70f30d27e021",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6d04df2d6e98cfd881645860331367a7c517991ef443c2147ecbc4fd8e64890e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.206750221993706,
+          "checkedAt": "2026-12-18T05:18:04.694Z",
+          "recordingId": "apple_music:1103911443",
+          "artist": "Paul Mac",
+          "song": "F10 Filter",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview18/v4/be/3f/65/be3f6519-1d5d-1e6f-c963-4690b12532d8/mzaf_2781080600630915639.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "46026516feac3236d30e2af217bfb05e9de310e6c8fa4745dca06b643b634005",
+          "playbackRate": 3
+        },
+        "metadataSha256": "01227e9c01400c892a7c6cf71dd7d235c2320e7adb498a8dfe2dda702f955f2a",
+        "anchorRecordingId": "apple_music:1103911437",
+        "anchorArtistName": "Paul Mac",
+        "anchorTrackName": "Binary Cycle"
+      }
+    },
+    {
+      "row": {
+        "style": "hardgroove_techno",
+        "artist": "Paul Mac",
+        "song": "Here I am",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview18/v4/20/ed/ec/20edec2f-fa43-78f7-f95b-18cc5b324b64/mzaf_3689680565873296028.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music49/v4/ae/91/19/ae911926-65e6-8893-d714-4d468b4964e0/8718723067553.jpg/600x600bb.jpg",
+        "release_date": "2016-02-15",
+        "duration_sec": "269.486",
+        "artist_genre": "hardgroove techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/binary-cycle/1103911421?i=1103911437&uo=4",
+        "source_url": "https://music.apple.com/gb/album/here-i-am/1103911421?i=1103911445&uo=4",
+        "recording_id": "apple_music:1103911445",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardgroove_techno",
+        "artist": "Paul Mac",
+        "song": "Here I am",
+        "recordingUrl": "https://music.apple.com/gb/album/here-i-am/1103911421?i=1103911445&uo=4",
+        "recordingId": "apple_music:1103911445",
+        "provider": "apple_music",
+        "appleTrackId": "1103911445",
+        "releaseTitle": "Compiled Archives, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview18/v4/20/ed/ec/20edec2f-fa43-78f7-f95b-18cc5b324b64/mzaf_3689680565873296028.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/binary-cycle/1103911421?i=1103911437&uo=4",
+        "evidenceLabel": "Compiled Archives, Vol. 1",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1103911421",
+        "appleArtistId": "1361739954",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/here-i-am/1103911421",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Paul Mac"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:18:57.875Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview18/v4/20/ed/ec/20edec2f-fa43-78f7-f95b-18cc5b324b64/mzaf_3689680565873296028.plus.aac.p.m4a",
+          "sha256": "275b4d97b7f365e1b88dcf374659f0f06136bc5e9161392a5867d6cae582cdec",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6d04df2d6e98cfd881645860331367a7c517991ef443c2147ecbc4fd8e64890e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.263924723975623,
+          "checkedAt": "2026-12-18T05:18:57.875Z",
+          "recordingId": "apple_music:1103911445",
+          "artist": "Paul Mac",
+          "song": "Here I am",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview18/v4/20/ed/ec/20edec2f-fa43-78f7-f95b-18cc5b324b64/mzaf_3689680565873296028.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "34ba98ecc13bec610ea307e6ed00a20bdc3c8836dbd7542feb2511dd08ec8369",
+          "playbackRate": 3
+        },
+        "metadataSha256": "01227e9c01400c892a7c6cf71dd7d235c2320e7adb498a8dfe2dda702f955f2a",
+        "anchorRecordingId": "apple_music:1103911437",
+        "anchorArtistName": "Paul Mac",
+        "anchorTrackName": "Binary Cycle"
+      }
+    },
+    {
+      "row": {
+        "style": "hardgroove_techno",
+        "artist": "Dave Mol",
+        "song": "Talking About",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/42/c6/5b/42c65b87-30d2-a902-4b78-eecdb956d4eb/mzaf_4399985190864838036.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/82/4a/17/824a17ee-3078-d6d1-0d7d-aad0bd8e87c7/195729620148_cover.jpg/600x600bb.jpg",
+        "release_date": "2022-05-13",
+        "duration_sec": "386.471",
+        "artist_genre": "hardgroove techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/talking-about/1619793668",
+        "source_url": "https://music.apple.com/us/album/talking-about/1619793668?i=1619793669&uo=4",
+        "recording_id": "apple_music:1619793669",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardgroove_techno",
+        "artist": "Dave Mol",
+        "song": "Talking About",
+        "recordingUrl": "https://music.apple.com/us/album/talking-about/1619793668?i=1619793669&uo=4",
+        "recordingId": "apple_music:1619793669",
+        "provider": "apple_music",
+        "appleTrackId": "1619793669",
+        "releaseTitle": "Hardgroove Techno Essentials - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/42/c6/5b/42c65b87-30d2-a902-4b78-eecdb956d4eb/mzaf_4399985190864838036.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/talking-about/1619793668",
+        "evidenceLabel": "Apple Music · Hardgroove Techno Essentials - EP",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1619793668",
+        "appleArtistId": "531001127",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/talking-about/1619793668",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dave Mol"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:15:35.989Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/42/c6/5b/42c65b87-30d2-a902-4b78-eecdb956d4eb/mzaf_4399985190864838036.plus.aac.p.m4a",
+          "sha256": "d1f39e90ef8f375480a7c0e932069ad4b754aec40c6827c7b6972f8e43e609ad",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1c22f181dc671273fea9eea7200231c1e762feb6d50bd062ac1f34e7b9b26aec",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3376698039599475,
+          "checkedAt": "2026-12-18T05:15:35.989Z",
+          "recordingId": "apple_music:1619793669",
+          "artist": "Dave Mol",
+          "song": "Talking About",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/42/c6/5b/42c65b87-30d2-a902-4b78-eecdb956d4eb/mzaf_4399985190864838036.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3881d60d0edea5f2eade71fc38371ba4fd8f8c6c918d95b02f38879f975eabc3",
+          "playbackRate": 3
+        },
+        "metadataSha256": "8b2e16ffa3344e467dbb8557ec6edc1f16633cb1bed8ca8640b032cc865e938a"
+      }
+    },
+    {
+      "row": {
+        "style": "hardgroove_techno",
+        "artist": "Homma Honganji",
+        "song": "Jashumon",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/12/d3/47/12d347fd-2828-ccd1-7fe5-fb58fcdad88e/mzaf_2672802699393546714.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/82/4a/17/824a17ee-3078-d6d1-0d7d-aad0bd8e87c7/195729620148_cover.jpg/600x600bb.jpg",
+        "release_date": "2022-05-13",
+        "duration_sec": "342.353",
+        "artist_genre": "hardgroove techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/jashumon/1619793668",
+        "source_url": "https://music.apple.com/us/album/jashumon/1619793668?i=1619793671&uo=4",
+        "recording_id": "apple_music:1619793671",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardgroove_techno",
+        "artist": "Homma Honganji",
+        "song": "Jashumon",
+        "recordingUrl": "https://music.apple.com/us/album/jashumon/1619793668?i=1619793671&uo=4",
+        "recordingId": "apple_music:1619793671",
+        "provider": "apple_music",
+        "appleTrackId": "1619793671",
+        "releaseTitle": "Hardgroove Techno Essentials - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/12/d3/47/12d347fd-2828-ccd1-7fe5-fb58fcdad88e/mzaf_2672802699393546714.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/jashumon/1619793668",
+        "evidenceLabel": "Apple Music · Hardgroove Techno Essentials - EP",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1619793668",
+        "appleArtistId": "332229133",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/jashumon/1619793668",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Homma Honganji"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:15:36.213Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/12/d3/47/12d347fd-2828-ccd1-7fe5-fb58fcdad88e/mzaf_2672802699393546714.plus.aac.p.m4a",
+          "sha256": "ef83ced4f7fb13c04389b7e00c3c3e1da8d12e2a76dea8a190b82e04fc9beb85",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1c22f181dc671273fea9eea7200231c1e762feb6d50bd062ac1f34e7b9b26aec",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2306937259919404,
+          "checkedAt": "2026-12-18T05:15:36.213Z",
+          "recordingId": "apple_music:1619793671",
+          "artist": "Homma Honganji",
+          "song": "Jashumon",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/12/d3/47/12d347fd-2828-ccd1-7fe5-fb58fcdad88e/mzaf_2672802699393546714.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "80aaff566ad80712dff14f183ce23be3cf3e1dee15781566c124265bd010c581",
+          "playbackRate": 3
+        },
+        "metadataSha256": "8b2e16ffa3344e467dbb8557ec6edc1f16633cb1bed8ca8640b032cc865e938a"
+      }
+    },
+    {
+      "row": {
+        "style": "hardgroove_techno",
+        "artist": "PyRaD",
+        "song": "Prende el Hardgroove",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/5d/b9/08/5db908a5-1ed0-977c-488b-36aabce26d9e/mzaf_1491384250616815703.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/22/56/50/2256504c-b80d-a71b-72f4-11477c983840/5063112101251_cover.jpg/600x600bb.jpg",
+        "release_date": "2022-09-22",
+        "duration_sec": "274.17",
+        "artist_genre": "hardgroove techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/prende-el-hardgroove/1643143940",
+        "source_url": "https://music.apple.com/us/album/prende-el-hardgroove/1643143940?i=1643143942&uo=4",
+        "recording_id": "apple_music:1643143942",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardgroove_techno",
+        "artist": "PyRaD",
+        "song": "Prende el Hardgroove",
+        "recordingUrl": "https://music.apple.com/us/album/prende-el-hardgroove/1643143940?i=1643143942&uo=4",
+        "recordingId": "apple_music:1643143942",
+        "provider": "apple_music",
+        "appleTrackId": "1643143942",
+        "releaseTitle": "Prende el Hardgroove - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/5d/b9/08/5db908a5-1ed0-977c-488b-36aabce26d9e/mzaf_1491384250616815703.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/prende-el-hardgroove/1643143940",
+        "evidenceLabel": "Apple Music · Prende el Hardgroove - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1643143940",
+        "appleArtistId": "1454575792",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/prende-el-hardgroove/1643143940",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "PyRaD"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:24.801Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/5d/b9/08/5db908a5-1ed0-977c-488b-36aabce26d9e/mzaf_1491384250616815703.plus.aac.p.m4a",
+          "sha256": "6cd0b954bf917a40011e7f47f2684d5b1504474b9bd51b756063adb8186a1514",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6b0966a652362105b5ba4978054102d0a9ad2f7ec99392c9622131b31b717ae7",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1992782849744184,
+          "checkedAt": "2026-12-18T04:58:24.801Z",
+          "recordingId": "apple_music:1643143942",
+          "artist": "PyRaD",
+          "song": "Prende el Hardgroove",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/5d/b9/08/5db908a5-1ed0-977c-488b-36aabce26d9e/mzaf_1491384250616815703.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "07590ec5a899ebb9a962be3cd74a883b09baad2b2ff18b10f9c35f554ca24927",
+          "playbackRate": 3
+        },
+        "metadataSha256": "84a8d640183363601e607cbe09aca94d5e46ca325c6079a7ca47e55df14b9f7a"
+      }
+    },
+    {
+      "row": {
+        "style": "hardgroove_techno",
+        "artist": "DJ Shufflemaster",
+        "song": "Imageforum",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/7f/d1/11/7fd1116e-d385-2c57-dec1-233de2990d71/mzaf_15074065125949242155.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/d0/ff/99/d0ff994f-6aee-ac42-c836-d48956896a30/5051142009708_3000.jpg/600x600bb.jpg",
+        "release_date": "2001-04-03",
+        "duration_sec": "354.31",
+        "artist_genre": "hardgroove techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/exp/1654715850?i=1654715853&uo=4",
+        "source_url": "https://music.apple.com/us/album/imageforum/1654715850?i=1654716129&uo=4",
+        "recording_id": "apple_music:1654716129",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardgroove_techno",
+        "artist": "DJ Shufflemaster",
+        "song": "Imageforum",
+        "recordingUrl": "https://music.apple.com/us/album/imageforum/1654715850?i=1654716129&uo=4",
+        "recordingId": "apple_music:1654716129",
+        "provider": "apple_music",
+        "appleTrackId": "1654716129",
+        "releaseTitle": "Exp",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/7f/d1/11/7fd1116e-d385-2c57-dec1-233de2990d71/mzaf_15074065125949242155.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/exp/1654715850?i=1654715853&uo=4",
+        "evidenceLabel": "Exp",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1654715850",
+        "appleArtistId": "6470065",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/imageforum/1654715850",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Shufflemaster"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:34:04.678Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/7f/d1/11/7fd1116e-d385-2c57-dec1-233de2990d71/mzaf_15074065125949242155.plus.aac.p.m4a",
+          "sha256": "58b69e0dcdbd50914edf9b0a966f8ef16f602c3fe5979415b10235e15e10b4b2",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "cb985b3c52843609be6fa4f6c9d504d158284644a7d4a546fcb707a024308aa0",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.4135137709765484,
+          "checkedAt": "2026-12-18T04:34:04.678Z",
+          "recordingId": "apple_music:1654716129",
+          "artist": "DJ Shufflemaster",
+          "song": "Imageforum",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/7f/d1/11/7fd1116e-d385-2c57-dec1-233de2990d71/mzaf_15074065125949242155.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ea8dc3a802e7957248017ddd20ccab0b07f38f22c152158adcc5a8e60ec3d433",
+          "playbackRate": 3
+        },
+        "metadataSha256": "41ed142999e5b48440dd08edeaca3c403d11dd957409df32cacf3a6f513189fd",
+        "anchorRecordingId": "apple_music:1654715853",
+        "anchorArtistName": "DJ Shufflemaster",
+        "anchorTrackName": "EXP"
+      }
+    },
+    {
+      "row": {
+        "style": "hardgroove_techno",
+        "artist": "DJ Shufflemaster",
+        "song": "Angel Gate",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/c4/c4/71/c4c47110-da52-d73f-6389-5caf35554df7/mzaf_4191203403374435688.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/d0/ff/99/d0ff994f-6aee-ac42-c836-d48956896a30/5051142009708_3000.jpg/600x600bb.jpg",
+        "release_date": "2001-04-03",
+        "duration_sec": "331.729",
+        "artist_genre": "hardgroove techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/exp/1654715850?i=1654715853&uo=4",
+        "source_url": "https://music.apple.com/us/album/angel-gate/1654715850?i=1654716133&uo=4",
+        "recording_id": "apple_music:1654716133",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardgroove_techno",
+        "artist": "DJ Shufflemaster",
+        "song": "Angel Gate",
+        "recordingUrl": "https://music.apple.com/us/album/angel-gate/1654715850?i=1654716133&uo=4",
+        "recordingId": "apple_music:1654716133",
+        "provider": "apple_music",
+        "appleTrackId": "1654716133",
+        "releaseTitle": "Exp",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/c4/c4/71/c4c47110-da52-d73f-6389-5caf35554df7/mzaf_4191203403374435688.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/exp/1654715850?i=1654715853&uo=4",
+        "evidenceLabel": "Exp",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1654715850",
+        "appleArtistId": "6470065",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/angel-gate/1654715850",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Shufflemaster"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:09.288Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/c4/c4/71/c4c47110-da52-d73f-6389-5caf35554df7/mzaf_4191203403374435688.plus.aac.p.m4a",
+          "sha256": "14f7ff7f4576d23ae3ba54f48ed8927558f6d6ed8af421fcef3061b96628109a",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "cb985b3c52843609be6fa4f6c9d504d158284644a7d4a546fcb707a024308aa0",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2509390539956375,
+          "checkedAt": "2026-12-18T05:01:09.288Z",
+          "recordingId": "apple_music:1654716133",
+          "artist": "DJ Shufflemaster",
+          "song": "Angel Gate",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/c4/c4/71/c4c47110-da52-d73f-6389-5caf35554df7/mzaf_4191203403374435688.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8c93459b8dd2ae6ebf21c1651ddd6b1290e6be156dc4dc49e6feece953868750",
+          "playbackRate": 3
+        },
+        "metadataSha256": "41ed142999e5b48440dd08edeaca3c403d11dd957409df32cacf3a6f513189fd",
+        "anchorRecordingId": "apple_music:1654715853",
+        "anchorArtistName": "DJ Shufflemaster",
+        "anchorTrackName": "EXP"
+      }
+    },
+    {
+      "row": {
+        "style": "hardgroove_techno",
+        "artist": "DJ Shufflemaster",
+        "song": "P.F.L.P.",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/3e/49/47/3e494773-7be0-87c7-3370-7568f4c69f7e/mzaf_10877268731309788641.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/d0/ff/99/d0ff994f-6aee-ac42-c836-d48956896a30/5051142009708_3000.jpg/600x600bb.jpg",
+        "release_date": "2001-04-03",
+        "duration_sec": "400.606",
+        "artist_genre": "hardgroove techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/exp/1654715850?i=1654715853&uo=4",
+        "source_url": "https://music.apple.com/us/album/p-f-l-p/1654715850?i=1654716348&uo=4",
+        "recording_id": "apple_music:1654716348",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardgroove_techno",
+        "artist": "DJ Shufflemaster",
+        "song": "P.F.L.P.",
+        "recordingUrl": "https://music.apple.com/us/album/p-f-l-p/1654715850?i=1654716348&uo=4",
+        "recordingId": "apple_music:1654716348",
+        "provider": "apple_music",
+        "appleTrackId": "1654716348",
+        "releaseTitle": "Exp",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/3e/49/47/3e494773-7be0-87c7-3370-7568f4c69f7e/mzaf_10877268731309788641.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/exp/1654715850?i=1654715853&uo=4",
+        "evidenceLabel": "Exp",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1654715850",
+        "appleArtistId": "6470065",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/p-f-l-p/1654715850",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Shufflemaster"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:09.589Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/3e/49/47/3e494773-7be0-87c7-3370-7568f4c69f7e/mzaf_10877268731309788641.plus.aac.p.m4a",
+          "sha256": "abd97ab827b0686b8091c2771de49a2a6d3697f7f2b8947e1ae888f3c234070a",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "cb985b3c52843609be6fa4f6c9d504d158284644a7d4a546fcb707a024308aa0",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2735503359944222,
+          "checkedAt": "2026-12-18T05:05:09.589Z",
+          "recordingId": "apple_music:1654716348",
+          "artist": "DJ Shufflemaster",
+          "song": "P.F.L.P.",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/3e/49/47/3e494773-7be0-87c7-3370-7568f4c69f7e/mzaf_10877268731309788641.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e7c2e088ca0b6a3424e0f76f26cd2bc6ccad484c289311c8a9fbfa2e69f25037",
+          "playbackRate": 3
+        },
+        "metadataSha256": "41ed142999e5b48440dd08edeaca3c403d11dd957409df32cacf3a6f513189fd",
+        "anchorRecordingId": "apple_music:1654715853",
+        "anchorArtistName": "DJ Shufflemaster",
+        "anchorTrackName": "EXP"
+      }
+    },
+    {
+      "row": {
+        "style": "hardgroove_techno",
+        "artist": "DJ Shufflemaster",
+        "song": "Experience",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/4c/45/c8/4c45c8f9-7224-072a-47ce-69926ca11659/mzaf_1355876642096675818.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/d0/ff/99/d0ff994f-6aee-ac42-c836-d48956896a30/5051142009708_3000.jpg/600x600bb.jpg",
+        "release_date": "2001-04-03",
+        "duration_sec": "408.63",
+        "artist_genre": "hardgroove techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/exp/1654715850?i=1654715853&uo=4",
+        "source_url": "https://music.apple.com/us/album/experience/1654715850?i=1654716350&uo=4",
+        "recording_id": "apple_music:1654716350",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardgroove_techno",
+        "artist": "DJ Shufflemaster",
+        "song": "Experience",
+        "recordingUrl": "https://music.apple.com/us/album/experience/1654715850?i=1654716350&uo=4",
+        "recordingId": "apple_music:1654716350",
+        "provider": "apple_music",
+        "appleTrackId": "1654716350",
+        "releaseTitle": "Exp",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/4c/45/c8/4c45c8f9-7224-072a-47ce-69926ca11659/mzaf_1355876642096675818.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/exp/1654715850?i=1654715853&uo=4",
+        "evidenceLabel": "Exp",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1654715850",
+        "appleArtistId": "6470065",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/experience/1654715850",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Shufflemaster"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:08:55.724Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/4c/45/c8/4c45c8f9-7224-072a-47ce-69926ca11659/mzaf_1355876642096675818.plus.aac.p.m4a",
+          "sha256": "47a7c078937b3ab2a877d5d050517bb253846798ca2f3ee0e8926d4518aa1a1e",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "cb985b3c52843609be6fa4f6c9d504d158284644a7d4a546fcb707a024308aa0",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.635365791979212,
+          "checkedAt": "2026-12-18T05:08:55.724Z",
+          "recordingId": "apple_music:1654716350",
+          "artist": "DJ Shufflemaster",
+          "song": "Experience",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/4c/45/c8/4c45c8f9-7224-072a-47ce-69926ca11659/mzaf_1355876642096675818.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "06543aed9528fd27c9ab6b785d4b40ffd37352c63e9d43791da0a42cab58c8e1",
+          "playbackRate": 3
+        },
+        "metadataSha256": "41ed142999e5b48440dd08edeaca3c403d11dd957409df32cacf3a6f513189fd",
+        "anchorRecordingId": "apple_music:1654715853",
+        "anchorArtistName": "DJ Shufflemaster",
+        "anchorTrackName": "EXP"
+      }
+    },
+    {
+      "row": {
+        "style": "hardgroove_techno",
+        "artist": "DJ Shufflemaster",
+        "song": "Angel Exit",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/8b/0d/5b/8b0d5b68-3e1e-9bf0-d998-908cb569ecbc/mzaf_2199118915786886816.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/d0/ff/99/d0ff994f-6aee-ac42-c836-d48956896a30/5051142009708_3000.jpg/600x600bb.jpg",
+        "release_date": "2001-04-03",
+        "duration_sec": "393.033",
+        "artist_genre": "hardgroove techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/exp/1654715850?i=1654715853&uo=4",
+        "source_url": "https://music.apple.com/us/album/angel-exit/1654715850?i=1654716362&uo=4",
+        "recording_id": "apple_music:1654716362",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardgroove_techno",
+        "artist": "DJ Shufflemaster",
+        "song": "Angel Exit",
+        "recordingUrl": "https://music.apple.com/us/album/angel-exit/1654715850?i=1654716362&uo=4",
+        "recordingId": "apple_music:1654716362",
+        "provider": "apple_music",
+        "appleTrackId": "1654716362",
+        "releaseTitle": "Exp",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/8b/0d/5b/8b0d5b68-3e1e-9bf0-d998-908cb569ecbc/mzaf_2199118915786886816.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/exp/1654715850?i=1654715853&uo=4",
+        "evidenceLabel": "Exp",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1654715850",
+        "appleArtistId": "6470065",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/angel-exit/1654715850",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Shufflemaster"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:03.230Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/8b/0d/5b/8b0d5b68-3e1e-9bf0-d998-908cb569ecbc/mzaf_2199118915786886816.plus.aac.p.m4a",
+          "sha256": "4cdad563e7155a455b1eb37cdb2f25406f8cafb0c57309310ccf0ae2d7dd561b",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "cb985b3c52843609be6fa4f6c9d504d158284644a7d4a546fcb707a024308aa0",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.354202763971275,
+          "checkedAt": "2026-12-18T05:13:03.230Z",
+          "recordingId": "apple_music:1654716362",
+          "artist": "DJ Shufflemaster",
+          "song": "Angel Exit",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/8b/0d/5b/8b0d5b68-3e1e-9bf0-d998-908cb569ecbc/mzaf_2199118915786886816.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "761f83a996f38d44f9f7858dabff6110118df5ce40957531bbb0865825b361d8",
+          "playbackRate": 3
+        },
+        "metadataSha256": "41ed142999e5b48440dd08edeaca3c403d11dd957409df32cacf3a6f513189fd",
+        "anchorRecordingId": "apple_music:1654715853",
+        "anchorArtistName": "DJ Shufflemaster",
+        "anchorTrackName": "EXP"
+      }
+    },
+    {
+      "row": {
+        "style": "hardgroove_techno",
+        "artist": "DJ Shufflemaster",
+        "song": "Flowers of Cantarella",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/fb/25/0a/fb250af8-9918-294e-4e18-fe05549e3e73/mzaf_10530793171606186224.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/d0/ff/99/d0ff994f-6aee-ac42-c836-d48956896a30/5051142009708_3000.jpg/600x600bb.jpg",
+        "release_date": "2001-04-03",
+        "duration_sec": "293.715",
+        "artist_genre": "hardgroove techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/exp/1654715850?i=1654715853&uo=4",
+        "source_url": "https://music.apple.com/us/album/flowers-of-cantarella/1654715850?i=1654716364&uo=4",
+        "recording_id": "apple_music:1654716364",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardgroove_techno",
+        "artist": "DJ Shufflemaster",
+        "song": "Flowers of Cantarella",
+        "recordingUrl": "https://music.apple.com/us/album/flowers-of-cantarella/1654715850?i=1654716364&uo=4",
+        "recordingId": "apple_music:1654716364",
+        "provider": "apple_music",
+        "appleTrackId": "1654716364",
+        "releaseTitle": "Exp",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/fb/25/0a/fb250af8-9918-294e-4e18-fe05549e3e73/mzaf_10530793171606186224.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/exp/1654715850?i=1654715853&uo=4",
+        "evidenceLabel": "Exp",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1654715850",
+        "appleArtistId": "6470065",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/flowers-of-cantarella/1654715850",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Shufflemaster"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:14:52.894Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/fb/25/0a/fb250af8-9918-294e-4e18-fe05549e3e73/mzaf_10530793171606186224.plus.aac.p.m4a",
+          "sha256": "5d8da613ac2cd4bb20df5c5d1ccc278b6b0669b753e5bbad4a8c6152fdbd95ce",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "cb985b3c52843609be6fa4f6c9d504d158284644a7d4a546fcb707a024308aa0",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1306555689842273,
+          "checkedAt": "2026-12-18T05:14:52.894Z",
+          "recordingId": "apple_music:1654716364",
+          "artist": "DJ Shufflemaster",
+          "song": "Flowers of Cantarella",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/fb/25/0a/fb250af8-9918-294e-4e18-fe05549e3e73/mzaf_10530793171606186224.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "397c27ef048790c75242390ed7214cbe9fb3fc4d502a9e277f9a206fa424b2d4",
+          "playbackRate": 3
+        },
+        "metadataSha256": "41ed142999e5b48440dd08edeaca3c403d11dd957409df32cacf3a6f513189fd",
+        "anchorRecordingId": "apple_music:1654715853",
+        "anchorArtistName": "DJ Shufflemaster",
+        "anchorTrackName": "EXP"
+      }
+    },
+    {
+      "row": {
+        "style": "hardgroove_techno",
+        "artist": "DJ Shufflemaster",
+        "song": "Innervisions",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/3c/f6/60/3cf660ed-7e41-6d37-45b1-2d80e6fc8a9d/mzaf_1578665785737793783.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/d0/ff/99/d0ff994f-6aee-ac42-c836-d48956896a30/5051142009708_3000.jpg/600x600bb.jpg",
+        "release_date": "2001-04-03",
+        "duration_sec": "323.511",
+        "artist_genre": "hardgroove techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/exp/1654715850?i=1654715853&uo=4",
+        "source_url": "https://music.apple.com/us/album/innervisions/1654715850?i=1654716368&uo=4",
+        "recording_id": "apple_music:1654716368",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardgroove_techno",
+        "artist": "DJ Shufflemaster",
+        "song": "Innervisions",
+        "recordingUrl": "https://music.apple.com/us/album/innervisions/1654715850?i=1654716368&uo=4",
+        "recordingId": "apple_music:1654716368",
+        "provider": "apple_music",
+        "appleTrackId": "1654716368",
+        "releaseTitle": "Exp",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/3c/f6/60/3cf660ed-7e41-6d37-45b1-2d80e6fc8a9d/mzaf_1578665785737793783.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/exp/1654715850?i=1654715853&uo=4",
+        "evidenceLabel": "Exp",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1654715850",
+        "appleArtistId": "6470065",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/innervisions/1654715850",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Shufflemaster"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:16:25.900Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/3c/f6/60/3cf660ed-7e41-6d37-45b1-2d80e6fc8a9d/mzaf_1578665785737793783.plus.aac.p.m4a",
+          "sha256": "8303eb276dafd817ab0e360eff651f8611bfe673cf725fd9414411a125c5c9ce",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "cb985b3c52843609be6fa4f6c9d504d158284644a7d4a546fcb707a024308aa0",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3553382390049937,
+          "checkedAt": "2026-12-18T05:16:25.900Z",
+          "recordingId": "apple_music:1654716368",
+          "artist": "DJ Shufflemaster",
+          "song": "Innervisions",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/3c/f6/60/3cf660ed-7e41-6d37-45b1-2d80e6fc8a9d/mzaf_1578665785737793783.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1011db4eeb79565abec630e2a7ddb76b4ba52153251899c61c9a61370a77a35f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "41ed142999e5b48440dd08edeaca3c403d11dd957409df32cacf3a6f513189fd",
+        "anchorRecordingId": "apple_music:1654715853",
+        "anchorArtistName": "DJ Shufflemaster",
+        "anchorTrackName": "EXP"
+      }
+    },
+    {
+      "row": {
+        "style": "hardgroove_techno",
+        "artist": "DJ Shufflemaster",
+        "song": "Opaqueness",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/21/63/01/21630142-ebbc-9037-9d88-bab4b1e56c43/mzaf_10135160820150885984.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/d0/ff/99/d0ff994f-6aee-ac42-c836-d48956896a30/5051142009708_3000.jpg/600x600bb.jpg",
+        "release_date": "2001-04-03",
+        "duration_sec": "399.19",
+        "artist_genre": "hardgroove techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/exp/1654715850?i=1654715853&uo=4",
+        "source_url": "https://music.apple.com/us/album/opaqueness/1654715850?i=1654716896&uo=4",
+        "recording_id": "apple_music:1654716896",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardgroove_techno",
+        "artist": "DJ Shufflemaster",
+        "song": "Opaqueness",
+        "recordingUrl": "https://music.apple.com/us/album/opaqueness/1654715850?i=1654716896&uo=4",
+        "recordingId": "apple_music:1654716896",
+        "provider": "apple_music",
+        "appleTrackId": "1654716896",
+        "releaseTitle": "Exp",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/21/63/01/21630142-ebbc-9037-9d88-bab4b1e56c43/mzaf_10135160820150885984.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/exp/1654715850?i=1654715853&uo=4",
+        "evidenceLabel": "Exp",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1654715850",
+        "appleArtistId": "6470065",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/opaqueness/1654715850",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Shufflemaster"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:17:55.605Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/21/63/01/21630142-ebbc-9037-9d88-bab4b1e56c43/mzaf_10135160820150885984.plus.aac.p.m4a",
+          "sha256": "520d9811ab3c13303b8bf69f1601dcdc0d449142fa7a06b94b818da9445ccac7",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "cb985b3c52843609be6fa4f6c9d504d158284644a7d4a546fcb707a024308aa0",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3870350260082662,
+          "checkedAt": "2026-12-18T05:17:55.605Z",
+          "recordingId": "apple_music:1654716896",
+          "artist": "DJ Shufflemaster",
+          "song": "Opaqueness",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/21/63/01/21630142-ebbc-9037-9d88-bab4b1e56c43/mzaf_10135160820150885984.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "991ea1da0f0d0dbf442737348b7613920a444cbbebd9212782c707a8e30441d3",
+          "playbackRate": 3
+        },
+        "metadataSha256": "41ed142999e5b48440dd08edeaca3c403d11dd957409df32cacf3a6f513189fd",
+        "anchorRecordingId": "apple_music:1654715853",
+        "anchorArtistName": "DJ Shufflemaster",
+        "anchorTrackName": "EXP"
+      }
+    },
+    {
+      "row": {
+        "style": "hardgroove_techno",
+        "artist": "DJ Shufflemaster",
+        "song": "Dawn Purple",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/75/1c/76/751c76f5-73ed-22f3-8c5f-d89b2bbc527e/mzaf_8853400296525951579.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/d0/ff/99/d0ff994f-6aee-ac42-c836-d48956896a30/5051142009708_3000.jpg/600x600bb.jpg",
+        "release_date": "2001-03-01",
+        "duration_sec": "181.794",
+        "artist_genre": "hardgroove techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/exp/1654715850?i=1654715853&uo=4",
+        "source_url": "https://music.apple.com/us/album/dawn-purple/1654715850?i=1654716901&uo=4",
+        "recording_id": "apple_music:1654716901",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardgroove_techno",
+        "artist": "DJ Shufflemaster",
+        "song": "Dawn Purple",
+        "recordingUrl": "https://music.apple.com/us/album/dawn-purple/1654715850?i=1654716901&uo=4",
+        "recordingId": "apple_music:1654716901",
+        "provider": "apple_music",
+        "appleTrackId": "1654716901",
+        "releaseTitle": "Exp",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/75/1c/76/751c76f5-73ed-22f3-8c5f-d89b2bbc527e/mzaf_8853400296525951579.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/exp/1654715850?i=1654715853&uo=4",
+        "evidenceLabel": "Exp",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1654715850",
+        "appleArtistId": "6470065",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/dawn-purple/1654715850",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Shufflemaster"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:18:53.160Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/75/1c/76/751c76f5-73ed-22f3-8c5f-d89b2bbc527e/mzaf_8853400296525951579.plus.aac.p.m4a",
+          "sha256": "77a9ed409caa909fba7b2d2b786cdf6358f47bf83118192a0877e1ca7c571062",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "cb985b3c52843609be6fa4f6c9d504d158284644a7d4a546fcb707a024308aa0",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.202227734981789,
+          "checkedAt": "2026-12-18T05:18:53.160Z",
+          "recordingId": "apple_music:1654716901",
+          "artist": "DJ Shufflemaster",
+          "song": "Dawn Purple",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/75/1c/76/751c76f5-73ed-22f3-8c5f-d89b2bbc527e/mzaf_8853400296525951579.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "142ff8edc94ad29b5ea3039c1549817e27811b63d4d14b2bea3606bcd474588e",
+          "playbackRate": 3
+        },
+        "metadataSha256": "41ed142999e5b48440dd08edeaca3c403d11dd957409df32cacf3a6f513189fd",
+        "anchorRecordingId": "apple_music:1654715853",
+        "anchorArtistName": "DJ Shufflemaster",
+        "anchorTrackName": "EXP"
+      }
+    },
+    {
+      "row": {
+        "style": "hardgroove_techno",
+        "artist": "Samuel L Session",
+        "song": "Songo",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/14/88/31/14883172-f701-09ea-d828-9df8b947e32d/mzaf_16078851723426919632.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/b2/92/34/b2923430-ac54-5983-080c-5a337a40735e/4065328150178.png/600x600bb.jpg",
+        "release_date": "2004-06-01",
+        "duration_sec": "327.43",
+        "artist_genre": "hardgroove techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/cool-out-corners/1656673008?i=1656673040&uo=4",
+        "source_url": "https://music.apple.com/us/album/songo/1656673008?i=1656673037&uo=4",
+        "recording_id": "apple_music:1656673037",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardgroove_techno",
+        "artist": "Samuel L Session",
+        "song": "Songo",
+        "recordingUrl": "https://music.apple.com/us/album/songo/1656673008?i=1656673037&uo=4",
+        "recordingId": "apple_music:1656673037",
+        "provider": "apple_music",
+        "appleTrackId": "1656673037",
+        "releaseTitle": "Nocturnal",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/14/88/31/14883172-f701-09ea-d828-9df8b947e32d/mzaf_16078851723426919632.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/cool-out-corners/1656673008?i=1656673040&uo=4",
+        "evidenceLabel": "Nocturnal",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1656673008",
+        "appleArtistId": "258174223",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/songo/1656673008",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Samuel L Session"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:34:40.243Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/14/88/31/14883172-f701-09ea-d828-9df8b947e32d/mzaf_16078851723426919632.plus.aac.p.m4a",
+          "sha256": "1a64d4d28a4d41cbf74b95af88d590d8be453e6dd0858921496274e0565610d7",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "276f6e2962bee0bb1ca5ee864734c16a7bfe4d02a71bd89f7ca0ede727d040e9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.428724780982361,
+          "checkedAt": "2026-12-18T04:34:40.243Z",
+          "recordingId": "apple_music:1656673037",
+          "artist": "Samuel L Session",
+          "song": "Songo",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/14/88/31/14883172-f701-09ea-d828-9df8b947e32d/mzaf_16078851723426919632.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "97dcf8850b6d4f38f951f67dc34bafd48915150805e02dd0e04491e40c5e1195",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f177f4094b02d04be33c89a737190e69a26d59257f04712510761f21acf0d09a",
+        "anchorRecordingId": "apple_music:1656673040",
+        "anchorArtistName": "Samuel L Session",
+        "anchorTrackName": "Cool out Corners"
+      }
+    },
+    {
+      "row": {
+        "style": "hardgroove_techno",
+        "artist": "Samuel L Session",
+        "song": "Less",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/4e/6a/0f/4e6a0f1f-352f-5cb7-8e15-738d1c86e8d5/mzaf_7433659495483370433.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/b2/92/34/b2923430-ac54-5983-080c-5a337a40735e/4065328150178.png/600x600bb.jpg",
+        "release_date": "2004-06-01",
+        "duration_sec": "294.916",
+        "artist_genre": "hardgroove techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/cool-out-corners/1656673008?i=1656673040&uo=4",
+        "source_url": "https://music.apple.com/us/album/less/1656673008?i=1656673038&uo=4",
+        "recording_id": "apple_music:1656673038",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardgroove_techno",
+        "artist": "Samuel L Session",
+        "song": "Less",
+        "recordingUrl": "https://music.apple.com/us/album/less/1656673008?i=1656673038&uo=4",
+        "recordingId": "apple_music:1656673038",
+        "provider": "apple_music",
+        "appleTrackId": "1656673038",
+        "releaseTitle": "Nocturnal",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/4e/6a/0f/4e6a0f1f-352f-5cb7-8e15-738d1c86e8d5/mzaf_7433659495483370433.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/cool-out-corners/1656673008?i=1656673040&uo=4",
+        "evidenceLabel": "Nocturnal",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1656673008",
+        "appleArtistId": "258174223",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/less/1656673008",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Samuel L Session"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:13.912Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/4e/6a/0f/4e6a0f1f-352f-5cb7-8e15-738d1c86e8d5/mzaf_7433659495483370433.plus.aac.p.m4a",
+          "sha256": "7413cfbf70d7434078eb9dbce94a0807a782f05724f63cea7730de2226e8ca49",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "276f6e2962bee0bb1ca5ee864734c16a7bfe4d02a71bd89f7ca0ede727d040e9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2015504860273856,
+          "checkedAt": "2026-12-18T05:05:13.912Z",
+          "recordingId": "apple_music:1656673038",
+          "artist": "Samuel L Session",
+          "song": "Less",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/4e/6a/0f/4e6a0f1f-352f-5cb7-8e15-738d1c86e8d5/mzaf_7433659495483370433.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "441ba56d8a10b166f65238f48d841c7a973db66704b0745405401371521b536a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "de49c8add732d2b17e9c575c21c0240c12034d9cd2de9e1854292f5169c87979",
+        "anchorRecordingId": "apple_music:1656673040",
+        "anchorArtistName": "Samuel L Session",
+        "anchorTrackName": "Cool out Corners"
+      }
+    },
+    {
+      "row": {
+        "style": "hardgroove_techno",
+        "artist": "Samuel L Session",
+        "song": "Blue in Ya Face",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/be/24/75/be247519-76c6-9991-59c0-a26d3a22d22e/mzaf_13603001091053221111.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/b2/92/34/b2923430-ac54-5983-080c-5a337a40735e/4065328150178.png/600x600bb.jpg",
+        "release_date": "2004-06-01",
+        "duration_sec": "306.336",
+        "artist_genre": "hardgroove techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/cool-out-corners/1656673008?i=1656673040&uo=4",
+        "source_url": "https://music.apple.com/us/album/blue-in-ya-face/1656673008?i=1656673041&uo=4",
+        "recording_id": "apple_music:1656673041",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardgroove_techno",
+        "artist": "Samuel L Session",
+        "song": "Blue in Ya Face",
+        "recordingUrl": "https://music.apple.com/us/album/blue-in-ya-face/1656673008?i=1656673041&uo=4",
+        "recordingId": "apple_music:1656673041",
+        "provider": "apple_music",
+        "appleTrackId": "1656673041",
+        "releaseTitle": "Nocturnal",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/be/24/75/be247519-76c6-9991-59c0-a26d3a22d22e/mzaf_13603001091053221111.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/cool-out-corners/1656673008?i=1656673040&uo=4",
+        "evidenceLabel": "Nocturnal",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1656673008",
+        "appleArtistId": "258174223",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/blue-in-ya-face/1656673008",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Samuel L Session"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:05.296Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/be/24/75/be247519-76c6-9991-59c0-a26d3a22d22e/mzaf_13603001091053221111.plus.aac.p.m4a",
+          "sha256": "c6da597f499f8acf7ce15918e0a0462ff26d0be152111ff6f5e12598efa8e70f",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "276f6e2962bee0bb1ca5ee864734c16a7bfe4d02a71bd89f7ca0ede727d040e9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.157517453970968,
+          "checkedAt": "2026-12-18T05:13:05.296Z",
+          "recordingId": "apple_music:1656673041",
+          "artist": "Samuel L Session",
+          "song": "Blue in Ya Face",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/be/24/75/be247519-76c6-9991-59c0-a26d3a22d22e/mzaf_13603001091053221111.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9d369952f6f0205547abdf563c081e2d8d3257605484ba1fb5ddcd91a94e706a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "de49c8add732d2b17e9c575c21c0240c12034d9cd2de9e1854292f5169c87979",
+        "anchorRecordingId": "apple_music:1656673040",
+        "anchorArtistName": "Samuel L Session",
+        "anchorTrackName": "Cool out Corners"
+      }
+    },
+    {
+      "row": {
+        "style": "hardgroove_techno",
+        "artist": "Samuel L Session",
+        "song": "Catch the Break",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/d7/a4/75/d7a47516-c696-0214-92a4-bb4f4d496519/mzaf_3483571745725457438.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/b2/92/34/b2923430-ac54-5983-080c-5a337a40735e/4065328150178.png/600x600bb.jpg",
+        "release_date": "2004-06-01",
+        "duration_sec": "310.622",
+        "artist_genre": "hardgroove techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/cool-out-corners/1656673008?i=1656673040&uo=4",
+        "source_url": "https://music.apple.com/gb/album/catch-the-break/1656673008?i=1656673066&uo=4",
+        "recording_id": "apple_music:1656673066",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardgroove_techno",
+        "artist": "Samuel L Session",
+        "song": "Catch the Break",
+        "recordingUrl": "https://music.apple.com/gb/album/catch-the-break/1656673008?i=1656673066&uo=4",
+        "recordingId": "apple_music:1656673066",
+        "provider": "apple_music",
+        "appleTrackId": "1656673066",
+        "releaseTitle": "Nocturnal",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/d7/a4/75/d7a47516-c696-0214-92a4-bb4f4d496519/mzaf_3483571745725457438.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/cool-out-corners/1656673008?i=1656673040&uo=4",
+        "evidenceLabel": "Nocturnal",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1656673008",
+        "appleArtistId": "258174223",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/catch-the-break/1656673008",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Samuel L Session"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:17:59.675Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/d7/a4/75/d7a47516-c696-0214-92a4-bb4f4d496519/mzaf_3483571745725457438.plus.aac.p.m4a",
+          "sha256": "d3136695ae596483cacd07fa8d3912a29c0ffc44a12a96aea3ee4fdb80ab4265",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "276f6e2962bee0bb1ca5ee864734c16a7bfe4d02a71bd89f7ca0ede727d040e9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 6.8418005040376855,
+          "checkedAt": "2026-12-18T05:17:59.675Z",
+          "recordingId": "apple_music:1656673066",
+          "artist": "Samuel L Session",
+          "song": "Catch the Break",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/d7/a4/75/d7a47516-c696-0214-92a4-bb4f4d496519/mzaf_3483571745725457438.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "61a99506378d45b1f665277e64ad905aab653dd296bf7be8ef56b99b8d16f3e3",
+          "playbackRate": 3
+        },
+        "metadataSha256": "01227e9c01400c892a7c6cf71dd7d235c2320e7adb498a8dfe2dda702f955f2a",
+        "anchorRecordingId": "apple_music:1656673040",
+        "anchorArtistName": "Samuel L Session",
+        "anchorTrackName": "Cool out Corners"
+      }
+    },
+    {
+      "row": {
+        "style": "hardgroove_techno",
+        "artist": "Samuel L Session",
+        "song": "Danses D'afrique",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/b3/72/eb/b372ebc8-73c4-e5c0-35ac-e3bbb4e15d84/mzaf_6417313408677644078.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/81/84/fa/8184fa36-ca11-ce0c-f11a-81bd0649ffb3/4065328193298.png/600x600bb.jpg",
+        "release_date": "2023-03-10",
+        "duration_sec": "351.693",
+        "artist_genre": "hardgroove techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/velvet/1674810535?i=1674810537&uo=4",
+        "source_url": "https://music.apple.com/gb/album/danses-dafrique/1674810535?i=1674810540&uo=4",
+        "recording_id": "apple_music:1674810540",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardgroove_techno",
+        "artist": "Samuel L Session",
+        "song": "Danses D'afrique",
+        "recordingUrl": "https://music.apple.com/gb/album/danses-dafrique/1674810535?i=1674810540&uo=4",
+        "recordingId": "apple_music:1674810540",
+        "provider": "apple_music",
+        "appleTrackId": "1674810540",
+        "releaseTitle": "New Soil",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/b3/72/eb/b372ebc8-73c4-e5c0-35ac-e3bbb4e15d84/mzaf_6417313408677644078.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/velvet/1674810535?i=1674810537&uo=4",
+        "evidenceLabel": "New Soil",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1674810535",
+        "appleArtistId": "258174223",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/danses-dafrique/1674810535",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Samuel L Session"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:14.664Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/b3/72/eb/b372ebc8-73c4-e5c0-35ac-e3bbb4e15d84/mzaf_6417313408677644078.plus.aac.p.m4a",
+          "sha256": "a7e65d5b9269ddd4b2dd8ff09cbe6453b6d4f431fc590cd340370eabb656e7b8",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d8e3892bb62d9df02ef25f91a3030aa67f61a7ec70aaa49604b2c545ca574744",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.242530903010722,
+          "checkedAt": "2026-12-18T05:01:14.664Z",
+          "recordingId": "apple_music:1674810540",
+          "artist": "Samuel L Session",
+          "song": "Danses D'afrique",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/b3/72/eb/b372ebc8-73c4-e5c0-35ac-e3bbb4e15d84/mzaf_6417313408677644078.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1d26b0a55d3270006d0bd44590aab7680e19b57db955b4163f9a40dc979ea3ad",
+          "playbackRate": 3
+        },
+        "metadataSha256": "01227e9c01400c892a7c6cf71dd7d235c2320e7adb498a8dfe2dda702f955f2a",
+        "anchorRecordingId": "apple_music:1674810537",
+        "anchorArtistName": "Samuel L Session",
+        "anchorTrackName": "Velvet"
+      }
+    },
+    {
+      "row": {
+        "style": "hardgroove_techno",
+        "artist": "Samuel L Session",
+        "song": "Lush",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/3b/06/89/3b06895f-a12b-9294-12da-ded267fa2a59/mzaf_4418693056926507175.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/81/84/fa/8184fa36-ca11-ce0c-f11a-81bd0649ffb3/4065328193298.png/600x600bb.jpg",
+        "release_date": "2023-03-10",
+        "duration_sec": "326.267",
+        "artist_genre": "hardgroove techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/velvet/1674810535?i=1674810537&uo=4",
+        "source_url": "https://music.apple.com/us/album/lush/1674810535?i=1674810542&uo=4",
+        "recording_id": "apple_music:1674810542",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardgroove_techno",
+        "artist": "Samuel L Session",
+        "song": "Lush",
+        "recordingUrl": "https://music.apple.com/us/album/lush/1674810535?i=1674810542&uo=4",
+        "recordingId": "apple_music:1674810542",
+        "provider": "apple_music",
+        "appleTrackId": "1674810542",
+        "releaseTitle": "New Soil",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/3b/06/89/3b06895f-a12b-9294-12da-ded267fa2a59/mzaf_4418693056926507175.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/velvet/1674810535?i=1674810537&uo=4",
+        "evidenceLabel": "New Soil",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1674810535",
+        "appleArtistId": "258174223",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/lush/1674810535",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Samuel L Session"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:09:01.853Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/3b/06/89/3b06895f-a12b-9294-12da-ded267fa2a59/mzaf_4418693056926507175.plus.aac.p.m4a",
+          "sha256": "dbaba0771bc990aabc6cc060486817b49e0cfb405679a4b656c2ee6e859baead",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d8e3892bb62d9df02ef25f91a3030aa67f61a7ec70aaa49604b2c545ca574744",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.4418429990235846,
+          "checkedAt": "2026-12-18T05:09:01.853Z",
+          "recordingId": "apple_music:1674810542",
+          "artist": "Samuel L Session",
+          "song": "Lush",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/3b/06/89/3b06895f-a12b-9294-12da-ded267fa2a59/mzaf_4418693056926507175.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "fcff183af3f1b1162618589ea7641d7543ac9dc7564f13aa40c5b2e13e566d57",
+          "playbackRate": 3
+        },
+        "metadataSha256": "64ee226c4e90144b8cdd42f3090be1ea17279c135ae2d3c7f966f46629903196",
+        "anchorRecordingId": "apple_music:1674810537",
+        "anchorArtistName": "Samuel L Session",
+        "anchorTrackName": "Velvet"
+      }
+    },
+    {
+      "row": {
+        "style": "hardgroove_techno",
+        "artist": "Samuel L Session",
+        "song": "Soul Syndrome",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/61/86/dc/6186dcbe-96bc-8b83-dfd0-54dceaca1d35/mzaf_14019334828404284866.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/81/84/fa/8184fa36-ca11-ce0c-f11a-81bd0649ffb3/4065328193298.png/600x600bb.jpg",
+        "release_date": "2023-03-10",
+        "duration_sec": "336.507",
+        "artist_genre": "hardgroove techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/velvet/1674810535?i=1674810537&uo=4",
+        "source_url": "https://music.apple.com/gb/album/soul-syndrome/1674810535?i=1674810543&uo=4",
+        "recording_id": "apple_music:1674810543",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardgroove_techno",
+        "artist": "Samuel L Session",
+        "song": "Soul Syndrome",
+        "recordingUrl": "https://music.apple.com/gb/album/soul-syndrome/1674810535?i=1674810543&uo=4",
+        "recordingId": "apple_music:1674810543",
+        "provider": "apple_music",
+        "appleTrackId": "1674810543",
+        "releaseTitle": "New Soil",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/61/86/dc/6186dcbe-96bc-8b83-dfd0-54dceaca1d35/mzaf_14019334828404284866.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/velvet/1674810535?i=1674810537&uo=4",
+        "evidenceLabel": "New Soil",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1674810535",
+        "appleArtistId": "258174223",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/soul-syndrome/1674810535",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Samuel L Session"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:14:55.774Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/61/86/dc/6186dcbe-96bc-8b83-dfd0-54dceaca1d35/mzaf_14019334828404284866.plus.aac.p.m4a",
+          "sha256": "306df0066f6a64be14ee17a5d51273c94e06802c86bdd0b09f75a31f45a77bf9",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d8e3892bb62d9df02ef25f91a3030aa67f61a7ec70aaa49604b2c545ca574744",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.29599660597387,
+          "checkedAt": "2026-12-18T05:14:55.774Z",
+          "recordingId": "apple_music:1674810543",
+          "artist": "Samuel L Session",
+          "song": "Soul Syndrome",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/61/86/dc/6186dcbe-96bc-8b83-dfd0-54dceaca1d35/mzaf_14019334828404284866.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8fd1c528305d0ebab5ae79d611d4021873553a7bddad59a260dd7ba3a8172616",
+          "playbackRate": 3
+        },
+        "metadataSha256": "01227e9c01400c892a7c6cf71dd7d235c2320e7adb498a8dfe2dda702f955f2a",
+        "anchorRecordingId": "apple_music:1674810537",
+        "anchorArtistName": "Samuel L Session",
+        "anchorTrackName": "Velvet"
+      }
+    },
+    {
+      "row": {
+        "style": "hardgroove_techno",
+        "artist": "Samuel L Session",
+        "song": "Into the Groove",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/53/ce/89/53ce89d7-20e8-4eda-01fa-ab0c369e5c02/mzaf_13903242300151018745.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/81/84/fa/8184fa36-ca11-ce0c-f11a-81bd0649ffb3/4065328193298.png/600x600bb.jpg",
+        "release_date": "2023-03-10",
+        "duration_sec": "333.267",
+        "artist_genre": "hardgroove techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/velvet/1674810535?i=1674810537&uo=4",
+        "source_url": "https://music.apple.com/us/album/into-the-groove/1674810535?i=1674810544&uo=4",
+        "recording_id": "apple_music:1674810544",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardgroove_techno",
+        "artist": "Samuel L Session",
+        "song": "Into the Groove",
+        "recordingUrl": "https://music.apple.com/us/album/into-the-groove/1674810535?i=1674810544&uo=4",
+        "recordingId": "apple_music:1674810544",
+        "provider": "apple_music",
+        "appleTrackId": "1674810544",
+        "releaseTitle": "New Soil",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/53/ce/89/53ce89d7-20e8-4eda-01fa-ab0c369e5c02/mzaf_13903242300151018745.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/velvet/1674810535?i=1674810537&uo=4",
+        "evidenceLabel": "New Soil",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1674810535",
+        "appleArtistId": "258174223",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/into-the-groove/1674810535",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Samuel L Session"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:16:29.109Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/53/ce/89/53ce89d7-20e8-4eda-01fa-ab0c369e5c02/mzaf_13903242300151018745.plus.aac.p.m4a",
+          "sha256": "0aa5e173c43d1103b43381c1fdf4040329e977a1d2b8b2a790ed084fb69872f4",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d8e3892bb62d9df02ef25f91a3030aa67f61a7ec70aaa49604b2c545ca574744",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2461722829998836,
+          "checkedAt": "2026-12-18T05:16:29.109Z",
+          "recordingId": "apple_music:1674810544",
+          "artist": "Samuel L Session",
+          "song": "Into the Groove",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/53/ce/89/53ce89d7-20e8-4eda-01fa-ab0c369e5c02/mzaf_13903242300151018745.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "155adfa7e6a7b15ffcae39a86fadd22b6eed248d821ff459fd90ec17378f82c8",
+          "playbackRate": 3
+        },
+        "metadataSha256": "64ee226c4e90144b8cdd42f3090be1ea17279c135ae2d3c7f966f46629903196",
+        "anchorRecordingId": "apple_music:1674810537",
+        "anchorArtistName": "Samuel L Session",
+        "anchorTrackName": "Velvet"
+      }
+    },
+    {
+      "row": {
+        "style": "hardgroove_techno",
+        "artist": "Samuel L Session",
+        "song": "Lazy Rain",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/4d/29/c7/4d29c741-bdc5-7eb8-126e-bac620125032/mzaf_1082693745063790645.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/81/84/fa/8184fa36-ca11-ce0c-f11a-81bd0649ffb3/4065328193298.png/600x600bb.jpg",
+        "release_date": "2023-03-10",
+        "duration_sec": "428.427",
+        "artist_genre": "hardgroove techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/velvet/1674810535?i=1674810537&uo=4",
+        "source_url": "https://music.apple.com/us/album/lazy-rain/1674810535?i=1674810545&uo=4",
+        "recording_id": "apple_music:1674810545",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardgroove_techno",
+        "artist": "Samuel L Session",
+        "song": "Lazy Rain",
+        "recordingUrl": "https://music.apple.com/us/album/lazy-rain/1674810535?i=1674810545&uo=4",
+        "recordingId": "apple_music:1674810545",
+        "provider": "apple_music",
+        "appleTrackId": "1674810545",
+        "releaseTitle": "New Soil",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/4d/29/c7/4d29c741-bdc5-7eb8-126e-bac620125032/mzaf_1082693745063790645.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/velvet/1674810535?i=1674810537&uo=4",
+        "evidenceLabel": "New Soil",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1674810535",
+        "appleArtistId": "258174223",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/lazy-rain/1674810535",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Samuel L Session"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:18:54.669Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/4d/29/c7/4d29c741-bdc5-7eb8-126e-bac620125032/mzaf_1082693745063790645.plus.aac.p.m4a",
+          "sha256": "d268fd95ccd59948541fad53b5b434e898df18c477f5df2c2eec81f6df69252a",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d8e3892bb62d9df02ef25f91a3030aa67f61a7ec70aaa49604b2c545ca574744",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1226204909861615,
+          "checkedAt": "2026-12-18T05:18:54.669Z",
+          "recordingId": "apple_music:1674810545",
+          "artist": "Samuel L Session",
+          "song": "Lazy Rain",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/4d/29/c7/4d29c741-bdc5-7eb8-126e-bac620125032/mzaf_1082693745063790645.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "54fd3d94f7342c6fd972e4e14576c14d7c52cf7c885204ba107efd6f511ca584",
+          "playbackRate": 3
+        },
+        "metadataSha256": "de49c8add732d2b17e9c575c21c0240c12034d9cd2de9e1854292f5169c87979",
+        "anchorRecordingId": "apple_music:1674810537",
+        "anchorArtistName": "Samuel L Session",
+        "anchorTrackName": "Velvet"
+      }
+    },
+    {
+      "row": {
+        "style": "hardgroove_techno",
+        "artist": "Samuel L Session",
+        "song": "Ghost of Puente",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/5f/86/bb/5f86bbb3-3229-58b7-1593-69ef3a8a986f/mzaf_13388975930876531379.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/81/84/fa/8184fa36-ca11-ce0c-f11a-81bd0649ffb3/4065328193298.png/600x600bb.jpg",
+        "release_date": "2023-03-10",
+        "duration_sec": "308.24",
+        "artist_genre": "hardgroove techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/velvet/1674810535?i=1674810537&uo=4",
+        "source_url": "https://music.apple.com/us/album/ghost-of-puente/1674810535?i=1674810546&uo=4",
+        "recording_id": "apple_music:1674810546",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardgroove_techno",
+        "artist": "Samuel L Session",
+        "song": "Ghost of Puente",
+        "recordingUrl": "https://music.apple.com/us/album/ghost-of-puente/1674810535?i=1674810546&uo=4",
+        "recordingId": "apple_music:1674810546",
+        "provider": "apple_music",
+        "appleTrackId": "1674810546",
+        "releaseTitle": "New Soil",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/5f/86/bb/5f86bbb3-3229-58b7-1593-69ef3a8a986f/mzaf_13388975930876531379.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/velvet/1674810535?i=1674810537&uo=4",
+        "evidenceLabel": "New Soil",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1674810535",
+        "appleArtistId": "258174223",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/ghost-of-puente/1674810535",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Samuel L Session"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:19:42.232Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/5f/86/bb/5f86bbb3-3229-58b7-1593-69ef3a8a986f/mzaf_13388975930876531379.plus.aac.p.m4a",
+          "sha256": "135325ffab79b3d7e47757359445c60347ca6b297233adc90bd65ad2d469c66b",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d8e3892bb62d9df02ef25f91a3030aa67f61a7ec70aaa49604b2c545ca574744",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.262900912998196,
+          "checkedAt": "2026-12-18T05:19:42.232Z",
+          "recordingId": "apple_music:1674810546",
+          "artist": "Samuel L Session",
+          "song": "Ghost of Puente",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/5f/86/bb/5f86bbb3-3229-58b7-1593-69ef3a8a986f/mzaf_13388975930876531379.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "fbfbf9d23a5d831f21d43b6fcd20f5856d74e57afe69e63ab18a55e6133f52c5",
+          "playbackRate": 3
+        },
+        "metadataSha256": "64ee226c4e90144b8cdd42f3090be1ea17279c135ae2d3c7f966f46629903196",
+        "anchorRecordingId": "apple_music:1674810537",
+        "anchorArtistName": "Samuel L Session",
+        "anchorTrackName": "Velvet"
+      }
+    },
+    {
+      "row": {
+        "style": "hardgroove_techno",
+        "artist": "TRANQUILITY",
+        "song": "Hardgroove Makes Me Horny",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/fd/22/25/fd2225e9-fe38-e8ea-597e-ea17f020425a/mzaf_18018693421798891821.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/39/cf/e7/39cfe7dc-132f-1e73-2871-1e46d4055b1d/198025436987.jpg/600x600bb.jpg",
+        "release_date": "2023-06-07",
+        "duration_sec": "350.169",
+        "artist_genre": "hardgroove techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/hardgroove-makes-me-horny/1691641870",
+        "source_url": "https://music.apple.com/us/album/hardgroove-makes-me-horny/1691641870?i=1691641871&uo=4",
+        "recording_id": "apple_music:1691641871",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardgroove_techno",
+        "artist": "TRANQUILITY",
+        "song": "Hardgroove Makes Me Horny",
+        "recordingUrl": "https://music.apple.com/us/album/hardgroove-makes-me-horny/1691641870?i=1691641871&uo=4",
+        "recordingId": "apple_music:1691641871",
+        "provider": "apple_music",
+        "appleTrackId": "1691641871",
+        "releaseTitle": "Hardgroove Makes Me Horny - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/fd/22/25/fd2225e9-fe38-e8ea-597e-ea17f020425a/mzaf_18018693421798891821.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/hardgroove-makes-me-horny/1691641870",
+        "evidenceLabel": "Apple Music · Hardgroove Makes Me Horny - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1691641870",
+        "appleArtistId": "1679908231",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/hardgroove-makes-me-horny/1691641870",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "TRANQUILITY"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:25.165Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/fd/22/25/fd2225e9-fe38-e8ea-597e-ea17f020425a/mzaf_18018693421798891821.plus.aac.p.m4a",
+          "sha256": "855b9fac83efea103c9bca9892d1835a92f871fa84d34d451df1184580ac2676",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "33bee77919c5eb82508dc5ce38b68ecda1cd7ac6b22cb3a548145910e7342bce",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2357780550391855,
+          "checkedAt": "2026-12-18T04:58:25.165Z",
+          "recordingId": "apple_music:1691641871",
+          "artist": "TRANQUILITY",
+          "song": "Hardgroove Makes Me Horny",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/fd/22/25/fd2225e9-fe38-e8ea-597e-ea17f020425a/mzaf_18018693421798891821.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f332786127655a5aed8b3648d7a66b32e43a12b37f25377bc19730062948661b",
+          "playbackRate": 3
+        },
+        "metadataSha256": "84a8d640183363601e607cbe09aca94d5e46ca325c6079a7ca47e55df14b9f7a"
+      }
+    },
+    {
+      "row": {
+        "style": "hardgroove_techno",
+        "artist": "xcargo",
+        "song": "Untitled Hardgroove",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8e/53/6c/8e536c7f-b7eb-843b-a47b-348fef7f63b2/mzaf_10586955242766182163.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/09/15/10/09151068-e7ea-db91-a106-258c4e8c59c7/198595511121.jpg/600x600bb.jpg",
+        "release_date": "2024-08-02",
+        "duration_sec": "229.859",
+        "artist_genre": "hardgroove techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/untitled-hardgroove/1760937747",
+        "source_url": "https://music.apple.com/us/album/untitled-hardgroove/1760937747?i=1760937748&uo=4",
+        "recording_id": "apple_music:1760937748",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardgroove_techno",
+        "artist": "xcargo",
+        "song": "Untitled Hardgroove",
+        "recordingUrl": "https://music.apple.com/us/album/untitled-hardgroove/1760937747?i=1760937748&uo=4",
+        "recordingId": "apple_music:1760937748",
+        "provider": "apple_music",
+        "appleTrackId": "1760937748",
+        "releaseTitle": "Untitled Hardgroove - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8e/53/6c/8e536c7f-b7eb-843b-a47b-348fef7f63b2/mzaf_10586955242766182163.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/untitled-hardgroove/1760937747",
+        "evidenceLabel": "Apple Music · Untitled Hardgroove - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1760937747",
+        "appleArtistId": "1702925689",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/untitled-hardgroove/1760937747",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "xcargo"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:23.202Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8e/53/6c/8e536c7f-b7eb-843b-a47b-348fef7f63b2/mzaf_10586955242766182163.plus.aac.p.m4a",
+          "sha256": "243a3f11893c61382f26fb4c874ee8c05c202fca78345a0bda9327096f3b4c20",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b385a69301950ad4d062da9cb149b64ccafd7f19f5c84e006d112a6d379e8e76",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.298743055968996,
+          "checkedAt": "2026-12-18T04:58:23.202Z",
+          "recordingId": "apple_music:1760937748",
+          "artist": "xcargo",
+          "song": "Untitled Hardgroove",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8e/53/6c/8e536c7f-b7eb-843b-a47b-348fef7f63b2/mzaf_10586955242766182163.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "92d2653e62a718004d09179e25bc65ede2f5105f563e0fad15e5edd27fe2205d",
+          "playbackRate": 3
+        },
+        "metadataSha256": "84a8d640183363601e607cbe09aca94d5e46ca325c6079a7ca47e55df14b9f7a"
+      }
+    },
+    {
+      "row": {
+        "style": "hardgroove_techno",
+        "artist": "Simons",
+        "song": "Hardgroove Aesthetic",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d2/95/f5/d295f52d-8b50-903a-e175-9411c5023161/mzaf_12171715087883647517.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d6/f5/f1/d6f5f116-b32f-2f77-d572-c6acb1987064/663918092439.jpg/600x600bb.jpg",
+        "release_date": "2025-02-24",
+        "duration_sec": "276.164",
+        "artist_genre": "hardgroove techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/hardgroove-aesthetic/1796470094",
+        "source_url": "https://music.apple.com/us/album/hardgroove-aesthetic/1796470094?i=1796470095&uo=4",
+        "recording_id": "apple_music:1796470095",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardgroove_techno",
+        "artist": "Simons",
+        "song": "Hardgroove Aesthetic",
+        "recordingUrl": "https://music.apple.com/us/album/hardgroove-aesthetic/1796470094?i=1796470095&uo=4",
+        "recordingId": "apple_music:1796470095",
+        "provider": "apple_music",
+        "appleTrackId": "1796470095",
+        "releaseTitle": "Hardgroove Aesthetic - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d2/95/f5/d295f52d-8b50-903a-e175-9411c5023161/mzaf_12171715087883647517.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/hardgroove-aesthetic/1796470094",
+        "evidenceLabel": "Apple Music · Hardgroove Aesthetic - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1796470094",
+        "appleArtistId": "1788808119",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/hardgroove-aesthetic/1796470094",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Simons"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:24.731Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d2/95/f5/d295f52d-8b50-903a-e175-9411c5023161/mzaf_12171715087883647517.plus.aac.p.m4a",
+          "sha256": "42964e04efb46add7f6d7b528ddf77c469df9a3b705f01c56c0e66da8c2f22a7",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "044caa11eed61386db519478d8be656bb7cb01db82200b79d51f6c81cae5b00d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.263188469976796,
+          "checkedAt": "2026-12-18T04:58:24.731Z",
+          "recordingId": "apple_music:1796470095",
+          "artist": "Simons",
+          "song": "Hardgroove Aesthetic",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d2/95/f5/d295f52d-8b50-903a-e175-9411c5023161/mzaf_12171715087883647517.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f04c5ddf9540093f3f8056ea12f9de129ea28435231b23abadea743f25db3ee7",
+          "playbackRate": 3
+        },
+        "metadataSha256": "84a8d640183363601e607cbe09aca94d5e46ca325c6079a7ca47e55df14b9f7a"
+      }
+    },
+    {
+      "row": {
+        "style": "hardgroove_techno",
+        "artist": "Leeks",
+        "song": "Leeks I'm Blessed",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d6/9e/89/d69e89cc-f55f-6bb4-6e44-55edd0782a1c/mzaf_1757023893489800815.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/88/aa/31/88aa31cd-aaef-2c1f-7f28-9904ab066807/5063654958931_cover.jpg/600x600bb.jpg",
+        "release_date": "2025-03-28",
+        "duration_sec": "310.0",
+        "artist_genre": "hardgroove techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/leeks-im-blessed/1802040419",
+        "source_url": "https://music.apple.com/us/album/leeks-im-blessed/1802040419?i=1802040425&uo=4",
+        "recording_id": "apple_music:1802040425",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardgroove_techno",
+        "artist": "Leeks",
+        "song": "Leeks I'm Blessed",
+        "recordingUrl": "https://music.apple.com/us/album/leeks-im-blessed/1802040419?i=1802040425&uo=4",
+        "recordingId": "apple_music:1802040425",
+        "provider": "apple_music",
+        "appleTrackId": "1802040425",
+        "releaseTitle": "Hardgroove Techno",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d6/9e/89/d69e89cc-f55f-6bb4-6e44-55edd0782a1c/mzaf_1757023893489800815.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/leeks-im-blessed/1802040419",
+        "evidenceLabel": "Apple Music · Hardgroove Techno",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1802040419",
+        "appleArtistId": "276060219",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/leeks-im-blessed/1802040419",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Leeks"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:15:30.500Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d6/9e/89/d69e89cc-f55f-6bb4-6e44-55edd0782a1c/mzaf_1757023893489800815.plus.aac.p.m4a",
+          "sha256": "1fd93119d11a1795be4335048b5f5678d4a809e4a032c79b5e25bfdf50fddf03",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c5bf7aca76c3943bf6f36a6f53b1c15bb7a59aedfe6ee39958e9c4af88a7815e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2216626390294865,
+          "checkedAt": "2026-12-18T05:15:30.500Z",
+          "recordingId": "apple_music:1802040425",
+          "artist": "Leeks",
+          "song": "Leeks I'm Blessed",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d6/9e/89/d69e89cc-f55f-6bb4-6e44-55edd0782a1c/mzaf_1757023893489800815.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0e9a44549ebea54113b3a214d6e086a867068414918727d9e84382eaabe50de9",
+          "playbackRate": 3
+        },
+        "metadataSha256": "8b2e16ffa3344e467dbb8557ec6edc1f16633cb1bed8ca8640b032cc865e938a"
+      }
+    },
+    {
+      "row": {
+        "style": "hardgroove_techno",
+        "artist": "VIVI909",
+        "song": "wdym you don‘t like hardgroove?",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f7/b1/3d/f7b13d9c-9e4e-1c8a-619b-d6b0b1ec06c6/mzaf_11873472967668902785.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/43/ee/e6/43eee681-d596-0a6e-f54a-12f33e752d75/cover.jpg/600x600bb.jpg",
+        "release_date": "2026-05-29",
+        "duration_sec": "254.172",
+        "artist_genre": "hardgroove techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/wdym-you-don-t-like-hardgroove/6766827415",
+        "source_url": "https://music.apple.com/us/album/wdym-you-don-t-like-hardgroove/6766827415?i=6766827716&uo=4",
+        "recording_id": "apple_music:6766827716",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardgroove_techno",
+        "artist": "VIVI909",
+        "song": "wdym you don‘t like hardgroove?",
+        "recordingUrl": "https://music.apple.com/us/album/wdym-you-don-t-like-hardgroove/6766827415?i=6766827716&uo=4",
+        "recordingId": "apple_music:6766827716",
+        "provider": "apple_music",
+        "appleTrackId": "6766827716",
+        "releaseTitle": "wdym you don‘t like hardgroove? - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f7/b1/3d/f7b13d9c-9e4e-1c8a-619b-d6b0b1ec06c6/mzaf_11873472967668902785.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/wdym-you-don-t-like-hardgroove/6766827415",
+        "evidenceLabel": "Apple Music · wdym you don‘t like hardgroove? - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6766827415",
+        "appleArtistId": "1896329168",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/wdym-you-don-t-like-hardgroove/6766827415",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "VIVI909"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:27.005Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f7/b1/3d/f7b13d9c-9e4e-1c8a-619b-d6b0b1ec06c6/mzaf_11873472967668902785.plus.aac.p.m4a",
+          "sha256": "eb4c009d08841847e5cf10e94be36c61d98df1736d65f53f752eec7f0c615390",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.0039,
+            "pcmBytes": 10585376
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a694ed71a7710addc0f2ffed1cfdafbc54e9eb2c96f01920547fc01c41176b06",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.183271580991998,
+          "checkedAt": "2026-12-18T04:58:27.005Z",
+          "recordingId": "apple_music:6766827716",
+          "artist": "VIVI909",
+          "song": "wdym you don‘t like hardgroove?",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f7/b1/3d/f7b13d9c-9e4e-1c8a-619b-d6b0b1ec06c6/mzaf_11873472967668902785.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b027dea003dec5a1ffbd9c69491cbbcb0e092a5229cc530eeae9c02ae69172f2",
+          "playbackRate": 3
+        },
+        "metadataSha256": "84a8d640183363601e607cbe09aca94d5e46ca325c6079a7ca47e55df14b9f7a"
       }
     }
   ],

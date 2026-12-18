@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "slambient",
-  "checkedAt": "2026-12-15T00:57:17.965Z",
+  "checkedAt": "2026-12-18T04:55:17.817Z",
   "records": [
     {
       "row": {
@@ -1497,6 +1497,2519 @@
         },
         "corroborationUrl": "https://theendlessknot.bandcamp.com/album/internal-bestiary",
         "publisherBpm": 180
+      }
+    },
+    {
+      "row": {
+        "style": "slambient",
+        "artist": "Aquamorfus",
+        "song": "Anandatandava",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/9a/63/02/9a63021e-b6b3-5c79-cc19-aaaf498ca642/mzaf_18065080318944147346.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/4b/9b/ec/4b9bec1e-472b-e5d9-3926-ad2196423727/cover.jpg/600x600bb.jpg",
+        "release_date": "2020-03-01",
+        "duration_sec": "642.078",
+        "artist_genre": "slambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://metacortexrecords.bandcamp.com/album/va-bar-flies",
+        "source_url": "https://music.apple.com/us/album/anandatandava/1607486840?i=1607487250&uo=4",
+        "recording_id": "apple_music:1607487250",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "slambient",
+        "artist": "Aquamorfus",
+        "song": "Anandatandava",
+        "recordingUrl": "https://music.apple.com/us/album/anandatandava/1607486840?i=1607487250&uo=4",
+        "recordingId": "apple_music:1607487250",
+        "provider": "apple_music",
+        "appleTrackId": "1607487250",
+        "releaseTitle": "V.A. Bar Flies - Metacortex Records",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/9a/63/02/9a63021e-b6b3-5c79-cc19-aaaf498ca642/mzaf_18065080318944147346.plus.aac.p.m4a",
+        "evidenceUrl": "https://metacortexrecords.bandcamp.com/album/va-bar-flies",
+        "evidenceLabel": "VA BAR FLIES • Slambient. Publisher lists Anandatandava (194 BPM) (10:42). Additional artist or participant credit on VA DISTORTIONS OF ESOTERIC THOUGHT (also tagged Slambient).",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1607486840",
+        "appleArtistId": "1493883964",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/anandatandava/1607486840",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Aquamorfus"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:54:56.421Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/9a/63/02/9a63021e-b6b3-5c79-cc19-aaaf498ca642/mzaf_18065080318944147346.plus.aac.p.m4a",
+          "sha256": "dc47ce4faa0b5c719bdee42797cee242ff0107a521ec7c3b2738e9f8912af957",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c99eaa94848871a48ef66ae57f3eb7c3e6af7aa59fa0058b2ca0d15bd3dabc6a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2252807390030993,
+          "checkedAt": "2026-12-18T04:54:56.421Z",
+          "recordingId": "apple_music:1607487250",
+          "artist": "Aquamorfus",
+          "song": "Anandatandava",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/9a/63/02/9a63021e-b6b3-5c79-cc19-aaaf498ca642/mzaf_18065080318944147346.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "22bc2ad6b5cc23f83627ced9c1bb9fbe03b7477d0647560b0ae984e9439f970f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "c32dab7c08e0852c2fb29daacfeb510b9fdff007650760df43e8943fb953d84a",
+        "publisherSeconds": 642,
+        "publisherSha256": "0650f86529485880069e3903b533777e09710fd406ae369f6c48fbd0b2d5e6d0",
+        "publisherTrackUrl": "https://metacortexrecords.bandcamp.com/track/anandatandava-194-bpm",
+        "publisherCredit": "Anandatandava (194 BPM)",
+        "publisherTempoText": "194",
+        "corroborationUrl": "https://metacortexrecords.bandcamp.com/album/va-distortions-of-esoteric-thought",
+        "corroborationSha256": "6dc24d545803c11f1ce7a4ce1a3dd4187d5cd992fc7f6d0f38cbbdf8aab6c806",
+        "publisherBpm": 194
+      }
+    },
+    {
+      "row": {
+        "style": "slambient",
+        "artist": "Nervous System",
+        "song": "Insomnia",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7b/96/f4/7b96f475-131e-e22c-8e35-0741d5bb78ca/mzaf_14513999619756821974.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d6/fa/54/d6fa54d2-1b5a-33ed-095f-c942a70a71c0/cover.jpg/600x600bb.jpg",
+        "release_date": "2024-06-21",
+        "duration_sec": "264.49",
+        "artist_genre": "slambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://horrordelic.bandcamp.com/album/monsters-of-darkness",
+        "source_url": "https://music.apple.com/us/album/insomnia/1751966535?i=1751966538&uo=4",
+        "recording_id": "apple_music:1751966538",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "slambient",
+        "artist": "Nervous System",
+        "song": "Insomnia",
+        "recordingUrl": "https://music.apple.com/us/album/insomnia/1751966535?i=1751966538&uo=4",
+        "recordingId": "apple_music:1751966538",
+        "provider": "apple_music",
+        "appleTrackId": "1751966538",
+        "releaseTitle": "Monsters of Darkness",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7b/96/f4/7b96f475-131e-e22c-8e35-0741d5bb78ca/mzaf_14513999619756821974.plus.aac.p.m4a",
+        "evidenceUrl": "https://horrordelic.bandcamp.com/album/monsters-of-darkness",
+        "evidenceLabel": "Monsters of Darkness • Slambient. Publisher lists Nervous System - Insomnia 196 (4:24).",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1751966535",
+        "appleArtistId": "74463153",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/insomnia/1751966535",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Nervous System"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:55:11.102Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7b/96/f4/7b96f475-131e-e22c-8e35-0741d5bb78ca/mzaf_14513999619756821974.plus.aac.p.m4a",
+          "sha256": "de909e8d665df957da5394c17a00b8d453cb39300cff927131f20999a1f42495",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.004989,
+            "pcmBytes": 10585760
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1a27ce9f79f41420c451a4985c504872926561a48d5a69ed38e3b664d356907e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2676567920231236,
+          "checkedAt": "2026-12-18T04:55:11.102Z",
+          "recordingId": "apple_music:1751966538",
+          "artist": "Nervous System",
+          "song": "Insomnia",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7b/96/f4/7b96f475-131e-e22c-8e35-0741d5bb78ca/mzaf_14513999619756821974.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f5be4211b6c24eb8a69c86915f6f07f162042f84d34d342e86c14d4269100474",
+          "playbackRate": 3
+        },
+        "metadataSha256": "41d49819886b5c9798e50a0560dfc8a84279de89b20bc7749eeb0b610b1b9fb9",
+        "publisherSeconds": 264,
+        "publisherSha256": "276977f684f0de8d3368348742b331f9cf3f7cc0493f8510ff7bf3827c452bb3",
+        "publisherTrackUrl": "https://horrordelic.bandcamp.com/track/nervous-system-insomnia-196",
+        "publisherCredit": "Nervous System - Insomnia 196",
+        "publisherTempoText": "196",
+        "publisherBpm": 196
+      }
+    },
+    {
+      "row": {
+        "style": "slambient",
+        "artist": "Codex Gigas",
+        "song": "Out of Darkness",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/46/90/e5/4690e561-7ffe-b82c-a5e4-2e28595f6917/mzaf_9891750610776371700.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d6/fa/54/d6fa54d2-1b5a-33ed-095f-c942a70a71c0/cover.jpg/600x600bb.jpg",
+        "release_date": "2024-06-21",
+        "duration_sec": "369.656",
+        "artist_genre": "slambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://horrordelic.bandcamp.com/album/monsters-of-darkness",
+        "source_url": "https://music.apple.com/us/album/out-of-darkness/1751966535?i=1751966659&uo=4",
+        "recording_id": "apple_music:1751966659",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "slambient",
+        "artist": "Codex Gigas",
+        "song": "Out of Darkness",
+        "recordingUrl": "https://music.apple.com/us/album/out-of-darkness/1751966535?i=1751966659&uo=4",
+        "recordingId": "apple_music:1751966659",
+        "provider": "apple_music",
+        "appleTrackId": "1751966659",
+        "releaseTitle": "Monsters of Darkness",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/46/90/e5/4690e561-7ffe-b82c-a5e4-2e28595f6917/mzaf_9891750610776371700.plus.aac.p.m4a",
+        "evidenceUrl": "https://horrordelic.bandcamp.com/album/monsters-of-darkness",
+        "evidenceLabel": "Monsters of Darkness • Slambient. Publisher lists Codex Gigas - Out of Darkness 180 (6:09).",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1751966535",
+        "appleArtistId": "1406034342",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/out-of-darkness/1751966535",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Codex Gigas"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:55:12.622Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/46/90/e5/4690e561-7ffe-b82c-a5e4-2e28595f6917/mzaf_9891750610776371700.plus.aac.p.m4a",
+          "sha256": "815415488c9c56046fb250f661d07c27c67d4cff8e9dcbf392df143a7e423714",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.016508,
+            "pcmBytes": 10589824
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1a27ce9f79f41420c451a4985c504872926561a48d5a69ed38e3b664d356907e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2229488659995846,
+          "checkedAt": "2026-12-18T04:55:12.622Z",
+          "recordingId": "apple_music:1751966659",
+          "artist": "Codex Gigas",
+          "song": "Out of Darkness",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/46/90/e5/4690e561-7ffe-b82c-a5e4-2e28595f6917/mzaf_9891750610776371700.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8f814256efbc484d5f26783a5ee289dce2208c07e38a18a2946cc99908e3e27a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "41d49819886b5c9798e50a0560dfc8a84279de89b20bc7749eeb0b610b1b9fb9",
+        "publisherSeconds": 369,
+        "publisherSha256": "276977f684f0de8d3368348742b331f9cf3f7cc0493f8510ff7bf3827c452bb3",
+        "publisherTrackUrl": "https://horrordelic.bandcamp.com/track/codex-gigas-out-of-darkness-180",
+        "publisherCredit": "Codex Gigas - Out of Darkness 180",
+        "publisherTempoText": "180",
+        "publisherBpm": 180
+      }
+    },
+    {
+      "row": {
+        "style": "slambient",
+        "artist": "micro_SAPIENS",
+        "song": "Dark Amazon",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bd/f0/2e/bdf02efe-6f3e-6a8d-cac2-e5be9a634a5e/mzaf_8191730457417414761.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d6/fa/54/d6fa54d2-1b5a-33ed-095f-c942a70a71c0/cover.jpg/600x600bb.jpg",
+        "release_date": "2024-06-21",
+        "duration_sec": "372.547",
+        "artist_genre": "slambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://horrordelic.bandcamp.com/album/monsters-of-darkness",
+        "source_url": "https://music.apple.com/us/album/dark-amazon/1751966535?i=1751966663&uo=4",
+        "recording_id": "apple_music:1751966663",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "slambient",
+        "artist": "micro_SAPIENS",
+        "song": "Dark Amazon",
+        "recordingUrl": "https://music.apple.com/us/album/dark-amazon/1751966535?i=1751966663&uo=4",
+        "recordingId": "apple_music:1751966663",
+        "provider": "apple_music",
+        "appleTrackId": "1751966663",
+        "releaseTitle": "Monsters of Darkness",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bd/f0/2e/bdf02efe-6f3e-6a8d-cac2-e5be9a634a5e/mzaf_8191730457417414761.plus.aac.p.m4a",
+        "evidenceUrl": "https://horrordelic.bandcamp.com/album/monsters-of-darkness",
+        "evidenceLabel": "Monsters of Darkness • Slambient. Publisher lists Microsapiens - Dark Amazon 170 (6:12).",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1751966535",
+        "appleArtistId": "265721832",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/dark-amazon/1751966535",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "micro_SAPIENS"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:55:05.038Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bd/f0/2e/bdf02efe-6f3e-6a8d-cac2-e5be9a634a5e/mzaf_8191730457417414761.plus.aac.p.m4a",
+          "sha256": "efd579c0365f5506554dc98d61f9b81b772302bf2ed032f613927af5087dfc1f",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.013424,
+            "pcmBytes": 10588736
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1a27ce9f79f41420c451a4985c504872926561a48d5a69ed38e3b664d356907e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.264034217022199,
+          "checkedAt": "2026-12-18T04:55:05.038Z",
+          "recordingId": "apple_music:1751966663",
+          "artist": "micro_SAPIENS",
+          "song": "Dark Amazon",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bd/f0/2e/bdf02efe-6f3e-6a8d-cac2-e5be9a634a5e/mzaf_8191730457417414761.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "45570896506ff074ef3986691e5a79c1495a342e29a8298abe2d5b5f3a35f387",
+          "playbackRate": 3
+        },
+        "metadataSha256": "41d49819886b5c9798e50a0560dfc8a84279de89b20bc7749eeb0b610b1b9fb9",
+        "publisherSeconds": 372,
+        "publisherSha256": "276977f684f0de8d3368348742b331f9cf3f7cc0493f8510ff7bf3827c452bb3",
+        "publisherTrackUrl": "https://horrordelic.bandcamp.com/track/microsapiens-dark-amazon-170",
+        "publisherCredit": "Microsapiens - Dark Amazon 170",
+        "publisherTempoText": "170",
+        "publisherBpm": 170
+      }
+    },
+    {
+      "row": {
+        "style": "slambient",
+        "artist": "Dr Tryptamine",
+        "song": "Bind Torture Kill",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/11/83/a7/1183a70a-5344-7a1c-26fe-904f185a29a0/mzaf_858261500478522765.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d6/fa/54/d6fa54d2-1b5a-33ed-095f-c942a70a71c0/cover.jpg/600x600bb.jpg",
+        "release_date": "2024-06-21",
+        "duration_sec": "552.774",
+        "artist_genre": "slambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://horrordelic.bandcamp.com/album/monsters-of-darkness",
+        "source_url": "https://music.apple.com/us/album/bind-torture-kill/1751966535?i=1751966664&uo=4",
+        "recording_id": "apple_music:1751966664",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "slambient",
+        "artist": "Dr Tryptamine",
+        "song": "Bind Torture Kill",
+        "recordingUrl": "https://music.apple.com/us/album/bind-torture-kill/1751966535?i=1751966664&uo=4",
+        "recordingId": "apple_music:1751966664",
+        "provider": "apple_music",
+        "appleTrackId": "1751966664",
+        "releaseTitle": "Monsters of Darkness",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/11/83/a7/1183a70a-5344-7a1c-26fe-904f185a29a0/mzaf_858261500478522765.plus.aac.p.m4a",
+        "evidenceUrl": "https://horrordelic.bandcamp.com/album/monsters-of-darkness",
+        "evidenceLabel": "Monsters of Darkness • Slambient. Publisher lists Dr Tryptamine - Bind Torture Kill 155 (9:12).",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1751966535",
+        "appleArtistId": "1660965002",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/bind-torture-kill/1751966535",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dr Tryptamine"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:55:17.423Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/11/83/a7/1183a70a-5344-7a1c-26fe-904f185a29a0/mzaf_858261500478522765.plus.aac.p.m4a",
+          "sha256": "653616a9afce5b284997f1b4022e61ea3e2bd32d9cb4545c74bdf94c153a9f1a",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.013968,
+            "pcmBytes": 10588928
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1a27ce9f79f41420c451a4985c504872926561a48d5a69ed38e3b664d356907e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2829064209986494,
+          "checkedAt": "2026-12-18T04:55:17.423Z",
+          "recordingId": "apple_music:1751966664",
+          "artist": "Dr Tryptamine",
+          "song": "Bind Torture Kill",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/11/83/a7/1183a70a-5344-7a1c-26fe-904f185a29a0/mzaf_858261500478522765.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3646b3abe45b3eb65bd97f18a23a27a984f166895fc4bba7340dce242104511a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "41d49819886b5c9798e50a0560dfc8a84279de89b20bc7749eeb0b610b1b9fb9",
+        "publisherSeconds": 552,
+        "publisherSha256": "276977f684f0de8d3368348742b331f9cf3f7cc0493f8510ff7bf3827c452bb3",
+        "publisherTrackUrl": "https://horrordelic.bandcamp.com/track/dr-tryptamine-bind-torture-kill-155",
+        "publisherCredit": "Dr Tryptamine - Bind Torture Kill 155",
+        "publisherTempoText": "155",
+        "publisherBpm": 155
+      }
+    },
+    {
+      "row": {
+        "style": "slambient",
+        "artist": "Multypolar",
+        "song": "Garra y Diente",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b1/db/ec/b1dbec57-291e-7d04-8872-364fd274b9f5/mzaf_12843768168759125126.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d6/fa/54/d6fa54d2-1b5a-33ed-095f-c942a70a71c0/cover.jpg/600x600bb.jpg",
+        "release_date": "2024-06-21",
+        "duration_sec": "365.731",
+        "artist_genre": "slambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://horrordelic.bandcamp.com/album/monsters-of-darkness",
+        "source_url": "https://music.apple.com/us/album/garra-y-diente/1751966535?i=1751966670&uo=4",
+        "recording_id": "apple_music:1751966670",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "slambient",
+        "artist": "Multypolar",
+        "song": "Garra y Diente",
+        "recordingUrl": "https://music.apple.com/us/album/garra-y-diente/1751966535?i=1751966670&uo=4",
+        "recordingId": "apple_music:1751966670",
+        "provider": "apple_music",
+        "appleTrackId": "1751966670",
+        "releaseTitle": "Monsters of Darkness",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b1/db/ec/b1dbec57-291e-7d04-8872-364fd274b9f5/mzaf_12843768168759125126.plus.aac.p.m4a",
+        "evidenceUrl": "https://horrordelic.bandcamp.com/album/monsters-of-darkness",
+        "evidenceLabel": "Monsters of Darkness • Slambient. Publisher lists Multypolar - Garra Y Diente 185 (6:05). Additional artist or participant credit on Parallel Obscurity - Volume 1 (also tagged Slambient).",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1751966535",
+        "appleArtistId": "1721373575",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/garra-y-diente/1751966535",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Multypolar"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:54:52.454Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b1/db/ec/b1dbec57-291e-7d04-8872-364fd274b9f5/mzaf_12843768168759125126.plus.aac.p.m4a",
+          "sha256": "dcc382f65133b419aab2d49100dd12d88c39a9110ffb185b8340e557587e3e1a",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.019592,
+            "pcmBytes": 10590912
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1a27ce9f79f41420c451a4985c504872926561a48d5a69ed38e3b664d356907e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1486408380237347,
+          "checkedAt": "2026-12-18T04:54:52.454Z",
+          "recordingId": "apple_music:1751966670",
+          "artist": "Multypolar",
+          "song": "Garra y Diente",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b1/db/ec/b1dbec57-291e-7d04-8872-364fd274b9f5/mzaf_12843768168759125126.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "00475addd46921e60e033eb8cbc9bb1674f15153c9b0eef0247e2cf431bbcad8",
+          "playbackRate": 3
+        },
+        "metadataSha256": "41d49819886b5c9798e50a0560dfc8a84279de89b20bc7749eeb0b610b1b9fb9",
+        "publisherSeconds": 365,
+        "publisherSha256": "276977f684f0de8d3368348742b331f9cf3f7cc0493f8510ff7bf3827c452bb3",
+        "publisherTrackUrl": "https://horrordelic.bandcamp.com/track/multypolar-garra-y-diente-185",
+        "publisherCredit": "Multypolar - Garra Y Diente 185",
+        "publisherTempoText": "185",
+        "corroborationUrl": "https://horrordelic.bandcamp.com/album/parallel-obscurity-volume-1",
+        "corroborationSha256": "a93a4bea6dac391a304350260f60dec2dc94317598e0a00e3180b6672c4c56c9",
+        "publisherBpm": 185
+      }
+    },
+    {
+      "row": {
+        "style": "slambient",
+        "artist": "Tantrik Monkey",
+        "song": "Who are Aghoris",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/65/d9/5c/65d95c2d-1596-575b-eab0-2a72bc897b59/mzaf_12643079950522863017.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d6/fa/54/d6fa54d2-1b5a-33ed-095f-c942a70a71c0/cover.jpg/600x600bb.jpg",
+        "release_date": "2024-06-21",
+        "duration_sec": "458.323",
+        "artist_genre": "slambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://horrordelic.bandcamp.com/album/monsters-of-darkness",
+        "source_url": "https://music.apple.com/us/album/who-are-aghoris/1751966535?i=1751966671&uo=4",
+        "recording_id": "apple_music:1751966671",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "slambient",
+        "artist": "Tantrik Monkey",
+        "song": "Who are Aghoris",
+        "recordingUrl": "https://music.apple.com/us/album/who-are-aghoris/1751966535?i=1751966671&uo=4",
+        "recordingId": "apple_music:1751966671",
+        "provider": "apple_music",
+        "appleTrackId": "1751966671",
+        "releaseTitle": "Monsters of Darkness",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/65/d9/5c/65d95c2d-1596-575b-eab0-2a72bc897b59/mzaf_12643079950522863017.plus.aac.p.m4a",
+        "evidenceUrl": "https://horrordelic.bandcamp.com/album/monsters-of-darkness",
+        "evidenceLabel": "Monsters of Darkness • Slambient. Publisher lists Tantrik Monkey - Who are Aghoris 155 (7:38).",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1751966535",
+        "appleArtistId": "1749741082",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/who-are-aghoris/1751966535",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Tantrik Monkey"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:55:17.817Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/65/d9/5c/65d95c2d-1596-575b-eab0-2a72bc897b59/mzaf_12643079950522863017.plus.aac.p.m4a",
+          "sha256": "b6a9529ba893727e035e537871bf0baf5956666f6ec3c2ca60830a7952e25692",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.017982,
+            "pcmBytes": 10590344
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1a27ce9f79f41420c451a4985c504872926561a48d5a69ed38e3b664d356907e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.194073362023286,
+          "checkedAt": "2026-12-18T04:55:17.817Z",
+          "recordingId": "apple_music:1751966671",
+          "artist": "Tantrik Monkey",
+          "song": "Who are Aghoris",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/65/d9/5c/65d95c2d-1596-575b-eab0-2a72bc897b59/mzaf_12643079950522863017.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "eb2e510ea55e4fb1f11c07fd2d614710625520a40e0d0276c515e8622eb56edf",
+          "playbackRate": 3
+        },
+        "metadataSha256": "41d49819886b5c9798e50a0560dfc8a84279de89b20bc7749eeb0b610b1b9fb9",
+        "publisherSeconds": 458,
+        "publisherSha256": "276977f684f0de8d3368348742b331f9cf3f7cc0493f8510ff7bf3827c452bb3",
+        "publisherTrackUrl": "https://horrordelic.bandcamp.com/track/tantrik-monkey-who-are-aghoris-155",
+        "publisherCredit": "Tantrik Monkey - Who are Aghoris 155",
+        "publisherTempoText": "155",
+        "publisherBpm": 155
+      }
+    },
+    {
+      "row": {
+        "style": "slambient",
+        "artist": "Ponomi",
+        "song": "Nosalis",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/96/c2/4f/96c24fd6-5e61-540f-a5bb-71893e0cbe41/mzaf_15233655610369999590.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d6/fa/54/d6fa54d2-1b5a-33ed-095f-c942a70a71c0/cover.jpg/600x600bb.jpg",
+        "release_date": "2024-06-21",
+        "duration_sec": "363.977",
+        "artist_genre": "slambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://horrordelic.bandcamp.com/album/monsters-of-darkness",
+        "source_url": "https://music.apple.com/us/album/nosalis/1751966535?i=1751966672&uo=4",
+        "recording_id": "apple_music:1751966672",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "slambient",
+        "artist": "Ponomi",
+        "song": "Nosalis",
+        "recordingUrl": "https://music.apple.com/us/album/nosalis/1751966535?i=1751966672&uo=4",
+        "recordingId": "apple_music:1751966672",
+        "provider": "apple_music",
+        "appleTrackId": "1751966672",
+        "releaseTitle": "Monsters of Darkness",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/96/c2/4f/96c24fd6-5e61-540f-a5bb-71893e0cbe41/mzaf_15233655610369999590.plus.aac.p.m4a",
+        "evidenceUrl": "https://horrordelic.bandcamp.com/album/monsters-of-darkness",
+        "evidenceLabel": "Monsters of Darkness • Slambient. Publisher lists Ponomi - Nosalis 190 (6:03).",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1751966535",
+        "appleArtistId": "1616662273",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/nosalis/1751966535",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ponomi"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:55:06.999Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/96/c2/4f/96c24fd6-5e61-540f-a5bb-71893e0cbe41/mzaf_15233655610369999590.plus.aac.p.m4a",
+          "sha256": "8c022dcd7ad21199dd09ac7341d97db15fbde721bcea706c4a29adc122375f8d",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.020998,
+            "pcmBytes": 10591408
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1a27ce9f79f41420c451a4985c504872926561a48d5a69ed38e3b664d356907e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.243146426005544,
+          "checkedAt": "2026-12-18T04:55:06.999Z",
+          "recordingId": "apple_music:1751966672",
+          "artist": "Ponomi",
+          "song": "Nosalis",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/96/c2/4f/96c24fd6-5e61-540f-a5bb-71893e0cbe41/mzaf_15233655610369999590.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "17458dabfe7f75d7ba5e7868a3152a0efad2fd8047b32d665b3561a0096095c6",
+          "playbackRate": 3
+        },
+        "metadataSha256": "41d49819886b5c9798e50a0560dfc8a84279de89b20bc7749eeb0b610b1b9fb9",
+        "publisherSeconds": 363,
+        "publisherSha256": "276977f684f0de8d3368348742b331f9cf3f7cc0493f8510ff7bf3827c452bb3",
+        "publisherTrackUrl": "https://horrordelic.bandcamp.com/track/ponomi-nosalis-190",
+        "publisherCredit": "Ponomi - Nosalis 190",
+        "publisherTempoText": "190",
+        "publisherBpm": 190
+      }
+    },
+    {
+      "row": {
+        "style": "slambient",
+        "artist": "OMZIG",
+        "song": "Over World Theme",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/78/54/3a/78543ad4-3e45-1f2e-14e4-b648af1e9347/mzaf_14948482650033315982.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d6/fa/54/d6fa54d2-1b5a-33ed-095f-c942a70a71c0/cover.jpg/600x600bb.jpg",
+        "release_date": "2024-06-21",
+        "duration_sec": "290.987",
+        "artist_genre": "slambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://horrordelic.bandcamp.com/album/monsters-of-darkness",
+        "source_url": "https://music.apple.com/us/album/over-world-theme/1751966535?i=1751966676&uo=4",
+        "recording_id": "apple_music:1751966676",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "slambient",
+        "artist": "OMZIG",
+        "song": "Over World Theme",
+        "recordingUrl": "https://music.apple.com/us/album/over-world-theme/1751966535?i=1751966676&uo=4",
+        "recordingId": "apple_music:1751966676",
+        "provider": "apple_music",
+        "appleTrackId": "1751966676",
+        "releaseTitle": "Monsters of Darkness",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/78/54/3a/78543ad4-3e45-1f2e-14e4-b648af1e9347/mzaf_14948482650033315982.plus.aac.p.m4a",
+        "evidenceUrl": "https://horrordelic.bandcamp.com/album/monsters-of-darkness",
+        "evidenceLabel": "Monsters of Darkness • Slambient. Publisher lists OMZIG - Over World Theme 190 (4:50).",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1751966535",
+        "appleArtistId": "1691771241",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/over-world-theme/1751966535",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "OMZIG"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:55:13.823Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/78/54/3a/78543ad4-3e45-1f2e-14e4-b648af1e9347/mzaf_14948482650033315982.plus.aac.p.m4a",
+          "sha256": "fb42b4cf9f600cfa3fe2f39a63601185ecc486f6dd7b4ddc74a3895af45edb8f",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.006984,
+            "pcmBytes": 10586464
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1a27ce9f79f41420c451a4985c504872926561a48d5a69ed38e3b664d356907e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2474686089893456,
+          "checkedAt": "2026-12-18T04:55:13.823Z",
+          "recordingId": "apple_music:1751966676",
+          "artist": "OMZIG",
+          "song": "Over World Theme",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/78/54/3a/78543ad4-3e45-1f2e-14e4-b648af1e9347/mzaf_14948482650033315982.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "690613a02797a362034f16acff542e5fae03302fd5d72eba492633516ae86ded",
+          "playbackRate": 3
+        },
+        "metadataSha256": "41d49819886b5c9798e50a0560dfc8a84279de89b20bc7749eeb0b610b1b9fb9",
+        "publisherSeconds": 290,
+        "publisherSha256": "276977f684f0de8d3368348742b331f9cf3f7cc0493f8510ff7bf3827c452bb3",
+        "publisherTrackUrl": "https://horrordelic.bandcamp.com/track/omzig-over-world-theme-190",
+        "publisherCredit": "OMZIG - Over World Theme 190",
+        "publisherTempoText": "190",
+        "publisherBpm": 190
+      }
+    },
+    {
+      "row": {
+        "style": "slambient",
+        "artist": "Macrofreak",
+        "song": "Instrumental Reason",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/87/4b/a4/874ba4ed-60ff-c001-561e-e9fe82c7704d/mzaf_13299910043152695793.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d6/fa/54/d6fa54d2-1b5a-33ed-095f-c942a70a71c0/cover.jpg/600x600bb.jpg",
+        "release_date": "2024-06-21",
+        "duration_sec": "542.644",
+        "artist_genre": "slambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://horrordelic.bandcamp.com/album/monsters-of-darkness",
+        "source_url": "https://music.apple.com/us/album/instrumental-reason/1751966535?i=1751966678&uo=4",
+        "recording_id": "apple_music:1751966678",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "slambient",
+        "artist": "Macrofreak",
+        "song": "Instrumental Reason",
+        "recordingUrl": "https://music.apple.com/us/album/instrumental-reason/1751966535?i=1751966678&uo=4",
+        "recordingId": "apple_music:1751966678",
+        "provider": "apple_music",
+        "appleTrackId": "1751966678",
+        "releaseTitle": "Monsters of Darkness",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/87/4b/a4/874ba4ed-60ff-c001-561e-e9fe82c7704d/mzaf_13299910043152695793.plus.aac.p.m4a",
+        "evidenceUrl": "https://horrordelic.bandcamp.com/album/monsters-of-darkness",
+        "evidenceLabel": "Monsters of Darkness • Slambient. Publisher lists Macrofreak - Instrumental Reason 232 (9:02).",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1751966535",
+        "appleArtistId": "1751966679",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/instrumental-reason/1751966535",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Macrofreak"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:55:14.644Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/87/4b/a4/874ba4ed-60ff-c001-561e-e9fe82c7704d/mzaf_13299910043152695793.plus.aac.p.m4a",
+          "sha256": "c649a3df6c4bcf4e19f4f68e88eb51c5b4feafa56f4c981cdb2d5435152af9cf",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.021678,
+            "pcmBytes": 10591648
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1a27ce9f79f41420c451a4985c504872926561a48d5a69ed38e3b664d356907e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3576480940099733,
+          "checkedAt": "2026-12-18T04:55:14.644Z",
+          "recordingId": "apple_music:1751966678",
+          "artist": "Macrofreak",
+          "song": "Instrumental Reason",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/87/4b/a4/874ba4ed-60ff-c001-561e-e9fe82c7704d/mzaf_13299910043152695793.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3a65266ae2f46c32897afea89ae5c0629636743a2244cb16400d204282c21f7a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "41d49819886b5c9798e50a0560dfc8a84279de89b20bc7749eeb0b610b1b9fb9",
+        "publisherSeconds": 542,
+        "publisherSha256": "276977f684f0de8d3368348742b331f9cf3f7cc0493f8510ff7bf3827c452bb3",
+        "publisherTrackUrl": "https://horrordelic.bandcamp.com/track/macrofreak-instrumental-reason-232",
+        "publisherCredit": "Macrofreak - Instrumental Reason 232",
+        "publisherTempoText": "232",
+        "publisherBpm": 232
+      }
+    },
+    {
+      "row": {
+        "style": "slambient",
+        "artist": "Sastoke",
+        "song": "El Amanecer De Los Muertos",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1e/31/66/1e316635-39d9-154a-5ddc-38ecf4955b91/mzaf_1731603417260330896.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d6/fa/54/d6fa54d2-1b5a-33ed-095f-c942a70a71c0/cover.jpg/600x600bb.jpg",
+        "release_date": "2024-06-21",
+        "duration_sec": "518.852",
+        "artist_genre": "slambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://horrordelic.bandcamp.com/album/monsters-of-darkness",
+        "source_url": "https://music.apple.com/us/album/el-amanecer-de-los-muertos/1751966535?i=1751966680&uo=4",
+        "recording_id": "apple_music:1751966680",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "slambient",
+        "artist": "Sastoke",
+        "song": "El Amanecer De Los Muertos",
+        "recordingUrl": "https://music.apple.com/us/album/el-amanecer-de-los-muertos/1751966535?i=1751966680&uo=4",
+        "recordingId": "apple_music:1751966680",
+        "provider": "apple_music",
+        "appleTrackId": "1751966680",
+        "releaseTitle": "Monsters of Darkness",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1e/31/66/1e316635-39d9-154a-5ddc-38ecf4955b91/mzaf_1731603417260330896.plus.aac.p.m4a",
+        "evidenceUrl": "https://horrordelic.bandcamp.com/album/monsters-of-darkness",
+        "evidenceLabel": "Monsters of Darkness • Slambient. Publisher lists Sastoke - El amanecer de los muertos 210 (8:38). Additional artist or participant credit on Take Me Home (Mother of Datura tribute) (also tagged Slambient).",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1751966535",
+        "appleArtistId": "1740402094",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/el-amanecer-de-los-muertos/1751966535",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sastoke"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:54:52.467Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1e/31/66/1e316635-39d9-154a-5ddc-38ecf4955b91/mzaf_1731603417260330896.plus.aac.p.m4a",
+          "sha256": "8d92c5d8f722a7c00a3b979d9c5e1289c585a875e86a0f088a75ba5010f42723",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.016961,
+            "pcmBytes": 10589984
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1a27ce9f79f41420c451a4985c504872926561a48d5a69ed38e3b664d356907e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1976047930049054,
+          "checkedAt": "2026-12-18T04:54:52.467Z",
+          "recordingId": "apple_music:1751966680",
+          "artist": "Sastoke",
+          "song": "El Amanecer De Los Muertos",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1e/31/66/1e316635-39d9-154a-5ddc-38ecf4955b91/mzaf_1731603417260330896.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "baa11027df320f0759a50ca73fc92da12f26bb6179a621bfdd16d7156f0006ee",
+          "playbackRate": 3
+        },
+        "metadataSha256": "41d49819886b5c9798e50a0560dfc8a84279de89b20bc7749eeb0b610b1b9fb9",
+        "publisherSeconds": 518,
+        "publisherSha256": "276977f684f0de8d3368348742b331f9cf3f7cc0493f8510ff7bf3827c452bb3",
+        "publisherTrackUrl": "https://horrordelic.bandcamp.com/track/sastoke-el-amanecer-de-los-muertos-210",
+        "publisherCredit": "Sastoke - El amanecer de los muertos 210",
+        "publisherTempoText": "210",
+        "corroborationUrl": "https://horrordelic.bandcamp.com/album/take-me-home-mother-of-datura-tribute",
+        "corroborationSha256": "da02affe14125a8b031d43dee661d857afff49163473999c9d2b0f425e1408d3",
+        "publisherBpm": 210
+      }
+    },
+    {
+      "row": {
+        "style": "slambient",
+        "artist": "Noctivagorum",
+        "song": "Bobo da Corte",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/37/fb/c5/37fbc50f-8924-6c57-e760-a04a28b5ea68/mzaf_9554732576676431605.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d6/fa/54/d6fa54d2-1b5a-33ed-095f-c942a70a71c0/cover.jpg/600x600bb.jpg",
+        "release_date": "2024-06-21",
+        "duration_sec": "408.0",
+        "artist_genre": "slambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://horrordelic.bandcamp.com/album/monsters-of-darkness",
+        "source_url": "https://music.apple.com/us/album/bobo-da-corte/1751966535?i=1751966682&uo=4",
+        "recording_id": "apple_music:1751966682",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "slambient",
+        "artist": "Noctivagorum",
+        "song": "Bobo da Corte",
+        "recordingUrl": "https://music.apple.com/us/album/bobo-da-corte/1751966535?i=1751966682&uo=4",
+        "recordingId": "apple_music:1751966682",
+        "provider": "apple_music",
+        "appleTrackId": "1751966682",
+        "releaseTitle": "Monsters of Darkness",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/37/fb/c5/37fbc50f-8924-6c57-e760-a04a28b5ea68/mzaf_9554732576676431605.plus.aac.p.m4a",
+        "evidenceUrl": "https://horrordelic.bandcamp.com/album/monsters-of-darkness",
+        "evidenceLabel": "Monsters of Darkness • Slambient. Publisher lists Noctivagorum - Bobo da Corte 160 (6:48).",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1751966535",
+        "appleArtistId": "1751966683",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/bobo-da-corte/1751966535",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Noctivagorum"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:55:15.046Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/37/fb/c5/37fbc50f-8924-6c57-e760-a04a28b5ea68/mzaf_9554732576676431605.plus.aac.p.m4a",
+          "sha256": "ba241316cd68774f10ef56795425fbb53a8cb0fca355bfcc35ae4fa3998836e8",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.010431,
+            "pcmBytes": 10587680
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1a27ce9f79f41420c451a4985c504872926561a48d5a69ed38e3b664d356907e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3349188480120087,
+          "checkedAt": "2026-12-18T04:55:15.046Z",
+          "recordingId": "apple_music:1751966682",
+          "artist": "Noctivagorum",
+          "song": "Bobo da Corte",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/37/fb/c5/37fbc50f-8924-6c57-e760-a04a28b5ea68/mzaf_9554732576676431605.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3ce2a00aab2272f22614edbdb49cbef7eeef9e2dd482b82cd3954c45b35adc9c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "41d49819886b5c9798e50a0560dfc8a84279de89b20bc7749eeb0b610b1b9fb9",
+        "publisherSeconds": 408,
+        "publisherSha256": "276977f684f0de8d3368348742b331f9cf3f7cc0493f8510ff7bf3827c452bb3",
+        "publisherTrackUrl": "https://horrordelic.bandcamp.com/track/noctivagorum-bobo-da-corte-160",
+        "publisherCredit": "Noctivagorum - Bobo da Corte 160",
+        "publisherTempoText": "160",
+        "publisherBpm": 160
+      }
+    },
+    {
+      "row": {
+        "style": "slambient",
+        "artist": "Yrskog",
+        "song": "Shock Therapy",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6e/79/c2/6e79c261-5aea-fee5-a5bb-c9c8295fffc9/mzaf_17839311031078718438.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d6/fa/54/d6fa54d2-1b5a-33ed-095f-c942a70a71c0/cover.jpg/600x600bb.jpg",
+        "release_date": "2024-06-21",
+        "duration_sec": "421.433",
+        "artist_genre": "slambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://horrordelic.bandcamp.com/album/monsters-of-darkness",
+        "source_url": "https://music.apple.com/us/album/shock-therapy/1751966535?i=1751966684&uo=4",
+        "recording_id": "apple_music:1751966684",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "slambient",
+        "artist": "Yrskog",
+        "song": "Shock Therapy",
+        "recordingUrl": "https://music.apple.com/us/album/shock-therapy/1751966535?i=1751966684&uo=4",
+        "recordingId": "apple_music:1751966684",
+        "provider": "apple_music",
+        "appleTrackId": "1751966684",
+        "releaseTitle": "Monsters of Darkness",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6e/79/c2/6e79c261-5aea-fee5-a5bb-c9c8295fffc9/mzaf_17839311031078718438.plus.aac.p.m4a",
+        "evidenceUrl": "https://horrordelic.bandcamp.com/album/monsters-of-darkness",
+        "evidenceLabel": "Monsters of Darkness • Slambient. Publisher lists YRSKOG - Shock Therapy 180 (7:01).",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1751966535",
+        "appleArtistId": "1483342460",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/shock-therapy/1751966535",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Yrskog"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:55:16.303Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6e/79/c2/6e79c261-5aea-fee5-a5bb-c9c8295fffc9/mzaf_17839311031078718438.plus.aac.p.m4a",
+          "sha256": "92b039cc66962acbc6ba47c3465b88225ca0fc368d728c36ee77ada5965f004d",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.022857,
+            "pcmBytes": 10592064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1a27ce9f79f41420c451a4985c504872926561a48d5a69ed38e3b664d356907e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2651918550073034,
+          "checkedAt": "2026-12-18T04:55:16.303Z",
+          "recordingId": "apple_music:1751966684",
+          "artist": "Yrskog",
+          "song": "Shock Therapy",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6e/79/c2/6e79c261-5aea-fee5-a5bb-c9c8295fffc9/mzaf_17839311031078718438.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "71b0efb7021c81ab391a3c85f06b85d2a69bed4893e103034c55b5c3fad1d136",
+          "playbackRate": 3
+        },
+        "metadataSha256": "41d49819886b5c9798e50a0560dfc8a84279de89b20bc7749eeb0b610b1b9fb9",
+        "publisherSeconds": 421,
+        "publisherSha256": "276977f684f0de8d3368348742b331f9cf3f7cc0493f8510ff7bf3827c452bb3",
+        "publisherTrackUrl": "https://horrordelic.bandcamp.com/track/yrskog-shock-therapy-180",
+        "publisherCredit": "YRSKOG - Shock Therapy 180",
+        "publisherTempoText": "180",
+        "publisherBpm": 180
+      }
+    },
+    {
+      "row": {
+        "style": "slambient",
+        "artist": "Absolsys",
+        "song": "Farewell Lullaby",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a9/d9/c3/a9d9c31a-812b-2f70-0871-cc177dbcffdf/mzaf_2448120597416613033.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ab/b5/d9/abb5d973-529b-3118-a7d3-023700af3cb5/cover.jpg/600x600bb.jpg",
+        "release_date": "2025-05-03",
+        "duration_sec": "594.118",
+        "artist_genre": "slambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://horrordelic.bandcamp.com/album/take-me-home-mother-of-datura-tribute",
+        "source_url": "https://music.apple.com/us/album/farewell-lullaby/1812049272?i=1812049273&uo=4",
+        "recording_id": "apple_music:1812049273",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "slambient",
+        "artist": "Absolsys",
+        "song": "Farewell Lullaby",
+        "recordingUrl": "https://music.apple.com/us/album/farewell-lullaby/1812049272?i=1812049273&uo=4",
+        "recordingId": "apple_music:1812049273",
+        "provider": "apple_music",
+        "appleTrackId": "1812049273",
+        "releaseTitle": "Take Me Home (Mother of Datura Tribute)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a9/d9/c3/a9d9c31a-812b-2f70-0871-cc177dbcffdf/mzaf_2448120597416613033.plus.aac.p.m4a",
+        "evidenceUrl": "https://horrordelic.bandcamp.com/album/take-me-home-mother-of-datura-tribute",
+        "evidenceLabel": "Take Me Home (Mother of Datura tribute) • Slambient. Publisher lists Absolsys - Farewell Lullaby 210 (9:54).",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1812049272",
+        "appleArtistId": "1791794244",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/farewell-lullaby/1812049272",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Absolsys"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:55:07.707Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a9/d9/c3/a9d9c31a-812b-2f70-0871-cc177dbcffdf/mzaf_2448120597416613033.plus.aac.p.m4a",
+          "sha256": "c527b7177b2e9f89766130ffe6b6158b715a5319f30c7df0fef75b8d4cff273f",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.005986,
+            "pcmBytes": 10586112
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bf37539fe61d1c7df1db9e5546c86bd71a61eeb307f8b302f849744fa1bd0ff6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.284419612964892,
+          "checkedAt": "2026-12-18T04:55:07.707Z",
+          "recordingId": "apple_music:1812049273",
+          "artist": "Absolsys",
+          "song": "Farewell Lullaby",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a9/d9/c3/a9d9c31a-812b-2f70-0871-cc177dbcffdf/mzaf_2448120597416613033.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0a33ee8ffab30bd54f85ea485f271dc99bc9718aca3290b5f4ebf12523a10884",
+          "playbackRate": 3
+        },
+        "metadataSha256": "b2d8f154ab9544f01698d8b72299800a7e774b4a3e1884a3b908ba7c5c076ad9",
+        "publisherSeconds": 594,
+        "publisherSha256": "da02affe14125a8b031d43dee661d857afff49163473999c9d2b0f425e1408d3",
+        "publisherTrackUrl": "https://horrordelic.bandcamp.com/track/absolsys-farewell-lullaby-210",
+        "publisherCredit": "Absolsys - Farewell Lullaby 210",
+        "publisherTempoText": "210",
+        "publisherBpm": 210
+      }
+    },
+    {
+      "row": {
+        "style": "slambient",
+        "artist": "Kalpitha & Dark Lotus",
+        "song": "Grape Me",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/85/bc/a7/85bca7d6-5f02-564a-c0aa-afcff74fa4b2/mzaf_3872581268338676844.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ab/b5/d9/abb5d973-529b-3118-a7d3-023700af3cb5/cover.jpg/600x600bb.jpg",
+        "release_date": "2025-05-03",
+        "duration_sec": "822.857",
+        "artist_genre": "slambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://horrordelic.bandcamp.com/album/take-me-home-mother-of-datura-tribute",
+        "source_url": "https://music.apple.com/us/album/grape-me/1812049272?i=1812049618&uo=4",
+        "recording_id": "apple_music:1812049618",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "slambient",
+        "artist": "Kalpitha & Dark Lotus",
+        "song": "Grape Me",
+        "recordingUrl": "https://music.apple.com/us/album/grape-me/1812049272?i=1812049618&uo=4",
+        "recordingId": "apple_music:1812049618",
+        "provider": "apple_music",
+        "appleTrackId": "1812049618",
+        "releaseTitle": "Take Me Home (Mother of Datura Tribute)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/85/bc/a7/85bca7d6-5f02-564a-c0aa-afcff74fa4b2/mzaf_3872581268338676844.plus.aac.p.m4a",
+        "evidenceUrl": "https://horrordelic.bandcamp.com/album/take-me-home-mother-of-datura-tribute",
+        "evidenceLabel": "Take Me Home (Mother of Datura tribute) • Slambient. Publisher lists Kalpitha & Dark Lotus - Grape Me 196 (13:42). Additional artist or participant credit on VA- GOTHIC RITUALS -VOL_1 (also tagged Slambient).",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1812049272",
+        "appleArtistId": "1551718081",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/grape-me/1812049272",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kalpitha & Dark Lotus"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:54:59.294Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/85/bc/a7/85bca7d6-5f02-564a-c0aa-afcff74fa4b2/mzaf_3872581268338676844.plus.aac.p.m4a",
+          "sha256": "74fd375eac207cc51f16a780b9e244ab2eb1b49e61eda6ccea328ecb8d7c1660",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.014785,
+            "pcmBytes": 10589216
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bf37539fe61d1c7df1db9e5546c86bd71a61eeb307f8b302f849744fa1bd0ff6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.172626735981816,
+          "checkedAt": "2026-12-18T04:54:59.294Z",
+          "recordingId": "apple_music:1812049618",
+          "artist": "Kalpitha & Dark Lotus",
+          "song": "Grape Me",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/85/bc/a7/85bca7d6-5f02-564a-c0aa-afcff74fa4b2/mzaf_3872581268338676844.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a955248d2bfecee24e778b857356e92851ab81208fa353265a10f5808b7b16b5",
+          "playbackRate": 3
+        },
+        "metadataSha256": "36785e442b5f6f00ec965cf97c059299488895d8714184da4a18e933ecc78134",
+        "publisherSeconds": 822,
+        "publisherSha256": "da02affe14125a8b031d43dee661d857afff49163473999c9d2b0f425e1408d3",
+        "publisherTrackUrl": "https://horrordelic.bandcamp.com/track/kalpitha-dark-lotus-grape-me-196",
+        "publisherCredit": "Kalpitha & Dark Lotus - Grape Me 196",
+        "publisherTempoText": "196",
+        "corroborationUrl": "https://lucyforestrecords.bandcamp.com/album/va-gothic-rituals-vol-1",
+        "corroborationSha256": "0ed0e17dce87e65e9d98b4af8670b99ecb4d87371e9d279128c29c8da59f5110",
+        "publisherBpm": 196
+      }
+    },
+    {
+      "row": {
+        "style": "slambient",
+        "artist": "Nawala",
+        "song": "Whispers from the V o I D",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bf/a6/ca/bfa6ca69-e58f-7fdb-b3da-a10499478d63/mzaf_4219256290982380733.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ab/b5/d9/abb5d973-529b-3118-a7d3-023700af3cb5/cover.jpg/600x600bb.jpg",
+        "release_date": "2025-05-03",
+        "duration_sec": "449.491",
+        "artist_genre": "slambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://horrordelic.bandcamp.com/album/take-me-home-mother-of-datura-tribute",
+        "source_url": "https://music.apple.com/us/album/whispers-from-the-v-o-i-d/1812049272?i=1812049627&uo=4",
+        "recording_id": "apple_music:1812049627",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "slambient",
+        "artist": "Nawala",
+        "song": "Whispers from the V o I D",
+        "recordingUrl": "https://music.apple.com/us/album/whispers-from-the-v-o-i-d/1812049272?i=1812049627&uo=4",
+        "recordingId": "apple_music:1812049627",
+        "provider": "apple_music",
+        "appleTrackId": "1812049627",
+        "releaseTitle": "Take Me Home (Mother of Datura Tribute)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bf/a6/ca/bfa6ca69-e58f-7fdb-b3da-a10499478d63/mzaf_4219256290982380733.plus.aac.p.m4a",
+        "evidenceUrl": "https://horrordelic.bandcamp.com/album/take-me-home-mother-of-datura-tribute",
+        "evidenceLabel": "Take Me Home (Mother of Datura tribute) • Slambient. Publisher lists Nawala - Whispers from the V O I D 210 (7:29).",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1812049272",
+        "appleArtistId": "1812049628",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/whispers-from-the-v-o-i-d/1812049272",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Nawala"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:55:10.412Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bf/a6/ca/bfa6ca69-e58f-7fdb-b3da-a10499478d63/mzaf_4219256290982380733.plus.aac.p.m4a",
+          "sha256": "ed80b716a686303279a874fd18ee13a92ab7c439f62b3c50ecfe9c7db1fcdc68",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000998,
+            "pcmBytes": 10584352
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bf37539fe61d1c7df1db9e5546c86bd71a61eeb307f8b302f849744fa1bd0ff6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2183582409886697,
+          "checkedAt": "2026-12-18T04:55:10.412Z",
+          "recordingId": "apple_music:1812049627",
+          "artist": "Nawala",
+          "song": "Whispers from the V o I D",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bf/a6/ca/bfa6ca69-e58f-7fdb-b3da-a10499478d63/mzaf_4219256290982380733.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4f3c917719a0b3fce463bb2604127e3af0263d7c4393f15a1c384a211c90a578",
+          "playbackRate": 3
+        },
+        "metadataSha256": "b2d8f154ab9544f01698d8b72299800a7e774b4a3e1884a3b908ba7c5c076ad9",
+        "publisherSeconds": 449,
+        "publisherSha256": "da02affe14125a8b031d43dee661d857afff49163473999c9d2b0f425e1408d3",
+        "publisherTrackUrl": "https://horrordelic.bandcamp.com/track/nawala-whispers-from-the-v-o-i-d-210",
+        "publisherCredit": "Nawala - Whispers from the V O I D 210",
+        "publisherTempoText": "210",
+        "publisherBpm": 210
+      }
+    },
+    {
+      "row": {
+        "style": "slambient",
+        "artist": "Saint Trospe",
+        "song": "Emotion Clashes With Reason",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/69/37/6f/69376f75-1739-d53a-c343-60c879ff9a1d/mzaf_7944415812335196422.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ab/b5/d9/abb5d973-529b-3118-a7d3-023700af3cb5/cover.jpg/600x600bb.jpg",
+        "release_date": "2025-05-03",
+        "duration_sec": "488.919",
+        "artist_genre": "slambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://horrordelic.bandcamp.com/album/take-me-home-mother-of-datura-tribute",
+        "source_url": "https://music.apple.com/us/album/emotion-clashes-with-reason/1812049272?i=1812049631&uo=4",
+        "recording_id": "apple_music:1812049631",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "slambient",
+        "artist": "Saint Trospe",
+        "song": "Emotion Clashes With Reason",
+        "recordingUrl": "https://music.apple.com/us/album/emotion-clashes-with-reason/1812049272?i=1812049631&uo=4",
+        "recordingId": "apple_music:1812049631",
+        "provider": "apple_music",
+        "appleTrackId": "1812049631",
+        "releaseTitle": "Take Me Home (Mother of Datura Tribute)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/69/37/6f/69376f75-1739-d53a-c343-60c879ff9a1d/mzaf_7944415812335196422.plus.aac.p.m4a",
+        "evidenceUrl": "https://horrordelic.bandcamp.com/album/take-me-home-mother-of-datura-tribute",
+        "evidenceLabel": "Take Me Home (Mother of Datura tribute) • Slambient. Publisher lists Saint Trospe - Emotion Clashes with Reason 193 (8:08).",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1812049272",
+        "appleArtistId": "1791794174",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/emotion-clashes-with-reason/1812049272",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Saint Trospe"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:55:08.521Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/69/37/6f/69376f75-1739-d53a-c343-60c879ff9a1d/mzaf_7944415812335196422.plus.aac.p.m4a",
+          "sha256": "dc8c4a03bcb157aab3fde622f5648f4ce66032944127c9aae98812626ed46e77",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.016871,
+            "pcmBytes": 10589952
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bf37539fe61d1c7df1db9e5546c86bd71a61eeb307f8b302f849744fa1bd0ff6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1984423519786214,
+          "checkedAt": "2026-12-18T04:55:08.521Z",
+          "recordingId": "apple_music:1812049631",
+          "artist": "Saint Trospe",
+          "song": "Emotion Clashes With Reason",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/69/37/6f/69376f75-1739-d53a-c343-60c879ff9a1d/mzaf_7944415812335196422.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "af3d19d1cd73314f4170ebbdbfad3adc98dc6300ef8f6e1b62156cae4ba92241",
+          "playbackRate": 3
+        },
+        "metadataSha256": "b2d8f154ab9544f01698d8b72299800a7e774b4a3e1884a3b908ba7c5c076ad9",
+        "publisherSeconds": 488,
+        "publisherSha256": "da02affe14125a8b031d43dee661d857afff49163473999c9d2b0f425e1408d3",
+        "publisherTrackUrl": "https://horrordelic.bandcamp.com/track/saint-trospe-emotion-clashes-with-reason-193",
+        "publisherCredit": "Saint Trospe - Emotion Clashes with Reason 193",
+        "publisherTempoText": "193",
+        "publisherBpm": 193
+      }
+    },
+    {
+      "row": {
+        "style": "slambient",
+        "artist": "Skellington",
+        "song": "Drained",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d9/ea/44/d9ea4488-7555-7f98-8b4f-aa0ed7768f0e/mzaf_9997003170539099909.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ab/b5/d9/abb5d973-529b-3118-a7d3-023700af3cb5/cover.jpg/600x600bb.jpg",
+        "release_date": "2025-05-03",
+        "duration_sec": "532.5",
+        "artist_genre": "slambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://horrordelic.bandcamp.com/album/take-me-home-mother-of-datura-tribute",
+        "source_url": "https://music.apple.com/us/album/drained/1812049272?i=1812049633&uo=4",
+        "recording_id": "apple_music:1812049633",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "slambient",
+        "artist": "Skellington",
+        "song": "Drained",
+        "recordingUrl": "https://music.apple.com/us/album/drained/1812049272?i=1812049633&uo=4",
+        "recordingId": "apple_music:1812049633",
+        "provider": "apple_music",
+        "appleTrackId": "1812049633",
+        "releaseTitle": "Take Me Home (Mother of Datura Tribute)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d9/ea/44/d9ea4488-7555-7f98-8b4f-aa0ed7768f0e/mzaf_9997003170539099909.plus.aac.p.m4a",
+        "evidenceUrl": "https://horrordelic.bandcamp.com/album/take-me-home-mother-of-datura-tribute",
+        "evidenceLabel": "Take Me Home (Mother of Datura tribute) • Slambient. Publisher lists Skellington - Drained 160 (8:52). Additional artist or participant credit on Monsters of Darkness (also tagged Slambient).",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1812049272",
+        "appleArtistId": "427874845",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/drained/1812049272",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Skellington"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:54:55.824Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d9/ea/44/d9ea4488-7555-7f98-8b4f-aa0ed7768f0e/mzaf_9997003170539099909.plus.aac.p.m4a",
+          "sha256": "587464a4420a6fa5929b94123185975a315e9725d4cb9a47692007bcbb2ae215",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.005986,
+            "pcmBytes": 10586112
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bf37539fe61d1c7df1db9e5546c86bd71a61eeb307f8b302f849744fa1bd0ff6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.241816747998031,
+          "checkedAt": "2026-12-18T04:54:55.824Z",
+          "recordingId": "apple_music:1812049633",
+          "artist": "Skellington",
+          "song": "Drained",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d9/ea/44/d9ea4488-7555-7f98-8b4f-aa0ed7768f0e/mzaf_9997003170539099909.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "24a965fab723146b7e29d928eb160d971cbc82dbacea471aba76e22a4a3d627d",
+          "playbackRate": 3
+        },
+        "metadataSha256": "36785e442b5f6f00ec965cf97c059299488895d8714184da4a18e933ecc78134",
+        "publisherSeconds": 532,
+        "publisherSha256": "da02affe14125a8b031d43dee661d857afff49163473999c9d2b0f425e1408d3",
+        "publisherTrackUrl": "https://horrordelic.bandcamp.com/track/skellington-drained-160",
+        "publisherCredit": "Skellington - Drained 160",
+        "publisherTempoText": "160",
+        "corroborationUrl": "https://horrordelic.bandcamp.com/album/monsters-of-darkness",
+        "corroborationSha256": "276977f684f0de8d3368348742b331f9cf3f7cc0493f8510ff7bf3827c452bb3",
+        "publisherBpm": 160
+      }
+    },
+    {
+      "row": {
+        "style": "slambient",
+        "artist": "Yata-Garasu",
+        "song": "Ikari to Hikari",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f5/84/08/f5840831-4ed4-57fd-ccb8-db72ec9d5670/mzaf_12867304027004830421.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2d/bb/7c/2dbb7c29-8ea6-ee9d-bac0-4cd3257122bb/663918662298.jpg/600x600bb.jpg",
+        "release_date": "2025-11-24",
+        "duration_sec": "359.817",
+        "artist_genre": "slambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://metacortexrecords.bandcamp.com/album/van-shment-th-s-world",
+        "source_url": "https://music.apple.com/br/album/ikari-to-hikari/1853158632?i=1853158642&uo=4",
+        "recording_id": "apple_music:1853158642",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "slambient",
+        "artist": "Yata-Garasu",
+        "song": "Ikari to Hikari",
+        "recordingUrl": "https://music.apple.com/br/album/ikari-to-hikari/1853158632?i=1853158642&uo=4",
+        "recordingId": "apple_music:1853158642",
+        "provider": "apple_music",
+        "appleTrackId": "1853158642",
+        "releaseTitle": "Vanishment this world.",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f5/84/08/f5840831-4ed4-57fd-ccb8-db72ec9d5670/mzaf_12867304027004830421.plus.aac.p.m4a",
+        "evidenceUrl": "https://metacortexrecords.bandcamp.com/album/van-shment-th-s-world",
+        "evidenceLabel": "Van!shment Th!s World! • Slambient. Publisher lists Ikari to Hikari (200-220 BPM) (5:59). Additional artist or participant credit on VA BAR FLIES (also tagged Slambient).",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1853158632",
+        "appleArtistId": "1523085686",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/br/album/ikari-to-hikari/1853158632",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Yata-Garasu"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:54:58.068Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f5/84/08/f5840831-4ed4-57fd-ccb8-db72ec9d5670/mzaf_12867304027004830421.plus.aac.p.m4a",
+          "sha256": "42adfaa6aa6c9ca058e86440a2144e4855a6521c611518516a670ee3618b3c92",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f38d1ef7e7f4f7c6ec1bafe087d2070b7d9c1d48c75cf4ac9ce31d5c586dd1c9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.293261971983835,
+          "checkedAt": "2026-12-18T04:54:58.068Z",
+          "recordingId": "apple_music:1853158642",
+          "artist": "Yata-Garasu",
+          "song": "Ikari to Hikari",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f5/84/08/f5840831-4ed4-57fd-ccb8-db72ec9d5670/mzaf_12867304027004830421.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d1c1ca0af578f2e563cac5bce2253ea520def4c43d1f240994e4f5c232e9daea",
+          "playbackRate": 3
+        },
+        "metadataSha256": "90e6761d2eb19846b45b7825ba129b2aded06a9e46adafcd1fa92b318c380966",
+        "publisherSeconds": 359,
+        "publisherSha256": "25c6f2b296d0dabdf6149b64ffcadebab4d96eda12e43225236ffd7170d0805f",
+        "publisherTrackUrl": "https://metacortexrecords.bandcamp.com/track/ikari-to-hikari-200-220-bpm",
+        "publisherCredit": "Ikari to Hikari (200-220 BPM)",
+        "publisherTempoText": "200-220",
+        "corroborationUrl": "https://metacortexrecords.bandcamp.com/album/va-bar-flies",
+        "corroborationSha256": "0650f86529485880069e3903b533777e09710fd406ae369f6c48fbd0b2d5e6d0"
+      }
+    },
+    {
+      "row": {
+        "style": "slambient",
+        "artist": "Dracomante & Infektor",
+        "song": "Must be Exorcised",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cd/5c/55/cd5c5588-0251-1a05-80db-c9d9d45da8c9/mzaf_10852049525162251294.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2d/bb/7c/2dbb7c29-8ea6-ee9d-bac0-4cd3257122bb/663918662298.jpg/600x600bb.jpg",
+        "release_date": "2025-11-24",
+        "duration_sec": "620.024",
+        "artist_genre": "slambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://metacortexrecords.bandcamp.com/album/van-shment-th-s-world",
+        "source_url": "https://music.apple.com/br/album/must-be-exorcised/1853158632?i=1853158651&uo=4",
+        "recording_id": "apple_music:1853158651",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "slambient",
+        "artist": "Dracomante & Infektor",
+        "song": "Must be Exorcised",
+        "recordingUrl": "https://music.apple.com/br/album/must-be-exorcised/1853158632?i=1853158651&uo=4",
+        "recordingId": "apple_music:1853158651",
+        "provider": "apple_music",
+        "appleTrackId": "1853158651",
+        "releaseTitle": "Vanishment this world.",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cd/5c/55/cd5c5588-0251-1a05-80db-c9d9d45da8c9/mzaf_10852049525162251294.plus.aac.p.m4a",
+        "evidenceUrl": "https://metacortexrecords.bandcamp.com/album/van-shment-th-s-world",
+        "evidenceLabel": "Van!shment Th!s World! • Slambient. Publisher lists Must be Exorcised (240 BPM) (10:20). Additional artist or participant credit on Monsters of Darkness (also tagged Slambient).",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1853158632",
+        "appleArtistId": "1853157658",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/br/album/must-be-exorcised/1853158632",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dracomante & Infektor"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:54:59.115Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cd/5c/55/cd5c5588-0251-1a05-80db-c9d9d45da8c9/mzaf_10852049525162251294.plus.aac.p.m4a",
+          "sha256": "55dc7a896daa254d85654aee4646edca6e24c8a57ca2c50b0a597e0d0ef67316",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f38d1ef7e7f4f7c6ec1bafe087d2070b7d9c1d48c75cf4ac9ce31d5c586dd1c9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1328846630076117,
+          "checkedAt": "2026-12-18T04:54:59.115Z",
+          "recordingId": "apple_music:1853158651",
+          "artist": "Dracomante & Infektor",
+          "song": "Must be Exorcised",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cd/5c/55/cd5c5588-0251-1a05-80db-c9d9d45da8c9/mzaf_10852049525162251294.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0a08a4f66120ca23f765b0ec4db0f271b613cd2785f428e816ba0922fe85e01f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "90e6761d2eb19846b45b7825ba129b2aded06a9e46adafcd1fa92b318c380966",
+        "publisherSeconds": 620,
+        "publisherSha256": "25c6f2b296d0dabdf6149b64ffcadebab4d96eda12e43225236ffd7170d0805f",
+        "publisherTrackUrl": "https://metacortexrecords.bandcamp.com/track/must-be-exorcised-240-bpm",
+        "publisherCredit": "Must be Exorcised (240 BPM)",
+        "publisherTempoText": "240",
+        "corroborationUrl": "https://horrordelic.bandcamp.com/album/monsters-of-darkness",
+        "corroborationSha256": "276977f684f0de8d3368348742b331f9cf3f7cc0493f8510ff7bf3827c452bb3",
+        "publisherBpm": 240
+      }
+    },
+    {
+      "row": {
+        "style": "slambient",
+        "artist": "Álfahringur",
+        "song": "The Book of Aradia",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/85/83/58/85835838-efa8-8450-989b-111a1dd7dfeb/mzaf_17555668134920079144.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/95/62/86/95628605-31fd-e5fb-f2f5-d5224e01dac5/cover.jpg/600x600bb.jpg",
+        "release_date": "2026-01-24",
+        "duration_sec": "575.131",
+        "artist_genre": "slambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://horrordelic.bandcamp.com/album/parallel-obscurity-volume-3",
+        "source_url": "https://music.apple.com/us/album/the-book-of-aradia/1872296184?i=1872296187&uo=4",
+        "recording_id": "apple_music:1872296187",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "slambient",
+        "artist": "Álfahringur",
+        "song": "The Book of Aradia",
+        "recordingUrl": "https://music.apple.com/us/album/the-book-of-aradia/1872296184?i=1872296187&uo=4",
+        "recordingId": "apple_music:1872296187",
+        "provider": "apple_music",
+        "appleTrackId": "1872296187",
+        "releaseTitle": "Parallel Obscurity, Vol. 3",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/85/83/58/85835838-efa8-8450-989b-111a1dd7dfeb/mzaf_17555668134920079144.plus.aac.p.m4a",
+        "evidenceUrl": "https://horrordelic.bandcamp.com/album/parallel-obscurity-volume-3",
+        "evidenceLabel": "Parallel Obscurity - Volume 3 • Slambient. Publisher lists Álfahringur - The Book of Aradia 175 (9:35).",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1872296184",
+        "appleArtistId": "1872296188",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/the-book-of-aradia/1872296184",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Álfahringur"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:55:04.946Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/85/83/58/85835838-efa8-8450-989b-111a1dd7dfeb/mzaf_17555668134920079144.plus.aac.p.m4a",
+          "sha256": "28c6204669f7d9d9a39ddcee85990b5e8dec8bbd3abe8391528e80f6bd7ac7cc",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.02,
+            "pcmBytes": 10591056
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "809029c233bcf42c530c301b3305a10374e12167f9cb6f00eadab27f3f8e6420",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.244625413024038,
+          "checkedAt": "2026-12-18T04:55:04.946Z",
+          "recordingId": "apple_music:1872296187",
+          "artist": "Álfahringur",
+          "song": "The Book of Aradia",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/85/83/58/85835838-efa8-8450-989b-111a1dd7dfeb/mzaf_17555668134920079144.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "42353eaae08365b97513db1e29d03dab985cf05c53489cc61b68187674945957",
+          "playbackRate": 3
+        },
+        "metadataSha256": "aefe9c775453a169c29eb82510efe53eb6b76168ca895b29830b12e0b8d56ff5",
+        "publisherSeconds": 575,
+        "publisherSha256": "9e93e27d5b8bcbadcca335b30bd60e1e66c3c71396009b9af273b2f78fa57edd",
+        "publisherTrackUrl": "https://horrordelic.bandcamp.com/track/lfahringur-the-book-of-aradia-175",
+        "publisherCredit": "Álfahringur - The Book of Aradia 175",
+        "publisherTempoText": "175",
+        "publisherBpm": 175
+      }
+    },
+    {
+      "row": {
+        "style": "slambient",
+        "artist": "Alemao Inhibitors",
+        "song": "Be It Today or Tomorrow, Death Is Inevitable",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a5/07/7d/a5077da7-c572-2a6e-1808-c1a98c17ab9b/mzaf_10244391875307490373.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/95/62/86/95628605-31fd-e5fb-f2f5-d5224e01dac5/cover.jpg/600x600bb.jpg",
+        "release_date": "2026-01-24",
+        "duration_sec": "414.001",
+        "artist_genre": "slambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://horrordelic.bandcamp.com/album/parallel-obscurity-volume-3",
+        "source_url": "https://music.apple.com/us/album/be-it-today-or-tomorrow-death-is-inevitable/1872296184?i=1872296191&uo=4",
+        "recording_id": "apple_music:1872296191",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "slambient",
+        "artist": "Alemao Inhibitors",
+        "song": "Be It Today or Tomorrow, Death Is Inevitable",
+        "recordingUrl": "https://music.apple.com/us/album/be-it-today-or-tomorrow-death-is-inevitable/1872296184?i=1872296191&uo=4",
+        "recordingId": "apple_music:1872296191",
+        "provider": "apple_music",
+        "appleTrackId": "1872296191",
+        "releaseTitle": "Parallel Obscurity, Vol. 3",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a5/07/7d/a5077da7-c572-2a6e-1808-c1a98c17ab9b/mzaf_10244391875307490373.plus.aac.p.m4a",
+        "evidenceUrl": "https://horrordelic.bandcamp.com/album/parallel-obscurity-volume-3",
+        "evidenceLabel": "Parallel Obscurity - Volume 3 • Slambient. Publisher lists Alemao Inhibitors - Be It Today Or Tomorrow, Death Is Inevitable 186 (6:54). Additional artist or participant credit on Take Me Home (Mother of Datura tribute) (also tagged Slambient).",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1872296184",
+        "appleArtistId": "1791794177",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/be-it-today-or-tomorrow-death-is-inevitable/1872296184",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Alemao Inhibitors"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:54:52.406Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a5/07/7d/a5077da7-c572-2a6e-1808-c1a98c17ab9b/mzaf_10244391875307490373.plus.aac.p.m4a",
+          "sha256": "c64973893d7d9b5c8d63ce4c782e4d7027b97e22ad8e21371bc1cb7b3abcb94e",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.005805,
+            "pcmBytes": 10586048
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "809029c233bcf42c530c301b3305a10374e12167f9cb6f00eadab27f3f8e6420",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.372068741021998,
+          "checkedAt": "2026-12-18T04:54:52.406Z",
+          "recordingId": "apple_music:1872296191",
+          "artist": "Alemao Inhibitors",
+          "song": "Be It Today or Tomorrow, Death Is Inevitable",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a5/07/7d/a5077da7-c572-2a6e-1808-c1a98c17ab9b/mzaf_10244391875307490373.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d18efdecb75ed3e9bfbd7a1d39071c8d0b4e20f52bd28c834e908fb5a1e1c7f2",
+          "playbackRate": 3
+        },
+        "metadataSha256": "aefe9c775453a169c29eb82510efe53eb6b76168ca895b29830b12e0b8d56ff5",
+        "publisherSeconds": 414,
+        "publisherSha256": "9e93e27d5b8bcbadcca335b30bd60e1e66c3c71396009b9af273b2f78fa57edd",
+        "publisherTrackUrl": "https://horrordelic.bandcamp.com/track/alemao-inhibitors-be-it-today-or-tomorrow-death-is-inevitable-186",
+        "publisherCredit": "Alemao Inhibitors - Be It Today Or Tomorrow, Death Is Inevitable 186",
+        "publisherTempoText": "186",
+        "corroborationUrl": "https://horrordelic.bandcamp.com/album/take-me-home-mother-of-datura-tribute",
+        "corroborationSha256": "da02affe14125a8b031d43dee661d857afff49163473999c9d2b0f425e1408d3",
+        "publisherBpm": 186
+      }
+    },
+    {
+      "row": {
+        "style": "slambient",
+        "artist": "Ukhu Pacha",
+        "song": "Breakthrough",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/be/7c/7c/be7c7ca4-21e2-758d-7af4-38aa25952022/mzaf_4923374992446263542.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/95/62/86/95628605-31fd-e5fb-f2f5-d5224e01dac5/cover.jpg/600x600bb.jpg",
+        "release_date": "2026-01-24",
+        "duration_sec": "404.0",
+        "artist_genre": "slambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://horrordelic.bandcamp.com/album/parallel-obscurity-volume-3",
+        "source_url": "https://music.apple.com/us/album/breakthrough/1872296184?i=1872296193&uo=4",
+        "recording_id": "apple_music:1872296193",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "slambient",
+        "artist": "Ukhu Pacha",
+        "song": "Breakthrough",
+        "recordingUrl": "https://music.apple.com/us/album/breakthrough/1872296184?i=1872296193&uo=4",
+        "recordingId": "apple_music:1872296193",
+        "provider": "apple_music",
+        "appleTrackId": "1872296193",
+        "releaseTitle": "Parallel Obscurity, Vol. 3",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/be/7c/7c/be7c7ca4-21e2-758d-7af4-38aa25952022/mzaf_4923374992446263542.plus.aac.p.m4a",
+        "evidenceUrl": "https://horrordelic.bandcamp.com/album/parallel-obscurity-volume-3",
+        "evidenceLabel": "Parallel Obscurity - Volume 3 • Slambient. Publisher lists Ukhu Pacha - Breakthrough 240 (6:44).",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1872296184",
+        "appleArtistId": "1832057927",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/breakthrough/1872296184",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ukhu Pacha"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:55:03.084Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/be/7c/7c/be7c7ca4-21e2-758d-7af4-38aa25952022/mzaf_4923374992446263542.plus.aac.p.m4a",
+          "sha256": "f24461de00ea7a0a201e8f58cb444ceb15a14ea404e49733032fd64be06c044d",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.013515,
+            "pcmBytes": 10588768
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "809029c233bcf42c530c301b3305a10374e12167f9cb6f00eadab27f3f8e6420",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2835100570030975,
+          "checkedAt": "2026-12-18T04:55:03.084Z",
+          "recordingId": "apple_music:1872296193",
+          "artist": "Ukhu Pacha",
+          "song": "Breakthrough",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/be/7c/7c/be7c7ca4-21e2-758d-7af4-38aa25952022/mzaf_4923374992446263542.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6437a36d1641f6304739943c423784830ebc39edaa5cbf97e3a88b23969797f4",
+          "playbackRate": 3
+        },
+        "metadataSha256": "aefe9c775453a169c29eb82510efe53eb6b76168ca895b29830b12e0b8d56ff5",
+        "publisherSeconds": 404,
+        "publisherSha256": "9e93e27d5b8bcbadcca335b30bd60e1e66c3c71396009b9af273b2f78fa57edd",
+        "publisherTrackUrl": "https://horrordelic.bandcamp.com/track/ukhu-pacha-breakthrough-240",
+        "publisherCredit": "Ukhu Pacha - Breakthrough 240",
+        "publisherTempoText": "240",
+        "publisherBpm": 240
+      }
+    },
+    {
+      "row": {
+        "style": "slambient",
+        "artist": "ParallelOdities",
+        "song": "Rosemary Warriors",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/78/c9/60/78c96025-89a8-9c42-6d67-251f0ac158fe/mzaf_6438122283719854614.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/95/62/86/95628605-31fd-e5fb-f2f5-d5224e01dac5/cover.jpg/600x600bb.jpg",
+        "release_date": "2026-01-24",
+        "duration_sec": "600.0",
+        "artist_genre": "slambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://horrordelic.bandcamp.com/album/parallel-obscurity-volume-3",
+        "source_url": "https://music.apple.com/us/album/rosemary-warriors/1872296184?i=1872296195&uo=4",
+        "recording_id": "apple_music:1872296195",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "slambient",
+        "artist": "ParallelOdities",
+        "song": "Rosemary Warriors",
+        "recordingUrl": "https://music.apple.com/us/album/rosemary-warriors/1872296184?i=1872296195&uo=4",
+        "recordingId": "apple_music:1872296195",
+        "provider": "apple_music",
+        "appleTrackId": "1872296195",
+        "releaseTitle": "Parallel Obscurity, Vol. 3",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/78/c9/60/78c96025-89a8-9c42-6d67-251f0ac158fe/mzaf_6438122283719854614.plus.aac.p.m4a",
+        "evidenceUrl": "https://horrordelic.bandcamp.com/album/parallel-obscurity-volume-3",
+        "evidenceLabel": "Parallel Obscurity - Volume 3 • Slambient. Publisher lists ParallelOdities - Rosemary Warriors 182 (10:00).",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1872296184",
+        "appleArtistId": "1872296196",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/rosemary-warriors/1872296184",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "ParallelOdities"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:55:01.576Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/78/c9/60/78c96025-89a8-9c42-6d67-251f0ac158fe/mzaf_6438122283719854614.plus.aac.p.m4a",
+          "sha256": "f2ecee6b26c1552b66d32d508f94e1e767e9ce0d76e74c0c57143e11042ea3b3",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.001723,
+            "pcmBytes": 10584608
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "809029c233bcf42c530c301b3305a10374e12167f9cb6f00eadab27f3f8e6420",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.113170957968918,
+          "checkedAt": "2026-12-18T04:55:01.576Z",
+          "recordingId": "apple_music:1872296195",
+          "artist": "ParallelOdities",
+          "song": "Rosemary Warriors",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/78/c9/60/78c96025-89a8-9c42-6d67-251f0ac158fe/mzaf_6438122283719854614.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3afbab15a98d6dffc83acfb7665c76a383a345de24136293fa930cd2f199ea7e",
+          "playbackRate": 3
+        },
+        "metadataSha256": "aefe9c775453a169c29eb82510efe53eb6b76168ca895b29830b12e0b8d56ff5",
+        "publisherSeconds": 600,
+        "publisherSha256": "9e93e27d5b8bcbadcca335b30bd60e1e66c3c71396009b9af273b2f78fa57edd",
+        "publisherTrackUrl": "https://horrordelic.bandcamp.com/track/parallelodities-rosemary-warriors-182",
+        "publisherCredit": "ParallelOdities - Rosemary Warriors 182",
+        "publisherTempoText": "182",
+        "publisherBpm": 182
+      }
+    },
+    {
+      "row": {
+        "style": "slambient",
+        "artist": "Koobluda",
+        "song": "PitchShifter",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ad/1e/be/ad1ebe13-8c04-a5e7-7488-dffba95fa48c/mzaf_1207520580979465667.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/95/62/86/95628605-31fd-e5fb-f2f5-d5224e01dac5/cover.jpg/600x600bb.jpg",
+        "release_date": "2026-01-24",
+        "duration_sec": "520.0",
+        "artist_genre": "slambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://horrordelic.bandcamp.com/album/parallel-obscurity-volume-3",
+        "source_url": "https://music.apple.com/us/album/pitchshifter/1872296184?i=1872296200&uo=4",
+        "recording_id": "apple_music:1872296200",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "slambient",
+        "artist": "Koobluda",
+        "song": "PitchShifter",
+        "recordingUrl": "https://music.apple.com/us/album/pitchshifter/1872296184?i=1872296200&uo=4",
+        "recordingId": "apple_music:1872296200",
+        "provider": "apple_music",
+        "appleTrackId": "1872296200",
+        "releaseTitle": "Parallel Obscurity, Vol. 3",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ad/1e/be/ad1ebe13-8c04-a5e7-7488-dffba95fa48c/mzaf_1207520580979465667.plus.aac.p.m4a",
+        "evidenceUrl": "https://horrordelic.bandcamp.com/album/parallel-obscurity-volume-3",
+        "evidenceLabel": "Parallel Obscurity - Volume 3 • Slambient. Publisher lists Koobluda - PitchShifter 173 (8:40).",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1872296184",
+        "appleArtistId": "1825886715",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/pitchshifter/1872296184",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Koobluda"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:55:02.496Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ad/1e/be/ad1ebe13-8c04-a5e7-7488-dffba95fa48c/mzaf_1207520580979465667.plus.aac.p.m4a",
+          "sha256": "d75910979e446d1d3ec40ef1471615264d2b8e41e7a2a63aa60c75c6954a19d1",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.016961,
+            "pcmBytes": 10589984
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "809029c233bcf42c530c301b3305a10374e12167f9cb6f00eadab27f3f8e6420",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2644624980029726,
+          "checkedAt": "2026-12-18T04:55:02.496Z",
+          "recordingId": "apple_music:1872296200",
+          "artist": "Koobluda",
+          "song": "PitchShifter",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ad/1e/be/ad1ebe13-8c04-a5e7-7488-dffba95fa48c/mzaf_1207520580979465667.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "080932acb92e431cb0abc46887941fa007cf336acb20ef15d6f5ae3c92f61062",
+          "playbackRate": 3
+        },
+        "metadataSha256": "aefe9c775453a169c29eb82510efe53eb6b76168ca895b29830b12e0b8d56ff5",
+        "publisherSeconds": 520,
+        "publisherSha256": "9e93e27d5b8bcbadcca335b30bd60e1e66c3c71396009b9af273b2f78fa57edd",
+        "publisherTrackUrl": "https://horrordelic.bandcamp.com/track/koobluda-pitchshifter-173",
+        "publisherCredit": "Koobluda - PitchShifter 173",
+        "publisherTempoText": "173",
+        "publisherBpm": 173
+      }
+    },
+    {
+      "row": {
+        "style": "slambient",
+        "artist": "FabsCore",
+        "song": "Libation -213",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bb/3c/79/bb3c79fc-6b00-a477-8151-4b3563171dc9/mzaf_7796432580100840627.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e7/38/8d/e7388da5-9954-6ad3-5952-ba6460441cdd/663918509753.jpg/600x600bb.jpg",
+        "release_date": "2025-09-20",
+        "duration_sec": "464.225",
+        "artist_genre": "slambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://lucyforestrecords.bandcamp.com/album/va-satan-roots-vol-1",
+        "source_url": "https://music.apple.com/us/album/libation-213/6765753613?i=6765753622&uo=4",
+        "recording_id": "apple_music:6765753622",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "slambient",
+        "artist": "FabsCore",
+        "song": "Libation -213",
+        "recordingUrl": "https://music.apple.com/us/album/libation-213/6765753613?i=6765753622&uo=4",
+        "recordingId": "apple_music:6765753622",
+        "provider": "apple_music",
+        "appleTrackId": "6765753622",
+        "releaseTitle": "Satans Roots Vol-1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bb/3c/79/bb3c79fc-6b00-a477-8151-4b3563171dc9/mzaf_7796432580100840627.plus.aac.p.m4a",
+        "evidenceUrl": "https://lucyforestrecords.bandcamp.com/album/va-satan-roots-vol-1",
+        "evidenceLabel": "VA-SATAN ROOTS-VOL-1 • Slambient. Publisher lists FabsCore - Libation -213Bpm (7:44). Additional artist or participant credit on Biomechanical Lifeforms (also tagged Slambient).",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6765753613",
+        "appleArtistId": "1665311800",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/libation-213/6765753613",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "FabsCore"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:54:54.318Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bb/3c/79/bb3c79fc-6b00-a477-8151-4b3563171dc9/mzaf_7796432580100840627.plus.aac.p.m4a",
+          "sha256": "0d3c70d55e23f1f54580cea8c3e3622eae46c19da882f387d43c341d073f68d1",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "93f49172276788d00929c26ec6b32f3635ea7bbf974b2243b2645c5dc7aa0c0a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3142668400133766,
+          "checkedAt": "2026-12-18T04:54:54.318Z",
+          "recordingId": "apple_music:6765753622",
+          "artist": "FabsCore",
+          "song": "Libation -213",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bb/3c/79/bb3c79fc-6b00-a477-8151-4b3563171dc9/mzaf_7796432580100840627.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4323cf9a355cd0e560ae77301e53928128b3b4bf3247071ab4a1f2765e7cfefc",
+          "playbackRate": 3
+        },
+        "metadataSha256": "dbfd9ba5e7108ff05a8da01d4991d17fdad028a122fba88fe63fc76f7e1d96cb",
+        "publisherSeconds": 464,
+        "publisherSha256": "f2618fb97c9d6bc2b877c1d565bb97f1ccc0fb507694697eec59615e64effe32",
+        "publisherTrackUrl": "https://lucyforestrecords.bandcamp.com/track/fabscore-libation-213bpm",
+        "publisherCredit": "FabsCore - Libation -213Bpm",
+        "publisherTempoText": "213",
+        "corroborationUrl": "https://fabscore.bandcamp.com/album/biomechanical-lifeforms",
+        "corroborationSha256": "dbb0e56a4a5d59716f95ef898c8268b535023d476f2f3c0a5d7e1b197aa3319f",
+        "publisherBpm": 213
       }
     }
   ],

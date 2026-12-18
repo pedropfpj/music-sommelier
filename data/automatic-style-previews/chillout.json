@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "chillout",
-  "checkedAt": "2026-12-18T03:31:02.663Z",
+  "checkedAt": "2026-12-18T05:19:42.874Z",
   "records": [
     {
       "row": {
@@ -2228,6 +2228,1956 @@
           "muted": true,
           "extraPlayCalls": 0,
           "receiptSha256": "1afa21ee0b553cecdd1404718196eceeac916ff8fc65ee05e6610647a6a6f784"
+        },
+        "metadataSha256": "e4ebcf1cc11805c5f53335a96698599dfa104c83a1f67359af4d5979228f15db",
+        "anchorRecordingId": "apple_music:6814505723",
+        "anchorArtistName": "Igaxx",
+        "anchorTrackName": "Something Like Astral"
+      }
+    },
+    {
+      "row": {
+        "style": "chillout",
+        "artist": "Slow Dancing Society",
+        "song": "Before We Wake",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/9c/33/e8/9c33e8d9-84e6-581d-f36e-1ce24bf7a5c7/mzaf_2037551291735299771.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/d3/d2/51/d3d25150-d530-0c82-96a6-7b9daa7b49c8/342837.jpg/600x600bb.jpg",
+        "release_date": "2017-05-10",
+        "duration_sec": "162.717",
+        "artist_genre": "chillout",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/chartreuse/1286844117?i=1286844467&uo=4",
+        "source_url": "https://music.apple.com/us/album/before-we-wake/1286844117?i=1286844124&uo=4",
+        "recording_id": "apple_music:1286844124",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chillout",
+        "artist": "Slow Dancing Society",
+        "song": "Before We Wake",
+        "recordingUrl": "https://music.apple.com/us/album/before-we-wake/1286844117?i=1286844124&uo=4",
+        "recordingId": "apple_music:1286844124",
+        "provider": "apple_music",
+        "appleTrackId": "1286844124",
+        "releaseTitle": "My Blue Heaven",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/9c/33/e8/9c33e8d9-84e6-581d-f36e-1ce24bf7a5c7/mzaf_2037551291735299771.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/chartreuse/1286844117?i=1286844467&uo=4",
+        "evidenceLabel": "My Blue Heaven",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1286844117",
+        "appleArtistId": "204837919",
+        "applePrimaryGenre": "Alternative",
+        "metadataUrl": "https://music.apple.com/us/album/before-we-wake/1286844117",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Slow Dancing Society"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:56:16.605Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/9c/33/e8/9c33e8d9-84e6-581d-f36e-1ce24bf7a5c7/mzaf_2037551291735299771.plus.aac.p.m4a",
+          "sha256": "5dc439e577badd7448d79f9ba61744ddcc1e7232f5eeb0317ca7210dbeb044b7",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f3b12ee07f50aae2ede372f379633b8b27b2e6724bb2e4ef4bcb9b07e6900930",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.216377472984951,
+          "checkedAt": "2026-12-18T04:56:16.605Z",
+          "recordingId": "apple_music:1286844124",
+          "artist": "Slow Dancing Society",
+          "song": "Before We Wake",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/9c/33/e8/9c33e8d9-84e6-581d-f36e-1ce24bf7a5c7/mzaf_2037551291735299771.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1cf49dee8ba1a0a4a3911518ec06f74e413cfe56cdcb91b1d45820a606f4b79c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "cb6d5562754124d993d0834e82847b8b149b768cc2d59a428f251ca0c081df77",
+        "anchorRecordingId": "apple_music:1286844467",
+        "anchorArtistName": "Slow Dancing Society",
+        "anchorTrackName": "Chartreuse"
+      }
+    },
+    {
+      "row": {
+        "style": "chillout",
+        "artist": "Slow Dancing Society",
+        "song": "The Dusty Morning Light",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/e7/b2/62/e7b26274-5c35-85cc-58c8-3962ceea612f/mzaf_5046002408888880781.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/d3/d2/51/d3d25150-d530-0c82-96a6-7b9daa7b49c8/342837.jpg/600x600bb.jpg",
+        "release_date": "2017-05-10",
+        "duration_sec": "450.664",
+        "artist_genre": "chillout",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/chartreuse/1286844117?i=1286844467&uo=4",
+        "source_url": "https://music.apple.com/us/album/the-dusty-morning-light/1286844117?i=1286844125&uo=4",
+        "recording_id": "apple_music:1286844125",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chillout",
+        "artist": "Slow Dancing Society",
+        "song": "The Dusty Morning Light",
+        "recordingUrl": "https://music.apple.com/us/album/the-dusty-morning-light/1286844117?i=1286844125&uo=4",
+        "recordingId": "apple_music:1286844125",
+        "provider": "apple_music",
+        "appleTrackId": "1286844125",
+        "releaseTitle": "My Blue Heaven",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/e7/b2/62/e7b26274-5c35-85cc-58c8-3962ceea612f/mzaf_5046002408888880781.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/chartreuse/1286844117?i=1286844467&uo=4",
+        "evidenceLabel": "My Blue Heaven",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1286844117",
+        "appleArtistId": "204837919",
+        "applePrimaryGenre": "Alternative",
+        "metadataUrl": "https://music.apple.com/us/album/the-dusty-morning-light/1286844117",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Slow Dancing Society"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:35.822Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/e7/b2/62/e7b26274-5c35-85cc-58c8-3962ceea612f/mzaf_5046002408888880781.plus.aac.p.m4a",
+          "sha256": "2cd32b5853c1ef83824e1e3329e609a1855156687b2779676de517d625bff0ca",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f3b12ee07f50aae2ede372f379633b8b27b2e6724bb2e4ef4bcb9b07e6900930",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2302184279922916,
+          "checkedAt": "2026-12-18T05:01:35.822Z",
+          "recordingId": "apple_music:1286844125",
+          "artist": "Slow Dancing Society",
+          "song": "The Dusty Morning Light",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/e7/b2/62/e7b26274-5c35-85cc-58c8-3962ceea612f/mzaf_5046002408888880781.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6c224c2659d7f38d4364cd93788f68cb41a70f9414d55b6d2cf7966ddb4e2d4e",
+          "playbackRate": 3
+        },
+        "metadataSha256": "cb6d5562754124d993d0834e82847b8b149b768cc2d59a428f251ca0c081df77",
+        "anchorRecordingId": "apple_music:1286844467",
+        "anchorArtistName": "Slow Dancing Society",
+        "anchorTrackName": "Chartreuse"
+      }
+    },
+    {
+      "row": {
+        "style": "chillout",
+        "artist": "Slow Dancing Society",
+        "song": "These Are the Best Day of Our Lives",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/fa/d5/09/fad509e7-cbf7-70ef-d97b-88aaa230a426/mzaf_53433723329613848.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/d3/d2/51/d3d25150-d530-0c82-96a6-7b9daa7b49c8/342837.jpg/600x600bb.jpg",
+        "release_date": "2017-05-10",
+        "duration_sec": "265.352",
+        "artist_genre": "chillout",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/chartreuse/1286844117?i=1286844467&uo=4",
+        "source_url": "https://music.apple.com/us/album/these-are-the-best-day-of-our-lives/1286844117?i=1286844127&uo=4",
+        "recording_id": "apple_music:1286844127",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chillout",
+        "artist": "Slow Dancing Society",
+        "song": "These Are the Best Day of Our Lives",
+        "recordingUrl": "https://music.apple.com/us/album/these-are-the-best-day-of-our-lives/1286844117?i=1286844127&uo=4",
+        "recordingId": "apple_music:1286844127",
+        "provider": "apple_music",
+        "appleTrackId": "1286844127",
+        "releaseTitle": "My Blue Heaven",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/fa/d5/09/fad509e7-cbf7-70ef-d97b-88aaa230a426/mzaf_53433723329613848.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/chartreuse/1286844117?i=1286844467&uo=4",
+        "evidenceLabel": "My Blue Heaven",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1286844117",
+        "appleArtistId": "204837919",
+        "applePrimaryGenre": "Alternative",
+        "metadataUrl": "https://music.apple.com/us/album/these-are-the-best-day-of-our-lives/1286844117",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Slow Dancing Society"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:43.810Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/fa/d5/09/fad509e7-cbf7-70ef-d97b-88aaa230a426/mzaf_53433723329613848.plus.aac.p.m4a",
+          "sha256": "aeaf5109be41d9579f06ced19b82935efc3f3743fac3467e5998d0fc473c29a6",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f3b12ee07f50aae2ede372f379633b8b27b2e6724bb2e4ef4bcb9b07e6900930",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.151492114972905,
+          "checkedAt": "2026-12-18T05:05:43.810Z",
+          "recordingId": "apple_music:1286844127",
+          "artist": "Slow Dancing Society",
+          "song": "These Are the Best Day of Our Lives",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/fa/d5/09/fad509e7-cbf7-70ef-d97b-88aaa230a426/mzaf_53433723329613848.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ff060abbc251464e9e8dd7db449d4f31a16bbeaef1ebc6281c25a017ff91a301",
+          "playbackRate": 3
+        },
+        "metadataSha256": "cb6d5562754124d993d0834e82847b8b149b768cc2d59a428f251ca0c081df77",
+        "anchorRecordingId": "apple_music:1286844467",
+        "anchorArtistName": "Slow Dancing Society",
+        "anchorTrackName": "Chartreuse"
+      }
+    },
+    {
+      "row": {
+        "style": "chillout",
+        "artist": "Slow Dancing Society",
+        "song": "Lilacs",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/03/83/a0/0383a0da-7b44-2545-3ede-3d4da70c52d2/mzaf_2779731349911824136.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/d3/d2/51/d3d25150-d530-0c82-96a6-7b9daa7b49c8/342837.jpg/600x600bb.jpg",
+        "release_date": "2017-05-10",
+        "duration_sec": "156.473",
+        "artist_genre": "chillout",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/chartreuse/1286844117?i=1286844467&uo=4",
+        "source_url": "https://music.apple.com/us/album/lilacs/1286844117?i=1286844128&uo=4",
+        "recording_id": "apple_music:1286844128",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chillout",
+        "artist": "Slow Dancing Society",
+        "song": "Lilacs",
+        "recordingUrl": "https://music.apple.com/us/album/lilacs/1286844117?i=1286844128&uo=4",
+        "recordingId": "apple_music:1286844128",
+        "provider": "apple_music",
+        "appleTrackId": "1286844128",
+        "releaseTitle": "My Blue Heaven",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/03/83/a0/0383a0da-7b44-2545-3ede-3d4da70c52d2/mzaf_2779731349911824136.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/chartreuse/1286844117?i=1286844467&uo=4",
+        "evidenceLabel": "My Blue Heaven",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1286844117",
+        "appleArtistId": "204837919",
+        "applePrimaryGenre": "Alternative",
+        "metadataUrl": "https://music.apple.com/us/album/lilacs/1286844117",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Slow Dancing Society"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:09:27.668Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/03/83/a0/0383a0da-7b44-2545-3ede-3d4da70c52d2/mzaf_2779731349911824136.plus.aac.p.m4a",
+          "sha256": "3656433d3f6a42b569f623f0e22ac0b71b896093a268c3ebff3c3033100f55dd",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f3b12ee07f50aae2ede372f379633b8b27b2e6724bb2e4ef4bcb9b07e6900930",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2114293260085636,
+          "checkedAt": "2026-12-18T05:09:27.668Z",
+          "recordingId": "apple_music:1286844128",
+          "artist": "Slow Dancing Society",
+          "song": "Lilacs",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/03/83/a0/0383a0da-7b44-2545-3ede-3d4da70c52d2/mzaf_2779731349911824136.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6086f4c87e8a9256d913392e625ec863dabd0f105da449344a9718533d6bec32",
+          "playbackRate": 3
+        },
+        "metadataSha256": "cb6d5562754124d993d0834e82847b8b149b768cc2d59a428f251ca0c081df77",
+        "anchorRecordingId": "apple_music:1286844467",
+        "anchorArtistName": "Slow Dancing Society",
+        "anchorTrackName": "Chartreuse"
+      }
+    },
+    {
+      "row": {
+        "style": "chillout",
+        "artist": "Slow Dancing Society",
+        "song": "My Blue Heaven",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/ea/f9/2e/eaf92ef1-ea2f-7496-9e7c-4c052609f0d1/mzaf_6771446138234797991.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/d3/d2/51/d3d25150-d530-0c82-96a6-7b9daa7b49c8/342837.jpg/600x600bb.jpg",
+        "release_date": "2017-05-10",
+        "duration_sec": "220.5",
+        "artist_genre": "chillout",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/chartreuse/1286844117?i=1286844467&uo=4",
+        "source_url": "https://music.apple.com/us/album/my-blue-heaven/1286844117?i=1286844129&uo=4",
+        "recording_id": "apple_music:1286844129",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chillout",
+        "artist": "Slow Dancing Society",
+        "song": "My Blue Heaven",
+        "recordingUrl": "https://music.apple.com/us/album/my-blue-heaven/1286844117?i=1286844129&uo=4",
+        "recordingId": "apple_music:1286844129",
+        "provider": "apple_music",
+        "appleTrackId": "1286844129",
+        "releaseTitle": "My Blue Heaven",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/ea/f9/2e/eaf92ef1-ea2f-7496-9e7c-4c052609f0d1/mzaf_6771446138234797991.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/chartreuse/1286844117?i=1286844467&uo=4",
+        "evidenceLabel": "My Blue Heaven",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1286844117",
+        "appleArtistId": "204837919",
+        "applePrimaryGenre": "Alternative",
+        "metadataUrl": "https://music.apple.com/us/album/my-blue-heaven/1286844117",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Slow Dancing Society"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:18.018Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/ea/f9/2e/eaf92ef1-ea2f-7496-9e7c-4c052609f0d1/mzaf_6771446138234797991.plus.aac.p.m4a",
+          "sha256": "4d21cc5ad542c2d73dda87532392d24164cfebb38df878437d4f8d04cff1c464",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f3b12ee07f50aae2ede372f379633b8b27b2e6724bb2e4ef4bcb9b07e6900930",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.161179466031422,
+          "checkedAt": "2026-12-18T05:13:18.018Z",
+          "recordingId": "apple_music:1286844129",
+          "artist": "Slow Dancing Society",
+          "song": "My Blue Heaven",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/ea/f9/2e/eaf92ef1-ea2f-7496-9e7c-4c052609f0d1/mzaf_6771446138234797991.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8ab76a05f520ff0bf1e0b66e43f90cf51db99eb0dc9e4aac347d095e24b63b7f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "cb6d5562754124d993d0834e82847b8b149b768cc2d59a428f251ca0c081df77",
+        "anchorRecordingId": "apple_music:1286844467",
+        "anchorArtistName": "Slow Dancing Society",
+        "anchorTrackName": "Chartreuse"
+      }
+    },
+    {
+      "row": {
+        "style": "chillout",
+        "artist": "Slow Dancing Society",
+        "song": "We Danced As the Evening Sky Faded to Black",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/36/bf/5e/36bf5e4c-dc5c-2260-dd9a-b8e6ac498783/mzaf_2228113187114341287.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/d3/d2/51/d3d25150-d530-0c82-96a6-7b9daa7b49c8/342837.jpg/600x600bb.jpg",
+        "release_date": "2017-05-10",
+        "duration_sec": "229.146",
+        "artist_genre": "chillout",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/chartreuse/1286844117?i=1286844467&uo=4",
+        "source_url": "https://music.apple.com/us/album/we-danced-as-the-evening-sky-faded-to-black/1286844117?i=1286844130&uo=4",
+        "recording_id": "apple_music:1286844130",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chillout",
+        "artist": "Slow Dancing Society",
+        "song": "We Danced As the Evening Sky Faded to Black",
+        "recordingUrl": "https://music.apple.com/us/album/we-danced-as-the-evening-sky-faded-to-black/1286844117?i=1286844130&uo=4",
+        "recordingId": "apple_music:1286844130",
+        "provider": "apple_music",
+        "appleTrackId": "1286844130",
+        "releaseTitle": "My Blue Heaven",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/36/bf/5e/36bf5e4c-dc5c-2260-dd9a-b8e6ac498783/mzaf_2228113187114341287.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/chartreuse/1286844117?i=1286844467&uo=4",
+        "evidenceLabel": "My Blue Heaven",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1286844117",
+        "appleArtistId": "204837919",
+        "applePrimaryGenre": "Alternative",
+        "metadataUrl": "https://music.apple.com/us/album/we-danced-as-the-evening-sky-faded-to-black/1286844117",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Slow Dancing Society"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:15:08.152Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/36/bf/5e/36bf5e4c-dc5c-2260-dd9a-b8e6ac498783/mzaf_2228113187114341287.plus.aac.p.m4a",
+          "sha256": "287622efa801b44868f4a17a8199c76c7b925820655cf44d2f9516c09fa3a24d",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f3b12ee07f50aae2ede372f379633b8b27b2e6724bb2e4ef4bcb9b07e6900930",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3336824269761767,
+          "checkedAt": "2026-12-18T05:15:08.152Z",
+          "recordingId": "apple_music:1286844130",
+          "artist": "Slow Dancing Society",
+          "song": "We Danced As the Evening Sky Faded to Black",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/36/bf/5e/36bf5e4c-dc5c-2260-dd9a-b8e6ac498783/mzaf_2228113187114341287.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a5d0e0365c76fa7143217ae9aee92328e276bbc796c9ac6c7c45e9dd1309b181",
+          "playbackRate": 3
+        },
+        "metadataSha256": "cb6d5562754124d993d0834e82847b8b149b768cc2d59a428f251ca0c081df77",
+        "anchorRecordingId": "apple_music:1286844467",
+        "anchorArtistName": "Slow Dancing Society",
+        "anchorTrackName": "Chartreuse"
+      }
+    },
+    {
+      "row": {
+        "style": "chillout",
+        "artist": "Slow Dancing Society",
+        "song": "Remember, Love?",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/be/6f/9f/be6f9f0a-835d-c1ab-ff58-da6af21b0a8d/mzaf_1330439874670568803.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/d3/d2/51/d3d25150-d530-0c82-96a6-7b9daa7b49c8/342837.jpg/600x600bb.jpg",
+        "release_date": "2017-05-10",
+        "duration_sec": "156.003",
+        "artist_genre": "chillout",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/chartreuse/1286844117?i=1286844467&uo=4",
+        "source_url": "https://music.apple.com/us/album/remember-love/1286844117?i=1286844461&uo=4",
+        "recording_id": "apple_music:1286844461",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chillout",
+        "artist": "Slow Dancing Society",
+        "song": "Remember, Love?",
+        "recordingUrl": "https://music.apple.com/us/album/remember-love/1286844117?i=1286844461&uo=4",
+        "recordingId": "apple_music:1286844461",
+        "provider": "apple_music",
+        "appleTrackId": "1286844461",
+        "releaseTitle": "My Blue Heaven",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/be/6f/9f/be6f9f0a-835d-c1ab-ff58-da6af21b0a8d/mzaf_1330439874670568803.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/chartreuse/1286844117?i=1286844467&uo=4",
+        "evidenceLabel": "My Blue Heaven",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1286844117",
+        "appleArtistId": "204837919",
+        "applePrimaryGenre": "Alternative",
+        "metadataUrl": "https://music.apple.com/us/album/remember-love/1286844117",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Slow Dancing Society"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:16:42.108Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/be/6f/9f/be6f9f0a-835d-c1ab-ff58-da6af21b0a8d/mzaf_1330439874670568803.plus.aac.p.m4a",
+          "sha256": "433765d4c33ce5a66c1cfc2027897cfcbe7101eb574969286bd8baad4bf5bade",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f3b12ee07f50aae2ede372f379633b8b27b2e6724bb2e4ef4bcb9b07e6900930",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1341898039915184,
+          "checkedAt": "2026-12-18T05:16:42.108Z",
+          "recordingId": "apple_music:1286844461",
+          "artist": "Slow Dancing Society",
+          "song": "Remember, Love?",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/be/6f/9f/be6f9f0a-835d-c1ab-ff58-da6af21b0a8d/mzaf_1330439874670568803.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "338c73ee635445ddfacbe13b41fd75650c6223daf976fa65dee31f1bbbedc938",
+          "playbackRate": 3
+        },
+        "metadataSha256": "cb6d5562754124d993d0834e82847b8b149b768cc2d59a428f251ca0c081df77",
+        "anchorRecordingId": "apple_music:1286844467",
+        "anchorArtistName": "Slow Dancing Society",
+        "anchorTrackName": "Chartreuse"
+      }
+    },
+    {
+      "row": {
+        "style": "chillout",
+        "artist": "Slow Dancing Society",
+        "song": "As Night Takes the Day",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/b2/68/8d/b2688dd8-32d6-97d2-3bc3-cd0f11a373c0/mzaf_5906203127865817932.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/d3/d2/51/d3d25150-d530-0c82-96a6-7b9daa7b49c8/342837.jpg/600x600bb.jpg",
+        "release_date": "2017-05-10",
+        "duration_sec": "178.625",
+        "artist_genre": "chillout",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/chartreuse/1286844117?i=1286844467&uo=4",
+        "source_url": "https://music.apple.com/us/album/as-night-takes-the-day/1286844117?i=1286844462&uo=4",
+        "recording_id": "apple_music:1286844462",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chillout",
+        "artist": "Slow Dancing Society",
+        "song": "As Night Takes the Day",
+        "recordingUrl": "https://music.apple.com/us/album/as-night-takes-the-day/1286844117?i=1286844462&uo=4",
+        "recordingId": "apple_music:1286844462",
+        "provider": "apple_music",
+        "appleTrackId": "1286844462",
+        "releaseTitle": "My Blue Heaven",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/b2/68/8d/b2688dd8-32d6-97d2-3bc3-cd0f11a373c0/mzaf_5906203127865817932.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/chartreuse/1286844117?i=1286844467&uo=4",
+        "evidenceLabel": "My Blue Heaven",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1286844117",
+        "appleArtistId": "204837919",
+        "applePrimaryGenre": "Alternative",
+        "metadataUrl": "https://music.apple.com/us/album/as-night-takes-the-day/1286844117",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Slow Dancing Society"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:18:09.064Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/b2/68/8d/b2688dd8-32d6-97d2-3bc3-cd0f11a373c0/mzaf_5906203127865817932.plus.aac.p.m4a",
+          "sha256": "49efbfa852d5426b1b5ebf1765acf6d9e9212d5e19f471c1b00f15795645a3b7",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f3b12ee07f50aae2ede372f379633b8b27b2e6724bb2e4ef4bcb9b07e6900930",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2696305119887508,
+          "checkedAt": "2026-12-18T05:18:09.064Z",
+          "recordingId": "apple_music:1286844462",
+          "artist": "Slow Dancing Society",
+          "song": "As Night Takes the Day",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/b2/68/8d/b2688dd8-32d6-97d2-3bc3-cd0f11a373c0/mzaf_5906203127865817932.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b25066f8cb1ff8fd9752f3ae1d3987e290bfc3b6462236b050e7201813d63cec",
+          "playbackRate": 3
+        },
+        "metadataSha256": "cb6d5562754124d993d0834e82847b8b149b768cc2d59a428f251ca0c081df77",
+        "anchorRecordingId": "apple_music:1286844467",
+        "anchorArtistName": "Slow Dancing Society",
+        "anchorTrackName": "Chartreuse"
+      }
+    },
+    {
+      "row": {
+        "style": "chillout",
+        "artist": "Slow Dancing Society",
+        "song": "Do You Want to Get Out of Here?",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/f8/22/2d/f8222d43-71f1-80ee-d280-e360c102d55d/mzaf_5681847671728174668.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/d3/d2/51/d3d25150-d530-0c82-96a6-7b9daa7b49c8/342837.jpg/600x600bb.jpg",
+        "release_date": "2017-05-10",
+        "duration_sec": "175.595",
+        "artist_genre": "chillout",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/chartreuse/1286844117?i=1286844467&uo=4",
+        "source_url": "https://music.apple.com/us/album/do-you-want-to-get-out-of-here/1286844117?i=1286844464&uo=4",
+        "recording_id": "apple_music:1286844464",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chillout",
+        "artist": "Slow Dancing Society",
+        "song": "Do You Want to Get Out of Here?",
+        "recordingUrl": "https://music.apple.com/us/album/do-you-want-to-get-out-of-here/1286844117?i=1286844464&uo=4",
+        "recordingId": "apple_music:1286844464",
+        "provider": "apple_music",
+        "appleTrackId": "1286844464",
+        "releaseTitle": "My Blue Heaven",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/f8/22/2d/f8222d43-71f1-80ee-d280-e360c102d55d/mzaf_5681847671728174668.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/chartreuse/1286844117?i=1286844467&uo=4",
+        "evidenceLabel": "My Blue Heaven",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1286844117",
+        "appleArtistId": "204837919",
+        "applePrimaryGenre": "Alternative",
+        "metadataUrl": "https://music.apple.com/us/album/do-you-want-to-get-out-of-here/1286844117",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Slow Dancing Society"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:19:02.605Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/f8/22/2d/f8222d43-71f1-80ee-d280-e360c102d55d/mzaf_5681847671728174668.plus.aac.p.m4a",
+          "sha256": "c1439daf65d116a5bf8a0ae1ddee4a925356468ad599ff215216dc8903a49104",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f3b12ee07f50aae2ede372f379633b8b27b2e6724bb2e4ef4bcb9b07e6900930",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3777415600212612,
+          "checkedAt": "2026-12-18T05:19:02.605Z",
+          "recordingId": "apple_music:1286844464",
+          "artist": "Slow Dancing Society",
+          "song": "Do You Want to Get Out of Here?",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/f8/22/2d/f8222d43-71f1-80ee-d280-e360c102d55d/mzaf_5681847671728174668.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "574fb6d6915fde7d68b867307d3642840c71c99a85a9a6f87d00b621b474fb59",
+          "playbackRate": 3
+        },
+        "metadataSha256": "cb6d5562754124d993d0834e82847b8b149b768cc2d59a428f251ca0c081df77",
+        "anchorRecordingId": "apple_music:1286844467",
+        "anchorArtistName": "Slow Dancing Society",
+        "anchorTrackName": "Chartreuse"
+      }
+    },
+    {
+      "row": {
+        "style": "chillout",
+        "artist": "Washed Out",
+        "song": "Hold Out",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/48/a4/b7/48a4b733-ec94-1c24-0b76-c22a00c1862e/mzaf_6025995246835082326.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/46/a3/6d/46a36de6-78a0-48c4-7774-16eb51e86acf/680750887092_cover.jpg/600x600bb.jpg",
+        "release_date": "2009-09-08",
+        "duration_sec": "208.507",
+        "artist_genre": "chillout",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/feel-it-all-around/1454724519?i=1454724533&uo=4",
+        "source_url": "https://music.apple.com/us/album/hold-out/1454724519?i=1454724532&uo=4",
+        "recording_id": "apple_music:1454724532",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chillout",
+        "artist": "Washed Out",
+        "song": "Hold Out",
+        "recordingUrl": "https://music.apple.com/us/album/hold-out/1454724519?i=1454724532&uo=4",
+        "recordingId": "apple_music:1454724532",
+        "provider": "apple_music",
+        "appleTrackId": "1454724532",
+        "releaseTitle": "Life of Leisure - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/48/a4/b7/48a4b733-ec94-1c24-0b76-c22a00c1862e/mzaf_6025995246835082326.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/feel-it-all-around/1454724519?i=1454724533&uo=4",
+        "evidenceLabel": "Life of Leisure - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1454724519",
+        "appleArtistId": "330169462",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/hold-out/1454724519",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Washed Out"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:56:14.561Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/48/a4/b7/48a4b733-ec94-1c24-0b76-c22a00c1862e/mzaf_6025995246835082326.plus.aac.p.m4a",
+          "sha256": "9a1853f59cea6cb7bbe610520e04ae15dca4d4a699817cf0c4bce4b2a9878774",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a94e0f9434f0dafcc9750892806b15e7d0a442b14249a2659cfcc686382a663a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.206671013962706,
+          "checkedAt": "2026-12-18T04:56:14.561Z",
+          "recordingId": "apple_music:1454724532",
+          "artist": "Washed Out",
+          "song": "Hold Out",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/48/a4/b7/48a4b733-ec94-1c24-0b76-c22a00c1862e/mzaf_6025995246835082326.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "68b299970f4f08dbd12c56ec09c194e1d398ea46586102b22b2d777ae56affa2",
+          "playbackRate": 3
+        },
+        "metadataSha256": "655320bf8ed75f928c16a086f87e27b3e7a143c368d8cfc403b1813fd9251d65",
+        "anchorRecordingId": "apple_music:1454724533",
+        "anchorArtistName": "Washed Out",
+        "anchorTrackName": "Feel It All Around"
+      }
+    },
+    {
+      "row": {
+        "style": "chillout",
+        "artist": "Washed Out",
+        "song": "You'll See It",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3d/a8/30/3da830eb-977e-f639-528d-61f0c34aec78/mzaf_15046700416168817569.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/46/a3/6d/46a36de6-78a0-48c4-7774-16eb51e86acf/680750887092_cover.jpg/600x600bb.jpg",
+        "release_date": "2009-09-08",
+        "duration_sec": "173.747",
+        "artist_genre": "chillout",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/feel-it-all-around/1454724519?i=1454724533&uo=4",
+        "source_url": "https://music.apple.com/us/album/youll-see-it/1454724519?i=1454724656&uo=4",
+        "recording_id": "apple_music:1454724656",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chillout",
+        "artist": "Washed Out",
+        "song": "You'll See It",
+        "recordingUrl": "https://music.apple.com/us/album/youll-see-it/1454724519?i=1454724656&uo=4",
+        "recordingId": "apple_music:1454724656",
+        "provider": "apple_music",
+        "appleTrackId": "1454724656",
+        "releaseTitle": "Life of Leisure - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3d/a8/30/3da830eb-977e-f639-528d-61f0c34aec78/mzaf_15046700416168817569.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/feel-it-all-around/1454724519?i=1454724533&uo=4",
+        "evidenceLabel": "Life of Leisure - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1454724519",
+        "appleArtistId": "330169462",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/youll-see-it/1454724519",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Washed Out"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:38.273Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3d/a8/30/3da830eb-977e-f639-528d-61f0c34aec78/mzaf_15046700416168817569.plus.aac.p.m4a",
+          "sha256": "9c591eb4d0dbfe2386892fd0d0f8b4d5447da34e65d284a426ee4dff31da3107",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a94e0f9434f0dafcc9750892806b15e7d0a442b14249a2659cfcc686382a663a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.408177312994361,
+          "checkedAt": "2026-12-18T05:01:38.273Z",
+          "recordingId": "apple_music:1454724656",
+          "artist": "Washed Out",
+          "song": "You'll See It",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3d/a8/30/3da830eb-977e-f639-528d-61f0c34aec78/mzaf_15046700416168817569.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e6f464ec801a6ee641499c8f9780d46c3b29d3e423107ddf2328e9efbc7a5e0f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "655320bf8ed75f928c16a086f87e27b3e7a143c368d8cfc403b1813fd9251d65",
+        "anchorRecordingId": "apple_music:1454724533",
+        "anchorArtistName": "Washed Out",
+        "anchorTrackName": "Feel It All Around"
+      }
+    },
+    {
+      "row": {
+        "style": "chillout",
+        "artist": "Chidori",
+        "song": "Chillout",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/67/d8/90/67d8907b-5618-92b7-2eb4-8c4eb19da954/mzaf_12298349830182906892.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9e/76/08/9e7608c3-23f8-149e-99c0-4f15345ab224/1963622493409_cover.jpg/600x600bb.jpg",
+        "release_date": "2024-09-02",
+        "duration_sec": "128.278",
+        "artist_genre": "chillout",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/chillout/1765403825",
+        "source_url": "https://music.apple.com/us/album/chillout/1765403825?i=1765403826&uo=4",
+        "recording_id": "apple_music:1765403826",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chillout",
+        "artist": "Chidori",
+        "song": "Chillout",
+        "recordingUrl": "https://music.apple.com/us/album/chillout/1765403825?i=1765403826&uo=4",
+        "recordingId": "apple_music:1765403826",
+        "provider": "apple_music",
+        "appleTrackId": "1765403826",
+        "releaseTitle": "Chillout - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/67/d8/90/67d8907b-5618-92b7-2eb4-8c4eb19da954/mzaf_12298349830182906892.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/chillout/1765403825",
+        "evidenceLabel": "Apple Music · Chillout - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1765403825",
+        "appleArtistId": "1730002887",
+        "applePrimaryGenre": "Instrumental",
+        "metadataUrl": "https://music.apple.com/us/album/chillout/1765403825",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Chidori"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:05.459Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/67/d8/90/67d8907b-5618-92b7-2eb4-8c4eb19da954/mzaf_12298349830182906892.plus.aac.p.m4a",
+          "sha256": "c24acec99850855aca152b48ca51e35ee38f2fb3b2758214f9027a8114db49d4",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1b999c27d60fe637cf970da52ee32929b93b4804441013f4057f6e371d82017e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.823457003984337,
+          "checkedAt": "2026-12-18T05:01:05.459Z",
+          "recordingId": "apple_music:1765403826",
+          "artist": "Chidori",
+          "song": "Chillout",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/67/d8/90/67d8907b-5618-92b7-2eb4-8c4eb19da954/mzaf_12298349830182906892.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c474e0cae92a458a94d0e600331158f5465b078e8b1ffcfcd60598f210a2a7f5",
+          "playbackRate": 3
+        },
+        "metadataSha256": "8521980dd1a78b61e36f6075016fc8fbe2ad2dc6a7e9f2162005c59e5801b447"
+      }
+    },
+    {
+      "row": {
+        "style": "chillout",
+        "artist": "Sync24",
+        "song": "Skogsrået",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/09/38/93/093893cb-c578-ac53-403d-70ae76ce7052/mzaf_14302887280278310150.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/90/3e/de/903ede5b-4bdb-e095-fd6f-17be4db79dba/0634240351228_cover.jpg/600x600bb.jpg",
+        "release_date": "2025-07-07",
+        "duration_sec": "336.0",
+        "artist_genre": "chillout",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/bioluminescent-creatures/1820114291?i=1820114294&uo=4",
+        "source_url": "https://music.apple.com/us/album/skogsr%C3%A5et/1820114291?i=1820114298&uo=4",
+        "recording_id": "apple_music:1820114298",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chillout",
+        "artist": "Sync24",
+        "song": "Skogsrået",
+        "recordingUrl": "https://music.apple.com/us/album/skogsr%C3%A5et/1820114291?i=1820114298&uo=4",
+        "recordingId": "apple_music:1820114298",
+        "provider": "apple_music",
+        "appleTrackId": "1820114298",
+        "releaseTitle": "Hope",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/09/38/93/093893cb-c578-ac53-403d-70ae76ce7052/mzaf_14302887280278310150.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/bioluminescent-creatures/1820114291?i=1820114294&uo=4",
+        "evidenceLabel": "Hope",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1820114291",
+        "appleArtistId": "129465816",
+        "applePrimaryGenre": "Ambient",
+        "metadataUrl": "https://music.apple.com/us/album/skogsr%C3%A5et/1820114291",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sync24"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:56:40.931Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/09/38/93/093893cb-c578-ac53-403d-70ae76ce7052/mzaf_14302887280278310150.plus.aac.p.m4a",
+          "sha256": "b1fe2a7249e9654eccfb79904eb15e1b1c1963d66ed4c784bc8e5cef0b65e7cf",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0b3e834db07ce21aac7f9472cbd2d75a8be8e4d773fa784f56189fa48930f894",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3200211110188826,
+          "checkedAt": "2026-12-18T04:56:40.931Z",
+          "recordingId": "apple_music:1820114298",
+          "artist": "Sync24",
+          "song": "Skogsrået",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/09/38/93/093893cb-c578-ac53-403d-70ae76ce7052/mzaf_14302887280278310150.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "448133f584d09795af720f5a91109e9b46ce21d71c76e2ec9772b40497f5fa42",
+          "playbackRate": 3
+        },
+        "metadataSha256": "a34cedae66f62b0e19b2c7ace53e22f0d0e1edd9458ed183c341083b94d8d5ef",
+        "anchorRecordingId": "apple_music:1820114294",
+        "anchorArtistName": "Sync24",
+        "anchorTrackName": "Bioluminescent Creatures"
+      }
+    },
+    {
+      "row": {
+        "style": "chillout",
+        "artist": "Sync24",
+        "song": "Breathe",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3d/ef/6f/3def6f00-17a2-713d-757b-163b6b4cb146/mzaf_17429301030935973012.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/90/3e/de/903ede5b-4bdb-e095-fd6f-17be4db79dba/0634240351228_cover.jpg/600x600bb.jpg",
+        "release_date": "2025-07-07",
+        "duration_sec": "471.867",
+        "artist_genre": "chillout",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/bioluminescent-creatures/1820114291?i=1820114294&uo=4",
+        "source_url": "https://music.apple.com/us/album/breathe/1820114291?i=1820114325&uo=4",
+        "recording_id": "apple_music:1820114325",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chillout",
+        "artist": "Sync24",
+        "song": "Breathe",
+        "recordingUrl": "https://music.apple.com/us/album/breathe/1820114291?i=1820114325&uo=4",
+        "recordingId": "apple_music:1820114325",
+        "provider": "apple_music",
+        "appleTrackId": "1820114325",
+        "releaseTitle": "Hope",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3d/ef/6f/3def6f00-17a2-713d-757b-163b6b4cb146/mzaf_17429301030935973012.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/bioluminescent-creatures/1820114291?i=1820114294&uo=4",
+        "evidenceLabel": "Hope",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1820114291",
+        "appleArtistId": "129465816",
+        "applePrimaryGenre": "Ambient",
+        "metadataUrl": "https://music.apple.com/us/album/breathe/1820114291",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sync24"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:42.564Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3d/ef/6f/3def6f00-17a2-713d-757b-163b6b4cb146/mzaf_17429301030935973012.plus.aac.p.m4a",
+          "sha256": "c63f8e4ff45ef9445b517fdf3809249914d19deb3e023f95dd082fb572fec3a3",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0b3e834db07ce21aac7f9472cbd2d75a8be8e4d773fa784f56189fa48930f894",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2141590359983927,
+          "checkedAt": "2026-12-18T05:01:42.564Z",
+          "recordingId": "apple_music:1820114325",
+          "artist": "Sync24",
+          "song": "Breathe",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3d/ef/6f/3def6f00-17a2-713d-757b-163b6b4cb146/mzaf_17429301030935973012.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9d32defb8866a5d0e07c676b98d25c41e7823063c4fbaac78e3b44b9c1e92d13",
+          "playbackRate": 3
+        },
+        "metadataSha256": "a34cedae66f62b0e19b2c7ace53e22f0d0e1edd9458ed183c341083b94d8d5ef",
+        "anchorRecordingId": "apple_music:1820114294",
+        "anchorArtistName": "Sync24",
+        "anchorTrackName": "Bioluminescent Creatures"
+      }
+    },
+    {
+      "row": {
+        "style": "chillout",
+        "artist": "Sync24",
+        "song": "March of the Woodland Critters",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/21/02/0c/21020ce6-e7ff-d0e1-6840-66904d88aa0e/mzaf_10992273074383940126.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/90/3e/de/903ede5b-4bdb-e095-fd6f-17be4db79dba/0634240351228_cover.jpg/600x600bb.jpg",
+        "release_date": "2025-07-07",
+        "duration_sec": "259.979",
+        "artist_genre": "chillout",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/bioluminescent-creatures/1820114291?i=1820114294&uo=4",
+        "source_url": "https://music.apple.com/us/album/march-of-the-woodland-critters/1820114291?i=1820114338&uo=4",
+        "recording_id": "apple_music:1820114338",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chillout",
+        "artist": "Sync24",
+        "song": "March of the Woodland Critters",
+        "recordingUrl": "https://music.apple.com/us/album/march-of-the-woodland-critters/1820114291?i=1820114338&uo=4",
+        "recordingId": "apple_music:1820114338",
+        "provider": "apple_music",
+        "appleTrackId": "1820114338",
+        "releaseTitle": "Hope",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/21/02/0c/21020ce6-e7ff-d0e1-6840-66904d88aa0e/mzaf_10992273074383940126.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/bioluminescent-creatures/1820114291?i=1820114294&uo=4",
+        "evidenceLabel": "Hope",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1820114291",
+        "appleArtistId": "129465816",
+        "applePrimaryGenre": "Ambient",
+        "metadataUrl": "https://music.apple.com/us/album/march-of-the-woodland-critters/1820114291",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sync24"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:49.570Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/21/02/0c/21020ce6-e7ff-d0e1-6840-66904d88aa0e/mzaf_10992273074383940126.plus.aac.p.m4a",
+          "sha256": "8546535ee365dccbb7dfe059be290191c39a0d2089634ab14a8d742509087b8d",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0b3e834db07ce21aac7f9472cbd2d75a8be8e4d773fa784f56189fa48930f894",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.310237303997696,
+          "checkedAt": "2026-12-18T05:05:49.570Z",
+          "recordingId": "apple_music:1820114338",
+          "artist": "Sync24",
+          "song": "March of the Woodland Critters",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/21/02/0c/21020ce6-e7ff-d0e1-6840-66904d88aa0e/mzaf_10992273074383940126.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "30e68a3e062cba2fb991ed7c856e973e48def2a84cb988f776ba8ccb6d3c007f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "a34cedae66f62b0e19b2c7ace53e22f0d0e1edd9458ed183c341083b94d8d5ef",
+        "anchorRecordingId": "apple_music:1820114294",
+        "anchorArtistName": "Sync24",
+        "anchorTrackName": "Bioluminescent Creatures"
+      }
+    },
+    {
+      "row": {
+        "style": "chillout",
+        "artist": "Sync24",
+        "song": "Transcend Back to Nature",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3e/31/7e/3e317e91-b426-4876-7032-c58a83872c19/mzaf_14685598906692403300.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/90/3e/de/903ede5b-4bdb-e095-fd6f-17be4db79dba/0634240351228_cover.jpg/600x600bb.jpg",
+        "release_date": "2025-07-07",
+        "duration_sec": "441.807",
+        "artist_genre": "chillout",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/bioluminescent-creatures/1820114291?i=1820114294&uo=4",
+        "source_url": "https://music.apple.com/us/album/transcend-back-to-nature/1820114291?i=1820114345&uo=4",
+        "recording_id": "apple_music:1820114345",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chillout",
+        "artist": "Sync24",
+        "song": "Transcend Back to Nature",
+        "recordingUrl": "https://music.apple.com/us/album/transcend-back-to-nature/1820114291?i=1820114345&uo=4",
+        "recordingId": "apple_music:1820114345",
+        "provider": "apple_music",
+        "appleTrackId": "1820114345",
+        "releaseTitle": "Hope",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3e/31/7e/3e317e91-b426-4876-7032-c58a83872c19/mzaf_14685598906692403300.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/bioluminescent-creatures/1820114291?i=1820114294&uo=4",
+        "evidenceLabel": "Hope",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1820114291",
+        "appleArtistId": "129465816",
+        "applePrimaryGenre": "Ambient",
+        "metadataUrl": "https://music.apple.com/us/album/transcend-back-to-nature/1820114291",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sync24"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:09:37.870Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3e/31/7e/3e317e91-b426-4876-7032-c58a83872c19/mzaf_14685598906692403300.plus.aac.p.m4a",
+          "sha256": "9129ccca5c85857f305fad5730d224bb461cd0cf628569bfa2e84487bcd8b075",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0b3e834db07ce21aac7f9472cbd2d75a8be8e4d773fa784f56189fa48930f894",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.4341766869923127,
+          "checkedAt": "2026-12-18T05:09:37.870Z",
+          "recordingId": "apple_music:1820114345",
+          "artist": "Sync24",
+          "song": "Transcend Back to Nature",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3e/31/7e/3e317e91-b426-4876-7032-c58a83872c19/mzaf_14685598906692403300.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9cc8f54c343f052b2857934d1c69e966e298c82be7edb3bffc3b3c22d0cef00c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "a34cedae66f62b0e19b2c7ace53e22f0d0e1edd9458ed183c341083b94d8d5ef",
+        "anchorRecordingId": "apple_music:1820114294",
+        "anchorArtistName": "Sync24",
+        "anchorTrackName": "Bioluminescent Creatures"
+      }
+    },
+    {
+      "row": {
+        "style": "chillout",
+        "artist": "Boards of Canada",
+        "song": "Somewhere Right Now In The Future",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a4/be/8f/a4be8fdf-be5d-46c1-79d2-2e570cf639af/mzaf_2519028745466156265.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/18/f7/ee/18f7ee40-b891-3d7f-e0b3-e4e2470cbdac/5056818808906.png/600x600bb.jpg",
+        "release_date": "2026-05-29",
+        "duration_sec": "146.715",
+        "artist_genre": "chillout",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/the-word-becomes-flesh/1890015523?i=1890015653&uo=4",
+        "source_url": "https://music.apple.com/us/album/somewhere-right-now-in-the-future/1890015523?i=1890015529&uo=4",
+        "recording_id": "apple_music:1890015529",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chillout",
+        "artist": "Boards of Canada",
+        "song": "Somewhere Right Now In The Future",
+        "recordingUrl": "https://music.apple.com/us/album/somewhere-right-now-in-the-future/1890015523?i=1890015529&uo=4",
+        "recordingId": "apple_music:1890015529",
+        "provider": "apple_music",
+        "appleTrackId": "1890015529",
+        "releaseTitle": "Inferno",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a4/be/8f/a4be8fdf-be5d-46c1-79d2-2e570cf639af/mzaf_2519028745466156265.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/the-word-becomes-flesh/1890015523?i=1890015653&uo=4",
+        "evidenceLabel": "Inferno",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1890015523",
+        "appleArtistId": "2989314",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/somewhere-right-now-in-the-future/1890015523",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Boards of Canada"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:18:59.136Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a4/be/8f/a4be8fdf-be5d-46c1-79d2-2e570cf639af/mzaf_2519028745466156265.plus.aac.p.m4a",
+          "sha256": "20eb90eab16e460717d98abe05089fbacf869fa2d3805968eaadbd0566419899",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f69a7a1a432583a35bf4c67c9b0cd72ac64a9ac687865cecca14a50e4c293116",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2110872630268137,
+          "checkedAt": "2026-12-18T05:18:59.136Z",
+          "recordingId": "apple_music:1890015529",
+          "artist": "Boards of Canada",
+          "song": "Somewhere Right Now In The Future",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a4/be/8f/a4be8fdf-be5d-46c1-79d2-2e570cf639af/mzaf_2519028745466156265.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "124a2373fed83282a46bcdb3e387d7ca593b84dc1a298bd040f42e2f014ed82b",
+          "playbackRate": 3
+        },
+        "metadataSha256": "852b8d9f3a43d737c1160001d2f654f6666cd94f7681e2373935a79aa9c85157",
+        "anchorRecordingId": "apple_music:1890015653",
+        "anchorArtistName": "Boards of Canada",
+        "anchorTrackName": "The Word Becomes Flesh"
+      }
+    },
+    {
+      "row": {
+        "style": "chillout",
+        "artist": "Boards of Canada",
+        "song": "Naraka",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1b/56/7e/1b567e99-f870-4f25-6749-1dc5fcf5628b/mzaf_16571587996324998554.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/18/f7/ee/18f7ee40-b891-3d7f-e0b3-e4e2470cbdac/5056818808906.png/600x600bb.jpg",
+        "release_date": "2026-05-29",
+        "duration_sec": "301.238",
+        "artist_genre": "chillout",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/the-word-becomes-flesh/1890015523?i=1890015653&uo=4",
+        "source_url": "https://music.apple.com/us/album/naraka/1890015523?i=1890015530&uo=4",
+        "recording_id": "apple_music:1890015530",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chillout",
+        "artist": "Boards of Canada",
+        "song": "Naraka",
+        "recordingUrl": "https://music.apple.com/us/album/naraka/1890015523?i=1890015530&uo=4",
+        "recordingId": "apple_music:1890015530",
+        "provider": "apple_music",
+        "appleTrackId": "1890015530",
+        "releaseTitle": "Inferno",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1b/56/7e/1b567e99-f870-4f25-6749-1dc5fcf5628b/mzaf_16571587996324998554.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/the-word-becomes-flesh/1890015523?i=1890015653&uo=4",
+        "evidenceLabel": "Inferno",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1890015523",
+        "appleArtistId": "2989314",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/naraka/1890015523",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Boards of Canada"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:19:42.874Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1b/56/7e/1b567e99-f870-4f25-6749-1dc5fcf5628b/mzaf_16571587996324998554.plus.aac.p.m4a",
+          "sha256": "8ea9606982f552914aa2ad20aebf4e664674fdefd437f41401bca653eb55d00c",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f69a7a1a432583a35bf4c67c9b0cd72ac64a9ac687865cecca14a50e4c293116",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.401567969996594,
+          "checkedAt": "2026-12-18T05:19:42.874Z",
+          "recordingId": "apple_music:1890015530",
+          "artist": "Boards of Canada",
+          "song": "Naraka",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1b/56/7e/1b567e99-f870-4f25-6749-1dc5fcf5628b/mzaf_16571587996324998554.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "454942ce977f73cf111ccabeb5022b3624daf945cd6cfee7b28b49629be7bc52",
+          "playbackRate": 3
+        },
+        "metadataSha256": "852b8d9f3a43d737c1160001d2f654f6666cd94f7681e2373935a79aa9c85157",
+        "anchorRecordingId": "apple_music:1890015653",
+        "anchorArtistName": "Boards of Canada",
+        "anchorTrackName": "The Word Becomes Flesh"
+      }
+    },
+    {
+      "row": {
+        "style": "chillout",
+        "artist": "Igaxx",
+        "song": "Air To Spare",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4f/55/01/4f5501bd-3fc0-c757-1449-04453dfa6ab3/mzaf_406697555696277506.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fc/1e/b9/fc1eb983-43bb-e5cd-d4ba-55e76fcd0548/8718723330725.jpg/600x600bb.jpg",
+        "release_date": "2026-10-23",
+        "duration_sec": "248.25",
+        "artist_genre": "chillout",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/something-like-astral/6814505721?i=6814505723&uo=4",
+        "source_url": "https://music.apple.com/us/album/air-to-spare/6814505721?i=6814505729&uo=4",
+        "recording_id": "apple_music:6814505729",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chillout",
+        "artist": "Igaxx",
+        "song": "Air To Spare",
+        "recordingUrl": "https://music.apple.com/us/album/air-to-spare/6814505721?i=6814505729&uo=4",
+        "recordingId": "apple_music:6814505729",
+        "provider": "apple_music",
+        "appleTrackId": "6814505729",
+        "releaseTitle": "New Lights",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4f/55/01/4f5501bd-3fc0-c757-1449-04453dfa6ab3/mzaf_406697555696277506.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/something-like-astral/6814505721?i=6814505723&uo=4",
+        "evidenceLabel": "New Lights",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6814505721",
+        "appleArtistId": "1716809666",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/air-to-spare/6814505721",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Igaxx"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:56:30.819Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4f/55/01/4f5501bd-3fc0-c757-1449-04453dfa6ab3/mzaf_406697555696277506.plus.aac.p.m4a",
+          "sha256": "4e35f4b7358f37e95ddd9761aa4a45b15cc27a03a43149bc16d84bbb2cf9dfd9",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.017868,
+            "pcmBytes": 10590304
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "53f5ff8852a5c34a2a401232a5e72c80386e2d27537577dbbd18c0abbdfe41a2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3146739389828226,
+          "checkedAt": "2026-12-18T04:56:30.819Z",
+          "recordingId": "apple_music:6814505729",
+          "artist": "Igaxx",
+          "song": "Air To Spare",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4f/55/01/4f5501bd-3fc0-c757-1449-04453dfa6ab3/mzaf_406697555696277506.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1b60b0186a394fb6ace2e2873a523b3ecf3a6c4a176dac158ebef959521c927e",
+          "playbackRate": 3
+        },
+        "metadataSha256": "e4ebcf1cc11805c5f53335a96698599dfa104c83a1f67359af4d5979228f15db",
+        "anchorRecordingId": "apple_music:6814505723",
+        "anchorArtistName": "Igaxx",
+        "anchorTrackName": "Something Like Astral"
+      }
+    },
+    {
+      "row": {
+        "style": "chillout",
+        "artist": "Igaxx",
+        "song": "New Lights",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6b/c3/d0/6bc3d01d-ae61-d93a-d15f-5a8e311deec5/mzaf_17016530121245134763.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fc/1e/b9/fc1eb983-43bb-e5cd-d4ba-55e76fcd0548/8718723330725.jpg/600x600bb.jpg",
+        "release_date": "2026-10-23",
+        "duration_sec": "301.146",
+        "artist_genre": "chillout",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/something-like-astral/6814505721?i=6814505723&uo=4",
+        "source_url": "https://music.apple.com/us/album/new-lights/6814505721?i=6814505730&uo=4",
+        "recording_id": "apple_music:6814505730",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chillout",
+        "artist": "Igaxx",
+        "song": "New Lights",
+        "recordingUrl": "https://music.apple.com/us/album/new-lights/6814505721?i=6814505730&uo=4",
+        "recordingId": "apple_music:6814505730",
+        "provider": "apple_music",
+        "appleTrackId": "6814505730",
+        "releaseTitle": "New Lights",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6b/c3/d0/6bc3d01d-ae61-d93a-d15f-5a8e311deec5/mzaf_17016530121245134763.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/something-like-astral/6814505721?i=6814505723&uo=4",
+        "evidenceLabel": "New Lights",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6814505721",
+        "appleArtistId": "1716809666",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/new-lights/6814505721",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Igaxx"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:39.567Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6b/c3/d0/6bc3d01d-ae61-d93a-d15f-5a8e311deec5/mzaf_17016530121245134763.plus.aac.p.m4a",
+          "sha256": "b1ee255ed81a962fb3318bd351e44c78c99e67a51549350a74b92dfeb73ba18f",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.016599,
+            "pcmBytes": 10589856
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "53f5ff8852a5c34a2a401232a5e72c80386e2d27537577dbbd18c0abbdfe41a2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.149367793982114,
+          "checkedAt": "2026-12-18T05:01:39.567Z",
+          "recordingId": "apple_music:6814505730",
+          "artist": "Igaxx",
+          "song": "New Lights",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6b/c3/d0/6bc3d01d-ae61-d93a-d15f-5a8e311deec5/mzaf_17016530121245134763.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f39948c311f043b6c68555353aa3d9ad05db4c3f2767547b2759f08915902296",
+          "playbackRate": 3
+        },
+        "metadataSha256": "e4ebcf1cc11805c5f53335a96698599dfa104c83a1f67359af4d5979228f15db",
+        "anchorRecordingId": "apple_music:6814505723",
+        "anchorArtistName": "Igaxx",
+        "anchorTrackName": "Something Like Astral"
+      }
+    },
+    {
+      "row": {
+        "style": "chillout",
+        "artist": "Igaxx",
+        "song": "Cosmic Being",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/db/c7/7c/dbc77c2f-d514-a695-cb56-c3bedbe97790/mzaf_1461458929210818292.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fc/1e/b9/fc1eb983-43bb-e5cd-d4ba-55e76fcd0548/8718723330725.jpg/600x600bb.jpg",
+        "release_date": "2026-10-23",
+        "duration_sec": "294.919",
+        "artist_genre": "chillout",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/something-like-astral/6814505721?i=6814505723&uo=4",
+        "source_url": "https://music.apple.com/us/album/cosmic-being/6814505721?i=6814505731&uo=4",
+        "recording_id": "apple_music:6814505731",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chillout",
+        "artist": "Igaxx",
+        "song": "Cosmic Being",
+        "recordingUrl": "https://music.apple.com/us/album/cosmic-being/6814505721?i=6814505731&uo=4",
+        "recordingId": "apple_music:6814505731",
+        "provider": "apple_music",
+        "appleTrackId": "6814505731",
+        "releaseTitle": "New Lights",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/db/c7/7c/dbc77c2f-d514-a695-cb56-c3bedbe97790/mzaf_1461458929210818292.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/something-like-astral/6814505721?i=6814505723&uo=4",
+        "evidenceLabel": "New Lights",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6814505721",
+        "appleArtistId": "1716809666",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/cosmic-being/6814505721",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Igaxx"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:47.213Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/db/c7/7c/dbc77c2f-d514-a695-cb56-c3bedbe97790/mzaf_1461458929210818292.plus.aac.p.m4a",
+          "sha256": "f8ff0b9a6c4e1a286e58db7d8fff65ab3573098bb2793a492235ca0ff22337bc",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.011973,
+            "pcmBytes": 10588224
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "53f5ff8852a5c34a2a401232a5e72c80386e2d27537577dbbd18c0abbdfe41a2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.5948366679956183,
+          "checkedAt": "2026-12-18T05:05:47.213Z",
+          "recordingId": "apple_music:6814505731",
+          "artist": "Igaxx",
+          "song": "Cosmic Being",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/db/c7/7c/dbc77c2f-d514-a695-cb56-c3bedbe97790/mzaf_1461458929210818292.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a1dd2efac8f1fa5f8452576f9891ff992b1d9c6f96f962f1b3d1a630b7a696ef",
+          "playbackRate": 3
         },
         "metadataSha256": "e4ebcf1cc11805c5f53335a96698599dfa104c83a1f67359af4d5979228f15db",
         "anchorRecordingId": "apple_music:6814505723",

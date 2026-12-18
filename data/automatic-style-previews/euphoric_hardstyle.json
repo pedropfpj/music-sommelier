@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "euphoric_hardstyle",
-  "checkedAt": "2026-12-18T03:27:28.690Z",
+  "checkedAt": "2026-12-18T04:33:29.772Z",
   "records": [
     {
       "row": {
@@ -1727,6 +1727,192 @@
         "anchorRecordingId": "apple_music:6831245796",
         "anchorArtistName": "LUNEVYRON",
         "anchorTrackName": "One Last Dream"
+      }
+    },
+    {
+      "row": {
+        "style": "euphoric_hardstyle",
+        "artist": "Keyvell.",
+        "song": "The Life We Had Before",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b1/b3/aa/b1b3aa94-e198-08cc-b43d-692998d136ac/mzaf_6694008334795652490.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2f/b7/c5/2fb7c592-fcb8-0405-98e8-7a540255796c/bigup13949631.jpg/600x600bb.jpg",
+        "release_date": "2024-10-27",
+        "duration_sec": "226.065",
+        "artist_genre": "euphoric hardstyle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/next-to-me/1778613133?i=1778613169&uo=4",
+        "source_url": "https://music.apple.com/gb/album/the-life-we-had-before/1778613133?i=1778613184&uo=4",
+        "recording_id": "apple_music:1778613184",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "euphoric_hardstyle",
+        "artist": "Keyvell.",
+        "song": "The Life We Had Before",
+        "recordingUrl": "https://music.apple.com/gb/album/the-life-we-had-before/1778613133?i=1778613184&uo=4",
+        "recordingId": "apple_music:1778613184",
+        "provider": "apple_music",
+        "appleTrackId": "1778613184",
+        "releaseTitle": "Stargazing - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b1/b3/aa/b1b3aa94-e198-08cc-b43d-692998d136ac/mzaf_6694008334795652490.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/next-to-me/1778613133?i=1778613169&uo=4",
+        "evidenceLabel": "Stargazing - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1778613133",
+        "appleArtistId": "1708486864",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/the-life-we-had-before/1778613133",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Keyvell."
+          }
+        ],
+        "checkedAt": "2026-12-18T04:33:23.585Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b1/b3/aa/b1b3aa94-e198-08cc-b43d-692998d136ac/mzaf_6694008334795652490.plus.aac.p.m4a",
+          "sha256": "84961e7aa15778e7cd30f65071b90dc07ab3655c272d12d5bb3675d3bbc87288",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.021995,
+            "pcmBytes": 5299976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1c6fbc88b19b529994e89f1caa663d479bdff83b742528b53ad29b35754c1fd6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.208747693008705,
+          "checkedAt": "2026-12-18T04:33:23.585Z",
+          "recordingId": "apple_music:1778613184",
+          "artist": "Keyvell.",
+          "song": "The Life We Had Before",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b1/b3/aa/b1b3aa94-e198-08cc-b43d-692998d136ac/mzaf_6694008334795652490.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "99b21e47e043524618c61e15bef9a54fef41606300378c2921b39483d8302d9a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "cbdb0a8cddd91d07474bdfcb99790d8bdb7de920e532b8868bef51eab28bc824",
+        "anchorRecordingId": "apple_music:1778613169",
+        "anchorArtistName": "Keyvell.",
+        "anchorTrackName": "Next To Me"
+      }
+    },
+    {
+      "row": {
+        "style": "euphoric_hardstyle",
+        "artist": "Harkiadel",
+        "song": "Change Your Mind",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bf/7b/f2/bf7bf2c1-7e90-1b18-52ad-69b99d997a93/mzaf_14653458153602896272.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d9/46/57/d946574f-c142-51a6-3513-142a9feb936a/artwork.jpg/600x600bb.jpg",
+        "release_date": "2026-06-02",
+        "duration_sec": "347.41",
+        "artist_genre": "euphoric hardstyle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/sun-is-rising/6799709351?i=6799709353&uo=4",
+        "source_url": "https://music.apple.com/us/album/change-your-mind/6799709351?i=6799709357&uo=4",
+        "recording_id": "apple_music:6799709357",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "euphoric_hardstyle",
+        "artist": "Harkiadel",
+        "song": "Change Your Mind",
+        "recordingUrl": "https://music.apple.com/us/album/change-your-mind/6799709351?i=6799709357&uo=4",
+        "recordingId": "apple_music:6799709357",
+        "provider": "apple_music",
+        "appleTrackId": "6799709357",
+        "releaseTitle": "rêveries - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bf/7b/f2/bf7bf2c1-7e90-1b18-52ad-69b99d997a93/mzaf_14653458153602896272.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/sun-is-rising/6799709351?i=6799709353&uo=4",
+        "evidenceLabel": "rêveries - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6799709351",
+        "appleArtistId": "1466506060",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/change-your-mind/6799709351",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Harkiadel"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:33:29.772Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bf/7b/f2/bf7bf2c1-7e90-1b18-52ad-69b99d997a93/mzaf_14653458153602896272.plus.aac.p.m4a",
+          "sha256": "b66c933f49b69754247a548f615cfdf6ee930f06443898cc7402883babfaddd2",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "24138e91a7447ae0c26be9c8fddf7ee6944a57fa606a2950cadf4cb05413403f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3437688390007487,
+          "checkedAt": "2026-12-18T04:33:29.772Z",
+          "recordingId": "apple_music:6799709357",
+          "artist": "Harkiadel",
+          "song": "Change Your Mind",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bf/7b/f2/bf7bf2c1-7e90-1b18-52ad-69b99d997a93/mzaf_14653458153602896272.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3945f5935f59426a98940bc21ff90713afdd979c70ddc03c478aca223e5eea9c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f1fd4cd31758ffdccf5e7805207aae08a615e733c88adbed2a4c93791f28dad8",
+        "anchorRecordingId": "apple_music:6799709353",
+        "anchorArtistName": "Harkiadel",
+        "anchorTrackName": "Sun is Rising"
       }
     }
   ],

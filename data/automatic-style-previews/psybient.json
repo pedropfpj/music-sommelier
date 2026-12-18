@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "psybient",
-  "checkedAt": "2026-12-18T03:19:58.095Z",
+  "checkedAt": "2026-12-18T05:14:37.767Z",
   "records": [
     {
       "row": {
@@ -963,6 +963,1842 @@
           "muted": true,
           "extraPlayCalls": 0,
           "receiptSha256": "1dbcca154cdd5d1655b8a3c8b545d22594c0e13e8c478f51e9e99a3566cb5a4d"
+        },
+        "metadataSha256": "e1cb406981c2765865440718d7e194eb3b6003500720c6d5b5b67bab7336a1c5",
+        "anchorRecordingId": "apple_music:72868402",
+        "anchorArtistName": "Shpongle",
+        "anchorTrackName": "Outer Shpongolia"
+      }
+    },
+    {
+      "row": {
+        "style": "psybient",
+        "artist": "Solar Fields",
+        "song": "Heat",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/45/da/31/45da3174-194f-3529-8cf3-b15c02243e5f/mzaf_3206679127749094371.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/3f/2c/bf/3f2cbfe2-7804-bdde-c1a0-b1bbff8f2de8/67003544320.jpg/600x600bb.jpg",
+        "release_date": "2009-05-19",
+        "duration_sec": "421.147",
+        "artist_genre": "psybient",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/introduction/1462986267?i=1462986268&uo=4",
+        "source_url": "https://music.apple.com/us/album/heat/1462986267?i=1462986273&uo=4",
+        "recording_id": "apple_music:1462986273",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psybient",
+        "artist": "Solar Fields",
+        "song": "Heat",
+        "recordingUrl": "https://music.apple.com/us/album/heat/1462986267?i=1462986273&uo=4",
+        "recordingId": "apple_music:1462986273",
+        "provider": "apple_music",
+        "appleTrackId": "1462986273",
+        "releaseTitle": "Mirror's Edge (Original Videogame Score)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/45/da/31/45da3174-194f-3529-8cf3-b15c02243e5f/mzaf_3206679127749094371.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/introduction/1462986267?i=1462986268&uo=4",
+        "evidenceLabel": "Mirror's Edge (Original Videogame Score)",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1462986267",
+        "appleArtistId": "26115355",
+        "applePrimaryGenre": "Original Score",
+        "metadataUrl": "https://music.apple.com/us/album/heat/1462986267",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Solar Fields"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:33:47.171Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/45/da/31/45da3174-194f-3529-8cf3-b15c02243e5f/mzaf_3206679127749094371.plus.aac.p.m4a",
+          "sha256": "04f2534086740587af16d69539e8f11a211f8df721df9c28a50e46190552281a",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ed8b76c456a21af570beabbc1462c70b2b6d23885e8e0c83e820ce679747cbe4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2812731589987885,
+          "checkedAt": "2026-12-18T04:33:47.171Z",
+          "recordingId": "apple_music:1462986273",
+          "artist": "Solar Fields",
+          "song": "Heat",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/45/da/31/45da3174-194f-3529-8cf3-b15c02243e5f/mzaf_3206679127749094371.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "16f9e7816bbbb729f5e1e1ddff938670c621dc573174aed3aace0b5f626e50d3",
+          "playbackRate": 3
+        },
+        "metadataSha256": "549e01d34c41ea44356f9bfdfec1bbc34f47afb4215e15a52b74af3c0809dbb7",
+        "anchorRecordingId": "apple_music:1462986268",
+        "anchorArtistName": "Solar Fields",
+        "anchorTrackName": "Introduction"
+      }
+    },
+    {
+      "row": {
+        "style": "psybient",
+        "artist": "Suduaya",
+        "song": "Venus",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/38/c1/b4/38c1b441-e9fc-386f-a8f7-b2f958a202de/mzaf_7350362227552414136.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/1a/f3/d3/1af3d341-3ee8-af91-887c-3bf408884bbd/cover.jpg/600x600bb.jpg",
+        "release_date": "2016-12-12",
+        "duration_sec": "471.081",
+        "artist_genre": "psybient",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/nomad/1557531522?i=1557531526&uo=4",
+        "source_url": "https://music.apple.com/us/album/venus/1557531522?i=1557531527&uo=4",
+        "recording_id": "apple_music:1557531527",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psybient",
+        "artist": "Suduaya",
+        "song": "Venus",
+        "recordingUrl": "https://music.apple.com/us/album/venus/1557531522?i=1557531527&uo=4",
+        "recordingId": "apple_music:1557531527",
+        "provider": "apple_music",
+        "appleTrackId": "1557531527",
+        "releaseTitle": "Venus",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/38/c1/b4/38c1b441-e9fc-386f-a8f7-b2f958a202de/mzaf_7350362227552414136.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/nomad/1557531522?i=1557531526&uo=4",
+        "evidenceLabel": "Venus",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1557531522",
+        "appleArtistId": "303682384",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/venus/1557531522",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Suduaya"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:33:47.470Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/38/c1/b4/38c1b441-e9fc-386f-a8f7-b2f958a202de/mzaf_7350362227552414136.plus.aac.p.m4a",
+          "sha256": "004129deecd2936a74e00ff3aba2286b9733a2a8c586098946381122360b80eb",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.007528,
+            "pcmBytes": 5297424
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d0485851deaa7e3017cee3baa3f73b493afe382aca89df6b4d0e908f31ae8163",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.393688121986075,
+          "checkedAt": "2026-12-18T04:33:47.470Z",
+          "recordingId": "apple_music:1557531527",
+          "artist": "Suduaya",
+          "song": "Venus",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/38/c1/b4/38c1b441-e9fc-386f-a8f7-b2f958a202de/mzaf_7350362227552414136.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "636e9bfac4d8ab7ecf02b46cda38df9ed0f84f34c58235afd81ab5c80780f61c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "5abca9e01f0653ddfff74d61e9eb8c4be1b565f253d46b519aa117e2d80a3baa",
+        "anchorRecordingId": "apple_music:1557531526",
+        "anchorArtistName": "Suduaya",
+        "anchorTrackName": "Nomad"
+      }
+    },
+    {
+      "row": {
+        "style": "psybient",
+        "artist": "Ott",
+        "song": "Daisies and Rubies",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/c7/26/5b/c7265b69-c2ad-c292-d797-e5be3f904402/mzaf_7308571650415255770.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/47/a6/07/47a607e8-4403-18bf-ec20-de3e2b9482b5/artwork.jpg/600x600bb.jpg",
+        "release_date": "2008-01-25",
+        "duration_sec": "618.4",
+        "artist_genre": "psybient",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/the-queen-of-all-everything/1629469265?i=1629469660&uo=4",
+        "source_url": "https://music.apple.com/us/album/daisies-and-rubies/1629469265?i=1629469664&uo=4",
+        "recording_id": "apple_music:1629469664",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psybient",
+        "artist": "Ott",
+        "song": "Daisies and Rubies",
+        "recordingUrl": "https://music.apple.com/us/album/daisies-and-rubies/1629469265?i=1629469664&uo=4",
+        "recordingId": "apple_music:1629469664",
+        "provider": "apple_music",
+        "appleTrackId": "1629469664",
+        "releaseTitle": "Skylon",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/c7/26/5b/c7265b69-c2ad-c292-d797-e5be3f904402/mzaf_7308571650415255770.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/the-queen-of-all-everything/1629469265?i=1629469660&uo=4",
+        "evidenceLabel": "Skylon",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1629469265",
+        "appleArtistId": "414806878",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/daisies-and-rubies/1629469265",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ott"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:33:39.175Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/c7/26/5b/c7265b69-c2ad-c292-d797-e5be3f904402/mzaf_7308571650415255770.plus.aac.p.m4a",
+          "sha256": "9441778fb779439c4ee9378f4f74f396931f56d802b50dec3ee90ccaaf2c7291",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8691f2adbb0ff718537aaa77c56bb18d3a41e17b15373f570f4d69027c00b842",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3250747189737235,
+          "checkedAt": "2026-12-18T04:33:39.175Z",
+          "recordingId": "apple_music:1629469664",
+          "artist": "Ott",
+          "song": "Daisies and Rubies",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/c7/26/5b/c7265b69-c2ad-c292-d797-e5be3f904402/mzaf_7308571650415255770.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "86f1855c7898b98a9f50e137c2085bfbb924847ad5c5c8986f9e28f3923349f5",
+          "playbackRate": 3
+        },
+        "metadataSha256": "a5c3689574845880ea19887e14a6f4d8e843ae2ec53127760c99f799e53d4c89",
+        "anchorRecordingId": "apple_music:1629469660",
+        "anchorArtistName": "Ott",
+        "anchorTrackName": "The Queen Of All Everything"
+      }
+    },
+    {
+      "row": {
+        "style": "psybient",
+        "artist": "Entheogenic",
+        "song": "Aeonic Currents",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/78/11/7d/78117d2d-c84a-92aa-864f-6de0f5f5393c/mzaf_6783944756971797420.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/26/fc/cd/26fccdd4-c211-a041-0da3-95c2633c4551/198015491774.png/600x600bb.jpg",
+        "release_date": "2023-01-27",
+        "duration_sec": "473.027",
+        "artist_genre": "psybient",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/baranduin/1669840753?i=1669840754&uo=4",
+        "source_url": "https://music.apple.com/us/album/aeonic-currents/1669840753?i=1669840755&uo=4",
+        "recording_id": "apple_music:1669840755",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psybient",
+        "artist": "Entheogenic",
+        "song": "Aeonic Currents",
+        "recordingUrl": "https://music.apple.com/us/album/aeonic-currents/1669840753?i=1669840755&uo=4",
+        "recordingId": "apple_music:1669840755",
+        "provider": "apple_music",
+        "appleTrackId": "1669840755",
+        "releaseTitle": "Kailash",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/78/11/7d/78117d2d-c84a-92aa-864f-6de0f5f5393c/mzaf_6783944756971797420.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/baranduin/1669840753?i=1669840754&uo=4",
+        "evidenceLabel": "Kailash",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1669840753",
+        "appleArtistId": "5972064",
+        "applePrimaryGenre": "Ambient",
+        "metadataUrl": "https://music.apple.com/us/album/aeonic-currents/1669840753",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Entheogenic"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:33:48.695Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/78/11/7d/78117d2d-c84a-92aa-864f-6de0f5f5393c/mzaf_6783944756971797420.plus.aac.p.m4a",
+          "sha256": "b4a014bfacf80a24622e299d07b23f68a75de93ba45fdf3f2b96b8fb09b3f8f5",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8911f7f3c6eef8b606e3f893f4213ad847bcf55bd5ae653d4093691cef713917",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2214719020269245,
+          "checkedAt": "2026-12-18T04:33:48.695Z",
+          "recordingId": "apple_music:1669840755",
+          "artist": "Entheogenic",
+          "song": "Aeonic Currents",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/78/11/7d/78117d2d-c84a-92aa-864f-6de0f5f5393c/mzaf_6783944756971797420.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "51c241ffb3544c2b664001f7bfc5ee81d3faf0cfebeb065768790b0b9b54d88b",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7188d8bcba315edd7650fff41c4873ba092e2ea958796db632b3a5a50abfc366",
+        "anchorRecordingId": "apple_music:1669840754",
+        "anchorArtistName": "Entheogenic",
+        "anchorTrackName": "Baranduin"
+      }
+    },
+    {
+      "row": {
+        "style": "psybient",
+        "artist": "Ambient 11",
+        "song": "The Rising",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/e6/85/ce/e685ced4-30a0-6cbc-729a-b565745b0149/mzaf_17523255679481544269.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/fe/ba/e3/febae376-9e34-317e-351e-cafdd3aa6972/BUDDHA003.jpg/600x600bb.jpg",
+        "release_date": "2018-12-05",
+        "duration_sec": "177.662",
+        "artist_genre": "psybient",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/the-rising/1682651653",
+        "source_url": "https://music.apple.com/us/album/the-rising/1682651653?i=1682651654&uo=4",
+        "recording_id": "apple_music:1682651654",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psybient",
+        "artist": "Ambient 11",
+        "song": "The Rising",
+        "recordingUrl": "https://music.apple.com/us/album/the-rising/1682651653?i=1682651654&uo=4",
+        "recordingId": "apple_music:1682651654",
+        "provider": "apple_music",
+        "appleTrackId": "1682651654",
+        "releaseTitle": "Psybient - Awakening of Higher Self",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/e6/85/ce/e685ced4-30a0-6cbc-729a-b565745b0149/mzaf_17523255679481544269.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/the-rising/1682651653",
+        "evidenceLabel": "Apple Music · Psybient - Awakening of Higher Self",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1682651653",
+        "appleArtistId": "1426485882",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/the-rising/1682651653",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ambient 11"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:14:31.012Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/e6/85/ce/e685ced4-30a0-6cbc-729a-b565745b0149/mzaf_17523255679481544269.plus.aac.p.m4a",
+          "sha256": "2edca9066eeb4cdf44ec202c686fbbaeea57407d58492c6350c01a10036df0c2",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ad70b9dbfaaff1a0a27c6abdb9879781bece237143c3bd120ea93755a24e5262",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2379346739835575,
+          "checkedAt": "2026-12-18T05:14:31.012Z",
+          "recordingId": "apple_music:1682651654",
+          "artist": "Ambient 11",
+          "song": "The Rising",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/e6/85/ce/e685ced4-30a0-6cbc-729a-b565745b0149/mzaf_17523255679481544269.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "85166eb96f8714ffe647835cfb8b60f36c4e7ddbf04eca8cc39b2767f3360236",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7d87da9add529eea3db7d2fe83f5773ff4797390825d0b4bee139015cd493f24"
+      }
+    },
+    {
+      "row": {
+        "style": "psybient",
+        "artist": "Mystical Guide",
+        "song": "The End of the Day",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/24/a8/a3/24a8a352-b7e2-e91b-c3eb-100045e06b0c/mzaf_6396328640497931244.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/fe/ba/e3/febae376-9e34-317e-351e-cafdd3aa6972/BUDDHA003.jpg/600x600bb.jpg",
+        "release_date": "2018-12-05",
+        "duration_sec": "248.0",
+        "artist_genre": "psybient",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/the-end-of-the-day/1682651653",
+        "source_url": "https://music.apple.com/us/album/the-end-of-the-day/1682651653?i=1682651716&uo=4",
+        "recording_id": "apple_music:1682651716",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psybient",
+        "artist": "Mystical Guide",
+        "song": "The End of the Day",
+        "recordingUrl": "https://music.apple.com/us/album/the-end-of-the-day/1682651653?i=1682651716&uo=4",
+        "recordingId": "apple_music:1682651716",
+        "provider": "apple_music",
+        "appleTrackId": "1682651716",
+        "releaseTitle": "Psybient - Awakening of Higher Self",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/24/a8/a3/24a8a352-b7e2-e91b-c3eb-100045e06b0c/mzaf_6396328640497931244.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/the-end-of-the-day/1682651653",
+        "evidenceLabel": "Apple Music · Psybient - Awakening of Higher Self",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1682651653",
+        "appleArtistId": "1445360033",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/the-end-of-the-day/1682651653",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Mystical Guide"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:14:30.918Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/24/a8/a3/24a8a352-b7e2-e91b-c3eb-100045e06b0c/mzaf_6396328640497931244.plus.aac.p.m4a",
+          "sha256": "ce448ffe347690d29f2c32fc8f87fc730f231328a42370768b61fea2abbdf7f2",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ad70b9dbfaaff1a0a27c6abdb9879781bece237143c3bd120ea93755a24e5262",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2057152930066515,
+          "checkedAt": "2026-12-18T05:14:30.918Z",
+          "recordingId": "apple_music:1682651716",
+          "artist": "Mystical Guide",
+          "song": "The End of the Day",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/24/a8/a3/24a8a352-b7e2-e91b-c3eb-100045e06b0c/mzaf_6396328640497931244.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9f876f60360e257099a017060ce6ce8dd8da3eaa6bdc8ad313e2a1e610890a38",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7d87da9add529eea3db7d2fe83f5773ff4797390825d0b4bee139015cd493f24"
+      }
+    },
+    {
+      "row": {
+        "style": "psybient",
+        "artist": "Liquid Ambiance",
+        "song": "Chanting to Self",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/eb/62/d8/eb62d81f-eae5-2d94-21fb-70247c251875/mzaf_11114621713031660891.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/fe/ba/e3/febae376-9e34-317e-351e-cafdd3aa6972/BUDDHA003.jpg/600x600bb.jpg",
+        "release_date": "2018-12-05",
+        "duration_sec": "236.0",
+        "artist_genre": "psybient",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/chanting-to-self/1682651653",
+        "source_url": "https://music.apple.com/us/album/chanting-to-self/1682651653?i=1682651718&uo=4",
+        "recording_id": "apple_music:1682651718",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psybient",
+        "artist": "Liquid Ambiance",
+        "song": "Chanting to Self",
+        "recordingUrl": "https://music.apple.com/us/album/chanting-to-self/1682651653?i=1682651718&uo=4",
+        "recordingId": "apple_music:1682651718",
+        "provider": "apple_music",
+        "appleTrackId": "1682651718",
+        "releaseTitle": "Psybient - Awakening of Higher Self",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/eb/62/d8/eb62d81f-eae5-2d94-21fb-70247c251875/mzaf_11114621713031660891.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/chanting-to-self/1682651653",
+        "evidenceLabel": "Apple Music · Psybient - Awakening of Higher Self",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1682651653",
+        "appleArtistId": "1445360038",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/chanting-to-self/1682651653",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Liquid Ambiance"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:14:33.033Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/eb/62/d8/eb62d81f-eae5-2d94-21fb-70247c251875/mzaf_11114621713031660891.plus.aac.p.m4a",
+          "sha256": "c1161e5f110e2c0c5c3041512df9bc7aec8450027dc6511c6c00b0ce545fdbd8",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ad70b9dbfaaff1a0a27c6abdb9879781bece237143c3bd120ea93755a24e5262",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.163888117035027,
+          "checkedAt": "2026-12-18T05:14:33.033Z",
+          "recordingId": "apple_music:1682651718",
+          "artist": "Liquid Ambiance",
+          "song": "Chanting to Self",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/eb/62/d8/eb62d81f-eae5-2d94-21fb-70247c251875/mzaf_11114621713031660891.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e47d0eb246d2ccf38ef11389bbf13d98919f26b723f2c23889723b6125f1b49b",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7d87da9add529eea3db7d2fe83f5773ff4797390825d0b4bee139015cd493f24"
+      }
+    },
+    {
+      "row": {
+        "style": "psybient",
+        "artist": "Spiritual Sound Clubb",
+        "song": "Spiritual World",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/71/c5/80/71c58037-769e-9544-6d4a-75cf2356d9f8/mzaf_2265713749371342068.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/fe/ba/e3/febae376-9e34-317e-351e-cafdd3aa6972/BUDDHA003.jpg/600x600bb.jpg",
+        "release_date": "2018-12-05",
+        "duration_sec": "161.943",
+        "artist_genre": "psybient",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/spiritual-world/1682651653",
+        "source_url": "https://music.apple.com/us/album/spiritual-world/1682651653?i=1682651720&uo=4",
+        "recording_id": "apple_music:1682651720",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psybient",
+        "artist": "Spiritual Sound Clubb",
+        "song": "Spiritual World",
+        "recordingUrl": "https://music.apple.com/us/album/spiritual-world/1682651653?i=1682651720&uo=4",
+        "recordingId": "apple_music:1682651720",
+        "provider": "apple_music",
+        "appleTrackId": "1682651720",
+        "releaseTitle": "Psybient - Awakening of Higher Self",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/71/c5/80/71c58037-769e-9544-6d4a-75cf2356d9f8/mzaf_2265713749371342068.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/spiritual-world/1682651653",
+        "evidenceLabel": "Apple Music · Psybient - Awakening of Higher Self",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1682651653",
+        "appleArtistId": "1445361422",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/spiritual-world/1682651653",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Spiritual Sound Clubb"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:14:34.019Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/71/c5/80/71c58037-769e-9544-6d4a-75cf2356d9f8/mzaf_2265713749371342068.plus.aac.p.m4a",
+          "sha256": "df456494b4582a2faa84e18d86f8a827be103a8c5a8ea8c424feb052fcb518a0",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ad70b9dbfaaff1a0a27c6abdb9879781bece237143c3bd120ea93755a24e5262",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3161599240248374,
+          "checkedAt": "2026-12-18T05:14:34.019Z",
+          "recordingId": "apple_music:1682651720",
+          "artist": "Spiritual Sound Clubb",
+          "song": "Spiritual World",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/71/c5/80/71c58037-769e-9544-6d4a-75cf2356d9f8/mzaf_2265713749371342068.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7bc2f058774102707c1e30b07fd83f8f3386f5852a8370f3dc20deae1c421d4c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7d87da9add529eea3db7d2fe83f5773ff4797390825d0b4bee139015cd493f24"
+      }
+    },
+    {
+      "row": {
+        "style": "psybient",
+        "artist": "Yogsutra Relaxation Co",
+        "song": "Meditation Waves",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/bf/a9/3d/bfa93dc4-2879-e60b-f065-7f783cf708d0/mzaf_15397141242537492368.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/fe/ba/e3/febae376-9e34-317e-351e-cafdd3aa6972/BUDDHA003.jpg/600x600bb.jpg",
+        "release_date": "2018-12-05",
+        "duration_sec": "233.606",
+        "artist_genre": "psybient",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/meditation-waves/1682651653",
+        "source_url": "https://music.apple.com/us/album/meditation-waves/1682651653?i=1682651723&uo=4",
+        "recording_id": "apple_music:1682651723",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psybient",
+        "artist": "Yogsutra Relaxation Co",
+        "song": "Meditation Waves",
+        "recordingUrl": "https://music.apple.com/us/album/meditation-waves/1682651653?i=1682651723&uo=4",
+        "recordingId": "apple_music:1682651723",
+        "provider": "apple_music",
+        "appleTrackId": "1682651723",
+        "releaseTitle": "Psybient - Awakening of Higher Self",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/bf/a9/3d/bfa93dc4-2879-e60b-f065-7f783cf708d0/mzaf_15397141242537492368.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/meditation-waves/1682651653",
+        "evidenceLabel": "Apple Music · Psybient - Awakening of Higher Self",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1682651653",
+        "appleArtistId": "1426484586",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/meditation-waves/1682651653",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Yogsutra Relaxation Co"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:14:34.143Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/bf/a9/3d/bfa93dc4-2879-e60b-f065-7f783cf708d0/mzaf_15397141242537492368.plus.aac.p.m4a",
+          "sha256": "1fa2c2c1b5e9477c0773d1b17609636f39893d7da36be9333c77d005167f1d01",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ad70b9dbfaaff1a0a27c6abdb9879781bece237143c3bd120ea93755a24e5262",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.175976694031496,
+          "checkedAt": "2026-12-18T05:14:34.143Z",
+          "recordingId": "apple_music:1682651723",
+          "artist": "Yogsutra Relaxation Co",
+          "song": "Meditation Waves",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/bf/a9/3d/bfa93dc4-2879-e60b-f065-7f783cf708d0/mzaf_15397141242537492368.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5629823bc083a3cee8d4fd670f664e7afa596094bc2ba7c632cad57928cacf7f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7d87da9add529eea3db7d2fe83f5773ff4797390825d0b4bee139015cd493f24"
+      }
+    },
+    {
+      "row": {
+        "style": "psybient",
+        "artist": "Sanct Devotional Club",
+        "song": "Peaceful Heart",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/38/79/bb/3879bb97-57e1-88af-a44a-5f8fc384679e/mzaf_9171833391225050644.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/fe/ba/e3/febae376-9e34-317e-351e-cafdd3aa6972/BUDDHA003.jpg/600x600bb.jpg",
+        "release_date": "2018-12-05",
+        "duration_sec": "170.681",
+        "artist_genre": "psybient",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/peaceful-heart/1682651653",
+        "source_url": "https://music.apple.com/us/album/peaceful-heart/1682651653?i=1682651725&uo=4",
+        "recording_id": "apple_music:1682651725",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psybient",
+        "artist": "Sanct Devotional Club",
+        "song": "Peaceful Heart",
+        "recordingUrl": "https://music.apple.com/us/album/peaceful-heart/1682651653?i=1682651725&uo=4",
+        "recordingId": "apple_music:1682651725",
+        "provider": "apple_music",
+        "appleTrackId": "1682651725",
+        "releaseTitle": "Psybient - Awakening of Higher Self",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/38/79/bb/3879bb97-57e1-88af-a44a-5f8fc384679e/mzaf_9171833391225050644.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/peaceful-heart/1682651653",
+        "evidenceLabel": "Apple Music · Psybient - Awakening of Higher Self",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1682651653",
+        "appleArtistId": "1445360030",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/peaceful-heart/1682651653",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sanct Devotional Club"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:14:34.906Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/38/79/bb/3879bb97-57e1-88af-a44a-5f8fc384679e/mzaf_9171833391225050644.plus.aac.p.m4a",
+          "sha256": "28104fef75217b6045a9fc217e6de6455c52478602dcaf11967f4505c5a78346",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ad70b9dbfaaff1a0a27c6abdb9879781bece237143c3bd120ea93755a24e5262",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.159530445995677,
+          "checkedAt": "2026-12-18T05:14:34.906Z",
+          "recordingId": "apple_music:1682651725",
+          "artist": "Sanct Devotional Club",
+          "song": "Peaceful Heart",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/38/79/bb/3879bb97-57e1-88af-a44a-5f8fc384679e/mzaf_9171833391225050644.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d7646267fc88d76d82fe17cb9d0d8fb75ec3c174957b8fde1fe4ff75c9598680",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7d87da9add529eea3db7d2fe83f5773ff4797390825d0b4bee139015cd493f24"
+      }
+    },
+    {
+      "row": {
+        "style": "psybient",
+        "artist": "Serenity Calls",
+        "song": "Healing Circle",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/ea/a4/e3/eaa4e3c5-3863-1c0e-61ea-fef7181e304a/mzaf_11975778839867913018.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/fe/ba/e3/febae376-9e34-317e-351e-cafdd3aa6972/BUDDHA003.jpg/600x600bb.jpg",
+        "release_date": "2018-12-05",
+        "duration_sec": "234.162",
+        "artist_genre": "psybient",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/healing-circle/1682651653",
+        "source_url": "https://music.apple.com/us/album/healing-circle/1682651653?i=1682651727&uo=4",
+        "recording_id": "apple_music:1682651727",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psybient",
+        "artist": "Serenity Calls",
+        "song": "Healing Circle",
+        "recordingUrl": "https://music.apple.com/us/album/healing-circle/1682651653?i=1682651727&uo=4",
+        "recordingId": "apple_music:1682651727",
+        "provider": "apple_music",
+        "appleTrackId": "1682651727",
+        "releaseTitle": "Psybient - Awakening of Higher Self",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/ea/a4/e3/eaa4e3c5-3863-1c0e-61ea-fef7181e304a/mzaf_11975778839867913018.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/healing-circle/1682651653",
+        "evidenceLabel": "Apple Music · Psybient - Awakening of Higher Self",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1682651653",
+        "appleArtistId": "1426484589",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/healing-circle/1682651653",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Serenity Calls"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:14:36.775Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/ea/a4/e3/eaa4e3c5-3863-1c0e-61ea-fef7181e304a/mzaf_11975778839867913018.plus.aac.p.m4a",
+          "sha256": "9ab1b44c37dac5dfb0a94a77109328ca1f4bbaaca6aa970f93651d47a6e3a797",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ad70b9dbfaaff1a0a27c6abdb9879781bece237143c3bd120ea93755a24e5262",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3865458489843028,
+          "checkedAt": "2026-12-18T05:14:36.775Z",
+          "recordingId": "apple_music:1682651727",
+          "artist": "Serenity Calls",
+          "song": "Healing Circle",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/ea/a4/e3/eaa4e3c5-3863-1c0e-61ea-fef7181e304a/mzaf_11975778839867913018.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d58e31c0ff29b56ae2f19821134855b1b447d8c83ea8f993902449c070215537",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7d87da9add529eea3db7d2fe83f5773ff4797390825d0b4bee139015cd493f24"
+      }
+    },
+    {
+      "row": {
+        "style": "psybient",
+        "artist": "Koan",
+        "song": "Pro et Contra",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/43/bc/b3/43bcb364-bab0-34b1-b350-8c828bc11f5c/mzaf_16233978741316339776.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f3/94/b4/f394b49f-c726-dc21-be47-e2f8489b34d9/196922931567_Cover.jpg/600x600bb.jpg",
+        "release_date": "2024-04-25",
+        "duration_sec": "191.647",
+        "artist_genre": "psybient",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/oh-what-a-passage/1740525286?i=1740525801&uo=4",
+        "source_url": "https://music.apple.com/us/album/pro-et-contra/1740525286?i=1740525624&uo=4",
+        "recording_id": "apple_music:1740525624",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psybient",
+        "artist": "Koan",
+        "song": "Pro et Contra",
+        "recordingUrl": "https://music.apple.com/us/album/pro-et-contra/1740525286?i=1740525624&uo=4",
+        "recordingId": "apple_music:1740525624",
+        "provider": "apple_music",
+        "appleTrackId": "1740525624",
+        "releaseTitle": "The Queen of Spades (Side A)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/43/bc/b3/43bcb364-bab0-34b1-b350-8c828bc11f5c/mzaf_16233978741316339776.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/oh-what-a-passage/1740525286?i=1740525801&uo=4",
+        "evidenceLabel": "The Queen of Spades (Side A)",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1740525286",
+        "appleArtistId": "5128668",
+        "applePrimaryGenre": "Ambient",
+        "metadataUrl": "https://music.apple.com/us/album/pro-et-contra/1740525286",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Koan"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:33:44.445Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/43/bc/b3/43bcb364-bab0-34b1-b350-8c828bc11f5c/mzaf_16233978741316339776.plus.aac.p.m4a",
+          "sha256": "fd76203ad36b59c47a2138ace3c4b6745f847b43b0909853971e54dd3dd5e804",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ab6234ea15576f284eba74b3072f1341c9542f04e5c8cc94e59bd548039a7951",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2917317820142427,
+          "checkedAt": "2026-12-18T04:33:44.445Z",
+          "recordingId": "apple_music:1740525624",
+          "artist": "Koan",
+          "song": "Pro et Contra",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/43/bc/b3/43bcb364-bab0-34b1-b350-8c828bc11f5c/mzaf_16233978741316339776.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "662644d96818c74d2ef2f9c69e0f15ba98a8cc357c86df312067a2f9d65c70dc",
+          "playbackRate": 3
+        },
+        "metadataSha256": "329c5dc05e44f8cb13e83a9a2c9052804c8c2bad5a1096d82ed648be237d82c6",
+        "anchorRecordingId": "apple_music:1740525801",
+        "anchorArtistName": "Koan",
+        "anchorTrackName": "Oh What a Passage"
+      }
+    },
+    {
+      "row": {
+        "style": "psybient",
+        "artist": "Asura",
+        "song": "Trinity",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f5/a4/c9/f5a4c971-32c4-b52b-92f5-39ac379319b4/mzaf_9410392640027704145.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/42/d8/9b/42d89b7d-f87f-d7f9-b6d0-e425dcdba86e/3448968197122_Cover.jpg/600x600bb.jpg",
+        "release_date": "2001-01-10",
+        "duration_sec": "605.387",
+        "artist_genre": "psybient",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/like-a-summer-day/208093923?i=208093999&uo=4",
+        "source_url": "https://music.apple.com/gb/album/trinity/208093923?i=208095507&uo=4",
+        "recording_id": "apple_music:208095507",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psybient",
+        "artist": "Asura",
+        "song": "Trinity",
+        "recordingUrl": "https://music.apple.com/gb/album/trinity/208093923?i=208095507&uo=4",
+        "recordingId": "apple_music:208095507",
+        "provider": "apple_music",
+        "appleTrackId": "208095507",
+        "releaseTitle": "Code Eternity",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f5/a4/c9/f5a4c971-32c4-b52b-92f5-39ac379319b4/mzaf_9410392640027704145.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/like-a-summer-day/208093923?i=208093999&uo=4",
+        "evidenceLabel": "Code Eternity",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "208093923",
+        "appleArtistId": "35755132",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/trinity/208093923",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Asura"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:33:35.758Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f5/a4/c9/f5a4c971-32c4-b52b-92f5-39ac379319b4/mzaf_9410392640027704145.plus.aac.p.m4a",
+          "sha256": "cd93bc9e5dd85713c05cdc50c6ef7c0b413e976cb53edd89c2c029a204a998d6",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.00898,
+            "pcmBytes": 5297680
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c660bf6990dc2cd54999687f9bf9c7c9294cfeca1656c3846bbbe060a5401882",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2894952420284733,
+          "checkedAt": "2026-12-18T04:33:35.758Z",
+          "recordingId": "apple_music:208095507",
+          "artist": "Asura",
+          "song": "Trinity",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f5/a4/c9/f5a4c971-32c4-b52b-92f5-39ac379319b4/mzaf_9410392640027704145.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9972e380a2e334c1654f24b69a49332780270018c64ea38b4747e21cc992aaba",
+          "playbackRate": 3
+        },
+        "metadataSha256": "547eda488098c9dbb4e731284846719a450577db0c3ae6caa500b42efac8a074",
+        "anchorRecordingId": "apple_music:208093999",
+        "anchorArtistName": "Asura",
+        "anchorTrackName": "Like a Summer Day"
+      }
+    },
+    {
+      "row": {
+        "style": "psybient",
+        "artist": "H.U.V.A. Network",
+        "song": "Dissolving Time",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/41/eb/5a/41eb5a5f-f0ec-a04f-eaa3-87f957850130/mzaf_8701915157776313490.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fd/de/11/fdde11c8-7a36-f400-e050-4141468066ee/3760180500192_Cover.jpg/600x600bb.jpg",
+        "release_date": "2009-03-24",
+        "duration_sec": "408.615",
+        "artist_genre": "psybient",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/blank/309105906?i=309105913&uo=4",
+        "source_url": "https://music.apple.com/us/album/dissolving-time/309105906?i=309105912&uo=4",
+        "recording_id": "apple_music:309105912",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psybient",
+        "artist": "H.U.V.A. Network",
+        "song": "Dissolving Time",
+        "recordingUrl": "https://music.apple.com/us/album/dissolving-time/309105906?i=309105912&uo=4",
+        "recordingId": "apple_music:309105912",
+        "provider": "apple_music",
+        "appleTrackId": "309105912",
+        "releaseTitle": "Ephemeris",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/41/eb/5a/41eb5a5f-f0ec-a04f-eaa3-87f957850130/mzaf_8701915157776313490.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/blank/309105906?i=309105913&uo=4",
+        "evidenceLabel": "Ephemeris",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "309105906",
+        "appleArtistId": "26115248",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/dissolving-time/309105906",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "H.U.V.A. Network"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:33:44.549Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/41/eb/5a/41eb5a5f-f0ec-a04f-eaa3-87f957850130/mzaf_8701915157776313490.plus.aac.p.m4a",
+          "sha256": "8ef8aea20af18ecc25d44faf6c0981f9bfa1d8ae5f37afeaf23f66c2e36a21fa",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000635,
+            "pcmBytes": 5296208
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3cdc8348a704cf55ca598ffd87a5698153c45b3413d838a40abc023df243d473",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.350834040012766,
+          "checkedAt": "2026-12-18T04:33:44.549Z",
+          "recordingId": "apple_music:309105912",
+          "artist": "H.U.V.A. Network",
+          "song": "Dissolving Time",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/41/eb/5a/41eb5a5f-f0ec-a04f-eaa3-87f957850130/mzaf_8701915157776313490.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5efa4d3784c968a3c7ec853d5edcde3161f4080328230d1f609fd7a8a8dbbbba",
+          "playbackRate": 3
+        },
+        "metadataSha256": "e664dce8b26608798423f41e8f47eb706cb8cbda26e7d1b72a5f196e3a0d2fd5",
+        "anchorRecordingId": "apple_music:309105913",
+        "anchorArtistName": "H.U.V.A. Network",
+        "anchorTrackName": ".Blank"
+      }
+    },
+    {
+      "row": {
+        "style": "psybient",
+        "artist": "Kalya Scintilla",
+        "song": "The Sands of Grime",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bd/cc/4c/bdcc4c18-a0c1-509d-16d1-0310d846c4b4/mzaf_9643523429337196866.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/2f/80/82/2f808294-9305-3e0c-74e0-358d173d80a5/887158137181_Cover.jpg/600x600bb.jpg",
+        "release_date": "2012-01-23",
+        "duration_sec": "315.48",
+        "artist_genre": "psybient",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/rises-in-the-east/543256442?i=543256443&uo=4",
+        "source_url": "https://music.apple.com/gb/album/the-sands-of-grime/543256442?i=543256446&uo=4",
+        "recording_id": "apple_music:543256446",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psybient",
+        "artist": "Kalya Scintilla",
+        "song": "The Sands of Grime",
+        "recordingUrl": "https://music.apple.com/gb/album/the-sands-of-grime/543256442?i=543256446&uo=4",
+        "recordingId": "apple_music:543256446",
+        "provider": "apple_music",
+        "appleTrackId": "543256446",
+        "releaseTitle": "Dance the Spiral Never Ending",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bd/cc/4c/bdcc4c18-a0c1-509d-16d1-0310d846c4b4/mzaf_9643523429337196866.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/rises-in-the-east/543256442?i=543256443&uo=4",
+        "evidenceLabel": "Dance the Spiral Never Ending",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "543256442",
+        "appleArtistId": "446997918",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/the-sands-of-grime/543256442",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kalya Scintilla"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:33:44.338Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bd/cc/4c/bdcc4c18-a0c1-509d-16d1-0310d846c4b4/mzaf_9643523429337196866.plus.aac.p.m4a",
+          "sha256": "a808beb33a34001abe31eefef749a00446f3da956cbb7aa727e6eb3b8fc7b8b1",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000544,
+            "pcmBytes": 5296192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5c0ecea7d4dd0ad25a2def3ec94405db0722fa7df4a5f456ff0876c3e9acdad9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2168305400204247,
+          "checkedAt": "2026-12-18T04:33:44.338Z",
+          "recordingId": "apple_music:543256446",
+          "artist": "Kalya Scintilla",
+          "song": "The Sands of Grime",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bd/cc/4c/bdcc4c18-a0c1-509d-16d1-0310d846c4b4/mzaf_9643523429337196866.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "02bad0c149e1ab22d8d10daece341b389a242024967d8042bfa4d0a69db5a9d9",
+          "playbackRate": 3
+        },
+        "metadataSha256": "5ec1f331dc00e2a389c940c12f9a6863d831e693feb6ec522c13c778503d8a69",
+        "anchorRecordingId": "apple_music:543256443",
+        "anchorArtistName": "Kalya Scintilla",
+        "anchorTrackName": "Rises in the East"
+      }
+    },
+    {
+      "row": {
+        "style": "psybient",
+        "artist": "MikTek",
+        "song": "Elephants",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/30/e5/3b/30e53bce-031a-a4e5-bf76-20b0e87f9b49/mzaf_10488345562893475850.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/16/84/f7/1684f758-f218-ef6e-0b43-3a25aca740d8/3760180501182_Cover.jpg/600x600bb.jpg",
+        "release_date": "2013-05-30",
+        "duration_sec": "363.097",
+        "artist_genre": "psybient",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/false-dawn/641794763?i=641794926&uo=4",
+        "source_url": "https://music.apple.com/us/album/elephants/641794763?i=641794927&uo=4",
+        "recording_id": "apple_music:641794927",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psybient",
+        "artist": "MikTek",
+        "song": "Elephants",
+        "recordingUrl": "https://music.apple.com/us/album/elephants/641794763?i=641794927&uo=4",
+        "recordingId": "apple_music:641794927",
+        "provider": "apple_music",
+        "appleTrackId": "641794927",
+        "releaseTitle": "Elsewhere",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/30/e5/3b/30e53bce-031a-a4e5-bf76-20b0e87f9b49/mzaf_10488345562893475850.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/false-dawn/641794763?i=641794926&uo=4",
+        "evidenceLabel": "Elsewhere",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "641794763",
+        "appleArtistId": "450753711",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/elephants/641794763",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "MikTek"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:33:39.177Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/30/e5/3b/30e53bce-031a-a4e5-bf76-20b0e87f9b49/mzaf_10488345562893475850.plus.aac.p.m4a",
+          "sha256": "cb36e7f90eab6f41315871be174ce0a58dfc553f2acdbf23a959a455b6960552",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.009977,
+            "pcmBytes": 5297856
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7b9ad3199337fe7dd7c8d01e0f41251800290599fa17789159e8c5d96f76873e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.380536552002877,
+          "checkedAt": "2026-12-18T04:33:39.177Z",
+          "recordingId": "apple_music:641794927",
+          "artist": "MikTek",
+          "song": "Elephants",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/30/e5/3b/30e53bce-031a-a4e5-bf76-20b0e87f9b49/mzaf_10488345562893475850.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "fe110a78c90d7e9bfe576eaf286eb073f70599ccf4d45c76ac955534b0606087",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f6b29cdfcbe6c6e8cd11dd5b76097221ad9059b8ce684bd6e532e1338795546f",
+        "anchorRecordingId": "apple_music:641794926",
+        "anchorArtistName": "MikTek",
+        "anchorTrackName": "False Dawn"
+      }
+    },
+    {
+      "row": {
+        "style": "psybient",
+        "artist": "Martin Nonstatic",
+        "song": "Opening the Sky",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cd/c7/c4/cdc7c496-3bd2-b649-5ba1-a304d0dfaf30/mzaf_6746531838018296115.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bf/a5/1a/bfa51a93-0c15-76e9-8c81-a67a38d7b8dc/3760180504923_Cover.jpg/600x600bb.jpg",
+        "release_date": "2026-05-21",
+        "duration_sec": "267.853",
+        "artist_genre": "psybient",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/laniakea-pt-1/1895724153?i=6764303913&uo=4",
+        "source_url": "https://music.apple.com/us/album/opening-the-sky/1895724153?i=6764303690&uo=4",
+        "recording_id": "apple_music:6764303690",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psybient",
+        "artist": "Martin Nonstatic",
+        "song": "Opening the Sky",
+        "recordingUrl": "https://music.apple.com/us/album/opening-the-sky/1895724153?i=6764303690&uo=4",
+        "recordingId": "apple_music:6764303690",
+        "provider": "apple_music",
+        "appleTrackId": "6764303690",
+        "releaseTitle": "Laniakea",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cd/c7/c4/cdc7c496-3bd2-b649-5ba1-a304d0dfaf30/mzaf_6746531838018296115.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/laniakea-pt-1/1895724153?i=6764303913&uo=4",
+        "evidenceLabel": "Laniakea",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1895724153",
+        "appleArtistId": "415004670",
+        "applePrimaryGenre": "IDM/Experimental",
+        "metadataUrl": "https://music.apple.com/us/album/opening-the-sky/1895724153",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Martin Nonstatic"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:33:35.806Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cd/c7/c4/cdc7c496-3bd2-b649-5ba1-a304d0dfaf30/mzaf_6746531838018296115.plus.aac.p.m4a",
+          "sha256": "67017d0d3e28912e26b42c5b400c4b495fcf91a2002a414523e57e6b89214a09",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.020499,
+            "pcmBytes": 5299712
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "601680ab73fa70b03cd505bd672430585333b3af0f6c1a270d1864feb6dd4c6b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.6042336369940173,
+          "checkedAt": "2026-12-18T04:33:35.806Z",
+          "recordingId": "apple_music:6764303690",
+          "artist": "Martin Nonstatic",
+          "song": "Opening the Sky",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cd/c7/c4/cdc7c496-3bd2-b649-5ba1-a304d0dfaf30/mzaf_6746531838018296115.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a1a82e12f35d4be1e602751d0ba786d54af656c2bcab1a55efb423cbcbe06944",
+          "playbackRate": 3
+        },
+        "metadataSha256": "dd06afbe0234b7a04df5fcba3773e136309e7a7cd1261e462680b8c9a61a617b",
+        "anchorRecordingId": "apple_music:6764303913",
+        "anchorArtistName": "Martin Nonstatic",
+        "anchorTrackName": "Laniakea, Pt. 1"
+      }
+    },
+    {
+      "row": {
+        "style": "psybient",
+        "artist": "Harax",
+        "song": "Leaves",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/52/d8/a7/52d8a794-7eeb-870d-b065-e6c90698d724/mzaf_13861949175696872494.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0f/74/7e/0f747e14-5211-12e1-affa-6a814f632546/1222595.jpg/600x600bb.jpg",
+        "release_date": "2008-10-01",
+        "duration_sec": "520.84",
+        "artist_genre": "psybient",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/leaves/6792122496",
+        "source_url": "https://music.apple.com/us/album/leaves/6792122496?i=6792122499&uo=4",
+        "recording_id": "apple_music:6792122499",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psybient",
+        "artist": "Harax",
+        "song": "Leaves",
+        "recordingUrl": "https://music.apple.com/us/album/leaves/6792122496?i=6792122499&uo=4",
+        "recordingId": "apple_music:6792122499",
+        "provider": "apple_music",
+        "appleTrackId": "6792122499",
+        "releaseTitle": "Psybient Compilation: Chill With Stars",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/52/d8/a7/52d8a794-7eeb-870d-b065-e6c90698d724/mzaf_13861949175696872494.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/leaves/6792122496",
+        "evidenceLabel": "Apple Music · Psybient Compilation: Chill With Stars",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6792122496",
+        "appleArtistId": "283617674",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/leaves/6792122496",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Harax"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:14:37.767Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/52/d8/a7/52d8a794-7eeb-870d-b065-e6c90698d724/mzaf_13861949175696872494.plus.aac.p.m4a",
+          "sha256": "04485665ca545f34ee2985d22761b63b582bec7089a3ff78517066a429d44820",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6b4049dc1f1c035e8cf473136123661f7bfcc8e3a73e025be7a9fc7f40c620dc",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2913200879988684,
+          "checkedAt": "2026-12-18T05:14:37.767Z",
+          "recordingId": "apple_music:6792122499",
+          "artist": "Harax",
+          "song": "Leaves",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/52/d8/a7/52d8a794-7eeb-870d-b065-e6c90698d724/mzaf_13861949175696872494.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "eb5519ebb07c7de798e42012bb9ff96ce6fcc3b6d1a8bd529e53d49ab3b76b80",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7d87da9add529eea3db7d2fe83f5773ff4797390825d0b4bee139015cd493f24"
+      }
+    },
+    {
+      "row": {
+        "style": "psybient",
+        "artist": "Kaya Project",
+        "song": "From Mumbai",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4a/62/f4/4a62f43d-d44d-5e2a-6c93-42c9d9c655b1/mzaf_16958413755517622404.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/86/c7/5a/86c75a1f-3e65-6044-9111-e96d0f0fc3ed/610370666067.jpg/600x600bb.jpg",
+        "release_date": "2005-10-24",
+        "duration_sec": "443.04",
+        "artist_genre": "psybient",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/one-god-dub/686778144?i=686778811&uo=4",
+        "source_url": "https://music.apple.com/gb/album/from-mumbai/686778144?i=686778591&uo=4",
+        "recording_id": "apple_music:686778591",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psybient",
+        "artist": "Kaya Project",
+        "song": "From Mumbai",
+        "recordingUrl": "https://music.apple.com/gb/album/from-mumbai/686778144?i=686778591&uo=4",
+        "recordingId": "apple_music:686778591",
+        "provider": "apple_music",
+        "appleTrackId": "686778591",
+        "releaseTitle": "Elixir",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4a/62/f4/4a62f43d-d44d-5e2a-6c93-42c9d9c655b1/mzaf_16958413755517622404.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/one-god-dub/686778144?i=686778811&uo=4",
+        "evidenceLabel": "Elixir",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "686778144",
+        "appleArtistId": "14327730",
+        "applePrimaryGenre": "Worldbeat",
+        "metadataUrl": "https://music.apple.com/gb/album/from-mumbai/686778144",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kaya Project"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:33:51.114Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4a/62/f4/4a62f43d-d44d-5e2a-6c93-42c9d9c655b1/mzaf_16958413755517622404.plus.aac.p.m4a",
+          "sha256": "c5dc4ab75f89e2189deebc8b884cb5b0de2e22947c4c34d6793fc5f6fb5eaeb7",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.01,
+            "pcmBytes": 5297860
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f302fd6ced0c4144bc048f7e5ee57a37d04af2c45523162cf0c7068c6dc6d870",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.326405688986208,
+          "checkedAt": "2026-12-18T04:33:51.114Z",
+          "recordingId": "apple_music:686778591",
+          "artist": "Kaya Project",
+          "song": "From Mumbai",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4a/62/f4/4a62f43d-d44d-5e2a-6c93-42c9d9c655b1/mzaf_16958413755517622404.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ee3765b1f1b80735c547ab7fa1a1b3ae666f87fae9fc5a382722c548f89683d4",
+          "playbackRate": 3
+        },
+        "metadataSha256": "5ec1f331dc00e2a389c940c12f9a6863d831e693feb6ec522c13c778503d8a69",
+        "anchorRecordingId": "apple_music:686778811",
+        "anchorArtistName": "Kaya Project",
+        "anchorTrackName": "One God Dub"
+      }
+    },
+    {
+      "row": {
+        "style": "psybient",
+        "artist": "Shpongle",
+        "song": "Schmaltz Herring",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6a/81/a1/6a81a1e2-e5c8-96d1-3428-5fd2759bcccf/mzaf_11494842412094993103.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/4b/4b/ec/4b4bec01-a41d-ef90-8af9-c0121dc4b35d/630883004125_Cover.jpg/600x600bb.jpg",
+        "release_date": "2005-06-08",
+        "duration_sec": "140.62",
+        "artist_genre": "psybient",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/outer-shpongolia/72868496?i=72868402&uo=4",
+        "source_url": "https://music.apple.com/us/album/schmaltz-herring/72868496?i=72868425&uo=4",
+        "recording_id": "apple_music:72868425",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psybient",
+        "artist": "Shpongle",
+        "song": "Schmaltz Herring",
+        "recordingUrl": "https://music.apple.com/us/album/schmaltz-herring/72868496?i=72868425&uo=4",
+        "recordingId": "apple_music:72868425",
+        "provider": "apple_music",
+        "appleTrackId": "72868425",
+        "releaseTitle": "Nothing Lasts... But Nothing Is Lost",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6a/81/a1/6a81a1e2-e5c8-96d1-3428-5fd2759bcccf/mzaf_11494842412094993103.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/outer-shpongolia/72868496?i=72868402&uo=4",
+        "evidenceLabel": "Nothing Lasts... But Nothing Is Lost",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "72868496",
+        "appleArtistId": "4695467",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/schmaltz-herring/72868496",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Shpongle"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:33:32.672Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6a/81/a1/6a81a1e2-e5c8-96d1-3428-5fd2759bcccf/mzaf_11494842412094993103.plus.aac.p.m4a",
+          "sha256": "8578779f4c64315c1e376ce8e7c484d699b781491fc99c6b5ede72263f127411",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2a59cd4db09847cbf44ccca0ec4da4297bc1c6e36149f8494bd786cfa401c474",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1174363880252556,
+          "checkedAt": "2026-12-18T04:33:32.672Z",
+          "recordingId": "apple_music:72868425",
+          "artist": "Shpongle",
+          "song": "Schmaltz Herring",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6a/81/a1/6a81a1e2-e5c8-96d1-3428-5fd2759bcccf/mzaf_11494842412094993103.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "18fba9edfdfdb252ff4974c1e680a0a1c3c69f291f1b115a498dce136adb30a2",
+          "playbackRate": 3
         },
         "metadataSha256": "e1cb406981c2765865440718d7e194eb3b6003500720c6d5b5b67bab7336a1c5",
         "anchorRecordingId": "apple_music:72868402",

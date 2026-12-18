@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "soulful_house",
-  "checkedAt": "2026-12-18T03:26:16.736Z",
+  "checkedAt": "2026-12-18T05:06:02.319Z",
   "records": [
     {
       "row": {
@@ -1856,6 +1856,1089 @@
           "receiptSha256": "2340ca895f4b267b3c1ca2dbfa53af59c1e2b2562ba0cbb9ac3e4542c649fb7b"
         },
         "metadataSha256": "fde072e1c0e6f9dd5d5105b0af87b7b163f13de0c975dfb3c8f3730d0cb50a2a"
+      }
+    },
+    {
+      "row": {
+        "style": "soulful_house",
+        "artist": "José Aranda & Kako Martinez",
+        "song": "Your eyes",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/1f/4b/30/1f4b30ae-9b44-dd56-286e-08d99f8bbe90/mzaf_88483229895974011.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/48/5b/e3/485be322-90d0-eab8-1077-46513580e5f8/cover.jpg/600x600bb.jpg",
+        "release_date": "2023-08-31",
+        "duration_sec": "342.353",
+        "artist_genre": "soulful house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/your-eyes/1708621436",
+        "source_url": "https://music.apple.com/us/album/your-eyes/1708621436?i=1708621558&uo=4",
+        "recording_id": "apple_music:1708621558",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "soulful_house",
+        "artist": "José Aranda & Kako Martinez",
+        "song": "Your eyes",
+        "recordingUrl": "https://music.apple.com/us/album/your-eyes/1708621436?i=1708621558&uo=4",
+        "recordingId": "apple_music:1708621558",
+        "provider": "apple_music",
+        "appleTrackId": "1708621558",
+        "releaseTitle": "Soulful House (Gold Selection 2023)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/1f/4b/30/1f4b30ae-9b44-dd56-286e-08d99f8bbe90/mzaf_88483229895974011.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/your-eyes/1708621436",
+        "evidenceLabel": "Apple Music · Soulful House (Gold Selection 2023)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1708621436",
+        "appleArtistId": "1481295350",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/your-eyes/1708621436",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "José Aranda & Kako Martinez"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:57:25.884Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/1f/4b/30/1f4b30ae-9b44-dd56-286e-08d99f8bbe90/mzaf_88483229895974011.plus.aac.p.m4a",
+          "sha256": "5d996976131fa85b24f7b768a4163a2bfe904d62fb5307bdc5be1a56f47d7d68",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000907,
+            "pcmBytes": 10584320
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "80089f4bafd38d5c049a60fb9973316eb7d51f5db0966731754150629bb7f7cb",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.104362784974206,
+          "checkedAt": "2026-12-18T04:57:25.884Z",
+          "recordingId": "apple_music:1708621558",
+          "artist": "José Aranda & Kako Martinez",
+          "song": "Your eyes",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/1f/4b/30/1f4b30ae-9b44-dd56-286e-08d99f8bbe90/mzaf_88483229895974011.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c5979c38d0d208357b1a05dfa4f50a47d1abfeb96accc40239fcbaed9d62b71a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "25113b3adfd3fec9a76120a2e4f20f22efdcc262033e0b248477fc5e6cff9864"
+      }
+    },
+    {
+      "row": {
+        "style": "soulful_house",
+        "artist": "Tribalizer",
+        "song": "Lion",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/0c/90/54/0c90546d-acc4-b1fd-4ac6-77f13362689b/mzaf_9994606362347289570.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/7c/7b/f2/7c7bf2a5-ec2e-43b5-9e59-26b9fdf7e836/cover.jpg/600x600bb.jpg",
+        "release_date": "2017-08-11",
+        "duration_sec": "383.606",
+        "artist_genre": "soulful house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/lion/1713312461",
+        "source_url": "https://music.apple.com/us/album/lion/1713312461?i=1713312463&uo=4",
+        "recording_id": "apple_music:1713312463",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "soulful_house",
+        "artist": "Tribalizer",
+        "song": "Lion",
+        "recordingUrl": "https://music.apple.com/us/album/lion/1713312461?i=1713312463&uo=4",
+        "recordingId": "apple_music:1713312463",
+        "provider": "apple_music",
+        "appleTrackId": "1713312463",
+        "releaseTitle": "SOULFUL HOUSE",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/0c/90/54/0c90546d-acc4-b1fd-4ac6-77f13362689b/mzaf_9994606362347289570.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/lion/1713312461",
+        "evidenceLabel": "Apple Music · SOULFUL HOUSE",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1713312461",
+        "appleArtistId": "992193932",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/lion/1713312461",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Tribalizer"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:57:17.921Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/0c/90/54/0c90546d-acc4-b1fd-4ac6-77f13362689b/mzaf_9994606362347289570.plus.aac.p.m4a",
+          "sha256": "b197d2db7e63a7b86a593262f4f14d79c11bfe38707b7459a7424fcf9793c539",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.005714,
+            "pcmBytes": 10586016
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9669ab4915fd420a4e201fec2843a44014d63f05f37151a1eb12fa5f3ab2d4f0",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2169512010292722,
+          "checkedAt": "2026-12-18T04:57:17.921Z",
+          "recordingId": "apple_music:1713312463",
+          "artist": "Tribalizer",
+          "song": "Lion",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/0c/90/54/0c90546d-acc4-b1fd-4ac6-77f13362689b/mzaf_9994606362347289570.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "08393338cf53f134acd2bbe131a1db08f19dd3c807846da8cb74fa285a30b0c6",
+          "playbackRate": 3
+        },
+        "metadataSha256": "25113b3adfd3fec9a76120a2e4f20f22efdcc262033e0b248477fc5e6cff9864"
+      }
+    },
+    {
+      "row": {
+        "style": "soulful_house",
+        "artist": "DaWeirD",
+        "song": "Marimba",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/d2/f3/45/d2f3458a-b48c-b3c9-7ff3-b441a512dfca/mzaf_9348902578361597513.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/7c/7b/f2/7c7bf2a5-ec2e-43b5-9e59-26b9fdf7e836/cover.jpg/600x600bb.jpg",
+        "release_date": "2018-07-27",
+        "duration_sec": "360.121",
+        "artist_genre": "soulful house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/marimba/1713312461",
+        "source_url": "https://music.apple.com/us/album/marimba/1713312461?i=1713312466&uo=4",
+        "recording_id": "apple_music:1713312466",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "soulful_house",
+        "artist": "DaWeirD",
+        "song": "Marimba",
+        "recordingUrl": "https://music.apple.com/us/album/marimba/1713312461?i=1713312466&uo=4",
+        "recordingId": "apple_music:1713312466",
+        "provider": "apple_music",
+        "appleTrackId": "1713312466",
+        "releaseTitle": "SOULFUL HOUSE",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/d2/f3/45/d2f3458a-b48c-b3c9-7ff3-b441a512dfca/mzaf_9348902578361597513.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/marimba/1713312461",
+        "evidenceLabel": "Apple Music · SOULFUL HOUSE",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1713312461",
+        "appleArtistId": "639147141",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/marimba/1713312461",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DaWeirD"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:57:24.272Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/d2/f3/45/d2f3458a-b48c-b3c9-7ff3-b441a512dfca/mzaf_9348902578361597513.plus.aac.p.m4a",
+          "sha256": "eff7df83355439be95151887e18b048cebc11af769a582b25debb19535242e7a",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000998,
+            "pcmBytes": 10584352
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9669ab4915fd420a4e201fec2843a44014d63f05f37151a1eb12fa5f3ab2d4f0",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1692497179931056,
+          "checkedAt": "2026-12-18T04:57:24.272Z",
+          "recordingId": "apple_music:1713312466",
+          "artist": "DaWeirD",
+          "song": "Marimba",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/d2/f3/45/d2f3458a-b48c-b3c9-7ff3-b441a512dfca/mzaf_9348902578361597513.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b3aa26b135c89551fa0e65775c9ddadf65ea5496ce635141c8789c8bc685381c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "25113b3adfd3fec9a76120a2e4f20f22efdcc262033e0b248477fc5e6cff9864"
+      }
+    },
+    {
+      "row": {
+        "style": "soulful_house",
+        "artist": "Salade Tomate",
+        "song": "16 Nov",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/60/59/81/60598178-8837-3c8b-b1d7-192f0670ca9b/mzaf_6686793631565196076.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/7c/7b/f2/7c7bf2a5-ec2e-43b5-9e59-26b9fdf7e836/cover.jpg/600x600bb.jpg",
+        "release_date": "2018-02-23",
+        "duration_sec": "353.906",
+        "artist_genre": "soulful house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/16-nov/1713312461",
+        "source_url": "https://music.apple.com/us/album/16-nov/1713312461?i=1713312707&uo=4",
+        "recording_id": "apple_music:1713312707",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "soulful_house",
+        "artist": "Salade Tomate",
+        "song": "16 Nov",
+        "recordingUrl": "https://music.apple.com/us/album/16-nov/1713312461?i=1713312707&uo=4",
+        "recordingId": "apple_music:1713312707",
+        "provider": "apple_music",
+        "appleTrackId": "1713312707",
+        "releaseTitle": "SOULFUL HOUSE",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/60/59/81/60598178-8837-3c8b-b1d7-192f0670ca9b/mzaf_6686793631565196076.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/16-nov/1713312461",
+        "evidenceLabel": "Apple Music · SOULFUL HOUSE",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1713312461",
+        "appleArtistId": "1029974973",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/16-nov/1713312461",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Salade Tomate"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:57:21.928Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/60/59/81/60598178-8837-3c8b-b1d7-192f0670ca9b/mzaf_6686793631565196076.plus.aac.p.m4a",
+          "sha256": "4425d9f9ab44c6bb76f03dfdd669f7349bda996b9b0b1d35fa4dd8c32e5f3926",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.005624,
+            "pcmBytes": 10585984
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9669ab4915fd420a4e201fec2843a44014d63f05f37151a1eb12fa5f3ab2d4f0",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.395262589013586,
+          "checkedAt": "2026-12-18T04:57:21.928Z",
+          "recordingId": "apple_music:1713312707",
+          "artist": "Salade Tomate",
+          "song": "16 Nov",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/60/59/81/60598178-8837-3c8b-b1d7-192f0670ca9b/mzaf_6686793631565196076.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "bb4df724fb85f0634e0179fe9c3a7c0050ceac8c66fdec9359a707438aa173c0",
+          "playbackRate": 3
+        },
+        "metadataSha256": "25113b3adfd3fec9a76120a2e4f20f22efdcc262033e0b248477fc5e6cff9864"
+      }
+    },
+    {
+      "row": {
+        "style": "soulful_house",
+        "artist": "Hey Jack",
+        "song": "Figure",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/a0/d1/55/a0d155d3-276f-951b-16f7-b188818456fc/mzaf_58312291201675769.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/7c/7b/f2/7c7bf2a5-ec2e-43b5-9e59-26b9fdf7e836/cover.jpg/600x600bb.jpg",
+        "release_date": "2017-06-23",
+        "duration_sec": "384.25",
+        "artist_genre": "soulful house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/figure/1713312461",
+        "source_url": "https://music.apple.com/us/album/figure/1713312461?i=1713312709&uo=4",
+        "recording_id": "apple_music:1713312709",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "soulful_house",
+        "artist": "Hey Jack",
+        "song": "Figure",
+        "recordingUrl": "https://music.apple.com/us/album/figure/1713312461?i=1713312709&uo=4",
+        "recordingId": "apple_music:1713312709",
+        "provider": "apple_music",
+        "appleTrackId": "1713312709",
+        "releaseTitle": "SOULFUL HOUSE",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/a0/d1/55/a0d155d3-276f-951b-16f7-b188818456fc/mzaf_58312291201675769.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/figure/1713312461",
+        "evidenceLabel": "Apple Music · SOULFUL HOUSE",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1713312461",
+        "appleArtistId": "1080248514",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/figure/1713312461",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Hey Jack"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:57:21.784Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/a0/d1/55/a0d155d3-276f-951b-16f7-b188818456fc/mzaf_58312291201675769.plus.aac.p.m4a",
+          "sha256": "afd7f92b39a5b6d0192e48fde38f7edc9a2cc6c15ba59220e3ce1e9c600325b0",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.005714,
+            "pcmBytes": 10586016
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9669ab4915fd420a4e201fec2843a44014d63f05f37151a1eb12fa5f3ab2d4f0",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2311662100184364,
+          "checkedAt": "2026-12-18T04:57:21.784Z",
+          "recordingId": "apple_music:1713312709",
+          "artist": "Hey Jack",
+          "song": "Figure",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/a0/d1/55/a0d155d3-276f-951b-16f7-b188818456fc/mzaf_58312291201675769.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "99f80551f9947914aacc00176e6156d7bc304b07bdd11f1a3c555f3119a4d5fa",
+          "playbackRate": 3
+        },
+        "metadataSha256": "25113b3adfd3fec9a76120a2e4f20f22efdcc262033e0b248477fc5e6cff9864"
+      }
+    },
+    {
+      "row": {
+        "style": "soulful_house",
+        "artist": "Ananda Project",
+        "song": "Into the Sunrise",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/aa/cc/76/aacc7663-f9d0-7ec3-0aeb-d52f1a975f31/mzaf_190088474105352486.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/74/4f/9c/744f9c26-f5c2-6060-581b-73b65ccf0654/8720996857397.png/600x600bb.jpg",
+        "release_date": "2007-06-18",
+        "duration_sec": "441.8",
+        "artist_genre": "soulful house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/many-starred-sky/1727307956?i=1727307963&uo=4",
+        "source_url": "https://music.apple.com/us/album/into-the-sunrise/1727307956?i=1727307969&uo=4",
+        "recording_id": "apple_music:1727307969",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "soulful_house",
+        "artist": "Ananda Project",
+        "song": "Into the Sunrise",
+        "recordingUrl": "https://music.apple.com/us/album/into-the-sunrise/1727307956?i=1727307969&uo=4",
+        "recordingId": "apple_music:1727307969",
+        "provider": "apple_music",
+        "appleTrackId": "1727307969",
+        "releaseTitle": "Fire Flower",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/aa/cc/76/aacc7663-f9d0-7ec3-0aeb-d52f1a975f31/mzaf_190088474105352486.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/many-starred-sky/1727307956?i=1727307963&uo=4",
+        "evidenceLabel": "Fire Flower",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1727307956",
+        "appleArtistId": "3538090",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/into-the-sunrise/1727307956",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ananda Project"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:56:30.798Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/aa/cc/76/aacc7663-f9d0-7ec3-0aeb-d52f1a975f31/mzaf_190088474105352486.plus.aac.p.m4a",
+          "sha256": "fc0931edb980c25c4b10ba5ce40aeff419eaca48b1ce26e47f26a9e95f2f73b9",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f385ebce6e649839accd06dfdd2e5cd9ab7fa0d2fc0f080d4a47ddeb89bffeba",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.7697199910002115,
+          "checkedAt": "2026-12-18T04:56:30.798Z",
+          "recordingId": "apple_music:1727307969",
+          "artist": "Ananda Project",
+          "song": "Into the Sunrise",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/aa/cc/76/aacc7663-f9d0-7ec3-0aeb-d52f1a975f31/mzaf_190088474105352486.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "333ddf006bd035ea006f64ddc0f287e61e274ace568c4a47cfd8b9529f51e4cc",
+          "playbackRate": 3
+        },
+        "metadataSha256": "3cf277b13cf65211b5167bdd120e2aeb31c06a7eb9a7e20b23dca5759dee194a",
+        "anchorRecordingId": "apple_music:1727307963",
+        "anchorArtistName": "Ananda Project",
+        "anchorTrackName": "Many Starred Sky"
+      }
+    },
+    {
+      "row": {
+        "style": "soulful_house",
+        "artist": "Martin Brodin",
+        "song": "Don't Stop the Dance",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d1/3b/01/d13b017c-d520-8b1b-6a27-46d6804db98d/mzaf_711728859711503486.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/62/c0/61/62c0617e-41f2-4011-b2aa-7ef869acee0a/888608736329.jpg/600x600bb.jpg",
+        "release_date": "2013-03-29",
+        "duration_sec": "379.739",
+        "artist_genre": "soulful house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/dont-stop-the-dance/6830504339",
+        "source_url": "https://music.apple.com/us/album/dont-stop-the-dance/6830504339?i=6830504635&uo=4",
+        "recording_id": "apple_music:6830504635",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "soulful_house",
+        "artist": "Martin Brodin",
+        "song": "Don't Stop the Dance",
+        "recordingUrl": "https://music.apple.com/us/album/dont-stop-the-dance/6830504339?i=6830504635&uo=4",
+        "recordingId": "apple_music:6830504635",
+        "provider": "apple_music",
+        "appleTrackId": "6830504635",
+        "releaseTitle": "Soulful House - Dirty House & Deep Chill",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d1/3b/01/d13b017c-d520-8b1b-6a27-46d6804db98d/mzaf_711728859711503486.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/dont-stop-the-dance/6830504339",
+        "evidenceLabel": "Apple Music · Soulful House - Dirty House & Deep Chill",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6830504339",
+        "appleArtistId": "81658018",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/dont-stop-the-dance/6830504339",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Martin Brodin"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:06:02.319Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d1/3b/01/d13b017c-d520-8b1b-6a27-46d6804db98d/mzaf_711728859711503486.plus.aac.p.m4a",
+          "sha256": "959d9e53a1deb6520f155647debc6925bca71145e6ace9083fefcd1132b147eb",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a90acecdc748ec03c05cc5e1713d0be6116db2c3ced989cec3d1fd73914ed74d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2826486620134845,
+          "checkedAt": "2026-12-18T05:06:02.319Z",
+          "recordingId": "apple_music:6830504635",
+          "artist": "Martin Brodin",
+          "song": "Don't Stop the Dance",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d1/3b/01/d13b017c-d520-8b1b-6a27-46d6804db98d/mzaf_711728859711503486.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "48292530fc9c0f9f7a7e5b4b7840b18010bc4dc79ca0d8493572d3ad109acbae",
+          "playbackRate": 3
+        },
+        "metadataSha256": "5babfa97684f5575057a8d4b08ee6e4bbe1c098767852bd77c218d20fd14da47"
+      }
+    },
+    {
+      "row": {
+        "style": "soulful_house",
+        "artist": "Toddi Reed",
+        "song": "The Funk in Me",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/82/f7/3e/82f73ec2-b457-ce37-a944-2fb729ce4add/mzaf_16366374360944986539.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/62/c0/61/62c0617e-41f2-4011-b2aa-7ef869acee0a/888608736329.jpg/600x600bb.jpg",
+        "release_date": "2014-03-09",
+        "duration_sec": "385.945",
+        "artist_genre": "soulful house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/the-funk-in-me/6830504339",
+        "source_url": "https://music.apple.com/us/album/the-funk-in-me/6830504339?i=6830505000&uo=4",
+        "recording_id": "apple_music:6830505000",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "soulful_house",
+        "artist": "Toddi Reed",
+        "song": "The Funk in Me",
+        "recordingUrl": "https://music.apple.com/us/album/the-funk-in-me/6830504339?i=6830505000&uo=4",
+        "recordingId": "apple_music:6830505000",
+        "provider": "apple_music",
+        "appleTrackId": "6830505000",
+        "releaseTitle": "Soulful House - Dirty House & Deep Chill",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/82/f7/3e/82f73ec2-b457-ce37-a944-2fb729ce4add/mzaf_16366374360944986539.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/the-funk-in-me/6830504339",
+        "evidenceLabel": "Apple Music · Soulful House - Dirty House & Deep Chill",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6830504339",
+        "appleArtistId": "308323638",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/the-funk-in-me/6830504339",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Toddi Reed"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:06:01.420Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/82/f7/3e/82f73ec2-b457-ce37-a944-2fb729ce4add/mzaf_16366374360944986539.plus.aac.p.m4a",
+          "sha256": "61833313be1faf6ce4031574beb8c339e1c49be2e6e6d521c975774f2af09c35",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a90acecdc748ec03c05cc5e1713d0be6116db2c3ced989cec3d1fd73914ed74d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.35156304298154,
+          "checkedAt": "2026-12-18T05:06:01.420Z",
+          "recordingId": "apple_music:6830505000",
+          "artist": "Toddi Reed",
+          "song": "The Funk in Me",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/82/f7/3e/82f73ec2-b457-ce37-a944-2fb729ce4add/mzaf_16366374360944986539.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7ca721c0ac4d41e473d6428fb50f0e083b600f43750db39a3ece7dadfa4ac222",
+          "playbackRate": 3
+        },
+        "metadataSha256": "5babfa97684f5575057a8d4b08ee6e4bbe1c098767852bd77c218d20fd14da47"
+      }
+    },
+    {
+      "row": {
+        "style": "soulful_house",
+        "artist": "Hissy",
+        "song": "Heartbeat",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/41/88/58/41885821-2643-e5ae-3e9d-91f802d753f8/mzaf_3725529464290740396.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/62/c0/61/62c0617e-41f2-4011-b2aa-7ef869acee0a/888608736329.jpg/600x600bb.jpg",
+        "release_date": "2013-11-15",
+        "duration_sec": "384.978",
+        "artist_genre": "soulful house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/heartbeat/6830504339",
+        "source_url": "https://music.apple.com/us/album/heartbeat/6830504339?i=6830505131&uo=4",
+        "recording_id": "apple_music:6830505131",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "soulful_house",
+        "artist": "Hissy",
+        "song": "Heartbeat",
+        "recordingUrl": "https://music.apple.com/us/album/heartbeat/6830504339?i=6830505131&uo=4",
+        "recordingId": "apple_music:6830505131",
+        "provider": "apple_music",
+        "appleTrackId": "6830505131",
+        "releaseTitle": "Soulful House - Dirty House & Deep Chill",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/41/88/58/41885821-2643-e5ae-3e9d-91f802d753f8/mzaf_3725529464290740396.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/heartbeat/6830504339",
+        "evidenceLabel": "Apple Music · Soulful House - Dirty House & Deep Chill",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6830504339",
+        "appleArtistId": "735735105",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/heartbeat/6830504339",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Hissy"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:06:01.390Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/41/88/58/41885821-2643-e5ae-3e9d-91f802d753f8/mzaf_3725529464290740396.plus.aac.p.m4a",
+          "sha256": "f15f75729952766adc3810fc0958b740d437f190ae8842b3b3231f91859a162c",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a90acecdc748ec03c05cc5e1713d0be6116db2c3ced989cec3d1fd73914ed74d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2331550129860673,
+          "checkedAt": "2026-12-18T05:06:01.390Z",
+          "recordingId": "apple_music:6830505131",
+          "artist": "Hissy",
+          "song": "Heartbeat",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/41/88/58/41885821-2643-e5ae-3e9d-91f802d753f8/mzaf_3725529464290740396.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a4825167f617deaccba442f3acd84e762a9116454e884e8b196bf950f18f3494",
+          "playbackRate": 3
+        },
+        "metadataSha256": "5babfa97684f5575057a8d4b08ee6e4bbe1c098767852bd77c218d20fd14da47"
+      }
+    },
+    {
+      "row": {
+        "style": "soulful_house",
+        "artist": "Ida Corr",
+        "song": "Wgaca",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/be/65/5a/be655aa2-6e68-835d-600f-effc71624f58/mzaf_4121801077750980902.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fe/ed/14/feed14b6-06f9-6f36-aedc-038079ad60cb/888002488077.jpg/600x600bb.jpg",
+        "release_date": "2013-06-03",
+        "duration_sec": "223.796",
+        "artist_genre": "soulful house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/wgaca/6830562629",
+        "source_url": "https://music.apple.com/us/album/wgaca/6830562629?i=6830562638&uo=4",
+        "recording_id": "apple_music:6830562638",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "soulful_house",
+        "artist": "Ida Corr",
+        "song": "Wgaca",
+        "recordingUrl": "https://music.apple.com/us/album/wgaca/6830562629?i=6830562638&uo=4",
+        "recordingId": "apple_music:6830562638",
+        "provider": "apple_music",
+        "appleTrackId": "6830562638",
+        "releaseTitle": "Soulful House (Lifestyle Mantras)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/be/65/5a/be655aa2-6e68-835d-600f-effc71624f58/mzaf_4121801077750980902.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/wgaca/6830562629",
+        "evidenceLabel": "Apple Music · Soulful House (Lifestyle Mantras)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6830562629",
+        "appleArtistId": "70896000",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/wgaca/6830562629",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ida Corr"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:56.414Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/be/65/5a/be655aa2-6e68-835d-600f-effc71624f58/mzaf_4121801077750980902.plus.aac.p.m4a",
+          "sha256": "97555b086354ac72d3323069d34e9da6482d67486c60bde9969649fef4468871",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d261a2c4f4d5111f4f37c04810d86bdc93bf815e50b0e8bf55ec194f107398a9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3562963130059047,
+          "checkedAt": "2026-12-18T05:05:56.414Z",
+          "recordingId": "apple_music:6830562638",
+          "artist": "Ida Corr",
+          "song": "Wgaca",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/be/65/5a/be655aa2-6e68-835d-600f-effc71624f58/mzaf_4121801077750980902.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3f4bcd3efb021b697f00e060bee8cc421e52960d076699f57e8bfee734b2661a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "5babfa97684f5575057a8d4b08ee6e4bbe1c098767852bd77c218d20fd14da47"
+      }
+    },
+    {
+      "row": {
+        "style": "soulful_house",
+        "artist": "BrianBerg",
+        "song": "Ripe Around Now (Original)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9f/3b/9e/9f3b9eac-3780-7739-d900-b1c3cae7ab86/mzaf_12026905446689008475.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fe/ed/14/feed14b6-06f9-6f36-aedc-038079ad60cb/888002488077.jpg/600x600bb.jpg",
+        "release_date": "2011-12-19",
+        "duration_sec": "462.751",
+        "artist_genre": "soulful house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/ripe-around-now-original/6830562629",
+        "source_url": "https://music.apple.com/us/album/ripe-around-now-original/6830562629?i=6830562950&uo=4",
+        "recording_id": "apple_music:6830562950",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "soulful_house",
+        "artist": "BrianBerg",
+        "song": "Ripe Around Now (Original)",
+        "recordingUrl": "https://music.apple.com/us/album/ripe-around-now-original/6830562629?i=6830562950&uo=4",
+        "recordingId": "apple_music:6830562950",
+        "provider": "apple_music",
+        "appleTrackId": "6830562950",
+        "releaseTitle": "Soulful House (Lifestyle Mantras)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9f/3b/9e/9f3b9eac-3780-7739-d900-b1c3cae7ab86/mzaf_12026905446689008475.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/ripe-around-now-original/6830562629",
+        "evidenceLabel": "Apple Music · Soulful House (Lifestyle Mantras)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6830562629",
+        "appleArtistId": "439772344",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/ripe-around-now-original/6830562629",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "BrianBerg"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:57.308Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9f/3b/9e/9f3b9eac-3780-7739-d900-b1c3cae7ab86/mzaf_12026905446689008475.plus.aac.p.m4a",
+          "sha256": "711867b41fbecd36913d31b3de1650ae5cef2a653ea44ab3226c243e5b9d7ec7",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d261a2c4f4d5111f4f37c04810d86bdc93bf815e50b0e8bf55ec194f107398a9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2212492959757615,
+          "checkedAt": "2026-12-18T05:05:57.308Z",
+          "recordingId": "apple_music:6830562950",
+          "artist": "BrianBerg",
+          "song": "Ripe Around Now (Original)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9f/3b/9e/9f3b9eac-3780-7739-d900-b1c3cae7ab86/mzaf_12026905446689008475.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9383c86713ad8bf2de447426089558a0a1583a105fc26c018ec003098fbbc180",
+          "playbackRate": 3
+        },
+        "metadataSha256": "5babfa97684f5575057a8d4b08ee6e4bbe1c098767852bd77c218d20fd14da47"
+      }
+    },
+    {
+      "row": {
+        "style": "soulful_house",
+        "artist": "o.b.e",
+        "song": "Ex Deep",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/10/bc/08/10bc08cf-64b9-258f-eb01-0588522cf190/mzaf_7381816677587261604.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fe/ed/14/feed14b6-06f9-6f36-aedc-038079ad60cb/888002488077.jpg/600x600bb.jpg",
+        "release_date": "2010-03-29",
+        "duration_sec": "384.0",
+        "artist_genre": "soulful house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/ex-deep/6830562629",
+        "source_url": "https://music.apple.com/us/album/ex-deep/6830562629?i=6830562972&uo=4",
+        "recording_id": "apple_music:6830562972",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "soulful_house",
+        "artist": "o.b.e",
+        "song": "Ex Deep",
+        "recordingUrl": "https://music.apple.com/us/album/ex-deep/6830562629?i=6830562972&uo=4",
+        "recordingId": "apple_music:6830562972",
+        "provider": "apple_music",
+        "appleTrackId": "6830562972",
+        "releaseTitle": "Soulful House (Lifestyle Mantras)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/10/bc/08/10bc08cf-64b9-258f-eb01-0588522cf190/mzaf_7381816677587261604.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/ex-deep/6830562629",
+        "evidenceLabel": "Apple Music · Soulful House (Lifestyle Mantras)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6830562629",
+        "appleArtistId": "195003273",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/ex-deep/6830562629",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "o.b.e"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:56.470Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/10/bc/08/10bc08cf-64b9-258f-eb01-0588522cf190/mzaf_7381816677587261604.plus.aac.p.m4a",
+          "sha256": "1a71ce6b1b6553df6ee7b8394ccf336e390a4a971d73a6e3ee48551fe52b8430",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d261a2c4f4d5111f4f37c04810d86bdc93bf815e50b0e8bf55ec194f107398a9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2738283739635734,
+          "checkedAt": "2026-12-18T05:05:56.470Z",
+          "recordingId": "apple_music:6830562972",
+          "artist": "o.b.e",
+          "song": "Ex Deep",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/10/bc/08/10bc08cf-64b9-258f-eb01-0588522cf190/mzaf_7381816677587261604.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "12b31a186684438e79ac5c1cdc1dbde73a57a5d0c502540f492de359432606ee",
+          "playbackRate": 3
+        },
+        "metadataSha256": "5babfa97684f5575057a8d4b08ee6e4bbe1c098767852bd77c218d20fd14da47"
       }
     }
   ],

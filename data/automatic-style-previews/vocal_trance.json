@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "vocal_trance",
-  "checkedAt": "2026-12-18T03:18:55.765Z",
+  "checkedAt": "2026-12-18T05:01:18.174Z",
   "records": [
     {
       "row": {
@@ -2058,6 +2058,297 @@
           "receiptSha256": "e0b1115a0baf3b361eac32dd50cd937885683b131fb9eaaea2f2313623d4d9ef"
         },
         "metadataSha256": "1f197cda5fbc327bb230b177706fca9abcc6806241fdcdc8de17ce3061ecf909"
+      }
+    },
+    {
+      "row": {
+        "style": "vocal_trance",
+        "artist": "Luke Bond & Cartel",
+        "song": "Once More",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d7/f3/24/d7f32409-ba0f-19d7-00af-133033d29d69/mzaf_3824835694218232048.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music7/v4/f2/92/76/f292762d-0a99-cb80-a90c-7690e2396541/8718522080708.png/600x600bb.jpg",
+        "release_date": "2016-01-08",
+        "duration_sec": "234.844",
+        "artist_genre": "vocal trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/vocal-trance-hits-by-armada-music/pl.06ce14f4faf74373b9226302adb343c0",
+        "source_url": "https://music.apple.com/us/album/once-more/1064917462?i=1064917465&uo=4",
+        "recording_id": "apple_music:1064917465",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "vocal_trance",
+        "artist": "Luke Bond & Cartel",
+        "song": "Once More",
+        "recordingUrl": "https://music.apple.com/us/album/once-more/1064917462?i=1064917465&uo=4",
+        "recordingId": "apple_music:1064917465",
+        "provider": "apple_music",
+        "appleTrackId": "1064917465",
+        "releaseTitle": "Once More - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d7/f3/24/d7f32409-ba0f-19d7-00af-133033d29d69/mzaf_3824835694218232048.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/vocal-trance-hits-by-armada-music/pl.06ce14f4faf74373b9226302adb343c0",
+        "evidenceLabel": "Armada Music · Vocal Trance Hits - by Armada Music · Once More",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1064917462",
+        "appleArtistId": "394094938",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/once-more/1064917462",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Luke Bond & Cartel"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:18.174Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d7/f3/24/d7f32409-ba0f-19d7-00af-133033d29d69/mzaf_3824835694218232048.plus.aac.p.m4a",
+          "sha256": "c0f4adef57054d5c8fdff3b10c677177acf1a18be9026cd86e3faa530a033df7",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.020952,
+            "pcmBytes": 10591392
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "46967318e6d507d3c654b837cdd1c23f8bcc81565808a639777a0d26e4f09b56",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2125059430257568,
+          "checkedAt": "2026-12-18T05:01:18.174Z",
+          "recordingId": "apple_music:1064917465",
+          "artist": "Luke Bond & Cartel",
+          "song": "Once More",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d7/f3/24/d7f32409-ba0f-19d7-00af-133033d29d69/mzaf_3824835694218232048.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "dabb51c03013ae6fb14e074a38088e9934677765e8c5ada89675db815bd23acf",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f8603125b1a980c5932261abf554bcfb8b8fa618e38077d07ac50f6d863a4323",
+        "playlist": {
+          "name": "Vocal Trance Hits - by Armada Music",
+          "position": 9,
+          "url": "https://music.apple.com/us/song/once-more/1064917465",
+          "observedAt": "2026-12-18T04:30:37.510Z",
+          "sha256": "59360b7336ec15d054994706f23737ec149dcc77aa32da12cf68648c8d149f26"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "vocal_trance",
+        "artist": "Saad Ayub & Jennifer Rene",
+        "song": "Move On",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c9/5a/a3/c95aa372-3437-8361-0cfd-dba6cd32a315/mzaf_6496582533907276633.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a9/7b/fe/a97bfe6c-0b67-4e72-0c49-f39a71a3cfa9/8718522081132.png/600x600bb.jpg",
+        "release_date": "2016-01-22",
+        "duration_sec": "217.188",
+        "artist_genre": "vocal trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/vocal-trance-hits-by-armada-music/pl.06ce14f4faf74373b9226302adb343c0",
+        "source_url": "https://music.apple.com/us/album/move-on/1069830883?i=1069830889&uo=4",
+        "recording_id": "apple_music:1069830889",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "vocal_trance",
+        "artist": "Saad Ayub & Jennifer Rene",
+        "song": "Move On",
+        "recordingUrl": "https://music.apple.com/us/album/move-on/1069830883?i=1069830889&uo=4",
+        "recordingId": "apple_music:1069830889",
+        "provider": "apple_music",
+        "appleTrackId": "1069830889",
+        "releaseTitle": "Move On - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c9/5a/a3/c95aa372-3437-8361-0cfd-dba6cd32a315/mzaf_6496582533907276633.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/vocal-trance-hits-by-armada-music/pl.06ce14f4faf74373b9226302adb343c0",
+        "evidenceLabel": "Armada Music · Vocal Trance Hits - by Armada Music · Move On",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1069830883",
+        "appleArtistId": "689715125",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/move-on/1069830883",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Saad Ayub & Jennifer Rene"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:02.517Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c9/5a/a3/c95aa372-3437-8361-0cfd-dba6cd32a315/mzaf_6496582533907276633.plus.aac.p.m4a",
+          "sha256": "abcb56ec4dde280d184323d0b19ddb9564540c60632554aafca6983a991dbc38",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ac0d7e503d779c682f2291427a25b6eaccbb9e30160d4c8e152cf4ffa130f891",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.413622264006281,
+          "checkedAt": "2026-12-18T05:01:02.517Z",
+          "recordingId": "apple_music:1069830889",
+          "artist": "Saad Ayub & Jennifer Rene",
+          "song": "Move On",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c9/5a/a3/c95aa372-3437-8361-0cfd-dba6cd32a315/mzaf_6496582533907276633.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "103ddb43511f22a1f3aa64e59da8db5d8d6549e0b6f71c7ed76e2ad0309dbe59",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f8603125b1a980c5932261abf554bcfb8b8fa618e38077d07ac50f6d863a4323",
+        "playlist": {
+          "name": "Vocal Trance Hits - by Armada Music",
+          "position": 2,
+          "url": "https://music.apple.com/us/song/move-on/1069830889",
+          "observedAt": "2026-12-18T04:30:37.510Z",
+          "sha256": "59360b7336ec15d054994706f23737ec149dcc77aa32da12cf68648c8d149f26"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "vocal_trance",
+        "artist": "Suspect 44 & Soar",
+        "song": "Fall for You",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/9d/c2/af/9dc2afe4-d27f-8f5f-e104-bef411348522/mzaf_8030520901126812548.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music49/v4/0d/88/2c/0d882c46-b738-fd08-2b3f-cfbd474e4e32/8718522081996.png/600x600bb.jpg",
+        "release_date": "2016-02-05",
+        "duration_sec": "202.004",
+        "artist_genre": "vocal trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/vocal-trance-hits-by-armada-music/pl.06ce14f4faf74373b9226302adb343c0",
+        "source_url": "https://music.apple.com/us/album/fall-for-you/1075101732?i=1075102173&uo=4",
+        "recording_id": "apple_music:1075102173",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "vocal_trance",
+        "artist": "Suspect 44 & Soar",
+        "song": "Fall for You",
+        "recordingUrl": "https://music.apple.com/us/album/fall-for-you/1075101732?i=1075102173&uo=4",
+        "recordingId": "apple_music:1075102173",
+        "provider": "apple_music",
+        "appleTrackId": "1075102173",
+        "releaseTitle": "Fall for You - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/9d/c2/af/9dc2afe4-d27f-8f5f-e104-bef411348522/mzaf_8030520901126812548.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/vocal-trance-hits-by-armada-music/pl.06ce14f4faf74373b9226302adb343c0",
+        "evidenceLabel": "Armada Music · Vocal Trance Hits - by Armada Music · Fall for You",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1075101732",
+        "appleArtistId": "378423365",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/fall-for-you/1075101732",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Suspect 44 & Soar"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:03.659Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/9d/c2/af/9dc2afe4-d27f-8f5f-e104-bef411348522/mzaf_8030520901126812548.plus.aac.p.m4a",
+          "sha256": "4e4a8c5fb9ccf4eb0014051c57c792e8f24f7935f4363d01824ad192b132bdf5",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ce7442184668e845f9a79a0d2919da4cb0b69fe5ff97a6a7d4f60ece2ab5dd50",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2666905370257084,
+          "checkedAt": "2026-12-18T05:01:03.659Z",
+          "recordingId": "apple_music:1075102173",
+          "artist": "Suspect 44 & Soar",
+          "song": "Fall for You",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/9d/c2/af/9dc2afe4-d27f-8f5f-e104-bef411348522/mzaf_8030520901126812548.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c7d8df2672ab0abd4bfa0eb34817a50b186b3718185032a610cb099014ede75c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f8603125b1a980c5932261abf554bcfb8b8fa618e38077d07ac50f6d863a4323",
+        "playlist": {
+          "name": "Vocal Trance Hits - by Armada Music",
+          "position": 6,
+          "url": "https://music.apple.com/us/song/fall-for-you/1075102173",
+          "observedAt": "2026-12-18T04:30:37.510Z",
+          "sha256": "59360b7336ec15d054994706f23737ec149dcc77aa32da12cf68648c8d149f26"
+        }
       }
     }
   ],

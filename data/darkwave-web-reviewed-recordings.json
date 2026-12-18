@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "darkwave",
-  "checkedAt": "2026-12-01T10:07:50.076Z",
+  "checkedAt": "2026-12-18T05:01:42.983Z",
   "records": [
     {
       "row": {
@@ -913,6 +913,686 @@
           "audio_browser_verified"
         ],
         "checkedAt": "2026-12-01T10:07:50.076Z"
+      }
+    },
+    {
+      "row": {
+        "universe": "electronic",
+        "style": "darkwave",
+        "artist": "Camouflage",
+        "song": "The Great Commandment",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e8/4e/36/e84e361e-4ed1-a2bb-9909-17faeb7ae93c/mzaf_1920619466330677077.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/3d/f2/77/3df277bb-0e78-a05b-807d-da9e08701e12/00042283543720.rgb.jpg/600x600bb.jpg",
+        "release_date": "1988-03-04",
+        "duration_sec": "257",
+        "artist_genre": "darkwave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/dark-wave-essentials/pl.408aa52e952943dd8ba9de91ae80d636",
+        "source_url": "https://music.apple.com/us/album/the-great-commandment/1442239286?i=1442239298",
+        "recording_id": "apple_music:1442239298",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218b;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "darkwave",
+        "artist": "Camouflage",
+        "song": "The Great Commandment",
+        "recordingUrl": "https://music.apple.com/us/album/the-great-commandment/1442239286?i=1442239298",
+        "evidenceUrl": "https://music.apple.com/us/playlist/dark-wave-essentials/pl.408aa52e952943dd8ba9de91ae80d636",
+        "recordingId": "apple_music:1442239298",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Indie in Dark Wave Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e8/4e/36/e84e361e-4ed1-a2bb-9909-17faeb7ae93c/mzaf_1920619466330677077.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1442239298",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218b"
+        ],
+        "checkedAt": "2026-12-18T05:01:35.128Z",
+        "appleArtistId": "13500338",
+        "appleCollectionId": "1442239286",
+        "metadataSha256": "e744e15b00f85ab49e5210ff4ae562a9a54831835df2e0a39c4a9b979648fd80",
+        "playlist": {
+          "name": "Dark Wave Essentials",
+          "position": 25,
+          "url": "https://music.apple.com/us/song/the-great-commandment/1442239298",
+          "sha256": "2b7cb7225480307871cdb13930015d7f68fc3fe8d4d7e02d3826a05f16cf9115",
+          "observedAt": "2026-12-18T04:30:35.059Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "c460b34822c0266dc552801ddd52f00b8af5978d323731781efddd836ca7bdaa",
+          "durationSec": 30.000454,
+          "method": "AudioToolbox",
+          "pcmBytes": 10584160
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "e95711a532f672db66e600ce887ecce13bb93769abc041c601b928e7509abbc7",
+          "width": 600,
+          "height": 595,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/3d/f2/77/3df277bb-0e78-a05b-807d-da9e08701e12/00042283543720.rgb.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.2329708700016075
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "electronic",
+        "style": "darkwave",
+        "artist": "The Bolshoi",
+        "song": "Away",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/61/01/39/61013990-d2bd-d1b5-1f0f-73e9dae470ca/mzaf_11137898784790631389.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/8e/10/ed/8e10edb2-ed7b-025e-bf37-c8f8e9fa144c/607618202262.png/600x600bb.jpg",
+        "release_date": "1986-03-31",
+        "duration_sec": "296",
+        "artist_genre": "darkwave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/dark-wave-essentials/pl.408aa52e952943dd8ba9de91ae80d636",
+        "source_url": "https://music.apple.com/us/album/away/1231485259?i=1231485722",
+        "recording_id": "apple_music:1231485722",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218b;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "darkwave",
+        "artist": "The Bolshoi",
+        "song": "Away",
+        "recordingUrl": "https://music.apple.com/us/album/away/1231485259?i=1231485722",
+        "evidenceUrl": "https://music.apple.com/us/playlist/dark-wave-essentials/pl.408aa52e952943dd8ba9de91ae80d636",
+        "recordingId": "apple_music:1231485722",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Indie in Dark Wave Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/61/01/39/61013990-d2bd-d1b5-1f0f-73e9dae470ca/mzaf_11137898784790631389.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1231485722",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218b"
+        ],
+        "checkedAt": "2026-12-18T05:01:35.206Z",
+        "appleArtistId": "3025067",
+        "appleCollectionId": "1231485259",
+        "metadataSha256": "e744e15b00f85ab49e5210ff4ae562a9a54831835df2e0a39c4a9b979648fd80",
+        "playlist": {
+          "name": "Dark Wave Essentials",
+          "position": 27,
+          "url": "https://music.apple.com/us/song/away/1231485722",
+          "sha256": "2b7cb7225480307871cdb13930015d7f68fc3fe8d4d7e02d3826a05f16cf9115",
+          "observedAt": "2026-12-18T04:30:35.059Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "11b844f21e19565ab3b800fee8f25120984566702d76b7a2f24473f048736940",
+          "durationSec": 30,
+          "method": "AudioToolbox",
+          "pcmBytes": 10584000
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "5c357b7c65b55f5577ab57c47c3b20849d3f2ce63a3161b579526a047c9d4e8f",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/8e/10/ed/8e10edb2-ed7b-025e-bf37-c8f8e9fa144c/607618202262.png/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.194316869035945
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "electronic",
+        "style": "darkwave",
+        "artist": "The Chameleons",
+        "song": "Up the Down Escalator",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cd/fc/9f/cdfc9fe7-28dc-5e16-dae7-c74c538b9e75/mzaf_11751536646600383965.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/03/7d/21/037d2113-f1f3-f893-27c0-621f7c6e2eb3/mzi.fygdftta.jpg/600x600bb.jpg",
+        "release_date": "1983-01-01",
+        "duration_sec": "238",
+        "artist_genre": "darkwave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/dark-wave-essentials/pl.408aa52e952943dd8ba9de91ae80d636",
+        "source_url": "https://music.apple.com/us/album/up-the-down-escalator/506784553?i=506784837",
+        "recording_id": "apple_music:506784837",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218b;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "darkwave",
+        "artist": "The Chameleons",
+        "song": "Up the Down Escalator",
+        "recordingUrl": "https://music.apple.com/us/album/up-the-down-escalator/506784553?i=506784837",
+        "evidenceUrl": "https://music.apple.com/us/playlist/dark-wave-essentials/pl.408aa52e952943dd8ba9de91ae80d636",
+        "recordingId": "apple_music:506784837",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Indie in Dark Wave Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cd/fc/9f/cdfc9fe7-28dc-5e16-dae7-c74c538b9e75/mzaf_11751536646600383965.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "506784837",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218b"
+        ],
+        "checkedAt": "2026-12-18T05:01:36.844Z",
+        "appleArtistId": "32354597",
+        "appleCollectionId": "506784553",
+        "metadataSha256": "e744e15b00f85ab49e5210ff4ae562a9a54831835df2e0a39c4a9b979648fd80",
+        "playlist": {
+          "name": "Dark Wave Essentials",
+          "position": 31,
+          "url": "https://music.apple.com/us/song/up-the-down-escalator/506784837",
+          "sha256": "2b7cb7225480307871cdb13930015d7f68fc3fe8d4d7e02d3826a05f16cf9115",
+          "observedAt": "2026-12-18T04:30:35.059Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "9a3161bab170d25f3d9d592a5097292ee9e53e51962bc465b5f69f85d0535528",
+          "durationSec": 30,
+          "method": "AudioToolbox",
+          "pcmBytes": 10584000
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "4fba1c281ecd76c4237af9a103cac9a68d560a49ff6c311e472e4f977ad2480f",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/03/7d/21/037d2113-f1f3-f893-27c0-621f7c6e2eb3/mzi.fygdftta.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.2015074490032447
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "electronic",
+        "style": "darkwave",
+        "artist": "Visage",
+        "song": "Fade To Grey",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bf/b8/4f/bfb84f18-a631-bbfa-71c4-41d22a223cdb/mzaf_9108023299246588831.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/e7/99/03/e79903d1-f3c2-d20b-8c23-ecd6970962bd/00602547443090.rgb.jpg/600x600bb.jpg",
+        "release_date": "1980-01-01",
+        "duration_sec": "239",
+        "artist_genre": "darkwave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/dark-wave-essentials/pl.408aa52e952943dd8ba9de91ae80d636",
+        "source_url": "https://music.apple.com/us/album/fade-to-grey/1443923018?i=1443923518",
+        "recording_id": "apple_music:1443923518",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218b;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "darkwave",
+        "artist": "Visage",
+        "song": "Fade To Grey",
+        "recordingUrl": "https://music.apple.com/us/album/fade-to-grey/1443923018?i=1443923518",
+        "evidenceUrl": "https://music.apple.com/us/playlist/dark-wave-essentials/pl.408aa52e952943dd8ba9de91ae80d636",
+        "recordingId": "apple_music:1443923518",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Indie in Dark Wave Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bf/b8/4f/bfb84f18-a631-bbfa-71c4-41d22a223cdb/mzaf_9108023299246588831.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1443923518",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218b"
+        ],
+        "checkedAt": "2026-12-18T05:01:37.206Z",
+        "appleArtistId": "1971552",
+        "appleCollectionId": "1443923018",
+        "metadataSha256": "e744e15b00f85ab49e5210ff4ae562a9a54831835df2e0a39c4a9b979648fd80",
+        "playlist": {
+          "name": "Dark Wave Essentials",
+          "position": 32,
+          "url": "https://music.apple.com/us/song/fade-to-grey/1443923518",
+          "sha256": "2b7cb7225480307871cdb13930015d7f68fc3fe8d4d7e02d3826a05f16cf9115",
+          "observedAt": "2026-12-18T04:30:35.059Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "a76f70aa57547a13ca6d858db1a80ebfdb4e76372d088481c8cf8d3815c4e788",
+          "durationSec": 30.005533,
+          "method": "AudioToolbox",
+          "pcmBytes": 10585952
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "12c24576b9cd6ea14fed7ef74cbdcbda4c638d9000abc4fcb61bc1533c87b4cd",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/e7/99/03/e79903d1-f3c2-d20b-8c23-ecd6970962bd/00602547443090.rgb.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.314378732975938
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "electronic",
+        "style": "darkwave",
+        "artist": "The Mission",
+        "song": "Deliverance",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7b/24/62/7b2462a5-36d1-d2f0-213f-88d36810e3b0/mzaf_6663805825035400620.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/97/0a/b6/970ab6a8-6173-3657-599f-64a296e15765/dj.izbwxzci.tif/600x600bb.jpg",
+        "release_date": "1999-11-02",
+        "duration_sec": "285",
+        "artist_genre": "darkwave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/dark-wave-essentials/pl.408aa52e952943dd8ba9de91ae80d636",
+        "source_url": "https://music.apple.com/us/album/deliverance/151856452?i=151856465",
+        "recording_id": "apple_music:151856465",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218b;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "darkwave",
+        "artist": "The Mission",
+        "song": "Deliverance",
+        "recordingUrl": "https://music.apple.com/us/album/deliverance/151856452?i=151856465",
+        "evidenceUrl": "https://music.apple.com/us/playlist/dark-wave-essentials/pl.408aa52e952943dd8ba9de91ae80d636",
+        "recordingId": "apple_music:151856465",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Indie in Dark Wave Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7b/24/62/7b2462a5-36d1-d2f0-213f-88d36810e3b0/mzaf_6663805825035400620.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "151856465",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218b"
+        ],
+        "checkedAt": "2026-12-18T05:01:37.104Z",
+        "appleArtistId": "81186",
+        "appleCollectionId": "151856452",
+        "metadataSha256": "e744e15b00f85ab49e5210ff4ae562a9a54831835df2e0a39c4a9b979648fd80",
+        "playlist": {
+          "name": "Dark Wave Essentials",
+          "position": 33,
+          "url": "https://music.apple.com/us/song/deliverance/151856465",
+          "sha256": "2b7cb7225480307871cdb13930015d7f68fc3fe8d4d7e02d3826a05f16cf9115",
+          "observedAt": "2026-12-18T04:30:35.059Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "dff0b1dc186772e4f03a0bb21ae4027f0db3267f972072718d3301d87c8753d4",
+          "durationSec": 30,
+          "method": "AudioToolbox",
+          "pcmBytes": 10584000
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "14a4b8a999aebaefa2ecc24fea75c6bee49a547c0796b685b9e5ad4853b75952",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/97/0a/b6/970ab6a8-6173-3657-599f-64a296e15765/dj.izbwxzci.tif/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.270021506999173
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "electronic",
+        "style": "darkwave",
+        "artist": "London After Midnight",
+        "song": "Kiss",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d5/4e/4c/d54e4cc3-f583-135f-4e53-9465085ce8c8/mzaf_3270273960584190883.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/3b/68/89/3b6889e8-a4bb-c6d1-3cfd-cf12483f8739/dj.mmjrlmpt.jpg/600x600bb.jpg",
+        "release_date": "1998-09-15",
+        "duration_sec": "385",
+        "artist_genre": "darkwave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/dark-wave-essentials/pl.408aa52e952943dd8ba9de91ae80d636",
+        "source_url": "https://music.apple.com/us/album/kiss/111801234?i=111801078",
+        "recording_id": "apple_music:111801078",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218b;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "darkwave",
+        "artist": "London After Midnight",
+        "song": "Kiss",
+        "recordingUrl": "https://music.apple.com/us/album/kiss/111801234?i=111801078",
+        "evidenceUrl": "https://music.apple.com/us/playlist/dark-wave-essentials/pl.408aa52e952943dd8ba9de91ae80d636",
+        "recordingId": "apple_music:111801078",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Indie in Dark Wave Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d5/4e/4c/d54e4cc3-f583-135f-4e53-9465085ce8c8/mzaf_3270273960584190883.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "111801078",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218b"
+        ],
+        "checkedAt": "2026-12-18T05:01:39.798Z",
+        "appleArtistId": "111799634",
+        "appleCollectionId": "111801234",
+        "metadataSha256": "e744e15b00f85ab49e5210ff4ae562a9a54831835df2e0a39c4a9b979648fd80",
+        "playlist": {
+          "name": "Dark Wave Essentials",
+          "position": 36,
+          "url": "https://music.apple.com/us/song/kiss/111801078",
+          "sha256": "2b7cb7225480307871cdb13930015d7f68fc3fe8d4d7e02d3826a05f16cf9115",
+          "observedAt": "2026-12-18T04:30:35.059Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "abc1fd2b79fca48dbc7dc897bca8ba0cadb868f23d11e8bb0551820a5dad423b",
+          "durationSec": 30,
+          "method": "AudioToolbox",
+          "pcmBytes": 10584000
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "2367802033918ab90725d559181e71d2c4b7c0ec0120f42ad2d91649eae6da6c",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/3b/68/89/3b6889e8-a4bb-c6d1-3cfd-cf12483f8739/dj.mmjrlmpt.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.15833398601816
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "electronic",
+        "style": "darkwave",
+        "artist": "The Crüxshadows",
+        "song": "Bloodline",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/9c/f1/15/9cf11575-d388-ec18-c4bf-3ece97e07a54/mzaf_12504993929225310.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/be/6c/ff/be6cff21-dcf7-bdab-b0e7-9c28423dee25/859708162226_cover.tif/600x600bb.jpg",
+        "release_date": "1993-01-15",
+        "duration_sec": "420",
+        "artist_genre": "darkwave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/dark-wave-essentials/pl.408aa52e952943dd8ba9de91ae80d636",
+        "source_url": "https://music.apple.com/us/album/bloodline/529174423?i=529174733",
+        "recording_id": "apple_music:529174733",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218b;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "darkwave",
+        "artist": "The Crüxshadows",
+        "song": "Bloodline",
+        "recordingUrl": "https://music.apple.com/us/album/bloodline/529174423?i=529174733",
+        "evidenceUrl": "https://music.apple.com/us/playlist/dark-wave-essentials/pl.408aa52e952943dd8ba9de91ae80d636",
+        "recordingId": "apple_music:529174733",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Indie in Dark Wave Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/9c/f1/15/9cf11575-d388-ec18-c4bf-3ece97e07a54/mzaf_12504993929225310.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "529174733",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218b"
+        ],
+        "checkedAt": "2026-12-18T05:01:40.141Z",
+        "appleArtistId": "15661235",
+        "appleCollectionId": "529174423",
+        "metadataSha256": "e744e15b00f85ab49e5210ff4ae562a9a54831835df2e0a39c4a9b979648fd80",
+        "playlist": {
+          "name": "Dark Wave Essentials",
+          "position": 41,
+          "url": "https://music.apple.com/us/song/bloodline/529174733",
+          "sha256": "2b7cb7225480307871cdb13930015d7f68fc3fe8d4d7e02d3826a05f16cf9115",
+          "observedAt": "2026-12-18T04:30:35.059Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "de493dfc7d52b86a4c5d7d40878bca4c8aea4b2660f3631136dadf4f55b18844",
+          "durationSec": 29.92907,
+          "method": "AudioToolbox",
+          "pcmBytes": 10558976
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "3b87090aa7d7f15b68eac962475deccfaad3cab9ff2eb431776e777dd00e19fe",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/be/6c/ff/be6cff21-dcf7-bdab-b0e7-9c28423dee25/859708162226_cover.tif/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.2067577519969444
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "electronic",
+        "style": "darkwave",
+        "artist": "Anne Clark",
+        "song": "Our Darkness",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/05/c9/e3/05c9e374-aa3e-c79e-4a7f-f7241895f644/mzaf_2719773544380953884.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/2d/a6/96/2da6967a-2aa4-7f68-952f-133605bab5f8/00077778799955.tif/600x600bb.jpg",
+        "release_date": "1984-01-01",
+        "duration_sec": "325",
+        "artist_genre": "darkwave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/dark-wave-essentials/pl.408aa52e952943dd8ba9de91ae80d636",
+        "source_url": "https://music.apple.com/us/album/our-darkness/725823649?i=725823890",
+        "recording_id": "apple_music:725823890",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218b;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "darkwave",
+        "artist": "Anne Clark",
+        "song": "Our Darkness",
+        "recordingUrl": "https://music.apple.com/us/album/our-darkness/725823649?i=725823890",
+        "evidenceUrl": "https://music.apple.com/us/playlist/dark-wave-essentials/pl.408aa52e952943dd8ba9de91ae80d636",
+        "recordingId": "apple_music:725823890",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Indie in Dark Wave Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/05/c9/e3/05c9e374-aa3e-c79e-4a7f-f7241895f644/mzaf_2719773544380953884.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "725823890",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218b"
+        ],
+        "checkedAt": "2026-12-18T05:01:41.301Z",
+        "appleArtistId": "14245187",
+        "appleCollectionId": "725823649",
+        "metadataSha256": "e744e15b00f85ab49e5210ff4ae562a9a54831835df2e0a39c4a9b979648fd80",
+        "playlist": {
+          "name": "Dark Wave Essentials",
+          "position": 42,
+          "url": "https://music.apple.com/us/song/our-darkness/725823890",
+          "sha256": "2b7cb7225480307871cdb13930015d7f68fc3fe8d4d7e02d3826a05f16cf9115",
+          "observedAt": "2026-12-18T04:30:35.059Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "b8cc3502984704ce59fd8f11509a6a89093e85ff12a44c0f38d0d3176f920f23",
+          "durationSec": 30.011701,
+          "method": "AudioToolbox",
+          "pcmBytes": 10588128
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "63f1a5bb413470022dca762442eaaac52a8dd170842243a5a294001ecb0f72d3",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/2d/a6/96/2da6967a-2aa4-7f68-952f-133605bab5f8/00077778799955.tif/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.2234436369821595
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "electronic",
+        "style": "darkwave",
+        "artist": "The Danse Society",
+        "song": "Clock",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2f/05/fe/2f05febc-585d-747e-a88e-fa19329fab6e/mzaf_6047563440563054104.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/cd/52/6f/cd526fb1-3c7b-b047-fd0f-f54d031b13b9/mzi.wroqjcmi.jpg/600x600bb.jpg",
+        "release_date": "1981-01-01",
+        "duration_sec": "234",
+        "artist_genre": "darkwave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/dark-wave-essentials/pl.408aa52e952943dd8ba9de91ae80d636",
+        "source_url": "https://music.apple.com/us/album/clock/277761112?i=277761181",
+        "recording_id": "apple_music:277761181",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218b;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "darkwave",
+        "artist": "The Danse Society",
+        "song": "Clock",
+        "recordingUrl": "https://music.apple.com/us/album/clock/277761112?i=277761181",
+        "evidenceUrl": "https://music.apple.com/us/playlist/dark-wave-essentials/pl.408aa52e952943dd8ba9de91ae80d636",
+        "recordingId": "apple_music:277761181",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Indie in Dark Wave Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2f/05/fe/2f05febc-585d-747e-a88e-fa19329fab6e/mzaf_6047563440563054104.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "277761181",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218b"
+        ],
+        "checkedAt": "2026-12-18T05:01:42.848Z",
+        "appleArtistId": "277761169",
+        "appleCollectionId": "277761112",
+        "metadataSha256": "e744e15b00f85ab49e5210ff4ae562a9a54831835df2e0a39c4a9b979648fd80",
+        "playlist": {
+          "name": "Dark Wave Essentials",
+          "position": 43,
+          "url": "https://music.apple.com/us/song/clock/277761181",
+          "sha256": "2b7cb7225480307871cdb13930015d7f68fc3fe8d4d7e02d3826a05f16cf9115",
+          "observedAt": "2026-12-18T04:30:35.059Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "2c34a23b94fb53c677a1a54407458646b9f19a2af274d4a636f4ca4c2f7b172a",
+          "durationSec": 30,
+          "method": "AudioToolbox",
+          "pcmBytes": 10584000
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "64d7d46381d59921ea73068faf79ba7c710cf804b301c385e0640f66fe69eff6",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/cd/52/6f/cd526fb1-3c7b-b047-fd0f-f54d031b13b9/mzi.wroqjcmi.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.2704827550192523
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "electronic",
+        "style": "darkwave",
+        "artist": "Fields of the Nephilim",
+        "song": "Moonchild",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/65/c8/8e/65c88ec5-1d0f-aae5-5352-07c09b9ef5a2/mzaf_11098859846110693164.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/8c/d3/d2/8cd3d212-906c-7d98-0491-c9a2544b8dcb/607618002237.png/600x600bb.jpg",
+        "release_date": "1988-09-01",
+        "duration_sec": "341",
+        "artist_genre": "darkwave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/dark-wave-essentials/pl.408aa52e952943dd8ba9de91ae80d636",
+        "source_url": "https://music.apple.com/us/album/moonchild/1027467835?i=1027468032",
+        "recording_id": "apple_music:1027468032",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218b;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "darkwave",
+        "artist": "Fields of the Nephilim",
+        "song": "Moonchild",
+        "recordingUrl": "https://music.apple.com/us/album/moonchild/1027467835?i=1027468032",
+        "evidenceUrl": "https://music.apple.com/us/playlist/dark-wave-essentials/pl.408aa52e952943dd8ba9de91ae80d636",
+        "recordingId": "apple_music:1027468032",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Indie in Dark Wave Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/65/c8/8e/65c88ec5-1d0f-aae5-5352-07c09b9ef5a2/mzaf_11098859846110693164.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1027468032",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218b"
+        ],
+        "checkedAt": "2026-12-18T05:01:42.983Z",
+        "appleArtistId": "3022271",
+        "appleCollectionId": "1027467835",
+        "metadataSha256": "e744e15b00f85ab49e5210ff4ae562a9a54831835df2e0a39c4a9b979648fd80",
+        "playlist": {
+          "name": "Dark Wave Essentials",
+          "position": 44,
+          "url": "https://music.apple.com/us/song/moonchild/1027468032",
+          "sha256": "2b7cb7225480307871cdb13930015d7f68fc3fe8d4d7e02d3826a05f16cf9115",
+          "observedAt": "2026-12-18T04:30:35.059Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "e483487189af6796c41a8ef10054b319017d372271cbfb06d3ba2a31c3f4915a",
+          "durationSec": 30,
+          "method": "AudioToolbox",
+          "pcmBytes": 10584000
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "77d68718c94c1ee23228b23552b67bcbfe67f49dc54038dae45c3e760f0daf86",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/8c/d3/d2/8cd3d212-906c-7d98-0491-c9a2544b8dcb/607618002237.png/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.2586014929866347
+        }
       }
     }
   ],

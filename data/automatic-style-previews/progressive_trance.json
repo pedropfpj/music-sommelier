@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "progressive_trance",
-  "checkedAt": "2026-12-18T03:25:26.129Z",
+  "checkedAt": "2026-12-18T05:05:43.945Z",
   "records": [
     {
       "row": {
@@ -4245,6 +4245,1269 @@
         "anchorRecordingId": "apple_music:1836313661",
         "anchorArtistName": "John 00 Fleming",
         "anchorTrackName": "The Dark Destroyer"
+      }
+    },
+    {
+      "row": {
+        "style": "progressive_trance",
+        "artist": "Paul van Dyk",
+        "song": "Tell Me Why (The Riddle)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/44/20/28/442028a0-65ca-876a-5ca7-b7bcb1b45af2/mzaf_11158299479696606097.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/93/50/d1/9350d11f-7774-c20a-cde2-e7d9a86e8d58/cover.jpg/600x600bb.jpg",
+        "release_date": "2000-01-01",
+        "duration_sec": "473.097",
+        "artist_genre": "progressive trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/avenue/1038006778?i=1038007242&uo=4",
+        "source_url": "https://music.apple.com/gb/album/tell-me-why-the-riddle/1038006778?i=1038007243&uo=4",
+        "recording_id": "apple_music:1038007243",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "progressive_trance",
+        "artist": "Paul van Dyk",
+        "song": "Tell Me Why (The Riddle)",
+        "recordingUrl": "https://music.apple.com/gb/album/tell-me-why-the-riddle/1038006778?i=1038007243&uo=4",
+        "recordingId": "apple_music:1038007243",
+        "provider": "apple_music",
+        "appleTrackId": "1038007243",
+        "releaseTitle": "Out There and Back",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/44/20/28/442028a0-65ca-876a-5ca7-b7bcb1b45af2/mzaf_11158299479696606097.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/avenue/1038006778?i=1038007242&uo=4",
+        "evidenceLabel": "Out There and Back",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1038006778",
+        "appleArtistId": "6505474",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/tell-me-why-the-riddle/1038006778",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Paul van Dyk"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:57:09.588Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/44/20/28/442028a0-65ca-876a-5ca7-b7bcb1b45af2/mzaf_11158299479696606097.plus.aac.p.m4a",
+          "sha256": "07da94059de0a5f43e947fa883adea5fb9c6eebb09b9f85a1b3f655cb51c7201",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "76f381eaf823289770773e55d40d806d2729fd193bd891c88c56450f07c43dca",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2672393680171457,
+          "checkedAt": "2026-12-18T04:57:09.588Z",
+          "recordingId": "apple_music:1038007243",
+          "artist": "Paul van Dyk",
+          "song": "Tell Me Why (The Riddle)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/44/20/28/442028a0-65ca-876a-5ca7-b7bcb1b45af2/mzaf_11158299479696606097.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "88f331eeb27f8d867c8f763c30f813d4445cdc2162078c62116f3b0e1706e7f6",
+          "playbackRate": 3
+        },
+        "metadataSha256": "1f197cda5fbc327bb230b177706fca9abcc6806241fdcdc8de17ce3061ecf909",
+        "anchorRecordingId": "apple_music:1038007242",
+        "anchorArtistName": "Paul van Dyk",
+        "anchorTrackName": "Avenue"
+      }
+    },
+    {
+      "row": {
+        "style": "progressive_trance",
+        "artist": "Departure",
+        "song": "She Turns",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a0/ed/80/a0ed8030-b9fb-6d9a-ca07-ad2e111a03e8/mzaf_3926359345873270270.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/c5/ea/11/mzi.tpjuqtqr.jpg/600x600bb.jpg",
+        "release_date": "2005-02-07",
+        "duration_sec": "453.95",
+        "artist_genre": "progressive trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/she-turns/260019716",
+        "source_url": "https://music.apple.com/us/album/she-turns/260019716?i=260020101&uo=4",
+        "recording_id": "apple_music:260020101",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "progressive_trance",
+        "artist": "Departure",
+        "song": "She Turns",
+        "recordingUrl": "https://music.apple.com/us/album/she-turns/260019716?i=260020101&uo=4",
+        "recordingId": "apple_music:260020101",
+        "provider": "apple_music",
+        "appleTrackId": "260020101",
+        "releaseTitle": "Armada Progressive Trance Tunes, Vol. 5",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a0/ed/80/a0ed8030-b9fb-6d9a-ca07-ad2e111a03e8/mzaf_3926359345873270270.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/she-turns/260019716",
+        "evidenceLabel": "Apple Music · Armada Progressive Trance Tunes, Vol. 5",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "260019716",
+        "appleArtistId": "78994653",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/she-turns/260019716",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Departure"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:36.223Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a0/ed/80/a0ed8030-b9fb-6d9a-ca07-ad2e111a03e8/mzaf_3926359345873270270.plus.aac.p.m4a",
+          "sha256": "202055244da1aa3d5d6fa4dd61e926833f90ee837590dd8706434f36e665df98",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000998,
+            "pcmBytes": 10584352
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "50c12581b186027fa1c249ce0698da9dc06d77079ce3000f33b819b1116a064c",
+          "width": 598,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2364570520231832,
+          "checkedAt": "2026-12-18T05:05:36.223Z",
+          "recordingId": "apple_music:260020101",
+          "artist": "Departure",
+          "song": "She Turns",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a0/ed/80/a0ed8030-b9fb-6d9a-ca07-ad2e111a03e8/mzaf_3926359345873270270.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6551b0b67dbbba03284ba7f8cb709dab9467dbe809fe291fd77fc875978abe84",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f07fab4e441f13f7302ef4aabb20b730162d80ed202216a6c02d550fde3d4b35"
+      }
+    },
+    {
+      "row": {
+        "style": "progressive_trance",
+        "artist": "Albert Vorne",
+        "song": "Formentera What",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c2/d3/45/c2d345a6-e522-32c9-c1ce-4553dccba1e6/mzaf_10777139826988560161.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/c5/ea/11/mzi.tpjuqtqr.jpg/600x600bb.jpg",
+        "release_date": "2007-06-04",
+        "duration_sec": "472.36",
+        "artist_genre": "progressive trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/formentera-what/260019716",
+        "source_url": "https://music.apple.com/us/album/formentera-what/260019716?i=260020660&uo=4",
+        "recording_id": "apple_music:260020660",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "progressive_trance",
+        "artist": "Albert Vorne",
+        "song": "Formentera What",
+        "recordingUrl": "https://music.apple.com/us/album/formentera-what/260019716?i=260020660&uo=4",
+        "recordingId": "apple_music:260020660",
+        "provider": "apple_music",
+        "appleTrackId": "260020660",
+        "releaseTitle": "Armada Progressive Trance Tunes, Vol. 5",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c2/d3/45/c2d345a6-e522-32c9-c1ce-4553dccba1e6/mzaf_10777139826988560161.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/formentera-what/260019716",
+        "evidenceLabel": "Apple Music · Armada Progressive Trance Tunes, Vol. 5",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "260019716",
+        "appleArtistId": "90624273",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/formentera-what/260019716",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Albert Vorne"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:37.826Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c2/d3/45/c2d345a6-e522-32c9-c1ce-4553dccba1e6/mzaf_10777139826988560161.plus.aac.p.m4a",
+          "sha256": "1c48b1180a6bf659663c064dae61520c2ad22b8dea7400625db51fd2f6249744",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.001633,
+            "pcmBytes": 10584576
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "50c12581b186027fa1c249ce0698da9dc06d77079ce3000f33b819b1116a064c",
+          "width": 598,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1641542579982316,
+          "checkedAt": "2026-12-18T05:05:37.826Z",
+          "recordingId": "apple_music:260020660",
+          "artist": "Albert Vorne",
+          "song": "Formentera What",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c2/d3/45/c2d345a6-e522-32c9-c1ce-4553dccba1e6/mzaf_10777139826988560161.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ef271f5deb115e697be172040ecba6d349c3f88631bc8119ba5c09b478e4a91e",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f07fab4e441f13f7302ef4aabb20b730162d80ed202216a6c02d550fde3d4b35"
+      }
+    },
+    {
+      "row": {
+        "style": "progressive_trance",
+        "artist": "Nick K",
+        "song": "Who Needs Vocals Anyway",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/29/c3/64/29c364db-b94d-1731-05e0-04b6285f7add/mzaf_11607374876654187589.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/c5/ea/11/mzi.tpjuqtqr.jpg/600x600bb.jpg",
+        "release_date": "2006-02-20",
+        "duration_sec": "456.293",
+        "artist_genre": "progressive trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/who-needs-vocals-anyway/260019716",
+        "source_url": "https://music.apple.com/us/album/who-needs-vocals-anyway/260019716?i=260021149&uo=4",
+        "recording_id": "apple_music:260021149",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "progressive_trance",
+        "artist": "Nick K",
+        "song": "Who Needs Vocals Anyway",
+        "recordingUrl": "https://music.apple.com/us/album/who-needs-vocals-anyway/260019716?i=260021149&uo=4",
+        "recordingId": "apple_music:260021149",
+        "provider": "apple_music",
+        "appleTrackId": "260021149",
+        "releaseTitle": "Armada Progressive Trance Tunes, Vol. 5",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/29/c3/64/29c364db-b94d-1731-05e0-04b6285f7add/mzaf_11607374876654187589.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/who-needs-vocals-anyway/260019716",
+        "evidenceLabel": "Apple Music · Armada Progressive Trance Tunes, Vol. 5",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "260019716",
+        "appleArtistId": "83093707",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/who-needs-vocals-anyway/260019716",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Nick K"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:37.806Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/29/c3/64/29c364db-b94d-1731-05e0-04b6285f7add/mzaf_11607374876654187589.plus.aac.p.m4a",
+          "sha256": "1feb7a9329504398369db7000103a4a4a89a299855f1551bdbcfbade6e13d1aa",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.001633,
+            "pcmBytes": 10584576
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "50c12581b186027fa1c249ce0698da9dc06d77079ce3000f33b819b1116a064c",
+          "width": 598,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.334165880022308,
+          "checkedAt": "2026-12-18T05:05:37.806Z",
+          "recordingId": "apple_music:260021149",
+          "artist": "Nick K",
+          "song": "Who Needs Vocals Anyway",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/29/c3/64/29c364db-b94d-1731-05e0-04b6285f7add/mzaf_11607374876654187589.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "00e523a625088da31fa80d1273edd38eb6520ab22ff964f85bee77bbded41dbb",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f07fab4e441f13f7302ef4aabb20b730162d80ed202216a6c02d550fde3d4b35"
+      }
+    },
+    {
+      "row": {
+        "style": "progressive_trance",
+        "artist": "Alex Monakhov",
+        "song": "Roundabout",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0d/4a/4c/0d4a4c6c-4027-ffcc-0361-69c44e344ee4/mzaf_10928085277679884507.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/c5/ea/11/mzi.tpjuqtqr.jpg/600x600bb.jpg",
+        "release_date": "2006-09-25",
+        "duration_sec": "433.027",
+        "artist_genre": "progressive trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/roundabout/260019716",
+        "source_url": "https://music.apple.com/us/album/roundabout/260019716?i=260021735&uo=4",
+        "recording_id": "apple_music:260021735",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "progressive_trance",
+        "artist": "Alex Monakhov",
+        "song": "Roundabout",
+        "recordingUrl": "https://music.apple.com/us/album/roundabout/260019716?i=260021735&uo=4",
+        "recordingId": "apple_music:260021735",
+        "provider": "apple_music",
+        "appleTrackId": "260021735",
+        "releaseTitle": "Armada Progressive Trance Tunes, Vol. 5",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0d/4a/4c/0d4a4c6c-4027-ffcc-0361-69c44e344ee4/mzaf_10928085277679884507.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/roundabout/260019716",
+        "evidenceLabel": "Apple Music · Armada Progressive Trance Tunes, Vol. 5",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "260019716",
+        "appleArtistId": "95634171",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/roundabout/260019716",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Alex Monakhov"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:40.319Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0d/4a/4c/0d4a4c6c-4027-ffcc-0361-69c44e344ee4/mzaf_10928085277679884507.plus.aac.p.m4a",
+          "sha256": "b04e554200d997a7934b665ccca166beb2c960b4939bc5bf8b724373216a895c",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.012517,
+            "pcmBytes": 10588416
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "50c12581b186027fa1c249ce0698da9dc06d77079ce3000f33b819b1116a064c",
+          "width": 598,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.332990084999282,
+          "checkedAt": "2026-12-18T05:05:40.319Z",
+          "recordingId": "apple_music:260021735",
+          "artist": "Alex Monakhov",
+          "song": "Roundabout",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0d/4a/4c/0d4a4c6c-4027-ffcc-0361-69c44e344ee4/mzaf_10928085277679884507.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f428422b3cd524aa2c174a5e8c64e3b71434cd7674b0f02fb0d5bcae6242602d",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f07fab4e441f13f7302ef4aabb20b730162d80ed202216a6c02d550fde3d4b35"
+      }
+    },
+    {
+      "row": {
+        "style": "progressive_trance",
+        "artist": "Rio Addicts",
+        "song": "The Distance",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/27/3a/68/273a68a1-637d-a922-775d-c5f081f276d4/mzaf_13692131220108527441.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/c5/ea/11/mzi.tpjuqtqr.jpg/600x600bb.jpg",
+        "release_date": "2007-05-18",
+        "duration_sec": "538.4",
+        "artist_genre": "progressive trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/the-distance/260019716",
+        "source_url": "https://music.apple.com/us/album/the-distance/260019716?i=260022676&uo=4",
+        "recording_id": "apple_music:260022676",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "progressive_trance",
+        "artist": "Rio Addicts",
+        "song": "The Distance",
+        "recordingUrl": "https://music.apple.com/us/album/the-distance/260019716?i=260022676&uo=4",
+        "recordingId": "apple_music:260022676",
+        "provider": "apple_music",
+        "appleTrackId": "260022676",
+        "releaseTitle": "Armada Progressive Trance Tunes, Vol. 5",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/27/3a/68/273a68a1-637d-a922-775d-c5f081f276d4/mzaf_13692131220108527441.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/the-distance/260019716",
+        "evidenceLabel": "Apple Music · Armada Progressive Trance Tunes, Vol. 5",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "260019716",
+        "appleArtistId": "79042539",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/the-distance/260019716",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Rio Addicts"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:42.043Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/27/3a/68/273a68a1-637d-a922-775d-c5f081f276d4/mzaf_13692131220108527441.plus.aac.p.m4a",
+          "sha256": "8812242df8e6a8570a23274b919578a11adc8c900bb099553d1f7cd2ac79420a",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.001995,
+            "pcmBytes": 10584704
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "50c12581b186027fa1c249ce0698da9dc06d77079ce3000f33b819b1116a064c",
+          "width": 598,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1173561020211036,
+          "checkedAt": "2026-12-18T05:05:42.043Z",
+          "recordingId": "apple_music:260022676",
+          "artist": "Rio Addicts",
+          "song": "The Distance",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/27/3a/68/273a68a1-637d-a922-775d-c5f081f276d4/mzaf_13692131220108527441.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "fc133703fb19171051b10e6f8792fec6545c0d2a44989674c15a8bab043c1b2a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f07fab4e441f13f7302ef4aabb20b730162d80ed202216a6c02d550fde3d4b35"
+      }
+    },
+    {
+      "row": {
+        "style": "progressive_trance",
+        "artist": "Rob Lemon",
+        "song": "Perfect",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/65/92/be/6592bef7-4c82-3c1b-a4f4-cd430d4dfd4a/mzaf_14623714159011940219.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/c5/ea/11/mzi.tpjuqtqr.jpg/600x600bb.jpg",
+        "release_date": "2007-06-01",
+        "duration_sec": "383.299",
+        "artist_genre": "progressive trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/perfect/260019716",
+        "source_url": "https://music.apple.com/us/album/perfect/260019716?i=260023454&uo=4",
+        "recording_id": "apple_music:260023454",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "progressive_trance",
+        "artist": "Rob Lemon",
+        "song": "Perfect",
+        "recordingUrl": "https://music.apple.com/us/album/perfect/260019716?i=260023454&uo=4",
+        "recordingId": "apple_music:260023454",
+        "provider": "apple_music",
+        "appleTrackId": "260023454",
+        "releaseTitle": "Armada Progressive Trance Tunes, Vol. 5",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/65/92/be/6592bef7-4c82-3c1b-a4f4-cd430d4dfd4a/mzaf_14623714159011940219.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/perfect/260019716",
+        "evidenceLabel": "Apple Music · Armada Progressive Trance Tunes, Vol. 5",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "260019716",
+        "appleArtistId": "157633754",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/perfect/260019716",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Rob Lemon"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:41.283Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/65/92/be/6592bef7-4c82-3c1b-a4f4-cd430d4dfd4a/mzaf_14623714159011940219.plus.aac.p.m4a",
+          "sha256": "d51431534c8b41427a40bc6f91c4191b73bd461f6dda92f6c059d0cbec298e2e",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000907,
+            "pcmBytes": 10584320
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "50c12581b186027fa1c249ce0698da9dc06d77079ce3000f33b819b1116a064c",
+          "width": 598,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.142008658016106,
+          "checkedAt": "2026-12-18T05:05:41.283Z",
+          "recordingId": "apple_music:260023454",
+          "artist": "Rob Lemon",
+          "song": "Perfect",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/65/92/be/6592bef7-4c82-3c1b-a4f4-cd430d4dfd4a/mzaf_14623714159011940219.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "96f6c7860992508f4298d218cdc59214beaf56f8bc218e7d025fd77c48ab1980",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f07fab4e441f13f7302ef4aabb20b730162d80ed202216a6c02d550fde3d4b35"
+      }
+    },
+    {
+      "row": {
+        "style": "progressive_trance",
+        "artist": "Roland Klinkenberg",
+        "song": "Monday Groove",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ad/78/f3/ad78f3c3-4b3f-dd05-c8a4-ff800cb3c937/mzaf_3564684532347047828.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/c5/ea/11/mzi.tpjuqtqr.jpg/600x600bb.jpg",
+        "release_date": "2004-08-05",
+        "duration_sec": "581.428",
+        "artist_genre": "progressive trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/monday-groove/260019716",
+        "source_url": "https://music.apple.com/us/album/monday-groove/260019716?i=260023794&uo=4",
+        "recording_id": "apple_music:260023794",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "progressive_trance",
+        "artist": "Roland Klinkenberg",
+        "song": "Monday Groove",
+        "recordingUrl": "https://music.apple.com/us/album/monday-groove/260019716?i=260023794&uo=4",
+        "recordingId": "apple_music:260023794",
+        "provider": "apple_music",
+        "appleTrackId": "260023794",
+        "releaseTitle": "Armada Progressive Trance Tunes, Vol. 5",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ad/78/f3/ad78f3c3-4b3f-dd05-c8a4-ff800cb3c937/mzaf_3564684532347047828.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/monday-groove/260019716",
+        "evidenceLabel": "Apple Music · Armada Progressive Trance Tunes, Vol. 5",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "260019716",
+        "appleArtistId": "78700293",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/monday-groove/260019716",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Roland Klinkenberg"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:43.179Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ad/78/f3/ad78f3c3-4b3f-dd05-c8a4-ff800cb3c937/mzaf_3564684532347047828.plus.aac.p.m4a",
+          "sha256": "0efe217763c0a27ee1d15eb153624f64c3a3d38e40df3fb5429e285a4b94d18e",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.001633,
+            "pcmBytes": 10584576
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "50c12581b186027fa1c249ce0698da9dc06d77079ce3000f33b819b1116a064c",
+          "width": 598,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.382902894981134,
+          "checkedAt": "2026-12-18T05:05:43.179Z",
+          "recordingId": "apple_music:260023794",
+          "artist": "Roland Klinkenberg",
+          "song": "Monday Groove",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ad/78/f3/ad78f3c3-4b3f-dd05-c8a4-ff800cb3c937/mzaf_3564684532347047828.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d77dabfdfee3c2cd3c44d0b63cbbae8cac5a139c88dc58debcd13ff31acdb796",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f07fab4e441f13f7302ef4aabb20b730162d80ed202216a6c02d550fde3d4b35"
+      }
+    },
+    {
+      "row": {
+        "style": "progressive_trance",
+        "artist": "Matthew Dekay",
+        "song": "Timeless",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/68/ea/bc/68eabca6-090a-aa75-80a1-378339f8053e/mzaf_7942406444337715693.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/c5/ea/11/mzi.tpjuqtqr.jpg/600x600bb.jpg",
+        "release_date": "2007-05-07",
+        "duration_sec": "577.853",
+        "artist_genre": "progressive trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/timeless/260019716",
+        "source_url": "https://music.apple.com/us/album/timeless/260019716?i=260024785&uo=4",
+        "recording_id": "apple_music:260024785",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "progressive_trance",
+        "artist": "Matthew Dekay",
+        "song": "Timeless",
+        "recordingUrl": "https://music.apple.com/us/album/timeless/260019716?i=260024785&uo=4",
+        "recordingId": "apple_music:260024785",
+        "provider": "apple_music",
+        "appleTrackId": "260024785",
+        "releaseTitle": "Armada Progressive Trance Tunes, Vol. 5",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/68/ea/bc/68eabca6-090a-aa75-80a1-378339f8053e/mzaf_7942406444337715693.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/timeless/260019716",
+        "evidenceLabel": "Apple Music · Armada Progressive Trance Tunes, Vol. 5",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "260019716",
+        "appleArtistId": "6455459",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/timeless/260019716",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Matthew Dekay"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:02:14.302Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/68/ea/bc/68eabca6-090a-aa75-80a1-378339f8053e/mzaf_7942406444337715693.plus.aac.p.m4a",
+          "sha256": "444cdc928fb7efe1a4273a435283f6197f524fce69ee185070fcba7a0a60fc40",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.018685,
+            "pcmBytes": 10590592
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "50c12581b186027fa1c249ce0698da9dc06d77079ce3000f33b819b1116a064c",
+          "width": 598,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.402565552990594,
+          "checkedAt": "2026-12-18T05:02:14.302Z",
+          "recordingId": "apple_music:260024785",
+          "artist": "Matthew Dekay",
+          "song": "Timeless",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/68/ea/bc/68eabca6-090a-aa75-80a1-378339f8053e/mzaf_7942406444337715693.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e0fbdd5b03094ae01a5628cdda3ce44c139f034b95658d9baf780700e864f1a4",
+          "playbackRate": 3
+        },
+        "metadataSha256": "a7ec2c329d0f5a1e36b520fa8f71df3d58139c90dd619e2fc9461add8217bb24"
+      }
+    },
+    {
+      "row": {
+        "style": "progressive_trance",
+        "artist": "Andrew Bennett",
+        "song": "Safe from Harm",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cd/b0/44/cdb044c2-0034-ad29-643b-705d5145aaa6/mzaf_14132684688198449848.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/c5/ea/11/mzi.tpjuqtqr.jpg/600x600bb.jpg",
+        "release_date": "2007-06-18",
+        "duration_sec": "548.507",
+        "artist_genre": "progressive trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/safe-from-harm/260019716",
+        "source_url": "https://music.apple.com/us/album/safe-from-harm/260019716?i=260026879&uo=4",
+        "recording_id": "apple_music:260026879",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "progressive_trance",
+        "artist": "Andrew Bennett",
+        "song": "Safe from Harm",
+        "recordingUrl": "https://music.apple.com/us/album/safe-from-harm/260019716?i=260026879&uo=4",
+        "recordingId": "apple_music:260026879",
+        "provider": "apple_music",
+        "appleTrackId": "260026879",
+        "releaseTitle": "Armada Progressive Trance Tunes, Vol. 5",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cd/b0/44/cdb044c2-0034-ad29-643b-705d5145aaa6/mzaf_14132684688198449848.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/safe-from-harm/260019716",
+        "evidenceLabel": "Apple Music · Armada Progressive Trance Tunes, Vol. 5",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "260019716",
+        "appleArtistId": "96340067",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/safe-from-harm/260019716",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Andrew Bennett"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:43.839Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cd/b0/44/cdb044c2-0034-ad29-643b-705d5145aaa6/mzaf_14132684688198449848.plus.aac.p.m4a",
+          "sha256": "0d02ebc935a7e0ea71f66ff79f63d5621a2914e5c4bedcdbe51cb7421d72138b",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.001995,
+            "pcmBytes": 10584704
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "50c12581b186027fa1c249ce0698da9dc06d77079ce3000f33b819b1116a064c",
+          "width": 598,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3843850319973794,
+          "checkedAt": "2026-12-18T05:05:43.839Z",
+          "recordingId": "apple_music:260026879",
+          "artist": "Andrew Bennett",
+          "song": "Safe from Harm",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cd/b0/44/cdb044c2-0034-ad29-643b-705d5145aaa6/mzaf_14132684688198449848.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3f9efd99753f378bb46d608670f61720960b33fdc84d9308bb2a4bf4efe95253",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f07fab4e441f13f7302ef4aabb20b730162d80ed202216a6c02d550fde3d4b35"
+      }
+    },
+    {
+      "row": {
+        "style": "progressive_trance",
+        "artist": "Lemon8",
+        "song": "Happy Dayz",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/34/e1/bf/34e1bf7a-29e2-ed88-0d16-b7389af6e67c/mzaf_8048038743187983442.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/c5/ea/11/mzi.tpjuqtqr.jpg/600x600bb.jpg",
+        "release_date": "2007-08-13",
+        "duration_sec": "613.645",
+        "artist_genre": "progressive trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/happy-dayz/260019716",
+        "source_url": "https://music.apple.com/us/album/happy-dayz/260019716?i=260027352&uo=4",
+        "recording_id": "apple_music:260027352",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "progressive_trance",
+        "artist": "Lemon8",
+        "song": "Happy Dayz",
+        "recordingUrl": "https://music.apple.com/us/album/happy-dayz/260019716?i=260027352&uo=4",
+        "recordingId": "apple_music:260027352",
+        "provider": "apple_music",
+        "appleTrackId": "260027352",
+        "releaseTitle": "Armada Progressive Trance Tunes, Vol. 5",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/34/e1/bf/34e1bf7a-29e2-ed88-0d16-b7389af6e67c/mzaf_8048038743187983442.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/happy-dayz/260019716",
+        "evidenceLabel": "Apple Music · Armada Progressive Trance Tunes, Vol. 5",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "260019716",
+        "appleArtistId": "166078771",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/happy-dayz/260019716",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Lemon8"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:02:16.029Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/34/e1/bf/34e1bf7a-29e2-ed88-0d16-b7389af6e67c/mzaf_8048038743187983442.plus.aac.p.m4a",
+          "sha256": "78bd3b9c2145a402880cd0c9142b6809c94c995dd7ce5bc795cd306299f3de8a",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.006984,
+            "pcmBytes": 10586464
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "50c12581b186027fa1c249ce0698da9dc06d77079ce3000f33b819b1116a064c",
+          "width": 598,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2118249840173085,
+          "checkedAt": "2026-12-18T05:02:16.029Z",
+          "recordingId": "apple_music:260027352",
+          "artist": "Lemon8",
+          "song": "Happy Dayz",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/34/e1/bf/34e1bf7a-29e2-ed88-0d16-b7389af6e67c/mzaf_8048038743187983442.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "821d83472edcb427106307189848688562b21700a0944febe3949dfc6f74d603",
+          "playbackRate": 3
+        },
+        "metadataSha256": "a7ec2c329d0f5a1e36b520fa8f71df3d58139c90dd619e2fc9461add8217bb24"
+      }
+    },
+    {
+      "row": {
+        "style": "progressive_trance",
+        "artist": "Groove Garcia",
+        "song": "Code",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/23/2e/2a/232e2ae7-c438-1424-eacd-f74ead3cfbcd/mzaf_8291538202354136684.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/12/b5/85/mzi.ananpmje.jpg/600x600bb.jpg",
+        "release_date": "2007-10-29",
+        "duration_sec": "522.947",
+        "artist_genre": "progressive trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/code/266483411",
+        "source_url": "https://music.apple.com/us/album/code/266483411?i=266485522&uo=4",
+        "recording_id": "apple_music:266485522",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "progressive_trance",
+        "artist": "Groove Garcia",
+        "song": "Code",
+        "recordingUrl": "https://music.apple.com/us/album/code/266483411?i=266485522&uo=4",
+        "recordingId": "apple_music:266485522",
+        "provider": "apple_music",
+        "appleTrackId": "266485522",
+        "releaseTitle": "Armada Progressive Trance Tunes, Vol. 6",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/23/2e/2a/232e2ae7-c438-1424-eacd-f74ead3cfbcd/mzaf_8291538202354136684.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/code/266483411",
+        "evidenceLabel": "Apple Music · Armada Progressive Trance Tunes, Vol. 6",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "266483411",
+        "appleArtistId": "264230800",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/code/266483411",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Groove Garcia"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:43.945Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/23/2e/2a/232e2ae7-c438-1424-eacd-f74ead3cfbcd/mzaf_8291538202354136684.plus.aac.p.m4a",
+          "sha256": "d8aac5087dd0c085b23103397a82ef2a2887c0f31ea560ffa6145fd9d2393015",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "365c7079ac135671755d412bc3a02b5e7feeda23dd301c900d56e38d2fd5f46a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.186632724015188,
+          "checkedAt": "2026-12-18T05:05:43.945Z",
+          "recordingId": "apple_music:266485522",
+          "artist": "Groove Garcia",
+          "song": "Code",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/23/2e/2a/232e2ae7-c438-1424-eacd-f74ead3cfbcd/mzaf_8291538202354136684.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ef4b29d67c602144c94ab8e02f847b6c1d95696baae808211e757961249c52d6",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f07fab4e441f13f7302ef4aabb20b730162d80ed202216a6c02d550fde3d4b35"
+      }
+    },
+    {
+      "row": {
+        "style": "progressive_trance",
+        "artist": "Tony Voyeur",
+        "song": "My Mind Is Going",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/43/8c/f6/438cf6e2-c5dc-6a75-89cb-67a7e73b6313/mzaf_2065761540969019694.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/8a/1a/f2/mzi.mtcomilt.jpg/600x600bb.jpg",
+        "release_date": "2008-06-03",
+        "duration_sec": "549.627",
+        "artist_genre": "progressive trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/my-mind-is-going/299791575",
+        "source_url": "https://music.apple.com/us/album/my-mind-is-going/299791575?i=299791709&uo=4",
+        "recording_id": "apple_music:299791709",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "progressive_trance",
+        "artist": "Tony Voyeur",
+        "song": "My Mind Is Going",
+        "recordingUrl": "https://music.apple.com/us/album/my-mind-is-going/299791575?i=299791709&uo=4",
+        "recordingId": "apple_music:299791709",
+        "provider": "apple_music",
+        "appleTrackId": "299791709",
+        "releaseTitle": "Progressive Trance",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/43/8c/f6/438cf6e2-c5dc-6a75-89cb-67a7e73b6313/mzaf_2065761540969019694.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/my-mind-is-going/299791575",
+        "evidenceLabel": "Apple Music · Progressive Trance",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "299791575",
+        "appleArtistId": "280741285",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/my-mind-is-going/299791575",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Tony Voyeur"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:02:16.676Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/43/8c/f6/438cf6e2-c5dc-6a75-89cb-67a7e73b6313/mzaf_2065761540969019694.plus.aac.p.m4a",
+          "sha256": "ca5f3d71fa3e7e30215bed3c9c4136adb34321a50d334314863351cc3a70e24b",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a61055382eb0f2b72cafe50a73e1e093b9570ba1ae94cb79a4718712ea1e2ad1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.132946849012941,
+          "checkedAt": "2026-12-18T05:02:16.676Z",
+          "recordingId": "apple_music:299791709",
+          "artist": "Tony Voyeur",
+          "song": "My Mind Is Going",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/43/8c/f6/438cf6e2-c5dc-6a75-89cb-67a7e73b6313/mzaf_2065761540969019694.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "395e8dee75a8f610ff35bbd22437439247b388b3ef2006b4fb1bbad66b1aa715",
+          "playbackRate": 3
+        },
+        "metadataSha256": "a7ec2c329d0f5a1e36b520fa8f71df3d58139c90dd619e2fc9461add8217bb24"
+      }
+    },
+    {
+      "row": {
+        "style": "progressive_trance",
+        "artist": "ARW",
+        "song": "Searching for New Levels",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/83/33/34/83333408-9a11-8cb3-8e8d-3986e8e38bc6/mzaf_15127765001823511221.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/8a/1a/f2/mzi.mtcomilt.jpg/600x600bb.jpg",
+        "release_date": "2008-12-02",
+        "duration_sec": "450.52",
+        "artist_genre": "progressive trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/searching-for-new-levels/299791575",
+        "source_url": "https://music.apple.com/us/album/searching-for-new-levels/299791575?i=299791710&uo=4",
+        "recording_id": "apple_music:299791710",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "progressive_trance",
+        "artist": "ARW",
+        "song": "Searching for New Levels",
+        "recordingUrl": "https://music.apple.com/us/album/searching-for-new-levels/299791575?i=299791710&uo=4",
+        "recordingId": "apple_music:299791710",
+        "provider": "apple_music",
+        "appleTrackId": "299791710",
+        "releaseTitle": "Progressive Trance",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/83/33/34/83333408-9a11-8cb3-8e8d-3986e8e38bc6/mzaf_15127765001823511221.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/searching-for-new-levels/299791575",
+        "evidenceLabel": "Apple Music · Progressive Trance",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "299791575",
+        "appleArtistId": "277654799",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/searching-for-new-levels/299791575",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "ARW"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:02:16.875Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/83/33/34/83333408-9a11-8cb3-8e8d-3986e8e38bc6/mzaf_15127765001823511221.plus.aac.p.m4a",
+          "sha256": "1112eb30b7cc73b28bc4beea03007b99503cee03a6870eb05e1f7a72beb7579f",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a61055382eb0f2b72cafe50a73e1e093b9570ba1ae94cb79a4718712ea1e2ad1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.184940356018942,
+          "checkedAt": "2026-12-18T05:02:16.875Z",
+          "recordingId": "apple_music:299791710",
+          "artist": "ARW",
+          "song": "Searching for New Levels",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/83/33/34/83333408-9a11-8cb3-8e8d-3986e8e38bc6/mzaf_15127765001823511221.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8ede8cc68fd070870465c6447e195433ae8c58f8ce6e6bd12f1424535f1fad76",
+          "playbackRate": 3
+        },
+        "metadataSha256": "a7ec2c329d0f5a1e36b520fa8f71df3d58139c90dd619e2fc9461add8217bb24"
       }
     }
   ],

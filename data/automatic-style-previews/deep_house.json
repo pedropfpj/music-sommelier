@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "deep_house",
-  "checkedAt": "2026-12-18T03:30:57.977Z",
+  "checkedAt": "2026-12-18T05:16:15.222Z",
   "records": [
     {
       "row": {
@@ -2581,6 +2581,2443 @@
         "anchorRecordingId": "apple_music:6833538676",
         "anchorArtistName": "Pascal Moscheni",
         "anchorTrackName": "Violence & Perfume"
+      }
+    },
+    {
+      "row": {
+        "style": "deep_house",
+        "artist": "Bob Moses",
+        "song": "Before I Fall",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/03/78/13/03781306-2552-9f24-0084-8f460af0ca08/mzaf_7874905338183983565.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/48/03/18/4803183d-c3a1-9cf6-07a2-bda6bf1e0b89/887828034062.png/600x600bb.jpg",
+        "release_date": "2015-09-18",
+        "duration_sec": "239.373",
+        "artist_genre": "deep house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/tearing-me-up/1007778700?i=1007778765&uo=4",
+        "source_url": "https://music.apple.com/us/album/before-i-fall/1007778700?i=1007778763&uo=4",
+        "recording_id": "apple_music:1007778763",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deep_house",
+        "artist": "Bob Moses",
+        "song": "Before I Fall",
+        "recordingUrl": "https://music.apple.com/us/album/before-i-fall/1007778700?i=1007778763&uo=4",
+        "recordingId": "apple_music:1007778763",
+        "provider": "apple_music",
+        "appleTrackId": "1007778763",
+        "releaseTitle": "Days Gone By",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/03/78/13/03781306-2552-9f24-0084-8f460af0ca08/mzaf_7874905338183983565.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/tearing-me-up/1007778700?i=1007778765&uo=4",
+        "evidenceLabel": "Days Gone By",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1007778700",
+        "appleArtistId": "877845967",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/before-i-fall/1007778700",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Bob Moses"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:31:58.041Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/03/78/13/03781306-2552-9f24-0084-8f460af0ca08/mzaf_7874905338183983565.plus.aac.p.m4a",
+          "sha256": "642ad76fd5fb84d5f61b45ae269c0ae0cdb63d8a5a4ac41b6b571988ffeedd25",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000544,
+            "pcmBytes": 5296192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "85105a45ab17f1d71a2b672581c0e6905a145a6713f4e455d9d87930d75069f9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3799349070077365,
+          "checkedAt": "2026-12-18T04:31:58.041Z",
+          "recordingId": "apple_music:1007778763",
+          "artist": "Bob Moses",
+          "song": "Before I Fall",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/03/78/13/03781306-2552-9f24-0084-8f460af0ca08/mzaf_7874905338183983565.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a3d6eb6249ad18ba27f2584b6860385d78e1d9558e2dbdf712ceb8dd0b73550a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "b86cd6f39098991c8b1a188c26cdbe888f457cf9d170ad100f99802325564030",
+        "anchorRecordingId": "apple_music:1007778765",
+        "anchorArtistName": "Bob Moses",
+        "anchorTrackName": "Tearing Me Up"
+      }
+    },
+    {
+      "row": {
+        "style": "deep_house",
+        "artist": "Bob Moses",
+        "song": "Too Much Is Never Enough",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/80/76/63/807663ab-11ac-636a-72e5-0f43c82609da/mzaf_9512663431963959588.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/48/03/18/4803183d-c3a1-9cf6-07a2-bda6bf1e0b89/887828034062.png/600x600bb.jpg",
+        "release_date": "2015-09-18",
+        "duration_sec": "325.373",
+        "artist_genre": "deep house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/tearing-me-up/1007778700?i=1007778765&uo=4",
+        "source_url": "https://music.apple.com/us/album/too-much-is-never-enough/1007778700?i=1007778764&uo=4",
+        "recording_id": "apple_music:1007778764",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deep_house",
+        "artist": "Bob Moses",
+        "song": "Too Much Is Never Enough",
+        "recordingUrl": "https://music.apple.com/us/album/too-much-is-never-enough/1007778700?i=1007778764&uo=4",
+        "recordingId": "apple_music:1007778764",
+        "provider": "apple_music",
+        "appleTrackId": "1007778764",
+        "releaseTitle": "Days Gone By",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/80/76/63/807663ab-11ac-636a-72e5-0f43c82609da/mzaf_9512663431963959588.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/tearing-me-up/1007778700?i=1007778765&uo=4",
+        "evidenceLabel": "Days Gone By",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1007778700",
+        "appleArtistId": "877845967",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/too-much-is-never-enough/1007778700",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Bob Moses"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:00:43.514Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/80/76/63/807663ab-11ac-636a-72e5-0f43c82609da/mzaf_9512663431963959588.plus.aac.p.m4a",
+          "sha256": "6925b4fb1d0729a141394d6e5decec65918d2db9937ee7489ed53249cd827bf4",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "85105a45ab17f1d71a2b672581c0e6905a145a6713f4e455d9d87930d75069f9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.222893868992754,
+          "checkedAt": "2026-12-18T05:00:43.514Z",
+          "recordingId": "apple_music:1007778764",
+          "artist": "Bob Moses",
+          "song": "Too Much Is Never Enough",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/80/76/63/807663ab-11ac-636a-72e5-0f43c82609da/mzaf_9512663431963959588.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "26f037e4f4d6a0214d465c3dcefcd1835999faac8d63691a154e848fe5c10f68",
+          "playbackRate": 3
+        },
+        "metadataSha256": "b86cd6f39098991c8b1a188c26cdbe888f457cf9d170ad100f99802325564030",
+        "anchorRecordingId": "apple_music:1007778765",
+        "anchorArtistName": "Bob Moses",
+        "anchorTrackName": "Tearing Me Up"
+      }
+    },
+    {
+      "row": {
+        "style": "deep_house",
+        "artist": "Bob Moses",
+        "song": "Keeping Me Alive",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6f/b7/7b/6fb77baa-efac-609a-a186-973fc4721996/mzaf_4634703449254160054.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/48/03/18/4803183d-c3a1-9cf6-07a2-bda6bf1e0b89/887828034062.png/600x600bb.jpg",
+        "release_date": "2015-09-18",
+        "duration_sec": "293.52",
+        "artist_genre": "deep house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/tearing-me-up/1007778700?i=1007778765&uo=4",
+        "source_url": "https://music.apple.com/us/album/keeping-me-alive/1007778700?i=1007778766&uo=4",
+        "recording_id": "apple_music:1007778766",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deep_house",
+        "artist": "Bob Moses",
+        "song": "Keeping Me Alive",
+        "recordingUrl": "https://music.apple.com/us/album/keeping-me-alive/1007778700?i=1007778766&uo=4",
+        "recordingId": "apple_music:1007778766",
+        "provider": "apple_music",
+        "appleTrackId": "1007778766",
+        "releaseTitle": "Days Gone By",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6f/b7/7b/6fb77baa-efac-609a-a186-973fc4721996/mzaf_4634703449254160054.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/tearing-me-up/1007778700?i=1007778765&uo=4",
+        "evidenceLabel": "Days Gone By",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1007778700",
+        "appleArtistId": "877845967",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/keeping-me-alive/1007778700",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Bob Moses"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:04:46.650Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6f/b7/7b/6fb77baa-efac-609a-a186-973fc4721996/mzaf_4634703449254160054.plus.aac.p.m4a",
+          "sha256": "e022097662d24bfb41c114577d88d42eac53de2bcbb331b353a611a0314043ec",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "85105a45ab17f1d71a2b672581c0e6905a145a6713f4e455d9d87930d75069f9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3463304709744204,
+          "checkedAt": "2026-12-18T05:04:46.650Z",
+          "recordingId": "apple_music:1007778766",
+          "artist": "Bob Moses",
+          "song": "Keeping Me Alive",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6f/b7/7b/6fb77baa-efac-609a-a186-973fc4721996/mzaf_4634703449254160054.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c352009e43e9d10eac6ab8bfa7a99dd33289c7abf8f8822b03cd6bc306a4965a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "b86cd6f39098991c8b1a188c26cdbe888f457cf9d170ad100f99802325564030",
+        "anchorRecordingId": "apple_music:1007778765",
+        "anchorArtistName": "Bob Moses",
+        "anchorTrackName": "Tearing Me Up"
+      }
+    },
+    {
+      "row": {
+        "style": "deep_house",
+        "artist": "Bob Moses",
+        "song": "Nothing At All",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4e/d9/57/4ed95799-1a34-d784-aa3f-d4dd0ab67c2b/mzaf_5032363239445064633.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/48/03/18/4803183d-c3a1-9cf6-07a2-bda6bf1e0b89/887828034062.png/600x600bb.jpg",
+        "release_date": "2015-09-18",
+        "duration_sec": "317.933",
+        "artist_genre": "deep house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/tearing-me-up/1007778700?i=1007778765&uo=4",
+        "source_url": "https://music.apple.com/us/album/nothing-at-all/1007778700?i=1007778768&uo=4",
+        "recording_id": "apple_music:1007778768",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deep_house",
+        "artist": "Bob Moses",
+        "song": "Nothing At All",
+        "recordingUrl": "https://music.apple.com/us/album/nothing-at-all/1007778700?i=1007778768&uo=4",
+        "recordingId": "apple_music:1007778768",
+        "provider": "apple_music",
+        "appleTrackId": "1007778768",
+        "releaseTitle": "Days Gone By",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4e/d9/57/4ed95799-1a34-d784-aa3f-d4dd0ab67c2b/mzaf_5032363239445064633.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/tearing-me-up/1007778700?i=1007778765&uo=4",
+        "evidenceLabel": "Days Gone By",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1007778700",
+        "appleArtistId": "877845967",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/nothing-at-all/1007778700",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Bob Moses"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:08:21.112Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4e/d9/57/4ed95799-1a34-d784-aa3f-d4dd0ab67c2b/mzaf_5032363239445064633.plus.aac.p.m4a",
+          "sha256": "8c417af4b49fa51327e4f0960a84203c32d37ee7ff7d7e0f1badbb1d2422f610",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "85105a45ab17f1d71a2b672581c0e6905a145a6713f4e455d9d87930d75069f9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3421224670097778,
+          "checkedAt": "2026-12-18T05:08:21.112Z",
+          "recordingId": "apple_music:1007778768",
+          "artist": "Bob Moses",
+          "song": "Nothing At All",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4e/d9/57/4ed95799-1a34-d784-aa3f-d4dd0ab67c2b/mzaf_5032363239445064633.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "413d3449e9787c88dcffde8701065bb51057cf11bf5fbf0150ef7bb3a44cf9e2",
+          "playbackRate": 3
+        },
+        "metadataSha256": "b86cd6f39098991c8b1a188c26cdbe888f457cf9d170ad100f99802325564030",
+        "anchorRecordingId": "apple_music:1007778765",
+        "anchorArtistName": "Bob Moses",
+        "anchorTrackName": "Tearing Me Up"
+      }
+    },
+    {
+      "row": {
+        "style": "deep_house",
+        "artist": "Bob Moses",
+        "song": "Days Gone By",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5d/2f/06/5d2f06cc-7dd3-5566-bb5e-e7bfe8d00530/mzaf_10755222392287451776.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/48/03/18/4803183d-c3a1-9cf6-07a2-bda6bf1e0b89/887828034062.png/600x600bb.jpg",
+        "release_date": "2015-09-18",
+        "duration_sec": "405.253",
+        "artist_genre": "deep house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/tearing-me-up/1007778700?i=1007778765&uo=4",
+        "source_url": "https://music.apple.com/us/album/days-gone-by/1007778700?i=1007778769&uo=4",
+        "recording_id": "apple_music:1007778769",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deep_house",
+        "artist": "Bob Moses",
+        "song": "Days Gone By",
+        "recordingUrl": "https://music.apple.com/us/album/days-gone-by/1007778700?i=1007778769&uo=4",
+        "recordingId": "apple_music:1007778769",
+        "provider": "apple_music",
+        "appleTrackId": "1007778769",
+        "releaseTitle": "Days Gone By",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5d/2f/06/5d2f06cc-7dd3-5566-bb5e-e7bfe8d00530/mzaf_10755222392287451776.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/tearing-me-up/1007778700?i=1007778765&uo=4",
+        "evidenceLabel": "Days Gone By",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1007778700",
+        "appleArtistId": "877845967",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/days-gone-by/1007778700",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Bob Moses"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:12:44.760Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5d/2f/06/5d2f06cc-7dd3-5566-bb5e-e7bfe8d00530/mzaf_10755222392287451776.plus.aac.p.m4a",
+          "sha256": "6d84f3b727b38462c371d2a18da5c5624cb7506fc52f081d9780a3a4b65888bc",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "85105a45ab17f1d71a2b672581c0e6905a145a6713f4e455d9d87930d75069f9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2148474359969823,
+          "checkedAt": "2026-12-18T05:12:44.760Z",
+          "recordingId": "apple_music:1007778769",
+          "artist": "Bob Moses",
+          "song": "Days Gone By",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5d/2f/06/5d2f06cc-7dd3-5566-bb5e-e7bfe8d00530/mzaf_10755222392287451776.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "051d69ef723a1017c1947c95a062ed834a23c0b8c1b31a974a5af19c389b8aee",
+          "playbackRate": 3
+        },
+        "metadataSha256": "b86cd6f39098991c8b1a188c26cdbe888f457cf9d170ad100f99802325564030",
+        "anchorRecordingId": "apple_music:1007778765",
+        "anchorArtistName": "Bob Moses",
+        "anchorTrackName": "Tearing Me Up"
+      }
+    },
+    {
+      "row": {
+        "style": "deep_house",
+        "artist": "Bob Moses",
+        "song": "Writing on the Wall",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3b/eb/2a/3beb2adb-e572-aef2-f786-74e2a0e9bf8a/mzaf_8433167792067167913.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/48/03/18/4803183d-c3a1-9cf6-07a2-bda6bf1e0b89/887828034062.png/600x600bb.jpg",
+        "release_date": "2015-09-18",
+        "duration_sec": "254.52",
+        "artist_genre": "deep house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/tearing-me-up/1007778700?i=1007778765&uo=4",
+        "source_url": "https://music.apple.com/us/album/writing-on-the-wall/1007778700?i=1007778771&uo=4",
+        "recording_id": "apple_music:1007778771",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deep_house",
+        "artist": "Bob Moses",
+        "song": "Writing on the Wall",
+        "recordingUrl": "https://music.apple.com/us/album/writing-on-the-wall/1007778700?i=1007778771&uo=4",
+        "recordingId": "apple_music:1007778771",
+        "provider": "apple_music",
+        "appleTrackId": "1007778771",
+        "releaseTitle": "Days Gone By",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3b/eb/2a/3beb2adb-e572-aef2-f786-74e2a0e9bf8a/mzaf_8433167792067167913.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/tearing-me-up/1007778700?i=1007778765&uo=4",
+        "evidenceLabel": "Days Gone By",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1007778700",
+        "appleArtistId": "877845967",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/writing-on-the-wall/1007778700",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Bob Moses"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:14:41.201Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3b/eb/2a/3beb2adb-e572-aef2-f786-74e2a0e9bf8a/mzaf_8433167792067167913.plus.aac.p.m4a",
+          "sha256": "8f0a975cc792639cec754d5a566240b83888777904432e595849832249db8b4c",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "85105a45ab17f1d71a2b672581c0e6905a145a6713f4e455d9d87930d75069f9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1267552860067864,
+          "checkedAt": "2026-12-18T05:14:41.201Z",
+          "recordingId": "apple_music:1007778771",
+          "artist": "Bob Moses",
+          "song": "Writing on the Wall",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3b/eb/2a/3beb2adb-e572-aef2-f786-74e2a0e9bf8a/mzaf_8433167792067167913.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "abfc821e5adb3685a835ca1a575d2ec3c5949ac13b96f9119a099d4a9e623dae",
+          "playbackRate": 3
+        },
+        "metadataSha256": "b86cd6f39098991c8b1a188c26cdbe888f457cf9d170ad100f99802325564030",
+        "anchorRecordingId": "apple_music:1007778765",
+        "anchorArtistName": "Bob Moses",
+        "anchorTrackName": "Tearing Me Up"
+      }
+    },
+    {
+      "row": {
+        "style": "deep_house",
+        "artist": "Bob Moses",
+        "song": "Touch and Go",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/49/b0/55/49b055c6-d844-a079-25ff-42fde391e5a5/mzaf_12640299112815561162.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/48/03/18/4803183d-c3a1-9cf6-07a2-bda6bf1e0b89/887828034062.png/600x600bb.jpg",
+        "release_date": "2015-09-18",
+        "duration_sec": "446.92",
+        "artist_genre": "deep house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/tearing-me-up/1007778700?i=1007778765&uo=4",
+        "source_url": "https://music.apple.com/us/album/touch-and-go/1007778700?i=1007778825&uo=4",
+        "recording_id": "apple_music:1007778825",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deep_house",
+        "artist": "Bob Moses",
+        "song": "Touch and Go",
+        "recordingUrl": "https://music.apple.com/us/album/touch-and-go/1007778700?i=1007778825&uo=4",
+        "recordingId": "apple_music:1007778825",
+        "provider": "apple_music",
+        "appleTrackId": "1007778825",
+        "releaseTitle": "Days Gone By",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/49/b0/55/49b055c6-d844-a079-25ff-42fde391e5a5/mzaf_12640299112815561162.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/tearing-me-up/1007778700?i=1007778765&uo=4",
+        "evidenceLabel": "Days Gone By",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1007778700",
+        "appleArtistId": "877845967",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/touch-and-go/1007778700",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Bob Moses"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:16:15.222Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/49/b0/55/49b055c6-d844-a079-25ff-42fde391e5a5/mzaf_12640299112815561162.plus.aac.p.m4a",
+          "sha256": "fd0e189dc7fa93bd21e35de0e5aef8e3838ae24d569ceb9c57099ad7e1ec13ce",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "85105a45ab17f1d71a2b672581c0e6905a145a6713f4e455d9d87930d75069f9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3325991339880057,
+          "checkedAt": "2026-12-18T05:16:15.222Z",
+          "recordingId": "apple_music:1007778825",
+          "artist": "Bob Moses",
+          "song": "Touch and Go",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/49/b0/55/49b055c6-d844-a079-25ff-42fde391e5a5/mzaf_12640299112815561162.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0310e9c18b3e7e638d737227457bd6850dbfe960066d167ec75c19a8add1ecb3",
+          "playbackRate": 3
+        },
+        "metadataSha256": "b86cd6f39098991c8b1a188c26cdbe888f457cf9d170ad100f99802325564030",
+        "anchorRecordingId": "apple_music:1007778765",
+        "anchorArtistName": "Bob Moses",
+        "anchorTrackName": "Tearing Me Up"
+      }
+    },
+    {
+      "row": {
+        "style": "deep_house",
+        "artist": "Harry Valentine",
+        "song": "Gentle Touch",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview111/v4/0f/f2/bb/0ff2bb86-f81e-63f7-8ede-f162de0d67dd/mzaf_1809603492852086822.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/89/c1/46/89c14624-2695-2aad-7858-7b2dc6d2c4e3/191018260330.jpg/600x600bb.jpg",
+        "release_date": "2015-06-22",
+        "duration_sec": "153.311",
+        "artist_genre": "deep house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/gentle-touch/1215451892",
+        "source_url": "https://music.apple.com/us/album/gentle-touch/1215451892?i=1215452249&uo=4",
+        "recording_id": "apple_music:1215452249",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deep_house",
+        "artist": "Harry Valentine",
+        "song": "Gentle Touch",
+        "recordingUrl": "https://music.apple.com/us/album/gentle-touch/1215451892?i=1215452249&uo=4",
+        "recordingId": "apple_music:1215452249",
+        "provider": "apple_music",
+        "appleTrackId": "1215452249",
+        "releaseTitle": "Deep House",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview111/v4/0f/f2/bb/0ff2bb86-f81e-63f7-8ede-f162de0d67dd/mzaf_1809603492852086822.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/gentle-touch/1215451892",
+        "evidenceLabel": "Apple Music · Deep House",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1215451892",
+        "appleArtistId": "725697649",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/gentle-touch/1215451892",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Harry Valentine"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:15:23.072Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview111/v4/0f/f2/bb/0ff2bb86-f81e-63f7-8ede-f162de0d67dd/mzaf_1809603492852086822.plus.aac.p.m4a",
+          "sha256": "2d95006101729e16df718e6173a1b0078b5f081572eeaed19d829ff428cd8a03",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e52c336cb0f4eec5940e82b3589659108b9459d59e2439e6f96b59550336ea89",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.237345991967599,
+          "checkedAt": "2026-12-18T05:15:23.072Z",
+          "recordingId": "apple_music:1215452249",
+          "artist": "Harry Valentine",
+          "song": "Gentle Touch",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview111/v4/0f/f2/bb/0ff2bb86-f81e-63f7-8ede-f162de0d67dd/mzaf_1809603492852086822.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "dcf203c42bb8bb28def86193a53b217a2e3b84ff4305d3976c1edbf4e3c2ca7a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "4d604d4ffb66a9c47d5f3b24b2092cf0704304aab00a021945cec5c7b2ba4852"
+      }
+    },
+    {
+      "row": {
+        "style": "deep_house",
+        "artist": "Andrew Beaton",
+        "song": "Moonlight Drive",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/d2/11/bd/d211bdac-02e6-da75-ff91-bad74ba503d0/mzaf_8053535820930402345.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/89/c1/46/89c14624-2695-2aad-7858-7b2dc6d2c4e3/191018260330.jpg/600x600bb.jpg",
+        "release_date": "2015-06-22",
+        "duration_sec": "190.673",
+        "artist_genre": "deep house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/moonlight-drive/1215451892",
+        "source_url": "https://music.apple.com/us/album/moonlight-drive/1215451892?i=1215453170&uo=4",
+        "recording_id": "apple_music:1215453170",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deep_house",
+        "artist": "Andrew Beaton",
+        "song": "Moonlight Drive",
+        "recordingUrl": "https://music.apple.com/us/album/moonlight-drive/1215451892?i=1215453170&uo=4",
+        "recordingId": "apple_music:1215453170",
+        "provider": "apple_music",
+        "appleTrackId": "1215453170",
+        "releaseTitle": "Deep House",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/d2/11/bd/d211bdac-02e6-da75-ff91-bad74ba503d0/mzaf_8053535820930402345.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/moonlight-drive/1215451892",
+        "evidenceLabel": "Apple Music · Deep House",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1215451892",
+        "appleArtistId": "444493198",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/moonlight-drive/1215451892",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Andrew Beaton"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:15:25.258Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/d2/11/bd/d211bdac-02e6-da75-ff91-bad74ba503d0/mzaf_8053535820930402345.plus.aac.p.m4a",
+          "sha256": "38086dd4307428f72ccf8e2e4dda8340a20d0f0f687b8c50bc9cee28e8e7aaf6",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e52c336cb0f4eec5940e82b3589659108b9459d59e2439e6f96b59550336ea89",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.397749992981473,
+          "checkedAt": "2026-12-18T05:15:25.258Z",
+          "recordingId": "apple_music:1215453170",
+          "artist": "Andrew Beaton",
+          "song": "Moonlight Drive",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/d2/11/bd/d211bdac-02e6-da75-ff91-bad74ba503d0/mzaf_8053535820930402345.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "daaba13404193503e473c0a8dec68ebe6ad913c4079211a0c45d8428da404fc2",
+          "playbackRate": 3
+        },
+        "metadataSha256": "4d604d4ffb66a9c47d5f3b24b2092cf0704304aab00a021945cec5c7b2ba4852"
+      }
+    },
+    {
+      "row": {
+        "style": "deep_house",
+        "artist": "Mr. Fingers",
+        "song": "Can You Feel It",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/20/11/a8/2011a847-6530-d3a3-f692-93964167b92c/mzaf_3911902257412834512.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/f1/e8/c1/f1e8c10a-df1a-2a90-4dc6-0c903d6432ac/827170141889.jpg/600x600bb.jpg",
+        "release_date": "1989-01-01",
+        "duration_sec": "353.802",
+        "artist_genre": "deep house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/qa/playlist/deep-house-essentials/pl.b1f711892e794475ba644d1d2f21fe53",
+        "source_url": "https://music.apple.com/us/album/can-you-feel-it/1272313113?i=1272313498&uo=4",
+        "recording_id": "apple_music:1272313498",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deep_house",
+        "artist": "Mr. Fingers",
+        "song": "Can You Feel It",
+        "recordingUrl": "https://music.apple.com/us/album/can-you-feel-it/1272313113?i=1272313498&uo=4",
+        "recordingId": "apple_music:1272313498",
+        "provider": "apple_music",
+        "appleTrackId": "1272313498",
+        "releaseTitle": "Amnesia",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/20/11/a8/2011a847-6530-d3a3-f692-93964167b92c/mzaf_3911902257412834512.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/qa/playlist/deep-house-essentials/pl.b1f711892e794475ba644d1d2f21fe53",
+        "evidenceLabel": "Apple Music Dance · Deep House Essentials · Can You Feel It",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1272313113",
+        "appleArtistId": "56379534",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/can-you-feel-it/1272313113",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Mr. Fingers"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:09:15.613Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/20/11/a8/2011a847-6530-d3a3-f692-93964167b92c/mzaf_3911902257412834512.plus.aac.p.m4a",
+          "sha256": "7bc116dd61fc88741b39e3eb097eaaec51503a8eaf47c35619a6eff2524c209f",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8a33dc2109f51f968ed090fef998f2145559a7f4c23f78f8d9f22d349c752096",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.9448809640290143,
+          "checkedAt": "2026-12-18T05:09:15.613Z",
+          "recordingId": "apple_music:1272313498",
+          "artist": "Mr. Fingers",
+          "song": "Can You Feel It",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/20/11/a8/2011a847-6530-d3a3-f692-93964167b92c/mzaf_3911902257412834512.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b2f4ba16a596b8be2a1490ea0b8c96347ffd4e64b545f11562fd5e2926e43699",
+          "playbackRate": 3
+        },
+        "metadataSha256": "0450513b7e15fc68c76d873b217e20861f14892a91b820d7dcee7bb9b224b0e6",
+        "playlist": {
+          "name": "Deep House Essentials",
+          "position": 27,
+          "url": "https://music.apple.com/qa/song/can-you-feel-it/1272313498",
+          "observedAt": "2026-12-18T04:29:18.402Z",
+          "sha256": "784ad216aefb96bad18998f4fc9243a67aa7243696b3827b6592e3d7b5019000"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "deep_house",
+        "artist": "Metro Area",
+        "song": "Caught Up",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f2/3c/cf/f23ccf97-dde8-13e5-9e87-263bdd925145/mzaf_10270441433079033231.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/01/24/be/0124be42-c0db-769e-6a56-c45bdb488301/cover.jpg/600x600bb.jpg",
+        "release_date": "2002-10-22",
+        "duration_sec": "456.392",
+        "artist_genre": "deep house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/qa/playlist/deep-house-essentials/pl.b1f711892e794475ba644d1d2f21fe53",
+        "source_url": "https://music.apple.com/us/album/caught-up/1295257777?i=1295259542&uo=4",
+        "recording_id": "apple_music:1295259542",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deep_house",
+        "artist": "Metro Area",
+        "song": "Caught Up",
+        "recordingUrl": "https://music.apple.com/us/album/caught-up/1295257777?i=1295259542&uo=4",
+        "recordingId": "apple_music:1295259542",
+        "provider": "apple_music",
+        "appleTrackId": "1295259542",
+        "releaseTitle": "Metro Area (15th Anniversary Edition)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f2/3c/cf/f23ccf97-dde8-13e5-9e87-263bdd925145/mzaf_10270441433079033231.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/qa/playlist/deep-house-essentials/pl.b1f711892e794475ba644d1d2f21fe53",
+        "evidenceLabel": "Apple Music Dance · Deep House Essentials · Caught Up",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1295257777",
+        "appleArtistId": "2237018",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/caught-up/1295257777",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Metro Area"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:43:28.203Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f2/3c/cf/f23ccf97-dde8-13e5-9e87-263bdd925145/mzaf_10270441433079033231.plus.aac.p.m4a",
+          "sha256": "7dcb5b2e19093820eabd7c46ea313c18f3a23e88ee39ca66494ef87be4eba266",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000907,
+            "pcmBytes": 10584320
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5630d179ba8a1d109b4a5febdba209de096696307ff5bb85d415bd9337478b24",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.330295932985937,
+          "checkedAt": "2026-12-18T04:43:28.203Z",
+          "recordingId": "apple_music:1295259542",
+          "artist": "Metro Area",
+          "song": "Caught Up",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f2/3c/cf/f23ccf97-dde8-13e5-9e87-263bdd925145/mzaf_10270441433079033231.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e06cd60036da3e37cc11c006cecffe269ee44eebfd7dbcc608ec29c1ae838461",
+          "playbackRate": 3
+        },
+        "metadataSha256": "0450513b7e15fc68c76d873b217e20861f14892a91b820d7dcee7bb9b224b0e6",
+        "playlist": {
+          "name": "Deep House Essentials",
+          "position": 34,
+          "url": "https://music.apple.com/qa/song/caught-up/1295259542",
+          "observedAt": "2026-12-18T04:29:18.402Z",
+          "sha256": "784ad216aefb96bad18998f4fc9243a67aa7243696b3827b6592e3d7b5019000"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "deep_house",
+        "artist": "Byron Stingily",
+        "song": "Get Up (Everybody)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/54/70/35/547035d9-5550-67c0-6b4e-3349b98a655e/mzaf_13505981400887572422.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/y2004/m05/d26/h16/s05.rakscdws.jpg/600x600bb.jpg",
+        "release_date": "1998-02-09",
+        "duration_sec": "222.573",
+        "artist_genre": "deep house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/qa/playlist/deep-house-essentials/pl.b1f711892e794475ba644d1d2f21fe53",
+        "source_url": "https://music.apple.com/us/album/get-up-everybody/14141395?i=14141405&uo=4",
+        "recording_id": "apple_music:14141405",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deep_house",
+        "artist": "Byron Stingily",
+        "song": "Get Up (Everybody)",
+        "recordingUrl": "https://music.apple.com/us/album/get-up-everybody/14141395?i=14141405&uo=4",
+        "recordingId": "apple_music:14141405",
+        "provider": "apple_music",
+        "appleTrackId": "14141405",
+        "releaseTitle": "The Purist",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/54/70/35/547035d9-5550-67c0-6b4e-3349b98a655e/mzaf_13505981400887572422.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/qa/playlist/deep-house-essentials/pl.b1f711892e794475ba644d1d2f21fe53",
+        "evidenceLabel": "Apple Music Dance · Deep House Essentials · Get Up (Everybody)",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "14141395",
+        "appleArtistId": "7431289",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/get-up-everybody/14141395",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Byron Stingily"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:43:28.354Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/54/70/35/547035d9-5550-67c0-6b4e-3349b98a655e/mzaf_13505981400887572422.plus.aac.p.m4a",
+          "sha256": "308530957c597462053f4b63caf1d9438f48f28bef6c866a14dd396fefc653a9",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "740ee534d18b1a6e81e61556c10d3033f8c8f4f26e7c5b369ccb5e00e81ede89",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.388586201001177,
+          "checkedAt": "2026-12-18T04:43:28.354Z",
+          "recordingId": "apple_music:14141405",
+          "artist": "Byron Stingily",
+          "song": "Get Up (Everybody)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/54/70/35/547035d9-5550-67c0-6b4e-3349b98a655e/mzaf_13505981400887572422.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "326b3175c759934da4a670896fc82533618cd011a4138ff72639a799db541514",
+          "playbackRate": 3
+        },
+        "metadataSha256": "0450513b7e15fc68c76d873b217e20861f14892a91b820d7dcee7bb9b224b0e6",
+        "playlist": {
+          "name": "Deep House Essentials",
+          "position": 47,
+          "url": "https://music.apple.com/qa/song/get-up-everybody/14141405",
+          "observedAt": "2026-12-18T04:29:18.402Z",
+          "sha256": "784ad216aefb96bad18998f4fc9243a67aa7243696b3827b6592e3d7b5019000"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "deep_house",
+        "artist": "Hardrive",
+        "song": "Maurice's Vibe",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/61/36/9d/61369dd7-00fc-aa05-1682-d5ced7266bcc/mzaf_9957002801854260045.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/3b/03/10/3b03101d-6f11-2cce-30fb-c1451be2965f/0732183999863.jpg/600x600bb.jpg",
+        "release_date": "1993-06-30",
+        "duration_sec": "335.893",
+        "artist_genre": "deep house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/deep-inside/1437599259?i=1437599260&uo=4",
+        "source_url": "https://music.apple.com/us/album/maurices-vibe/1437599259?i=1437599563&uo=4",
+        "recording_id": "apple_music:1437599563",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deep_house",
+        "artist": "Hardrive",
+        "song": "Maurice's Vibe",
+        "recordingUrl": "https://music.apple.com/us/album/maurices-vibe/1437599259?i=1437599563&uo=4",
+        "recordingId": "apple_music:1437599563",
+        "provider": "apple_music",
+        "appleTrackId": "1437599563",
+        "releaseTitle": "Deep Inside - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/61/36/9d/61369dd7-00fc-aa05-1682-d5ced7266bcc/mzaf_9957002801854260045.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/deep-inside/1437599259?i=1437599260&uo=4",
+        "evidenceLabel": "Deep Inside - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1437599259",
+        "appleArtistId": "201101414",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/maurices-vibe/1437599259",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Hardrive"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:31:39.170Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/61/36/9d/61369dd7-00fc-aa05-1682-d5ced7266bcc/mzaf_9957002801854260045.plus.aac.p.m4a",
+          "sha256": "3d55c755c754674c11a6c4ac9c7f4a1bd1992b08375b7168190daee8c7124c0b",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "683c2ae32c53bc89daa8a4489618c06263b71930b34d36162c464bcd1ac19ed3",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.129027916981245,
+          "checkedAt": "2026-12-18T04:31:39.170Z",
+          "recordingId": "apple_music:1437599563",
+          "artist": "Hardrive",
+          "song": "Maurice's Vibe",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/61/36/9d/61369dd7-00fc-aa05-1682-d5ced7266bcc/mzaf_9957002801854260045.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "95af27da34bdcd43b5a94454336e95d91d234498b3efd412457b9cbc3aad4049",
+          "playbackRate": 3
+        },
+        "metadataSha256": "2ee278047b06c13701ed8535adf34e8b41cade4ca25357860b318e08757cdc7d",
+        "anchorRecordingId": "apple_music:1437599260",
+        "anchorArtistName": "Hardrive",
+        "anchorTrackName": "Deep Inside"
+      }
+    },
+    {
+      "row": {
+        "style": "deep_house",
+        "artist": "Nora En Pure",
+        "song": "Riverwards Stream",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d6/da/bf/d6dabf28-ff58-17e7-9468-29e84f9e2634/mzaf_11734952991682723764.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/17/c4/13/17c41345-392e-f554-4aa3-8fc69940103e/cover.jpg/600x600bb.jpg",
+        "release_date": "2018-11-02",
+        "duration_sec": "187.439",
+        "artist_genre": "deep house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/br/album/polynesia/1438208974?i=1438208977&uo=4",
+        "source_url": "https://music.apple.com/gb/album/riverwards-stream/1438208974?i=1438208979&uo=4",
+        "recording_id": "apple_music:1438208979",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deep_house",
+        "artist": "Nora En Pure",
+        "song": "Riverwards Stream",
+        "recordingUrl": "https://music.apple.com/gb/album/riverwards-stream/1438208974?i=1438208979&uo=4",
+        "recordingId": "apple_music:1438208979",
+        "provider": "apple_music",
+        "appleTrackId": "1438208979",
+        "releaseTitle": "Polynesia",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d6/da/bf/d6dabf28-ff58-17e7-9468-29e84f9e2634/mzaf_11734952991682723764.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/br/album/polynesia/1438208974?i=1438208977&uo=4",
+        "evidenceLabel": "Polynesia",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1438208974",
+        "appleArtistId": "346313872",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/riverwards-stream/1438208974",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Nora En Pure"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:32:24.464Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d6/da/bf/d6dabf28-ff58-17e7-9468-29e84f9e2634/mzaf_11734952991682723764.plus.aac.p.m4a",
+          "sha256": "894ec0a0281266606ecd731ff44cc980673497b43bbd71a300b0c0d3f559d103",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000544,
+            "pcmBytes": 5296192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b3b0c3bd2ca93d5d274d06794b2480c9e8dc7b2033445ef69430e3a030911d5f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.4084624359963978,
+          "checkedAt": "2026-12-18T04:32:24.464Z",
+          "recordingId": "apple_music:1438208979",
+          "artist": "Nora En Pure",
+          "song": "Riverwards Stream",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d6/da/bf/d6dabf28-ff58-17e7-9468-29e84f9e2634/mzaf_11734952991682723764.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c0ea7a72a9a89f484f2d6f7584e62d0aa96e1bc4b34910577d62940c320b3e97",
+          "playbackRate": 3
+        },
+        "metadataSha256": "0ce3b4ada09b6738abbc2a38d46510ab4a8bb76e935dad189363de4d42656f54",
+        "anchorRecordingId": "apple_music:1438208977",
+        "anchorArtistName": "Nora En Pure",
+        "anchorTrackName": "Polynesia"
+      }
+    },
+    {
+      "row": {
+        "style": "deep_house",
+        "artist": "Nora En Pure",
+        "song": "Lioness",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/07/38/89/07388931-8342-3461-b279-7c2d779660eb/mzaf_9772168420600182145.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/17/c4/13/17c41345-392e-f554-4aa3-8fc69940103e/cover.jpg/600x600bb.jpg",
+        "release_date": "2018-11-02",
+        "duration_sec": "212.54",
+        "artist_genre": "deep house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/br/album/polynesia/1438208974?i=1438208977&uo=4",
+        "source_url": "https://music.apple.com/us/album/lioness/1438208974?i=1438209194&uo=4",
+        "recording_id": "apple_music:1438209194",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deep_house",
+        "artist": "Nora En Pure",
+        "song": "Lioness",
+        "recordingUrl": "https://music.apple.com/us/album/lioness/1438208974?i=1438209194&uo=4",
+        "recordingId": "apple_music:1438209194",
+        "provider": "apple_music",
+        "appleTrackId": "1438209194",
+        "releaseTitle": "Polynesia",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/07/38/89/07388931-8342-3461-b279-7c2d779660eb/mzaf_9772168420600182145.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/br/album/polynesia/1438208974?i=1438208977&uo=4",
+        "evidenceLabel": "Polynesia",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1438208974",
+        "appleArtistId": "346313872",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/lioness/1438208974",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Nora En Pure"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:00:49.920Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/07/38/89/07388931-8342-3461-b279-7c2d779660eb/mzaf_9772168420600182145.plus.aac.p.m4a",
+          "sha256": "9d74d1a5ffd196bd9da29523253478380e45d4bff9ef54d40325b9b1a3032c2b",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b3b0c3bd2ca93d5d274d06794b2480c9e8dc7b2033445ef69430e3a030911d5f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.258391596031938,
+          "checkedAt": "2026-12-18T05:00:49.920Z",
+          "recordingId": "apple_music:1438209194",
+          "artist": "Nora En Pure",
+          "song": "Lioness",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/07/38/89/07388931-8342-3461-b279-7c2d779660eb/mzaf_9772168420600182145.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1ddff6934fbf3804239f4dd7f6fdac84a530205f43836ef6d8b7ee996360eab5",
+          "playbackRate": 3
+        },
+        "metadataSha256": "399815107bd6370646f25255a6dd04c0396d82b586a86cd0d1d5548e8128b682",
+        "anchorRecordingId": "apple_music:1438208977",
+        "anchorArtistName": "Nora En Pure",
+        "anchorTrackName": "Polynesia"
+      }
+    },
+    {
+      "row": {
+        "style": "deep_house",
+        "artist": "X-Press 2",
+        "song": "Muzik X-Press (Original '1992')",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fc/85/37/fc8537be-6ec1-b499-ce07-f8adf58d5d25/mzaf_15144212488676527142.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/f6/cf/d4/f6cfd4c7-cc7c-4e73-6c6c-f2562335a202/5025425524738.jpg/600x600bb.jpg",
+        "release_date": "2008-01-01",
+        "duration_sec": "498.333",
+        "artist_genre": "deep house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/qa/playlist/deep-house-essentials/pl.b1f711892e794475ba644d1d2f21fe53",
+        "source_url": "https://music.apple.com/us/album/muzik-x-press-original-1992/1438747221?i=1438747223&uo=4",
+        "recording_id": "apple_music:1438747223",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deep_house",
+        "artist": "X-Press 2",
+        "song": "Muzik X-Press (Original '1992')",
+        "recordingUrl": "https://music.apple.com/us/album/muzik-x-press-original-1992/1438747221?i=1438747223&uo=4",
+        "recordingId": "apple_music:1438747223",
+        "provider": "apple_music",
+        "appleTrackId": "1438747223",
+        "releaseTitle": "Muzik Xpress - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fc/85/37/fc8537be-6ec1-b499-ce07-f8adf58d5d25/mzaf_15144212488676527142.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/qa/playlist/deep-house-essentials/pl.b1f711892e794475ba644d1d2f21fe53",
+        "evidenceLabel": "Apple Music Dance · Deep House Essentials · Muzik X-Press (Original '1992')",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1438747221",
+        "appleArtistId": "5677888",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/muzik-x-press-original-1992/1438747221",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "X-Press 2"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:43:24.362Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fc/85/37/fc8537be-6ec1-b499-ce07-f8adf58d5d25/mzaf_15144212488676527142.plus.aac.p.m4a",
+          "sha256": "e52210eb8a76b6368aa9ee1ab0fdafe8328fbe393fc505df757a25b73fb6efdb",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f183491f18c35c6b7b0d650ec50663a0c8ca90cdb0e794ebd8a68b994263890a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2967485549826745,
+          "checkedAt": "2026-12-18T04:43:24.362Z",
+          "recordingId": "apple_music:1438747223",
+          "artist": "X-Press 2",
+          "song": "Muzik X-Press (Original '1992')",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fc/85/37/fc8537be-6ec1-b499-ce07-f8adf58d5d25/mzaf_15144212488676527142.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "fc362b0fa7d6f9db49bfdaf709c5dd5d657502566f814f73352310ca2302395a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "0450513b7e15fc68c76d873b217e20861f14892a91b820d7dcee7bb9b224b0e6",
+        "playlist": {
+          "name": "Deep House Essentials",
+          "position": 30,
+          "url": "https://music.apple.com/qa/song/muzik-x-press-original-1992/1438747223",
+          "observedAt": "2026-12-18T04:29:18.402Z",
+          "sha256": "784ad216aefb96bad18998f4fc9243a67aa7243696b3827b6592e3d7b5019000"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "deep_house",
+        "artist": "Joe Smooth",
+        "song": "Promised Land",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0a/09/f7/0a09f7ca-0c2a-cbac-a06b-198ecf264cc1/mzaf_9395077499318732840.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/71/d1/29/71d129cd-dce6-0dae-264a-9473d923f28e/8718522234422.png/600x600bb.jpg",
+        "release_date": "1987-12-04",
+        "duration_sec": "331.706",
+        "artist_genre": "deep house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/qa/playlist/deep-house-essentials/pl.b1f711892e794475ba644d1d2f21fe53",
+        "source_url": "https://music.apple.com/us/album/promised-land/1448497077?i=1448497079&uo=4",
+        "recording_id": "apple_music:1448497079",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deep_house",
+        "artist": "Joe Smooth",
+        "song": "Promised Land",
+        "recordingUrl": "https://music.apple.com/us/album/promised-land/1448497077?i=1448497079&uo=4",
+        "recordingId": "apple_music:1448497079",
+        "provider": "apple_music",
+        "appleTrackId": "1448497079",
+        "releaseTitle": "Promised Land - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0a/09/f7/0a09f7ca-0c2a-cbac-a06b-198ecf264cc1/mzaf_9395077499318732840.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/qa/playlist/deep-house-essentials/pl.b1f711892e794475ba644d1d2f21fe53",
+        "evidenceLabel": "Apple Music Dance · Deep House Essentials · Promised Land",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1448497077",
+        "appleArtistId": "156864656",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/promised-land/1448497077",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Joe Smooth"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:43:27.911Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0a/09/f7/0a09f7ca-0c2a-cbac-a06b-198ecf264cc1/mzaf_9395077499318732840.plus.aac.p.m4a",
+          "sha256": "0ef40e9aaa51decb74c4bed69f6d6d64c74297d2a7253ff48da750bdbf8a20ee",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000907,
+            "pcmBytes": 10584320
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "12d331cc928722858286c6db45e6550797d4ac27c9cd76a08448aa73ff4a1c87",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2708379619696837,
+          "checkedAt": "2026-12-18T04:43:27.911Z",
+          "recordingId": "apple_music:1448497079",
+          "artist": "Joe Smooth",
+          "song": "Promised Land",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0a/09/f7/0a09f7ca-0c2a-cbac-a06b-198ecf264cc1/mzaf_9395077499318732840.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4a668e3176b93d61ec1b10b152154fabf738818bd9b9a5671e3f38979ed009c9",
+          "playbackRate": 3
+        },
+        "metadataSha256": "0450513b7e15fc68c76d873b217e20861f14892a91b820d7dcee7bb9b224b0e6",
+        "playlist": {
+          "name": "Deep House Essentials",
+          "position": 18,
+          "url": "https://music.apple.com/qa/song/promised-land/1448497079",
+          "observedAt": "2026-12-18T04:29:18.402Z",
+          "sha256": "784ad216aefb96bad18998f4fc9243a67aa7243696b3827b6592e3d7b5019000"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "deep_house",
+        "artist": "Revivis",
+        "song": "Chatsworth Days",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2a/02/90/2a0290d3-b79b-cd02-05ba-23c60ead984f/mzaf_4636196024634420322.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b0/32/12/b032121d-f486-cfdc-16c8-b7a11489dde1/5063916809933_cover.jpg/600x600bb.jpg",
+        "release_date": "2026-03-27",
+        "duration_sec": "374.769",
+        "artist_genre": "deep house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/la-musika/1886941579?i=1886941904&uo=4",
+        "source_url": "https://music.apple.com/us/album/chatsworth-days/1886941579?i=1886941905&uo=4",
+        "recording_id": "apple_music:1886941905",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deep_house",
+        "artist": "Revivis",
+        "song": "Chatsworth Days",
+        "recordingUrl": "https://music.apple.com/us/album/chatsworth-days/1886941579?i=1886941905&uo=4",
+        "recordingId": "apple_music:1886941905",
+        "provider": "apple_music",
+        "appleTrackId": "1886941905",
+        "releaseTitle": "Chatsworth Days - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2a/02/90/2a0290d3-b79b-cd02-05ba-23c60ead984f/mzaf_4636196024634420322.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/la-musika/1886941579?i=1886941904&uo=4",
+        "evidenceLabel": "Chatsworth Days - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1886941579",
+        "appleArtistId": "916750987",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/chatsworth-days/1886941579",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Revivis"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:32:13.860Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2a/02/90/2a0290d3-b79b-cd02-05ba-23c60ead984f/mzaf_4636196024634420322.plus.aac.p.m4a",
+          "sha256": "6dc60a01e7da3336599f6881158df51f4ae40c60783f33b536db8da569a6fdaa",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "fda85ed6d90b4ae98a44345860a5305249a62da69e95da3271e350db94028f03",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.396287365970692,
+          "checkedAt": "2026-12-18T04:32:13.860Z",
+          "recordingId": "apple_music:1886941905",
+          "artist": "Revivis",
+          "song": "Chatsworth Days",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2a/02/90/2a0290d3-b79b-cd02-05ba-23c60ead984f/mzaf_4636196024634420322.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2d8c5be98aea414c46936f80da0eff869dd961715c5327e1af4d37d37cf89e4e",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f33b9feae492166540f0f2f4e690522f22086d441fcd11d3f7c4e9ecacdff175",
+        "anchorRecordingId": "apple_music:1886941904",
+        "anchorArtistName": "Revivis",
+        "anchorTrackName": "La Musika"
+      }
+    },
+    {
+      "row": {
+        "style": "deep_house",
+        "artist": "Pal Joey",
+        "song": "Partytime",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/55/fa/4a/55fa4ab2-d642-d2e0-8813-17ffb48c6bb8/mzaf_8909488171776093826.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/e7/54/a1/mzi.obnihwbb.jpg/600x600bb.jpg",
+        "release_date": "1996-06-12",
+        "duration_sec": "387.827",
+        "artist_genre": "deep house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/qa/playlist/deep-house-essentials/pl.b1f711892e794475ba644d1d2f21fe53",
+        "source_url": "https://music.apple.com/us/album/partytime/289888395?i=289888396&uo=4",
+        "recording_id": "apple_music:289888396",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deep_house",
+        "artist": "Pal Joey",
+        "song": "Partytime",
+        "recordingUrl": "https://music.apple.com/us/album/partytime/289888395?i=289888396&uo=4",
+        "recordingId": "apple_music:289888396",
+        "provider": "apple_music",
+        "appleTrackId": "289888396",
+        "releaseTitle": "Loop-D-Loop #2 - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/55/fa/4a/55fa4ab2-d642-d2e0-8813-17ffb48c6bb8/mzaf_8909488171776093826.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/qa/playlist/deep-house-essentials/pl.b1f711892e794475ba644d1d2f21fe53",
+        "evidenceLabel": "Apple Music Dance · Deep House Essentials · Partytime",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "289888395",
+        "appleArtistId": "1976773",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/partytime/289888395",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Pal Joey"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:43:28.610Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/55/fa/4a/55fa4ab2-d642-d2e0-8813-17ffb48c6bb8/mzaf_8909488171776093826.plus.aac.p.m4a",
+          "sha256": "241480b6dd603f4442a7ef1e8be9e5d59d0a22ca28d11f396d6820b8e3c864e9",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2ee1706d8492f75e6adc35d2d9c2e4c950cb7f22b0b7687c92fc75dfe3c04101",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.30832856997517,
+          "checkedAt": "2026-12-18T04:43:28.610Z",
+          "recordingId": "apple_music:289888396",
+          "artist": "Pal Joey",
+          "song": "Partytime",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/55/fa/4a/55fa4ab2-d642-d2e0-8813-17ffb48c6bb8/mzaf_8909488171776093826.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "69a1f04cdc87c87b5642427806b0168f8d1d5dbd2d1d0f324ba95633aab30e34",
+          "playbackRate": 3
+        },
+        "metadataSha256": "0450513b7e15fc68c76d873b217e20861f14892a91b820d7dcee7bb9b224b0e6",
+        "playlist": {
+          "name": "Deep House Essentials",
+          "position": 23,
+          "url": "https://music.apple.com/qa/song/partytime/289888396",
+          "observedAt": "2026-12-18T04:29:18.402Z",
+          "sha256": "784ad216aefb96bad18998f4fc9243a67aa7243696b3827b6592e3d7b5019000"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "deep_house",
+        "artist": "Robert Owens",
+        "song": "I'll Be Your Friend (Dead Zone)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/3e/b8/89/3eb889ef-b112-cca4-5a14-89b03942b21a/mzaf_7071380844044117238.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/7e/3a/24/mzi.fbbssraj.jpg/600x600bb.jpg",
+        "release_date": "1991-10-25",
+        "duration_sec": "414.067",
+        "artist_genre": "deep house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/qa/playlist/deep-house-essentials/pl.b1f711892e794475ba644d1d2f21fe53",
+        "source_url": "https://music.apple.com/us/album/ill-be-your-friend-dead-zone/304827606?i=304827626&uo=4",
+        "recording_id": "apple_music:304827626",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deep_house",
+        "artist": "Robert Owens",
+        "song": "I'll Be Your Friend (Dead Zone)",
+        "recordingUrl": "https://music.apple.com/us/album/ill-be-your-friend-dead-zone/304827606?i=304827626&uo=4",
+        "recordingId": "apple_music:304827626",
+        "provider": "apple_music",
+        "appleTrackId": "304827626",
+        "releaseTitle": "Dance Vault Mixes: I'll Be Your Friend",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/3e/b8/89/3eb889ef-b112-cca4-5a14-89b03942b21a/mzaf_7071380844044117238.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/qa/playlist/deep-house-essentials/pl.b1f711892e794475ba644d1d2f21fe53",
+        "evidenceLabel": "Apple Music Dance · Deep House Essentials · I'll Be Your Friend (Dead Zone)",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "304827606",
+        "appleArtistId": "276430801",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/ill-be-your-friend-dead-zone/304827606",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Robert Owens"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:43:28.367Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/3e/b8/89/3eb889ef-b112-cca4-5a14-89b03942b21a/mzaf_7071380844044117238.plus.aac.p.m4a",
+          "sha256": "cdb61d6c005cfd1659ee9251a68e5f165bbd76f6aa89d488dcb8513aa4cfec36",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b95f30d058a23afb3d3af79b5a8fc1425a9287105cfd241e5d47c79e504c6ff3",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.13347357298111,
+          "checkedAt": "2026-12-18T04:43:28.367Z",
+          "recordingId": "apple_music:304827626",
+          "artist": "Robert Owens",
+          "song": "I'll Be Your Friend (Dead Zone)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/3e/b8/89/3eb889ef-b112-cca4-5a14-89b03942b21a/mzaf_7071380844044117238.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "134e82865042c7db2abc9674f751fa66313cfa047c8cb969ed4811942dc5f3e4",
+          "playbackRate": 3
+        },
+        "metadataSha256": "0450513b7e15fc68c76d873b217e20861f14892a91b820d7dcee7bb9b224b0e6",
+        "playlist": {
+          "name": "Deep House Essentials",
+          "position": 20,
+          "url": "https://music.apple.com/qa/song/ill-be-your-friend-dead-zone/304827626",
+          "observedAt": "2026-12-18T04:29:18.402Z",
+          "sha256": "784ad216aefb96bad18998f4fc9243a67aa7243696b3827b6592e3d7b5019000"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "deep_house",
+        "artist": "Menta Sauce",
+        "song": "Feel That Way",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/24/b5/a7/24b5a7b7-a24b-daff-81af-282f221e30dd/mzaf_3247530248999807294.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/41/86/504186be-6775-6a36-73a5-76d8676784fa/5064089471972_cover.jpg/600x600bb.jpg",
+        "release_date": "2026-09-19",
+        "duration_sec": "345.623",
+        "artist_genre": "deep house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/stress/6810674736?i=6810674740&uo=4",
+        "source_url": "https://music.apple.com/us/album/feel-that-way/6810674736?i=6810674748&uo=4",
+        "recording_id": "apple_music:6810674748",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deep_house",
+        "artist": "Menta Sauce",
+        "song": "Feel That Way",
+        "recordingUrl": "https://music.apple.com/us/album/feel-that-way/6810674736?i=6810674748&uo=4",
+        "recordingId": "apple_music:6810674748",
+        "provider": "apple_music",
+        "appleTrackId": "6810674748",
+        "releaseTitle": "Fantasy - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/24/b5/a7/24b5a7b7-a24b-daff-81af-282f221e30dd/mzaf_3247530248999807294.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/stress/6810674736?i=6810674740&uo=4",
+        "evidenceLabel": "Fantasy - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6810674736",
+        "appleArtistId": "6810594140",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/feel-that-way/6810674736",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Menta Sauce"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:32:09.766Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/24/b5/a7/24b5a7b7-a24b-daff-81af-282f221e30dd/mzaf_3247530248999807294.plus.aac.p.m4a",
+          "sha256": "1609d61e2e5070b842c540f8b1a5055135c60c670208d6170589e74d6f492a82",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c0b31a7b25ffbedf2f02aaca5e32c3675d026165b56ef1d545939d34558191ba",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.193157849016393,
+          "checkedAt": "2026-12-18T04:32:09.766Z",
+          "recordingId": "apple_music:6810674748",
+          "artist": "Menta Sauce",
+          "song": "Feel That Way",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/24/b5/a7/24b5a7b7-a24b-daff-81af-282f221e30dd/mzaf_3247530248999807294.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "df7dc11e534cf5d7dc0a268db1dc42e25d5370acb3b3d153f81b557d1fb3e6ea",
+          "playbackRate": 3
+        },
+        "metadataSha256": "c9aea506266290beb1e38fe64ff6241aed8e049dd372b16fe9edf279d6bd63a4",
+        "anchorRecordingId": "apple_music:6810674740",
+        "anchorArtistName": "Menta Sauce",
+        "anchorTrackName": "Stress"
+      }
+    },
+    {
+      "row": {
+        "style": "deep_house",
+        "artist": "Pascal Moscheni",
+        "song": "Justice For All",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d1/f0/b0/d1f0b09b-1dfb-5af7-1d46-665363a41023/mzaf_513754897206473156.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0e/46/50/0e465081-77f9-2d0d-c6af-8559875de6f0/ld013.jpg/600x600bb.jpg",
+        "release_date": "2026-09-25",
+        "duration_sec": "380.052",
+        "artist_genre": "deep house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/violence-perfume/6833538675?i=6833538676&uo=4",
+        "source_url": "https://music.apple.com/us/album/justice-for-all/6833538675?i=6833538681&uo=4",
+        "recording_id": "apple_music:6833538681",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deep_house",
+        "artist": "Pascal Moscheni",
+        "song": "Justice For All",
+        "recordingUrl": "https://music.apple.com/us/album/justice-for-all/6833538675?i=6833538681&uo=4",
+        "recordingId": "apple_music:6833538681",
+        "provider": "apple_music",
+        "appleTrackId": "6833538681",
+        "releaseTitle": "Night Perfume",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d1/f0/b0/d1f0b09b-1dfb-5af7-1d46-665363a41023/mzaf_513754897206473156.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/violence-perfume/6833538675?i=6833538676&uo=4",
+        "evidenceLabel": "Night Perfume",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6833538675",
+        "appleArtistId": "1520360605",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/justice-for-all/6833538675",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Pascal Moscheni"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:32:16.718Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d1/f0/b0/d1f0b09b-1dfb-5af7-1d46-665363a41023/mzaf_513754897206473156.plus.aac.p.m4a",
+          "sha256": "115c5b1b3dba32e94e1ef19c2f7a275e91f249224d83a7f84c50245dfed38284",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.014989,
+            "pcmBytes": 5298740
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "53447d2a205392312013a9c1488ba813ba1e8560861cee802e6a70ba49e13df2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1062009089584843,
+          "checkedAt": "2026-12-18T04:32:16.718Z",
+          "recordingId": "apple_music:6833538681",
+          "artist": "Pascal Moscheni",
+          "song": "Justice For All",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d1/f0/b0/d1f0b09b-1dfb-5af7-1d46-665363a41023/mzaf_513754897206473156.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f5989cab42a8dc655872f942de27bfc15475196a7496874ab5bfe82b152c8adf",
+          "playbackRate": 3
+        },
+        "metadataSha256": "6cc17be5aea96676346bf5b532661cf32afcb09def1c2f816b1e6b1ae802c6f1",
+        "anchorRecordingId": "apple_music:6833538676",
+        "anchorArtistName": "Pascal Moscheni",
+        "anchorTrackName": "Violence & Perfume"
+      }
+    },
+    {
+      "row": {
+        "style": "deep_house",
+        "artist": "Pascal Moscheni",
+        "song": "Missed Chances",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a3/d7/8b/a3d78bae-3452-1d09-fe57-741fc226ac90/mzaf_11183548528855585005.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0e/46/50/0e465081-77f9-2d0d-c6af-8559875de6f0/ld013.jpg/600x600bb.jpg",
+        "release_date": "2026-09-25",
+        "duration_sec": "372.583",
+        "artist_genre": "deep house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/violence-perfume/6833538675?i=6833538676&uo=4",
+        "source_url": "https://music.apple.com/us/album/missed-chances/6833538675?i=6833538682&uo=4",
+        "recording_id": "apple_music:6833538682",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deep_house",
+        "artist": "Pascal Moscheni",
+        "song": "Missed Chances",
+        "recordingUrl": "https://music.apple.com/us/album/missed-chances/6833538675?i=6833538682&uo=4",
+        "recordingId": "apple_music:6833538682",
+        "provider": "apple_music",
+        "appleTrackId": "6833538682",
+        "releaseTitle": "Night Perfume",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a3/d7/8b/a3d78bae-3452-1d09-fe57-741fc226ac90/mzaf_11183548528855585005.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/violence-perfume/6833538675?i=6833538676&uo=4",
+        "evidenceLabel": "Night Perfume",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6833538675",
+        "appleArtistId": "1520360605",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/missed-chances/6833538675",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Pascal Moscheni"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:00:47.114Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a3/d7/8b/a3d78bae-3452-1d09-fe57-741fc226ac90/mzaf_11183548528855585005.plus.aac.p.m4a",
+          "sha256": "57b8de4a0da52284fef74974005bc2cd7bd75be50f37ff3bd8449768a0b96259",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.008435,
+            "pcmBytes": 10586976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "53447d2a205392312013a9c1488ba813ba1e8560861cee802e6a70ba49e13df2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2571994260087647,
+          "checkedAt": "2026-12-18T05:00:47.114Z",
+          "recordingId": "apple_music:6833538682",
+          "artist": "Pascal Moscheni",
+          "song": "Missed Chances",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a3/d7/8b/a3d78bae-3452-1d09-fe57-741fc226ac90/mzaf_11183548528855585005.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "12581f15a2e7b4ee7535707b9a6d82ecb6844b1dc84a1d430b32492da1cbb4bb",
+          "playbackRate": 3
+        },
+        "metadataSha256": "6cc17be5aea96676346bf5b532661cf32afcb09def1c2f816b1e6b1ae802c6f1",
+        "anchorRecordingId": "apple_music:6833538676",
+        "anchorArtistName": "Pascal Moscheni",
+        "anchorTrackName": "Violence & Perfume"
+      }
+    },
+    {
+      "row": {
+        "style": "deep_house",
+        "artist": "Pascal Moscheni",
+        "song": "Your Eyes Don't Lie",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d9/a3/08/d9a30845-6645-c997-520a-98eba3acd5e9/mzaf_10219149802711841624.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0e/46/50/0e465081-77f9-2d0d-c6af-8559875de6f0/ld013.jpg/600x600bb.jpg",
+        "release_date": "2026-09-25",
+        "duration_sec": "455.583",
+        "artist_genre": "deep house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/violence-perfume/6833538675?i=6833538676&uo=4",
+        "source_url": "https://music.apple.com/us/album/your-eyes-dont-lie/6833538675?i=6833538684&uo=4",
+        "recording_id": "apple_music:6833538684",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deep_house",
+        "artist": "Pascal Moscheni",
+        "song": "Your Eyes Don't Lie",
+        "recordingUrl": "https://music.apple.com/us/album/your-eyes-dont-lie/6833538675?i=6833538684&uo=4",
+        "recordingId": "apple_music:6833538684",
+        "provider": "apple_music",
+        "appleTrackId": "6833538684",
+        "releaseTitle": "Night Perfume",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d9/a3/08/d9a30845-6645-c997-520a-98eba3acd5e9/mzaf_10219149802711841624.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/violence-perfume/6833538675?i=6833538676&uo=4",
+        "evidenceLabel": "Night Perfume",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6833538675",
+        "appleArtistId": "1520360605",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/your-eyes-dont-lie/6833538675",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Pascal Moscheni"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:04:50.978Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d9/a3/08/d9a30845-6645-c997-520a-98eba3acd5e9/mzaf_10219149802711841624.plus.aac.p.m4a",
+          "sha256": "749df86cbb988f4596daaacb86276bfe9a802592df8b6fc2a328d265aca5fd16",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.022993,
+            "pcmBytes": 10592112
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "53447d2a205392312013a9c1488ba813ba1e8560861cee802e6a70ba49e13df2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.4547069600270324,
+          "checkedAt": "2026-12-18T05:04:50.978Z",
+          "recordingId": "apple_music:6833538684",
+          "artist": "Pascal Moscheni",
+          "song": "Your Eyes Don't Lie",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d9/a3/08/d9a30845-6645-c997-520a-98eba3acd5e9/mzaf_10219149802711841624.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b173dab9982688d48018542c5e3e8ba8a21e7e33e346e223823647b6107ef6eb",
+          "playbackRate": 3
+        },
+        "metadataSha256": "6cc17be5aea96676346bf5b532661cf32afcb09def1c2f816b1e6b1ae802c6f1",
+        "anchorRecordingId": "apple_music:6833538676",
+        "anchorArtistName": "Pascal Moscheni",
+        "anchorTrackName": "Violence & Perfume"
+      }
+    },
+    {
+      "row": {
+        "style": "deep_house",
+        "artist": "Pascal Moscheni",
+        "song": "Best Kept Secrets",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7a/fc/06/7afc067d-c0f7-b5e5-d4cd-1a3798ac56e3/mzaf_6798418050186403880.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0e/46/50/0e465081-77f9-2d0d-c6af-8559875de6f0/ld013.jpg/600x600bb.jpg",
+        "release_date": "2026-09-25",
+        "duration_sec": "383.031",
+        "artist_genre": "deep house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/violence-perfume/6833538675?i=6833538676&uo=4",
+        "source_url": "https://music.apple.com/us/album/best-kept-secrets/6833538675?i=6833538685&uo=4",
+        "recording_id": "apple_music:6833538685",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deep_house",
+        "artist": "Pascal Moscheni",
+        "song": "Best Kept Secrets",
+        "recordingUrl": "https://music.apple.com/us/album/best-kept-secrets/6833538675?i=6833538685&uo=4",
+        "recordingId": "apple_music:6833538685",
+        "provider": "apple_music",
+        "appleTrackId": "6833538685",
+        "releaseTitle": "Night Perfume",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7a/fc/06/7afc067d-c0f7-b5e5-d4cd-1a3798ac56e3/mzaf_6798418050186403880.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/violence-perfume/6833538675?i=6833538676&uo=4",
+        "evidenceLabel": "Night Perfume",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6833538675",
+        "appleArtistId": "1520360605",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/best-kept-secrets/6833538675",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Pascal Moscheni"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:08:25.060Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7a/fc/06/7afc067d-c0f7-b5e5-d4cd-1a3798ac56e3/mzaf_6798418050186403880.plus.aac.p.m4a",
+          "sha256": "34f199d66e0a7225f61c969f2ba97c66e9362ecd30120199bdfba4487e1ed8bd",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.010703,
+            "pcmBytes": 10587776
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "53447d2a205392312013a9c1488ba813ba1e8560861cee802e6a70ba49e13df2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1532696979761274,
+          "checkedAt": "2026-12-18T05:08:25.060Z",
+          "recordingId": "apple_music:6833538685",
+          "artist": "Pascal Moscheni",
+          "song": "Best Kept Secrets",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7a/fc/06/7afc067d-c0f7-b5e5-d4cd-1a3798ac56e3/mzaf_6798418050186403880.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6838dfcdc193202b9bba1fcf566a5a0c69aaacd5659aa9241bbc3b7f7495ee83",
+          "playbackRate": 3
+        },
+        "metadataSha256": "6cc17be5aea96676346bf5b532661cf32afcb09def1c2f816b1e6b1ae802c6f1",
+        "anchorRecordingId": "apple_music:6833538676",
+        "anchorArtistName": "Pascal Moscheni",
+        "anchorTrackName": "Violence & Perfume"
+      }
+    },
+    {
+      "row": {
+        "style": "deep_house",
+        "artist": "Bontan",
+        "song": "Move On Out",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/86/3d/9c/863d9c57-cccc-e32d-736c-e71cd0e3a5cd/mzaf_6236876115450881714.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/7f/54/31/7f543100-b115-ec2d-140a-b31089b41dc5/5052075011288.jpg/600x600bb.jpg",
+        "release_date": "2014-01-13",
+        "duration_sec": "379.591",
+        "artist_genre": "deep house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/move-on-out/887390322",
+        "source_url": "https://music.apple.com/gb/album/move-on-out/887390322?i=887390358&uo=4",
+        "recording_id": "apple_music:887390358",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deep_house",
+        "artist": "Bontan",
+        "song": "Move On Out",
+        "recordingUrl": "https://music.apple.com/gb/album/move-on-out/887390322?i=887390358&uo=4",
+        "recordingId": "apple_music:887390358",
+        "provider": "apple_music",
+        "appleTrackId": "887390358",
+        "releaseTitle": "Deep House 2014",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/86/3d/9c/863d9c57-cccc-e32d-736c-e71cd0e3a5cd/mzaf_6236876115450881714.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/move-on-out/887390322",
+        "evidenceLabel": "Apple Music · Deep House 2014",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "887390322",
+        "appleArtistId": "592292469",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/move-on-out/887390322",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Bontan"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:15:26.795Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/86/3d/9c/863d9c57-cccc-e32d-736c-e71cd0e3a5cd/mzaf_6236876115450881714.plus.aac.p.m4a",
+          "sha256": "cdfd7ded129bed4a4d479cc9eb0d0192b8547f5943f88f181541e7a115070210",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7026d8e81712c8937ea279775c30bfdfbe1e11360df8a915d8d4f0bdc002260b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.4114700470099204,
+          "checkedAt": "2026-12-18T05:15:26.795Z",
+          "recordingId": "apple_music:887390358",
+          "artist": "Bontan",
+          "song": "Move On Out",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/86/3d/9c/863d9c57-cccc-e32d-736c-e71cd0e3a5cd/mzaf_6236876115450881714.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "34c61e29cabae0224b870f91f7126cfa79ddb238d20395458a06f8c5c5bad4b5",
+          "playbackRate": 3
+        },
+        "metadataSha256": "fdc345eea49fd5d4a7c87ae713f08d32c9eaabc2e4965e9abf93c636c187d890"
       }
     }
   ],

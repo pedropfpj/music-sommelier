@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "chillstep",
-  "checkedAt": "2026-12-18T03:26:49.384Z",
+  "checkedAt": "2026-12-18T05:19:20.428Z",
   "records": [
     {
       "row": {
@@ -5971,6 +5971,2331 @@
           "observedAt": "2026-12-18T03:20:27.116Z",
           "sha256": "0f1a48d540a9ccb4f195383d30713d641496462981602d7fd5d14a3ea122d8c6"
         }
+      }
+    },
+    {
+      "row": {
+        "style": "chillstep",
+        "artist": "CMA",
+        "song": "You're Not Alone",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/dd/3b/22/dd3b2291-db65-3a10-c0bd-a1ec242097cf/mzaf_13162450293690944053.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/1b/f1/7b/1bf17b5d-67ac-125f-e71f-46398b2fc8be/5059505178993_cover.jpg/600x600bb.jpg",
+        "release_date": "2016-09-13",
+        "duration_sec": "280.625",
+        "artist_genre": "chillstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/youre-not-alone-part-ii/1506013491?i=1506013543&uo=4",
+        "source_url": "https://music.apple.com/gb/album/youre-not-alone/1506013491?i=1506013492&uo=4",
+        "recording_id": "apple_music:1506013492",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chillstep",
+        "artist": "CMA",
+        "song": "You're Not Alone",
+        "recordingUrl": "https://music.apple.com/gb/album/youre-not-alone/1506013491?i=1506013492&uo=4",
+        "recordingId": "apple_music:1506013492",
+        "provider": "apple_music",
+        "appleTrackId": "1506013492",
+        "releaseTitle": "You're Not Alone (Debut Album)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/dd/3b/22/dd3b2291-db65-3a10-c0bd-a1ec242097cf/mzaf_13162450293690944053.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/youre-not-alone-part-ii/1506013491?i=1506013543&uo=4",
+        "evidenceLabel": "You're Not Alone (Debut Album)",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1506013491",
+        "appleArtistId": "16509807",
+        "applePrimaryGenre": "Easy Listening",
+        "metadataUrl": "https://music.apple.com/gb/album/youre-not-alone/1506013491",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "CMA"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:11:26.140Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/dd/3b/22/dd3b2291-db65-3a10-c0bd-a1ec242097cf/mzaf_13162450293690944053.plus.aac.p.m4a",
+          "sha256": "f3a0f3b530588a66932c96af556d52dadf52a0b0ee4a8a3af4c5d373e0099df4",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "38e8d3ba0b119e0eb2983855d33210a0d40f75322bb433ed5a78aa7b8e93021f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2507551579748495,
+          "checkedAt": "2026-12-18T05:11:26.140Z",
+          "recordingId": "apple_music:1506013492",
+          "artist": "CMA",
+          "song": "You're Not Alone",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/dd/3b/22/dd3b2291-db65-3a10-c0bd-a1ec242097cf/mzaf_13162450293690944053.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "56459f9fff37313cf4920aae0ecc4594e17220350e34eb959fca999109f260b8",
+          "playbackRate": 3
+        },
+        "metadataSha256": "1020a0d3115719ebbcaa7dd8320f0de09bdc4a57ced97c5ede4a908671a8bd00",
+        "anchorRecordingId": "apple_music:1506013543",
+        "anchorArtistName": "CMA",
+        "anchorTrackName": "You're Not Alone Part II"
+      }
+    },
+    {
+      "row": {
+        "style": "chillstep",
+        "artist": "CMA",
+        "song": "Hiraeth",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c7/1f/b4/c71fb4c2-c15d-59b0-8df1-2556153f778f/mzaf_1414490228377407873.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/1b/f1/7b/1bf17b5d-67ac-125f-e71f-46398b2fc8be/5059505178993_cover.jpg/600x600bb.jpg",
+        "release_date": "2020-04-20",
+        "duration_sec": "232.223",
+        "artist_genre": "chillstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/youre-not-alone-part-ii/1506013491?i=1506013543&uo=4",
+        "source_url": "https://music.apple.com/us/album/hiraeth/1506013491?i=1506013493&uo=4",
+        "recording_id": "apple_music:1506013493",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chillstep",
+        "artist": "CMA",
+        "song": "Hiraeth",
+        "recordingUrl": "https://music.apple.com/us/album/hiraeth/1506013491?i=1506013493&uo=4",
+        "recordingId": "apple_music:1506013493",
+        "provider": "apple_music",
+        "appleTrackId": "1506013493",
+        "releaseTitle": "You're Not Alone (Debut Album)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c7/1f/b4/c71fb4c2-c15d-59b0-8df1-2556153f778f/mzaf_1414490228377407873.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/youre-not-alone-part-ii/1506013491?i=1506013543&uo=4",
+        "evidenceLabel": "You're Not Alone (Debut Album)",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1506013491",
+        "appleArtistId": "16509807",
+        "applePrimaryGenre": "Easy Listening",
+        "metadataUrl": "https://music.apple.com/us/album/hiraeth/1506013491",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "CMA"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:51.569Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c7/1f/b4/c71fb4c2-c15d-59b0-8df1-2556153f778f/mzaf_1414490228377407873.plus.aac.p.m4a",
+          "sha256": "ebdfca387d0158f7e542b477337ed8b0f7269bbdfeafd85efe217a596d914ea7",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "38e8d3ba0b119e0eb2983855d33210a0d40f75322bb433ed5a78aa7b8e93021f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2123735999906122,
+          "checkedAt": "2026-12-18T05:13:51.569Z",
+          "recordingId": "apple_music:1506013493",
+          "artist": "CMA",
+          "song": "Hiraeth",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c7/1f/b4/c71fb4c2-c15d-59b0-8df1-2556153f778f/mzaf_1414490228377407873.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d7d1aea71bdb18b7c97146ee3fd2079c385bc8d2eae678cc2ba8ea677e890a39",
+          "playbackRate": 3
+        },
+        "metadataSha256": "c5b69c4a6223dcc0068f6fe80cbf14fd404c3ef051dfa4742d18e3188a5a68ba",
+        "anchorRecordingId": "apple_music:1506013543",
+        "anchorArtistName": "CMA",
+        "anchorTrackName": "You're Not Alone Part II"
+      }
+    },
+    {
+      "row": {
+        "style": "chillstep",
+        "artist": "CMA",
+        "song": "Losing Ground",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ab/68/4c/ab684c51-e6ec-4f52-14c7-c42ad2f1edf6/mzaf_12291730746839833633.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/1b/f1/7b/1bf17b5d-67ac-125f-e71f-46398b2fc8be/5059505178993_cover.jpg/600x600bb.jpg",
+        "release_date": "2020-04-20",
+        "duration_sec": "269.304",
+        "artist_genre": "chillstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/youre-not-alone-part-ii/1506013491?i=1506013543&uo=4",
+        "source_url": "https://music.apple.com/us/album/losing-ground/1506013491?i=1506013494&uo=4",
+        "recording_id": "apple_music:1506013494",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chillstep",
+        "artist": "CMA",
+        "song": "Losing Ground",
+        "recordingUrl": "https://music.apple.com/us/album/losing-ground/1506013491?i=1506013494&uo=4",
+        "recordingId": "apple_music:1506013494",
+        "provider": "apple_music",
+        "appleTrackId": "1506013494",
+        "releaseTitle": "You're Not Alone (Debut Album)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ab/68/4c/ab684c51-e6ec-4f52-14c7-c42ad2f1edf6/mzaf_12291730746839833633.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/youre-not-alone-part-ii/1506013491?i=1506013543&uo=4",
+        "evidenceLabel": "You're Not Alone (Debut Album)",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1506013491",
+        "appleArtistId": "16509807",
+        "applePrimaryGenre": "Easy Listening",
+        "metadataUrl": "https://music.apple.com/us/album/losing-ground/1506013491",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "CMA"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:15:30.319Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ab/68/4c/ab684c51-e6ec-4f52-14c7-c42ad2f1edf6/mzaf_12291730746839833633.plus.aac.p.m4a",
+          "sha256": "ff49755b861dec7296bca64910d7e54d54f4d4fcec5aaf8d661525b2193aeda3",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "38e8d3ba0b119e0eb2983855d33210a0d40f75322bb433ed5a78aa7b8e93021f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.27897381900019,
+          "checkedAt": "2026-12-18T05:15:30.319Z",
+          "recordingId": "apple_music:1506013494",
+          "artist": "CMA",
+          "song": "Losing Ground",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ab/68/4c/ab684c51-e6ec-4f52-14c7-c42ad2f1edf6/mzaf_12291730746839833633.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c74d37b38afdaa74317d97196b558ebf88f410e0cdab113fde23dc88fcb0daae",
+          "playbackRate": 3
+        },
+        "metadataSha256": "c5b69c4a6223dcc0068f6fe80cbf14fd404c3ef051dfa4742d18e3188a5a68ba",
+        "anchorRecordingId": "apple_music:1506013543",
+        "anchorArtistName": "CMA",
+        "anchorTrackName": "You're Not Alone Part II"
+      }
+    },
+    {
+      "row": {
+        "style": "chillstep",
+        "artist": "CMA",
+        "song": "Elsewhere",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/2c/5f/57/2c5f5759-d78d-b02f-3a4b-c3806bfc45e9/mzaf_5181940612497683583.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/1b/f1/7b/1bf17b5d-67ac-125f-e71f-46398b2fc8be/5059505178993_cover.jpg/600x600bb.jpg",
+        "release_date": "2020-04-20",
+        "duration_sec": "273.603",
+        "artist_genre": "chillstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/youre-not-alone-part-ii/1506013491?i=1506013543&uo=4",
+        "source_url": "https://music.apple.com/gb/album/elsewhere/1506013491?i=1506013495&uo=4",
+        "recording_id": "apple_music:1506013495",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chillstep",
+        "artist": "CMA",
+        "song": "Elsewhere",
+        "recordingUrl": "https://music.apple.com/gb/album/elsewhere/1506013491?i=1506013495&uo=4",
+        "recordingId": "apple_music:1506013495",
+        "provider": "apple_music",
+        "appleTrackId": "1506013495",
+        "releaseTitle": "You're Not Alone (Debut Album)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/2c/5f/57/2c5f5759-d78d-b02f-3a4b-c3806bfc45e9/mzaf_5181940612497683583.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/youre-not-alone-part-ii/1506013491?i=1506013543&uo=4",
+        "evidenceLabel": "You're Not Alone (Debut Album)",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1506013491",
+        "appleArtistId": "16509807",
+        "applePrimaryGenre": "Easy Listening",
+        "metadataUrl": "https://music.apple.com/gb/album/elsewhere/1506013491",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "CMA"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:17:05.053Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/2c/5f/57/2c5f5759-d78d-b02f-3a4b-c3806bfc45e9/mzaf_5181940612497683583.plus.aac.p.m4a",
+          "sha256": "218730338830a7db7cc8d838948ca1f0527aa2325a6bdcacca3262fe1003ed9b",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "38e8d3ba0b119e0eb2983855d33210a0d40f75322bb433ed5a78aa7b8e93021f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2309249329767216,
+          "checkedAt": "2026-12-18T05:17:05.053Z",
+          "recordingId": "apple_music:1506013495",
+          "artist": "CMA",
+          "song": "Elsewhere",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/2c/5f/57/2c5f5759-d78d-b02f-3a4b-c3806bfc45e9/mzaf_5181940612497683583.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "73eea6c251a9f666d382715e393d63598d748f670a38c11c246e5e6c3d2317c2",
+          "playbackRate": 3
+        },
+        "metadataSha256": "1020a0d3115719ebbcaa7dd8320f0de09bdc4a57ced97c5ede4a908671a8bd00",
+        "anchorRecordingId": "apple_music:1506013543",
+        "anchorArtistName": "CMA",
+        "anchorTrackName": "You're Not Alone Part II"
+      }
+    },
+    {
+      "row": {
+        "style": "chillstep",
+        "artist": "CMA",
+        "song": "Run With Me",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c0/8b/6c/c08b6c1f-3adb-2a95-b845-92912a8b1f6d/mzaf_16724587352002191313.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/1b/f1/7b/1bf17b5d-67ac-125f-e71f-46398b2fc8be/5059505178993_cover.jpg/600x600bb.jpg",
+        "release_date": "2020-04-20",
+        "duration_sec": "224.536",
+        "artist_genre": "chillstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/youre-not-alone-part-ii/1506013491?i=1506013543&uo=4",
+        "source_url": "https://music.apple.com/gb/album/run-with-me/1506013491?i=1506013497&uo=4",
+        "recording_id": "apple_music:1506013497",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chillstep",
+        "artist": "CMA",
+        "song": "Run With Me",
+        "recordingUrl": "https://music.apple.com/gb/album/run-with-me/1506013491?i=1506013497&uo=4",
+        "recordingId": "apple_music:1506013497",
+        "provider": "apple_music",
+        "appleTrackId": "1506013497",
+        "releaseTitle": "You're Not Alone (Debut Album)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c0/8b/6c/c08b6c1f-3adb-2a95-b845-92912a8b1f6d/mzaf_16724587352002191313.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/youre-not-alone-part-ii/1506013491?i=1506013543&uo=4",
+        "evidenceLabel": "You're Not Alone (Debut Album)",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1506013491",
+        "appleArtistId": "16509807",
+        "applePrimaryGenre": "Easy Listening",
+        "metadataUrl": "https://music.apple.com/gb/album/run-with-me/1506013491",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "CMA"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:18:23.053Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c0/8b/6c/c08b6c1f-3adb-2a95-b845-92912a8b1f6d/mzaf_16724587352002191313.plus.aac.p.m4a",
+          "sha256": "2b1e91feadaba95687870b2c3f14d68515fad04a47f5c7cafbfc38f3a868de81",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "38e8d3ba0b119e0eb2983855d33210a0d40f75322bb433ed5a78aa7b8e93021f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.251707231999082,
+          "checkedAt": "2026-12-18T05:18:23.053Z",
+          "recordingId": "apple_music:1506013497",
+          "artist": "CMA",
+          "song": "Run With Me",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c0/8b/6c/c08b6c1f-3adb-2a95-b845-92912a8b1f6d/mzaf_16724587352002191313.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "13f79f05da8e0719d3eba54fc1830a1abc010e823ca748d8eaebf1763781c262",
+          "playbackRate": 3
+        },
+        "metadataSha256": "1020a0d3115719ebbcaa7dd8320f0de09bdc4a57ced97c5ede4a908671a8bd00",
+        "anchorRecordingId": "apple_music:1506013543",
+        "anchorArtistName": "CMA",
+        "anchorTrackName": "You're Not Alone Part II"
+      }
+    },
+    {
+      "row": {
+        "style": "chillstep",
+        "artist": "CMA",
+        "song": "Fade Away",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/06/8d/27/068d2754-9051-e4a1-bfa1-9fbc4d4bc9f0/mzaf_6334976751932326570.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/1b/f1/7b/1bf17b5d-67ac-125f-e71f-46398b2fc8be/5059505178993_cover.jpg/600x600bb.jpg",
+        "release_date": "2020-04-20",
+        "duration_sec": "204.0",
+        "artist_genre": "chillstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/youre-not-alone-part-ii/1506013491?i=1506013543&uo=4",
+        "source_url": "https://music.apple.com/us/album/fade-away/1506013491?i=1506013498&uo=4",
+        "recording_id": "apple_music:1506013498",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chillstep",
+        "artist": "CMA",
+        "song": "Fade Away",
+        "recordingUrl": "https://music.apple.com/us/album/fade-away/1506013491?i=1506013498&uo=4",
+        "recordingId": "apple_music:1506013498",
+        "provider": "apple_music",
+        "appleTrackId": "1506013498",
+        "releaseTitle": "You're Not Alone (Debut Album)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/06/8d/27/068d2754-9051-e4a1-bfa1-9fbc4d4bc9f0/mzaf_6334976751932326570.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/youre-not-alone-part-ii/1506013491?i=1506013543&uo=4",
+        "evidenceLabel": "You're Not Alone (Debut Album)",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1506013491",
+        "appleArtistId": "16509807",
+        "applePrimaryGenre": "Easy Listening",
+        "metadataUrl": "https://music.apple.com/us/album/fade-away/1506013491",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "CMA"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:19:20.428Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/06/8d/27/068d2754-9051-e4a1-bfa1-9fbc4d4bc9f0/mzaf_6334976751932326570.plus.aac.p.m4a",
+          "sha256": "3e22aabb2033c44b27ec0ec14256fc03c9cbe69f687e1d8de6f8a670dc3e9301",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "38e8d3ba0b119e0eb2983855d33210a0d40f75322bb433ed5a78aa7b8e93021f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2456296409967256,
+          "checkedAt": "2026-12-18T05:19:20.428Z",
+          "recordingId": "apple_music:1506013498",
+          "artist": "CMA",
+          "song": "Fade Away",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/06/8d/27/068d2754-9051-e4a1-bfa1-9fbc4d4bc9f0/mzaf_6334976751932326570.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b1c50d9c5f0a07efbaac0fb1f6c7164638dc8d9b4acefd0d918dc7e84dfce672",
+          "playbackRate": 3
+        },
+        "metadataSha256": "c5b69c4a6223dcc0068f6fe80cbf14fd404c3ef051dfa4742d18e3188a5a68ba",
+        "anchorRecordingId": "apple_music:1506013543",
+        "anchorArtistName": "CMA",
+        "anchorTrackName": "You're Not Alone Part II"
+      }
+    },
+    {
+      "row": {
+        "style": "chillstep",
+        "artist": "Phaeleh",
+        "song": "Cascades",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/53/88/bf/5388bfa7-9e95-8cbb-7d1d-17931a91acdc/mzaf_10089926770311377166.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/57/b1/78/57b1780c-630f-6f5f-b8fa-b93884215799/196922201011_Cover.jpg/600x600bb.jpg",
+        "release_date": "2023-01-27",
+        "duration_sec": "223.384",
+        "artist_genre": "chillstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/one-chance-feat-devin-renee/1645971819?i=1645972040&uo=4",
+        "source_url": "https://music.apple.com/us/album/cascades/1645971819?i=1645972041&uo=4",
+        "recording_id": "apple_music:1645972041",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chillstep",
+        "artist": "Phaeleh",
+        "song": "Cascades",
+        "recordingUrl": "https://music.apple.com/us/album/cascades/1645971819?i=1645972041&uo=4",
+        "recordingId": "apple_music:1645972041",
+        "provider": "apple_music",
+        "appleTrackId": "1645972041",
+        "releaseTitle": "A New Day",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/53/88/bf/5388bfa7-9e95-8cbb-7d1d-17931a91acdc/mzaf_10089926770311377166.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/one-chance-feat-devin-renee/1645971819?i=1645972040&uo=4",
+        "evidenceLabel": "A New Day",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1645971819",
+        "appleArtistId": "330975339",
+        "applePrimaryGenre": "Dubstep",
+        "metadataUrl": "https://music.apple.com/us/album/cascades/1645971819",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Phaeleh"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:17:04.866Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/53/88/bf/5388bfa7-9e95-8cbb-7d1d-17931a91acdc/mzaf_10089926770311377166.plus.aac.p.m4a",
+          "sha256": "b5259fe015faeb195f173efcecb1559fcb0e0f544368f76edf93545ece6d93fc",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "204d27702e07b7a5e45c6345a769ee881d31af90d2e3c6ca6433d5be06a2de6f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.177326446008512,
+          "checkedAt": "2026-12-18T05:17:04.866Z",
+          "recordingId": "apple_music:1645972041",
+          "artist": "Phaeleh",
+          "song": "Cascades",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/53/88/bf/5388bfa7-9e95-8cbb-7d1d-17931a91acdc/mzaf_10089926770311377166.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8289809cb4c9eec17540a8aa575a8ce952829687e46a02488cda0f075582827d",
+          "playbackRate": 3
+        },
+        "metadataSha256": "c5b69c4a6223dcc0068f6fe80cbf14fd404c3ef051dfa4742d18e3188a5a68ba",
+        "anchorRecordingId": "apple_music:1645972040",
+        "anchorArtistName": "Phaeleh",
+        "anchorTrackName": "One Chance"
+      }
+    },
+    {
+      "row": {
+        "style": "chillstep",
+        "artist": "Phaeleh",
+        "song": "Resolve",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/44/6c/41/446c4138-7f8c-5fc7-5af0-833699db375a/mzaf_9970892124747522943.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/57/b1/78/57b1780c-630f-6f5f-b8fa-b93884215799/196922201011_Cover.jpg/600x600bb.jpg",
+        "release_date": "2023-01-27",
+        "duration_sec": "232.616",
+        "artist_genre": "chillstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/one-chance-feat-devin-renee/1645971819?i=1645972040&uo=4",
+        "source_url": "https://music.apple.com/us/album/resolve/1645971819?i=1645972044&uo=4",
+        "recording_id": "apple_music:1645972044",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chillstep",
+        "artist": "Phaeleh",
+        "song": "Resolve",
+        "recordingUrl": "https://music.apple.com/us/album/resolve/1645971819?i=1645972044&uo=4",
+        "recordingId": "apple_music:1645972044",
+        "provider": "apple_music",
+        "appleTrackId": "1645972044",
+        "releaseTitle": "A New Day",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/44/6c/41/446c4138-7f8c-5fc7-5af0-833699db375a/mzaf_9970892124747522943.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/one-chance-feat-devin-renee/1645971819?i=1645972040&uo=4",
+        "evidenceLabel": "A New Day",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1645971819",
+        "appleArtistId": "330975339",
+        "applePrimaryGenre": "Dubstep",
+        "metadataUrl": "https://music.apple.com/us/album/resolve/1645971819",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Phaeleh"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:18:22.108Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/44/6c/41/446c4138-7f8c-5fc7-5af0-833699db375a/mzaf_9970892124747522943.plus.aac.p.m4a",
+          "sha256": "5e430ed90bfdb87f51393033aa355a71cdec5ee6abfa5fb29b5c772cbb754998",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "204d27702e07b7a5e45c6345a769ee881d31af90d2e3c6ca6433d5be06a2de6f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.219937988980406,
+          "checkedAt": "2026-12-18T05:18:22.108Z",
+          "recordingId": "apple_music:1645972044",
+          "artist": "Phaeleh",
+          "song": "Resolve",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/44/6c/41/446c4138-7f8c-5fc7-5af0-833699db375a/mzaf_9970892124747522943.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e16ae711d6953de30f0d0e3bc648fdbc4db0b2057aa73f8758c3d1c9600d7281",
+          "playbackRate": 3
+        },
+        "metadataSha256": "c5b69c4a6223dcc0068f6fe80cbf14fd404c3ef051dfa4742d18e3188a5a68ba",
+        "anchorRecordingId": "apple_music:1645972040",
+        "anchorArtistName": "Phaeleh",
+        "anchorTrackName": "One Chance"
+      }
+    },
+    {
+      "row": {
+        "style": "chillstep",
+        "artist": "Phaeleh",
+        "song": "A New Day",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/cd/c2/bb/cdc2bbf1-c5c7-17ab-573c-68b2dffbd1f1/mzaf_2871923507150846264.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/57/b1/78/57b1780c-630f-6f5f-b8fa-b93884215799/196922201011_Cover.jpg/600x600bb.jpg",
+        "release_date": "2023-01-27",
+        "duration_sec": "358.255",
+        "artist_genre": "chillstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/one-chance-feat-devin-renee/1645971819?i=1645972040&uo=4",
+        "source_url": "https://music.apple.com/us/album/a-new-day/1645971819?i=1645972046&uo=4",
+        "recording_id": "apple_music:1645972046",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chillstep",
+        "artist": "Phaeleh",
+        "song": "A New Day",
+        "recordingUrl": "https://music.apple.com/us/album/a-new-day/1645971819?i=1645972046&uo=4",
+        "recordingId": "apple_music:1645972046",
+        "provider": "apple_music",
+        "appleTrackId": "1645972046",
+        "releaseTitle": "A New Day",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/cd/c2/bb/cdc2bbf1-c5c7-17ab-573c-68b2dffbd1f1/mzaf_2871923507150846264.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/one-chance-feat-devin-renee/1645971819?i=1645972040&uo=4",
+        "evidenceLabel": "A New Day",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1645971819",
+        "appleArtistId": "330975339",
+        "applePrimaryGenre": "Dubstep",
+        "metadataUrl": "https://music.apple.com/us/album/a-new-day/1645971819",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Phaeleh"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:19:20.422Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/cd/c2/bb/cdc2bbf1-c5c7-17ab-573c-68b2dffbd1f1/mzaf_2871923507150846264.plus.aac.p.m4a",
+          "sha256": "28f35b6d292469b76578d2bc69de6e9166ae26b594b8b2236918e9dbb1e75d9b",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "204d27702e07b7a5e45c6345a769ee881d31af90d2e3c6ca6433d5be06a2de6f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.4323331459741175,
+          "checkedAt": "2026-12-18T05:19:20.422Z",
+          "recordingId": "apple_music:1645972046",
+          "artist": "Phaeleh",
+          "song": "A New Day",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/cd/c2/bb/cdc2bbf1-c5c7-17ab-573c-68b2dffbd1f1/mzaf_2871923507150846264.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ae62d53fef4dc01f14abce226537436f83b22d075e9161c4619c119a22adeede",
+          "playbackRate": 3
+        },
+        "metadataSha256": "c5b69c4a6223dcc0068f6fe80cbf14fd404c3ef051dfa4742d18e3188a5a68ba",
+        "anchorRecordingId": "apple_music:1645972040",
+        "anchorArtistName": "Phaeleh",
+        "anchorTrackName": "One Chance"
+      }
+    },
+    {
+      "row": {
+        "style": "chillstep",
+        "artist": "Tieff",
+        "song": "As I Feel Love Again",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/56/f9/58/56f958af-1560-58a7-d699-4ae5fbfd0474/mzaf_13770863449580411597.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1f/5b/d9/1f5bd96d-1c56-217a-0d8d-8dc03b37e193/artwork.jpg/600x600bb.jpg",
+        "release_date": "2024-05-07",
+        "duration_sec": "336.034",
+        "artist_genre": "chillstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/rebirth/1745664671?i=1745664672&uo=4",
+        "source_url": "https://music.apple.com/us/album/as-i-feel-love-again/1745664671?i=1745664676&uo=4",
+        "recording_id": "apple_music:1745664676",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chillstep",
+        "artist": "Tieff",
+        "song": "As I Feel Love Again",
+        "recordingUrl": "https://music.apple.com/us/album/as-i-feel-love-again/1745664671?i=1745664676&uo=4",
+        "recordingId": "apple_music:1745664676",
+        "provider": "apple_music",
+        "appleTrackId": "1745664676",
+        "releaseTitle": "Necromancer - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/56/f9/58/56f958af-1560-58a7-d699-4ae5fbfd0474/mzaf_13770863449580411597.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/rebirth/1745664671?i=1745664672&uo=4",
+        "evidenceLabel": "Necromancer - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1745664671",
+        "appleArtistId": "1531312920",
+        "applePrimaryGenre": "Downtempo",
+        "metadataUrl": "https://music.apple.com/us/album/as-i-feel-love-again/1745664671",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Tieff"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:08.436Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/56/f9/58/56f958af-1560-58a7-d699-4ae5fbfd0474/mzaf_13770863449580411597.plus.aac.p.m4a",
+          "sha256": "8830a60132ddeb72099f4cc46f5c916331110b1d77080b22b2fd8b818e2c834b",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e909d7bc6c8947c4925ca7bf6ef2a8ca0625fbadc292b6f15c655839a66ce6ac",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.180717199006498,
+          "checkedAt": "2026-12-18T04:59:08.436Z",
+          "recordingId": "apple_music:1745664676",
+          "artist": "Tieff",
+          "song": "As I Feel Love Again",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/56/f9/58/56f958af-1560-58a7-d699-4ae5fbfd0474/mzaf_13770863449580411597.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e261a3e1f210943dd3bc595f98bd4849e276e260db5000b0c21971d95c851d66",
+          "playbackRate": 3
+        },
+        "metadataSha256": "8da35ebbc702385c94e030fc16363c557f8ed0ea01929cc6abf2e7ceb70c022f",
+        "anchorRecordingId": "apple_music:1745664672",
+        "anchorArtistName": "Tieff",
+        "anchorTrackName": "Rebirth"
+      }
+    },
+    {
+      "row": {
+        "style": "chillstep",
+        "artist": "Tieff",
+        "song": "Untamed Beast",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c2/62/73/c2627334-2310-2134-8c2c-186342972365/mzaf_5585413808861488348.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1f/5b/d9/1f5bd96d-1c56-217a-0d8d-8dc03b37e193/artwork.jpg/600x600bb.jpg",
+        "release_date": "2024-05-07",
+        "duration_sec": "231.173",
+        "artist_genre": "chillstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/rebirth/1745664671?i=1745664672&uo=4",
+        "source_url": "https://music.apple.com/us/album/untamed-beast/1745664671?i=1745664677&uo=4",
+        "recording_id": "apple_music:1745664677",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chillstep",
+        "artist": "Tieff",
+        "song": "Untamed Beast",
+        "recordingUrl": "https://music.apple.com/us/album/untamed-beast/1745664671?i=1745664677&uo=4",
+        "recordingId": "apple_music:1745664677",
+        "provider": "apple_music",
+        "appleTrackId": "1745664677",
+        "releaseTitle": "Necromancer - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c2/62/73/c2627334-2310-2134-8c2c-186342972365/mzaf_5585413808861488348.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/rebirth/1745664671?i=1745664672&uo=4",
+        "evidenceLabel": "Necromancer - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1745664671",
+        "appleArtistId": "1531312920",
+        "applePrimaryGenre": "Downtempo",
+        "metadataUrl": "https://music.apple.com/us/album/untamed-beast/1745664671",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Tieff"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:02:59.661Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c2/62/73/c2627334-2310-2134-8c2c-186342972365/mzaf_5585413808861488348.plus.aac.p.m4a",
+          "sha256": "f265fcea7248f6e3ca20d32ff36fcb02f7bfe138437ab67a86e38e676cf358d8",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e909d7bc6c8947c4925ca7bf6ef2a8ca0625fbadc292b6f15c655839a66ce6ac",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.358929829980013,
+          "checkedAt": "2026-12-18T05:02:59.661Z",
+          "recordingId": "apple_music:1745664677",
+          "artist": "Tieff",
+          "song": "Untamed Beast",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c2/62/73/c2627334-2310-2134-8c2c-186342972365/mzaf_5585413808861488348.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c57ed280bd90ac38fa69486cce696fabaf3038ab3f1e3f11ce03d0425f1246af",
+          "playbackRate": 3
+        },
+        "metadataSha256": "8da35ebbc702385c94e030fc16363c557f8ed0ea01929cc6abf2e7ceb70c022f",
+        "anchorRecordingId": "apple_music:1745664672",
+        "anchorArtistName": "Tieff",
+        "anchorTrackName": "Rebirth"
+      }
+    },
+    {
+      "row": {
+        "style": "chillstep",
+        "artist": "Tieff",
+        "song": "Hope's Expiration Date",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b5/02/10/b50210c8-4284-8b52-8370-212f3c9e6fca/mzaf_13692209948225216724.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1f/5b/d9/1f5bd96d-1c56-217a-0d8d-8dc03b37e193/artwork.jpg/600x600bb.jpg",
+        "release_date": "2024-05-07",
+        "duration_sec": "303.992",
+        "artist_genre": "chillstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/rebirth/1745664671?i=1745664672&uo=4",
+        "source_url": "https://music.apple.com/us/album/hopes-expiration-date/1745664671?i=1745664738&uo=4",
+        "recording_id": "apple_music:1745664738",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chillstep",
+        "artist": "Tieff",
+        "song": "Hope's Expiration Date",
+        "recordingUrl": "https://music.apple.com/us/album/hopes-expiration-date/1745664671?i=1745664738&uo=4",
+        "recordingId": "apple_music:1745664738",
+        "provider": "apple_music",
+        "appleTrackId": "1745664738",
+        "releaseTitle": "Necromancer - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b5/02/10/b50210c8-4284-8b52-8370-212f3c9e6fca/mzaf_13692209948225216724.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/rebirth/1745664671?i=1745664672&uo=4",
+        "evidenceLabel": "Necromancer - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1745664671",
+        "appleArtistId": "1531312920",
+        "applePrimaryGenre": "Downtempo",
+        "metadataUrl": "https://music.apple.com/us/album/hopes-expiration-date/1745664671",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Tieff"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:06:56.019Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b5/02/10/b50210c8-4284-8b52-8370-212f3c9e6fca/mzaf_13692209948225216724.plus.aac.p.m4a",
+          "sha256": "a7e69076bbef42ef5942912c903818ff819072ae7357d6884189dbd3265dc3f4",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e909d7bc6c8947c4925ca7bf6ef2a8ca0625fbadc292b6f15c655839a66ce6ac",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3003107900075976,
+          "checkedAt": "2026-12-18T05:06:56.019Z",
+          "recordingId": "apple_music:1745664738",
+          "artist": "Tieff",
+          "song": "Hope's Expiration Date",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b5/02/10/b50210c8-4284-8b52-8370-212f3c9e6fca/mzaf_13692209948225216724.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "eefac25fbfb90355e719d90e48e88524cc7dc9933f844f6ad983025f3cf37635",
+          "playbackRate": 3
+        },
+        "metadataSha256": "8da35ebbc702385c94e030fc16363c557f8ed0ea01929cc6abf2e7ceb70c022f",
+        "anchorRecordingId": "apple_music:1745664672",
+        "anchorArtistName": "Tieff",
+        "anchorTrackName": "Rebirth"
+      }
+    },
+    {
+      "row": {
+        "style": "chillstep",
+        "artist": "Phaeleh",
+        "song": "Obscura",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/01/18/a8/0118a8fa-5891-863d-f958-b0aa2e531944/mzaf_9258857302023569976.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/39/be/86/39be86b0-fe47-ac8c-d4c2-f5681c5f6ac7/198704421860_Cover.jpg/600x600bb.jpg",
+        "release_date": "2025-04-11",
+        "duration_sec": "386.913",
+        "artist_genre": "chillstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/a-moment-of-peace/1803189091?i=1803189097&uo=4",
+        "source_url": "https://music.apple.com/us/album/obscura/1803189091?i=1803189383&uo=4",
+        "recording_id": "apple_music:1803189383",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chillstep",
+        "artist": "Phaeleh",
+        "song": "Obscura",
+        "recordingUrl": "https://music.apple.com/us/album/obscura/1803189091?i=1803189383&uo=4",
+        "recordingId": "apple_music:1803189383",
+        "provider": "apple_music",
+        "appleTrackId": "1803189383",
+        "releaseTitle": "Dark Sky",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/01/18/a8/0118a8fa-5891-863d-f958-b0aa2e531944/mzaf_9258857302023569976.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/a-moment-of-peace/1803189091?i=1803189097&uo=4",
+        "evidenceLabel": "Dark Sky",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1803189091",
+        "appleArtistId": "330975339",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/obscura/1803189091",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Phaeleh"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:11:23.254Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/01/18/a8/0118a8fa-5891-863d-f958-b0aa2e531944/mzaf_9258857302023569976.plus.aac.p.m4a",
+          "sha256": "62b9831a89a14467417add44e361d3483bec54107a6fd4a5984e624af0404ddf",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bbf4431d9152052b3abdcb6e4079bd253d35c2f6a2c1162a730f584f02d7c30e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.270266634008918,
+          "checkedAt": "2026-12-18T05:11:23.254Z",
+          "recordingId": "apple_music:1803189383",
+          "artist": "Phaeleh",
+          "song": "Obscura",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/01/18/a8/0118a8fa-5891-863d-f958-b0aa2e531944/mzaf_9258857302023569976.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9bb3b742cf43e03c16903b74c91f83b0cf5524544265d6c481c8c08bb967347e",
+          "playbackRate": 3
+        },
+        "metadataSha256": "c5b69c4a6223dcc0068f6fe80cbf14fd404c3ef051dfa4742d18e3188a5a68ba",
+        "anchorRecordingId": "apple_music:1803189097",
+        "anchorArtistName": "Phaeleh",
+        "anchorTrackName": "A Moment of Peace"
+      }
+    },
+    {
+      "row": {
+        "style": "chillstep",
+        "artist": "Phaeleh",
+        "song": "Nova",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/78/4c/4e/784c4e83-b5c4-d538-189f-0adbc6548dec/mzaf_13809607746883757655.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/39/be/86/39be86b0-fe47-ac8c-d4c2-f5681c5f6ac7/198704421860_Cover.jpg/600x600bb.jpg",
+        "release_date": "2025-04-11",
+        "duration_sec": "232.616",
+        "artist_genre": "chillstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/a-moment-of-peace/1803189091?i=1803189097&uo=4",
+        "source_url": "https://music.apple.com/us/album/nova/1803189091?i=1803189402&uo=4",
+        "recording_id": "apple_music:1803189402",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chillstep",
+        "artist": "Phaeleh",
+        "song": "Nova",
+        "recordingUrl": "https://music.apple.com/us/album/nova/1803189091?i=1803189402&uo=4",
+        "recordingId": "apple_music:1803189402",
+        "provider": "apple_music",
+        "appleTrackId": "1803189402",
+        "releaseTitle": "Dark Sky",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/78/4c/4e/784c4e83-b5c4-d538-189f-0adbc6548dec/mzaf_13809607746883757655.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/a-moment-of-peace/1803189091?i=1803189097&uo=4",
+        "evidenceLabel": "Dark Sky",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1803189091",
+        "appleArtistId": "330975339",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/nova/1803189091",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Phaeleh"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:48.961Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/78/4c/4e/784c4e83-b5c4-d538-189f-0adbc6548dec/mzaf_13809607746883757655.plus.aac.p.m4a",
+          "sha256": "83a16d778ea7eae065da1d7a036c7cfa3b5bd81c8b25cd538bc3196e1979ca3a",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bbf4431d9152052b3abdcb6e4079bd253d35c2f6a2c1162a730f584f02d7c30e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.33514811402084,
+          "checkedAt": "2026-12-18T05:13:48.961Z",
+          "recordingId": "apple_music:1803189402",
+          "artist": "Phaeleh",
+          "song": "Nova",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/78/4c/4e/784c4e83-b5c4-d538-189f-0adbc6548dec/mzaf_13809607746883757655.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "41987b98cb72923dc7f0e460c971c3f6d2c25021842462437ffd2444f6fc39de",
+          "playbackRate": 3
+        },
+        "metadataSha256": "c5b69c4a6223dcc0068f6fe80cbf14fd404c3ef051dfa4742d18e3188a5a68ba",
+        "anchorRecordingId": "apple_music:1803189097",
+        "anchorArtistName": "Phaeleh",
+        "anchorTrackName": "A Moment of Peace"
+      }
+    },
+    {
+      "row": {
+        "style": "chillstep",
+        "artist": "Phaeleh",
+        "song": "Ascend Beyond",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e2/01/08/e20108d7-b700-48eb-5a31-c4deabcc6c15/mzaf_11364541769377587328.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/39/be/86/39be86b0-fe47-ac8c-d4c2-f5681c5f6ac7/198704421860_Cover.jpg/600x600bb.jpg",
+        "release_date": "2025-04-11",
+        "duration_sec": "251.5",
+        "artist_genre": "chillstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/a-moment-of-peace/1803189091?i=1803189097&uo=4",
+        "source_url": "https://music.apple.com/us/album/ascend-beyond/1803189091?i=1803189860&uo=4",
+        "recording_id": "apple_music:1803189860",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chillstep",
+        "artist": "Phaeleh",
+        "song": "Ascend Beyond",
+        "recordingUrl": "https://music.apple.com/us/album/ascend-beyond/1803189091?i=1803189860&uo=4",
+        "recordingId": "apple_music:1803189860",
+        "provider": "apple_music",
+        "appleTrackId": "1803189860",
+        "releaseTitle": "Dark Sky",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e2/01/08/e20108d7-b700-48eb-5a31-c4deabcc6c15/mzaf_11364541769377587328.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/a-moment-of-peace/1803189091?i=1803189097&uo=4",
+        "evidenceLabel": "Dark Sky",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1803189091",
+        "appleArtistId": "330975339",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/ascend-beyond/1803189091",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Phaeleh"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:15:29.503Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e2/01/08/e20108d7-b700-48eb-5a31-c4deabcc6c15/mzaf_11364541769377587328.plus.aac.p.m4a",
+          "sha256": "37cdc135cf90a4dd43e9c26723bcf5d4857d4cc194177105fae5dd62d30f12fe",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bbf4431d9152052b3abdcb6e4079bd253d35c2f6a2c1162a730f584f02d7c30e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3980050279817395,
+          "checkedAt": "2026-12-18T05:15:29.503Z",
+          "recordingId": "apple_music:1803189860",
+          "artist": "Phaeleh",
+          "song": "Ascend Beyond",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e2/01/08/e20108d7-b700-48eb-5a31-c4deabcc6c15/mzaf_11364541769377587328.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "dab513a090d2338b0caf2f73a5771669cec7018cf2d6ffeebc14e0178d5d1815",
+          "playbackRate": 3
+        },
+        "metadataSha256": "c5b69c4a6223dcc0068f6fe80cbf14fd404c3ef051dfa4742d18e3188a5a68ba",
+        "anchorRecordingId": "apple_music:1803189097",
+        "anchorArtistName": "Phaeleh",
+        "anchorTrackName": "A Moment of Peace"
+      }
+    },
+    {
+      "row": {
+        "style": "chillstep",
+        "artist": "Cloo",
+        "song": "Intrepido",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/49/d9/4f/49d94fad-ad8a-9214-c587-4d04cc8bd0e3/mzaf_17895261013104605625.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3f/c8/c4/3fc8c466-ec52-d142-7f74-7164f8be1e98/824296543948_cover.jpg/600x600bb.jpg",
+        "release_date": "2026-06-12",
+        "duration_sec": "169.026",
+        "artist_genre": "chillstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/waiting-for-you/6766936197?i=6766936202&uo=4",
+        "source_url": "https://music.apple.com/us/album/intrepido/6766936197?i=6766936200&uo=4",
+        "recording_id": "apple_music:6766936200",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chillstep",
+        "artist": "Cloo",
+        "song": "Intrepido",
+        "recordingUrl": "https://music.apple.com/us/album/intrepido/6766936197?i=6766936200&uo=4",
+        "recordingId": "apple_music:6766936200",
+        "provider": "apple_music",
+        "appleTrackId": "6766936200",
+        "releaseTitle": "Below The Surface - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/49/d9/4f/49d94fad-ad8a-9214-c587-4d04cc8bd0e3/mzaf_17895261013104605625.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/waiting-for-you/6766936197?i=6766936202&uo=4",
+        "evidenceLabel": "Below The Surface - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6766936197",
+        "appleArtistId": "1214116279",
+        "applePrimaryGenre": "Bass",
+        "metadataUrl": "https://music.apple.com/us/album/intrepido/6766936197",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Cloo"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:07.654Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/49/d9/4f/49d94fad-ad8a-9214-c587-4d04cc8bd0e3/mzaf_17895261013104605625.plus.aac.p.m4a",
+          "sha256": "0b115cde29697ee8e110ec2458429bc0b7403f6ea23ec23cc7fae448eb1444b1",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "675e7367fad8b7d84f7b114a1a58da276005fbee71b0a106c243e05c89ae7e5a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1457894349846853,
+          "checkedAt": "2026-12-18T04:59:07.654Z",
+          "recordingId": "apple_music:6766936200",
+          "artist": "Cloo",
+          "song": "Intrepido",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/49/d9/4f/49d94fad-ad8a-9214-c587-4d04cc8bd0e3/mzaf_17895261013104605625.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e2cc0f6613099ef8e7e93cc06ac55153ec32646d4fba46f6793472ff5b2a50c2",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f1c14bd661a3de6fac410251c06ffff552e245235abba138abcae6c700519e53",
+        "anchorRecordingId": "apple_music:6766936202",
+        "anchorArtistName": "Cloo",
+        "anchorTrackName": "Waiting for You"
+      }
+    },
+    {
+      "row": {
+        "style": "chillstep",
+        "artist": "Cloo",
+        "song": "Ezra",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e6/8d/00/e68d006d-3909-a313-b03d-06d645c4889a/mzaf_15423231550354834826.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3f/c8/c4/3fc8c466-ec52-d142-7f74-7164f8be1e98/824296543948_cover.jpg/600x600bb.jpg",
+        "release_date": "2026-06-12",
+        "duration_sec": "182.365",
+        "artist_genre": "chillstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/waiting-for-you/6766936197?i=6766936202&uo=4",
+        "source_url": "https://music.apple.com/us/album/ezra/6766936197?i=6766936201&uo=4",
+        "recording_id": "apple_music:6766936201",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chillstep",
+        "artist": "Cloo",
+        "song": "Ezra",
+        "recordingUrl": "https://music.apple.com/us/album/ezra/6766936197?i=6766936201&uo=4",
+        "recordingId": "apple_music:6766936201",
+        "provider": "apple_music",
+        "appleTrackId": "6766936201",
+        "releaseTitle": "Below The Surface - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e6/8d/00/e68d006d-3909-a313-b03d-06d645c4889a/mzaf_15423231550354834826.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/waiting-for-you/6766936197?i=6766936202&uo=4",
+        "evidenceLabel": "Below The Surface - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6766936197",
+        "appleArtistId": "1214116279",
+        "applePrimaryGenre": "Bass",
+        "metadataUrl": "https://music.apple.com/us/album/ezra/6766936197",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Cloo"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:03:00.011Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e6/8d/00/e68d006d-3909-a313-b03d-06d645c4889a/mzaf_15423231550354834826.plus.aac.p.m4a",
+          "sha256": "3a3301dbd0ffceb038f88de4a8b184ecac83b72ddef7a2cfba55d8b55515e6c0",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "675e7367fad8b7d84f7b114a1a58da276005fbee71b0a106c243e05c89ae7e5a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.103580009014795,
+          "checkedAt": "2026-12-18T05:03:00.011Z",
+          "recordingId": "apple_music:6766936201",
+          "artist": "Cloo",
+          "song": "Ezra",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e6/8d/00/e68d006d-3909-a313-b03d-06d645c4889a/mzaf_15423231550354834826.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a59c893e97537114b2433788ea37df1b592bb1446b56cf737228649fa617c11c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f1c14bd661a3de6fac410251c06ffff552e245235abba138abcae6c700519e53",
+        "anchorRecordingId": "apple_music:6766936202",
+        "anchorArtistName": "Cloo",
+        "anchorTrackName": "Waiting for You"
+      }
+    },
+    {
+      "row": {
+        "style": "chillstep",
+        "artist": "Stefan Torto",
+        "song": "Change of Times",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e7/f5/de/e7f5deed-fff4-47eb-2049-e2500c828245/mzaf_981373772120841175.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/25/72/30/2572304b-590d-8d17-049a-41b0ec0cc56e/5064158116605_cover.jpg/600x600bb.jpg",
+        "release_date": "2026-10-28",
+        "duration_sec": "190.0",
+        "artist_genre": "chillstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/witchs-child/6825003969?i=6825003981&uo=4",
+        "source_url": "https://music.apple.com/gb/album/change-of-times/6825003969?i=6825004199&uo=4",
+        "recording_id": "apple_music:6825004199",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chillstep",
+        "artist": "Stefan Torto",
+        "song": "Change of Times",
+        "recordingUrl": "https://music.apple.com/gb/album/change-of-times/6825003969?i=6825004199&uo=4",
+        "recordingId": "apple_music:6825004199",
+        "provider": "apple_music",
+        "appleTrackId": "6825004199",
+        "releaseTitle": "Book of Spells",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e7/f5/de/e7f5deed-fff4-47eb-2049-e2500c828245/mzaf_981373772120841175.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/witchs-child/6825003969?i=6825003981&uo=4",
+        "evidenceLabel": "Book of Spells",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6825003969",
+        "appleArtistId": "433297509",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/change-of-times/6825003969",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Stefan Torto"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:09.487Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e7/f5/de/e7f5deed-fff4-47eb-2049-e2500c828245/mzaf_981373772120841175.plus.aac.p.m4a",
+          "sha256": "4868edbd438057f071abd583642095a3933d5faa5335032bbd7df9181303dd2c",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b3e2172eea4517d15834a5be42aef5ebc897b2180aad993f0b5a35613aa532ea",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2141416679957446,
+          "checkedAt": "2026-12-18T04:59:09.487Z",
+          "recordingId": "apple_music:6825004199",
+          "artist": "Stefan Torto",
+          "song": "Change of Times",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e7/f5/de/e7f5deed-fff4-47eb-2049-e2500c828245/mzaf_981373772120841175.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f847538940d69f423f6014872e67e1550367cab397c871253269ed75f2c2499a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "4ba7042ccaae68d36c707ab58ff3bd4548240c5fc86a78839c40528447d557e8",
+        "anchorRecordingId": "apple_music:6825003981",
+        "anchorArtistName": "Stefan Torto",
+        "anchorTrackName": "Witch's Child"
+      }
+    },
+    {
+      "row": {
+        "style": "chillstep",
+        "artist": "Stefan Torto",
+        "song": "Carrying the Sun",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bb/9a/1a/bb9a1abb-7304-15f0-d434-cf85dded7287/mzaf_17504120339293059223.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/25/72/30/2572304b-590d-8d17-049a-41b0ec0cc56e/5064158116605_cover.jpg/600x600bb.jpg",
+        "release_date": "2026-10-28",
+        "duration_sec": "287.0",
+        "artist_genre": "chillstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/witchs-child/6825003969?i=6825003981&uo=4",
+        "source_url": "https://music.apple.com/gb/album/carrying-the-sun/6825003969?i=6825004203&uo=4",
+        "recording_id": "apple_music:6825004203",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chillstep",
+        "artist": "Stefan Torto",
+        "song": "Carrying the Sun",
+        "recordingUrl": "https://music.apple.com/gb/album/carrying-the-sun/6825003969?i=6825004203&uo=4",
+        "recordingId": "apple_music:6825004203",
+        "provider": "apple_music",
+        "appleTrackId": "6825004203",
+        "releaseTitle": "Book of Spells",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bb/9a/1a/bb9a1abb-7304-15f0-d434-cf85dded7287/mzaf_17504120339293059223.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/witchs-child/6825003969?i=6825003981&uo=4",
+        "evidenceLabel": "Book of Spells",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6825003969",
+        "appleArtistId": "433297509",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/carrying-the-sun/6825003969",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Stefan Torto"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:03:02.510Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bb/9a/1a/bb9a1abb-7304-15f0-d434-cf85dded7287/mzaf_17504120339293059223.plus.aac.p.m4a",
+          "sha256": "f782d7d0baa25eb8f071cc8fef899af10050b0c357ef48f673d33fb32ed35852",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b3e2172eea4517d15834a5be42aef5ebc897b2180aad993f0b5a35613aa532ea",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1787370879937713,
+          "checkedAt": "2026-12-18T05:03:02.510Z",
+          "recordingId": "apple_music:6825004203",
+          "artist": "Stefan Torto",
+          "song": "Carrying the Sun",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bb/9a/1a/bb9a1abb-7304-15f0-d434-cf85dded7287/mzaf_17504120339293059223.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "54798f175480558ad27f9552f87e847fe578d1cd5d17efa2f240ac1fea457402",
+          "playbackRate": 3
+        },
+        "metadataSha256": "4ba7042ccaae68d36c707ab58ff3bd4548240c5fc86a78839c40528447d557e8",
+        "anchorRecordingId": "apple_music:6825003981",
+        "anchorArtistName": "Stefan Torto",
+        "anchorTrackName": "Witch's Child"
+      }
+    },
+    {
+      "row": {
+        "style": "chillstep",
+        "artist": "Stefan Torto",
+        "song": "Guardians",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cb/20/7e/cb207ecf-9242-eaf5-db73-fde47abd84e2/mzaf_6846520499882714129.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/25/72/30/2572304b-590d-8d17-049a-41b0ec0cc56e/5064158116605_cover.jpg/600x600bb.jpg",
+        "release_date": "2026-10-28",
+        "duration_sec": "280.0",
+        "artist_genre": "chillstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/witchs-child/6825003969?i=6825003981&uo=4",
+        "source_url": "https://music.apple.com/gb/album/guardians/6825003969?i=6825004451&uo=4",
+        "recording_id": "apple_music:6825004451",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chillstep",
+        "artist": "Stefan Torto",
+        "song": "Guardians",
+        "recordingUrl": "https://music.apple.com/gb/album/guardians/6825003969?i=6825004451&uo=4",
+        "recordingId": "apple_music:6825004451",
+        "provider": "apple_music",
+        "appleTrackId": "6825004451",
+        "releaseTitle": "Book of Spells",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cb/20/7e/cb207ecf-9242-eaf5-db73-fde47abd84e2/mzaf_6846520499882714129.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/witchs-child/6825003969?i=6825003981&uo=4",
+        "evidenceLabel": "Book of Spells",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6825003969",
+        "appleArtistId": "433297509",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/guardians/6825003969",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Stefan Torto"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:06:55.919Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cb/20/7e/cb207ecf-9242-eaf5-db73-fde47abd84e2/mzaf_6846520499882714129.plus.aac.p.m4a",
+          "sha256": "b5abcc2ca55b5bd4249257fa1923efc5deeabffbb2045aec0825d1c5de9f1e0e",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b3e2172eea4517d15834a5be42aef5ebc897b2180aad993f0b5a35613aa532ea",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2511757570337165,
+          "checkedAt": "2026-12-18T05:06:55.919Z",
+          "recordingId": "apple_music:6825004451",
+          "artist": "Stefan Torto",
+          "song": "Guardians",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cb/20/7e/cb207ecf-9242-eaf5-db73-fde47abd84e2/mzaf_6846520499882714129.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "14d828b1a159335a58d2b9ecaa42e0961fc359dee8a81411576b486581e6e07b",
+          "playbackRate": 3
+        },
+        "metadataSha256": "4ba7042ccaae68d36c707ab58ff3bd4548240c5fc86a78839c40528447d557e8",
+        "anchorRecordingId": "apple_music:6825003981",
+        "anchorArtistName": "Stefan Torto",
+        "anchorTrackName": "Witch's Child"
+      }
+    },
+    {
+      "row": {
+        "style": "chillstep",
+        "artist": "Stefan Torto",
+        "song": "Book of Spells",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/31/8d/b6/318db6fc-9978-ad39-5f25-1d2d8289cc87/mzaf_660506205531241153.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/25/72/30/2572304b-590d-8d17-049a-41b0ec0cc56e/5064158116605_cover.jpg/600x600bb.jpg",
+        "release_date": "2026-10-28",
+        "duration_sec": "201.026",
+        "artist_genre": "chillstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/witchs-child/6825003969?i=6825003981&uo=4",
+        "source_url": "https://music.apple.com/gb/album/book-of-spells/6825003969?i=6825004459&uo=4",
+        "recording_id": "apple_music:6825004459",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chillstep",
+        "artist": "Stefan Torto",
+        "song": "Book of Spells",
+        "recordingUrl": "https://music.apple.com/gb/album/book-of-spells/6825003969?i=6825004459&uo=4",
+        "recordingId": "apple_music:6825004459",
+        "provider": "apple_music",
+        "appleTrackId": "6825004459",
+        "releaseTitle": "Book of Spells",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/31/8d/b6/318db6fc-9978-ad39-5f25-1d2d8289cc87/mzaf_660506205531241153.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/witchs-child/6825003969?i=6825003981&uo=4",
+        "evidenceLabel": "Book of Spells",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6825003969",
+        "appleArtistId": "433297509",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/book-of-spells/6825003969",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Stefan Torto"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:11:25.233Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/31/8d/b6/318db6fc-9978-ad39-5f25-1d2d8289cc87/mzaf_660506205531241153.plus.aac.p.m4a",
+          "sha256": "741f6e8e280f8eeb7f1200718188409af1944973b3095e8ea8e7016826213521",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b3e2172eea4517d15834a5be42aef5ebc897b2180aad993f0b5a35613aa532ea",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3258233870127945,
+          "checkedAt": "2026-12-18T05:11:25.233Z",
+          "recordingId": "apple_music:6825004459",
+          "artist": "Stefan Torto",
+          "song": "Book of Spells",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/31/8d/b6/318db6fc-9978-ad39-5f25-1d2d8289cc87/mzaf_660506205531241153.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "053246cee9f19e4f580cf2864088ba0e4c49491cffaa9aeecafcc15ecd8f287a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "4ba7042ccaae68d36c707ab58ff3bd4548240c5fc86a78839c40528447d557e8",
+        "anchorRecordingId": "apple_music:6825003981",
+        "anchorArtistName": "Stefan Torto",
+        "anchorTrackName": "Witch's Child"
+      }
+    },
+    {
+      "row": {
+        "style": "chillstep",
+        "artist": "Stefan Torto",
+        "song": "Under the Big Blue Skies",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fb/74/fc/fb74fc94-4824-67b3-89fc-e3d21cfdaeac/mzaf_16956595013715668468.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/25/72/30/2572304b-590d-8d17-049a-41b0ec0cc56e/5064158116605_cover.jpg/600x600bb.jpg",
+        "release_date": "2026-10-28",
+        "duration_sec": "300.5",
+        "artist_genre": "chillstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/witchs-child/6825003969?i=6825003981&uo=4",
+        "source_url": "https://music.apple.com/gb/album/under-the-big-blue-skies/6825003969?i=6825004473&uo=4",
+        "recording_id": "apple_music:6825004473",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chillstep",
+        "artist": "Stefan Torto",
+        "song": "Under the Big Blue Skies",
+        "recordingUrl": "https://music.apple.com/gb/album/under-the-big-blue-skies/6825003969?i=6825004473&uo=4",
+        "recordingId": "apple_music:6825004473",
+        "provider": "apple_music",
+        "appleTrackId": "6825004473",
+        "releaseTitle": "Book of Spells",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fb/74/fc/fb74fc94-4824-67b3-89fc-e3d21cfdaeac/mzaf_16956595013715668468.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/witchs-child/6825003969?i=6825003981&uo=4",
+        "evidenceLabel": "Book of Spells",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6825003969",
+        "appleArtistId": "433297509",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/under-the-big-blue-skies/6825003969",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Stefan Torto"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:50.761Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fb/74/fc/fb74fc94-4824-67b3-89fc-e3d21cfdaeac/mzaf_16956595013715668468.plus.aac.p.m4a",
+          "sha256": "bde4562b8481a58adb201c9a906941bd017e7a3d10b9989d6e2a2e8ffa81fee8",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b3e2172eea4517d15834a5be42aef5ebc897b2180aad993f0b5a35613aa532ea",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3193519829975355,
+          "checkedAt": "2026-12-18T05:13:50.761Z",
+          "recordingId": "apple_music:6825004473",
+          "artist": "Stefan Torto",
+          "song": "Under the Big Blue Skies",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fb/74/fc/fb74fc94-4824-67b3-89fc-e3d21cfdaeac/mzaf_16956595013715668468.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6526df9a94842a2b5f2ad873bdcff10ee4881808820e05691b17d9f158b64b5c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "4ba7042ccaae68d36c707ab58ff3bd4548240c5fc86a78839c40528447d557e8",
+        "anchorRecordingId": "apple_music:6825003981",
+        "anchorArtistName": "Stefan Torto",
+        "anchorTrackName": "Witch's Child"
+      }
+    },
+    {
+      "row": {
+        "style": "chillstep",
+        "artist": "CMA",
+        "song": "Lost Dreams (with nExow)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/bd/8c/2b/bd8c2b5b-f87d-9b91-eef2-fcb0444fd3a7/mzaf_2004989329656960101.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/fd/a4/aa/fda4aa03-1ea2-4a50-fb00-6c3aa5939048/5054316660774_cover.jpg/600x600bb.jpg",
+        "release_date": "2015-03-18",
+        "duration_sec": "356.272",
+        "artist_genre": "chillstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/youre-free/978477083?i=978477609&uo=4",
+        "source_url": "https://music.apple.com/gb/album/lost-dreams-with-nexow/978477083?i=978477608&uo=4",
+        "recording_id": "apple_music:978477608",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chillstep",
+        "artist": "CMA",
+        "song": "Lost Dreams (with nExow)",
+        "recordingUrl": "https://music.apple.com/gb/album/lost-dreams-with-nexow/978477083?i=978477608&uo=4",
+        "recordingId": "apple_music:978477608",
+        "provider": "apple_music",
+        "appleTrackId": "978477608",
+        "releaseTitle": "Freedom - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/bd/8c/2b/bd8c2b5b-f87d-9b91-eef2-fcb0444fd3a7/mzaf_2004989329656960101.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/youre-free/978477083?i=978477609&uo=4",
+        "evidenceLabel": "Freedom - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "978477083",
+        "appleArtistId": "16509807",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/lost-dreams-with-nexow/978477083",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "CMA"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:07.172Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/bd/8c/2b/bd8c2b5b-f87d-9b91-eef2-fcb0444fd3a7/mzaf_2004989329656960101.plus.aac.p.m4a",
+          "sha256": "5f0f14603c1ebcb92bdd3e94da5859a9d5422fb7a7eb48f7854884dfc2dde0de",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b686c76a23696069d11504d16eab6347d44f5127c5f9f6d1d57609cb342ae087",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2366614079748377,
+          "checkedAt": "2026-12-18T04:59:07.172Z",
+          "recordingId": "apple_music:978477608",
+          "artist": "CMA",
+          "song": "Lost Dreams (with nExow)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/bd/8c/2b/bd8c2b5b-f87d-9b91-eef2-fcb0444fd3a7/mzaf_2004989329656960101.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f9de40d092d2929089a072c4a4bbcaf9d545b55bb600a5ba3b0cd8360e78e0b9",
+          "playbackRate": 3
+        },
+        "metadataSha256": "1020a0d3115719ebbcaa7dd8320f0de09bdc4a57ced97c5ede4a908671a8bd00",
+        "anchorRecordingId": "apple_music:978477609",
+        "anchorArtistName": "CMA",
+        "anchorTrackName": "You're Free"
+      }
+    },
+    {
+      "row": {
+        "style": "chillstep",
+        "artist": "CMA",
+        "song": "Friends",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/67/62/3b/67623bdb-0ea6-86f1-dfc9-4d6b4c230e80/mzaf_15113503161160131258.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/6d/42/af/6d42af84-c292-2520-da75-f28dd8e7a351/5054316815983_cover.jpg/600x600bb.jpg",
+        "release_date": "2015-03-18",
+        "duration_sec": "327.001",
+        "artist_genre": "chillstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/dont-look-back/978493779?i=978493785&uo=4",
+        "source_url": "https://music.apple.com/gb/album/friends/978493779?i=978493787&uo=4",
+        "recording_id": "apple_music:978493787",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chillstep",
+        "artist": "CMA",
+        "song": "Friends",
+        "recordingUrl": "https://music.apple.com/gb/album/friends/978493779?i=978493787&uo=4",
+        "recordingId": "apple_music:978493787",
+        "provider": "apple_music",
+        "appleTrackId": "978493787",
+        "releaseTitle": "Dreams - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/67/62/3b/67623bdb-0ea6-86f1-dfc9-4d6b4c230e80/mzaf_15113503161160131258.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/dont-look-back/978493779?i=978493785&uo=4",
+        "evidenceLabel": "Dreams - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "978493779",
+        "appleArtistId": "16509807",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/friends/978493779",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "CMA"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:02:58.648Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/67/62/3b/67623bdb-0ea6-86f1-dfc9-4d6b4c230e80/mzaf_15113503161160131258.plus.aac.p.m4a",
+          "sha256": "915103fb3eca4503575c2cb05d16be904328c51aeac2e2873633fefb771d77dc",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "82d84e74d3b4e99580970a145eaa606275e635582c984c6f2fc47680c85f34d9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3863994050063377,
+          "checkedAt": "2026-12-18T05:02:58.648Z",
+          "recordingId": "apple_music:978493787",
+          "artist": "CMA",
+          "song": "Friends",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/67/62/3b/67623bdb-0ea6-86f1-dfc9-4d6b4c230e80/mzaf_15113503161160131258.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "df78a7252dc6a7cd7d219e794e668ce4647fb95553f270e681fc01c005e97f9d",
+          "playbackRate": 3
+        },
+        "metadataSha256": "1020a0d3115719ebbcaa7dd8320f0de09bdc4a57ced97c5ede4a908671a8bd00",
+        "anchorRecordingId": "apple_music:978493785",
+        "anchorArtistName": "CMA",
+        "anchorTrackName": "Don't Look Back"
+      }
+    },
+    {
+      "row": {
+        "style": "chillstep",
+        "artist": "CMA",
+        "song": "Moving Forward",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fc/84/0b/fc840bd5-2404-ea7c-ed79-52659066d062/mzaf_16811784986151051216.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/6d/42/af/6d42af84-c292-2520-da75-f28dd8e7a351/5054316815983_cover.jpg/600x600bb.jpg",
+        "release_date": "2015-03-18",
+        "duration_sec": "318.567",
+        "artist_genre": "chillstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/dont-look-back/978493779?i=978493785&uo=4",
+        "source_url": "https://music.apple.com/gb/album/moving-forward/978493779?i=978493788&uo=4",
+        "recording_id": "apple_music:978493788",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chillstep",
+        "artist": "CMA",
+        "song": "Moving Forward",
+        "recordingUrl": "https://music.apple.com/gb/album/moving-forward/978493779?i=978493788&uo=4",
+        "recordingId": "apple_music:978493788",
+        "provider": "apple_music",
+        "appleTrackId": "978493788",
+        "releaseTitle": "Dreams - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fc/84/0b/fc840bd5-2404-ea7c-ed79-52659066d062/mzaf_16811784986151051216.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/dont-look-back/978493779?i=978493785&uo=4",
+        "evidenceLabel": "Dreams - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "978493779",
+        "appleArtistId": "16509807",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/moving-forward/978493779",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "CMA"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:06:54.339Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fc/84/0b/fc840bd5-2404-ea7c-ed79-52659066d062/mzaf_16811784986151051216.plus.aac.p.m4a",
+          "sha256": "b3a37d8f28d17c1a37af7273dcb6b9269b839da7c757e505a60c7a68bd624714",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "82d84e74d3b4e99580970a145eaa606275e635582c984c6f2fc47680c85f34d9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.370215492023961,
+          "checkedAt": "2026-12-18T05:06:54.339Z",
+          "recordingId": "apple_music:978493788",
+          "artist": "CMA",
+          "song": "Moving Forward",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fc/84/0b/fc840bd5-2404-ea7c-ed79-52659066d062/mzaf_16811784986151051216.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e39e6d3883cc8f865faeb01809eeca4dbb8dfe6c8064286616caabe0f89373b3",
+          "playbackRate": 3
+        },
+        "metadataSha256": "1020a0d3115719ebbcaa7dd8320f0de09bdc4a57ced97c5ede4a908671a8bd00",
+        "anchorRecordingId": "apple_music:978493785",
+        "anchorArtistName": "CMA",
+        "anchorTrackName": "Don't Look Back"
       }
     }
   ],

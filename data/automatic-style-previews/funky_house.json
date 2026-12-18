@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "funky_house",
-  "checkedAt": "2026-12-18T03:30:44.949Z",
+  "checkedAt": "2026-12-18T05:14:17.361Z",
   "records": [
     {
       "row": {
@@ -1657,6 +1657,3172 @@
         "anchorRecordingId": "apple_music:555146658",
         "anchorArtistName": "Junior Jack",
         "anchorTrackName": "Thrill Me"
+      }
+    },
+    {
+      "row": {
+        "style": "funky_house",
+        "artist": "Disko Junkie",
+        "song": "That Disko Feelin'",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/60/b8/57/60b857fa-5b26-75f7-160b-61f8d7695173/mzaf_14141274815925384176.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/eb/fa/31/ebfa315d-d035-23a2-92d4-db2bbdb5d89e/cover.jpg/600x600bb.jpg",
+        "release_date": "2016-01-11",
+        "duration_sec": "371.613",
+        "artist_genre": "funky house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/disco-funky-house-fever-algoriddim-djay/pl.a1e6dee9165e4eacb3b8ada4432cdbea",
+        "source_url": "https://music.apple.com/us/album/that-disko-feelin/1066333121?i=1066333127&uo=4",
+        "recording_id": "apple_music:1066333127",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "funky_house",
+        "artist": "Disko Junkie",
+        "song": "That Disko Feelin'",
+        "recordingUrl": "https://music.apple.com/us/album/that-disko-feelin/1066333121?i=1066333127&uo=4",
+        "recordingId": "apple_music:1066333127",
+        "provider": "apple_music",
+        "appleTrackId": "1066333127",
+        "releaseTitle": "That Disko Feelin' - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/60/b8/57/60b857fa-5b26-75f7-160b-61f8d7695173/mzaf_14141274815925384176.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/disco-funky-house-fever-algoriddim-djay/pl.a1e6dee9165e4eacb3b8ada4432cdbea",
+        "evidenceLabel": "Algoriddim djay · Disco & Funky House Fever: Algoriddim djay · That Disko Feelin'",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1066333121",
+        "appleArtistId": "277701745",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/that-disko-feelin/1066333121",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Disko Junkie"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:44.453Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/60/b8/57/60b857fa-5b26-75f7-160b-61f8d7695173/mzaf_14141274815925384176.plus.aac.p.m4a",
+          "sha256": "98f13873f05a808e27ab070bffd97c41a7d3f30778172508208ba0f2d9abc446",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "794bb0fd82c5d13f5502451f175dfaae5aaef1f8ff8f3bcd8ee6a4a1afcb0719",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.301178131019375,
+          "checkedAt": "2026-12-18T04:58:44.453Z",
+          "recordingId": "apple_music:1066333127",
+          "artist": "Disko Junkie",
+          "song": "That Disko Feelin'",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/60/b8/57/60b857fa-5b26-75f7-160b-61f8d7695173/mzaf_14141274815925384176.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f6ab350a0a5f72da13d06f400d3141c2a5b595792f1484708aecf3bcf4eeba05",
+          "playbackRate": 3
+        },
+        "metadataSha256": "ac730cced22037801a5fb9bb05fd88399c39e92f3a5d38c0c871272f94563da1",
+        "playlist": {
+          "name": "Disco & Funky House Fever: Algoriddim djay",
+          "position": 11,
+          "url": "https://music.apple.com/us/song/that-disko-feelin/1066333127",
+          "observedAt": "2026-12-18T04:29:45.838Z",
+          "sha256": "d8af43293b4e744c6fb0bc5b7fc2de03971c27370c50ed67560fa68bd8e61176"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "funky_house",
+        "artist": "Terry Lex",
+        "song": "Something Special",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e4/a8/42/e4a8424e-6b6b-3516-1dc4-97e5988a3c40/mzaf_3573750501933764268.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/41/97/a2/4197a2f3-0c24-06de-e78c-d0ff9b00b299/5057272031633_Cover.jpg/600x600bb.jpg",
+        "release_date": "2017-03-02",
+        "duration_sec": "318.049",
+        "artist_genre": "funky house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/disco-funky-house-fever-algoriddim-djay/pl.a1e6dee9165e4eacb3b8ada4432cdbea",
+        "source_url": "https://music.apple.com/us/album/something-special/1217670141?i=1217670146&uo=4",
+        "recording_id": "apple_music:1217670146",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "funky_house",
+        "artist": "Terry Lex",
+        "song": "Something Special",
+        "recordingUrl": "https://music.apple.com/us/album/something-special/1217670141?i=1217670146&uo=4",
+        "recordingId": "apple_music:1217670146",
+        "provider": "apple_music",
+        "appleTrackId": "1217670146",
+        "releaseTitle": "Sexy Funky House Grooves",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e4/a8/42/e4a8424e-6b6b-3516-1dc4-97e5988a3c40/mzaf_3573750501933764268.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/disco-funky-house-fever-algoriddim-djay/pl.a1e6dee9165e4eacb3b8ada4432cdbea",
+        "evidenceLabel": "Algoriddim djay · Disco & Funky House Fever: Algoriddim djay · Something Special",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1217670141",
+        "appleArtistId": "323154822",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/something-special/1217670141",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Terry Lex"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:50.465Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e4/a8/42/e4a8424e-6b6b-3516-1dc4-97e5988a3c40/mzaf_3573750501933764268.plus.aac.p.m4a",
+          "sha256": "2b7071ae45f7b895d4d2149de520ff8c4f262bd3fafe5f8633892e7e3fd8079a",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "251141228a3e0181d7ba6cf03eabcbcbb35fc2623cd254029abb39947ad007b3",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.170865958002033,
+          "checkedAt": "2026-12-18T04:58:50.465Z",
+          "recordingId": "apple_music:1217670146",
+          "artist": "Terry Lex",
+          "song": "Something Special",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e4/a8/42/e4a8424e-6b6b-3516-1dc4-97e5988a3c40/mzaf_3573750501933764268.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "cf78ac0511c0d7f5b47bf9243ef95b1f64e44b238498270a8cc631b2174b3da7",
+          "playbackRate": 3
+        },
+        "metadataSha256": "ac730cced22037801a5fb9bb05fd88399c39e92f3a5d38c0c871272f94563da1",
+        "playlist": {
+          "name": "Disco & Funky House Fever: Algoriddim djay",
+          "position": 67,
+          "url": "https://music.apple.com/us/song/something-special/1217670146",
+          "observedAt": "2026-12-18T04:29:45.838Z",
+          "sha256": "d8af43293b4e744c6fb0bc5b7fc2de03971c27370c50ed67560fa68bd8e61176"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "funky_house",
+        "artist": "Crazibiza",
+        "song": "Xtacy",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b6/ff/97/b6ff9711-7d32-3d4e-46bd-0aec1260f420/mzaf_14545721264718948938.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/2b/f7/46/2bf746f6-cb36-0736-720f-f9f814d7b505/5057272031688_Cover.jpg/600x600bb.jpg",
+        "release_date": "2017-04-20",
+        "duration_sec": "354.098",
+        "artist_genre": "funky house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/disco-funky-house-fever-algoriddim-djay/pl.a1e6dee9165e4eacb3b8ada4432cdbea",
+        "source_url": "https://music.apple.com/us/album/xtacy/1217703772?i=1217703781&uo=4",
+        "recording_id": "apple_music:1217703781",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "funky_house",
+        "artist": "Crazibiza",
+        "song": "Xtacy",
+        "recordingUrl": "https://music.apple.com/us/album/xtacy/1217703772?i=1217703781&uo=4",
+        "recordingId": "apple_music:1217703781",
+        "provider": "apple_music",
+        "appleTrackId": "1217703781",
+        "releaseTitle": "Xtacy - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b6/ff/97/b6ff9711-7d32-3d4e-46bd-0aec1260f420/mzaf_14545721264718948938.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/disco-funky-house-fever-algoriddim-djay/pl.a1e6dee9165e4eacb3b8ada4432cdbea",
+        "evidenceLabel": "Algoriddim djay · Disco & Funky House Fever: Algoriddim djay · Xtacy",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1217703772",
+        "appleArtistId": "334608361",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/xtacy/1217703772",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Crazibiza"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:01.047Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b6/ff/97/b6ff9711-7d32-3d4e-46bd-0aec1260f420/mzaf_14545721264718948938.plus.aac.p.m4a",
+          "sha256": "9bf5e7eed101cb43a09181f9ed3bbe6e339e1e239bd67044cadb0d62bcb6f176",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5a6f9fda3ed442708606505cc015aafe942e233922454defea84b9d6870677fa",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1477119890331204,
+          "checkedAt": "2026-12-18T04:59:01.047Z",
+          "recordingId": "apple_music:1217703781",
+          "artist": "Crazibiza",
+          "song": "Xtacy",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b6/ff/97/b6ff9711-7d32-3d4e-46bd-0aec1260f420/mzaf_14545721264718948938.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d7c3bad8ab22d0ad3b0c6e1d02569e508a81ec062e98912baeb9d17f730e3b69",
+          "playbackRate": 3
+        },
+        "metadataSha256": "ac730cced22037801a5fb9bb05fd88399c39e92f3a5d38c0c871272f94563da1",
+        "playlist": {
+          "name": "Disco & Funky House Fever: Algoriddim djay",
+          "position": 54,
+          "url": "https://music.apple.com/us/song/xtacy/1217703781",
+          "observedAt": "2026-12-18T04:29:45.838Z",
+          "sha256": "d8af43293b4e744c6fb0bc5b7fc2de03971c27370c50ed67560fa68bd8e61176"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "funky_house",
+        "artist": "Ken@Work",
+        "song": "Nobody",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/26/bc/43/26bc432d-5ee7-5bcb-6c4d-0cf3e06df91f/mzaf_12935374176637597211.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/51/67/2a/51672a47-e4ad-ce73-ceee-ea2ad73c2db4/cover.jpg/600x600bb.jpg",
+        "release_date": "2019-02-22",
+        "duration_sec": "299.996",
+        "artist_genre": "funky house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/disco-funky-house-fever-algoriddim-djay/pl.a1e6dee9165e4eacb3b8ada4432cdbea",
+        "source_url": "https://music.apple.com/us/album/nobody/1448698257?i=1448698261&uo=4",
+        "recording_id": "apple_music:1448698261",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "funky_house",
+        "artist": "Ken@Work",
+        "song": "Nobody",
+        "recordingUrl": "https://music.apple.com/us/album/nobody/1448698257?i=1448698261&uo=4",
+        "recordingId": "apple_music:1448698261",
+        "provider": "apple_music",
+        "appleTrackId": "1448698261",
+        "releaseTitle": "Nobody - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/26/bc/43/26bc432d-5ee7-5bcb-6c4d-0cf3e06df91f/mzaf_12935374176637597211.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/disco-funky-house-fever-algoriddim-djay/pl.a1e6dee9165e4eacb3b8ada4432cdbea",
+        "evidenceLabel": "Algoriddim djay · Disco & Funky House Fever: Algoriddim djay · Nobody",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1448698257",
+        "appleArtistId": "1158003609",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/nobody/1448698257",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ken@Work"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:43.600Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/26/bc/43/26bc432d-5ee7-5bcb-6c4d-0cf3e06df91f/mzaf_12935374176637597211.plus.aac.p.m4a",
+          "sha256": "f2520b8d2bb2718c997464a3632dcacd1640b920ec08b6aebda6fb2c1bf90bef",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "eb171b13153cca17076a87e7dd6ade422516ab122eb26f4d1b96baa6dd81007d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.307068933993735,
+          "checkedAt": "2026-12-18T04:58:43.600Z",
+          "recordingId": "apple_music:1448698261",
+          "artist": "Ken@Work",
+          "song": "Nobody",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/26/bc/43/26bc432d-5ee7-5bcb-6c4d-0cf3e06df91f/mzaf_12935374176637597211.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3eac050e9417eefba0f589d3c542c674c1e17560f99c90d33f9316ac158db832",
+          "playbackRate": 3
+        },
+        "metadataSha256": "ac730cced22037801a5fb9bb05fd88399c39e92f3a5d38c0c871272f94563da1",
+        "playlist": {
+          "name": "Disco & Funky House Fever: Algoriddim djay",
+          "position": 16,
+          "url": "https://music.apple.com/us/song/nobody/1448698261",
+          "observedAt": "2026-12-18T04:29:45.838Z",
+          "sha256": "d8af43293b4e744c6fb0bc5b7fc2de03971c27370c50ed67560fa68bd8e61176"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "funky_house",
+        "artist": "Dimitri from Paris & DJ Rocca",
+        "song": "Ero Disco Theme",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/73/6e/30/736e3088-d029-7e09-71dd-5a6401eac33c/mzaf_12750641996589752751.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/d5/51/76/d551764e-4b21-fed8-8e2d-db9cbd5f5b8c/0880655016232_3000.jpg/600x600bb.jpg",
+        "release_date": "2011-11-17",
+        "duration_sec": "367.133",
+        "artist_genre": "funky house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/disco-funky-house-fever-algoriddim-djay/pl.a1e6dee9165e4eacb3b8ada4432cdbea",
+        "source_url": "https://music.apple.com/us/album/ero-disco-theme/1463301506?i=1463301507&uo=4",
+        "recording_id": "apple_music:1463301507",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "funky_house",
+        "artist": "Dimitri from Paris & DJ Rocca",
+        "song": "Ero Disco Theme",
+        "recordingUrl": "https://music.apple.com/us/album/ero-disco-theme/1463301506?i=1463301507&uo=4",
+        "recordingId": "apple_music:1463301507",
+        "provider": "apple_music",
+        "appleTrackId": "1463301507",
+        "releaseTitle": "Erodiscotique EP2",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/73/6e/30/736e3088-d029-7e09-71dd-5a6401eac33c/mzaf_12750641996589752751.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/disco-funky-house-fever-algoriddim-djay/pl.a1e6dee9165e4eacb3b8ada4432cdbea",
+        "evidenceLabel": "Algoriddim djay · Disco & Funky House Fever: Algoriddim djay · Ero Disco Theme",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1463301506",
+        "appleArtistId": "19280754",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/ero-disco-theme/1463301506",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dimitri from Paris & DJ Rocca"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:53.245Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/73/6e/30/736e3088-d029-7e09-71dd-5a6401eac33c/mzaf_12750641996589752751.plus.aac.p.m4a",
+          "sha256": "75b9aea00aebb5da020437eeed86cc10d66cc27caa84b7a2203604f00cb7b1e7",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "48371439214cb3e06ecf0a756ae3cc0223a5bec8684a963faf85653b4f55c2d4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.309186525026009,
+          "checkedAt": "2026-12-18T04:58:53.245Z",
+          "recordingId": "apple_music:1463301507",
+          "artist": "Dimitri from Paris & DJ Rocca",
+          "song": "Ero Disco Theme",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/73/6e/30/736e3088-d029-7e09-71dd-5a6401eac33c/mzaf_12750641996589752751.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "bd9e9bf9203344b73818bb39d1f7e12f0a2a58e64a7f9476b2739b4b8443df21",
+          "playbackRate": 3
+        },
+        "metadataSha256": "ac730cced22037801a5fb9bb05fd88399c39e92f3a5d38c0c871272f94563da1",
+        "playlist": {
+          "name": "Disco & Funky House Fever: Algoriddim djay",
+          "position": 22,
+          "url": "https://music.apple.com/us/song/ero-disco-theme/1463301507",
+          "observedAt": "2026-12-18T04:29:45.838Z",
+          "sha256": "d8af43293b4e744c6fb0bc5b7fc2de03971c27370c50ed67560fa68bd8e61176"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "funky_house",
+        "artist": "Purple Disco Machine",
+        "song": "In My Arms",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2d/dc/3b/2ddc3bc0-f9d0-3340-9a8e-6e99efc6762f/mzaf_7706199144240524895.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/63/38/f0/6338f04e-3108-47ae-6177-ac66e4480564/20UMGIM00920.rgb.jpg/600x600bb.jpg",
+        "release_date": "2020-02-07",
+        "duration_sec": "205.0",
+        "artist_genre": "funky house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/disco-funky-house-fever-algoriddim-djay/pl.a1e6dee9165e4eacb3b8ada4432cdbea",
+        "source_url": "https://music.apple.com/us/album/in-my-arms/1496277396?i=1496277402&uo=4",
+        "recording_id": "apple_music:1496277402",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "funky_house",
+        "artist": "Purple Disco Machine",
+        "song": "In My Arms",
+        "recordingUrl": "https://music.apple.com/us/album/in-my-arms/1496277396?i=1496277402&uo=4",
+        "recordingId": "apple_music:1496277402",
+        "provider": "apple_music",
+        "appleTrackId": "1496277402",
+        "releaseTitle": "In My Arms - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2d/dc/3b/2ddc3bc0-f9d0-3340-9a8e-6e99efc6762f/mzaf_7706199144240524895.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/disco-funky-house-fever-algoriddim-djay/pl.a1e6dee9165e4eacb3b8ada4432cdbea",
+        "evidenceLabel": "Algoriddim djay · Disco & Funky House Fever: Algoriddim djay · In My Arms",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1496277396",
+        "appleArtistId": "357397685",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/in-my-arms/1496277396",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Purple Disco Machine"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:59.523Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2d/dc/3b/2ddc3bc0-f9d0-3340-9a8e-6e99efc6762f/mzaf_7706199144240524895.plus.aac.p.m4a",
+          "sha256": "b5ec9048c00235154b719ae71a1c54e3e25074b0690e098a4f688e00bbca2a30",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.017778,
+            "pcmBytes": 10590272
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d8f1a723deb16a674aaa90b3d4a0adc1f7543f9b46cdf8d37383dc993afa1691",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.203520342996867,
+          "checkedAt": "2026-12-18T04:58:59.523Z",
+          "recordingId": "apple_music:1496277402",
+          "artist": "Purple Disco Machine",
+          "song": "In My Arms",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2d/dc/3b/2ddc3bc0-f9d0-3340-9a8e-6e99efc6762f/mzaf_7706199144240524895.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "59ec3030f3356deb4c01a1dc177342913250ddfa7bd045433b682d270fc9791a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "ac730cced22037801a5fb9bb05fd88399c39e92f3a5d38c0c871272f94563da1",
+        "playlist": {
+          "name": "Disco & Funky House Fever: Algoriddim djay",
+          "position": 2,
+          "url": "https://music.apple.com/us/song/in-my-arms/1496277402",
+          "observedAt": "2026-12-18T04:29:45.838Z",
+          "sha256": "d8af43293b4e744c6fb0bc5b7fc2de03971c27370c50ed67560fa68bd8e61176"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "funky_house",
+        "artist": "M&S & The Girl Next Door",
+        "song": "Salsoul Nugget (If U Wanna) [M&S Klub]",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0f/0f/6f/0f0f6f6b-03b2-e482-f563-278c55dac38c/mzaf_5290035874264670182.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/1d/99/1f/1d991fd6-fce3-0f7e-4f88-58a0983bb1af/TINT0236.jpg/600x600bb.jpg",
+        "release_date": "2001-07-31",
+        "duration_sec": "410.36",
+        "artist_genre": "funky house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/disco-funky-house-fever-algoriddim-djay/pl.a1e6dee9165e4eacb3b8ada4432cdbea",
+        "source_url": "https://music.apple.com/us/album/salsoul-nugget-if-u-wanna-m-s-klub/1538898377?i=1538898381&uo=4",
+        "recording_id": "apple_music:1538898381",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "funky_house",
+        "artist": "M&S & The Girl Next Door",
+        "song": "Salsoul Nugget (If U Wanna) [M&S Klub]",
+        "recordingUrl": "https://music.apple.com/us/album/salsoul-nugget-if-u-wanna-m-s-klub/1538898377?i=1538898381&uo=4",
+        "recordingId": "apple_music:1538898381",
+        "provider": "apple_music",
+        "appleTrackId": "1538898381",
+        "releaseTitle": "Salsoul Nugget (If U Wanna) - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0f/0f/6f/0f0f6f6b-03b2-e482-f563-278c55dac38c/mzaf_5290035874264670182.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/disco-funky-house-fever-algoriddim-djay/pl.a1e6dee9165e4eacb3b8ada4432cdbea",
+        "evidenceLabel": "Algoriddim djay · Disco & Funky House Fever: Algoriddim djay · Salsoul Nugget (If U Wanna) [M&S Klub]",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1538898377",
+        "appleArtistId": "426420950",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/salsoul-nugget-if-u-wanna-m-s-klub/1538898377",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "M&S & The Girl Next Door"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:53.898Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0f/0f/6f/0f0f6f6b-03b2-e482-f563-278c55dac38c/mzaf_5290035874264670182.plus.aac.p.m4a",
+          "sha256": "dcab8039ec965af7af57dc7565eaeaa2bc79e65f2220aee3ede1481b8a41b6c8",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4d87cc18a345d56e8d57197e678b43b2251ef50118380be31890975714658fa3",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.229628700977128,
+          "checkedAt": "2026-12-18T04:58:53.898Z",
+          "recordingId": "apple_music:1538898381",
+          "artist": "M&S & The Girl Next Door",
+          "song": "Salsoul Nugget (If U Wanna) [M&S Klub]",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0f/0f/6f/0f0f6f6b-03b2-e482-f563-278c55dac38c/mzaf_5290035874264670182.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "038dfb53c35d8af1b4f8bd98c8f69225f72acca321582efda8275df203140bbe",
+          "playbackRate": 3
+        },
+        "metadataSha256": "ac730cced22037801a5fb9bb05fd88399c39e92f3a5d38c0c871272f94563da1",
+        "playlist": {
+          "name": "Disco & Funky House Fever: Algoriddim djay",
+          "position": 51,
+          "url": "https://music.apple.com/us/song/salsoul-nugget-if-u-wanna-m-s-klub/1538898381",
+          "observedAt": "2026-12-18T04:29:45.838Z",
+          "sha256": "d8af43293b4e744c6fb0bc5b7fc2de03971c27370c50ed67560fa68bd8e61176"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "funky_house",
+        "artist": "Mike Newman & Antoine Cortez",
+        "song": "Out of Sight",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/c7/77/19/c77719f2-2e92-4e9a-f277-f512c951c3c7/mzaf_13989057751202076059.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/5d/e1/1b/5de11b40-4dff-7d5e-11b1-26cde3c3b531/cover.jpg/600x600bb.jpg",
+        "release_date": "2021-07-23",
+        "duration_sec": "358.559",
+        "artist_genre": "funky house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/disco-funky-house-fever-algoriddim-djay/pl.a1e6dee9165e4eacb3b8ada4432cdbea",
+        "source_url": "https://music.apple.com/us/album/out-of-sight/1575230816?i=1575230817&uo=4",
+        "recording_id": "apple_music:1575230817",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "funky_house",
+        "artist": "Mike Newman & Antoine Cortez",
+        "song": "Out of Sight",
+        "recordingUrl": "https://music.apple.com/us/album/out-of-sight/1575230816?i=1575230817&uo=4",
+        "recordingId": "apple_music:1575230817",
+        "provider": "apple_music",
+        "appleTrackId": "1575230817",
+        "releaseTitle": "Out of Sight - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/c7/77/19/c77719f2-2e92-4e9a-f277-f512c951c3c7/mzaf_13989057751202076059.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/disco-funky-house-fever-algoriddim-djay/pl.a1e6dee9165e4eacb3b8ada4432cdbea",
+        "evidenceLabel": "Algoriddim djay · Disco & Funky House Fever: Algoriddim djay · Out of Sight",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1575230816",
+        "appleArtistId": "268820764",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/out-of-sight/1575230816",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Mike Newman & Antoine Cortez"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:03.481Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/c7/77/19/c77719f2-2e92-4e9a-f277-f512c951c3c7/mzaf_13989057751202076059.plus.aac.p.m4a",
+          "sha256": "4eec790397ac2ff9f16e61200a108f6754bb372730bee2db12f6ebdc9964ae7e",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7d6523c5d57308af1c79b7f28825e05f5489d68e8204498910debab6991c45e6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.212298455029086,
+          "checkedAt": "2026-12-18T04:59:03.481Z",
+          "recordingId": "apple_music:1575230817",
+          "artist": "Mike Newman & Antoine Cortez",
+          "song": "Out of Sight",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/c7/77/19/c77719f2-2e92-4e9a-f277-f512c951c3c7/mzaf_13989057751202076059.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "67f59ea071dc80e0a54da3392051473eb2a80000a34f0c4376e48c5a34d52b8c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "ac730cced22037801a5fb9bb05fd88399c39e92f3a5d38c0c871272f94563da1",
+        "playlist": {
+          "name": "Disco & Funky House Fever: Algoriddim djay",
+          "position": 72,
+          "url": "https://music.apple.com/us/song/out-of-sight/1575230817",
+          "observedAt": "2026-12-18T04:29:45.838Z",
+          "sha256": "d8af43293b4e744c6fb0bc5b7fc2de03971c27370c50ed67560fa68bd8e61176"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "funky_house",
+        "artist": "Hotmood",
+        "song": "Together Forever",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/06/df/6c/06df6cfc-60b8-6e19-cd90-5402cbe5763a/mzaf_14456613472406222529.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/10/98/50/109850a1-0179-458b-3953-16dbaff659bc/cover.jpg/600x600bb.jpg",
+        "release_date": "2022-01-17",
+        "duration_sec": "350.908",
+        "artist_genre": "funky house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/disco-funky-house-fever-algoriddim-djay/pl.a1e6dee9165e4eacb3b8ada4432cdbea",
+        "source_url": "https://music.apple.com/us/album/together-forever/1600105720?i=1600105721&uo=4",
+        "recording_id": "apple_music:1600105721",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "funky_house",
+        "artist": "Hotmood",
+        "song": "Together Forever",
+        "recordingUrl": "https://music.apple.com/us/album/together-forever/1600105720?i=1600105721&uo=4",
+        "recordingId": "apple_music:1600105721",
+        "provider": "apple_music",
+        "appleTrackId": "1600105721",
+        "releaseTitle": "DW060 - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/06/df/6c/06df6cfc-60b8-6e19-cd90-5402cbe5763a/mzaf_14456613472406222529.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/disco-funky-house-fever-algoriddim-djay/pl.a1e6dee9165e4eacb3b8ada4432cdbea",
+        "evidenceLabel": "Algoriddim djay · Disco & Funky House Fever: Algoriddim djay · Together Forever",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1600105720",
+        "appleArtistId": "1151944888",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/together-forever/1600105720",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Hotmood"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:00.605Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/06/df/6c/06df6cfc-60b8-6e19-cd90-5402cbe5763a/mzaf_14456613472406222529.plus.aac.p.m4a",
+          "sha256": "3704db7ac10a129a5e7847197126d6dfe52a09e0882e265e7357b11ab50f8bad",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a0d45791865b987b78adf98401fc2f8e007b4659e2834559a7cc3e28ee890b6e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.351361866973616,
+          "checkedAt": "2026-12-18T04:59:00.605Z",
+          "recordingId": "apple_music:1600105721",
+          "artist": "Hotmood",
+          "song": "Together Forever",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/06/df/6c/06df6cfc-60b8-6e19-cd90-5402cbe5763a/mzaf_14456613472406222529.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9729595c39d8ac03f71521718d065e626e50b60c9f79a20c2813ed0a43e0ca5e",
+          "playbackRate": 3
+        },
+        "metadataSha256": "ac730cced22037801a5fb9bb05fd88399c39e92f3a5d38c0c871272f94563da1",
+        "playlist": {
+          "name": "Disco & Funky House Fever: Algoriddim djay",
+          "position": 18,
+          "url": "https://music.apple.com/us/song/together-forever/1600105721",
+          "observedAt": "2026-12-18T04:29:45.838Z",
+          "sha256": "d8af43293b4e744c6fb0bc5b7fc2de03971c27370c50ed67560fa68bd8e61176"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "funky_house",
+        "artist": "DJ Skywalk & Da Clubbmaster",
+        "song": "Boogie Wonderland",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/de/de/1a/dede1aae-1561-246e-e592-ab34833432a3/mzaf_7814036939890968636.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e3/df/8f/e3df8fad-6335-b14f-95c4-d23d5b5a77f8/dig_160592.jpg/600x600bb.jpg",
+        "release_date": "2022-03-11",
+        "duration_sec": "178.869",
+        "artist_genre": "funky house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/disco-funky-house-fever-algoriddim-djay/pl.a1e6dee9165e4eacb3b8ada4432cdbea",
+        "source_url": "https://music.apple.com/us/album/boogie-wonderland/1613177328?i=1613177330&uo=4",
+        "recording_id": "apple_music:1613177330",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "funky_house",
+        "artist": "DJ Skywalk & Da Clubbmaster",
+        "song": "Boogie Wonderland",
+        "recordingUrl": "https://music.apple.com/us/album/boogie-wonderland/1613177328?i=1613177330&uo=4",
+        "recordingId": "apple_music:1613177330",
+        "provider": "apple_music",
+        "appleTrackId": "1613177330",
+        "releaseTitle": "Boogie Wonderland - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/de/de/1a/dede1aae-1561-246e-e592-ab34833432a3/mzaf_7814036939890968636.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/disco-funky-house-fever-algoriddim-djay/pl.a1e6dee9165e4eacb3b8ada4432cdbea",
+        "evidenceLabel": "Algoriddim djay · Disco & Funky House Fever: Algoriddim djay · Boogie Wonderland",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1613177328",
+        "appleArtistId": "1435197863",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/boogie-wonderland/1613177328",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Skywalk & Da Clubbmaster"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:51.385Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/de/de/1a/dede1aae-1561-246e-e592-ab34833432a3/mzaf_7814036939890968636.plus.aac.p.m4a",
+          "sha256": "2dda5f74c44191ddc6d486577157ab967fea5568cb8c74528cc6d06c7213d263",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "62ad646573f70894753c58fa52a6324bcc9d268443b8da85e09014ed39735174",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.363046778996636,
+          "checkedAt": "2026-12-18T04:58:51.385Z",
+          "recordingId": "apple_music:1613177330",
+          "artist": "DJ Skywalk & Da Clubbmaster",
+          "song": "Boogie Wonderland",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/de/de/1a/dede1aae-1561-246e-e592-ab34833432a3/mzaf_7814036939890968636.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4b3dac91cdb3033f7e73fc2c7c83d4c22c025552facb364e6c9351a384efe023",
+          "playbackRate": 3
+        },
+        "metadataSha256": "ac730cced22037801a5fb9bb05fd88399c39e92f3a5d38c0c871272f94563da1",
+        "playlist": {
+          "name": "Disco & Funky House Fever: Algoriddim djay",
+          "position": 3,
+          "url": "https://music.apple.com/us/song/boogie-wonderland/1613177330",
+          "observedAt": "2026-12-18T04:29:45.838Z",
+          "sha256": "d8af43293b4e744c6fb0bc5b7fc2de03971c27370c50ed67560fa68bd8e61176"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "funky_house",
+        "artist": "Alan Braxe & Fred Falke",
+        "song": "Intro",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b8/5e/d5/b85ed5d8-abf1-87ac-4790-60ab921f61cf/mzaf_17486377648389574553.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f9/e6/ce/f9e6ce0d-fb3b-8860-bfdb-961cdf8af28b/192152090067.png/600x600bb.jpg",
+        "release_date": "2000-04-01",
+        "duration_sec": "294.72",
+        "artist_genre": "funky house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/disco-funky-house-fever-algoriddim-djay/pl.a1e6dee9165e4eacb3b8ada4432cdbea",
+        "source_url": "https://music.apple.com/us/album/intro/1616792066?i=1616792067&uo=4",
+        "recording_id": "apple_music:1616792067",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "funky_house",
+        "artist": "Alan Braxe & Fred Falke",
+        "song": "Intro",
+        "recordingUrl": "https://music.apple.com/us/album/intro/1616792066?i=1616792067&uo=4",
+        "recordingId": "apple_music:1616792067",
+        "provider": "apple_music",
+        "appleTrackId": "1616792067",
+        "releaseTitle": "Running - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b8/5e/d5/b85ed5d8-abf1-87ac-4790-60ab921f61cf/mzaf_17486377648389574553.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/disco-funky-house-fever-algoriddim-djay/pl.a1e6dee9165e4eacb3b8ada4432cdbea",
+        "evidenceLabel": "Algoriddim djay · Disco & Funky House Fever: Algoriddim djay · Intro",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1616792066",
+        "appleArtistId": "15024706",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/intro/1616792066",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Alan Braxe & Fred Falke"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:02.515Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b8/5e/d5/b85ed5d8-abf1-87ac-4790-60ab921f61cf/mzaf_17486377648389574553.plus.aac.p.m4a",
+          "sha256": "bba2499dcbe1d6bdb95ae0e89e6dbd5cdd78e67077361dd5be83d67bd55e6fb4",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3ad67b59fb34d0a04a6f8c5e7dc1e49889b89dceba2bb7acbc92e406d8ebe755",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2180637840397024,
+          "checkedAt": "2026-12-18T04:59:02.515Z",
+          "recordingId": "apple_music:1616792067",
+          "artist": "Alan Braxe & Fred Falke",
+          "song": "Intro",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b8/5e/d5/b85ed5d8-abf1-87ac-4790-60ab921f61cf/mzaf_17486377648389574553.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "664285195d56b1425bddd30cab264a6ce8b3f00bf2567e1d8847e08983ecccb3",
+          "playbackRate": 3
+        },
+        "metadataSha256": "ac730cced22037801a5fb9bb05fd88399c39e92f3a5d38c0c871272f94563da1",
+        "playlist": {
+          "name": "Disco & Funky House Fever: Algoriddim djay",
+          "position": 44,
+          "url": "https://music.apple.com/us/song/intro/1616792067",
+          "observedAt": "2026-12-18T04:29:45.838Z",
+          "sha256": "d8af43293b4e744c6fb0bc5b7fc2de03971c27370c50ed67560fa68bd8e61176"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "funky_house",
+        "artist": "Discotron",
+        "song": "Sunshine",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/7d/34/c3/7d34c3ec-4ea9-0219-d195-80f7f621201d/mzaf_16876078144113185058.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/fe/ca/fc/fecafc42-627e-4c69-db59-d374767bfbd6/cover.jpg/600x600bb.jpg",
+        "release_date": "2022-07-01",
+        "duration_sec": "196.452",
+        "artist_genre": "funky house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/disco-funky-house-fever-algoriddim-djay/pl.a1e6dee9165e4eacb3b8ada4432cdbea",
+        "source_url": "https://music.apple.com/us/album/sunshine/1625821982?i=1625821983&uo=4",
+        "recording_id": "apple_music:1625821983",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "funky_house",
+        "artist": "Discotron",
+        "song": "Sunshine",
+        "recordingUrl": "https://music.apple.com/us/album/sunshine/1625821982?i=1625821983&uo=4",
+        "recordingId": "apple_music:1625821983",
+        "provider": "apple_music",
+        "appleTrackId": "1625821983",
+        "releaseTitle": "Sunshine - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/7d/34/c3/7d34c3ec-4ea9-0219-d195-80f7f621201d/mzaf_16876078144113185058.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/disco-funky-house-fever-algoriddim-djay/pl.a1e6dee9165e4eacb3b8ada4432cdbea",
+        "evidenceLabel": "Algoriddim djay · Disco & Funky House Fever: Algoriddim djay · Sunshine",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1625821982",
+        "appleArtistId": "379275178",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/sunshine/1625821982",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Discotron"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:42.461Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/7d/34/c3/7d34c3ec-4ea9-0219-d195-80f7f621201d/mzaf_16876078144113185058.plus.aac.p.m4a",
+          "sha256": "ff8707cb5a70536f609aa1b0dfb82c583286c1e863736df35a239b179bff64ed",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "dfe1309ff56818e5485f5f4fdee9c1f34c042afc322c4b6c19b139706d14b7e1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.22505005500563,
+          "checkedAt": "2026-12-18T04:58:42.461Z",
+          "recordingId": "apple_music:1625821983",
+          "artist": "Discotron",
+          "song": "Sunshine",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/7d/34/c3/7d34c3ec-4ea9-0219-d195-80f7f621201d/mzaf_16876078144113185058.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a58cbac92c331f093d6939288a2fb09feb355ecb77b3ccfa93608c5577ff2337",
+          "playbackRate": 3
+        },
+        "metadataSha256": "ac730cced22037801a5fb9bb05fd88399c39e92f3a5d38c0c871272f94563da1",
+        "playlist": {
+          "name": "Disco & Funky House Fever: Algoriddim djay",
+          "position": 9,
+          "url": "https://music.apple.com/us/song/sunshine/1625821983",
+          "observedAt": "2026-12-18T04:29:45.838Z",
+          "sha256": "d8af43293b4e744c6fb0bc5b7fc2de03971c27370c50ed67560fa68bd8e61176"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "funky_house",
+        "artist": "Twism, Tom Novy & Jeremy Juno",
+        "song": "You're Gonna Miss My Lovin'",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/ed/ee/78/edee787d-0e06-f0dd-9205-a2150644b21f/mzaf_16662977526703524940.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/dc/ce/94/dcce9419-c8cf-2dec-3fd8-9f1ac0e49e4d/cover.jpg/600x600bb.jpg",
+        "release_date": "2022-07-01",
+        "duration_sec": "353.5",
+        "artist_genre": "funky house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/disco-funky-house-fever-algoriddim-djay/pl.a1e6dee9165e4eacb3b8ada4432cdbea",
+        "source_url": "https://music.apple.com/us/album/youre-gonna-miss-my-lovin/1630390390?i=1630390393&uo=4",
+        "recording_id": "apple_music:1630390393",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "funky_house",
+        "artist": "Twism, Tom Novy & Jeremy Juno",
+        "song": "You're Gonna Miss My Lovin'",
+        "recordingUrl": "https://music.apple.com/us/album/youre-gonna-miss-my-lovin/1630390390?i=1630390393&uo=4",
+        "recordingId": "apple_music:1630390393",
+        "provider": "apple_music",
+        "appleTrackId": "1630390393",
+        "releaseTitle": "You're Gonna Miss My Lovin' - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/ed/ee/78/edee787d-0e06-f0dd-9205-a2150644b21f/mzaf_16662977526703524940.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/disco-funky-house-fever-algoriddim-djay/pl.a1e6dee9165e4eacb3b8ada4432cdbea",
+        "evidenceLabel": "Algoriddim djay · Disco & Funky House Fever: Algoriddim djay · You're Gonna Miss My Lovin'",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1630390390",
+        "appleArtistId": "407208429",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/youre-gonna-miss-my-lovin/1630390390",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Twism, Tom Novy & Jeremy Juno"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:57.799Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/ed/ee/78/edee787d-0e06-f0dd-9205-a2150644b21f/mzaf_16662977526703524940.plus.aac.p.m4a",
+          "sha256": "0bcae4297f35e517330c2398b50a5ca66cc3a54dd46575b82b25f54ac5b8c837",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "65063731bac4373a18a879f056aeae5e48790d86fafd1866e8bf71338a995f4b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1498130890099345,
+          "checkedAt": "2026-12-18T04:58:57.799Z",
+          "recordingId": "apple_music:1630390393",
+          "artist": "Twism, Tom Novy & Jeremy Juno",
+          "song": "You're Gonna Miss My Lovin'",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/ed/ee/78/edee787d-0e06-f0dd-9205-a2150644b21f/mzaf_16662977526703524940.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8c803c10e5e6f15dfa89ac45f5576aeb7773ac80f3b138f24c254fbbe7987bea",
+          "playbackRate": 3
+        },
+        "metadataSha256": "ac730cced22037801a5fb9bb05fd88399c39e92f3a5d38c0c871272f94563da1",
+        "playlist": {
+          "name": "Disco & Funky House Fever: Algoriddim djay",
+          "position": 17,
+          "url": "https://music.apple.com/us/song/youre-gonna-miss-my-lovin/1630390393",
+          "observedAt": "2026-12-18T04:29:45.838Z",
+          "sha256": "d8af43293b4e744c6fb0bc5b7fc2de03971c27370c50ed67560fa68bd8e61176"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "funky_house",
+        "artist": "Alex Preston",
+        "song": "Hunching",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/2b/7f/d3/2b7fd319-14a6-9c5f-2f36-b070811c051b/mzaf_9780929164244882976.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/15/48/c9/1548c9a4-0b72-1829-be5b-f38462e5fe37/5052075027630.png/600x600bb.jpg",
+        "release_date": "2022-09-02",
+        "duration_sec": "188.977",
+        "artist_genre": "funky house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/disco-funky-house-fever-algoriddim-djay/pl.a1e6dee9165e4eacb3b8ada4432cdbea",
+        "source_url": "https://music.apple.com/us/album/hunching/1639355503?i=1639355504&uo=4",
+        "recording_id": "apple_music:1639355504",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "funky_house",
+        "artist": "Alex Preston",
+        "song": "Hunching",
+        "recordingUrl": "https://music.apple.com/us/album/hunching/1639355503?i=1639355504&uo=4",
+        "recordingId": "apple_music:1639355504",
+        "provider": "apple_music",
+        "appleTrackId": "1639355504",
+        "releaseTitle": "Hunching - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/2b/7f/d3/2b7fd319-14a6-9c5f-2f36-b070811c051b/mzaf_9780929164244882976.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/disco-funky-house-fever-algoriddim-djay/pl.a1e6dee9165e4eacb3b8ada4432cdbea",
+        "evidenceLabel": "Algoriddim djay · Disco & Funky House Fever: Algoriddim djay · Hunching",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1639355503",
+        "appleArtistId": "445551134",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/hunching/1639355503",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Alex Preston"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:41.809Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/2b/7f/d3/2b7fd319-14a6-9c5f-2f36-b070811c051b/mzaf_9780929164244882976.plus.aac.p.m4a",
+          "sha256": "bd58724bfc8de5286bb25f30319d8d93d346bc9b8d177d9a9cc0a8a37f13d057",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "476b081ec4c324230feb91c21ed0241d045c49002ba99203e62219c30cc03b04",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.303490889018592,
+          "checkedAt": "2026-12-18T04:58:41.809Z",
+          "recordingId": "apple_music:1639355504",
+          "artist": "Alex Preston",
+          "song": "Hunching",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/2b/7f/d3/2b7fd319-14a6-9c5f-2f36-b070811c051b/mzaf_9780929164244882976.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ce63ff96e5b3caa8f1189f8cacf48827a917f41d4f3fbcca6d513d01f951c9c9",
+          "playbackRate": 3
+        },
+        "metadataSha256": "ac730cced22037801a5fb9bb05fd88399c39e92f3a5d38c0c871272f94563da1",
+        "playlist": {
+          "name": "Disco & Funky House Fever: Algoriddim djay",
+          "position": 10,
+          "url": "https://music.apple.com/us/song/hunching/1639355504",
+          "observedAt": "2026-12-18T04:29:45.838Z",
+          "sha256": "d8af43293b4e744c6fb0bc5b7fc2de03971c27370c50ed67560fa68bd8e61176"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "funky_house",
+        "artist": "Igor Gonya",
+        "song": "At One's Ease",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/07/15/4c/07154cd9-1902-7fb6-92e8-09e0ad7a68c0/mzaf_12916672339362961380.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/55/f2/8d/55f28d3d-ce20-d0f9-9840-07024873d01a/cover.jpg/600x600bb.jpg",
+        "release_date": "2022-11-18",
+        "duration_sec": "340.013",
+        "artist_genre": "funky house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/disco-funky-house-fever-algoriddim-djay/pl.a1e6dee9165e4eacb3b8ada4432cdbea",
+        "source_url": "https://music.apple.com/us/album/at-ones-ease/1660090446?i=1660090455&uo=4",
+        "recording_id": "apple_music:1660090455",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "funky_house",
+        "artist": "Igor Gonya",
+        "song": "At One's Ease",
+        "recordingUrl": "https://music.apple.com/us/album/at-ones-ease/1660090446?i=1660090455&uo=4",
+        "recordingId": "apple_music:1660090455",
+        "provider": "apple_music",
+        "appleTrackId": "1660090455",
+        "releaseTitle": "Dilettante",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/07/15/4c/07154cd9-1902-7fb6-92e8-09e0ad7a68c0/mzaf_12916672339362961380.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/disco-funky-house-fever-algoriddim-djay/pl.a1e6dee9165e4eacb3b8ada4432cdbea",
+        "evidenceLabel": "Algoriddim djay · Disco & Funky House Fever: Algoriddim djay · At One's Ease",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1660090446",
+        "appleArtistId": "818971923",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/at-ones-ease/1660090446",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Igor Gonya"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:44.305Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/07/15/4c/07154cd9-1902-7fb6-92e8-09e0ad7a68c0/mzaf_12916672339362961380.plus.aac.p.m4a",
+          "sha256": "096f1344ff4a66c642fd30fc95592b63d1ef4f73afa11a0b281e02a1e760dae3",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.016417,
+            "pcmBytes": 10589792
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ef2b9eade736680232ce69dc6ebda89dba182776010d54e120ff8d33f18b2e86",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3711890200210517,
+          "checkedAt": "2026-12-18T04:58:44.305Z",
+          "recordingId": "apple_music:1660090455",
+          "artist": "Igor Gonya",
+          "song": "At One's Ease",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/07/15/4c/07154cd9-1902-7fb6-92e8-09e0ad7a68c0/mzaf_12916672339362961380.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f7007539ba55574c00762e322efd70d854c98d93aa6669acbe58e00b751142eb",
+          "playbackRate": 3
+        },
+        "metadataSha256": "ac730cced22037801a5fb9bb05fd88399c39e92f3a5d38c0c871272f94563da1",
+        "playlist": {
+          "name": "Disco & Funky House Fever: Algoriddim djay",
+          "position": 19,
+          "url": "https://music.apple.com/us/song/at-ones-ease/1660090455",
+          "observedAt": "2026-12-18T04:29:45.838Z",
+          "sha256": "d8af43293b4e744c6fb0bc5b7fc2de03971c27370c50ed67560fa68bd8e61176"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "funky_house",
+        "artist": "The Coney Island Rhythm Band & Jerk Boy",
+        "song": "Dancing Down the Path",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/4a/e2/dc/4ae2dc95-27fe-e897-d50e-ba03751d0fb6/mzaf_16135665288599683478.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/57/46/a6/5746a6f7-934f-5ad4-2fd9-7bb110e5f2ee/cover.jpg/600x600bb.jpg",
+        "release_date": "2024-01-19",
+        "duration_sec": "381.172",
+        "artist_genre": "funky house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/disco-funky-house-fever-algoriddim-djay/pl.a1e6dee9165e4eacb3b8ada4432cdbea",
+        "source_url": "https://music.apple.com/us/album/dancing-down-the-path/1720873276?i=1720873428&uo=4",
+        "recording_id": "apple_music:1720873428",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "funky_house",
+        "artist": "The Coney Island Rhythm Band & Jerk Boy",
+        "song": "Dancing Down the Path",
+        "recordingUrl": "https://music.apple.com/us/album/dancing-down-the-path/1720873276?i=1720873428&uo=4",
+        "recordingId": "apple_music:1720873428",
+        "provider": "apple_music",
+        "appleTrackId": "1720873428",
+        "releaseTitle": "Dancing Down the Path - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/4a/e2/dc/4ae2dc95-27fe-e897-d50e-ba03751d0fb6/mzaf_16135665288599683478.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/disco-funky-house-fever-algoriddim-djay/pl.a1e6dee9165e4eacb3b8ada4432cdbea",
+        "evidenceLabel": "Algoriddim djay · Disco & Funky House Fever: Algoriddim djay · Dancing Down the Path",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1720873276",
+        "appleArtistId": "1720873427",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/dancing-down-the-path/1720873276",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "The Coney Island Rhythm Band & Jerk Boy"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:53.143Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/4a/e2/dc/4ae2dc95-27fe-e897-d50e-ba03751d0fb6/mzaf_16135665288599683478.plus.aac.p.m4a",
+          "sha256": "ace8ca7ba9e60d95f4b2b74f9a86930fb7e8edea4aa53d0f11c009ea40b9eb23",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.006984,
+            "pcmBytes": 10586464
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d03dd52cd3950ae33f81ca04e1622fd7c23cfe83809b04e8d74c9a278d1d774f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2638030320122122,
+          "checkedAt": "2026-12-18T04:58:53.143Z",
+          "recordingId": "apple_music:1720873428",
+          "artist": "The Coney Island Rhythm Band & Jerk Boy",
+          "song": "Dancing Down the Path",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/4a/e2/dc/4ae2dc95-27fe-e897-d50e-ba03751d0fb6/mzaf_16135665288599683478.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "327160c03943744f56226245111af8d1af2324dc46c70b6eb5de90bc2f008ccb",
+          "playbackRate": 3
+        },
+        "metadataSha256": "ac730cced22037801a5fb9bb05fd88399c39e92f3a5d38c0c871272f94563da1",
+        "playlist": {
+          "name": "Disco & Funky House Fever: Algoriddim djay",
+          "position": 29,
+          "url": "https://music.apple.com/us/song/dancing-down-the-path/1720873428",
+          "observedAt": "2026-12-18T04:29:45.838Z",
+          "sha256": "d8af43293b4e744c6fb0bc5b7fc2de03971c27370c50ed67560fa68bd8e61176"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "funky_house",
+        "artist": "T Markakis",
+        "song": "We Call It Music",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/ef/bd/43/efbd434e-d5e7-84f6-98b6-9ec7901223d0/mzaf_1796632703606307106.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/d9/3b/43/d93b4379-3c76-2aa2-a9fb-4816488b790a/5057272325572_cover.jpg/600x600bb.jpg",
+        "release_date": "2020-01-17",
+        "duration_sec": "444.59",
+        "artist_genre": "funky house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/disco-funky-house-fever-algoriddim-djay/pl.a1e6dee9165e4eacb3b8ada4432cdbea",
+        "source_url": "https://music.apple.com/us/album/we-call-it-music/1729240624?i=1729240625&uo=4",
+        "recording_id": "apple_music:1729240625",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "funky_house",
+        "artist": "T Markakis",
+        "song": "We Call It Music",
+        "recordingUrl": "https://music.apple.com/us/album/we-call-it-music/1729240624?i=1729240625&uo=4",
+        "recordingId": "apple_music:1729240625",
+        "provider": "apple_music",
+        "appleTrackId": "1729240625",
+        "releaseTitle": "We Call It Music - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/ef/bd/43/efbd434e-d5e7-84f6-98b6-9ec7901223d0/mzaf_1796632703606307106.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/disco-funky-house-fever-algoriddim-djay/pl.a1e6dee9165e4eacb3b8ada4432cdbea",
+        "evidenceLabel": "Algoriddim djay · Disco & Funky House Fever: Algoriddim djay · We Call It Music",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1729240624",
+        "appleArtistId": "962988349",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/we-call-it-music/1729240624",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "T Markakis"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:48.123Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/ef/bd/43/efbd434e-d5e7-84f6-98b6-9ec7901223d0/mzaf_1796632703606307106.plus.aac.p.m4a",
+          "sha256": "30c73345ee2b98e7d988a630ede5bd9300d1430ea8dc4a62fa6bcfe674fc1f85",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000998,
+            "pcmBytes": 10584352
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e707728f8568c3d484b99a971f09204e4fb7c194dd232dfbaca1d6f247d17220",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2251486299806675,
+          "checkedAt": "2026-12-18T04:58:48.123Z",
+          "recordingId": "apple_music:1729240625",
+          "artist": "T Markakis",
+          "song": "We Call It Music",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/ef/bd/43/efbd434e-d5e7-84f6-98b6-9ec7901223d0/mzaf_1796632703606307106.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5e169c710b3a466cc56df1759976f7d72d7ec5429b91fa5c44517c8289dc4084",
+          "playbackRate": 3
+        },
+        "metadataSha256": "ac730cced22037801a5fb9bb05fd88399c39e92f3a5d38c0c871272f94563da1",
+        "playlist": {
+          "name": "Disco & Funky House Fever: Algoriddim djay",
+          "position": 58,
+          "url": "https://music.apple.com/us/song/we-call-it-music/1729240625",
+          "observedAt": "2026-12-18T04:29:45.838Z",
+          "sha256": "d8af43293b4e744c6fb0bc5b7fc2de03971c27370c50ed67560fa68bd8e61176"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "funky_house",
+        "artist": "Ryan FZ",
+        "song": "Jammin N Pumpin",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/dc/98/6c/dc986c96-a6dd-52b1-6b85-7ae3e0d1f562/mzaf_16458871031232939616.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/a8/d2/18/a8d21895-5afe-a04c-17d9-84b76d83075f/5057272948634_cover.jpg/600x600bb.jpg",
+        "release_date": "2022-10-07",
+        "duration_sec": "284.16",
+        "artist_genre": "funky house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/disco-funky-house-fever-algoriddim-djay/pl.a1e6dee9165e4eacb3b8ada4432cdbea",
+        "source_url": "https://music.apple.com/us/album/jammin-n-pumpin/1729332031?i=1729332032&uo=4",
+        "recording_id": "apple_music:1729332032",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "funky_house",
+        "artist": "Ryan FZ",
+        "song": "Jammin N Pumpin",
+        "recordingUrl": "https://music.apple.com/us/album/jammin-n-pumpin/1729332031?i=1729332032&uo=4",
+        "recordingId": "apple_music:1729332032",
+        "provider": "apple_music",
+        "appleTrackId": "1729332032",
+        "releaseTitle": "Jammin N Pumpin - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/dc/98/6c/dc986c96-a6dd-52b1-6b85-7ae3e0d1f562/mzaf_16458871031232939616.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/disco-funky-house-fever-algoriddim-djay/pl.a1e6dee9165e4eacb3b8ada4432cdbea",
+        "evidenceLabel": "Algoriddim djay · Disco & Funky House Fever: Algoriddim djay · Jammin N Pumpin",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1729332031",
+        "appleArtistId": "1600119766",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/jammin-n-pumpin/1729332031",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ryan FZ"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:50.243Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/dc/98/6c/dc986c96-a6dd-52b1-6b85-7ae3e0d1f562/mzaf_16458871031232939616.plus.aac.p.m4a",
+          "sha256": "828d4123e9770aad31b8469f82590df4a28cef3229fd122ad407dedaecfa0929",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000907,
+            "pcmBytes": 10584320
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "36d42e8a861b2accc573290ecce1ae00b6a6a42488c319bcfeac927c15168f90",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2815379040029113,
+          "checkedAt": "2026-12-18T04:58:50.243Z",
+          "recordingId": "apple_music:1729332032",
+          "artist": "Ryan FZ",
+          "song": "Jammin N Pumpin",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/dc/98/6c/dc986c96-a6dd-52b1-6b85-7ae3e0d1f562/mzaf_16458871031232939616.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d207fdae4db2abc6852302b5f0062aa73cdc71ab4ae73aa9b7bc193e24fbaab7",
+          "playbackRate": 3
+        },
+        "metadataSha256": "ac730cced22037801a5fb9bb05fd88399c39e92f3a5d38c0c871272f94563da1",
+        "playlist": {
+          "name": "Disco & Funky House Fever: Algoriddim djay",
+          "position": 70,
+          "url": "https://music.apple.com/us/song/jammin-n-pumpin/1729332032",
+          "observedAt": "2026-12-18T04:29:45.838Z",
+          "sha256": "d8af43293b4e744c6fb0bc5b7fc2de03971c27370c50ed67560fa68bd8e61176"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "funky_house",
+        "artist": "The Funk Hunters & The Sponges",
+        "song": "I Like 2 Party",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/e9/36/ae/e936ae31-c29b-91c5-a814-02d406e4c7e8/mzaf_16180119880917881868.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/92/45/71/92457183-ec63-44e3-881a-d41f86b54d69/198391513381.jpg/600x600bb.jpg",
+        "release_date": "2024-04-12",
+        "duration_sec": "191.158",
+        "artist_genre": "funky house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/disco-funky-house-fever-algoriddim-djay/pl.a1e6dee9165e4eacb3b8ada4432cdbea",
+        "source_url": "https://music.apple.com/us/album/i-like-2-party/1736224437?i=1736224440&uo=4",
+        "recording_id": "apple_music:1736224440",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "funky_house",
+        "artist": "The Funk Hunters & The Sponges",
+        "song": "I Like 2 Party",
+        "recordingUrl": "https://music.apple.com/us/album/i-like-2-party/1736224437?i=1736224440&uo=4",
+        "recordingId": "apple_music:1736224440",
+        "provider": "apple_music",
+        "appleTrackId": "1736224440",
+        "releaseTitle": "I Like 2 Party - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/e9/36/ae/e936ae31-c29b-91c5-a814-02d406e4c7e8/mzaf_16180119880917881868.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/disco-funky-house-fever-algoriddim-djay/pl.a1e6dee9165e4eacb3b8ada4432cdbea",
+        "evidenceLabel": "Algoriddim djay · Disco & Funky House Fever: Algoriddim djay · I Like 2 Party",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1736224437",
+        "appleArtistId": "479307903",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/i-like-2-party/1736224437",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "The Funk Hunters & The Sponges"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:56.652Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/e9/36/ae/e936ae31-c29b-91c5-a814-02d406e4c7e8/mzaf_16180119880917881868.plus.aac.p.m4a",
+          "sha256": "1dec5c5addd1cdd5ce7bb1d0c6f1077ae863d3db05f5644727cc43d3de4b1c26",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.013991,
+            "pcmBytes": 10588936
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "56b02e6f95e04859ef29bb657c7532c771cc2a3d534eb7b0d2b84714b80498a9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.290778506007285,
+          "checkedAt": "2026-12-18T04:58:56.652Z",
+          "recordingId": "apple_music:1736224440",
+          "artist": "The Funk Hunters & The Sponges",
+          "song": "I Like 2 Party",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/e9/36/ae/e936ae31-c29b-91c5-a814-02d406e4c7e8/mzaf_16180119880917881868.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f24f741b270f3d0734092425a6723185870656452cdc85adc0dd38f6cd69f195",
+          "playbackRate": 3
+        },
+        "metadataSha256": "ac730cced22037801a5fb9bb05fd88399c39e92f3a5d38c0c871272f94563da1",
+        "playlist": {
+          "name": "Disco & Funky House Fever: Algoriddim djay",
+          "position": 76,
+          "url": "https://music.apple.com/us/song/i-like-2-party/1736224440",
+          "observedAt": "2026-12-18T04:29:45.838Z",
+          "sha256": "d8af43293b4e744c6fb0bc5b7fc2de03971c27370c50ed67560fa68bd8e61176"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "funky_house",
+        "artist": "Majestic, The Jammin Kid & Céline Dion",
+        "song": "Set My Heart On Fire (I'm Alive x And The Beat Goes On)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/53/52/eb/5352ebb5-42c4-5cae-86a9-5f12e5f277c3/mzaf_15677418692917957011.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/34/6d/79/346d793b-09ea-dd9e-5f73-48958f290f31/196872083361.jpg/600x600bb.jpg",
+        "release_date": "2024-05-03",
+        "duration_sec": "179.017",
+        "artist_genre": "funky house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/disco-funky-house-fever-algoriddim-djay/pl.a1e6dee9165e4eacb3b8ada4432cdbea",
+        "source_url": "https://music.apple.com/us/album/set-my-heart-on-fire-im-alive-x-and-the-beat-goes-on/1744020131?i=1744020136&uo=4",
+        "recording_id": "apple_music:1744020136",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "funky_house",
+        "artist": "Majestic, The Jammin Kid & Céline Dion",
+        "song": "Set My Heart On Fire (I'm Alive x And The Beat Goes On)",
+        "recordingUrl": "https://music.apple.com/us/album/set-my-heart-on-fire-im-alive-x-and-the-beat-goes-on/1744020131?i=1744020136&uo=4",
+        "recordingId": "apple_music:1744020136",
+        "provider": "apple_music",
+        "appleTrackId": "1744020136",
+        "releaseTitle": "Set My Heart On Fire (I'm Alive x And The Beat Goes On) - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/53/52/eb/5352ebb5-42c4-5cae-86a9-5f12e5f277c3/mzaf_15677418692917957011.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/disco-funky-house-fever-algoriddim-djay/pl.a1e6dee9165e4eacb3b8ada4432cdbea",
+        "evidenceLabel": "Algoriddim djay · Disco & Funky House Fever: Algoriddim djay · Set My Heart On Fire (I'm Alive x And The Beat Goes On)",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1744020131",
+        "appleArtistId": "1125558247",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/set-my-heart-on-fire-im-alive-x-and-the-beat-goes-on/1744020131",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Majestic, The Jammin Kid & Céline Dion"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:59.081Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/53/52/eb/5352ebb5-42c4-5cae-86a9-5f12e5f277c3/mzaf_15677418692917957011.plus.aac.p.m4a",
+          "sha256": "3e7d856d12c4cc1a4b2ae006fab384ff84032483378537260ab7ddd563092936",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.01898,
+            "pcmBytes": 10590696
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b1e54843cdf248be7f4a562f4affc69266317e415aa2fed79b6d5045590f4026",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.143538105019558,
+          "checkedAt": "2026-12-18T04:58:59.081Z",
+          "recordingId": "apple_music:1744020136",
+          "artist": "Majestic, The Jammin Kid & Céline Dion",
+          "song": "Set My Heart On Fire (I'm Alive x And The Beat Goes On)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/53/52/eb/5352ebb5-42c4-5cae-86a9-5f12e5f277c3/mzaf_15677418692917957011.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "fa0cd0e15fa368791bfdea6a14849d579ae1b33bac86f5f539ebf58f3d9f9884",
+          "playbackRate": 3
+        },
+        "metadataSha256": "ac730cced22037801a5fb9bb05fd88399c39e92f3a5d38c0c871272f94563da1",
+        "playlist": {
+          "name": "Disco & Funky House Fever: Algoriddim djay",
+          "position": 52,
+          "url": "https://music.apple.com/us/song/set-my-heart-on-fire-im-alive-x-and-the-beat-goes-on/1744020136",
+          "observedAt": "2026-12-18T04:29:45.838Z",
+          "sha256": "d8af43293b4e744c6fb0bc5b7fc2de03971c27370c50ed67560fa68bd8e61176"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "funky_house",
+        "artist": "DE SOFFER & Yann Muller",
+        "song": "Mas Que Nada",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/23/ea/1e/23ea1e60-d857-fb09-867f-9450f987ff52/mzaf_12525943077572798958.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/24/60/fc/2460fcf8-bd2c-b877-37e5-8439874d422f/5063501324605_cover.jpg/600x600bb.jpg",
+        "release_date": "2019-08-02",
+        "duration_sec": "166.23",
+        "artist_genre": "funky house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/disco-funky-house-fever-algoriddim-djay/pl.a1e6dee9165e4eacb3b8ada4432cdbea",
+        "source_url": "https://music.apple.com/us/album/mas-que-nada/1744417085?i=1744417086&uo=4",
+        "recording_id": "apple_music:1744417086",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "funky_house",
+        "artist": "DE SOFFER & Yann Muller",
+        "song": "Mas Que Nada",
+        "recordingUrl": "https://music.apple.com/us/album/mas-que-nada/1744417085?i=1744417086&uo=4",
+        "recordingId": "apple_music:1744417086",
+        "provider": "apple_music",
+        "appleTrackId": "1744417086",
+        "releaseTitle": "Mas Que Nada - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/23/ea/1e/23ea1e60-d857-fb09-867f-9450f987ff52/mzaf_12525943077572798958.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/disco-funky-house-fever-algoriddim-djay/pl.a1e6dee9165e4eacb3b8ada4432cdbea",
+        "evidenceLabel": "Algoriddim djay · Disco & Funky House Fever: Algoriddim djay · Mas Que Nada",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1744417085",
+        "appleArtistId": "1731958649",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/mas-que-nada/1744417085",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DE SOFFER & Yann Muller"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:52.158Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/23/ea/1e/23ea1e60-d857-fb09-867f-9450f987ff52/mzaf_12525943077572798958.plus.aac.p.m4a",
+          "sha256": "776ad9d45f150c724eb86999a509c6c60c7f07334397566c2117450e7e34b8c1",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a553d45307e7d4393db8cdc52c54db6fc2c249123e80bd80aebcd95add2266be",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.38575616703393,
+          "checkedAt": "2026-12-18T04:58:52.158Z",
+          "recordingId": "apple_music:1744417086",
+          "artist": "DE SOFFER & Yann Muller",
+          "song": "Mas Que Nada",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/23/ea/1e/23ea1e60-d857-fb09-867f-9450f987ff52/mzaf_12525943077572798958.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8efa971dd0fc412fa34905619738173ba0c45fc4f41e0b36848aa61818b204d0",
+          "playbackRate": 3
+        },
+        "metadataSha256": "ac730cced22037801a5fb9bb05fd88399c39e92f3a5d38c0c871272f94563da1",
+        "playlist": {
+          "name": "Disco & Funky House Fever: Algoriddim djay",
+          "position": 7,
+          "url": "https://music.apple.com/us/song/mas-que-nada/1744417086",
+          "observedAt": "2026-12-18T04:29:45.838Z",
+          "sha256": "d8af43293b4e744c6fb0bc5b7fc2de03971c27370c50ed67560fa68bd8e61176"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "funky_house",
+        "artist": "Babert",
+        "song": "Jump",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4b/58/00/4b580095-3caa-12bf-9436-7cbc42a9f528/mzaf_14721542678341865100.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/85/44/1e/85441ec0-15ee-1a45-af78-9d279effed5c/4065328463599.png/600x600bb.jpg",
+        "release_date": "2024-07-05",
+        "duration_sec": "234.24",
+        "artist_genre": "funky house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/disco-funky-house-fever-algoriddim-djay/pl.a1e6dee9165e4eacb3b8ada4432cdbea",
+        "source_url": "https://music.apple.com/us/album/jump/1753670553?i=1753670555&uo=4",
+        "recording_id": "apple_music:1753670555",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "funky_house",
+        "artist": "Babert",
+        "song": "Jump",
+        "recordingUrl": "https://music.apple.com/us/album/jump/1753670553?i=1753670555&uo=4",
+        "recordingId": "apple_music:1753670555",
+        "provider": "apple_music",
+        "appleTrackId": "1753670555",
+        "releaseTitle": "Jump - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4b/58/00/4b580095-3caa-12bf-9436-7cbc42a9f528/mzaf_14721542678341865100.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/disco-funky-house-fever-algoriddim-djay/pl.a1e6dee9165e4eacb3b8ada4432cdbea",
+        "evidenceLabel": "Algoriddim djay · Disco & Funky House Fever: Algoriddim djay · Jump",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1753670553",
+        "appleArtistId": "316353358",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/jump/1753670553",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Babert"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:41.486Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4b/58/00/4b580095-3caa-12bf-9436-7cbc42a9f528/mzaf_14721542678341865100.plus.aac.p.m4a",
+          "sha256": "70fa0359d275a27ce6e060e00ee5c0e873564b4025d86610160bdc024752e899",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.014512,
+            "pcmBytes": 10589120
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bc34b040f517d746df89aa067ae98c1dafbe640b0f2d4bfe6a1d387b42eda617",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3549425249786093,
+          "checkedAt": "2026-12-18T04:58:41.486Z",
+          "recordingId": "apple_music:1753670555",
+          "artist": "Babert",
+          "song": "Jump",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4b/58/00/4b580095-3caa-12bf-9436-7cbc42a9f528/mzaf_14721542678341865100.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e92024f065dd24fea50c325c96173e722284556df59d83229bdaea3af5de50ef",
+          "playbackRate": 3
+        },
+        "metadataSha256": "ac730cced22037801a5fb9bb05fd88399c39e92f3a5d38c0c871272f94563da1",
+        "playlist": {
+          "name": "Disco & Funky House Fever: Algoriddim djay",
+          "position": 5,
+          "url": "https://music.apple.com/us/song/jump/1753670555",
+          "observedAt": "2026-12-18T04:29:45.838Z",
+          "sha256": "d8af43293b4e744c6fb0bc5b7fc2de03971c27370c50ed67560fa68bd8e61176"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "funky_house",
+        "artist": "Inland Knights",
+        "song": "Believe",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7e/2e/3c/7e2e3cef-eb98-7b82-b9db-2d722350e8e7/mzaf_6275850724533758727.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/44/61/e2/4461e2f5-1ae2-0a8a-7934-ae13e21b2ec5/5060084070912.jpg/600x600bb.jpg",
+        "release_date": "1999-12-01",
+        "duration_sec": "360.387",
+        "artist_genre": "funky house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/over-you/1836164294?i=1836164297&uo=4",
+        "source_url": "https://music.apple.com/us/album/believe/1836164294?i=1836164298&uo=4",
+        "recording_id": "apple_music:1836164298",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "funky_house",
+        "artist": "Inland Knights",
+        "song": "Believe",
+        "recordingUrl": "https://music.apple.com/us/album/believe/1836164294?i=1836164298&uo=4",
+        "recordingId": "apple_music:1836164298",
+        "provider": "apple_music",
+        "appleTrackId": "1836164298",
+        "releaseTitle": "Filter Interference - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7e/2e/3c/7e2e3cef-eb98-7b82-b9db-2d722350e8e7/mzaf_6275850724533758727.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/over-you/1836164294?i=1836164297&uo=4",
+        "evidenceLabel": "Filter Interference - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1836164294",
+        "appleArtistId": "6924277",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/believe/1836164294",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Inland Knights"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:31:21.623Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7e/2e/3c/7e2e3cef-eb98-7b82-b9db-2d722350e8e7/mzaf_6275850724533758727.plus.aac.p.m4a",
+          "sha256": "2d1c12ed0833a3f9b12b2bc58f45c8a1ade408c8151030c09f98ea0c0ea0b793",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8a3132d8fad68d24d077ae37e997e4aa626542b184ab04050086023f910d77cc",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3939163000227617,
+          "checkedAt": "2026-12-18T04:31:21.623Z",
+          "recordingId": "apple_music:1836164298",
+          "artist": "Inland Knights",
+          "song": "Believe",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7e/2e/3c/7e2e3cef-eb98-7b82-b9db-2d722350e8e7/mzaf_6275850724533758727.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4b39a4fa0e11767c39090bceac29c93ea29f03babe662b1721d513fcbde32538",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d68f9ff810c0312ecd82117fc78ba856bb7a0ca451e8784dbb192a4ca0307ee7",
+        "anchorRecordingId": "apple_music:1836164297",
+        "anchorArtistName": "Inland Knights",
+        "anchorTrackName": "Over You"
+      }
+    },
+    {
+      "row": {
+        "style": "funky_house",
+        "artist": "Block & Crown",
+        "song": "Tonight",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/41/28/04/4128045a-8642-022d-4692-d058668d2ae5/mzaf_15824326549337566988.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/36/a8/0e/36a80eac-a282-ca95-c26e-45322fcc0e4c/150938.jpg/600x600bb.jpg",
+        "release_date": "2020-05-15",
+        "duration_sec": "301.44",
+        "artist_genre": "funky house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/disco-funky-house-fever-algoriddim-djay/pl.a1e6dee9165e4eacb3b8ada4432cdbea",
+        "source_url": "https://music.apple.com/us/album/tonight/1869694174?i=1869694177&uo=4",
+        "recording_id": "apple_music:1869694177",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "funky_house",
+        "artist": "Block & Crown",
+        "song": "Tonight",
+        "recordingUrl": "https://music.apple.com/us/album/tonight/1869694174?i=1869694177&uo=4",
+        "recordingId": "apple_music:1869694177",
+        "provider": "apple_music",
+        "appleTrackId": "1869694177",
+        "releaseTitle": "Tonight - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/41/28/04/4128045a-8642-022d-4692-d058668d2ae5/mzaf_15824326549337566988.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/disco-funky-house-fever-algoriddim-djay/pl.a1e6dee9165e4eacb3b8ada4432cdbea",
+        "evidenceLabel": "Algoriddim djay · Disco & Funky House Fever: Algoriddim djay · Tonight",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1869694174",
+        "appleArtistId": "322111319",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/tonight/1869694174",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Block & Crown"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:56.224Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/41/28/04/4128045a-8642-022d-4692-d058668d2ae5/mzaf_15824326549337566988.plus.aac.p.m4a",
+          "sha256": "242667c8db5318a636500a1ef9b65e6bee1b5049e7420b7ba37f98e9281d6c81",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7662cd03101a06324abbc57b8a22389d6aa98e472ee7cc9e1b6dd2d8c0fd282d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2767909860205497,
+          "checkedAt": "2026-12-18T04:58:56.224Z",
+          "recordingId": "apple_music:1869694177",
+          "artist": "Block & Crown",
+          "song": "Tonight",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/41/28/04/4128045a-8642-022d-4692-d058668d2ae5/mzaf_15824326549337566988.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f504c027cd4bdf645bf2b6a64e2b3ef023e29e319407d20476d8559ab839f0f2",
+          "playbackRate": 3
+        },
+        "metadataSha256": "ac730cced22037801a5fb9bb05fd88399c39e92f3a5d38c0c871272f94563da1",
+        "playlist": {
+          "name": "Disco & Funky House Fever: Algoriddim djay",
+          "position": 59,
+          "url": "https://music.apple.com/us/song/tonight/1869694177",
+          "observedAt": "2026-12-18T04:29:45.838Z",
+          "sha256": "d8af43293b4e744c6fb0bc5b7fc2de03971c27370c50ed67560fa68bd8e61176"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "funky_house",
+        "artist": "Junior Jack",
+        "song": "The Roots",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f7/22/6a/f7226a04-87f0-59c5-7146-a4ae245e12f9/mzaf_12731432408008984785.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a0/50/af/a050afab-3c0f-52b3-a037-30e2160c73a1/5414939284373_cover.jpg/600x600bb.jpg",
+        "release_date": "2004-02-09",
+        "duration_sec": "265.0",
+        "artist_genre": "funky house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/thrill-me/555146422?i=555146658&uo=4",
+        "source_url": "https://music.apple.com/gb/album/the-roots/555146422?i=555146653&uo=4",
+        "recording_id": "apple_music:555146653",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "funky_house",
+        "artist": "Junior Jack",
+        "song": "The Roots",
+        "recordingUrl": "https://music.apple.com/gb/album/the-roots/555146422?i=555146653&uo=4",
+        "recordingId": "apple_music:555146653",
+        "provider": "apple_music",
+        "appleTrackId": "555146653",
+        "releaseTitle": "Trust It",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f7/22/6a/f7226a04-87f0-59c5-7146-a4ae245e12f9/mzaf_12731432408008984785.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/thrill-me/555146422?i=555146658&uo=4",
+        "evidenceLabel": "Trust It",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "555146422",
+        "appleArtistId": "16596533",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/the-roots/555146422",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Junior Jack"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:28:50.905Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f7/22/6a/f7226a04-87f0-59c5-7146-a4ae245e12f9/mzaf_12731432408008984785.plus.aac.p.m4a",
+          "sha256": "0a2e5d912573fc398a9c86addda4e39de43fd97d8c7c0d281725afeb9e3ebc1f",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f3c4fa5a22629cd0578875c54ab827577e7f86d35fbcca60b3cf01abbb46ceb9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2094737293318287,
+          "checkedAt": "2026-12-18T04:28:50.905Z",
+          "recordingId": "apple_music:555146653",
+          "artist": "Junior Jack",
+          "song": "The Roots",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f7/22/6a/f7226a04-87f0-59c5-7146-a4ae245e12f9/mzaf_12731432408008984785.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "06a4b37b0e60a538133ffa2e0dc198f015dedd80c41e356164c5976f008fcb3e",
+          "playbackRate": 2
+        },
+        "metadataSha256": "db0403219fd5a5cb01b5905b19c3512e2b467641effc9b8dc85159f7ea302cef",
+        "anchorRecordingId": "apple_music:555146658",
+        "anchorArtistName": "Junior Jack",
+        "anchorTrackName": "Thrill Me"
+      }
+    },
+    {
+      "row": {
+        "style": "funky_house",
+        "artist": "Junior Jack",
+        "song": "Alone",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0e/a9/ea/0ea9eabb-e3d2-94b7-38f7-b6dec7364ebd/mzaf_1840294855270174429.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a0/50/af/a050afab-3c0f-52b3-a037-30e2160c73a1/5414939284373_cover.jpg/600x600bb.jpg",
+        "release_date": "2004-02-09",
+        "duration_sec": "324.693",
+        "artist_genre": "funky house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/thrill-me/555146422?i=555146658&uo=4",
+        "source_url": "https://music.apple.com/gb/album/alone/555146422?i=555146654&uo=4",
+        "recording_id": "apple_music:555146654",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "funky_house",
+        "artist": "Junior Jack",
+        "song": "Alone",
+        "recordingUrl": "https://music.apple.com/gb/album/alone/555146422?i=555146654&uo=4",
+        "recordingId": "apple_music:555146654",
+        "provider": "apple_music",
+        "appleTrackId": "555146654",
+        "releaseTitle": "Trust It",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0e/a9/ea/0ea9eabb-e3d2-94b7-38f7-b6dec7364ebd/mzaf_1840294855270174429.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/thrill-me/555146422?i=555146658&uo=4",
+        "evidenceLabel": "Trust It",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "555146422",
+        "appleArtistId": "16596533",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/alone/555146422",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Junior Jack"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:00:00.334Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0e/a9/ea/0ea9eabb-e3d2-94b7-38f7-b6dec7364ebd/mzaf_1840294855270174429.plus.aac.p.m4a",
+          "sha256": "b94fa593d216ab83253d7752ad5b8b462fd79588661210075bf677f6df40ae7d",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f3c4fa5a22629cd0578875c54ab827577e7f86d35fbcca60b3cf01abbb46ceb9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.229636366002237,
+          "checkedAt": "2026-12-18T05:00:00.334Z",
+          "recordingId": "apple_music:555146654",
+          "artist": "Junior Jack",
+          "song": "Alone",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0e/a9/ea/0ea9eabb-e3d2-94b7-38f7-b6dec7364ebd/mzaf_1840294855270174429.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4a7537de2a25453293e7140d83e099427967a802268cc67c59995126f333b146",
+          "playbackRate": 3
+        },
+        "metadataSha256": "db0403219fd5a5cb01b5905b19c3512e2b467641effc9b8dc85159f7ea302cef",
+        "anchorRecordingId": "apple_music:555146658",
+        "anchorArtistName": "Junior Jack",
+        "anchorTrackName": "Thrill Me"
+      }
+    },
+    {
+      "row": {
+        "style": "funky_house",
+        "artist": "Junior Jack",
+        "song": "Hola",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/86/67/58/866758df-05e0-3fa2-3be9-6208ef10880d/mzaf_13902196786734932010.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a0/50/af/a050afab-3c0f-52b3-a037-30e2160c73a1/5414939284373_cover.jpg/600x600bb.jpg",
+        "release_date": "2004-02-09",
+        "duration_sec": "252.107",
+        "artist_genre": "funky house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/thrill-me/555146422?i=555146658&uo=4",
+        "source_url": "https://music.apple.com/gb/album/hola/555146422?i=555146655&uo=4",
+        "recording_id": "apple_music:555146655",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "funky_house",
+        "artist": "Junior Jack",
+        "song": "Hola",
+        "recordingUrl": "https://music.apple.com/gb/album/hola/555146422?i=555146655&uo=4",
+        "recordingId": "apple_music:555146655",
+        "provider": "apple_music",
+        "appleTrackId": "555146655",
+        "releaseTitle": "Trust It",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/86/67/58/866758df-05e0-3fa2-3be9-6208ef10880d/mzaf_13902196786734932010.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/thrill-me/555146422?i=555146658&uo=4",
+        "evidenceLabel": "Trust It",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "555146422",
+        "appleArtistId": "16596533",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/hola/555146422",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Junior Jack"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:03:44.228Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/86/67/58/866758df-05e0-3fa2-3be9-6208ef10880d/mzaf_13902196786734932010.plus.aac.p.m4a",
+          "sha256": "4a4ba64e43a182486938443b74ed8c0940b60cd8492c0352a12f91bec9311028",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f3c4fa5a22629cd0578875c54ab827577e7f86d35fbcca60b3cf01abbb46ceb9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3246278450130458,
+          "checkedAt": "2026-12-18T05:03:44.228Z",
+          "recordingId": "apple_music:555146655",
+          "artist": "Junior Jack",
+          "song": "Hola",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/86/67/58/866758df-05e0-3fa2-3be9-6208ef10880d/mzaf_13902196786734932010.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "620d665ae9fca6ae1bfea7633da768ca1eb8c166290659162ec4719b6631bd5e",
+          "playbackRate": 3
+        },
+        "metadataSha256": "db0403219fd5a5cb01b5905b19c3512e2b467641effc9b8dc85159f7ea302cef",
+        "anchorRecordingId": "apple_music:555146658",
+        "anchorArtistName": "Junior Jack",
+        "anchorTrackName": "Thrill Me"
+      }
+    },
+    {
+      "row": {
+        "style": "funky_house",
+        "artist": "Junior Jack",
+        "song": "Luv 2 U",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3f/bd/5d/3fbd5ddf-53a4-92c1-2b40-20611d687266/mzaf_3546601965007150836.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a0/50/af/a050afab-3c0f-52b3-a037-30e2160c73a1/5414939284373_cover.jpg/600x600bb.jpg",
+        "release_date": "2004-02-09",
+        "duration_sec": "381.373",
+        "artist_genre": "funky house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/thrill-me/555146422?i=555146658&uo=4",
+        "source_url": "https://music.apple.com/gb/album/luv-2-u/555146422?i=555146657&uo=4",
+        "recording_id": "apple_music:555146657",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "funky_house",
+        "artist": "Junior Jack",
+        "song": "Luv 2 U",
+        "recordingUrl": "https://music.apple.com/gb/album/luv-2-u/555146422?i=555146657&uo=4",
+        "recordingId": "apple_music:555146657",
+        "provider": "apple_music",
+        "appleTrackId": "555146657",
+        "releaseTitle": "Trust It",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3f/bd/5d/3fbd5ddf-53a4-92c1-2b40-20611d687266/mzaf_3546601965007150836.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/thrill-me/555146422?i=555146658&uo=4",
+        "evidenceLabel": "Trust It",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "555146422",
+        "appleArtistId": "16596533",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/luv-2-u/555146422",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Junior Jack"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:07:38.871Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3f/bd/5d/3fbd5ddf-53a4-92c1-2b40-20611d687266/mzaf_3546601965007150836.plus.aac.p.m4a",
+          "sha256": "32d2220002616d2697b4e16d68bd6afe8418fafccb32180808c319f70f63e50e",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f3c4fa5a22629cd0578875c54ab827577e7f86d35fbcca60b3cf01abbb46ceb9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3204834450078735,
+          "checkedAt": "2026-12-18T05:07:38.871Z",
+          "recordingId": "apple_music:555146657",
+          "artist": "Junior Jack",
+          "song": "Luv 2 U",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3f/bd/5d/3fbd5ddf-53a4-92c1-2b40-20611d687266/mzaf_3546601965007150836.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8beb3de8e110851f8294ffc373fe9c5a249263df098f867da1259c38ab0e45b7",
+          "playbackRate": 3
+        },
+        "metadataSha256": "db0403219fd5a5cb01b5905b19c3512e2b467641effc9b8dc85159f7ea302cef",
+        "anchorRecordingId": "apple_music:555146658",
+        "anchorArtistName": "Junior Jack",
+        "anchorTrackName": "Thrill Me"
+      }
+    },
+    {
+      "row": {
+        "style": "funky_house",
+        "artist": "Junior Jack",
+        "song": "Depression",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4d/5c/1e/4d5c1e13-c37e-e2f8-733b-5ad7fd0f2382/mzaf_1797229014198912590.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a0/50/af/a050afab-3c0f-52b3-a037-30e2160c73a1/5414939284373_cover.jpg/600x600bb.jpg",
+        "release_date": "2004-02-09",
+        "duration_sec": "318.56",
+        "artist_genre": "funky house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/thrill-me/555146422?i=555146658&uo=4",
+        "source_url": "https://music.apple.com/gb/album/depression/555146422?i=555146659&uo=4",
+        "recording_id": "apple_music:555146659",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "funky_house",
+        "artist": "Junior Jack",
+        "song": "Depression",
+        "recordingUrl": "https://music.apple.com/gb/album/depression/555146422?i=555146659&uo=4",
+        "recordingId": "apple_music:555146659",
+        "provider": "apple_music",
+        "appleTrackId": "555146659",
+        "releaseTitle": "Trust It",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4d/5c/1e/4d5c1e13-c37e-e2f8-733b-5ad7fd0f2382/mzaf_1797229014198912590.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/thrill-me/555146422?i=555146658&uo=4",
+        "evidenceLabel": "Trust It",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "555146422",
+        "appleArtistId": "16596533",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/depression/555146422",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Junior Jack"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:12:02.037Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4d/5c/1e/4d5c1e13-c37e-e2f8-733b-5ad7fd0f2382/mzaf_1797229014198912590.plus.aac.p.m4a",
+          "sha256": "0b6b5c641ac62624fc7ccfa7589a3eb6c283277f60c99af8822309ab39ab9692",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f3c4fa5a22629cd0578875c54ab827577e7f86d35fbcca60b3cf01abbb46ceb9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.374175240984917,
+          "checkedAt": "2026-12-18T05:12:02.037Z",
+          "recordingId": "apple_music:555146659",
+          "artist": "Junior Jack",
+          "song": "Depression",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4d/5c/1e/4d5c1e13-c37e-e2f8-733b-5ad7fd0f2382/mzaf_1797229014198912590.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "89c678062602a88c14b9e2c5d91445c182d04872b01ef5b2962ff350ab828317",
+          "playbackRate": 3
+        },
+        "metadataSha256": "db0403219fd5a5cb01b5905b19c3512e2b467641effc9b8dc85159f7ea302cef",
+        "anchorRecordingId": "apple_music:555146658",
+        "anchorArtistName": "Junior Jack",
+        "anchorTrackName": "Thrill Me"
+      }
+    },
+    {
+      "row": {
+        "style": "funky_house",
+        "artist": "Junior Jack",
+        "song": "Do It",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9d/80/d0/9d80d069-c93a-6cfb-87eb-fcf36d1f79f6/mzaf_6508419408216664375.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a0/50/af/a050afab-3c0f-52b3-a037-30e2160c73a1/5414939284373_cover.jpg/600x600bb.jpg",
+        "release_date": "2004-02-09",
+        "duration_sec": "229.507",
+        "artist_genre": "funky house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/thrill-me/555146422?i=555146658&uo=4",
+        "source_url": "https://music.apple.com/gb/album/do-it/555146422?i=555146660&uo=4",
+        "recording_id": "apple_music:555146660",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "funky_house",
+        "artist": "Junior Jack",
+        "song": "Do It",
+        "recordingUrl": "https://music.apple.com/gb/album/do-it/555146422?i=555146660&uo=4",
+        "recordingId": "apple_music:555146660",
+        "provider": "apple_music",
+        "appleTrackId": "555146660",
+        "releaseTitle": "Trust It",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9d/80/d0/9d80d069-c93a-6cfb-87eb-fcf36d1f79f6/mzaf_6508419408216664375.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/thrill-me/555146422?i=555146658&uo=4",
+        "evidenceLabel": "Trust It",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "555146422",
+        "appleArtistId": "16596533",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/do-it/555146422",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Junior Jack"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:14:17.361Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9d/80/d0/9d80d069-c93a-6cfb-87eb-fcf36d1f79f6/mzaf_6508419408216664375.plus.aac.p.m4a",
+          "sha256": "3239167941457efa95abcfe7f743a18b95e93cc065f4deb17abf0894bd605fc2",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f3c4fa5a22629cd0578875c54ab827577e7f86d35fbcca60b3cf01abbb46ceb9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2794147369961535,
+          "checkedAt": "2026-12-18T05:14:17.361Z",
+          "recordingId": "apple_music:555146660",
+          "artist": "Junior Jack",
+          "song": "Do It",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9d/80/d0/9d80d069-c93a-6cfb-87eb-fcf36d1f79f6/mzaf_6508419408216664375.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6803476827f75a6ec6b8866faeaf99bec6446f14e94be48417c1d1881a17f210",
+          "playbackRate": 3
+        },
+        "metadataSha256": "db0403219fd5a5cb01b5905b19c3512e2b467641effc9b8dc85159f7ea302cef",
+        "anchorRecordingId": "apple_music:555146658",
+        "anchorArtistName": "Junior Jack",
+        "anchorTrackName": "Thrill Me"
+      }
+    },
+    {
+      "row": {
+        "style": "funky_house",
+        "artist": "Madison Avenue",
+        "song": "Don't Call Me Baby",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6d/1b/08/6d1b08ee-0655-e47b-9b76-1de96bad8236/mzaf_17240771125826275234.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/97/63/3c/97633c66-86d2-418d-86e0-967379a721a5/8718522618840.png/600x600bb.jpg",
+        "release_date": "1999-01-01",
+        "duration_sec": "228.14",
+        "artist_genre": "funky house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/disco-funky-house-fever-algoriddim-djay/pl.a1e6dee9165e4eacb3b8ada4432cdbea",
+        "source_url": "https://music.apple.com/us/album/dont-call-me-baby/6783323855?i=6783323860&uo=4",
+        "recording_id": "apple_music:6783323860",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "funky_house",
+        "artist": "Madison Avenue",
+        "song": "Don't Call Me Baby",
+        "recordingUrl": "https://music.apple.com/us/album/dont-call-me-baby/6783323855?i=6783323860&uo=4",
+        "recordingId": "apple_music:6783323860",
+        "provider": "apple_music",
+        "appleTrackId": "6783323860",
+        "releaseTitle": "Polyester Embassy",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6d/1b/08/6d1b08ee-0655-e47b-9b76-1de96bad8236/mzaf_17240771125826275234.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/disco-funky-house-fever-algoriddim-djay/pl.a1e6dee9165e4eacb3b8ada4432cdbea",
+        "evidenceLabel": "Algoriddim djay · Disco & Funky House Fever: Algoriddim djay · Don't Call Me Baby",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6783323855",
+        "appleArtistId": "894093",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/dont-call-me-baby/6783323855",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Madison Avenue"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:47.070Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6d/1b/08/6d1b08ee-0655-e47b-9b76-1de96bad8236/mzaf_17240771125826275234.plus.aac.p.m4a",
+          "sha256": "25a5ec63d6b0807f6d3fff661151b2b2e46f4ac14428fb7b4da7fc01736e4525",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.009796,
+            "pcmBytes": 10587456
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c5974957feb966175f319112a6f5ea372485853feec11b218170815a2703d429",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2003187530002384,
+          "checkedAt": "2026-12-18T04:58:47.070Z",
+          "recordingId": "apple_music:6783323860",
+          "artist": "Madison Avenue",
+          "song": "Don't Call Me Baby",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6d/1b/08/6d1b08ee-0655-e47b-9b76-1de96bad8236/mzaf_17240771125826275234.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e86d7d2afcd0b3b0e5e77763e49dbe20f07f58a7692f1360daa0b297a6a9e3cc",
+          "playbackRate": 3
+        },
+        "metadataSha256": "ac730cced22037801a5fb9bb05fd88399c39e92f3a5d38c0c871272f94563da1",
+        "playlist": {
+          "name": "Disco & Funky House Fever: Algoriddim djay",
+          "position": 36,
+          "url": "https://music.apple.com/us/song/dont-call-me-baby/6783323860",
+          "observedAt": "2026-12-18T04:29:45.838Z",
+          "sha256": "d8af43293b4e744c6fb0bc5b7fc2de03971c27370c50ed67560fa68bd8e61176"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "funky_house",
+        "artist": "Roman Gnezdilov",
+        "song": "Lux",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/16/f0/83/16f083bc-f4be-61f0-22e1-320d2c7af18a/mzaf_2214672891128299180.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c4/36/5c/c4365c08-94fb-ee7a-767f-c683e4294034/4631165376257_cover.jpg/600x600bb.jpg",
+        "release_date": "2024-02-29",
+        "duration_sec": "134.118",
+        "artist_genre": "funky house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/lux/6847027347",
+        "source_url": "https://music.apple.com/us/album/lux/6847027347?i=6847027561&uo=4",
+        "recording_id": "apple_music:6847027561",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "funky_house",
+        "artist": "Roman Gnezdilov",
+        "song": "Lux",
+        "recordingUrl": "https://music.apple.com/us/album/lux/6847027347?i=6847027561&uo=4",
+        "recordingId": "apple_music:6847027561",
+        "provider": "apple_music",
+        "appleTrackId": "6847027561",
+        "releaseTitle": "Funky House",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/16/f0/83/16f083bc-f4be-61f0-22e1-320d2c7af18a/mzaf_2214672891128299180.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/lux/6847027347",
+        "evidenceLabel": "Apple Music · Funky House",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6847027347",
+        "appleArtistId": "1567407623",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/lux/6847027347",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Roman Gnezdilov"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:57:17.888Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/16/f0/83/16f083bc-f4be-61f0-22e1-320d2c7af18a/mzaf_2214672891128299180.plus.aac.p.m4a",
+          "sha256": "8ec02cb37f29957440ab1c6cc47b1c0d6267817ca56c4dc143de8553b4f4eb11",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "93f8cd1005afc68230759b76e993f551dc499b41ed4b6da771bee77fc2ca88a7",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.4577262510365254,
+          "checkedAt": "2026-12-18T04:57:17.888Z",
+          "recordingId": "apple_music:6847027561",
+          "artist": "Roman Gnezdilov",
+          "song": "Lux",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/16/f0/83/16f083bc-f4be-61f0-22e1-320d2c7af18a/mzaf_2214672891128299180.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f603ce9113d617b31c075fdcaa633bedc0a7622a1e19308c5728834e8e6f688e",
+          "playbackRate": 3
+        },
+        "metadataSha256": "9d36fc5e9437f0cf0005a39bbf5a4eb6af52ca7dbfc1f957ba03222a89519899"
+      }
+    },
+    {
+      "row": {
+        "style": "funky_house",
+        "artist": "Nightcrawlers",
+        "song": "Let's Push It",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d5/a2/ae/d5a2ae41-c68a-a0f0-a956-eaf0d04e93ce/mzaf_4148142464145857216.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/fa/75/4f/fa754f82-5815-ba3a-9a46-7b6f41d8ace1/886444618311.jpg/600x600bb.jpg",
+        "release_date": "1995-05-16",
+        "duration_sec": "307.573",
+        "artist_genre": "funky house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/disco-funky-house-fever-algoriddim-djay/pl.a1e6dee9165e4eacb3b8ada4432cdbea",
+        "source_url": "https://music.apple.com/us/album/lets-push-it/875017521?i=875017694&uo=4",
+        "recording_id": "apple_music:875017694",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "funky_house",
+        "artist": "Nightcrawlers",
+        "song": "Let's Push It",
+        "recordingUrl": "https://music.apple.com/us/album/lets-push-it/875017521?i=875017694&uo=4",
+        "recordingId": "apple_music:875017694",
+        "provider": "apple_music",
+        "appleTrackId": "875017694",
+        "releaseTitle": "Let's Push It",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d5/a2/ae/d5a2ae41-c68a-a0f0-a956-eaf0d04e93ce/mzaf_4148142464145857216.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/disco-funky-house-fever-algoriddim-djay/pl.a1e6dee9165e4eacb3b8ada4432cdbea",
+        "evidenceLabel": "Algoriddim djay · Disco & Funky House Fever: Algoriddim djay · Let's Push It",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "875017521",
+        "appleArtistId": "45100800",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/lets-push-it/875017521",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Nightcrawlers"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:46.561Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d5/a2/ae/d5a2ae41-c68a-a0f0-a956-eaf0d04e93ce/mzaf_4148142464145857216.plus.aac.p.m4a",
+          "sha256": "1c0053c7611fd130b1cde335b5e7afe3fbe2fe382fd5413734d16a265322faa0",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.01898,
+            "pcmBytes": 10590696
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0dc87968ba2eccf357db463257996c6198224d4976d996cf6af64dc4aa979425",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2258830829847924,
+          "checkedAt": "2026-12-18T04:58:46.561Z",
+          "recordingId": "apple_music:875017694",
+          "artist": "Nightcrawlers",
+          "song": "Let's Push It",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d5/a2/ae/d5a2ae41-c68a-a0f0-a956-eaf0d04e93ce/mzaf_4148142464145857216.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "628aa10f05b1d2a9bb042945f2676bdb6f26cc03431a56954197bdbf39a6c94f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "ac730cced22037801a5fb9bb05fd88399c39e92f3a5d38c0c871272f94563da1",
+        "playlist": {
+          "name": "Disco & Funky House Fever: Algoriddim djay",
+          "position": 23,
+          "url": "https://music.apple.com/us/song/lets-push-it/875017694",
+          "observedAt": "2026-12-18T04:29:45.838Z",
+          "sha256": "d8af43293b4e744c6fb0bc5b7fc2de03971c27370c50ed67560fa68bd8e61176"
+        }
       }
     }
   ],

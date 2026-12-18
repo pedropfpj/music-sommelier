@@ -1815,12 +1815,1593 @@
         "anchorArtistName": "Binary Partners",
         "anchorTrackName": "In Secret"
       }
+    },
+    {
+      "row": {
+        "style": "minimal_wave",
+        "artist": "KingTouch",
+        "song": "Minimal Wave",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/67/2d/ce/672dce31-ba87-65d9-eb67-2deb21365cc5/mzaf_3663483909166781317.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/0d/2a/e8/0d2ae8e4-71f5-5b0a-d891-043a780fc8f8/197999960795_cover.jpg/600x600bb.jpg",
+        "release_date": "2024-02-23",
+        "duration_sec": "415.725",
+        "artist_genre": "minimal wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/malcom-x/1731908827?i=1731908830&uo=4",
+        "source_url": "https://music.apple.com/us/album/minimal-wave/1731908827?i=1731908829&uo=4",
+        "recording_id": "apple_music:1731908829",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "minimal_wave",
+        "artist": "KingTouch",
+        "song": "Minimal Wave",
+        "recordingUrl": "https://music.apple.com/us/album/minimal-wave/1731908827?i=1731908829&uo=4",
+        "recordingId": "apple_music:1731908829",
+        "provider": "apple_music",
+        "appleTrackId": "1731908829",
+        "releaseTitle": "Minimal Wave - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/67/2d/ce/672dce31-ba87-65d9-eb67-2deb21365cc5/mzaf_3663483909166781317.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/malcom-x/1731908827?i=1731908830&uo=4",
+        "evidenceLabel": "Minimal Wave - Single",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1731908827",
+        "appleArtistId": "980810216",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/minimal-wave/1731908827",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "KingTouch"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:33:05.119Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/67/2d/ce/672dce31-ba87-65d9-eb67-2deb21365cc5/mzaf_3663483909166781317.plus.aac.p.m4a",
+          "sha256": "f32870823367ac9b03bbc87755306fc5dca6f623a79514ffbb156832fc3a8f05",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000544,
+            "pcmBytes": 5296192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "61d5a90c289fad693208435ea4fcb13f39bf1a368957a41ca40c050e086eb63a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2361876270235252,
+          "checkedAt": "2026-12-18T04:33:05.119Z",
+          "recordingId": "apple_music:1731908829",
+          "artist": "KingTouch",
+          "song": "Minimal Wave",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/67/2d/ce/672dce31-ba87-65d9-eb67-2deb21365cc5/mzaf_3663483909166781317.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f01883019f9bc554c689e21a8ed5df71411d30b23dd2398687440409eda76e28",
+          "playbackRate": 3
+        },
+        "metadataSha256": "1b014eb7aa11c5524ecf82df9994cb569afe96e3dda9ec7999dd6d4b75c62eb8",
+        "anchorRecordingId": "apple_music:1731908830",
+        "anchorArtistName": "KingTouch",
+        "anchorTrackName": "Malcom X"
+      }
+    },
+    {
+      "row": {
+        "style": "minimal_wave",
+        "artist": "Linear Movement",
+        "song": "Inside Outside",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/6e/46/47/6e464748-79d3-6ade-d38c-67bd150cfa86/mzaf_1483045554293702626.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/5b/3c/39/5b3c398b-cefd-a44e-fa14-3c0f045560fc/MCD-8306-LMO-Cover.jpg/600x600bb.jpg",
+        "release_date": "1983-06-01",
+        "duration_sec": "246.187",
+        "artist_genre": "minimal wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/why-did-you-have-to-go/303546455?i=303546468&uo=4",
+        "source_url": "https://music.apple.com/us/album/inside-outside/303546455?i=303546456&uo=4",
+        "recording_id": "apple_music:303546456",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "minimal_wave",
+        "artist": "Linear Movement",
+        "song": "Inside Outside",
+        "recordingUrl": "https://music.apple.com/us/album/inside-outside/303546455?i=303546456&uo=4",
+        "recordingId": "apple_music:303546456",
+        "provider": "apple_music",
+        "appleTrackId": "303546456",
+        "releaseTitle": "Revival of the Fittest",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/6e/46/47/6e464748-79d3-6ade-d38c-67bd150cfa86/mzaf_1483045554293702626.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/why-did-you-have-to-go/303546455?i=303546468&uo=4",
+        "evidenceLabel": "Revival of the Fittest",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "303546455",
+        "appleArtistId": "202753418",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/inside-outside/303546455",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Linear Movement"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:12:51.455Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/6e/46/47/6e464748-79d3-6ade-d38c-67bd150cfa86/mzaf_1483045554293702626.plus.aac.p.m4a",
+          "sha256": "5ce514dbd2d6588c44e7730b288f031f31ef6741a602b2c4e267bed7fdca8c53",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e9c609b97bb436661f7775ddca2b5dc580e56d1bdc357b9215c727b550cdb893",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3542691989632396,
+          "checkedAt": "2026-12-18T05:12:51.455Z",
+          "recordingId": "apple_music:303546456",
+          "artist": "Linear Movement",
+          "song": "Inside Outside",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/6e/46/47/6e464748-79d3-6ade-d38c-67bd150cfa86/mzaf_1483045554293702626.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "be8d240492eb4f802e187eff9272a5b4acf87b2349475e421099d19e4c76f6f9",
+          "playbackRate": 3
+        },
+        "metadataSha256": "eb8c593a805e0651cd738cdca72d05f52041eb180fe2a227a0471f2992e8bf16",
+        "anchorRecordingId": "apple_music:303546468",
+        "anchorArtistName": "Linear Movement",
+        "anchorTrackName": "Why Did You Have To Go"
+      }
+    },
+    {
+      "row": {
+        "style": "minimal_wave",
+        "artist": "Linear Movement",
+        "song": "Hydrogens",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/97/45/b2/9745b226-dfe5-c3cd-794a-93ae5b8f301a/mzaf_12101908013144391410.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/5b/3c/39/5b3c398b-cefd-a44e-fa14-3c0f045560fc/MCD-8306-LMO-Cover.jpg/600x600bb.jpg",
+        "release_date": "1983-06-01",
+        "duration_sec": "429.694",
+        "artist_genre": "minimal wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/why-did-you-have-to-go/303546455?i=303546468&uo=4",
+        "source_url": "https://music.apple.com/us/album/hydrogens/303546455?i=303546457&uo=4",
+        "recording_id": "apple_music:303546457",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "minimal_wave",
+        "artist": "Linear Movement",
+        "song": "Hydrogens",
+        "recordingUrl": "https://music.apple.com/us/album/hydrogens/303546455?i=303546457&uo=4",
+        "recordingId": "apple_music:303546457",
+        "provider": "apple_music",
+        "appleTrackId": "303546457",
+        "releaseTitle": "Revival of the Fittest",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/97/45/b2/9745b226-dfe5-c3cd-794a-93ae5b8f301a/mzaf_12101908013144391410.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/why-did-you-have-to-go/303546455?i=303546468&uo=4",
+        "evidenceLabel": "Revival of the Fittest",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "303546455",
+        "appleArtistId": "202753418",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/hydrogens/303546455",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Linear Movement"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:16:20.545Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/97/45/b2/9745b226-dfe5-c3cd-794a-93ae5b8f301a/mzaf_12101908013144391410.plus.aac.p.m4a",
+          "sha256": "984b8b6ab61b83029744e74f5b018d4226eeddab1e0b22bf84562c733b8b4e6a",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e9c609b97bb436661f7775ddca2b5dc580e56d1bdc357b9215c727b550cdb893",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.11808527500904,
+          "checkedAt": "2026-12-18T05:16:20.545Z",
+          "recordingId": "apple_music:303546457",
+          "artist": "Linear Movement",
+          "song": "Hydrogens",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/97/45/b2/9745b226-dfe5-c3cd-794a-93ae5b8f301a/mzaf_12101908013144391410.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c3ccb0b23a82bf757e600cad41209afbb68996f090d92c45644b7ea2b5399e2c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "eb8c593a805e0651cd738cdca72d05f52041eb180fe2a227a0471f2992e8bf16",
+        "anchorRecordingId": "apple_music:303546468",
+        "anchorArtistName": "Linear Movement",
+        "anchorTrackName": "Why Did You Have To Go"
+      }
+    },
+    {
+      "row": {
+        "style": "minimal_wave",
+        "artist": "Linear Movement",
+        "song": "I Like Reality",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b8/ca/80/b8ca80bb-d5d8-6137-e596-da950721bd25/mzaf_16427592797547425833.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/5b/3c/39/5b3c398b-cefd-a44e-fa14-3c0f045560fc/MCD-8306-LMO-Cover.jpg/600x600bb.jpg",
+        "release_date": "1983-06-01",
+        "duration_sec": "329.5",
+        "artist_genre": "minimal wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/why-did-you-have-to-go/303546455?i=303546468&uo=4",
+        "source_url": "https://music.apple.com/us/album/i-like-reality/303546455?i=303546458&uo=4",
+        "recording_id": "apple_music:303546458",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "minimal_wave",
+        "artist": "Linear Movement",
+        "song": "I Like Reality",
+        "recordingUrl": "https://music.apple.com/us/album/i-like-reality/303546455?i=303546458&uo=4",
+        "recordingId": "apple_music:303546458",
+        "provider": "apple_music",
+        "appleTrackId": "303546458",
+        "releaseTitle": "Revival of the Fittest",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b8/ca/80/b8ca80bb-d5d8-6137-e596-da950721bd25/mzaf_16427592797547425833.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/why-did-you-have-to-go/303546455?i=303546468&uo=4",
+        "evidenceLabel": "Revival of the Fittest",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "303546455",
+        "appleArtistId": "202753418",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/i-like-reality/303546455",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Linear Movement"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:14:47.342Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b8/ca/80/b8ca80bb-d5d8-6137-e596-da950721bd25/mzaf_16427592797547425833.plus.aac.p.m4a",
+          "sha256": "bf4cce0e87c05f464f830427f779499402912c6021c1cb5c62516785a145edf6",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e9c609b97bb436661f7775ddca2b5dc580e56d1bdc357b9215c727b550cdb893",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3706887079807784,
+          "checkedAt": "2026-12-18T05:14:47.342Z",
+          "recordingId": "apple_music:303546458",
+          "artist": "Linear Movement",
+          "song": "I Like Reality",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b8/ca/80/b8ca80bb-d5d8-6137-e596-da950721bd25/mzaf_16427592797547425833.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c3bda3360a8a26e1a32135ebc3c39fc4c2d90be064b83bf57ebfa3dccf94477c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "eb8c593a805e0651cd738cdca72d05f52041eb180fe2a227a0471f2992e8bf16",
+        "anchorRecordingId": "apple_music:303546468",
+        "anchorArtistName": "Linear Movement",
+        "anchorTrackName": "Why Did You Have To Go"
+      }
+    },
+    {
+      "row": {
+        "style": "minimal_wave",
+        "artist": "Linear Movement",
+        "song": "Eternality",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/c1/df/26/c1df26ee-e97d-7c1a-1854-56220fe87e43/mzaf_5011019510938219601.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/5b/3c/39/5b3c398b-cefd-a44e-fa14-3c0f045560fc/MCD-8306-LMO-Cover.jpg/600x600bb.jpg",
+        "release_date": "1983-06-01",
+        "duration_sec": "340.0",
+        "artist_genre": "minimal wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/why-did-you-have-to-go/303546455?i=303546468&uo=4",
+        "source_url": "https://music.apple.com/us/album/eternality/303546455?i=303546459&uo=4",
+        "recording_id": "apple_music:303546459",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "minimal_wave",
+        "artist": "Linear Movement",
+        "song": "Eternality",
+        "recordingUrl": "https://music.apple.com/us/album/eternality/303546455?i=303546459&uo=4",
+        "recordingId": "apple_music:303546459",
+        "provider": "apple_music",
+        "appleTrackId": "303546459",
+        "releaseTitle": "Revival of the Fittest",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/c1/df/26/c1df26ee-e97d-7c1a-1854-56220fe87e43/mzaf_5011019510938219601.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/why-did-you-have-to-go/303546455?i=303546468&uo=4",
+        "evidenceLabel": "Revival of the Fittest",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "303546455",
+        "appleArtistId": "202753418",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/eternality/303546455",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Linear Movement"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:17:51.309Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/c1/df/26/c1df26ee-e97d-7c1a-1854-56220fe87e43/mzaf_5011019510938219601.plus.aac.p.m4a",
+          "sha256": "bcf22306aef5925965d9cd7a56b1708b0462caed0416570d45f4db5cc1dfda64",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e9c609b97bb436661f7775ddca2b5dc580e56d1bdc357b9215c727b550cdb893",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.156357034011351,
+          "checkedAt": "2026-12-18T05:17:51.309Z",
+          "recordingId": "apple_music:303546459",
+          "artist": "Linear Movement",
+          "song": "Eternality",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/c1/df/26/c1df26ee-e97d-7c1a-1854-56220fe87e43/mzaf_5011019510938219601.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b2bd1f00fcf5a2ad37ab57d8e6407675bfee8cfd5723987d7fa34706554f2338",
+          "playbackRate": 3
+        },
+        "metadataSha256": "eb8c593a805e0651cd738cdca72d05f52041eb180fe2a227a0471f2992e8bf16",
+        "anchorRecordingId": "apple_music:303546468",
+        "anchorArtistName": "Linear Movement",
+        "anchorTrackName": "Why Did You Have To Go"
+      }
+    },
+    {
+      "row": {
+        "style": "minimal_wave",
+        "artist": "Linear Movement",
+        "song": "I Might As Well Be There",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e1/2d/50/e12d5036-c7c6-5459-b6ec-61c045a95969/mzaf_6439412576516894268.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/5b/3c/39/5b3c398b-cefd-a44e-fa14-3c0f045560fc/MCD-8306-LMO-Cover.jpg/600x600bb.jpg",
+        "release_date": "1983-06-01",
+        "duration_sec": "346.0",
+        "artist_genre": "minimal wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/why-did-you-have-to-go/303546455?i=303546468&uo=4",
+        "source_url": "https://music.apple.com/us/album/i-might-as-well-be-there/303546455?i=303546461&uo=4",
+        "recording_id": "apple_music:303546461",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "minimal_wave",
+        "artist": "Linear Movement",
+        "song": "I Might As Well Be There",
+        "recordingUrl": "https://music.apple.com/us/album/i-might-as-well-be-there/303546455?i=303546461&uo=4",
+        "recordingId": "apple_music:303546461",
+        "provider": "apple_music",
+        "appleTrackId": "303546461",
+        "releaseTitle": "Revival of the Fittest",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e1/2d/50/e12d5036-c7c6-5459-b6ec-61c045a95969/mzaf_6439412576516894268.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/why-did-you-have-to-go/303546455?i=303546468&uo=4",
+        "evidenceLabel": "Revival of the Fittest",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "303546455",
+        "appleArtistId": "202753418",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/i-might-as-well-be-there/303546455",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Linear Movement"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:18:49.586Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e1/2d/50/e12d5036-c7c6-5459-b6ec-61c045a95969/mzaf_6439412576516894268.plus.aac.p.m4a",
+          "sha256": "7fa2548cbabd19e9e8704d9fd69f93a8dbf37b959d10397d59884f53ef41b6c1",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e9c609b97bb436661f7775ddca2b5dc580e56d1bdc357b9215c727b550cdb893",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2271928310084665,
+          "checkedAt": "2026-12-18T05:18:49.586Z",
+          "recordingId": "apple_music:303546461",
+          "artist": "Linear Movement",
+          "song": "I Might As Well Be There",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e1/2d/50/e12d5036-c7c6-5459-b6ec-61c045a95969/mzaf_6439412576516894268.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "569aab27d120f454c262b4dcb514b86dc4aaa567c19c57542235b8d47975cd72",
+          "playbackRate": 3
+        },
+        "metadataSha256": "eb8c593a805e0651cd738cdca72d05f52041eb180fe2a227a0471f2992e8bf16",
+        "anchorRecordingId": "apple_music:303546468",
+        "anchorArtistName": "Linear Movement",
+        "anchorTrackName": "Why Did You Have To Go"
+      }
+    },
+    {
+      "row": {
+        "style": "minimal_wave",
+        "artist": "Linear Movement",
+        "song": "I Want You Now",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/bb/54/e3/bb54e30e-5cab-0744-babc-e444455ad82c/mzaf_10861027966163379080.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/5b/3c/39/5b3c398b-cefd-a44e-fa14-3c0f045560fc/MCD-8306-LMO-Cover.jpg/600x600bb.jpg",
+        "release_date": "1983-06-01",
+        "duration_sec": "276.5",
+        "artist_genre": "minimal wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/why-did-you-have-to-go/303546455?i=303546468&uo=4",
+        "source_url": "https://music.apple.com/us/album/i-want-you-now/303546455?i=303546462&uo=4",
+        "recording_id": "apple_music:303546462",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "minimal_wave",
+        "artist": "Linear Movement",
+        "song": "I Want You Now",
+        "recordingUrl": "https://music.apple.com/us/album/i-want-you-now/303546455?i=303546462&uo=4",
+        "recordingId": "apple_music:303546462",
+        "provider": "apple_music",
+        "appleTrackId": "303546462",
+        "releaseTitle": "Revival of the Fittest",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/bb/54/e3/bb54e30e-5cab-0744-babc-e444455ad82c/mzaf_10861027966163379080.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/why-did-you-have-to-go/303546455?i=303546468&uo=4",
+        "evidenceLabel": "Revival of the Fittest",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "303546455",
+        "appleArtistId": "202753418",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/i-want-you-now/303546455",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Linear Movement"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:19:38.608Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/bb/54/e3/bb54e30e-5cab-0744-babc-e444455ad82c/mzaf_10861027966163379080.plus.aac.p.m4a",
+          "sha256": "53cbaa06efa1288c3e075be04a0bc915046c501bed75becfc7ad860a645bc3e5",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e9c609b97bb436661f7775ddca2b5dc580e56d1bdc357b9215c727b550cdb893",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.409792796032165,
+          "checkedAt": "2026-12-18T05:19:38.608Z",
+          "recordingId": "apple_music:303546462",
+          "artist": "Linear Movement",
+          "song": "I Want You Now",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/bb/54/e3/bb54e30e-5cab-0744-babc-e444455ad82c/mzaf_10861027966163379080.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2b265d59feb42ff3f06d77506c2c42451382c9ac27748ccbb9588096e99062d0",
+          "playbackRate": 3
+        },
+        "metadataSha256": "eb8c593a805e0651cd738cdca72d05f52041eb180fe2a227a0471f2992e8bf16",
+        "anchorRecordingId": "apple_music:303546468",
+        "anchorArtistName": "Linear Movement",
+        "anchorTrackName": "Why Did You Have To Go"
+      }
+    },
+    {
+      "row": {
+        "style": "minimal_wave",
+        "artist": "Linear Movement",
+        "song": "Due to You",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/74/0d/b2/740db2bc-0dad-70f4-8292-2bec49bae84c/mzaf_2236351446756730416.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/c6/e6/af/mzi.mowhxsgl.jpg/600x600bb.jpg",
+        "release_date": "2008-12-24",
+        "duration_sec": "338.305",
+        "artist_genre": "minimal wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/the-game/349571042?i=349571075&uo=4",
+        "source_url": "https://music.apple.com/us/album/due-to-you/349571042?i=349571078&uo=4",
+        "recording_id": "apple_music:349571078",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "minimal_wave",
+        "artist": "Linear Movement",
+        "song": "Due to You",
+        "recordingUrl": "https://music.apple.com/us/album/due-to-you/349571042?i=349571078&uo=4",
+        "recordingId": "apple_music:349571078",
+        "provider": "apple_music",
+        "appleTrackId": "349571078",
+        "releaseTitle": "On the Screen",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/74/0d/b2/740db2bc-0dad-70f4-8292-2bec49bae84c/mzaf_2236351446756730416.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/the-game/349571042?i=349571075&uo=4",
+        "evidenceLabel": "On the Screen",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "349571042",
+        "appleArtistId": "202753418",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/due-to-you/349571042",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Linear Movement"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:32:48.089Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/74/0d/b2/740db2bc-0dad-70f4-8292-2bec49bae84c/mzaf_2236351446756730416.plus.aac.p.m4a",
+          "sha256": "614f28b53e2f74f150af941619cfc92ad83a5e75488e78113c0597739a3e392c",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "74135c472836c66274f712a09a9ac0abd25ad4484205b0b9dc0bd3f87fd057da",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2902051130038372,
+          "checkedAt": "2026-12-18T04:32:48.089Z",
+          "recordingId": "apple_music:349571078",
+          "artist": "Linear Movement",
+          "song": "Due to You",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/74/0d/b2/740db2bc-0dad-70f4-8292-2bec49bae84c/mzaf_2236351446756730416.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "174e896752be914eb9d661b4465ccbadfcfe670e3a543ea5211758bea432e3b3",
+          "playbackRate": 3
+        },
+        "metadataSha256": "eb8c593a805e0651cd738cdca72d05f52041eb180fe2a227a0471f2992e8bf16",
+        "anchorRecordingId": "apple_music:349571075",
+        "anchorArtistName": "Linear Movement",
+        "anchorTrackName": "The Game"
+      }
+    },
+    {
+      "row": {
+        "style": "minimal_wave",
+        "artist": "Linear Movement",
+        "song": "I Think I'm By You",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e4/76/a4/e476a468-6786-622c-f429-06d96a029f42/mzaf_6842010488944235869.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/c6/e6/af/mzi.mowhxsgl.jpg/600x600bb.jpg",
+        "release_date": "2008-12-24",
+        "duration_sec": "171.344",
+        "artist_genre": "minimal wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/the-game/349571042?i=349571075&uo=4",
+        "source_url": "https://music.apple.com/us/album/i-think-im-by-you/349571042?i=349571083&uo=4",
+        "recording_id": "apple_music:349571083",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "minimal_wave",
+        "artist": "Linear Movement",
+        "song": "I Think I'm By You",
+        "recordingUrl": "https://music.apple.com/us/album/i-think-im-by-you/349571042?i=349571083&uo=4",
+        "recordingId": "apple_music:349571083",
+        "provider": "apple_music",
+        "appleTrackId": "349571083",
+        "releaseTitle": "On the Screen",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e4/76/a4/e476a468-6786-622c-f429-06d96a029f42/mzaf_6842010488944235869.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/the-game/349571042?i=349571075&uo=4",
+        "evidenceLabel": "On the Screen",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "349571042",
+        "appleArtistId": "202753418",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/i-think-im-by-you/349571042",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Linear Movement"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:00:54.949Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e4/76/a4/e476a468-6786-622c-f429-06d96a029f42/mzaf_6842010488944235869.plus.aac.p.m4a",
+          "sha256": "b801154beb4d566851cd5e71433333afdf7cf269c65076dd03cb0d13b2a37205",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "74135c472836c66274f712a09a9ac0abd25ad4484205b0b9dc0bd3f87fd057da",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.239988916034024,
+          "checkedAt": "2026-12-18T05:00:54.949Z",
+          "recordingId": "apple_music:349571083",
+          "artist": "Linear Movement",
+          "song": "I Think I'm By You",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e4/76/a4/e476a468-6786-622c-f429-06d96a029f42/mzaf_6842010488944235869.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b5e8093d7d5eeb115e04d14c6009a8c5ae92b6022b67fbfae8dc6b959d09d1ac",
+          "playbackRate": 3
+        },
+        "metadataSha256": "eb8c593a805e0651cd738cdca72d05f52041eb180fe2a227a0471f2992e8bf16",
+        "anchorRecordingId": "apple_music:349571075",
+        "anchorArtistName": "Linear Movement",
+        "anchorTrackName": "The Game"
+      }
+    },
+    {
+      "row": {
+        "style": "minimal_wave",
+        "artist": "Linear Movement",
+        "song": "To Another Soul",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c2/3f/63/c23f6335-bdda-9264-c22b-daee225ae012/mzaf_15195114588743147683.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/c6/e6/af/mzi.mowhxsgl.jpg/600x600bb.jpg",
+        "release_date": "1983-04-20",
+        "duration_sec": "265.523",
+        "artist_genre": "minimal wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/the-game/349571042?i=349571075&uo=4",
+        "source_url": "https://music.apple.com/us/album/to-another-soul/349571042?i=349571087&uo=4",
+        "recording_id": "apple_music:349571087",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "minimal_wave",
+        "artist": "Linear Movement",
+        "song": "To Another Soul",
+        "recordingUrl": "https://music.apple.com/us/album/to-another-soul/349571042?i=349571087&uo=4",
+        "recordingId": "apple_music:349571087",
+        "provider": "apple_music",
+        "appleTrackId": "349571087",
+        "releaseTitle": "On the Screen",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c2/3f/63/c23f6335-bdda-9264-c22b-daee225ae012/mzaf_15195114588743147683.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/the-game/349571042?i=349571075&uo=4",
+        "evidenceLabel": "On the Screen",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "349571042",
+        "appleArtistId": "202753418",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/to-another-soul/349571042",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Linear Movement"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:04:56.342Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c2/3f/63/c23f6335-bdda-9264-c22b-daee225ae012/mzaf_15195114588743147683.plus.aac.p.m4a",
+          "sha256": "5564fe9bc8f25554d88352f39489e318f0f60333dd350e0daccb019966c6efee",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "74135c472836c66274f712a09a9ac0abd25ad4484205b0b9dc0bd3f87fd057da",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2363176329869345,
+          "checkedAt": "2026-12-18T05:04:56.342Z",
+          "recordingId": "apple_music:349571087",
+          "artist": "Linear Movement",
+          "song": "To Another Soul",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c2/3f/63/c23f6335-bdda-9264-c22b-daee225ae012/mzaf_15195114588743147683.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4c3be18881d2a5ff89414b0195563fb0d95faf56c3bd2af5080f102688529352",
+          "playbackRate": 3
+        },
+        "metadataSha256": "eb8c593a805e0651cd738cdca72d05f52041eb180fe2a227a0471f2992e8bf16",
+        "anchorRecordingId": "apple_music:349571075",
+        "anchorArtistName": "Linear Movement",
+        "anchorTrackName": "The Game"
+      }
+    },
+    {
+      "row": {
+        "style": "minimal_wave",
+        "artist": "Linear Movement",
+        "song": "On the Screen",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d3/6a/a9/d36aa9ac-d6b9-9482-b28f-6c7fdf63bfc3/mzaf_8342486740584688669.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/c6/e6/af/mzi.mowhxsgl.jpg/600x600bb.jpg",
+        "release_date": "2008-12-24",
+        "duration_sec": "133.425",
+        "artist_genre": "minimal wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/the-game/349571042?i=349571075&uo=4",
+        "source_url": "https://music.apple.com/us/album/on-the-screen/349571042?i=349571089&uo=4",
+        "recording_id": "apple_music:349571089",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "minimal_wave",
+        "artist": "Linear Movement",
+        "song": "On the Screen",
+        "recordingUrl": "https://music.apple.com/us/album/on-the-screen/349571042?i=349571089&uo=4",
+        "recordingId": "apple_music:349571089",
+        "provider": "apple_music",
+        "appleTrackId": "349571089",
+        "releaseTitle": "On the Screen",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d3/6a/a9/d36aa9ac-d6b9-9482-b28f-6c7fdf63bfc3/mzaf_8342486740584688669.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/the-game/349571042?i=349571075&uo=4",
+        "evidenceLabel": "On the Screen",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "349571042",
+        "appleArtistId": "202753418",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/on-the-screen/349571042",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Linear Movement"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:08:33.252Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d3/6a/a9/d36aa9ac-d6b9-9482-b28f-6c7fdf63bfc3/mzaf_8342486740584688669.plus.aac.p.m4a",
+          "sha256": "374587ad338e21ce1a245b9e1d3cc5cdb63d6c34cc46c0875ffe0a25244e9ec3",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "74135c472836c66274f712a09a9ac0abd25ad4484205b0b9dc0bd3f87fd057da",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.375372684036232,
+          "checkedAt": "2026-12-18T05:08:33.252Z",
+          "recordingId": "apple_music:349571089",
+          "artist": "Linear Movement",
+          "song": "On the Screen",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d3/6a/a9/d36aa9ac-d6b9-9482-b28f-6c7fdf63bfc3/mzaf_8342486740584688669.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c448f6c9ef63fc30fb6fbabdd6c9da618bf4161c62e61c00feb0acb5931646f5",
+          "playbackRate": 3
+        },
+        "metadataSha256": "eb8c593a805e0651cd738cdca72d05f52041eb180fe2a227a0471f2992e8bf16",
+        "anchorRecordingId": "apple_music:349571075",
+        "anchorArtistName": "Linear Movement",
+        "anchorTrackName": "The Game"
+      }
+    },
+    {
+      "row": {
+        "style": "minimal_wave",
+        "artist": "Deux",
+        "song": "Le Couloir",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/65/b7/c8/65b7c854-df2a-e799-1bd1-8a161db61a3e/mzaf_8772517308877662932.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ef/07/f5/ef07f541-861e-9be6-3e95-717fb715c8c9/mzi.bxsqioyq.jpg/600x600bb.jpg",
+        "release_date": "2010-06-01",
+        "duration_sec": "217.0",
+        "artist_genre": "minimal wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/br/album/game-and-performance/419672125?i=419672148&uo=4",
+        "source_url": "https://music.apple.com/br/album/le-couloir/419672125?i=419672175&uo=4",
+        "recording_id": "apple_music:419672175",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "minimal_wave",
+        "artist": "Deux",
+        "song": "Le Couloir",
+        "recordingUrl": "https://music.apple.com/br/album/le-couloir/419672125?i=419672175&uo=4",
+        "recordingId": "apple_music:419672175",
+        "provider": "apple_music",
+        "appleTrackId": "419672175",
+        "releaseTitle": "Decadence",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/65/b7/c8/65b7c854-df2a-e799-1bd1-8a161db61a3e/mzaf_8772517308877662932.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/br/album/game-and-performance/419672125?i=419672148&uo=4",
+        "evidenceLabel": "Decadence",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "419672125",
+        "appleArtistId": "91728554",
+        "applePrimaryGenre": "Alternativo",
+        "metadataUrl": "https://music.apple.com/br/album/le-couloir/419672125",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Deux"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:32:48.103Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/65/b7/c8/65b7c854-df2a-e799-1bd1-8a161db61a3e/mzaf_8772517308877662932.plus.aac.p.m4a",
+          "sha256": "4470882af2dda56d7a1fe29f85cc8131d256ccc54684b251394e99cead8820b2",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "564270d6280c37f488274c2f10941997d6c0f8c111671f4ea5eea69824db3857",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.278620228037779,
+          "checkedAt": "2026-12-18T04:32:48.103Z",
+          "recordingId": "apple_music:419672175",
+          "artist": "Deux",
+          "song": "Le Couloir",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/65/b7/c8/65b7c854-df2a-e799-1bd1-8a161db61a3e/mzaf_8772517308877662932.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3fe0f99bc558b92303e0051d7de85ce890aeefce38d40973e4694aa972d0005a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d521e8b5a4bb5b233710f7902e700aece72fe725471552a948520f1a2db67965",
+        "anchorRecordingId": "apple_music:419672148",
+        "anchorArtistName": "Deux",
+        "anchorTrackName": "Game And Performance"
+      }
+    },
+    {
+      "row": {
+        "style": "minimal_wave",
+        "artist": "Deux",
+        "song": "Paris / Orly",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4d/3c/42/4d3c4204-3e8e-76a0-ad7e-2823457c1714/mzaf_17428632673769264622.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ef/07/f5/ef07f541-861e-9be6-3e95-717fb715c8c9/mzi.bxsqioyq.jpg/600x600bb.jpg",
+        "release_date": "2010-06-01",
+        "duration_sec": "262.5",
+        "artist_genre": "minimal wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/br/album/game-and-performance/419672125?i=419672148&uo=4",
+        "source_url": "https://music.apple.com/br/album/paris-orly/419672125?i=419672254&uo=4",
+        "recording_id": "apple_music:419672254",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "minimal_wave",
+        "artist": "Deux",
+        "song": "Paris / Orly",
+        "recordingUrl": "https://music.apple.com/br/album/paris-orly/419672125?i=419672254&uo=4",
+        "recordingId": "apple_music:419672254",
+        "provider": "apple_music",
+        "appleTrackId": "419672254",
+        "releaseTitle": "Decadence",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4d/3c/42/4d3c4204-3e8e-76a0-ad7e-2823457c1714/mzaf_17428632673769264622.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/br/album/game-and-performance/419672125?i=419672148&uo=4",
+        "evidenceLabel": "Decadence",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "419672125",
+        "appleArtistId": "91728554",
+        "applePrimaryGenre": "Alternativo",
+        "metadataUrl": "https://music.apple.com/br/album/paris-orly/419672125",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Deux"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:00:55.070Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4d/3c/42/4d3c4204-3e8e-76a0-ad7e-2823457c1714/mzaf_17428632673769264622.plus.aac.p.m4a",
+          "sha256": "d10a31008a4b8e77da4b09525f026ec1b24e6def0b313261d26c7359fad0a9d0",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "564270d6280c37f488274c2f10941997d6c0f8c111671f4ea5eea69824db3857",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3460927180179225,
+          "checkedAt": "2026-12-18T05:00:55.070Z",
+          "recordingId": "apple_music:419672254",
+          "artist": "Deux",
+          "song": "Paris / Orly",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4d/3c/42/4d3c4204-3e8e-76a0-ad7e-2823457c1714/mzaf_17428632673769264622.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "de6874da92ffe523d82d80c8f09701e4fda1fdef362ec61b0a1cf3b2eb9903bb",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d521e8b5a4bb5b233710f7902e700aece72fe725471552a948520f1a2db67965",
+        "anchorRecordingId": "apple_music:419672148",
+        "anchorArtistName": "Deux",
+        "anchorTrackName": "Game And Performance"
+      }
+    },
+    {
+      "row": {
+        "style": "minimal_wave",
+        "artist": "Deux",
+        "song": "Sex and Trouble",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c8/78/2c/c8782cc7-37f3-8167-c1a6-785cd3089561/mzaf_901498633453871423.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ef/07/f5/ef07f541-861e-9be6-3e95-717fb715c8c9/mzi.bxsqioyq.jpg/600x600bb.jpg",
+        "release_date": "2010-06-01",
+        "duration_sec": "254.5",
+        "artist_genre": "minimal wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/br/album/game-and-performance/419672125?i=419672148&uo=4",
+        "source_url": "https://music.apple.com/br/album/sex-and-trouble/419672125?i=419672305&uo=4",
+        "recording_id": "apple_music:419672305",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "minimal_wave",
+        "artist": "Deux",
+        "song": "Sex and Trouble",
+        "recordingUrl": "https://music.apple.com/br/album/sex-and-trouble/419672125?i=419672305&uo=4",
+        "recordingId": "apple_music:419672305",
+        "provider": "apple_music",
+        "appleTrackId": "419672305",
+        "releaseTitle": "Decadence",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c8/78/2c/c8782cc7-37f3-8167-c1a6-785cd3089561/mzaf_901498633453871423.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/br/album/game-and-performance/419672125?i=419672148&uo=4",
+        "evidenceLabel": "Decadence",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "419672125",
+        "appleArtistId": "91728554",
+        "applePrimaryGenre": "Alternativo",
+        "metadataUrl": "https://music.apple.com/br/album/sex-and-trouble/419672125",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Deux"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:04:56.279Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c8/78/2c/c8782cc7-37f3-8167-c1a6-785cd3089561/mzaf_901498633453871423.plus.aac.p.m4a",
+          "sha256": "23d406644e82252e13f55c48a97f3ca9a60de982eed5c3abe9bacb170bd2cca9",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "564270d6280c37f488274c2f10941997d6c0f8c111671f4ea5eea69824db3857",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3099486469989894,
+          "checkedAt": "2026-12-18T05:04:56.279Z",
+          "recordingId": "apple_music:419672305",
+          "artist": "Deux",
+          "song": "Sex and Trouble",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c8/78/2c/c8782cc7-37f3-8167-c1a6-785cd3089561/mzaf_901498633453871423.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "68191917ba293268d5c32682c3eed903f9e69700319c29eb91c9bdb62c486f95",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d521e8b5a4bb5b233710f7902e700aece72fe725471552a948520f1a2db67965",
+        "anchorRecordingId": "apple_music:419672148",
+        "anchorArtistName": "Deux",
+        "anchorTrackName": "Game And Performance"
+      }
+    },
+    {
+      "row": {
+        "style": "minimal_wave",
+        "artist": "Deux",
+        "song": "Ministry of Love",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2a/b6/85/2ab68536-a186-1bef-6360-08c0388cb323/mzaf_8972849295744643178.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ef/07/f5/ef07f541-861e-9be6-3e95-717fb715c8c9/mzi.bxsqioyq.jpg/600x600bb.jpg",
+        "release_date": "2010-06-01",
+        "duration_sec": "202.0",
+        "artist_genre": "minimal wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/br/album/game-and-performance/419672125?i=419672148&uo=4",
+        "source_url": "https://music.apple.com/br/album/ministry-of-love/419672125?i=419672308&uo=4",
+        "recording_id": "apple_music:419672308",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "minimal_wave",
+        "artist": "Deux",
+        "song": "Ministry of Love",
+        "recordingUrl": "https://music.apple.com/br/album/ministry-of-love/419672125?i=419672308&uo=4",
+        "recordingId": "apple_music:419672308",
+        "provider": "apple_music",
+        "appleTrackId": "419672308",
+        "releaseTitle": "Decadence",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2a/b6/85/2ab68536-a186-1bef-6360-08c0388cb323/mzaf_8972849295744643178.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/br/album/game-and-performance/419672125?i=419672148&uo=4",
+        "evidenceLabel": "Decadence",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "419672125",
+        "appleArtistId": "91728554",
+        "applePrimaryGenre": "Alternativo",
+        "metadataUrl": "https://music.apple.com/br/album/ministry-of-love/419672125",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Deux"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:08:33.191Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2a/b6/85/2ab68536-a186-1bef-6360-08c0388cb323/mzaf_8972849295744643178.plus.aac.p.m4a",
+          "sha256": "02090d0f31d5d4bc3201136efd57c95214c561ca78654451e95085bdde843278",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "564270d6280c37f488274c2f10941997d6c0f8c111671f4ea5eea69824db3857",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.309405284979118,
+          "checkedAt": "2026-12-18T05:08:33.191Z",
+          "recordingId": "apple_music:419672308",
+          "artist": "Deux",
+          "song": "Ministry of Love",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2a/b6/85/2ab68536-a186-1bef-6360-08c0388cb323/mzaf_8972849295744643178.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0498886042f126426f9ce70700d84a83abd835cbe5c1fc93463fe980a669d16d",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d521e8b5a4bb5b233710f7902e700aece72fe725471552a948520f1a2db67965",
+        "anchorRecordingId": "apple_music:419672148",
+        "anchorArtistName": "Deux",
+        "anchorTrackName": "Game And Performance"
+      }
+    },
+    {
+      "row": {
+        "style": "minimal_wave",
+        "artist": "Deux",
+        "song": "Minimaliste",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b9/4d/df/b94ddff2-31c9-acbf-4377-c83f8e678f6e/mzaf_2013849650454367995.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ef/07/f5/ef07f541-861e-9be6-3e95-717fb715c8c9/mzi.bxsqioyq.jpg/600x600bb.jpg",
+        "release_date": "2010-06-01",
+        "duration_sec": "146.0",
+        "artist_genre": "minimal wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/br/album/game-and-performance/419672125?i=419672148&uo=4",
+        "source_url": "https://music.apple.com/br/album/minimaliste/419672125?i=419672310&uo=4",
+        "recording_id": "apple_music:419672310",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "minimal_wave",
+        "artist": "Deux",
+        "song": "Minimaliste",
+        "recordingUrl": "https://music.apple.com/br/album/minimaliste/419672125?i=419672310&uo=4",
+        "recordingId": "apple_music:419672310",
+        "provider": "apple_music",
+        "appleTrackId": "419672310",
+        "releaseTitle": "Decadence",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b9/4d/df/b94ddff2-31c9-acbf-4377-c83f8e678f6e/mzaf_2013849650454367995.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/br/album/game-and-performance/419672125?i=419672148&uo=4",
+        "evidenceLabel": "Decadence",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "419672125",
+        "appleArtistId": "91728554",
+        "applePrimaryGenre": "Alternativo",
+        "metadataUrl": "https://music.apple.com/br/album/minimaliste/419672125",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Deux"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:12:51.171Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b9/4d/df/b94ddff2-31c9-acbf-4377-c83f8e678f6e/mzaf_2013849650454367995.plus.aac.p.m4a",
+          "sha256": "bd286225e1db02db721e02c85c721f4cdf818fb91500c3592372acb6c9c40ad4",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "564270d6280c37f488274c2f10941997d6c0f8c111671f4ea5eea69824db3857",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2509141349816213,
+          "checkedAt": "2026-12-18T05:12:51.171Z",
+          "recordingId": "apple_music:419672310",
+          "artist": "Deux",
+          "song": "Minimaliste",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b9/4d/df/b94ddff2-31c9-acbf-4377-c83f8e678f6e/mzaf_2013849650454367995.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9f538f4324acab011ed636a65c9855391f4d95e74acb5b7f0e4dfb21136d63ca",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d521e8b5a4bb5b233710f7902e700aece72fe725471552a948520f1a2db67965",
+        "anchorRecordingId": "apple_music:419672148",
+        "anchorArtistName": "Deux",
+        "anchorTrackName": "Game And Performance"
+      }
+    },
+    {
+      "row": {
+        "style": "minimal_wave",
+        "artist": "Deux",
+        "song": "Le Camion",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/25/11/44/25114414-7581-4d0c-d5ab-7c5351228b44/mzaf_16882492204554211231.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ef/07/f5/ef07f541-861e-9be6-3e95-717fb715c8c9/mzi.bxsqioyq.jpg/600x600bb.jpg",
+        "release_date": "2010-06-01",
+        "duration_sec": "326.0",
+        "artist_genre": "minimal wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/br/album/game-and-performance/419672125?i=419672148&uo=4",
+        "source_url": "https://music.apple.com/br/album/le-camion/419672125?i=419672315&uo=4",
+        "recording_id": "apple_music:419672315",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "minimal_wave",
+        "artist": "Deux",
+        "song": "Le Camion",
+        "recordingUrl": "https://music.apple.com/br/album/le-camion/419672125?i=419672315&uo=4",
+        "recordingId": "apple_music:419672315",
+        "provider": "apple_music",
+        "appleTrackId": "419672315",
+        "releaseTitle": "Decadence",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/25/11/44/25114414-7581-4d0c-d5ab-7c5351228b44/mzaf_16882492204554211231.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/br/album/game-and-performance/419672125?i=419672148&uo=4",
+        "evidenceLabel": "Decadence",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "419672125",
+        "appleArtistId": "91728554",
+        "applePrimaryGenre": "Alternativo",
+        "metadataUrl": "https://music.apple.com/br/album/le-camion/419672125",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Deux"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:14:45.299Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/25/11/44/25114414-7581-4d0c-d5ab-7c5351228b44/mzaf_16882492204554211231.plus.aac.p.m4a",
+          "sha256": "5e7c10104a0e0fe587f03dc9b8fc08cd16a2ed92437383846aae99f6ed46c4b1",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "564270d6280c37f488274c2f10941997d6c0f8c111671f4ea5eea69824db3857",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.387454364032467,
+          "checkedAt": "2026-12-18T05:14:45.299Z",
+          "recordingId": "apple_music:419672315",
+          "artist": "Deux",
+          "song": "Le Camion",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/25/11/44/25114414-7581-4d0c-d5ab-7c5351228b44/mzaf_16882492204554211231.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6c0762e90cc7360acde71fc51f14dd197d4020ad20a59f30d1fc078f8488d3de",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d521e8b5a4bb5b233710f7902e700aece72fe725471552a948520f1a2db67965",
+        "anchorRecordingId": "apple_music:419672148",
+        "anchorArtistName": "Deux",
+        "anchorTrackName": "Game And Performance"
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-18T03:28:25.238Z",
+  "checkedAt": "2026-12-18T05:19:38.608Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:1367890574",

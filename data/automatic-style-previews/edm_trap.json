@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "edm_trap",
-  "checkedAt": "2026-12-18T03:27:43.118Z",
+  "checkedAt": "2026-12-18T05:13:48.142Z",
   "records": [
     {
       "row": {
@@ -2919,6 +2919,936 @@
           "observedAt": "2026-12-18T03:19:08.337Z",
           "sha256": "086152d3f7223c736c4dc4ad19d84f80085cf35b9a42ab93603c2a3b9c66a293"
         }
+      }
+    },
+    {
+      "row": {
+        "style": "edm_trap",
+        "artist": "Richard Salter",
+        "song": "Hands Up",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a4/ee/d6/a4eed68e-4316-46ec-8196-8649aa5a8b98/mzaf_13619540520317310881.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/59/e0/a3/59e0a393-036a-e8b8-d6b8-8877510c9d55/191018259426.jpg/600x600bb.jpg",
+        "release_date": "2016-04-25",
+        "duration_sec": "172.5",
+        "artist_genre": "edm trap",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/let-it-move-ya/1220221991?i=1220222395&uo=4",
+        "source_url": "https://music.apple.com/us/album/hands-up/1220221991?i=1220222398&uo=4",
+        "recording_id": "apple_music:1220222398",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "edm_trap",
+        "artist": "Richard Salter",
+        "song": "Hands Up",
+        "recordingUrl": "https://music.apple.com/us/album/hands-up/1220221991?i=1220222398&uo=4",
+        "recordingId": "apple_music:1220222398",
+        "provider": "apple_music",
+        "appleTrackId": "1220222398",
+        "releaseTitle": "EDM Trap",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a4/ee/d6/a4eed68e-4316-46ec-8196-8649aa5a8b98/mzaf_13619540520317310881.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/let-it-move-ya/1220221991?i=1220222395&uo=4",
+        "evidenceLabel": "EDM Trap",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1220221991",
+        "appleArtistId": "275901178",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/hands-up/1220221991",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Richard Salter"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:31.839Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a4/ee/d6/a4eed68e-4316-46ec-8196-8649aa5a8b98/mzaf_13619540520317310881.plus.aac.p.m4a",
+          "sha256": "fa33339404555d13280b2ed914ad4ac3ffd5e44e2390db93a6e73c2023ff665f",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "fdcf6d4edc8e5d6ff59bf4c450ae6a45d2de0f74b7dec403701194015f78aec2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.200836760988785,
+          "checkedAt": "2026-12-18T04:58:31.839Z",
+          "recordingId": "apple_music:1220222398",
+          "artist": "Richard Salter",
+          "song": "Hands Up",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a4/ee/d6/a4eed68e-4316-46ec-8196-8649aa5a8b98/mzaf_13619540520317310881.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "af403de393ff3903cac7e467d17f1953a0a4133660f034dfc356ec6905caea4b",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7f63a87e1df9cd59086763c771d549f39d8cb42b10fb071d557297a517cb6034",
+        "anchorRecordingId": "apple_music:1220222395",
+        "anchorArtistName": "Richard Salter",
+        "anchorTrackName": "Let It Move Ya"
+      }
+    },
+    {
+      "row": {
+        "style": "edm_trap",
+        "artist": "Hucci",
+        "song": "The Fall",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/92/a6/c9/92a6c9b2-6639-5233-dc63-9a3825b42174/mzaf_1867672368475981485.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/0c/5f/fe/0c5ffefc-4dfb-44a6-15f8-91cb07855f86/5000x5000-195164784528-0-0.jpg/600x600bb.jpg",
+        "release_date": "2013-10-04",
+        "duration_sec": "304.98",
+        "artist_genre": "edm trap",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/cashmere/1659331623?i=1659331630&uo=4",
+        "source_url": "https://music.apple.com/us/album/the-fall/1659331623?i=1659331626&uo=4",
+        "recording_id": "apple_music:1659331626",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "edm_trap",
+        "artist": "Hucci",
+        "song": "The Fall",
+        "recordingUrl": "https://music.apple.com/us/album/the-fall/1659331623?i=1659331626&uo=4",
+        "recordingId": "apple_music:1659331626",
+        "provider": "apple_music",
+        "appleTrackId": "1659331626",
+        "releaseTitle": "Rose Gold",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/92/a6/c9/92a6c9b2-6639-5233-dc63-9a3825b42174/mzaf_1867672368475981485.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/cashmere/1659331623?i=1659331630&uo=4",
+        "evidenceLabel": "Rose Gold",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1659331623",
+        "appleArtistId": "587956078",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/the-fall/1659331623",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Hucci"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:31.157Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/92/a6/c9/92a6c9b2-6639-5233-dc63-9a3825b42174/mzaf_1867672368475981485.plus.aac.p.m4a",
+          "sha256": "96967580eecd56f08fc7a95ae6f7b0550085b50b7343fac3e44cd3154f44fc94",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "08a60ada81ffe85921e411ee11950120048a661f9f7a03438b4ce410819c89a2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2202815849808193,
+          "checkedAt": "2026-12-18T04:58:31.157Z",
+          "recordingId": "apple_music:1659331626",
+          "artist": "Hucci",
+          "song": "The Fall",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/92/a6/c9/92a6c9b2-6639-5233-dc63-9a3825b42174/mzaf_1867672368475981485.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6c395efcfc15f8882830e8d77b4d538dd5fc762a36594c5ca52d127b3d0748b6",
+          "playbackRate": 3
+        },
+        "metadataSha256": "98e9ef7072a891d6d94cfa179a34cd74490459eb925429590fed087d81c9c27b",
+        "anchorRecordingId": "apple_music:1659331630",
+        "anchorArtistName": "Hucci",
+        "anchorTrackName": "Cashmere"
+      }
+    },
+    {
+      "row": {
+        "style": "edm_trap",
+        "artist": "Hucci",
+        "song": "Prism",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/08/1b/8b/081b8b6a-3cda-9116-803d-f57f8441a988/mzaf_9508026554684622356.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/0c/5f/fe/0c5ffefc-4dfb-44a6-15f8-91cb07855f86/5000x5000-195164784528-0-0.jpg/600x600bb.jpg",
+        "release_date": "2013-10-04",
+        "duration_sec": "277.76",
+        "artist_genre": "edm trap",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/cashmere/1659331623?i=1659331630&uo=4",
+        "source_url": "https://music.apple.com/us/album/prism/1659331623?i=1659331627&uo=4",
+        "recording_id": "apple_music:1659331627",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "edm_trap",
+        "artist": "Hucci",
+        "song": "Prism",
+        "recordingUrl": "https://music.apple.com/us/album/prism/1659331623?i=1659331627&uo=4",
+        "recordingId": "apple_music:1659331627",
+        "provider": "apple_music",
+        "appleTrackId": "1659331627",
+        "releaseTitle": "Rose Gold",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/08/1b/8b/081b8b6a-3cda-9116-803d-f57f8441a988/mzaf_9508026554684622356.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/cashmere/1659331623?i=1659331630&uo=4",
+        "evidenceLabel": "Rose Gold",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1659331623",
+        "appleArtistId": "587956078",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/prism/1659331623",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Hucci"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:02:47.818Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/08/1b/8b/081b8b6a-3cda-9116-803d-f57f8441a988/mzaf_9508026554684622356.plus.aac.p.m4a",
+          "sha256": "52271a18acddde2ae652e5ff6f7154d43246b3b5eeed7d8d124461fa31732987",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "08a60ada81ffe85921e411ee11950120048a661f9f7a03438b4ce410819c89a2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.4093942830024306,
+          "checkedAt": "2026-12-18T05:02:47.818Z",
+          "recordingId": "apple_music:1659331627",
+          "artist": "Hucci",
+          "song": "Prism",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/08/1b/8b/081b8b6a-3cda-9116-803d-f57f8441a988/mzaf_9508026554684622356.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8fa7c8e65f9e31e5b72fbda481f45aa93d12e491edac182714a99e29c5009fb4",
+          "playbackRate": 3
+        },
+        "metadataSha256": "fdc7bc103aaa22b0f2b081f3197dd69ea4d9ca6fa6748883a82a199b21e41d23",
+        "anchorRecordingId": "apple_music:1659331630",
+        "anchorArtistName": "Hucci",
+        "anchorTrackName": "Cashmere"
+      }
+    },
+    {
+      "row": {
+        "style": "edm_trap",
+        "artist": "Hucci",
+        "song": "One Million",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a0/4c/e6/a04ce6a2-7ca7-83d5-5189-85e0a43c5b0a/mzaf_5380842765754642501.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/0c/5f/fe/0c5ffefc-4dfb-44a6-15f8-91cb07855f86/5000x5000-195164784528-0-0.jpg/600x600bb.jpg",
+        "release_date": "2013-10-04",
+        "duration_sec": "250.331",
+        "artist_genre": "edm trap",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/cashmere/1659331623?i=1659331630&uo=4",
+        "source_url": "https://music.apple.com/us/album/one-million/1659331623?i=1659331628&uo=4",
+        "recording_id": "apple_music:1659331628",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "edm_trap",
+        "artist": "Hucci",
+        "song": "One Million",
+        "recordingUrl": "https://music.apple.com/us/album/one-million/1659331623?i=1659331628&uo=4",
+        "recordingId": "apple_music:1659331628",
+        "provider": "apple_music",
+        "appleTrackId": "1659331628",
+        "releaseTitle": "Rose Gold",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a0/4c/e6/a04ce6a2-7ca7-83d5-5189-85e0a43c5b0a/mzaf_5380842765754642501.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/cashmere/1659331623?i=1659331630&uo=4",
+        "evidenceLabel": "Rose Gold",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1659331623",
+        "appleArtistId": "587956078",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/one-million/1659331623",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Hucci"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:11:21.354Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a0/4c/e6/a04ce6a2-7ca7-83d5-5189-85e0a43c5b0a/mzaf_5380842765754642501.plus.aac.p.m4a",
+          "sha256": "69912b9c6fca283fd22faa912aa4c4b840f7c66fa502e6f6a14b78d0c683ad6f",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "08a60ada81ffe85921e411ee11950120048a661f9f7a03438b4ce410819c89a2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.9019682759879917,
+          "checkedAt": "2026-12-18T05:11:21.354Z",
+          "recordingId": "apple_music:1659331628",
+          "artist": "Hucci",
+          "song": "One Million",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a0/4c/e6/a04ce6a2-7ca7-83d5-5189-85e0a43c5b0a/mzaf_5380842765754642501.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c2167d32793352d711af5622aa4a4e16fb685ee5e479a0eafcdec5bb1b563da7",
+          "playbackRate": 3
+        },
+        "metadataSha256": "fdc7bc103aaa22b0f2b081f3197dd69ea4d9ca6fa6748883a82a199b21e41d23",
+        "anchorRecordingId": "apple_music:1659331630",
+        "anchorArtistName": "Hucci",
+        "anchorTrackName": "Cashmere"
+      }
+    },
+    {
+      "row": {
+        "style": "edm_trap",
+        "artist": "Hucci",
+        "song": "300",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1e/90/31/1e9031dc-91e8-c8cf-8676-3883341eba8c/mzaf_9801658623486709931.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/0c/5f/fe/0c5ffefc-4dfb-44a6-15f8-91cb07855f86/5000x5000-195164784528-0-0.jpg/600x600bb.jpg",
+        "release_date": "2013-10-04",
+        "duration_sec": "174.681",
+        "artist_genre": "edm trap",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/cashmere/1659331623?i=1659331630&uo=4",
+        "source_url": "https://music.apple.com/us/album/300/1659331623?i=1659331629&uo=4",
+        "recording_id": "apple_music:1659331629",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "edm_trap",
+        "artist": "Hucci",
+        "song": "300",
+        "recordingUrl": "https://music.apple.com/us/album/300/1659331623?i=1659331629&uo=4",
+        "recordingId": "apple_music:1659331629",
+        "provider": "apple_music",
+        "appleTrackId": "1659331629",
+        "releaseTitle": "Rose Gold",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1e/90/31/1e9031dc-91e8-c8cf-8676-3883341eba8c/mzaf_9801658623486709931.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/cashmere/1659331623?i=1659331630&uo=4",
+        "evidenceLabel": "Rose Gold",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1659331623",
+        "appleArtistId": "587956078",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/300/1659331623",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Hucci"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:48.142Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1e/90/31/1e9031dc-91e8-c8cf-8676-3883341eba8c/mzaf_9801658623486709931.plus.aac.p.m4a",
+          "sha256": "f871396d790c64122257ee0bf32e50fa41e8f7dd60213ebdcf7e4f935a2e6f97",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "08a60ada81ffe85921e411ee11950120048a661f9f7a03438b4ce410819c89a2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1805840269917196,
+          "checkedAt": "2026-12-18T05:13:48.142Z",
+          "recordingId": "apple_music:1659331629",
+          "artist": "Hucci",
+          "song": "300",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1e/90/31/1e9031dc-91e8-c8cf-8676-3883341eba8c/mzaf_9801658623486709931.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ad930915520a731caf0014342cff4b66885ca43bdf02fec3fecf6ac29c56f044",
+          "playbackRate": 3
+        },
+        "metadataSha256": "fdc7bc103aaa22b0f2b081f3197dd69ea4d9ca6fa6748883a82a199b21e41d23",
+        "anchorRecordingId": "apple_music:1659331630",
+        "anchorArtistName": "Hucci",
+        "anchorTrackName": "Cashmere"
+      }
+    },
+    {
+      "row": {
+        "style": "edm_trap",
+        "artist": "Sonic Blood",
+        "song": "APOCALYPTIC",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4b/1f/dd/4b1fdd3d-f8f3-9fda-9a4f-f3769d47dbfc/mzaf_8172978231235805508.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/31/f9/8c/31f98ca0-b2c1-7364-8667-a44cbcc6de5d/artwork.jpg/600x600bb.jpg",
+        "release_date": "2025-10-24",
+        "duration_sec": "188.8",
+        "artist_genre": "edm trap",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/strawberry-milkshake/1844543007?i=1844543008&uo=4",
+        "source_url": "https://music.apple.com/us/album/apocalyptic/1844543007?i=1844543013&uo=4",
+        "recording_id": "apple_music:1844543013",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "edm_trap",
+        "artist": "Sonic Blood",
+        "song": "APOCALYPTIC",
+        "recordingUrl": "https://music.apple.com/us/album/apocalyptic/1844543007?i=1844543013&uo=4",
+        "recordingId": "apple_music:1844543013",
+        "provider": "apple_music",
+        "appleTrackId": "1844543013",
+        "releaseTitle": "EVERYTHING IS STATIC!",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4b/1f/dd/4b1fdd3d-f8f3-9fda-9a4f-f3769d47dbfc/mzaf_8172978231235805508.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/strawberry-milkshake/1844543007?i=1844543008&uo=4",
+        "evidenceLabel": "EVERYTHING IS STATIC!",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1844543007",
+        "appleArtistId": "1819059012",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/apocalyptic/1844543007",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sonic Blood"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:30.021Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4b/1f/dd/4b1fdd3d-f8f3-9fda-9a4f-f3769d47dbfc/mzaf_8172978231235805508.plus.aac.p.m4a",
+          "sha256": "86cf4012d90a0977f3eb5d67d2d60b26a975de7884c55df690e2fd67e13781d0",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a910087f4e75142abd4ff74a8e07381b4372d265bd760508d993013a0821d6bf",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.4095417689838565,
+          "checkedAt": "2026-12-18T04:58:30.021Z",
+          "recordingId": "apple_music:1844543013",
+          "artist": "Sonic Blood",
+          "song": "APOCALYPTIC",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4b/1f/dd/4b1fdd3d-f8f3-9fda-9a4f-f3769d47dbfc/mzaf_8172978231235805508.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3fb75a5c1816ea79ead926a5fb0c2cbd95f2994cbf2d339284d496516926a540",
+          "playbackRate": 3
+        },
+        "metadataSha256": "bb508a550519d5b5d0a7bd6c5b96df5e51033ace5c1a939c748ed189d845fe05",
+        "anchorRecordingId": "apple_music:1844543008",
+        "anchorArtistName": "Sonic Blood",
+        "anchorTrackName": "STRAWBERRY MILKSHAKE"
+      }
+    },
+    {
+      "row": {
+        "style": "edm_trap",
+        "artist": "Sonic Blood",
+        "song": "NOSEDIVE INTO DARKNESS",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2e/e7/1d/2ee71dec-55c9-947d-21b4-0102621da94f/mzaf_8285024513015259126.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/31/f9/8c/31f98ca0-b2c1-7364-8667-a44cbcc6de5d/artwork.jpg/600x600bb.jpg",
+        "release_date": "2025-10-24",
+        "duration_sec": "182.897",
+        "artist_genre": "edm trap",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/strawberry-milkshake/1844543007?i=1844543008&uo=4",
+        "source_url": "https://music.apple.com/us/album/nosedive-into-darkness/1844543007?i=1844543014&uo=4",
+        "recording_id": "apple_music:1844543014",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "edm_trap",
+        "artist": "Sonic Blood",
+        "song": "NOSEDIVE INTO DARKNESS",
+        "recordingUrl": "https://music.apple.com/us/album/nosedive-into-darkness/1844543007?i=1844543014&uo=4",
+        "recordingId": "apple_music:1844543014",
+        "provider": "apple_music",
+        "appleTrackId": "1844543014",
+        "releaseTitle": "EVERYTHING IS STATIC!",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2e/e7/1d/2ee71dec-55c9-947d-21b4-0102621da94f/mzaf_8285024513015259126.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/strawberry-milkshake/1844543007?i=1844543008&uo=4",
+        "evidenceLabel": "EVERYTHING IS STATIC!",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1844543007",
+        "appleArtistId": "1819059012",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/nosedive-into-darkness/1844543007",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sonic Blood"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:02:47.610Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2e/e7/1d/2ee71dec-55c9-947d-21b4-0102621da94f/mzaf_8285024513015259126.plus.aac.p.m4a",
+          "sha256": "0c203788215c50cd2646653f4fb50a72c533d484ba4de2c389acdf32ee898618",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a910087f4e75142abd4ff74a8e07381b4372d265bd760508d993013a0821d6bf",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2671689169896214,
+          "checkedAt": "2026-12-18T05:02:47.610Z",
+          "recordingId": "apple_music:1844543014",
+          "artist": "Sonic Blood",
+          "song": "NOSEDIVE INTO DARKNESS",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2e/e7/1d/2ee71dec-55c9-947d-21b4-0102621da94f/mzaf_8285024513015259126.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9dbe12ed5bb747b7898dd84b11498acf07c417c17eb4d88b9c7e638c3e1731a2",
+          "playbackRate": 3
+        },
+        "metadataSha256": "bb508a550519d5b5d0a7bd6c5b96df5e51033ace5c1a939c748ed189d845fe05",
+        "anchorRecordingId": "apple_music:1844543008",
+        "anchorArtistName": "Sonic Blood",
+        "anchorTrackName": "STRAWBERRY MILKSHAKE"
+      }
+    },
+    {
+      "row": {
+        "style": "edm_trap",
+        "artist": "Sonic Blood",
+        "song": "RUNNING WITH YOU",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9c/ae/ca/9caeca16-fffd-34f3-681f-ee3056761696/mzaf_10552098764655693400.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/31/f9/8c/31f98ca0-b2c1-7364-8667-a44cbcc6de5d/artwork.jpg/600x600bb.jpg",
+        "release_date": "2025-10-24",
+        "duration_sec": "204.8",
+        "artist_genre": "edm trap",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/strawberry-milkshake/1844543007?i=1844543008&uo=4",
+        "source_url": "https://music.apple.com/us/album/running-with-you/1844543007?i=1844543015&uo=4",
+        "recording_id": "apple_music:1844543015",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "edm_trap",
+        "artist": "Sonic Blood",
+        "song": "RUNNING WITH YOU",
+        "recordingUrl": "https://music.apple.com/us/album/running-with-you/1844543007?i=1844543015&uo=4",
+        "recordingId": "apple_music:1844543015",
+        "provider": "apple_music",
+        "appleTrackId": "1844543015",
+        "releaseTitle": "EVERYTHING IS STATIC!",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9c/ae/ca/9caeca16-fffd-34f3-681f-ee3056761696/mzaf_10552098764655693400.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/strawberry-milkshake/1844543007?i=1844543008&uo=4",
+        "evidenceLabel": "EVERYTHING IS STATIC!",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1844543007",
+        "appleArtistId": "1819059012",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/running-with-you/1844543007",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sonic Blood"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:06:49.207Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9c/ae/ca/9caeca16-fffd-34f3-681f-ee3056761696/mzaf_10552098764655693400.plus.aac.p.m4a",
+          "sha256": "471e4d73df32878844594c4bc0cf441d606f36b3699452d601b21caec5bc82d7",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a910087f4e75142abd4ff74a8e07381b4372d265bd760508d993013a0821d6bf",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2629252139913976,
+          "checkedAt": "2026-12-18T05:06:49.207Z",
+          "recordingId": "apple_music:1844543015",
+          "artist": "Sonic Blood",
+          "song": "RUNNING WITH YOU",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9c/ae/ca/9caeca16-fffd-34f3-681f-ee3056761696/mzaf_10552098764655693400.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "46dd51c0b1367477b47ebd993200ec3feed2a36c4352472c489bf8767041cd0c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "bb508a550519d5b5d0a7bd6c5b96df5e51033ace5c1a939c748ed189d845fe05",
+        "anchorRecordingId": "apple_music:1844543008",
+        "anchorArtistName": "Sonic Blood",
+        "anchorTrackName": "STRAWBERRY MILKSHAKE"
+      }
+    },
+    {
+      "row": {
+        "style": "edm_trap",
+        "artist": "Sonic Blood",
+        "song": "OUT OF OPTIONS",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/18/c8/e9/18c8e948-5366-5c84-3f3c-f18b898dc306/mzaf_8996908022195102307.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/31/f9/8c/31f98ca0-b2c1-7364-8667-a44cbcc6de5d/artwork.jpg/600x600bb.jpg",
+        "release_date": "2025-10-24",
+        "duration_sec": "204.8",
+        "artist_genre": "edm trap",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/strawberry-milkshake/1844543007?i=1844543008&uo=4",
+        "source_url": "https://music.apple.com/us/album/out-of-options/1844543007?i=1844543016&uo=4",
+        "recording_id": "apple_music:1844543016",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "edm_trap",
+        "artist": "Sonic Blood",
+        "song": "OUT OF OPTIONS",
+        "recordingUrl": "https://music.apple.com/us/album/out-of-options/1844543007?i=1844543016&uo=4",
+        "recordingId": "apple_music:1844543016",
+        "provider": "apple_music",
+        "appleTrackId": "1844543016",
+        "releaseTitle": "EVERYTHING IS STATIC!",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/18/c8/e9/18c8e948-5366-5c84-3f3c-f18b898dc306/mzaf_8996908022195102307.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/strawberry-milkshake/1844543007?i=1844543008&uo=4",
+        "evidenceLabel": "EVERYTHING IS STATIC!",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1844543007",
+        "appleArtistId": "1819059012",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/out-of-options/1844543007",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sonic Blood"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:11:21.370Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/18/c8/e9/18c8e948-5366-5c84-3f3c-f18b898dc306/mzaf_8996908022195102307.plus.aac.p.m4a",
+          "sha256": "6846bf049d3de6f8f897f31a7d25c7629f6974762e479cc20eea6c9ebb1c6e38",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a910087f4e75142abd4ff74a8e07381b4372d265bd760508d993013a0821d6bf",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3915838679910983,
+          "checkedAt": "2026-12-18T05:11:21.370Z",
+          "recordingId": "apple_music:1844543016",
+          "artist": "Sonic Blood",
+          "song": "OUT OF OPTIONS",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/18/c8/e9/18c8e948-5366-5c84-3f3c-f18b898dc306/mzaf_8996908022195102307.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8dab7c0070f1a3ad0cc30e73405da3252021d2882fa49ff729fb548d2cba2547",
+          "playbackRate": 3
+        },
+        "metadataSha256": "bb508a550519d5b5d0a7bd6c5b96df5e51033ace5c1a939c748ed189d845fe05",
+        "anchorRecordingId": "apple_music:1844543008",
+        "anchorArtistName": "Sonic Blood",
+        "anchorTrackName": "STRAWBERRY MILKSHAKE"
+      }
+    },
+    {
+      "row": {
+        "style": "edm_trap",
+        "artist": "Hucci",
+        "song": "Cleopatra (Original)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/aa/d8/14/aad814b0-c0de-e3da-bc45-b43327989583/mzaf_5373130671559815466.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e3/3a/e8/e33ae8f7-f8bc-5c89-d2b1-580b8e96e676/5000x5000-840507997164-0-0.jpg/600x600bb.jpg",
+        "release_date": "2024-04-12",
+        "duration_sec": "229.312",
+        "artist_genre": "edm trap",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/street-league/6821106631?i=6821106632&uo=4",
+        "source_url": "https://music.apple.com/us/album/cleopatra-original/6821106631?i=6821106635&uo=4",
+        "recording_id": "apple_music:6821106635",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "edm_trap",
+        "artist": "Hucci",
+        "song": "Cleopatra (Original)",
+        "recordingUrl": "https://music.apple.com/us/album/cleopatra-original/6821106631?i=6821106635&uo=4",
+        "recordingId": "apple_music:6821106635",
+        "provider": "apple_music",
+        "appleTrackId": "6821106635",
+        "releaseTitle": "Street League / Cleopatra - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/aa/d8/14/aad814b0-c0de-e3da-bc45-b43327989583/mzaf_5373130671559815466.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/street-league/6821106631?i=6821106632&uo=4",
+        "evidenceLabel": "Street League / Cleopatra - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6821106631",
+        "appleArtistId": "587956078",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/cleopatra-original/6821106631",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Hucci"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:06:49.307Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/aa/d8/14/aad814b0-c0de-e3da-bc45-b43327989583/mzaf_5373130671559815466.plus.aac.p.m4a",
+          "sha256": "1931b0336ee209e5a3928e01b1cf86aced102b01d4809385457828faf6ad5a2a",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d12b78d1682d5bf7eadefe4ef2d79befeb7e96f33e61833fa1e1e03488fb5d7b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3175945329766554,
+          "checkedAt": "2026-12-18T05:06:49.307Z",
+          "recordingId": "apple_music:6821106635",
+          "artist": "Hucci",
+          "song": "Cleopatra (Original)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/aa/d8/14/aad814b0-c0de-e3da-bc45-b43327989583/mzaf_5373130671559815466.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "956bea9e32059f196d97776a25252dd8af3ebff93923989e063b95ab6ccf395e",
+          "playbackRate": 3
+        },
+        "metadataSha256": "fdc7bc103aaa22b0f2b081f3197dd69ea4d9ca6fa6748883a82a199b21e41d23",
+        "anchorRecordingId": "apple_music:6821106632",
+        "anchorArtistName": "Hucci",
+        "anchorTrackName": "Street League"
       }
     }
   ],

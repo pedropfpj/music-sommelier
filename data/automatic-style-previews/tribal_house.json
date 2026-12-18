@@ -1644,6 +1644,96 @@
           "sha256": "8f3673f3948c17dd51c090f03e502d182c832b853062ee48c782f7f771e2d65b"
         }
       }
+    },
+    {
+      "row": {
+        "style": "tribal_house",
+        "artist": "Tim Le Funk",
+        "song": "My Head Is a Jungle",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/24/6b/7b/246b7bc9-068b-8d36-f51c-b2cd070505f9/mzaf_12486977964357912677.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/66/b0/c1/66b0c18a-6f75-322c-9066-85f864784f38/cover.jpg/600x600bb.jpg",
+        "release_date": "2013-12-30",
+        "duration_sec": "346.717",
+        "artist_genre": "tribal house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/my-head-is-a-jungle/880486053",
+        "source_url": "https://music.apple.com/us/album/my-head-is-a-jungle/880486053?i=880486117&uo=4",
+        "recording_id": "apple_music:880486117",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "tribal_house",
+        "artist": "Tim Le Funk",
+        "song": "My Head Is a Jungle",
+        "recordingUrl": "https://music.apple.com/us/album/my-head-is-a-jungle/880486053?i=880486117&uo=4",
+        "recordingId": "apple_music:880486117",
+        "provider": "apple_music",
+        "appleTrackId": "880486117",
+        "releaseTitle": "Tribal House - Modern Culture Vol.2",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/24/6b/7b/246b7bc9-068b-8d36-f51c-b2cd070505f9/mzaf_12486977964357912677.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/my-head-is-a-jungle/880486053",
+        "evidenceLabel": "Apple Music · Tribal House - Modern Culture Vol.2",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "880486053",
+        "appleArtistId": "453629786",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/my-head-is-a-jungle/880486053",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Tim Le Funk"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:54.133Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/24/6b/7b/246b7bc9-068b-8d36-f51c-b2cd070505f9/mzaf_12486977964357912677.plus.aac.p.m4a",
+          "sha256": "b04287ea3be3edba66282bc6b7e5ddd3c270f7998087ed00cc9a7bebfbfdfdd3",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "21d5f6170a3d1abd30ac3274301f3202b71121018bd2624b9ca6206532f8648e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.374235024997546,
+          "checkedAt": "2026-12-18T05:05:54.133Z",
+          "recordingId": "apple_music:880486117",
+          "artist": "Tim Le Funk",
+          "song": "My Head Is a Jungle",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/24/6b/7b/246b7bc9-068b-8d36-f51c-b2cd070505f9/mzaf_12486977964357912677.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4cf9300cbc33e1f6aad22e127c3e3eda54852953f0ea4feeb99ca4a4029451d5",
+          "playbackRate": 3
+        },
+        "metadataSha256": "55b9546a81e9c4e00af76b0382daee65708bd8785e22d77147be33cc89f9f2ec"
+      }
     }
   ],
   "identityAliases": [],
@@ -1658,7 +1748,7 @@
       ]
     }
   ],
-  "checkedAt": "2026-12-18T03:25:14.008Z",
+  "checkedAt": "2026-12-18T05:05:54.133Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:588921248",

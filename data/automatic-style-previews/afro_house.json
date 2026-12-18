@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "afro_house",
-  "checkedAt": "2026-12-18T03:29:47.046Z",
+  "checkedAt": "2026-12-18T05:09:20.451Z",
   "records": [
     {
       "row": {
@@ -1607,6 +1607,3288 @@
         "anchorRecordingId": "apple_music:1816442596",
         "anchorArtistName": "Caiiro",
         "anchorTrackName": "The Akan"
+      }
+    },
+    {
+      "row": {
+        "style": "afro_house",
+        "artist": "Timmy Regisford",
+        "song": "Bathi Ndiyabanda",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/96/3e/dc/963edc7a-d8f4-d552-e4f8-3de28ec9cb81/mzaf_4539483916809573054.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music5/v4/7d/5e/e1/7d5ee12f-87b2-4320-1c3a-1f6777bace43/cover.jpg/600x600bb.jpg",
+        "release_date": "2014-11-03",
+        "duration_sec": "288.0",
+        "artist_genre": "afro house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/afro-house-essentials/pl.b6092fa6766647b09b1a92961d1c12f2",
+        "source_url": "https://music.apple.com/us/album/bathi-ndiyabanda/1011865020?i=1011865387&uo=4",
+        "recording_id": "apple_music:1011865387",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "afro_house",
+        "artist": "Timmy Regisford",
+        "song": "Bathi Ndiyabanda",
+        "recordingUrl": "https://music.apple.com/us/album/bathi-ndiyabanda/1011865020?i=1011865387&uo=4",
+        "recordingId": "apple_music:1011865387",
+        "provider": "apple_music",
+        "appleTrackId": "1011865387",
+        "releaseTitle": "Umoya, Vol. 2 - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/96/3e/dc/963edc7a-d8f4-d552-e4f8-3de28ec9cb81/mzaf_4539483916809573054.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/afro-house-essentials/pl.b6092fa6766647b09b1a92961d1c12f2",
+        "evidenceLabel": "Apple Music African · Afro House Essentials · Bathi Ndiyabanda",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1011865020",
+        "appleArtistId": "19058761",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/bathi-ndiyabanda/1011865020",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Timmy Regisford"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:46:47.739Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/96/3e/dc/963edc7a-d8f4-d552-e4f8-3de28ec9cb81/mzaf_4539483916809573054.plus.aac.p.m4a",
+          "sha256": "437e31dee9c2582a216b5499be083ab9a6bda85191ac0362f42c7ba166c0b445",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9012bb723cc3ba15c9290a9aa1a211cc7328e47d0517350d9580b03978e54084",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.275213640997434,
+          "checkedAt": "2026-12-18T04:46:47.739Z",
+          "recordingId": "apple_music:1011865387",
+          "artist": "Timmy Regisford",
+          "song": "Bathi Ndiyabanda",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/96/3e/dc/963edc7a-d8f4-d552-e4f8-3de28ec9cb81/mzaf_4539483916809573054.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5f804433f15a591244ec7ed324a80b9771a40ddd6274cd6fed7adb24a1d4fc6f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "2e3790561f7fdae4a37914ac3e4f0728f3bfb9e91f42aa0729e025893eacfecf",
+        "playlist": {
+          "name": "Afro House Essentials",
+          "position": 110,
+          "url": "https://music.apple.com/us/song/bathi-ndiyabanda/1011865387",
+          "observedAt": "2026-12-18T04:29:17.044Z",
+          "sha256": "1e72a62a3fb1219dbe1e5f5313da82b6332937d7b8d3cd5102458d368a5986ea"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "afro_house",
+        "artist": "Kaylow",
+        "song": "War For You",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d6/20/41/d62041e5-9861-1440-9d59-6498219e0b8f/mzaf_4036103776396845468.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/66/0e/dc/660edc9d-76a0-39b4-7031-819f546b2e17/886446491035.jpg/600x600bb.jpg",
+        "release_date": "2017-05-19",
+        "duration_sec": "282.017",
+        "artist_genre": "afro house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/afro-house-essentials/pl.b6092fa6766647b09b1a92961d1c12f2",
+        "source_url": "https://music.apple.com/us/album/war-for-you/1229583120?i=1229583121&uo=4",
+        "recording_id": "apple_music:1229583121",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "afro_house",
+        "artist": "Kaylow",
+        "song": "War For You",
+        "recordingUrl": "https://music.apple.com/us/album/war-for-you/1229583120?i=1229583121&uo=4",
+        "recordingId": "apple_music:1229583121",
+        "provider": "apple_music",
+        "appleTrackId": "1229583121",
+        "releaseTitle": "War For You - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d6/20/41/d62041e5-9861-1440-9d59-6498219e0b8f/mzaf_4036103776396845468.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/afro-house-essentials/pl.b6092fa6766647b09b1a92961d1c12f2",
+        "evidenceLabel": "Apple Music African · Afro House Essentials · War For You",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1229583120",
+        "appleArtistId": "467831665",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/war-for-you/1229583120",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kaylow"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:46:39.215Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d6/20/41/d62041e5-9861-1440-9d59-6498219e0b8f/mzaf_4036103776396845468.plus.aac.p.m4a",
+          "sha256": "005371cd2431a8f095ba993b4bc7f9894d0f33dbd309189c883623c6fd031195",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "10c46efe9376f82fd4bca3c231862e5a502e66a7739cd202f1c6ca87875d8354",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 4.178457113969219,
+          "checkedAt": "2026-12-18T04:46:39.215Z",
+          "recordingId": "apple_music:1229583121",
+          "artist": "Kaylow",
+          "song": "War For You",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d6/20/41/d62041e5-9861-1440-9d59-6498219e0b8f/mzaf_4036103776396845468.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e3dd5d76a58ed8dbcef1118c36bd99893a154c288ad42b210d207753e963235e",
+          "playbackRate": 3
+        },
+        "metadataSha256": "0450513b7e15fc68c76d873b217e20861f14892a91b820d7dcee7bb9b224b0e6",
+        "playlist": {
+          "name": "Afro House Essentials",
+          "position": 35,
+          "url": "https://music.apple.com/us/song/war-for-you/1229583121",
+          "observedAt": "2026-12-18T04:29:17.044Z",
+          "sha256": "1e72a62a3fb1219dbe1e5f5313da82b6332937d7b8d3cd5102458d368a5986ea"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "afro_house",
+        "artist": "NaakMusiQ",
+        "song": "Mamelani",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/44/fd/7a/44fd7ab4-fd12-7be6-c41f-5fe290fecfb2/mzaf_1829306691631598863.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music127/v4/2e/02/6f/2e026f6d-0adb-dead-b155-22ab91c8b2d9/dj.ufjrouts.png/600x600bb.jpg",
+        "release_date": "2017-07-07",
+        "duration_sec": "304.762",
+        "artist_genre": "afro house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/afro-house-essentials/pl.b6092fa6766647b09b1a92961d1c12f2",
+        "source_url": "https://music.apple.com/us/album/mamelani/1255903450?i=1255903693&uo=4",
+        "recording_id": "apple_music:1255903693",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "afro_house",
+        "artist": "NaakMusiQ",
+        "song": "Mamelani",
+        "recordingUrl": "https://music.apple.com/us/album/mamelani/1255903450?i=1255903693&uo=4",
+        "recordingId": "apple_music:1255903693",
+        "provider": "apple_music",
+        "appleTrackId": "1255903693",
+        "releaseTitle": "Mamelani - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/44/fd/7a/44fd7ab4-fd12-7be6-c41f-5fe290fecfb2/mzaf_1829306691631598863.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/afro-house-essentials/pl.b6092fa6766647b09b1a92961d1c12f2",
+        "evidenceLabel": "Apple Music African · Afro House Essentials · Mamelani",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1255903450",
+        "appleArtistId": "492252318",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/mamelani/1255903450",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "NaakMusiQ"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:46:45.428Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/44/fd/7a/44fd7ab4-fd12-7be6-c41f-5fe290fecfb2/mzaf_1829306691631598863.plus.aac.p.m4a",
+          "sha256": "29181d354914c240fafd28313537d5c7feddf623e19f09a4629f58a3399c2521",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.021995,
+            "pcmBytes": 10591760
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5e0785f620dc42707de5ad302ebb2e5c07cbefc91480c49ade61f9b61d901869",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.352654522014894,
+          "checkedAt": "2026-12-18T04:46:45.428Z",
+          "recordingId": "apple_music:1255903693",
+          "artist": "NaakMusiQ",
+          "song": "Mamelani",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/44/fd/7a/44fd7ab4-fd12-7be6-c41f-5fe290fecfb2/mzaf_1829306691631598863.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ebc59b043a339c709efbda8964cb4318244f975d0063581d0b8d3ab1db750f03",
+          "playbackRate": 3
+        },
+        "metadataSha256": "0450513b7e15fc68c76d873b217e20861f14892a91b820d7dcee7bb9b224b0e6",
+        "playlist": {
+          "name": "Afro House Essentials",
+          "position": 91,
+          "url": "https://music.apple.com/us/song/mamelani/1255903693",
+          "observedAt": "2026-12-18T04:29:17.044Z",
+          "sha256": "1e72a62a3fb1219dbe1e5f5313da82b6332937d7b8d3cd5102458d368a5986ea"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "afro_house",
+        "artist": "AudioGasmic SoundZ",
+        "song": "Abashwe",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/8f/2d/f9/8f2df996-24bd-ba0b-1894-22980ecc7081/mzaf_4547075803098359135.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/1d/5b/51/1d5b51f3-cc74-0a96-7e18-6f446351a8d4/cover.jpg/600x600bb.jpg",
+        "release_date": "2017-04-14",
+        "duration_sec": "427.255",
+        "artist_genre": "afro house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/afro-house-essentials/pl.b6092fa6766647b09b1a92961d1c12f2",
+        "source_url": "https://music.apple.com/us/album/abashwe/1310588084?i=1310588537&uo=4",
+        "recording_id": "apple_music:1310588537",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "afro_house",
+        "artist": "AudioGasmic SoundZ",
+        "song": "Abashwe",
+        "recordingUrl": "https://music.apple.com/us/album/abashwe/1310588084?i=1310588537&uo=4",
+        "recordingId": "apple_music:1310588537",
+        "provider": "apple_music",
+        "appleTrackId": "1310588537",
+        "releaseTitle": "Abashwe - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/8f/2d/f9/8f2df996-24bd-ba0b-1894-22980ecc7081/mzaf_4547075803098359135.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/afro-house-essentials/pl.b6092fa6766647b09b1a92961d1c12f2",
+        "evidenceLabel": "Apple Music African · Afro House Essentials · Abashwe",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1310588084",
+        "appleArtistId": "1215983104",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/abashwe/1310588084",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "AudioGasmic SoundZ"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:46:53.726Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/8f/2d/f9/8f2df996-24bd-ba0b-1894-22980ecc7081/mzaf_4547075803098359135.plus.aac.p.m4a",
+          "sha256": "957feab133726ca088bed9bd172b7afa5f23ee05da20938eb3cad0122874310d",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8c94316ac3faf97a7c0454aaa8cdc465a7e44b2b274d30f41e8d846bcf4ae0d2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1730120260014214,
+          "checkedAt": "2026-12-18T04:46:53.726Z",
+          "recordingId": "apple_music:1310588537",
+          "artist": "AudioGasmic SoundZ",
+          "song": "Abashwe",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/8f/2d/f9/8f2df996-24bd-ba0b-1894-22980ecc7081/mzaf_4547075803098359135.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "40a11dc263f2794bbd9a7d686ee447882225733cade95133d4192041604e8f50",
+          "playbackRate": 3
+        },
+        "metadataSha256": "2e3790561f7fdae4a37914ac3e4f0728f3bfb9e91f42aa0729e025893eacfecf",
+        "playlist": {
+          "name": "Afro House Essentials",
+          "position": 133,
+          "url": "https://music.apple.com/us/song/abashwe/1310588537",
+          "observedAt": "2026-12-18T04:29:17.044Z",
+          "sha256": "1e72a62a3fb1219dbe1e5f5313da82b6332937d7b8d3cd5102458d368a5986ea"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "afro_house",
+        "artist": "Djeff",
+        "song": "Labyrinth",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/59/af/65/59af6568-11d4-d2d0-61d6-f56a07799cfa/mzaf_997745484857363949.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/7e/ee/36/7eee36db-d1b0-eaf5-2c46-5a4f7fcf067b/4050486130773.jpg/600x600bb.jpg",
+        "release_date": "2018-04-14",
+        "duration_sec": "466.452",
+        "artist_genre": "afro house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/afro-house-essentials/pl.b6092fa6766647b09b1a92961d1c12f2",
+        "source_url": "https://music.apple.com/us/album/labyrinth/1355656911?i=1355657115&uo=4",
+        "recording_id": "apple_music:1355657115",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "afro_house",
+        "artist": "Djeff",
+        "song": "Labyrinth",
+        "recordingUrl": "https://music.apple.com/us/album/labyrinth/1355656911?i=1355657115&uo=4",
+        "recordingId": "apple_music:1355657115",
+        "provider": "apple_music",
+        "appleTrackId": "1355657115",
+        "releaseTitle": "Labyrinth - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/59/af/65/59af6568-11d4-d2d0-61d6-f56a07799cfa/mzaf_997745484857363949.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/afro-house-essentials/pl.b6092fa6766647b09b1a92961d1c12f2",
+        "evidenceLabel": "Apple Music African · Afro House Essentials · Labyrinth",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1355656911",
+        "appleArtistId": "284482672",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/labyrinth/1355656911",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Djeff"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:47:09.416Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/59/af/65/59af6568-11d4-d2d0-61d6-f56a07799cfa/mzaf_997745484857363949.plus.aac.p.m4a",
+          "sha256": "d62d4b3811fde63e7d076329c1e4fcc990a9eadf35b05a2fdfd50ae82f2d215a",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "39e6e79bef23021fe8e85102228090b80c9ee6a9434e01ad38da7c6e71955369",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.4014303560366326,
+          "checkedAt": "2026-12-18T04:47:09.416Z",
+          "recordingId": "apple_music:1355657115",
+          "artist": "Djeff",
+          "song": "Labyrinth",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/59/af/65/59af6568-11d4-d2d0-61d6-f56a07799cfa/mzaf_997745484857363949.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f5959e7186d94fa41ce724f036677b16f6b979f627ee54cc0221319efb4be917",
+          "playbackRate": 3
+        },
+        "metadataSha256": "2e3790561f7fdae4a37914ac3e4f0728f3bfb9e91f42aa0729e025893eacfecf",
+        "playlist": {
+          "name": "Afro House Essentials",
+          "position": 183,
+          "url": "https://music.apple.com/us/song/labyrinth/1355657115",
+          "observedAt": "2026-12-18T04:29:17.044Z",
+          "sha256": "1e72a62a3fb1219dbe1e5f5313da82b6332937d7b8d3cd5102458d368a5986ea"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "afro_house",
+        "artist": "Culoe De Song",
+        "song": "Rambo",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8b/ac/e3/8bace3ef-997e-b50c-b878-5afd7b355312/mzaf_1016534884338944730.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/1d/b4/4d/1db44dd6-1b54-c357-5bdb-095658023584/content_art_2FftQYg9ZTHCYaSAIxBIVG_Culoe.jpg/600x600bb.jpg",
+        "release_date": "2018-03-20",
+        "duration_sec": "266.281",
+        "artist_genre": "afro house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/afro-house-essentials/pl.b6092fa6766647b09b1a92961d1c12f2",
+        "source_url": "https://music.apple.com/us/album/rambo/1358894725?i=1358894737&uo=4",
+        "recording_id": "apple_music:1358894737",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "afro_house",
+        "artist": "Culoe De Song",
+        "song": "Rambo",
+        "recordingUrl": "https://music.apple.com/us/album/rambo/1358894725?i=1358894737&uo=4",
+        "recordingId": "apple_music:1358894737",
+        "provider": "apple_music",
+        "appleTrackId": "1358894737",
+        "releaseTitle": "BLACK",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8b/ac/e3/8bace3ef-997e-b50c-b878-5afd7b355312/mzaf_1016534884338944730.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/afro-house-essentials/pl.b6092fa6766647b09b1a92961d1c12f2",
+        "evidenceLabel": "Apple Music African · Afro House Essentials · Rambo",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1358894725",
+        "appleArtistId": "313980737",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/rambo/1358894725",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Culoe De Song"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:46:43.028Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8b/ac/e3/8bace3ef-997e-b50c-b878-5afd7b355312/mzaf_1016534884338944730.plus.aac.p.m4a",
+          "sha256": "d6179c9a347c41a3827d1f3965a98949287ad420cd26f5275f9e47ee03c5c0fb",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "74cfa076e597b5f7d793c08e554ffb37be8dee28d3731e36be37feced7b2be56",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2554058890017257,
+          "checkedAt": "2026-12-18T04:46:43.028Z",
+          "recordingId": "apple_music:1358894737",
+          "artist": "Culoe De Song",
+          "song": "Rambo",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8b/ac/e3/8bace3ef-997e-b50c-b878-5afd7b355312/mzaf_1016534884338944730.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c4d3cbada0d66607e00a9fdc0d66910e5ff454f67e4f9a0f173a7717694a77d7",
+          "playbackRate": 3
+        },
+        "metadataSha256": "0450513b7e15fc68c76d873b217e20861f14892a91b820d7dcee7bb9b224b0e6",
+        "playlist": {
+          "name": "Afro House Essentials",
+          "position": 57,
+          "url": "https://music.apple.com/us/song/rambo/1358894737",
+          "observedAt": "2026-12-18T04:29:17.044Z",
+          "sha256": "1e72a62a3fb1219dbe1e5f5313da82b6332937d7b8d3cd5102458d368a5986ea"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "afro_house",
+        "artist": "Vanco",
+        "song": "Gifted Souls",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/56/2e/f2/562ef212-9940-414d-99c7-88415e9121c0/mzaf_3935203991760162620.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/14/fd/53/14fd536a-8d14-a7f9-2f62-2e273e72cbfb/4050486133071_cover.jpg/600x600bb.jpg",
+        "release_date": "2018-05-17",
+        "duration_sec": "433.92",
+        "artist_genre": "afro house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/afro-house-essentials/pl.b6092fa6766647b09b1a92961d1c12f2",
+        "source_url": "https://music.apple.com/us/album/gifted-souls/1366218507?i=1366218512&uo=4",
+        "recording_id": "apple_music:1366218512",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "afro_house",
+        "artist": "Vanco",
+        "song": "Gifted Souls",
+        "recordingUrl": "https://music.apple.com/us/album/gifted-souls/1366218507?i=1366218512&uo=4",
+        "recordingId": "apple_music:1366218512",
+        "provider": "apple_music",
+        "appleTrackId": "1366218512",
+        "releaseTitle": "Gifted Souls - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/56/2e/f2/562ef212-9940-414d-99c7-88415e9121c0/mzaf_3935203991760162620.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/afro-house-essentials/pl.b6092fa6766647b09b1a92961d1c12f2",
+        "evidenceLabel": "Apple Music African · Afro House Essentials · Gifted Souls",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1366218507",
+        "appleArtistId": "1002462055",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/gifted-souls/1366218507",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Vanco"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:46:45.528Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/56/2e/f2/562ef212-9940-414d-99c7-88415e9121c0/mzaf_3935203991760162620.plus.aac.p.m4a",
+          "sha256": "d792da6cb3314bc5f00da07c7289e6852d3bca0c771831785030966526fa2e3e",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000726,
+            "pcmBytes": 10584256
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a56becba53f1d37e72ce4489c74373e7349981726795cda0bc0f1efda34d7479",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2087157230084022,
+          "checkedAt": "2026-12-18T04:46:45.528Z",
+          "recordingId": "apple_music:1366218512",
+          "artist": "Vanco",
+          "song": "Gifted Souls",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/56/2e/f2/562ef212-9940-414d-99c7-88415e9121c0/mzaf_3935203991760162620.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f6269eea58ba0b77b04c679b247e6dce08a38f17be075a688a1beb421ccbc143",
+          "playbackRate": 3
+        },
+        "metadataSha256": "0450513b7e15fc68c76d873b217e20861f14892a91b820d7dcee7bb9b224b0e6",
+        "playlist": {
+          "name": "Afro House Essentials",
+          "position": 68,
+          "url": "https://music.apple.com/us/song/gifted-souls/1366218512",
+          "observedAt": "2026-12-18T04:29:17.044Z",
+          "sha256": "1e72a62a3fb1219dbe1e5f5313da82b6332937d7b8d3cd5102458d368a5986ea"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "afro_house",
+        "artist": "Wilson Kentura",
+        "song": "The Foreigner",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/68/2d/8c/682d8c79-08cb-fd0e-5abd-46755de7b954/mzaf_6348026401402580182.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/69/c8/de/69c8de88-d43c-ec8d-90c4-362436275d18/cover.jpg/600x600bb.jpg",
+        "release_date": "2018-06-08",
+        "duration_sec": "380.16",
+        "artist_genre": "afro house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/afro-house-essentials/pl.b6092fa6766647b09b1a92961d1c12f2",
+        "source_url": "https://music.apple.com/us/album/the-foreigner/1384197087?i=1384197088&uo=4",
+        "recording_id": "apple_music:1384197088",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "afro_house",
+        "artist": "Wilson Kentura",
+        "song": "The Foreigner",
+        "recordingUrl": "https://music.apple.com/us/album/the-foreigner/1384197087?i=1384197088&uo=4",
+        "recordingId": "apple_music:1384197088",
+        "provider": "apple_music",
+        "appleTrackId": "1384197088",
+        "releaseTitle": "The Foreigner - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/68/2d/8c/682d8c79-08cb-fd0e-5abd-46755de7b954/mzaf_6348026401402580182.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/afro-house-essentials/pl.b6092fa6766647b09b1a92961d1c12f2",
+        "evidenceLabel": "Apple Music African · Afro House Essentials · The Foreigner",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1384197087",
+        "appleArtistId": "667569119",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/the-foreigner/1384197087",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Wilson Kentura"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:46:42.965Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/68/2d/8c/682d8c79-08cb-fd0e-5abd-46755de7b954/mzaf_6348026401402580182.plus.aac.p.m4a",
+          "sha256": "592c6dddbb96a1a23b35f08c0d9791951ce9a6d4708165f47630798ec992ca56",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4338ac42718c1e6cdc475075352c6d593049f4908087f7c511b410ebfc09d8d3",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.330674585999743,
+          "checkedAt": "2026-12-18T04:46:42.965Z",
+          "recordingId": "apple_music:1384197088",
+          "artist": "Wilson Kentura",
+          "song": "The Foreigner",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/68/2d/8c/682d8c79-08cb-fd0e-5abd-46755de7b954/mzaf_6348026401402580182.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4a71c10d5aa3d4071713ebf7dbc355423fae7566532239c4029671580dd2a7b7",
+          "playbackRate": 3
+        },
+        "metadataSha256": "0450513b7e15fc68c76d873b217e20861f14892a91b820d7dcee7bb9b224b0e6",
+        "playlist": {
+          "name": "Afro House Essentials",
+          "position": 53,
+          "url": "https://music.apple.com/us/song/the-foreigner/1384197088",
+          "observedAt": "2026-12-18T04:29:17.044Z",
+          "sha256": "1e72a62a3fb1219dbe1e5f5313da82b6332937d7b8d3cd5102458d368a5986ea"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "afro_house",
+        "artist": "Afro Brotherz & Candy Man",
+        "song": "Imbewu",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/9c/a5/da/9ca5da9a-2ba5-8f45-7ae7-f201d46b31f8/mzaf_14128404571366216666.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/9c/b3/93/9cb3931f-9d95-fe3b-9a2d-b66ebf462caf/cover.jpg/600x600bb.jpg",
+        "release_date": "2018-06-29",
+        "duration_sec": "436.721",
+        "artist_genre": "afro house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/afro-house-essentials/pl.b6092fa6766647b09b1a92961d1c12f2",
+        "source_url": "https://music.apple.com/us/album/imbewu/1389823445?i=1389824327&uo=4",
+        "recording_id": "apple_music:1389824327",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "afro_house",
+        "artist": "Afro Brotherz & Candy Man",
+        "song": "Imbewu",
+        "recordingUrl": "https://music.apple.com/us/album/imbewu/1389823445?i=1389824327&uo=4",
+        "recordingId": "apple_music:1389824327",
+        "provider": "apple_music",
+        "appleTrackId": "1389824327",
+        "releaseTitle": "Dreamland Drums - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/9c/a5/da/9ca5da9a-2ba5-8f45-7ae7-f201d46b31f8/mzaf_14128404571366216666.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/afro-house-essentials/pl.b6092fa6766647b09b1a92961d1c12f2",
+        "evidenceLabel": "Apple Music African · Afro House Essentials · Imbewu",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1389823445",
+        "appleArtistId": "1247587508",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/imbewu/1389823445",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Afro Brotherz & Candy Man"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:48:32.462Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/9c/a5/da/9ca5da9a-2ba5-8f45-7ae7-f201d46b31f8/mzaf_14128404571366216666.plus.aac.p.m4a",
+          "sha256": "62ccc8efd4871432bc5d47b535e25e172fabb0435b12a93232b6eff5ff79a1bc",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4c535997d819a0542df0026972479e820abde0f7cac0d220e4c326b0603339c6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 4.030184077968096,
+          "checkedAt": "2026-12-18T04:48:32.462Z",
+          "recordingId": "apple_music:1389824327",
+          "artist": "Afro Brotherz & Candy Man",
+          "song": "Imbewu",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/9c/a5/da/9ca5da9a-2ba5-8f45-7ae7-f201d46b31f8/mzaf_14128404571366216666.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c969ef5609da25e8cb6a04250cc6ec4a5f4eba5f1ede6ffa2f12b0d06ec2149c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "2e3790561f7fdae4a37914ac3e4f0728f3bfb9e91f42aa0729e025893eacfecf",
+        "playlist": {
+          "name": "Afro House Essentials",
+          "position": 163,
+          "url": "https://music.apple.com/us/song/imbewu/1389824327",
+          "observedAt": "2026-12-18T04:29:17.044Z",
+          "sha256": "1e72a62a3fb1219dbe1e5f5313da82b6332937d7b8d3cd5102458d368a5986ea"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "afro_house",
+        "artist": "Lemon & Herb",
+        "song": "Ivory",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/94/89/b7/9489b7a1-cb8e-3fda-8b8c-db7e848be523/mzaf_6438869812723631786.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ec/00/9a/ec009aae-e216-5c1f-328c-e890d97f7915/192562664254.jpg/600x600bb.jpg",
+        "release_date": "2018-06-15",
+        "duration_sec": "539.539",
+        "artist_genre": "afro house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/afro-house-essentials/pl.b6092fa6766647b09b1a92961d1c12f2",
+        "source_url": "https://music.apple.com/us/album/ivory/1395428109?i=1395428985&uo=4",
+        "recording_id": "apple_music:1395428985",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "afro_house",
+        "artist": "Lemon & Herb",
+        "song": "Ivory",
+        "recordingUrl": "https://music.apple.com/us/album/ivory/1395428109?i=1395428985&uo=4",
+        "recordingId": "apple_music:1395428985",
+        "provider": "apple_music",
+        "appleTrackId": "1395428985",
+        "releaseTitle": "Babylonia - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/94/89/b7/9489b7a1-cb8e-3fda-8b8c-db7e848be523/mzaf_6438869812723631786.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/afro-house-essentials/pl.b6092fa6766647b09b1a92961d1c12f2",
+        "evidenceLabel": "Apple Music African · Afro House Essentials · Ivory",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1395428109",
+        "appleArtistId": "455070099",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/ivory/1395428109",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Lemon & Herb"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:47:10.539Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/94/89/b7/9489b7a1-cb8e-3fda-8b8c-db7e848be523/mzaf_6438869812723631786.plus.aac.p.m4a",
+          "sha256": "147c8024e2a8fa1f3d41ab5286bdc13456e467ef775ea738dea977c3bb06e009",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e12bfe2abb54f0e24881b6c5a96e3b0cddead6449aa53e923949ff43d195ae1d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.37376552100423,
+          "checkedAt": "2026-12-18T04:47:10.539Z",
+          "recordingId": "apple_music:1395428985",
+          "artist": "Lemon & Herb",
+          "song": "Ivory",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/94/89/b7/9489b7a1-cb8e-3fda-8b8c-db7e848be523/mzaf_6438869812723631786.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d05eb98dcf1bd794de5e4cffde4f3ff0bfc0d01c9e44c3d6110efd9b22c93975",
+          "playbackRate": 3
+        },
+        "metadataSha256": "2e3790561f7fdae4a37914ac3e4f0728f3bfb9e91f42aa0729e025893eacfecf",
+        "playlist": {
+          "name": "Afro House Essentials",
+          "position": 96,
+          "url": "https://music.apple.com/us/song/ivory/1395428985",
+          "observedAt": "2026-12-18T04:29:17.044Z",
+          "sha256": "1e72a62a3fb1219dbe1e5f5313da82b6332937d7b8d3cd5102458d368a5986ea"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "afro_house",
+        "artist": "Hypesoul",
+        "song": "Induku",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/cb/d7/0f/cbd70f41-7204-47ba-35e1-584cf3ec1558/mzaf_7451254666653344375.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/6b/69/dd/6b69dd5c-d31e-ab5e-c913-428837871ad2/859727174255_cover.jpg/600x600bb.jpg",
+        "release_date": "2018-06-25",
+        "duration_sec": "385.93",
+        "artist_genre": "afro house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/afro-house-essentials/pl.b6092fa6766647b09b1a92961d1c12f2",
+        "source_url": "https://music.apple.com/us/album/induku/1401795287?i=1401795308&uo=4",
+        "recording_id": "apple_music:1401795308",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "afro_house",
+        "artist": "Hypesoul",
+        "song": "Induku",
+        "recordingUrl": "https://music.apple.com/us/album/induku/1401795287?i=1401795308&uo=4",
+        "recordingId": "apple_music:1401795308",
+        "provider": "apple_music",
+        "appleTrackId": "1401795308",
+        "releaseTitle": "Africa - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/cb/d7/0f/cbd70f41-7204-47ba-35e1-584cf3ec1558/mzaf_7451254666653344375.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/afro-house-essentials/pl.b6092fa6766647b09b1a92961d1c12f2",
+        "evidenceLabel": "Apple Music African · Afro House Essentials · Induku",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1401795287",
+        "appleArtistId": "1144689488",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/induku/1401795287",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Hypesoul"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:47:10.876Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/cb/d7/0f/cbd70f41-7204-47ba-35e1-584cf3ec1558/mzaf_7451254666653344375.plus.aac.p.m4a",
+          "sha256": "b53ae47ab857f3ffe487b6504a1c8797f66e0b2e883098a1f5f8fe0343b99a60",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1650d62636f7660107018da593728c11a88224c41dd475ddc2e8b838eeff75e9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2271317399945016,
+          "checkedAt": "2026-12-18T04:47:10.876Z",
+          "recordingId": "apple_music:1401795308",
+          "artist": "Hypesoul",
+          "song": "Induku",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/cb/d7/0f/cbd70f41-7204-47ba-35e1-584cf3ec1558/mzaf_7451254666653344375.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4ee5a544f87f1d28bcf2d7b9cfaeceb5d32175d34359deb5106bc5e7cac5b4bb",
+          "playbackRate": 3
+        },
+        "metadataSha256": "2e3790561f7fdae4a37914ac3e4f0728f3bfb9e91f42aa0729e025893eacfecf",
+        "playlist": {
+          "name": "Afro House Essentials",
+          "position": 182,
+          "url": "https://music.apple.com/us/song/induku/1401795308",
+          "observedAt": "2026-12-18T04:29:17.044Z",
+          "sha256": "1e72a62a3fb1219dbe1e5f5313da82b6332937d7b8d3cd5102458d368a5986ea"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "afro_house",
+        "artist": "Renato Xtrova",
+        "song": "Amnesia",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/96/4e/90/964e90a5-0c21-e8e6-7408-aaf9a27d955a/mzaf_17604024042374861908.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/eb/8d/15/eb8d1526-4597-2ad5-a5ff-efe3192b5625/cover.jpg/600x600bb.jpg",
+        "release_date": "2018-10-19",
+        "duration_sec": "324.053",
+        "artist_genre": "afro house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/afro-house-essentials/pl.b6092fa6766647b09b1a92961d1c12f2",
+        "source_url": "https://music.apple.com/us/album/amnesia/1436014212?i=1436014218&uo=4",
+        "recording_id": "apple_music:1436014218",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "afro_house",
+        "artist": "Renato Xtrova",
+        "song": "Amnesia",
+        "recordingUrl": "https://music.apple.com/us/album/amnesia/1436014212?i=1436014218&uo=4",
+        "recordingId": "apple_music:1436014218",
+        "provider": "apple_music",
+        "appleTrackId": "1436014218",
+        "releaseTitle": "Amnesia - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/96/4e/90/964e90a5-0c21-e8e6-7408-aaf9a27d955a/mzaf_17604024042374861908.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/afro-house-essentials/pl.b6092fa6766647b09b1a92961d1c12f2",
+        "evidenceLabel": "Apple Music African · Afro House Essentials · Amnesia",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1436014212",
+        "appleArtistId": "424404887",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/amnesia/1436014212",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Renato Xtrova"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:46:53.182Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/96/4e/90/964e90a5-0c21-e8e6-7408-aaf9a27d955a/mzaf_17604024042374861908.plus.aac.p.m4a",
+          "sha256": "d886f1ee0249e589a2e7c18d497af043c0ac9c25cf7a8db33b7a389d5ca2010d",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a16b2c026b2a36fc612027c8779c47796f86c233d03890bb5edf5eb7c532e4ec",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1814358490042935,
+          "checkedAt": "2026-12-18T04:46:53.182Z",
+          "recordingId": "apple_music:1436014218",
+          "artist": "Renato Xtrova",
+          "song": "Amnesia",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/96/4e/90/964e90a5-0c21-e8e6-7408-aaf9a27d955a/mzaf_17604024042374861908.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d682b2e9057fe361a43797c788b160c27f70f1478d00825a3179a165bcd0f250",
+          "playbackRate": 3
+        },
+        "metadataSha256": "2e3790561f7fdae4a37914ac3e4f0728f3bfb9e91f42aa0729e025893eacfecf",
+        "playlist": {
+          "name": "Afro House Essentials",
+          "position": 130,
+          "url": "https://music.apple.com/us/song/amnesia/1436014218",
+          "observedAt": "2026-12-18T04:29:17.044Z",
+          "sha256": "1e72a62a3fb1219dbe1e5f5313da82b6332937d7b8d3cd5102458d368a5986ea"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "afro_house",
+        "artist": "Pencil & Zing Mastar",
+        "song": "Tshwara",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cc/16/3b/cc163b87-2d2c-ca30-334f-9661a45653ef/mzaf_12513702054932241431.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/53/7b/46/537b4638-d3e9-bb21-a2a3-6b6f10968120/00602577281976.rgb.jpg/600x600bb.jpg",
+        "release_date": "2018-11-30",
+        "duration_sec": "459.947",
+        "artist_genre": "afro house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/afro-house-essentials/pl.b6092fa6766647b09b1a92961d1c12f2",
+        "source_url": "https://music.apple.com/us/album/tshwara/1441300007?i=1441300029&uo=4",
+        "recording_id": "apple_music:1441300029",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "afro_house",
+        "artist": "Pencil & Zing Mastar",
+        "song": "Tshwara",
+        "recordingUrl": "https://music.apple.com/us/album/tshwara/1441300007?i=1441300029&uo=4",
+        "recordingId": "apple_music:1441300029",
+        "provider": "apple_music",
+        "appleTrackId": "1441300029",
+        "releaseTitle": "General",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cc/16/3b/cc163b87-2d2c-ca30-334f-9661a45653ef/mzaf_12513702054932241431.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/afro-house-essentials/pl.b6092fa6766647b09b1a92961d1c12f2",
+        "evidenceLabel": "Apple Music African · Afro House Essentials · Tshwara",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1441300007",
+        "appleArtistId": "455553105",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/tshwara/1441300007",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Pencil & Zing Mastar"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:09:15.391Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cc/16/3b/cc163b87-2d2c-ca30-334f-9661a45653ef/mzaf_12513702054932241431.plus.aac.p.m4a",
+          "sha256": "75994555b17669cc926eca3fcb30cf40f132a3dd77b1de5df0622b40bde2a037",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9eb1e4cfd7f2212a54ea624b1b168425a3e22584a37d4dea4b63add77c46d9de",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.4125831140360097,
+          "checkedAt": "2026-12-18T05:09:15.391Z",
+          "recordingId": "apple_music:1441300029",
+          "artist": "Pencil & Zing Mastar",
+          "song": "Tshwara",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cc/16/3b/cc163b87-2d2c-ca30-334f-9661a45653ef/mzaf_12513702054932241431.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2eb1f778ca0e9641efbc4095ab7fdb723e4a5f0a040a9ef269c83fdc9c8e239a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "2e3790561f7fdae4a37914ac3e4f0728f3bfb9e91f42aa0729e025893eacfecf",
+        "playlist": {
+          "name": "Afro House Essentials",
+          "position": 125,
+          "url": "https://music.apple.com/us/song/tshwara/1441300029",
+          "observedAt": "2026-12-18T04:29:17.044Z",
+          "sha256": "1e72a62a3fb1219dbe1e5f5313da82b6332937d7b8d3cd5102458d368a5986ea"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "afro_house",
+        "artist": "De Cave Man & TonicVolts",
+        "song": "Ikhuzeni",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/11/da/95/11da9507-f8c1-9296-4759-3eac880638f3/mzaf_4011020405372319724.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/16/1a/07/161a0714-af15-fbff-5066-88d7ae74662b/425135321552.png/600x600bb.jpg",
+        "release_date": "2018-12-21",
+        "duration_sec": "408.953",
+        "artist_genre": "afro house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/afro-house-essentials/pl.b6092fa6766647b09b1a92961d1c12f2",
+        "source_url": "https://music.apple.com/us/album/ikhuzeni/1445908452?i=1445908453&uo=4",
+        "recording_id": "apple_music:1445908453",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "afro_house",
+        "artist": "De Cave Man & TonicVolts",
+        "song": "Ikhuzeni",
+        "recordingUrl": "https://music.apple.com/us/album/ikhuzeni/1445908452?i=1445908453&uo=4",
+        "recordingId": "apple_music:1445908453",
+        "provider": "apple_music",
+        "appleTrackId": "1445908453",
+        "releaseTitle": "Ikhuzeni - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/11/da/95/11da9507-f8c1-9296-4759-3eac880638f3/mzaf_4011020405372319724.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/afro-house-essentials/pl.b6092fa6766647b09b1a92961d1c12f2",
+        "evidenceLabel": "Apple Music African · Afro House Essentials · Ikhuzeni",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1445908452",
+        "appleArtistId": "1447656322",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/ikhuzeni/1445908452",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "De Cave Man & TonicVolts"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:47:22.733Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/11/da/95/11da9507-f8c1-9296-4759-3eac880638f3/mzaf_4011020405372319724.plus.aac.p.m4a",
+          "sha256": "4affd6f4e1aa2ed58262a0afd1645abe6d418d272508c920fbaef483c56fec59",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ca508ba9f5cf6ae7e58e92beed600eb23c4f01309c59be7ba05324e66c610070",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3549937620119525,
+          "checkedAt": "2026-12-18T04:47:22.733Z",
+          "recordingId": "apple_music:1445908453",
+          "artist": "De Cave Man & TonicVolts",
+          "song": "Ikhuzeni",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/11/da/95/11da9507-f8c1-9296-4759-3eac880638f3/mzaf_4011020405372319724.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e49915a0a603691ebe6287fcea38495c5eab3f14186fc9f7ed3370cf7cbc0f40",
+          "playbackRate": 3
+        },
+        "metadataSha256": "2e3790561f7fdae4a37914ac3e4f0728f3bfb9e91f42aa0729e025893eacfecf",
+        "playlist": {
+          "name": "Afro House Essentials",
+          "position": 156,
+          "url": "https://music.apple.com/us/song/ikhuzeni/1445908453",
+          "observedAt": "2026-12-18T04:29:17.044Z",
+          "sha256": "1e72a62a3fb1219dbe1e5f5313da82b6332937d7b8d3cd5102458d368a5986ea"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "afro_house",
+        "artist": "Saint Evo & Ch!NJoNG x Ch!NJoNG",
+        "song": "Mantra",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4b/fe/72/4bfe72e0-ea5e-0182-2e14-4276802250d1/mzaf_3307077594912497498.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/4d/10/e1/4d10e1d9-9f8b-a29c-d99d-76f168e73fca/cover.jpg/600x600bb.jpg",
+        "release_date": "2019-07-12",
+        "duration_sec": "536.585",
+        "artist_genre": "afro house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/afro-house-essentials/pl.b6092fa6766647b09b1a92961d1c12f2",
+        "source_url": "https://music.apple.com/us/album/mantra/1467321966?i=1467321967&uo=4",
+        "recording_id": "apple_music:1467321967",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "afro_house",
+        "artist": "Saint Evo & Ch!NJoNG x Ch!NJoNG",
+        "song": "Mantra",
+        "recordingUrl": "https://music.apple.com/us/album/mantra/1467321966?i=1467321967&uo=4",
+        "recordingId": "apple_music:1467321967",
+        "provider": "apple_music",
+        "appleTrackId": "1467321967",
+        "releaseTitle": "Mantra - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4b/fe/72/4bfe72e0-ea5e-0182-2e14-4276802250d1/mzaf_3307077594912497498.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/afro-house-essentials/pl.b6092fa6766647b09b1a92961d1c12f2",
+        "evidenceLabel": "Apple Music African · Afro House Essentials · Mantra",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1467321966",
+        "appleArtistId": "1117715958",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/mantra/1467321966",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Saint Evo & Ch!NJoNG x Ch!NJoNG"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:47:10.673Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4b/fe/72/4bfe72e0-ea5e-0182-2e14-4276802250d1/mzaf_3307077594912497498.plus.aac.p.m4a",
+          "sha256": "5da680f5cf251f7a11d4f8fc046369873e1d9a706408192c16da0151a9a7ca37",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e0e5f0cc9dbdc388ef39794b898a26bc7b08e3e65e59998514476fb6f642c098",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1188908809761657,
+          "checkedAt": "2026-12-18T04:47:10.673Z",
+          "recordingId": "apple_music:1467321967",
+          "artist": "Saint Evo & Ch!NJoNG x Ch!NJoNG",
+          "song": "Mantra",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4b/fe/72/4bfe72e0-ea5e-0182-2e14-4276802250d1/mzaf_3307077594912497498.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d4af2f06dae9aa3f608c14f1610c3e873319964f6614bd01c7c334d02c345a8e",
+          "playbackRate": 3
+        },
+        "metadataSha256": "0450513b7e15fc68c76d873b217e20861f14892a91b820d7dcee7bb9b224b0e6",
+        "playlist": {
+          "name": "Afro House Essentials",
+          "position": 51,
+          "url": "https://music.apple.com/us/song/mantra/1467321967",
+          "observedAt": "2026-12-18T04:29:17.044Z",
+          "sha256": "1e72a62a3fb1219dbe1e5f5313da82b6332937d7b8d3cd5102458d368a5986ea"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "afro_house",
+        "artist": "Laolu",
+        "song": "Many Faces",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/bd/a2/46/bda24661-f259-657a-242c-d391848d8e8b/mzaf_15546993567467600640.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/24/15/62/2415629c-2260-b2f5-23a1-190f16c37dad/194491623616.jpg/600x600bb.jpg",
+        "release_date": "2019-11-29",
+        "duration_sec": "348.0",
+        "artist_genre": "afro house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/afro-house-essentials/pl.b6092fa6766647b09b1a92961d1c12f2",
+        "source_url": "https://music.apple.com/us/album/many-faces/1488209610?i=1488209890&uo=4",
+        "recording_id": "apple_music:1488209890",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "afro_house",
+        "artist": "Laolu",
+        "song": "Many Faces",
+        "recordingUrl": "https://music.apple.com/us/album/many-faces/1488209610?i=1488209890&uo=4",
+        "recordingId": "apple_music:1488209890",
+        "provider": "apple_music",
+        "appleTrackId": "1488209890",
+        "releaseTitle": "Sounds of Sasaab",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/bd/a2/46/bda24661-f259-657a-242c-d391848d8e8b/mzaf_15546993567467600640.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/afro-house-essentials/pl.b6092fa6766647b09b1a92961d1c12f2",
+        "evidenceLabel": "Apple Music African · Afro House Essentials · Many Faces",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1488209610",
+        "appleArtistId": "1371058762",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/many-faces/1488209610",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Laolu"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:46:41.052Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/bd/a2/46/bda24661-f259-657a-242c-d391848d8e8b/mzaf_15546993567467600640.plus.aac.p.m4a",
+          "sha256": "6162fa6ca562e4d1a2d5e0cf5577ec485d9f45afae4ef77a5a6874f3c2b7a37a",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9d24248e124d8f2ac511c26f0d6240aca5a67de1b49e43f85e521ae7021307e5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3459945639806565,
+          "checkedAt": "2026-12-18T04:46:41.052Z",
+          "recordingId": "apple_music:1488209890",
+          "artist": "Laolu",
+          "song": "Many Faces",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/bd/a2/46/bda24661-f259-657a-242c-d391848d8e8b/mzaf_15546993567467600640.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3019c0dc063fb6cd4da1543e16e211b08158bf5f8bf5249c348807a5c2ed802e",
+          "playbackRate": 3
+        },
+        "metadataSha256": "0450513b7e15fc68c76d873b217e20861f14892a91b820d7dcee7bb9b224b0e6",
+        "playlist": {
+          "name": "Afro House Essentials",
+          "position": 49,
+          "url": "https://music.apple.com/us/song/many-faces/1488209890",
+          "observedAt": "2026-12-18T04:29:17.044Z",
+          "sha256": "1e72a62a3fb1219dbe1e5f5313da82b6332937d7b8d3cd5102458d368a5986ea"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "afro_house",
+        "artist": "Afrokillerz",
+        "song": "Doninha",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c7/d1/34/c7d13442-950d-c889-7c81-9d9c7c13afba/mzaf_9962184969211918775.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/47/f9/3d/47f93dd6-daab-e422-6213-1595b8ed70df/4058765602331.png/600x600bb.jpg",
+        "release_date": "2020-06-08",
+        "duration_sec": "325.777",
+        "artist_genre": "afro house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/afro-house-essentials/pl.b6092fa6766647b09b1a92961d1c12f2",
+        "source_url": "https://music.apple.com/us/album/doninha/1513127670?i=1513127671&uo=4",
+        "recording_id": "apple_music:1513127671",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "afro_house",
+        "artist": "Afrokillerz",
+        "song": "Doninha",
+        "recordingUrl": "https://music.apple.com/us/album/doninha/1513127670?i=1513127671&uo=4",
+        "recordingId": "apple_music:1513127671",
+        "provider": "apple_music",
+        "appleTrackId": "1513127671",
+        "releaseTitle": "Doninha - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c7/d1/34/c7d13442-950d-c889-7c81-9d9c7c13afba/mzaf_9962184969211918775.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/afro-house-essentials/pl.b6092fa6766647b09b1a92961d1c12f2",
+        "evidenceLabel": "Apple Music African · Afro House Essentials · Doninha",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1513127670",
+        "appleArtistId": "1147661642",
+        "applePrimaryGenre": "Afro House",
+        "metadataUrl": "https://music.apple.com/us/album/doninha/1513127670",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Afrokillerz"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:46:55.298Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c7/d1/34/c7d13442-950d-c889-7c81-9d9c7c13afba/mzaf_9962184969211918775.plus.aac.p.m4a",
+          "sha256": "4c306664718a9c025f6b584619e16c0243c4e2c6b5bf66893440ff76388a7a5f",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "46082fcdc3c7f9be27cb97c2ea44660e0a9c2e99c7142055cbc061bc8429d522",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2836467880267652,
+          "checkedAt": "2026-12-18T04:46:55.298Z",
+          "recordingId": "apple_music:1513127671",
+          "artist": "Afrokillerz",
+          "song": "Doninha",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c7/d1/34/c7d13442-950d-c889-7c81-9d9c7c13afba/mzaf_9962184969211918775.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9ac15994ab191066e9221991568aec49c18b77f4a98428945ec6dcae4aa4f103",
+          "playbackRate": 3
+        },
+        "metadataSha256": "2e3790561f7fdae4a37914ac3e4f0728f3bfb9e91f42aa0729e025893eacfecf",
+        "playlist": {
+          "name": "Afro House Essentials",
+          "position": 140,
+          "url": "https://music.apple.com/us/song/doninha/1513127671",
+          "observedAt": "2026-12-18T04:29:17.044Z",
+          "sha256": "1e72a62a3fb1219dbe1e5f5313da82b6332937d7b8d3cd5102458d368a5986ea"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "afro_house",
+        "artist": "Da Africa Deep",
+        "song": "Nachami",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f2/59/45/f2594524-d8e3-b541-60f3-3a4b2d7c8266/mzaf_14963743106557356006.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/89/47/34/89473468-d8df-b17d-c685-1c08d1c0d63c/cover.jpg/600x600bb.jpg",
+        "release_date": "2020-06-26",
+        "duration_sec": "488.01",
+        "artist_genre": "afro house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/afro-house-essentials/pl.b6092fa6766647b09b1a92961d1c12f2",
+        "source_url": "https://music.apple.com/us/album/nachami/1517432026?i=1517432034&uo=4",
+        "recording_id": "apple_music:1517432034",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "afro_house",
+        "artist": "Da Africa Deep",
+        "song": "Nachami",
+        "recordingUrl": "https://music.apple.com/us/album/nachami/1517432026?i=1517432034&uo=4",
+        "recordingId": "apple_music:1517432034",
+        "provider": "apple_music",
+        "appleTrackId": "1517432034",
+        "releaseTitle": "Nachami - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f2/59/45/f2594524-d8e3-b541-60f3-3a4b2d7c8266/mzaf_14963743106557356006.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/afro-house-essentials/pl.b6092fa6766647b09b1a92961d1c12f2",
+        "evidenceLabel": "Apple Music African · Afro House Essentials · Nachami",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1517432026",
+        "appleArtistId": "1338374933",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/nachami/1517432026",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Da Africa Deep"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:46:55.231Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f2/59/45/f2594524-d8e3-b541-60f3-3a4b2d7c8266/mzaf_14963743106557356006.plus.aac.p.m4a",
+          "sha256": "b73ea7c4d76c84c9dfd7120798e2b866438e2078b44abc167eb80adff871bce8",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000998,
+            "pcmBytes": 10584352
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ea8a7e5fc3eee12df0ec52382ac7f7232e6f601b5b167ecb5600573af21b14ac",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.231041967964918,
+          "checkedAt": "2026-12-18T04:46:55.231Z",
+          "recordingId": "apple_music:1517432034",
+          "artist": "Da Africa Deep",
+          "song": "Nachami",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f2/59/45/f2594524-d8e3-b541-60f3-3a4b2d7c8266/mzaf_14963743106557356006.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1e6843b744d929b941a209026ccc19174dfbbdbb3ff8e4f1e59b40d316b74d24",
+          "playbackRate": 3
+        },
+        "metadataSha256": "2e3790561f7fdae4a37914ac3e4f0728f3bfb9e91f42aa0729e025893eacfecf",
+        "playlist": {
+          "name": "Afro House Essentials",
+          "position": 139,
+          "url": "https://music.apple.com/us/song/nachami/1517432034",
+          "observedAt": "2026-12-18T04:29:17.044Z",
+          "sha256": "1e72a62a3fb1219dbe1e5f5313da82b6332937d7b8d3cd5102458d368a5986ea"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "afro_house",
+        "artist": "Heavy-K",
+        "song": "Ndibambe",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/00/b5/d8/00b5d84b-53a5-f783-6f2d-c74c4c903c25/mzaf_692809957232010786.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/1c/05/a8/1c05a803-a850-06fc-4139-96c9ab0dc9ff/Heavy_K_4_3000x3000.jpg/600x600bb.jpg",
+        "release_date": "2018-09-14",
+        "duration_sec": "341.737",
+        "artist_genre": "afro house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/afro-house-essentials/pl.b6092fa6766647b09b1a92961d1c12f2",
+        "source_url": "https://music.apple.com/us/album/ndibambe/1526844451?i=1526844704&uo=4",
+        "recording_id": "apple_music:1526844704",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "afro_house",
+        "artist": "Heavy-K",
+        "song": "Ndibambe",
+        "recordingUrl": "https://music.apple.com/us/album/ndibambe/1526844451?i=1526844704&uo=4",
+        "recordingId": "apple_music:1526844704",
+        "provider": "apple_music",
+        "appleTrackId": "1526844704",
+        "releaseTitle": "Respect the Drumboss 2018",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/00/b5/d8/00b5d84b-53a5-f783-6f2d-c74c4c903c25/mzaf_692809957232010786.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/afro-house-essentials/pl.b6092fa6766647b09b1a92961d1c12f2",
+        "evidenceLabel": "Apple Music African · Afro House Essentials · Ndibambe",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1526844451",
+        "appleArtistId": "652912043",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/ndibambe/1526844451",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Heavy-K"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:47:10.710Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/00/b5/d8/00b5d84b-53a5-f783-6f2d-c74c4c903c25/mzaf_692809957232010786.plus.aac.p.m4a",
+          "sha256": "a62134a2787e399b532394af2e2a1e92e3ca2ba139af03adbaac1c63809fb11b",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6dd84878eabb7f9c1d420e40a2783c407b171107684f7d6ed3555b81404e43f1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1693682739753033,
+          "checkedAt": "2026-12-18T04:47:10.710Z",
+          "recordingId": "apple_music:1526844704",
+          "artist": "Heavy-K",
+          "song": "Ndibambe",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/00/b5/d8/00b5d84b-53a5-f783-6f2d-c74c4c903c25/mzaf_692809957232010786.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9251d55a77a1a613360225b0c74de46b1fd1a1bfebe8486292ed29accc1d3318",
+          "playbackRate": 3
+        },
+        "metadataSha256": "2e3790561f7fdae4a37914ac3e4f0728f3bfb9e91f42aa0729e025893eacfecf",
+        "playlist": {
+          "name": "Afro House Essentials",
+          "position": 177,
+          "url": "https://music.apple.com/us/song/ndibambe/1526844704",
+          "observedAt": "2026-12-18T04:29:17.044Z",
+          "sha256": "1e72a62a3fb1219dbe1e5f5313da82b6332937d7b8d3cd5102458d368a5986ea"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "afro_house",
+        "artist": "THEMBA",
+        "song": "Who Is Themba?",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ec/7a/34/ec7a3486-d801-6e4d-3968-411d8274717d/mzaf_2776145909605419979.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/13/fe/58/13fe587f-15fd-15ae-bf11-9966bbbeca09/cover.jpg/600x600bb.jpg",
+        "release_date": "2018-06-08",
+        "duration_sec": "408.288",
+        "artist_genre": "afro house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/afro-house-essentials/pl.b6092fa6766647b09b1a92961d1c12f2",
+        "source_url": "https://music.apple.com/us/album/who-is-themba/1635184449?i=1635184450&uo=4",
+        "recording_id": "apple_music:1635184450",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "afro_house",
+        "artist": "THEMBA",
+        "song": "Who Is Themba?",
+        "recordingUrl": "https://music.apple.com/us/album/who-is-themba/1635184449?i=1635184450&uo=4",
+        "recordingId": "apple_music:1635184450",
+        "provider": "apple_music",
+        "appleTrackId": "1635184450",
+        "releaseTitle": "Who Is Themba? - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ec/7a/34/ec7a3486-d801-6e4d-3968-411d8274717d/mzaf_2776145909605419979.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/afro-house-essentials/pl.b6092fa6766647b09b1a92961d1c12f2",
+        "evidenceLabel": "Apple Music African · Afro House Essentials · Who Is Themba?",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1635184449",
+        "appleArtistId": "382404342",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/who-is-themba/1635184449",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "THEMBA"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:46:45.458Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ec/7a/34/ec7a3486-d801-6e4d-3968-411d8274717d/mzaf_2776145909605419979.plus.aac.p.m4a",
+          "sha256": "8dabe5d31639cdca26621cc009fe512a4d5682f607b12e771a4597c7ca18975e",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.010431,
+            "pcmBytes": 10587680
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f5def69f2f71384271d59c314ff0f2b45ffaec8f5d99df74fe23ee2ec900fcee",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1349994139830444,
+          "checkedAt": "2026-12-18T04:46:45.458Z",
+          "recordingId": "apple_music:1635184450",
+          "artist": "THEMBA",
+          "song": "Who Is Themba?",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ec/7a/34/ec7a3486-d801-6e4d-3968-411d8274717d/mzaf_2776145909605419979.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c48f6fdf311ebedad17099f2cf19c51cb1a7307ffad681ee20719ccd56f61aff",
+          "playbackRate": 3
+        },
+        "metadataSha256": "0450513b7e15fc68c76d873b217e20861f14892a91b820d7dcee7bb9b224b0e6",
+        "playlist": {
+          "name": "Afro House Essentials",
+          "position": 72,
+          "url": "https://music.apple.com/us/song/who-is-themba/1635184450",
+          "observedAt": "2026-12-18T04:29:17.044Z",
+          "sha256": "1e72a62a3fb1219dbe1e5f5313da82b6332937d7b8d3cd5102458d368a5986ea"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "afro_house",
+        "artist": "FKA MASH & Samthing Soweto",
+        "song": "Get Down",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/95/9b/01/959b0160-89d6-d151-a525-d82b76b24867/mzaf_11826936348274758555.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/3e/c1/1c/3ec11ca7-00ba-960c-d680-622104792979/757572837137.jpg/600x600bb.jpg",
+        "release_date": "2018-12-14",
+        "duration_sec": "235.5",
+        "artist_genre": "afro house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/afro-house-essentials/pl.b6092fa6766647b09b1a92961d1c12f2",
+        "source_url": "https://music.apple.com/us/album/get-down/1638122833?i=1638122976&uo=4",
+        "recording_id": "apple_music:1638122976",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "afro_house",
+        "artist": "FKA MASH & Samthing Soweto",
+        "song": "Get Down",
+        "recordingUrl": "https://music.apple.com/us/album/get-down/1638122833?i=1638122976&uo=4",
+        "recordingId": "apple_music:1638122976",
+        "provider": "apple_music",
+        "appleTrackId": "1638122976",
+        "releaseTitle": "Get Down - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/95/9b/01/959b0160-89d6-d151-a525-d82b76b24867/mzaf_11826936348274758555.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/afro-house-essentials/pl.b6092fa6766647b09b1a92961d1c12f2",
+        "evidenceLabel": "Apple Music African · Afro House Essentials · Get Down",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1638122833",
+        "appleArtistId": "1242011687",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/get-down/1638122833",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "FKA MASH & Samthing Soweto"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:48:31.580Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/95/9b/01/959b0160-89d6-d151-a525-d82b76b24867/mzaf_11826936348274758555.plus.aac.p.m4a",
+          "sha256": "20889ffe25478fb5af5286f106fb759a124318296f9682cab717097b4ee9b2a8",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8d4962b9f668d0eefd4be0111ee77c574832523ff5b3cc7e9b558019083a720e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3222478260350727,
+          "checkedAt": "2026-12-18T04:48:31.580Z",
+          "recordingId": "apple_music:1638122976",
+          "artist": "FKA MASH & Samthing Soweto",
+          "song": "Get Down",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/95/9b/01/959b0160-89d6-d151-a525-d82b76b24867/mzaf_11826936348274758555.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "136ff1811021562913593ca14471146299270d5d016fb06b5a45820ebfd50d99",
+          "playbackRate": 3
+        },
+        "metadataSha256": "2e3790561f7fdae4a37914ac3e4f0728f3bfb9e91f42aa0729e025893eacfecf",
+        "playlist": {
+          "name": "Afro House Essentials",
+          "position": 174,
+          "url": "https://music.apple.com/us/song/get-down/1638122976",
+          "observedAt": "2026-12-18T04:29:17.044Z",
+          "sha256": "1e72a62a3fb1219dbe1e5f5313da82b6332937d7b8d3cd5102458d368a5986ea"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "afro_house",
+        "artist": "Francis Mercier, Nitefreak & Idd Aziz",
+        "song": "Kamili",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4e/8a/8c/4e8a8c21-c0fd-f8d7-a917-989ab9f6a53a/mzaf_1198866934994729514.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/57/04/79/5704793b-8125-2199-a833-a137584fa584/1807.jpg/600x600bb.jpg",
+        "release_date": "2023-02-10",
+        "duration_sec": "226.5",
+        "artist_genre": "afro house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/afro-house-essentials/pl.b6092fa6766647b09b1a92961d1c12f2",
+        "source_url": "https://music.apple.com/us/album/kamili/1664576506?i=1664576507&uo=4",
+        "recording_id": "apple_music:1664576507",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "afro_house",
+        "artist": "Francis Mercier, Nitefreak & Idd Aziz",
+        "song": "Kamili",
+        "recordingUrl": "https://music.apple.com/us/album/kamili/1664576506?i=1664576507&uo=4",
+        "recordingId": "apple_music:1664576507",
+        "provider": "apple_music",
+        "appleTrackId": "1664576507",
+        "releaseTitle": "Kamili - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4e/8a/8c/4e8a8c21-c0fd-f8d7-a917-989ab9f6a53a/mzaf_1198866934994729514.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/afro-house-essentials/pl.b6092fa6766647b09b1a92961d1c12f2",
+        "evidenceLabel": "Apple Music African · Afro House Essentials · Kamili",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1664576506",
+        "appleArtistId": "706269532",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/kamili/1664576506",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Francis Mercier, Nitefreak & Idd Aziz"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:09:19.844Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4e/8a/8c/4e8a8c21-c0fd-f8d7-a917-989ab9f6a53a/mzaf_1198866934994729514.plus.aac.p.m4a",
+          "sha256": "df546d0c304408993a1eecbf62e4bdcc48cac3f634b5fbcce62c4ea2c2a72a14",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.011995,
+            "pcmBytes": 10588232
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ee167303e18ad7d34009658279e1ec1e8388585ac1cb388f48b74bc16f037d4a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1923468259912195,
+          "checkedAt": "2026-12-18T05:09:19.844Z",
+          "recordingId": "apple_music:1664576507",
+          "artist": "Francis Mercier, Nitefreak & Idd Aziz",
+          "song": "Kamili",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4e/8a/8c/4e8a8c21-c0fd-f8d7-a917-989ab9f6a53a/mzaf_1198866934994729514.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "96e311f90112ee08570738084fde8fc259c9c1e1a5480336387f7fa5ee2e45b1",
+          "playbackRate": 3
+        },
+        "metadataSha256": "2e3790561f7fdae4a37914ac3e4f0728f3bfb9e91f42aa0729e025893eacfecf",
+        "playlist": {
+          "name": "Afro House Essentials",
+          "position": 128,
+          "url": "https://music.apple.com/us/song/kamili/1664576507",
+          "observedAt": "2026-12-18T04:29:17.044Z",
+          "sha256": "1e72a62a3fb1219dbe1e5f5313da82b6332937d7b8d3cd5102458d368a5986ea"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "afro_house",
+        "artist": "Darque & Murumba Pitch",
+        "song": "O Khokho",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/90/05/aa/9005aa6e-0972-b463-23fd-cb67708792ca/mzaf_327012028545815463.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/33/b1/b4/33b1b456-1a52-321b-ac1e-a5675beb8045/23UMGIM28876.rgb.jpg/600x600bb.jpg",
+        "release_date": "2023-03-31",
+        "duration_sec": "370.188",
+        "artist_genre": "afro house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/afro-house-essentials/pl.b6092fa6766647b09b1a92961d1c12f2",
+        "source_url": "https://music.apple.com/us/album/o-khokho/1679090210?i=1679090212&uo=4",
+        "recording_id": "apple_music:1679090212",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "afro_house",
+        "artist": "Darque & Murumba Pitch",
+        "song": "O Khokho",
+        "recordingUrl": "https://music.apple.com/us/album/o-khokho/1679090210?i=1679090212&uo=4",
+        "recordingId": "apple_music:1679090212",
+        "provider": "apple_music",
+        "appleTrackId": "1679090212",
+        "releaseTitle": "O Khokho - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/90/05/aa/9005aa6e-0972-b463-23fd-cb67708792ca/mzaf_327012028545815463.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/afro-house-essentials/pl.b6092fa6766647b09b1a92961d1c12f2",
+        "evidenceLabel": "Apple Music African · Afro House Essentials · O Khokho",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1679090210",
+        "appleArtistId": "391598221",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/o-khokho/1679090210",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Darque & Murumba Pitch"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:47:27.864Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/90/05/aa/9005aa6e-0972-b463-23fd-cb67708792ca/mzaf_327012028545815463.plus.aac.p.m4a",
+          "sha256": "dfb4aae298c615bca3d3a2dab4cdadc1609f288134a587699aeca7842b0c3fca",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7e7c2bb55de50cc821bb6a85b9d5baa6a94adb80f6dd1f3c364e87ccfca6a2c8",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.214326123989446,
+          "checkedAt": "2026-12-18T04:47:27.864Z",
+          "recordingId": "apple_music:1679090212",
+          "artist": "Darque & Murumba Pitch",
+          "song": "O Khokho",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/90/05/aa/9005aa6e-0972-b463-23fd-cb67708792ca/mzaf_327012028545815463.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8ca113cfb19e7caa55553a9182056086f6054b60e8b3db1e9c0d4b2e9692a72f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "2e3790561f7fdae4a37914ac3e4f0728f3bfb9e91f42aa0729e025893eacfecf",
+        "playlist": {
+          "name": "Afro House Essentials",
+          "position": 172,
+          "url": "https://music.apple.com/us/song/o-khokho/1679090212",
+          "observedAt": "2026-12-18T04:29:17.044Z",
+          "sha256": "1e72a62a3fb1219dbe1e5f5313da82b6332937d7b8d3cd5102458d368a5986ea"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "afro_house",
+        "artist": "Deep Narratives",
+        "song": "Umsindo",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/32/5f/b8/325fb808-7fb0-db73-e4af-e5128f44e5c8/mzaf_6642800305326090930.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/86/43/e5/8643e5dc-99ef-d72e-6ca8-0f0b652d2395/859788053773_cover.jpg/600x600bb.jpg",
+        "release_date": "2021-02-14",
+        "duration_sec": "369.94",
+        "artist_genre": "afro house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/afro-house-essentials/pl.b6092fa6766647b09b1a92961d1c12f2",
+        "source_url": "https://music.apple.com/us/album/umsindo/1746494013?i=1746494022&uo=4",
+        "recording_id": "apple_music:1746494022",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "afro_house",
+        "artist": "Deep Narratives",
+        "song": "Umsindo",
+        "recordingUrl": "https://music.apple.com/us/album/umsindo/1746494013?i=1746494022&uo=4",
+        "recordingId": "apple_music:1746494022",
+        "provider": "apple_music",
+        "appleTrackId": "1746494022",
+        "releaseTitle": "Umsindo - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/32/5f/b8/325fb808-7fb0-db73-e4af-e5128f44e5c8/mzaf_6642800305326090930.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/afro-house-essentials/pl.b6092fa6766647b09b1a92961d1c12f2",
+        "evidenceLabel": "Apple Music African · Afro House Essentials · Umsindo",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1746494013",
+        "appleArtistId": "1223304118",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/umsindo/1746494013",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Deep Narratives"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:46:41.062Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/32/5f/b8/325fb808-7fb0-db73-e4af-e5128f44e5c8/mzaf_6642800305326090930.plus.aac.p.m4a",
+          "sha256": "3ed7e0dc13037b49c4f1397bce857025f884e1dcea19d8d27498e7eeaf7d7eb9",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "252464bed6bdeb32d8039b834406ef4aa0e557ab8042e4653b7059218ef37216",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1407445230144813,
+          "checkedAt": "2026-12-18T04:46:41.062Z",
+          "recordingId": "apple_music:1746494022",
+          "artist": "Deep Narratives",
+          "song": "Umsindo",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/32/5f/b8/325fb808-7fb0-db73-e4af-e5128f44e5c8/mzaf_6642800305326090930.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f378f09c6782336e7c2b00b77d774ea0a616655051d5f484d1cd87a290a42b8b",
+          "playbackRate": 3
+        },
+        "metadataSha256": "0450513b7e15fc68c76d873b217e20861f14892a91b820d7dcee7bb9b224b0e6",
+        "playlist": {
+          "name": "Afro House Essentials",
+          "position": 39,
+          "url": "https://music.apple.com/us/song/umsindo/1746494022",
+          "observedAt": "2026-12-18T04:29:17.044Z",
+          "sha256": "1e72a62a3fb1219dbe1e5f5313da82b6332937d7b8d3cd5102458d368a5986ea"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "afro_house",
+        "artist": "Afefe Iku",
+        "song": "Mirror Dance",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e2/ad/ad/e2adadc4-7bba-131e-79c7-8fce404cf35d/mzaf_7543898669981324823.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/81/09/c0/8109c011-e58b-277d-c3bb-647e76fa8649/826194178994.png/600x600bb.jpg",
+        "release_date": "2001-05-01",
+        "duration_sec": "513.145",
+        "artist_genre": "afro house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/afro-house-essentials/pl.b6092fa6766647b09b1a92961d1c12f2",
+        "source_url": "https://music.apple.com/us/album/mirror-dance/1783956112?i=1783956113&uo=4",
+        "recording_id": "apple_music:1783956113",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "afro_house",
+        "artist": "Afefe Iku",
+        "song": "Mirror Dance",
+        "recordingUrl": "https://music.apple.com/us/album/mirror-dance/1783956112?i=1783956113&uo=4",
+        "recordingId": "apple_music:1783956113",
+        "provider": "apple_music",
+        "appleTrackId": "1783956113",
+        "releaseTitle": "Mirror Dance - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e2/ad/ad/e2adadc4-7bba-131e-79c7-8fce404cf35d/mzaf_7543898669981324823.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/afro-house-essentials/pl.b6092fa6766647b09b1a92961d1c12f2",
+        "evidenceLabel": "Apple Music African · Afro House Essentials · Mirror Dance",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1783956112",
+        "appleArtistId": "206342865",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/mirror-dance/1783956112",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Afefe Iku"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:46:49.032Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e2/ad/ad/e2adadc4-7bba-131e-79c7-8fce404cf35d/mzaf_7543898669981324823.plus.aac.p.m4a",
+          "sha256": "fb28521e6ca95829327d21b5447e85af33289e69f379b36778ea6656eef5ba73",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.003537,
+            "pcmBytes": 10585248
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "10f731ef6ffc089491763459d1d9ed4b8078da751cea5b2d410ced8a75bc46e0",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 7.322904311983133,
+          "checkedAt": "2026-12-18T04:46:49.032Z",
+          "recordingId": "apple_music:1783956113",
+          "artist": "Afefe Iku",
+          "song": "Mirror Dance",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e2/ad/ad/e2adadc4-7bba-131e-79c7-8fce404cf35d/mzaf_7543898669981324823.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "96f643d4e200312eacc34afbe6d5418b31727f0e47b160739344bc9e70566281",
+          "playbackRate": 3
+        },
+        "metadataSha256": "0450513b7e15fc68c76d873b217e20861f14892a91b820d7dcee7bb9b224b0e6",
+        "playlist": {
+          "name": "Afro House Essentials",
+          "position": 88,
+          "url": "https://music.apple.com/us/song/mirror-dance/1783956113",
+          "observedAt": "2026-12-18T04:29:17.044Z",
+          "sha256": "1e72a62a3fb1219dbe1e5f5313da82b6332937d7b8d3cd5102458d368a5986ea"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "afro_house",
+        "artist": "DJ Gregory & Gregor Salto",
+        "song": "Canoa",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/97/e5/8f/97e58fd2-696a-4b15-d914-86211a2604ec/mzaf_8145659920084019653.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/84/e5/0b/84e50bc3-1648-3114-2c91-6d60540ea122/826194182397.png/600x600bb.jpg",
+        "release_date": "2010-05-21",
+        "duration_sec": "546.791",
+        "artist_genre": "afro house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/afro-house-essentials/pl.b6092fa6766647b09b1a92961d1c12f2",
+        "source_url": "https://music.apple.com/us/album/canoa/1783970622?i=1783970623&uo=4",
+        "recording_id": "apple_music:1783970623",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "afro_house",
+        "artist": "DJ Gregory & Gregor Salto",
+        "song": "Canoa",
+        "recordingUrl": "https://music.apple.com/us/album/canoa/1783970622?i=1783970623&uo=4",
+        "recordingId": "apple_music:1783970623",
+        "provider": "apple_music",
+        "appleTrackId": "1783970623",
+        "releaseTitle": "Canoa - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/97/e5/8f/97e58fd2-696a-4b15-d914-86211a2604ec/mzaf_8145659920084019653.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/afro-house-essentials/pl.b6092fa6766647b09b1a92961d1c12f2",
+        "evidenceLabel": "Apple Music African · Afro House Essentials · Canoa",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1783970622",
+        "appleArtistId": "19068568",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/canoa/1783970622",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Gregory & Gregor Salto"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:48:32.553Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/97/e5/8f/97e58fd2-696a-4b15-d914-86211a2604ec/mzaf_8145659920084019653.plus.aac.p.m4a",
+          "sha256": "b7e7eb8c7c075afb770efe4c0503ca846530eb84c0547562b0251aef67963d26",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.003537,
+            "pcmBytes": 10585248
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f3c7834df1d904290864181f4e185a9b80a4abb0049e309093121915a5ae9d9d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1943738839628244,
+          "checkedAt": "2026-12-18T04:48:32.553Z",
+          "recordingId": "apple_music:1783970623",
+          "artist": "DJ Gregory & Gregor Salto",
+          "song": "Canoa",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/97/e5/8f/97e58fd2-696a-4b15-d914-86211a2604ec/mzaf_8145659920084019653.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "293ff5f381ff9b48dfee4605c5ce32c363890a15ad1c8c5213ffbdf3cc046777",
+          "playbackRate": 3
+        },
+        "metadataSha256": "2e3790561f7fdae4a37914ac3e4f0728f3bfb9e91f42aa0729e025893eacfecf",
+        "playlist": {
+          "name": "Afro House Essentials",
+          "position": 171,
+          "url": "https://music.apple.com/us/song/canoa/1783970623",
+          "observedAt": "2026-12-18T04:29:17.044Z",
+          "sha256": "1e72a62a3fb1219dbe1e5f5313da82b6332937d7b8d3cd5102458d368a5986ea"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "afro_house",
+        "artist": "Caiiro",
+        "song": "Dat Guitar",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/18/23/8a/18238a36-3581-6ac5-f04a-f3023bbfac47/mzaf_17565755498072946173.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9c/e1/d5/9ce1d580-6930-404e-f2fe-6f65e28468e3/859761910253.jpg/600x600bb.jpg",
+        "release_date": "2022-05-06",
+        "duration_sec": "337.071",
+        "artist_genre": "afro house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/the-akan/1816442423?i=1816442596&uo=4",
+        "source_url": "https://music.apple.com/gb/album/dat-guitar/1816442423?i=1816442608&uo=4",
+        "recording_id": "apple_music:1816442608",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "afro_house",
+        "artist": "Caiiro",
+        "song": "Dat Guitar",
+        "recordingUrl": "https://music.apple.com/gb/album/dat-guitar/1816442423?i=1816442608&uo=4",
+        "recordingId": "apple_music:1816442608",
+        "provider": "apple_music",
+        "appleTrackId": "1816442608",
+        "releaseTitle": "Pyramids",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/18/23/8a/18238a36-3581-6ac5-f04a-f3023bbfac47/mzaf_17565755498072946173.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/the-akan/1816442423?i=1816442596&uo=4",
+        "evidenceLabel": "Pyramids",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1816442423",
+        "appleArtistId": "1101774218",
+        "applePrimaryGenre": "Afro House",
+        "metadataUrl": "https://music.apple.com/gb/album/dat-guitar/1816442423",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Caiiro"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:56:00.158Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/18/23/8a/18238a36-3581-6ac5-f04a-f3023bbfac47/mzaf_17565755498072946173.plus.aac.p.m4a",
+          "sha256": "923549ad1376507e998e01f32d883ea000382652eb25920342bcabca7a5fea6b",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2036300c8316ae8c590622ebdcc568069bd441babfe6b8e802185b5ea740a42d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.4016335310125796,
+          "checkedAt": "2026-12-18T04:56:00.158Z",
+          "recordingId": "apple_music:1816442608",
+          "artist": "Caiiro",
+          "song": "Dat Guitar",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/18/23/8a/18238a36-3581-6ac5-f04a-f3023bbfac47/mzaf_17565755498072946173.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7256103c1d0c4f073f88b215eafe9deb7bf34f7e5a14064b2fa455809720a940",
+          "playbackRate": 3
+        },
+        "metadataSha256": "49048f54e4f44c451ed79765b66352255e58289f4570bac2f845da9cd598fb57",
+        "anchorRecordingId": "apple_music:1816442596",
+        "anchorArtistName": "Caiiro",
+        "anchorTrackName": "The Akan"
+      }
+    },
+    {
+      "row": {
+        "style": "afro_house",
+        "artist": "Caiiro",
+        "song": "Mapoch War",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/64/a8/28/64a828c9-ec09-97ca-3244-e25be5b9d986/mzaf_17583961946974830042.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9c/e1/d5/9ce1d580-6930-404e-f2fe-6f65e28468e3/859761910253.jpg/600x600bb.jpg",
+        "release_date": "2022-05-06",
+        "duration_sec": "459.453",
+        "artist_genre": "afro house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/the-akan/1816442423?i=1816442596&uo=4",
+        "source_url": "https://music.apple.com/gb/album/mapoch-war/1816442423?i=1816442609&uo=4",
+        "recording_id": "apple_music:1816442609",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "afro_house",
+        "artist": "Caiiro",
+        "song": "Mapoch War",
+        "recordingUrl": "https://music.apple.com/gb/album/mapoch-war/1816442423?i=1816442609&uo=4",
+        "recordingId": "apple_music:1816442609",
+        "provider": "apple_music",
+        "appleTrackId": "1816442609",
+        "releaseTitle": "Pyramids",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/64/a8/28/64a828c9-ec09-97ca-3244-e25be5b9d986/mzaf_17583961946974830042.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/the-akan/1816442423?i=1816442596&uo=4",
+        "evidenceLabel": "Pyramids",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1816442423",
+        "appleArtistId": "1101774218",
+        "applePrimaryGenre": "Afro House",
+        "metadataUrl": "https://music.apple.com/gb/album/mapoch-war/1816442423",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Caiiro"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:23.606Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/64/a8/28/64a828c9-ec09-97ca-3244-e25be5b9d986/mzaf_17583961946974830042.plus.aac.p.m4a",
+          "sha256": "649d806cab582258b67fe3aafccb449657af8614998bf05f087542d0bdacecca",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2036300c8316ae8c590622ebdcc568069bd441babfe6b8e802185b5ea740a42d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.190887091007403,
+          "checkedAt": "2026-12-18T05:01:23.606Z",
+          "recordingId": "apple_music:1816442609",
+          "artist": "Caiiro",
+          "song": "Mapoch War",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/64/a8/28/64a828c9-ec09-97ca-3244-e25be5b9d986/mzaf_17583961946974830042.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "730c8e0347b85e58b10dfbae4cbf2cf12ef8718390e02742829a2fc1481e4f7f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "49048f54e4f44c451ed79765b66352255e58289f4570bac2f845da9cd598fb57",
+        "anchorRecordingId": "apple_music:1816442596",
+        "anchorArtistName": "Caiiro",
+        "anchorTrackName": "The Akan"
+      }
+    },
+    {
+      "row": {
+        "style": "afro_house",
+        "artist": "Caiiro",
+        "song": "Zukku",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6c/53/fb/6c53fbab-57a5-e890-11ac-316678049f0b/mzaf_3203565783278066675.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9c/e1/d5/9ce1d580-6930-404e-f2fe-6f65e28468e3/859761910253.jpg/600x600bb.jpg",
+        "release_date": "2022-05-06",
+        "duration_sec": "395.111",
+        "artist_genre": "afro house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/the-akan/1816442423?i=1816442596&uo=4",
+        "source_url": "https://music.apple.com/gb/album/zukku/1816442423?i=1816442617&uo=4",
+        "recording_id": "apple_music:1816442617",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "afro_house",
+        "artist": "Caiiro",
+        "song": "Zukku",
+        "recordingUrl": "https://music.apple.com/gb/album/zukku/1816442423?i=1816442617&uo=4",
+        "recordingId": "apple_music:1816442617",
+        "provider": "apple_music",
+        "appleTrackId": "1816442617",
+        "releaseTitle": "Pyramids",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6c/53/fb/6c53fbab-57a5-e890-11ac-316678049f0b/mzaf_3203565783278066675.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/the-akan/1816442423?i=1816442596&uo=4",
+        "evidenceLabel": "Pyramids",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1816442423",
+        "appleArtistId": "1101774218",
+        "applePrimaryGenre": "Afro House",
+        "metadataUrl": "https://music.apple.com/gb/album/zukku/1816442423",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Caiiro"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:24.943Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6c/53/fb/6c53fbab-57a5-e890-11ac-316678049f0b/mzaf_3203565783278066675.plus.aac.p.m4a",
+          "sha256": "50165fc8b8735e8f1d31c811533484c81969f8a67e65941202bc416d3bef5437",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2036300c8316ae8c590622ebdcc568069bd441babfe6b8e802185b5ea740a42d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.20538146296055,
+          "checkedAt": "2026-12-18T05:05:24.943Z",
+          "recordingId": "apple_music:1816442617",
+          "artist": "Caiiro",
+          "song": "Zukku",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6c/53/fb/6c53fbab-57a5-e890-11ac-316678049f0b/mzaf_3203565783278066675.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7c73b22f0508bbadeeb676ae06a0165b2d460c5d6b288643fb500133d36d302a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "49048f54e4f44c451ed79765b66352255e58289f4570bac2f845da9cd598fb57",
+        "anchorRecordingId": "apple_music:1816442596",
+        "anchorArtistName": "Caiiro",
+        "anchorTrackName": "The Akan"
+      }
+    },
+    {
+      "row": {
+        "style": "afro_house",
+        "artist": "Caiiro",
+        "song": "Spectre",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/13/c0/2e/13c02efd-1c08-2247-fc4d-e198059a4c23/mzaf_16689442217697877687.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9c/e1/d5/9ce1d580-6930-404e-f2fe-6f65e28468e3/859761910253.jpg/600x600bb.jpg",
+        "release_date": "2022-05-06",
+        "duration_sec": "517.818",
+        "artist_genre": "afro house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/the-akan/1816442423?i=1816442596&uo=4",
+        "source_url": "https://music.apple.com/us/album/spectre/1816442423?i=1816442618&uo=4",
+        "recording_id": "apple_music:1816442618",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "afro_house",
+        "artist": "Caiiro",
+        "song": "Spectre",
+        "recordingUrl": "https://music.apple.com/us/album/spectre/1816442423?i=1816442618&uo=4",
+        "recordingId": "apple_music:1816442618",
+        "provider": "apple_music",
+        "appleTrackId": "1816442618",
+        "releaseTitle": "Pyramids",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/13/c0/2e/13c02efd-1c08-2247-fc4d-e198059a4c23/mzaf_16689442217697877687.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/the-akan/1816442423?i=1816442596&uo=4",
+        "evidenceLabel": "Pyramids",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1816442423",
+        "appleArtistId": "1101774218",
+        "applePrimaryGenre": "Afro House",
+        "metadataUrl": "https://music.apple.com/us/album/spectre/1816442423",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Caiiro"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:09:16.931Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/13/c0/2e/13c02efd-1c08-2247-fc4d-e198059a4c23/mzaf_16689442217697877687.plus.aac.p.m4a",
+          "sha256": "e6e7d52f2cceeb456a8b6201b37fc802587698c1b3273279e761738fd8ee535e",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2036300c8316ae8c590622ebdcc568069bd441babfe6b8e802185b5ea740a42d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1319536059963977,
+          "checkedAt": "2026-12-18T05:09:16.931Z",
+          "recordingId": "apple_music:1816442618",
+          "artist": "Caiiro",
+          "song": "Spectre",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/13/c0/2e/13c02efd-1c08-2247-fc4d-e198059a4c23/mzaf_16689442217697877687.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3aa8bc0570ec1a068186f03d389fe6c793dc7878b92ecf93b98c781cddb5a4de",
+          "playbackRate": 3
+        },
+        "metadataSha256": "0953cbb4938149b7303be22fb490546be2aca67a8ca4a56a52246630cedb7e1f",
+        "anchorRecordingId": "apple_music:1816442596",
+        "anchorArtistName": "Caiiro",
+        "anchorTrackName": "The Akan"
+      }
+    },
+    {
+      "row": {
+        "style": "afro_house",
+        "artist": "Niniola",
+        "song": "Bana",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fd/16/36/fd163625-a193-e353-f7c5-d17c1d5ae73c/mzaf_10336715859505431630.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/55/85/e4/5585e412-f86e-1760-875e-395acc77f5a1/5054526019386.jpg/600x600bb.jpg",
+        "release_date": "2018-09-21",
+        "duration_sec": "213.159",
+        "artist_genre": "afro house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/afro-house-essentials/pl.b6092fa6766647b09b1a92961d1c12f2",
+        "source_url": "https://music.apple.com/us/album/bana/1817882060?i=1817882258&uo=4",
+        "recording_id": "apple_music:1817882258",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "afro_house",
+        "artist": "Niniola",
+        "song": "Bana",
+        "recordingUrl": "https://music.apple.com/us/album/bana/1817882060?i=1817882258&uo=4",
+        "recordingId": "apple_music:1817882258",
+        "provider": "apple_music",
+        "appleTrackId": "1817882258",
+        "releaseTitle": "Colours And Sounds",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fd/16/36/fd163625-a193-e353-f7c5-d17c1d5ae73c/mzaf_10336715859505431630.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/afro-house-essentials/pl.b6092fa6766647b09b1a92961d1c12f2",
+        "evidenceLabel": "Apple Music African · Afro House Essentials · Bana",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1817882060",
+        "appleArtistId": "862633800",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/bana/1817882060",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Niniola"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:48:32.483Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fd/16/36/fd163625-a193-e353-f7c5-d17c1d5ae73c/mzaf_10336715859505431630.plus.aac.p.m4a",
+          "sha256": "0bd9dea3044ba757bfb64493c79e36db523b2f001f9c03a386f3ac312c2da243",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.003537,
+            "pcmBytes": 10585248
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "73e70f1004ac60e106460f8a56fd86221c2e1d9f56def2c08f9929fb399583ea",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.264733265999877,
+          "checkedAt": "2026-12-18T04:48:32.483Z",
+          "recordingId": "apple_music:1817882258",
+          "artist": "Niniola",
+          "song": "Bana",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fd/16/36/fd163625-a193-e353-f7c5-d17c1d5ae73c/mzaf_10336715859505431630.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a0debca742774aabd0e26d5838cca1c117d647062c0eee2dde6352ed034e2e79",
+          "playbackRate": 3
+        },
+        "metadataSha256": "2e3790561f7fdae4a37914ac3e4f0728f3bfb9e91f42aa0729e025893eacfecf",
+        "playlist": {
+          "name": "Afro House Essentials",
+          "position": 129,
+          "url": "https://music.apple.com/us/song/bana/1817882258",
+          "observedAt": "2026-12-18T04:29:17.044Z",
+          "sha256": "1e72a62a3fb1219dbe1e5f5313da82b6332937d7b8d3cd5102458d368a5986ea"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "afro_house",
+        "artist": "Blackwhole",
+        "song": "1000 Seconds",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/97/13/3c/97133cf9-a1e8-50a6-7078-c63731cbde70/mzaf_9258378185307364588.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fc/44/8d/fc448db9-14e9-cecc-1869-3d4d6247ec82/766214684558.jpg/600x600bb.jpg",
+        "release_date": "2013-12-12",
+        "duration_sec": "368.16",
+        "artist_genre": "afro house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/afro-house-essentials/pl.b6092fa6766647b09b1a92961d1c12f2",
+        "source_url": "https://music.apple.com/us/album/1000-seconds/1832539560?i=1832540013&uo=4",
+        "recording_id": "apple_music:1832540013",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "afro_house",
+        "artist": "Blackwhole",
+        "song": "1000 Seconds",
+        "recordingUrl": "https://music.apple.com/us/album/1000-seconds/1832539560?i=1832540013&uo=4",
+        "recordingId": "apple_music:1832540013",
+        "provider": "apple_music",
+        "appleTrackId": "1832540013",
+        "releaseTitle": "On Another Level",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/97/13/3c/97133cf9-a1e8-50a6-7078-c63731cbde70/mzaf_9258378185307364588.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/afro-house-essentials/pl.b6092fa6766647b09b1a92961d1c12f2",
+        "evidenceLabel": "Apple Music African · Afro House Essentials · 1000 Seconds",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1832539560",
+        "appleArtistId": "81949191",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/1000-seconds/1832539560",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Blackwhole"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:46:43.008Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/97/13/3c/97133cf9-a1e8-50a6-7078-c63731cbde70/mzaf_9258378185307364588.plus.aac.p.m4a",
+          "sha256": "1ec2c8626bc556358419dbea39d6c14f4d70fe4168d9780403c8a610d7be9405",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.003537,
+            "pcmBytes": 10585248
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f64376e75439ebe5519dc7e1eade030c92818ffdb3ed729a856550c9b0794126",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.503759818997288,
+          "checkedAt": "2026-12-18T04:46:43.008Z",
+          "recordingId": "apple_music:1832540013",
+          "artist": "Blackwhole",
+          "song": "1000 Seconds",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/97/13/3c/97133cf9-a1e8-50a6-7078-c63731cbde70/mzaf_9258378185307364588.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b694e5dbd4e9abfddd5fb3cdb8264264a3c07245a839391f711da9c3cbfb2f02",
+          "playbackRate": 3
+        },
+        "metadataSha256": "0450513b7e15fc68c76d873b217e20861f14892a91b820d7dcee7bb9b224b0e6",
+        "playlist": {
+          "name": "Afro House Essentials",
+          "position": 54,
+          "url": "https://music.apple.com/us/song/1000-seconds/1832540013",
+          "observedAt": "2026-12-18T04:29:17.044Z",
+          "sha256": "1e72a62a3fb1219dbe1e5f5313da82b6332937d7b8d3cd5102458d368a5986ea"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "afro_house",
+        "artist": "Afrikan Drums, Carpotxa & Mazulu",
+        "song": "Gambeta",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5b/fc/6a/5bfc6a8c-bf96-4ccc-fe1a-bf1a9e5a9eac/mzaf_7084649612331559772.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e3/63/e7/e363e7f5-93c6-7722-fd41-b218415e94f0/8445162756983.png/600x600bb.jpg",
+        "release_date": "2020-01-20",
+        "duration_sec": "233.885",
+        "artist_genre": "afro house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/afro-house-essentials/pl.b6092fa6766647b09b1a92961d1c12f2",
+        "source_url": "https://music.apple.com/us/album/gambeta/1835370816?i=1835370817&uo=4",
+        "recording_id": "apple_music:1835370817",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "afro_house",
+        "artist": "Afrikan Drums, Carpotxa & Mazulu",
+        "song": "Gambeta",
+        "recordingUrl": "https://music.apple.com/us/album/gambeta/1835370816?i=1835370817&uo=4",
+        "recordingId": "apple_music:1835370817",
+        "provider": "apple_music",
+        "appleTrackId": "1835370817",
+        "releaseTitle": "Gambeta - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5b/fc/6a/5bfc6a8c-bf96-4ccc-fe1a-bf1a9e5a9eac/mzaf_7084649612331559772.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/afro-house-essentials/pl.b6092fa6766647b09b1a92961d1c12f2",
+        "evidenceLabel": "Apple Music African · Afro House Essentials · Gambeta",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1835370816",
+        "appleArtistId": "1326575681",
+        "applePrimaryGenre": "Afro House",
+        "metadataUrl": "https://music.apple.com/us/album/gambeta/1835370816",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Afrikan Drums, Carpotxa & Mazulu"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:09:20.451Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5b/fc/6a/5bfc6a8c-bf96-4ccc-fe1a-bf1a9e5a9eac/mzaf_7084649612331559772.plus.aac.p.m4a",
+          "sha256": "4f761f07f56d806afd3fbd8e30434efe2f70e36f35a440cef1a8daa279338d0e",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5e264da06e21c4ec97d812b8572c88aeed9d6d16bc3f3c90ea33dc1508267161",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.404397454006791,
+          "checkedAt": "2026-12-18T05:09:20.451Z",
+          "recordingId": "apple_music:1835370817",
+          "artist": "Afrikan Drums, Carpotxa & Mazulu",
+          "song": "Gambeta",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5b/fc/6a/5bfc6a8c-bf96-4ccc-fe1a-bf1a9e5a9eac/mzaf_7084649612331559772.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b2489a5a8e2c1cd7239a8e33123765b532eaf43d8524cb14792484e577c638b4",
+          "playbackRate": 3
+        },
+        "metadataSha256": "2e3790561f7fdae4a37914ac3e4f0728f3bfb9e91f42aa0729e025893eacfecf",
+        "playlist": {
+          "name": "Afro House Essentials",
+          "position": 150,
+          "url": "https://music.apple.com/us/song/gambeta/1835370817",
+          "observedAt": "2026-12-18T04:29:17.044Z",
+          "sha256": "1e72a62a3fb1219dbe1e5f5313da82b6332937d7b8d3cd5102458d368a5986ea"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "afro_house",
+        "artist": "Breyth",
+        "song": "Salamandra",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/11/2c/e0/112ce05b-0cc4-7eb7-013c-298f3e2d6f14/mzaf_14196989448840436451.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3d/54/24/3d5424ef-8136-1d2e-6634-f8eb35c56604/5054283977776_cover.jpg/600x600bb.jpg",
+        "release_date": "2018-12-14",
+        "duration_sec": "312.607",
+        "artist_genre": "afro house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/afro-house-essentials/pl.b6092fa6766647b09b1a92961d1c12f2",
+        "source_url": "https://music.apple.com/us/album/salamandra/6820222028?i=6820222029&uo=4",
+        "recording_id": "apple_music:6820222029",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "afro_house",
+        "artist": "Breyth",
+        "song": "Salamandra",
+        "recordingUrl": "https://music.apple.com/us/album/salamandra/6820222028?i=6820222029&uo=4",
+        "recordingId": "apple_music:6820222029",
+        "provider": "apple_music",
+        "appleTrackId": "6820222029",
+        "releaseTitle": "Jurassic - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/11/2c/e0/112ce05b-0cc4-7eb7-013c-298f3e2d6f14/mzaf_14196989448840436451.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/afro-house-essentials/pl.b6092fa6766647b09b1a92961d1c12f2",
+        "evidenceLabel": "Apple Music African · Afro House Essentials · Salamandra",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6820222028",
+        "appleArtistId": "517871440",
+        "applePrimaryGenre": "Afro House",
+        "metadataUrl": "https://music.apple.com/us/album/salamandra/6820222028",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Breyth"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:46:55.437Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/11/2c/e0/112ce05b-0cc4-7eb7-013c-298f3e2d6f14/mzaf_14196989448840436451.plus.aac.p.m4a",
+          "sha256": "e78a95bc36eb7719f0148d3bed4edf83cd7f6ec234f0d5ec65824418d6130911",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "11fdb6eb9c73b87e62d2fa14bef1cb42762c489a3c2d309040c1dbc420481444",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.393244257008357,
+          "checkedAt": "2026-12-18T04:46:55.437Z",
+          "recordingId": "apple_music:6820222029",
+          "artist": "Breyth",
+          "song": "Salamandra",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/11/2c/e0/112ce05b-0cc4-7eb7-013c-298f3e2d6f14/mzaf_14196989448840436451.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "76f328b9a272eb6bfbbf8969cf1791a35304e7d5003fcebfc919fb1b34a64fe5",
+          "playbackRate": 3
+        },
+        "metadataSha256": "2e3790561f7fdae4a37914ac3e4f0728f3bfb9e91f42aa0729e025893eacfecf",
+        "playlist": {
+          "name": "Afro House Essentials",
+          "position": 145,
+          "url": "https://music.apple.com/us/song/salamandra/6820222029",
+          "observedAt": "2026-12-18T04:29:17.044Z",
+          "sha256": "1e72a62a3fb1219dbe1e5f5313da82b6332937d7b8d3cd5102458d368a5986ea"
+        }
       }
     }
   ],

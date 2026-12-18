@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "jersey_club",
-  "checkedAt": "2026-12-18T03:27:30.388Z",
+  "checkedAt": "2026-12-18T05:00:49.112Z",
   "records": [
     {
       "row": {
@@ -1833,6 +1833,282 @@
         "anchorRecordingId": "apple_music:969512253",
         "anchorArtistName": "Dj Sliink",
         "anchorTrackName": "Vibrate"
+      }
+    },
+    {
+      "row": {
+        "style": "jersey_club",
+        "artist": "DJ Jayhood",
+        "song": "Get Down (Get the Drake Hand Goin')",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fb/54/ea/fb54eaed-9d64-d126-a961-6c608f6a1d95/mzaf_7838810674956078309.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/34/f0/b4/34f0b4b6-1095-8bda-009a-dbbc0d485b85/3663729017772_cover.jpg/600x600bb.jpg",
+        "release_date": "2017-03-24",
+        "duration_sec": "141.5",
+        "artist_genre": "jersey club",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/hands-on-ya-hips-feat-adolf-joker/1208712270?i=1208713566&uo=4",
+        "source_url": "https://music.apple.com/us/album/get-down-get-the-drake-hand-goin/1208712270?i=1208716016&uo=4",
+        "recording_id": "apple_music:1208716016",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jersey_club",
+        "artist": "DJ Jayhood",
+        "song": "Get Down (Get the Drake Hand Goin')",
+        "recordingUrl": "https://music.apple.com/us/album/get-down-get-the-drake-hand-goin/1208712270?i=1208716016&uo=4",
+        "recordingId": "apple_music:1208716016",
+        "provider": "apple_music",
+        "appleTrackId": "1208716016",
+        "releaseTitle": "King",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fb/54/ea/fb54eaed-9d64-d126-a961-6c608f6a1d95/mzaf_7838810674956078309.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/hands-on-ya-hips-feat-adolf-joker/1208712270?i=1208713566&uo=4",
+        "evidenceLabel": "King",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1208712270",
+        "appleArtistId": "514485082",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/get-down-get-the-drake-hand-goin/1208712270",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Jayhood"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:32:24.334Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fb/54/ea/fb54eaed-9d64-d126-a961-6c608f6a1d95/mzaf_7838810674956078309.plus.aac.p.m4a",
+          "sha256": "fb9f5002c2f0593b84168009b5fddddd6e4719b38649075c6ad770f34db0cced",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "edbf5f96ba07fc01da170370470d144e8935a59be484c77c3e4efcabdcc6eed9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2789309530048465,
+          "checkedAt": "2026-12-18T04:32:24.334Z",
+          "recordingId": "apple_music:1208716016",
+          "artist": "DJ Jayhood",
+          "song": "Get Down (Get the Drake Hand Goin')",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fb/54/ea/fb54eaed-9d64-d126-a961-6c608f6a1d95/mzaf_7838810674956078309.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f07ea207184ef0cfd94494b391be0bfa16035109d9376bbf5618314c5d4ad30f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "41ed142999e5b48440dd08edeaca3c403d11dd957409df32cacf3a6f513189fd",
+        "anchorRecordingId": "apple_music:1208713566",
+        "anchorArtistName": "DJ Jayhood",
+        "anchorTrackName": "Hands on Ya Hips"
+      }
+    },
+    {
+      "row": {
+        "style": "jersey_club",
+        "artist": "DJ Jayhood",
+        "song": "Freeze '09",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f4/0d/f8/f40df8db-35f1-0c0f-fe67-08940edbb08f/mzaf_7144115290672901743.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/34/f0/b4/34f0b4b6-1095-8bda-009a-dbbc0d485b85/3663729017772_cover.jpg/600x600bb.jpg",
+        "release_date": "2017-03-24",
+        "duration_sec": "141.16",
+        "artist_genre": "jersey club",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/hands-on-ya-hips-feat-adolf-joker/1208712270?i=1208713566&uo=4",
+        "source_url": "https://music.apple.com/us/album/freeze-09/1208712270?i=1208716516&uo=4",
+        "recording_id": "apple_music:1208716516",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jersey_club",
+        "artist": "DJ Jayhood",
+        "song": "Freeze '09",
+        "recordingUrl": "https://music.apple.com/us/album/freeze-09/1208712270?i=1208716516&uo=4",
+        "recordingId": "apple_music:1208716516",
+        "provider": "apple_music",
+        "appleTrackId": "1208716516",
+        "releaseTitle": "King",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f4/0d/f8/f40df8db-35f1-0c0f-fe67-08940edbb08f/mzaf_7144115290672901743.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/hands-on-ya-hips-feat-adolf-joker/1208712270?i=1208713566&uo=4",
+        "evidenceLabel": "King",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1208712270",
+        "appleArtistId": "514485082",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/freeze-09/1208712270",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Jayhood"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:00:49.112Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f4/0d/f8/f40df8db-35f1-0c0f-fe67-08940edbb08f/mzaf_7144115290672901743.plus.aac.p.m4a",
+          "sha256": "57d74ba089188aa763813b83837a4d0ad14e79db36fbeb85b7a25d6bee7222f7",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "edbf5f96ba07fc01da170370470d144e8935a59be484c77c3e4efcabdcc6eed9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3947978929870817,
+          "checkedAt": "2026-12-18T05:00:49.112Z",
+          "recordingId": "apple_music:1208716516",
+          "artist": "DJ Jayhood",
+          "song": "Freeze '09",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f4/0d/f8/f40df8db-35f1-0c0f-fe67-08940edbb08f/mzaf_7144115290672901743.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6d4dcae001486ad419c90804d86b46df8cc8a25ba22144fdc89ceaf0353e4187",
+          "playbackRate": 3
+        },
+        "metadataSha256": "41ed142999e5b48440dd08edeaca3c403d11dd957409df32cacf3a6f513189fd",
+        "anchorRecordingId": "apple_music:1208713566",
+        "anchorArtistName": "DJ Jayhood",
+        "anchorTrackName": "Hands on Ya Hips"
+      }
+    },
+    {
+      "row": {
+        "style": "jersey_club",
+        "artist": "Jahill Combs",
+        "song": "Jersey club",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c4/d9/16/c4d91639-f4ed-8065-df35-740a2f5316fe/mzaf_14076338568954911398.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/13/b8/29/13b8296a-73db-42d1-507d-e8ddc475cebb/artwork.jpg/600x600bb.jpg",
+        "release_date": "2024-12-24",
+        "duration_sec": "176.065",
+        "artist_genre": "jersey club",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/jersey-club/1787318542",
+        "source_url": "https://music.apple.com/us/album/jersey-club/1787318542?i=1787318543&uo=4",
+        "recording_id": "apple_music:1787318543",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jersey_club",
+        "artist": "Jahill Combs",
+        "song": "Jersey club",
+        "recordingUrl": "https://music.apple.com/us/album/jersey-club/1787318542?i=1787318543&uo=4",
+        "recordingId": "apple_music:1787318543",
+        "provider": "apple_music",
+        "appleTrackId": "1787318543",
+        "releaseTitle": "Jersey club - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c4/d9/16/c4d91639-f4ed-8065-df35-740a2f5316fe/mzaf_14076338568954911398.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/jersey-club/1787318542",
+        "evidenceLabel": "Apple Music · Jersey club - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1787318542",
+        "appleArtistId": "1504161637",
+        "applePrimaryGenre": "Reggae",
+        "metadataUrl": "https://music.apple.com/us/album/jersey-club/1787318542",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Jahill Combs"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:00:48.406Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c4/d9/16/c4d91639-f4ed-8065-df35-740a2f5316fe/mzaf_14076338568954911398.plus.aac.p.m4a",
+          "sha256": "23017dc89dbb766ca0f9d53e66ceacc7851b4979089897289831ed7c4ddbb457",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c177d10f65c5d2c3182dfb90210c6905a81aa07ab49437c7fd44e48feb610719",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.331265618994532,
+          "checkedAt": "2026-12-18T05:00:48.406Z",
+          "recordingId": "apple_music:1787318543",
+          "artist": "Jahill Combs",
+          "song": "Jersey club",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c4/d9/16/c4d91639-f4ed-8065-df35-740a2f5316fe/mzaf_14076338568954911398.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "983f1441f4b3cca6b3439118204ce1232e2537fdc6c05e90451af97b7feeb4ca",
+          "playbackRate": 3
+        },
+        "metadataSha256": "77e546279e78f924cef4857af19a785466022e7033a1c12d83da7f0f1b65b6fc"
       }
     }
   ],

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "breakcore",
-  "checkedAt": "2026-12-18T03:20:27.249Z",
+  "checkedAt": "2026-12-18T05:14:30.169Z",
   "records": [
     {
       "row": {
@@ -2003,6 +2003,2235 @@
         "anchorRecordingId": "apple_music:909059235",
         "anchorArtistName": "Christoph De Babalon",
         "anchorTrackName": "Nostep"
+      }
+    },
+    {
+      "row": {
+        "style": "breakcore",
+        "artist": "Doormouse",
+        "song": "Gangster of Buh",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/95/a6/ae/95a6ae0b-7d0a-12f0-1311-f1b48ea1a5c7/mzaf_14434041010089591034.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d3/93/0c/d3930c0d-73d2-fb2e-9270-db69d6631a1a/600116805126.png/600x600bb.jpg",
+        "release_date": "2002-08-19",
+        "duration_sec": "204.533",
+        "artist_genre": "breakcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/warleg/1046232579?i=1046232589&uo=4",
+        "source_url": "https://music.apple.com/gb/album/gangster-of-buh/1046232579?i=1046232590&uo=4",
+        "recording_id": "apple_music:1046232590",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "breakcore",
+        "artist": "Doormouse",
+        "song": "Gangster of Buh",
+        "recordingUrl": "https://music.apple.com/gb/album/gangster-of-buh/1046232579?i=1046232590&uo=4",
+        "recordingId": "apple_music:1046232590",
+        "provider": "apple_music",
+        "appleTrackId": "1046232590",
+        "releaseTitle": "Broken",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/95/a6/ae/95a6ae0b-7d0a-12f0-1311-f1b48ea1a5c7/mzaf_14434041010089591034.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/warleg/1046232579?i=1046232589&uo=4",
+        "evidenceLabel": "Broken",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1046232579",
+        "appleArtistId": "40773837",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/gangster-of-buh/1046232579",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Doormouse"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:56:54.270Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/95/a6/ae/95a6ae0b-7d0a-12f0-1311-f1b48ea1a5c7/mzaf_14434041010089591034.plus.aac.p.m4a",
+          "sha256": "8fb2607a0a6f015350faf5bf8e5f8e1d627ddbbcb04c8af17ea61b43fd9ec927",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a4be77109be60ed81d9797de29e4174ca4d6aae2442bbdc1ca1dbdaadcbd4e3a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.379796605996014,
+          "checkedAt": "2026-12-18T04:56:54.270Z",
+          "recordingId": "apple_music:1046232590",
+          "artist": "Doormouse",
+          "song": "Gangster of Buh",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/95/a6/ae/95a6ae0b-7d0a-12f0-1311-f1b48ea1a5c7/mzaf_14434041010089591034.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b98e61db29ef01669028b582f489b2da466dced134f6d1f2bc8133e3b00cb7c1",
+          "playbackRate": 3
+        },
+        "metadataSha256": "19b3568f5d56738700388e96696035d9f3810491de61958bd7ffa0db60825c38",
+        "anchorRecordingId": "apple_music:1046232589",
+        "anchorArtistName": "Doormouse",
+        "anchorTrackName": "Warleg"
+      }
+    },
+    {
+      "row": {
+        "style": "breakcore",
+        "artist": "Enduser",
+        "song": "F**k Up the System",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/eb/65/21/eb65210b-e8e6-65ea-dc56-7ff545c3f4fd/mzaf_13914379624125826833.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/a5/92/9b/a5929bec-44af-c815-79c7-08a6ecdc5f6b/193872146034_cover.jpg/600x600bb.jpg",
+        "release_date": "2019-02-09",
+        "duration_sec": "323.605",
+        "artist_genre": "breakcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/my-shit-eats-tapes/1479119920?i=1479119924&uo=4",
+        "source_url": "https://music.apple.com/us/album/f-k-up-the-system/1479119920?i=1479119922&uo=4",
+        "recording_id": "apple_music:1479119922",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "breakcore",
+        "artist": "Enduser",
+        "song": "F**k Up the System",
+        "recordingUrl": "https://music.apple.com/us/album/f-k-up-the-system/1479119920?i=1479119922&uo=4",
+        "recordingId": "apple_music:1479119922",
+        "provider": "apple_music",
+        "appleTrackId": "1479119922",
+        "releaseTitle": "Comparing Paths",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/eb/65/21/eb65210b-e8e6-65ea-dc56-7ff545c3f4fd/mzaf_13914379624125826833.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/my-shit-eats-tapes/1479119920?i=1479119924&uo=4",
+        "evidenceLabel": "Comparing Paths",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1479119920",
+        "appleArtistId": "79612214",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/us/album/f-k-up-the-system/1479119920",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Enduser"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:56:45.455Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/eb/65/21/eb65210b-e8e6-65ea-dc56-7ff545c3f4fd/mzaf_13914379624125826833.plus.aac.p.m4a",
+          "sha256": "6bdb5338cbdee265289a1889688c7f75b67caab1eeeed24c0be9f138dead5a9d",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5a16c19fda570ce0dd907ce6425d33a966b7e772e534b55023f4bea1c0b4d711",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1450981390278967,
+          "checkedAt": "2026-12-18T04:56:45.455Z",
+          "recordingId": "apple_music:1479119922",
+          "artist": "Enduser",
+          "song": "F**k Up the System",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/eb/65/21/eb65210b-e8e6-65ea-dc56-7ff545c3f4fd/mzaf_13914379624125826833.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b55170b3b18809a2adaab81ff5af12b3d66b2cc3117d1b210697ddd2e443f698",
+          "playbackRate": 3
+        },
+        "metadataSha256": "aebb735542d65f9b1913c2cb5a104fc2180568a0d2253e690d4866d57a5a72c8",
+        "anchorRecordingId": "apple_music:1479119924",
+        "anchorArtistName": "Enduser",
+        "anchorTrackName": "My Shit Eats Tapes"
+      }
+    },
+    {
+      "row": {
+        "style": "breakcore",
+        "artist": "Enduser",
+        "song": "Familiar Taste of Blood",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/1c/00/19/1c0019f1-632f-49dc-8c34-e4f794f66799/mzaf_761942835627238763.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/a5/92/9b/a5929bec-44af-c815-79c7-08a6ecdc5f6b/193872146034_cover.jpg/600x600bb.jpg",
+        "release_date": "2005-02-28",
+        "duration_sec": "360.255",
+        "artist_genre": "breakcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/my-shit-eats-tapes/1479119920?i=1479119924&uo=4",
+        "source_url": "https://music.apple.com/us/album/familiar-taste-of-blood/1479119920?i=1479119923&uo=4",
+        "recording_id": "apple_music:1479119923",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "breakcore",
+        "artist": "Enduser",
+        "song": "Familiar Taste of Blood",
+        "recordingUrl": "https://music.apple.com/us/album/familiar-taste-of-blood/1479119920?i=1479119923&uo=4",
+        "recordingId": "apple_music:1479119923",
+        "provider": "apple_music",
+        "appleTrackId": "1479119923",
+        "releaseTitle": "Comparing Paths",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/1c/00/19/1c0019f1-632f-49dc-8c34-e4f794f66799/mzaf_761942835627238763.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/my-shit-eats-tapes/1479119920?i=1479119924&uo=4",
+        "evidenceLabel": "Comparing Paths",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1479119920",
+        "appleArtistId": "79612214",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/us/album/familiar-taste-of-blood/1479119920",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Enduser"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:44.673Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/1c/00/19/1c0019f1-632f-49dc-8c34-e4f794f66799/mzaf_761942835627238763.plus.aac.p.m4a",
+          "sha256": "d841e22ced05ace0fa5d878e827c6aa581dd5586fc254359293cf358112d9903",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5a16c19fda570ce0dd907ce6425d33a966b7e772e534b55023f4bea1c0b4d711",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1120126039761877,
+          "checkedAt": "2026-12-18T05:01:44.673Z",
+          "recordingId": "apple_music:1479119923",
+          "artist": "Enduser",
+          "song": "Familiar Taste of Blood",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/1c/00/19/1c0019f1-632f-49dc-8c34-e4f794f66799/mzaf_761942835627238763.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "eef4612811048462e5152f43197132d0d14a6b1e3b8448c0f27d7a4506070eb2",
+          "playbackRate": 3
+        },
+        "metadataSha256": "aebb735542d65f9b1913c2cb5a104fc2180568a0d2253e690d4866d57a5a72c8",
+        "anchorRecordingId": "apple_music:1479119924",
+        "anchorArtistName": "Enduser",
+        "anchorTrackName": "My Shit Eats Tapes"
+      }
+    },
+    {
+      "row": {
+        "style": "breakcore",
+        "artist": "Goreshit",
+        "song": "Lolil0 0Pz",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a9/a2/21/a9a22120-d8bb-953c-c68a-75ed4c206f3c/mzaf_16064234287827456815.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/d9/e2/5c/d9e25cec-a32f-52bf-5a08-2f753f3efdf0/artwork.jpg/600x600bb.jpg",
+        "release_date": "2015-06-29",
+        "duration_sec": "199.276",
+        "artist_genre": "breakcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/winkles-twinkle/1488037289?i=1488037448&uo=4",
+        "source_url": "https://music.apple.com/us/album/lolil0-0pz/1488037289?i=1488037292&uo=4",
+        "recording_id": "apple_music:1488037292",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "breakcore",
+        "artist": "Goreshit",
+        "song": "Lolil0 0Pz",
+        "recordingUrl": "https://music.apple.com/us/album/lolil0-0pz/1488037289?i=1488037292&uo=4",
+        "recordingId": "apple_music:1488037292",
+        "provider": "apple_music",
+        "appleTrackId": "1488037292",
+        "releaseTitle": "Tomboyish Love for Soda Pop and Apple Sweets (Digipak)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a9/a2/21/a9a22120-d8bb-953c-c68a-75ed4c206f3c/mzaf_16064234287827456815.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/winkles-twinkle/1488037289?i=1488037448&uo=4",
+        "evidenceLabel": "Tomboyish Love for Soda Pop and Apple Sweets (Digipak)",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1488037289",
+        "appleArtistId": "1428680412",
+        "applePrimaryGenre": "Breakbeat",
+        "metadataUrl": "https://music.apple.com/us/album/lolil0-0pz/1488037289",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Goreshit"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:56:47.915Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a9/a2/21/a9a22120-d8bb-953c-c68a-75ed4c206f3c/mzaf_16064234287827456815.plus.aac.p.m4a",
+          "sha256": "4606c0b995080874eee837b1163330271911935ee9c56b3d69f096e457472971",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "698c668f88d2173d62149caa94cb4cd43bf8174f8a39cd4649ac121aa1842203",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.170109588988418,
+          "checkedAt": "2026-12-18T04:56:47.915Z",
+          "recordingId": "apple_music:1488037292",
+          "artist": "Goreshit",
+          "song": "Lolil0 0Pz",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a9/a2/21/a9a22120-d8bb-953c-c68a-75ed4c206f3c/mzaf_16064234287827456815.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2545959bcdac1390aeb09c097c32ecb98fef253f10e2648ccede9bdffffaef90",
+          "playbackRate": 3
+        },
+        "metadataSha256": "0114e1f4fca43b933bc706623776edef9c6b41f65b7e54653db3a4f00f968c4b",
+        "anchorRecordingId": "apple_music:1488037448",
+        "anchorArtistName": "Goreshit",
+        "anchorTrackName": "Winkles Twinkle"
+      }
+    },
+    {
+      "row": {
+        "style": "breakcore",
+        "artist": "Goreshit",
+        "song": "Strawberry Cheesecake",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/13/36/51/13365175-b3c7-d037-203a-7de3721d5c41/mzaf_8194879532191632659.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/d9/e2/5c/d9e25cec-a32f-52bf-5a08-2f753f3efdf0/artwork.jpg/600x600bb.jpg",
+        "release_date": "2015-06-29",
+        "duration_sec": "144.706",
+        "artist_genre": "breakcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/winkles-twinkle/1488037289?i=1488037448&uo=4",
+        "source_url": "https://music.apple.com/us/album/strawberry-cheesecake/1488037289?i=1488037294&uo=4",
+        "recording_id": "apple_music:1488037294",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "breakcore",
+        "artist": "Goreshit",
+        "song": "Strawberry Cheesecake",
+        "recordingUrl": "https://music.apple.com/us/album/strawberry-cheesecake/1488037289?i=1488037294&uo=4",
+        "recordingId": "apple_music:1488037294",
+        "provider": "apple_music",
+        "appleTrackId": "1488037294",
+        "releaseTitle": "Tomboyish Love for Soda Pop and Apple Sweets (Digipak)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/13/36/51/13365175-b3c7-d037-203a-7de3721d5c41/mzaf_8194879532191632659.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/winkles-twinkle/1488037289?i=1488037448&uo=4",
+        "evidenceLabel": "Tomboyish Love for Soda Pop and Apple Sweets (Digipak)",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1488037289",
+        "appleArtistId": "1428680412",
+        "applePrimaryGenre": "Breakbeat",
+        "metadataUrl": "https://music.apple.com/us/album/strawberry-cheesecake/1488037289",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Goreshit"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:47.015Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/13/36/51/13365175-b3c7-d037-203a-7de3721d5c41/mzaf_8194879532191632659.plus.aac.p.m4a",
+          "sha256": "ca417fe9c256cfd1aebf04f3243ad9f09f55da878116039687f0c29e1a456389",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "698c668f88d2173d62149caa94cb4cd43bf8174f8a39cd4649ac121aa1842203",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.27030706497486,
+          "checkedAt": "2026-12-18T05:01:47.015Z",
+          "recordingId": "apple_music:1488037294",
+          "artist": "Goreshit",
+          "song": "Strawberry Cheesecake",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/13/36/51/13365175-b3c7-d037-203a-7de3721d5c41/mzaf_8194879532191632659.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "239a94b426a395545ca821c4fb661ffaa4a1272a96cc526aacdf06fc04b9f86b",
+          "playbackRate": 3
+        },
+        "metadataSha256": "0114e1f4fca43b933bc706623776edef9c6b41f65b7e54653db3a4f00f968c4b",
+        "anchorRecordingId": "apple_music:1488037448",
+        "anchorArtistName": "Goreshit",
+        "anchorTrackName": "Winkles Twinkle"
+      }
+    },
+    {
+      "row": {
+        "style": "breakcore",
+        "artist": "Aaron Spectre",
+        "song": "Impeach the Prez",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/eb/d9/48/ebd94884-1eaa-1a4c-7d40-376818ee77e2/mzaf_6831541323588188166.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c8/f4/13/c8f413ec-65cf-6e90-4957-0a94d6a7d036/artwork.jpg/600x600bb.jpg",
+        "release_date": "2020-09-05",
+        "duration_sec": "193.5",
+        "artist_genre": "breakcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/create-the-future/1531371491?i=1531371492&uo=4",
+        "source_url": "https://music.apple.com/us/album/impeach-the-prez/1531371491?i=1531371493&uo=4",
+        "recording_id": "apple_music:1531371493",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "breakcore",
+        "artist": "Aaron Spectre",
+        "song": "Impeach the Prez",
+        "recordingUrl": "https://music.apple.com/us/album/impeach-the-prez/1531371491?i=1531371493&uo=4",
+        "recordingId": "apple_music:1531371493",
+        "provider": "apple_music",
+        "appleTrackId": "1531371493",
+        "releaseTitle": "Create the Future - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/eb/d9/48/ebd94884-1eaa-1a4c-7d40-376818ee77e2/mzaf_6831541323588188166.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/create-the-future/1531371491?i=1531371492&uo=4",
+        "evidenceLabel": "Create the Future - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1531371491",
+        "appleArtistId": "252510139",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/us/album/impeach-the-prez/1531371491",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Aaron Spectre"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:57:03.065Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/eb/d9/48/ebd94884-1eaa-1a4c-7d40-376818ee77e2/mzaf_6831541323588188166.plus.aac.p.m4a",
+          "sha256": "9fe274dc612b427030c49eea39fce44243e91d842c593e0bb3f3d04c8d4d79ba",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b5b4a0b7cff081853b2bc1174e87a57d1b66a26a50ce213730f858d7d2d5ab14",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.153643681991555,
+          "checkedAt": "2026-12-18T04:57:03.065Z",
+          "recordingId": "apple_music:1531371493",
+          "artist": "Aaron Spectre",
+          "song": "Impeach the Prez",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/eb/d9/48/ebd94884-1eaa-1a4c-7d40-376818ee77e2/mzaf_6831541323588188166.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d27d96b5736f7aa55170c8cc00a8ecbcdcfa0fcfcd2285fb2807523f1c49013e",
+          "playbackRate": 3
+        },
+        "metadataSha256": "39ff39ab5d33cee9211eae8c31b6c4834a0bb497e748bc0ced0204b218ad89f4",
+        "anchorRecordingId": "apple_music:1531371492",
+        "anchorArtistName": "Aaron Spectre",
+        "anchorTrackName": "Create the Future"
+      }
+    },
+    {
+      "row": {
+        "style": "breakcore",
+        "artist": "Ruby My Dear",
+        "song": "Ecureuil",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/b0/fb/fb/b0fbfb79-a68a-2d93-2b5a-ec03c04fd5c1/mzaf_22463176575231064.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c4/76/07/c4760783-8d2c-1de3-833a-e36def569406/cover.jpg/600x600bb.jpg",
+        "release_date": "2022-03-15",
+        "duration_sec": "266.5",
+        "artist_genre": "breakcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/mon-amie-qui-scintille/1606722322?i=1606722819&uo=4",
+        "source_url": "https://music.apple.com/us/album/ecureuil/1606722322?i=1606722335&uo=4",
+        "recording_id": "apple_music:1606722335",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "breakcore",
+        "artist": "Ruby My Dear",
+        "song": "Ecureuil",
+        "recordingUrl": "https://music.apple.com/us/album/ecureuil/1606722322?i=1606722335&uo=4",
+        "recordingId": "apple_music:1606722335",
+        "provider": "apple_music",
+        "appleTrackId": "1606722335",
+        "releaseTitle": "A dada",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/b0/fb/fb/b0fbfb79-a68a-2d93-2b5a-ec03c04fd5c1/mzaf_22463176575231064.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/mon-amie-qui-scintille/1606722322?i=1606722819&uo=4",
+        "evidenceLabel": "A dada",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1606722322",
+        "appleArtistId": "432313269",
+        "applePrimaryGenre": "IDM/Experimental",
+        "metadataUrl": "https://music.apple.com/us/album/ecureuil/1606722322",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ruby My Dear"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:56:47.991Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/b0/fb/fb/b0fbfb79-a68a-2d93-2b5a-ec03c04fd5c1/mzaf_22463176575231064.plus.aac.p.m4a",
+          "sha256": "b64daecbfca2ab9f383a50d37f169d37ef429534b256db2c6638dfb9537caae4",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f2dc6c21b18ad9d25f272dd1ffbe69c1649267d9cae0e30e49b7e0bb6dd57243",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2455115179930214,
+          "checkedAt": "2026-12-18T04:56:47.991Z",
+          "recordingId": "apple_music:1606722335",
+          "artist": "Ruby My Dear",
+          "song": "Ecureuil",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/b0/fb/fb/b0fbfb79-a68a-2d93-2b5a-ec03c04fd5c1/mzaf_22463176575231064.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "22b45538fdf568acd10efad5da949fae0f48c190fd6bb32f979800ddeddbf3ac",
+          "playbackRate": 3
+        },
+        "metadataSha256": "0114e1f4fca43b933bc706623776edef9c6b41f65b7e54653db3a4f00f968c4b",
+        "anchorRecordingId": "apple_music:1606722819",
+        "anchorArtistName": "Ruby My Dear",
+        "anchorTrackName": "Mon amie qui scintille"
+      }
+    },
+    {
+      "row": {
+        "style": "breakcore",
+        "artist": "Ruby My Dear",
+        "song": "A dada",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/06/f9/f2/06f9f2db-2b19-2f64-76a6-526a070329e8/mzaf_12300572889507402731.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c4/76/07/c4760783-8d2c-1de3-833a-e36def569406/cover.jpg/600x600bb.jpg",
+        "release_date": "2022-03-15",
+        "duration_sec": "152.216",
+        "artist_genre": "breakcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/mon-amie-qui-scintille/1606722322?i=1606722819&uo=4",
+        "source_url": "https://music.apple.com/us/album/a-dada/1606722322?i=1606722548&uo=4",
+        "recording_id": "apple_music:1606722548",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "breakcore",
+        "artist": "Ruby My Dear",
+        "song": "A dada",
+        "recordingUrl": "https://music.apple.com/us/album/a-dada/1606722322?i=1606722548&uo=4",
+        "recordingId": "apple_music:1606722548",
+        "provider": "apple_music",
+        "appleTrackId": "1606722548",
+        "releaseTitle": "A dada",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/06/f9/f2/06f9f2db-2b19-2f64-76a6-526a070329e8/mzaf_12300572889507402731.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/mon-amie-qui-scintille/1606722322?i=1606722819&uo=4",
+        "evidenceLabel": "A dada",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1606722322",
+        "appleArtistId": "432313269",
+        "applePrimaryGenre": "IDM/Experimental",
+        "metadataUrl": "https://music.apple.com/us/album/a-dada/1606722322",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ruby My Dear"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:47.493Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/06/f9/f2/06f9f2db-2b19-2f64-76a6-526a070329e8/mzaf_12300572889507402731.plus.aac.p.m4a",
+          "sha256": "e6b3c12cf7ca1395f670351975b88188b7d0dd9f1ec5e1e93c714c77f8d5599f",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f2dc6c21b18ad9d25f272dd1ffbe69c1649267d9cae0e30e49b7e0bb6dd57243",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.163078731992162,
+          "checkedAt": "2026-12-18T05:01:47.493Z",
+          "recordingId": "apple_music:1606722548",
+          "artist": "Ruby My Dear",
+          "song": "A dada",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/06/f9/f2/06f9f2db-2b19-2f64-76a6-526a070329e8/mzaf_12300572889507402731.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "49158fd552535e0f11077cffb0671036cfe37085b7c23cca739e30b3ba0a6f21",
+          "playbackRate": 3
+        },
+        "metadataSha256": "0114e1f4fca43b933bc706623776edef9c6b41f65b7e54653db3a4f00f968c4b",
+        "anchorRecordingId": "apple_music:1606722819",
+        "anchorArtistName": "Ruby My Dear",
+        "anchorTrackName": "Mon amie qui scintille"
+      }
+    },
+    {
+      "row": {
+        "style": "breakcore",
+        "artist": "The Flashbulb",
+        "song": "Dead on the 4th of July",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f0/3a/15/f03a1533-035e-65e9-76fe-abf012403205/mzaf_2837941918261343968.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/be/68/70/be68702b-f8d8-1f3f-8e87-0d44acd1c545/859712476883_cover.jpg/600x600bb.jpg",
+        "release_date": "2014-05-12",
+        "duration_sec": "161.28",
+        "artist_genre": "breakcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/nothing-but-lines/1810336439?i=1810336445&uo=4",
+        "source_url": "https://music.apple.com/us/album/dead-on-the-4th-of-july/1810336439?i=1810336440&uo=4",
+        "recording_id": "apple_music:1810336440",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "breakcore",
+        "artist": "The Flashbulb",
+        "song": "Dead on the 4th of July",
+        "recordingUrl": "https://music.apple.com/us/album/dead-on-the-4th-of-july/1810336439?i=1810336440&uo=4",
+        "recordingId": "apple_music:1810336440",
+        "provider": "apple_music",
+        "appleTrackId": "1810336440",
+        "releaseTitle": "Nothing Is Real",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f0/3a/15/f03a1533-035e-65e9-76fe-abf012403205/mzaf_2837941918261343968.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/nothing-but-lines/1810336439?i=1810336445&uo=4",
+        "evidenceLabel": "Nothing Is Real",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1810336439",
+        "appleArtistId": "106044286",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/dead-on-the-4th-of-july/1810336439",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "The Flashbulb"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:56:58.643Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f0/3a/15/f03a1533-035e-65e9-76fe-abf012403205/mzaf_2837941918261343968.plus.aac.p.m4a",
+          "sha256": "3da0e8cc7d87e9adcd1d8f44e9258db93d7a2fa9ae5ffec11ba293960c5d502b",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "efaba185ca7017c243de898320eb94e6ae2b002c39f6b040337d4ad1d9aaae2e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.200276463000827,
+          "checkedAt": "2026-12-18T04:56:58.643Z",
+          "recordingId": "apple_music:1810336440",
+          "artist": "The Flashbulb",
+          "song": "Dead on the 4th of July",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f0/3a/15/f03a1533-035e-65e9-76fe-abf012403205/mzaf_2837941918261343968.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3bd4a343d782cae31191a444018e640ccb5f62e26f243a175a9d0d746e14c22d",
+          "playbackRate": 3
+        },
+        "metadataSha256": "e7a50f48c93dc5ee6e4ae7e8e238780602e653d472559da131d16220b2ce51fe",
+        "anchorRecordingId": "apple_music:1810336445",
+        "anchorArtistName": "The Flashbulb",
+        "anchorTrackName": "Nothing but Lines"
+      }
+    },
+    {
+      "row": {
+        "style": "breakcore",
+        "artist": "FFF",
+        "song": "Promoter",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3f/57/97/3f57973a-9bb5-0599-8e39-9778b618c36b/mzaf_15586536669386524693.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a5/0f/9e/a50f9eab-cfb1-2a0b-333d-35ad04f21956/8721465775686.png/600x600bb.jpg",
+        "release_date": "2026-02-23",
+        "duration_sec": "354.0",
+        "artist_genre": "breakcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/the-program/1876288598?i=1876288601&uo=4",
+        "source_url": "https://music.apple.com/us/album/promoter/1876288598?i=1876288599&uo=4",
+        "recording_id": "apple_music:1876288599",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "breakcore",
+        "artist": "FFF",
+        "song": "Promoter",
+        "recordingUrl": "https://music.apple.com/us/album/promoter/1876288598?i=1876288599&uo=4",
+        "recordingId": "apple_music:1876288599",
+        "provider": "apple_music",
+        "appleTrackId": "1876288599",
+        "releaseTitle": "The Program - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3f/57/97/3f57973a-9bb5-0599-8e39-9778b618c36b/mzaf_15586536669386524693.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/the-program/1876288598?i=1876288601&uo=4",
+        "evidenceLabel": "The Program - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1876288598",
+        "appleArtistId": "364163557",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/promoter/1876288598",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "FFF"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:56:54.412Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3f/57/97/3f57973a-9bb5-0599-8e39-9778b618c36b/mzaf_15586536669386524693.plus.aac.p.m4a",
+          "sha256": "fb5d703d30f4fe9119dc838e37decfab457c9c98fb81720810ea358f40b1f44f",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "51a431870e9897ebe9bda6a416b271f40e8a20c5c347fdf16347f671b73390c0",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.201535224999868,
+          "checkedAt": "2026-12-18T04:56:54.412Z",
+          "recordingId": "apple_music:1876288599",
+          "artist": "FFF",
+          "song": "Promoter",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3f/57/97/3f57973a-9bb5-0599-8e39-9778b618c36b/mzaf_15586536669386524693.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "da31b4ffda86a9bcf706db33b748b43e1c337c9237edcc0c7326812fc7b7d953",
+          "playbackRate": 3
+        },
+        "metadataSha256": "2680fe612eb8a03bc76e88d414f0dc3dc81ef855e7811d286377e71edc278c3f",
+        "anchorRecordingId": "apple_music:1876288601",
+        "anchorArtistName": "FFF",
+        "anchorTrackName": "The Program"
+      }
+    },
+    {
+      "row": {
+        "style": "breakcore",
+        "artist": "Squarepusher",
+        "song": "Ultravisitor",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6d/d1/92/6dd192f6-05ae-6ba7-dd47-6c8aa626b36b/mzaf_7697843990470685029.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/43/58/74/mzi.sqxjgzbq.jpg/600x600bb.jpg",
+        "release_date": "2004-03-03",
+        "duration_sec": "513.093",
+        "artist_genre": "breakcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/tommib-help-buss/199295400?i=199311669&uo=4",
+        "source_url": "https://music.apple.com/us/album/ultravisitor/199295400?i=199295589&uo=4",
+        "recording_id": "apple_music:199295589",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "breakcore",
+        "artist": "Squarepusher",
+        "song": "Ultravisitor",
+        "recordingUrl": "https://music.apple.com/us/album/ultravisitor/199295400?i=199295589&uo=4",
+        "recordingId": "apple_music:199295589",
+        "provider": "apple_music",
+        "appleTrackId": "199295589",
+        "releaseTitle": "Ultravisitor",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6d/d1/92/6dd192f6-05ae-6ba7-dd47-6c8aa626b36b/mzaf_7697843990470685029.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/tommib-help-buss/199295400?i=199311669&uo=4",
+        "evidenceLabel": "Ultravisitor",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "199295400",
+        "appleArtistId": "4514377",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/ultravisitor/199295400",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Squarepusher"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:56:56.965Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6d/d1/92/6dd192f6-05ae-6ba7-dd47-6c8aa626b36b/mzaf_7697843990470685029.plus.aac.p.m4a",
+          "sha256": "de793c552055c591789649e46482043e45574988334163adf4ede4f345d6c65a",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "61a12bab8aa9a5b4c4220137eb3f50fa9e7912e0a2bca1a0bda158d289c2f95b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.348504229029182,
+          "checkedAt": "2026-12-18T04:56:56.965Z",
+          "recordingId": "apple_music:199295589",
+          "artist": "Squarepusher",
+          "song": "Ultravisitor",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6d/d1/92/6dd192f6-05ae-6ba7-dd47-6c8aa626b36b/mzaf_7697843990470685029.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e7d47e6f4e86ecc525e881a0b62ee5052e2e163a97a32a52de59ff2ec29c3621",
+          "playbackRate": 3
+        },
+        "metadataSha256": "aebb735542d65f9b1913c2cb5a104fc2180568a0d2253e690d4866d57a5a72c8",
+        "anchorRecordingId": "apple_music:199311669",
+        "anchorArtistName": "Squarepusher",
+        "anchorTrackName": "Tommib Help Buss"
+      }
+    },
+    {
+      "row": {
+        "style": "breakcore",
+        "artist": "Bong-Ra",
+        "song": "Vampire Youth",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/01/4a/3c/014a3c53-2cd0-a74b-66df-45fc3f8e10ff/mzaf_13182281509523106522.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/59/5e/bc/mzi.bzdltjku.jpg/600x600bb.jpg",
+        "release_date": "2005-01-01",
+        "duration_sec": "204.2",
+        "artist_genre": "breakcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/murder-you/265502559?i=265502567&uo=4",
+        "source_url": "https://music.apple.com/us/album/vampire-youth/265502559?i=265504237&uo=4",
+        "recording_id": "apple_music:265504237",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "breakcore",
+        "artist": "Bong-Ra",
+        "song": "Vampire Youth",
+        "recordingUrl": "https://music.apple.com/us/album/vampire-youth/265502559?i=265504237&uo=4",
+        "recordingId": "apple_music:265504237",
+        "provider": "apple_music",
+        "appleTrackId": "265504237",
+        "releaseTitle": "Warrior Sound",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/01/4a/3c/014a3c53-2cd0-a74b-66df-45fc3f8e10ff/mzaf_13182281509523106522.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/murder-you/265502559?i=265502567&uo=4",
+        "evidenceLabel": "Warrior Sound",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "265502559",
+        "appleArtistId": "128507895",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/vampire-youth/265502559",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Bong-Ra"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:57:09.686Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/01/4a/3c/014a3c53-2cd0-a74b-66df-45fc3f8e10ff/mzaf_13182281509523106522.plus.aac.p.m4a",
+          "sha256": "808bb1079869e6913892c9ed84e3196949db4d36b6d4322870a8e022a70780c3",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e1f69420567682f656a95827e161a97ef0d78818922a9f69cd617e777fbf9ee6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.301558681004042,
+          "checkedAt": "2026-12-18T04:57:09.686Z",
+          "recordingId": "apple_music:265504237",
+          "artist": "Bong-Ra",
+          "song": "Vampire Youth",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/01/4a/3c/014a3c53-2cd0-a74b-66df-45fc3f8e10ff/mzaf_13182281509523106522.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c5804d706a84030eb18cb862f692dabb3490bfdbcab13f939e9dc71c5537ca0a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "c3fa9b099f58bfe7c79bfb91905375bb40d18449bb24c7233ec39f7e915fbed1",
+        "anchorRecordingId": "apple_music:265502567",
+        "anchorArtistName": "Bong-Ra",
+        "anchorTrackName": "Murder You"
+      }
+    },
+    {
+      "row": {
+        "style": "breakcore",
+        "artist": "Alec Empire",
+        "song": "SuEcide",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/04/50/c8/0450c8d3-4bf3-2480-20bf-62a5d2b959f3/mzaf_9270500973034062294.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/0a/53/95/mzi.qjkmpydp.jpg/600x600bb.jpg",
+        "release_date": "2009-04-17",
+        "duration_sec": "394.68",
+        "artist_genre": "breakcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/bass-terror/309459605?i=309459679&uo=4",
+        "source_url": "https://music.apple.com/us/album/suecide/309459605?i=309459669&uo=4",
+        "recording_id": "apple_music:309459669",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "breakcore",
+        "artist": "Alec Empire",
+        "song": "SuEcide",
+        "recordingUrl": "https://music.apple.com/us/album/suecide/309459605?i=309459669&uo=4",
+        "recordingId": "apple_music:309459669",
+        "provider": "apple_music",
+        "appleTrackId": "309459669",
+        "releaseTitle": "Bass Terror (Remastered)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/04/50/c8/0450c8d3-4bf3-2480-20bf-62a5d2b959f3/mzaf_9270500973034062294.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/bass-terror/309459605?i=309459679&uo=4",
+        "evidenceLabel": "Bass Terror (Remastered)",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "309459605",
+        "appleArtistId": "21317511",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/suecide/309459605",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Alec Empire"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:56:51.929Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/04/50/c8/0450c8d3-4bf3-2480-20bf-62a5d2b959f3/mzaf_9270500973034062294.plus.aac.p.m4a",
+          "sha256": "2ecacce6ba93c80f6bad0c2704b1399a706d0f2e34db108496a62e76281771e1",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "60ccd4f116a953321e851249af20d790b6c6ab82dc54f86c48a8e42a4e4e4763",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2775381859733352,
+          "checkedAt": "2026-12-18T04:56:51.929Z",
+          "recordingId": "apple_music:309459669",
+          "artist": "Alec Empire",
+          "song": "SuEcide",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/04/50/c8/0450c8d3-4bf3-2480-20bf-62a5d2b959f3/mzaf_9270500973034062294.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "37d54bb0fc2d99b9ba7f1cc7bef1294afe1a8133ef0c16689021c90392a4434b",
+          "playbackRate": 3
+        },
+        "metadataSha256": "c3fa9b099f58bfe7c79bfb91905375bb40d18449bb24c7233ec39f7e915fbed1",
+        "anchorRecordingId": "apple_music:309459679",
+        "anchorArtistName": "Alec Empire",
+        "anchorTrackName": "Bass Terror"
+      }
+    },
+    {
+      "row": {
+        "style": "breakcore",
+        "artist": "Machine Girl",
+        "song": "...Because I'm Young Arrogant and Hate Everything You Stand For",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e3/f2/4c/e3f24cfc-a202-faf8-37a1-97f4bb4507e5/mzaf_13730869071961526199.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5f/6a/43/5f6a439d-e57c-4192-6c0c-71cb951c2e13/191515943255_BecauseImYoung.jpg/600x600bb.jpg",
+        "release_date": "2017-09-22",
+        "duration_sec": "135.361",
+        "artist_genre": "breakcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/dumbass/6798809740?i=6798809745&uo=4",
+        "source_url": "https://music.apple.com/us/album/because-im-young-arrogant-and-hate-everything-you-stand-for/6798809740?i=6798809741&uo=4",
+        "recording_id": "apple_music:6798809741",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "breakcore",
+        "artist": "Machine Girl",
+        "song": "...Because I'm Young Arrogant and Hate Everything You Stand For",
+        "recordingUrl": "https://music.apple.com/us/album/because-im-young-arrogant-and-hate-everything-you-stand-for/6798809740?i=6798809741&uo=4",
+        "recordingId": "apple_music:6798809741",
+        "provider": "apple_music",
+        "appleTrackId": "6798809741",
+        "releaseTitle": "...Because I'm Young Arrogant and Hate Everything You Stand For",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e3/f2/4c/e3f24cfc-a202-faf8-37a1-97f4bb4507e5/mzaf_13730869071961526199.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/dumbass/6798809740?i=6798809745&uo=4",
+        "evidenceLabel": "...Because I'm Young Arrogant and Hate Everything You Stand For",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6798809740",
+        "appleArtistId": "295258685",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/because-im-young-arrogant-and-hate-everything-you-stand-for/6798809740",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Machine Girl"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:56:45.863Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e3/f2/4c/e3f24cfc-a202-faf8-37a1-97f4bb4507e5/mzaf_13730869071961526199.plus.aac.p.m4a",
+          "sha256": "ebcd70f4f985bea5d1fe4d8743b3c548f53a112c0ca554c45f99589df6529aaa",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.006531,
+            "pcmBytes": 10586304
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6bfeadb44e1808e8e8c160937a9d3924b9a90817f111a72ff2026c522689ff43",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.209451731989626,
+          "checkedAt": "2026-12-18T04:56:45.863Z",
+          "recordingId": "apple_music:6798809741",
+          "artist": "Machine Girl",
+          "song": "...Because I'm Young Arrogant and Hate Everything You Stand For",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e3/f2/4c/e3f24cfc-a202-faf8-37a1-97f4bb4507e5/mzaf_13730869071961526199.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f86fc145ed84830074c04f8d2e50acaa633c31a4d0a576dc0b31c8200463c35b",
+          "playbackRate": 3
+        },
+        "metadataSha256": "80214d4fd80c6808fdff2cb4256c3a1b6aca1ea64e632d72d35b159063a785af",
+        "anchorRecordingId": "apple_music:6798809745",
+        "anchorArtistName": "Machine Girl",
+        "anchorTrackName": "Dumbass!!"
+      }
+    },
+    {
+      "row": {
+        "style": "breakcore",
+        "artist": "Machine Girl",
+        "song": "F**k Up Your Face",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5d/dd/e6/5ddde623-6ce6-905b-802a-1ca443b002f6/mzaf_1732769073374320164.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5f/6a/43/5f6a439d-e57c-4192-6c0c-71cb951c2e13/191515943255_BecauseImYoung.jpg/600x600bb.jpg",
+        "release_date": "2017-09-22",
+        "duration_sec": "177.2",
+        "artist_genre": "breakcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/dumbass/6798809740?i=6798809745&uo=4",
+        "source_url": "https://music.apple.com/us/album/f-k-up-your-face/6798809740?i=6798809744&uo=4",
+        "recording_id": "apple_music:6798809744",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "breakcore",
+        "artist": "Machine Girl",
+        "song": "F**k Up Your Face",
+        "recordingUrl": "https://music.apple.com/us/album/f-k-up-your-face/6798809740?i=6798809744&uo=4",
+        "recordingId": "apple_music:6798809744",
+        "provider": "apple_music",
+        "appleTrackId": "6798809744",
+        "releaseTitle": "...Because I'm Young Arrogant and Hate Everything You Stand For",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5d/dd/e6/5ddde623-6ce6-905b-802a-1ca443b002f6/mzaf_1732769073374320164.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/dumbass/6798809740?i=6798809745&uo=4",
+        "evidenceLabel": "...Because I'm Young Arrogant and Hate Everything You Stand For",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6798809740",
+        "appleArtistId": "295258685",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/f-k-up-your-face/6798809740",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Machine Girl"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:47.593Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5d/dd/e6/5ddde623-6ce6-905b-802a-1ca443b002f6/mzaf_1732769073374320164.plus.aac.p.m4a",
+          "sha256": "9021c4f284106c760e4d9fca3b316c188bd13adcf68e6d3f57ea7ce2e2e22c06",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.006803,
+            "pcmBytes": 10586400
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6bfeadb44e1808e8e8c160937a9d3924b9a90817f111a72ff2026c522689ff43",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2079623450194386,
+          "checkedAt": "2026-12-18T05:01:47.593Z",
+          "recordingId": "apple_music:6798809744",
+          "artist": "Machine Girl",
+          "song": "F**k Up Your Face",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5d/dd/e6/5ddde623-6ce6-905b-802a-1ca443b002f6/mzaf_1732769073374320164.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f9139a046e636776bdfd0c4785897047bbd9be73c8cbdfaa70705cca63c08557",
+          "playbackRate": 3
+        },
+        "metadataSha256": "80214d4fd80c6808fdff2cb4256c3a1b6aca1ea64e632d72d35b159063a785af",
+        "anchorRecordingId": "apple_music:6798809745",
+        "anchorArtistName": "Machine Girl",
+        "anchorTrackName": "Dumbass!!"
+      }
+    },
+    {
+      "row": {
+        "style": "breakcore",
+        "artist": "Drumcorps",
+        "song": "Incarnate",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7b/5b/43/7b5b432e-2ec9-a64f-1cbe-e3570a7791a9/mzaf_18313068581842503149.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/24/43/08/244308a4-2ec1-1601-bcf5-5ac41984b269/711209126728-copy-33eab814.png/600x600bb.jpg",
+        "release_date": "2006-07-17",
+        "duration_sec": "185.373",
+        "artist_genre": "breakcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/pig-destroyer-destroyer/6823879856?i=6823879859&uo=4",
+        "source_url": "https://music.apple.com/us/album/incarnate/6823879856?i=6823879864&uo=4",
+        "recording_id": "apple_music:6823879864",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "breakcore",
+        "artist": "Drumcorps",
+        "song": "Incarnate",
+        "recordingUrl": "https://music.apple.com/us/album/incarnate/6823879856?i=6823879864&uo=4",
+        "recordingId": "apple_music:6823879864",
+        "provider": "apple_music",
+        "appleTrackId": "6823879864",
+        "releaseTitle": "Grist",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7b/5b/43/7b5b432e-2ec9-a64f-1cbe-e3570a7791a9/mzaf_18313068581842503149.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/pig-destroyer-destroyer/6823879856?i=6823879859&uo=4",
+        "evidenceLabel": "Grist",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6823879856",
+        "appleArtistId": "253774824",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/incarnate/6823879856",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Drumcorps"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:56:45.687Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7b/5b/43/7b5b432e-2ec9-a64f-1cbe-e3570a7791a9/mzaf_18313068581842503149.plus.aac.p.m4a",
+          "sha256": "149c6d62e04709f9da89c31515f023b27593b75104a67384eb65305ffca8e12b",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "011754a81e0c3413abc6a3d04cef6ab69eabe3af9dba140240ae5a41323e2db4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3218040360209518,
+          "checkedAt": "2026-12-18T04:56:45.687Z",
+          "recordingId": "apple_music:6823879864",
+          "artist": "Drumcorps",
+          "song": "Incarnate",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7b/5b/43/7b5b432e-2ec9-a64f-1cbe-e3570a7791a9/mzaf_18313068581842503149.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6d3655ddd0d153e5d47ab622411b2931c97e5b9811054f80db1355d739df980a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "aebb735542d65f9b1913c2cb5a104fc2180568a0d2253e690d4866d57a5a72c8",
+        "anchorRecordingId": "apple_music:6823879859",
+        "anchorArtistName": "Drumcorps",
+        "anchorTrackName": "Pig Destroyer Destroyer"
+      }
+    },
+    {
+      "row": {
+        "style": "breakcore",
+        "artist": "Drumcorps",
+        "song": "Worse",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/de/16/c7/de16c7d5-9235-604f-8d13-21f54fb191b1/mzaf_9528814530974267522.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/24/43/08/244308a4-2ec1-1601-bcf5-5ac41984b269/711209126728-copy-33eab814.png/600x600bb.jpg",
+        "release_date": "2006-07-17",
+        "duration_sec": "129.987",
+        "artist_genre": "breakcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/pig-destroyer-destroyer/6823879856?i=6823879859&uo=4",
+        "source_url": "https://music.apple.com/us/album/worse/6823879856?i=6823879865&uo=4",
+        "recording_id": "apple_music:6823879865",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "breakcore",
+        "artist": "Drumcorps",
+        "song": "Worse",
+        "recordingUrl": "https://music.apple.com/us/album/worse/6823879856?i=6823879865&uo=4",
+        "recordingId": "apple_music:6823879865",
+        "provider": "apple_music",
+        "appleTrackId": "6823879865",
+        "releaseTitle": "Grist",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/de/16/c7/de16c7d5-9235-604f-8d13-21f54fb191b1/mzaf_9528814530974267522.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/pig-destroyer-destroyer/6823879856?i=6823879859&uo=4",
+        "evidenceLabel": "Grist",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6823879856",
+        "appleArtistId": "253774824",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/worse/6823879856",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Drumcorps"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:45.793Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/de/16/c7/de16c7d5-9235-604f-8d13-21f54fb191b1/mzaf_9528814530974267522.plus.aac.p.m4a",
+          "sha256": "c5c5aaf6147fc797d110f3d6b3a62e449c784982c6a03418a8822419d6ae3478",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.009796,
+            "pcmBytes": 10587456
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "011754a81e0c3413abc6a3d04cef6ab69eabe3af9dba140240ae5a41323e2db4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1946819439867276,
+          "checkedAt": "2026-12-18T05:01:45.793Z",
+          "recordingId": "apple_music:6823879865",
+          "artist": "Drumcorps",
+          "song": "Worse",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/de/16/c7/de16c7d5-9235-604f-8d13-21f54fb191b1/mzaf_9528814530974267522.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6cc255a7141eee814bf83e16f5794607febed1fb6710cec7b329909552465da7",
+          "playbackRate": 3
+        },
+        "metadataSha256": "aebb735542d65f9b1913c2cb5a104fc2180568a0d2253e690d4866d57a5a72c8",
+        "anchorRecordingId": "apple_music:6823879859",
+        "anchorArtistName": "Drumcorps",
+        "anchorTrackName": "Pig Destroyer Destroyer"
+      }
+    },
+    {
+      "row": {
+        "style": "breakcore",
+        "artist": "DJ Amen System",
+        "song": "Atmospheric Breakcore",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a6/2b/ff/a62bff59-cef8-f0d4-e2e0-f8330f388060/mzaf_18004111325335225978.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/08/7e/b4/087eb4c3-6ce4-a2ee-0a3e-85099eda7375/5064009279183.jpg/600x600bb.jpg",
+        "release_date": "2026-12-08",
+        "duration_sec": "226.814",
+        "artist_genre": "breakcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/atmospheric-breakcore/6845613582",
+        "source_url": "https://music.apple.com/us/album/atmospheric-breakcore/6845613582?i=6845613586&uo=4",
+        "recording_id": "apple_music:6845613586",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "breakcore",
+        "artist": "DJ Amen System",
+        "song": "Atmospheric Breakcore",
+        "recordingUrl": "https://music.apple.com/us/album/atmospheric-breakcore/6845613582?i=6845613586&uo=4",
+        "recordingId": "apple_music:6845613586",
+        "provider": "apple_music",
+        "appleTrackId": "6845613586",
+        "releaseTitle": "Snow Vibes Breakcore - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a6/2b/ff/a62bff59-cef8-f0d4-e2e0-f8330f388060/mzaf_18004111325335225978.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/atmospheric-breakcore/6845613582",
+        "evidenceLabel": "Apple Music · Snow Vibes Breakcore - EP",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6845613582",
+        "appleArtistId": "6842498837",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/us/album/atmospheric-breakcore/6845613582",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Amen System"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:14:30.169Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a6/2b/ff/a62bff59-cef8-f0d4-e2e0-f8330f388060/mzaf_18004111325335225978.plus.aac.p.m4a",
+          "sha256": "f20f054657bbe05f8472900e092a6286da4c208992e9979b98ded76c9c8a0ffd",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "014848ef359a9d7bf3a2d6cd65e94e541eea3a020d6a560686d8379140f6e6b0",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.267356268020295,
+          "checkedAt": "2026-12-18T05:14:30.169Z",
+          "recordingId": "apple_music:6845613586",
+          "artist": "DJ Amen System",
+          "song": "Atmospheric Breakcore",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a6/2b/ff/a62bff59-cef8-f0d4-e2e0-f8330f388060/mzaf_18004111325335225978.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b8bda3344a677e968417d8793e20187e7d58f5025b9795dde204d75d1aa4711a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "1f8a5301686eb6bebfe21338d0c5233c9e01058984d3d3f25e69b63bcf1420e0"
+      }
+    },
+    {
+      "row": {
+        "style": "breakcore",
+        "artist": "Venetian Snares",
+        "song": "Plunging Hornets",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/39/1f/d0/391fd0bb-9e9e-706c-9c5e-5a5b28ffa5b8/mzaf_16112854446244475869.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/85/2a/4d/852a4d92-cf63-5265-5d87-03115869cdaa/17676.jpg/600x600bb.jpg",
+        "release_date": "2006-05-29",
+        "duration_sec": "309.347",
+        "artist_genre": "breakcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/pwintendo/720606665?i=720606677&uo=4",
+        "source_url": "https://music.apple.com/us/album/plunging-hornets/720606665?i=720606681&uo=4",
+        "recording_id": "apple_music:720606681",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "breakcore",
+        "artist": "Venetian Snares",
+        "song": "Plunging Hornets",
+        "recordingUrl": "https://music.apple.com/us/album/plunging-hornets/720606665?i=720606681&uo=4",
+        "recordingId": "apple_music:720606681",
+        "provider": "apple_music",
+        "appleTrackId": "720606681",
+        "releaseTitle": "Cavalcade of Glee & Dadaist Happy Hardcore Pom Poms",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/39/1f/d0/391fd0bb-9e9e-706c-9c5e-5a5b28ffa5b8/mzaf_16112854446244475869.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/pwintendo/720606665?i=720606677&uo=4",
+        "evidenceLabel": "Cavalcade of Glee & Dadaist Happy Hardcore Pom Poms",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "720606665",
+        "appleArtistId": "27156818",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/plunging-hornets/720606665",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Venetian Snares"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:44.663Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/39/1f/d0/391fd0bb-9e9e-706c-9c5e-5a5b28ffa5b8/mzaf_16112854446244475869.plus.aac.p.m4a",
+          "sha256": "6cc8dbca2b650d953bea22214debe841243ca49db1cdf4d5050d85b8e8ff8e88",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0bfd1f8bac94f5632f035c203cbabbdc6abd88c4dafb2d70a82f53a3ca76bc45",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.354837592985232,
+          "checkedAt": "2026-12-18T05:01:44.663Z",
+          "recordingId": "apple_music:720606681",
+          "artist": "Venetian Snares",
+          "song": "Plunging Hornets",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/39/1f/d0/391fd0bb-9e9e-706c-9c5e-5a5b28ffa5b8/mzaf_16112854446244475869.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "505258ec0eaa677bdfbc513bd17473484d8ce905362700c5a82e2ce2cb24da75",
+          "playbackRate": 3
+        },
+        "metadataSha256": "23ef711f3c075c4bc13010277f11b49ad334050389ffbdd0069ad0052ffd9ab6",
+        "anchorRecordingId": "apple_music:720606677",
+        "anchorArtistName": "Venetian Snares",
+        "anchorTrackName": "Pwintendo"
+      }
+    },
+    {
+      "row": {
+        "style": "breakcore",
+        "artist": "Shitmat",
+        "song": "Badman Ballad",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/50/75/94/50759423-70ca-89ad-455c-d7de6d204770/mzaf_6067116245744249065.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/59/0d/b0/590db050-c790-b019-0664-29bc5449d70f/17588.jpg/600x600bb.jpg",
+        "release_date": "2004-07-27",
+        "duration_sec": "295.413",
+        "artist_genre": "breakcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/haile-selassie-rules-o-k/724085490?i=724085788&uo=4",
+        "source_url": "https://music.apple.com/us/album/badman-ballad/724085490?i=724085555&uo=4",
+        "recording_id": "apple_music:724085555",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "breakcore",
+        "artist": "Shitmat",
+        "song": "Badman Ballad",
+        "recordingUrl": "https://music.apple.com/us/album/badman-ballad/724085490?i=724085555&uo=4",
+        "recordingId": "apple_music:724085555",
+        "provider": "apple_music",
+        "appleTrackId": "724085555",
+        "releaseTitle": "Full English Breakfest",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/50/75/94/50759423-70ca-89ad-455c-d7de6d204770/mzaf_6067116245744249065.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/haile-selassie-rules-o-k/724085490?i=724085788&uo=4",
+        "evidenceLabel": "Full English Breakfest",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "724085490",
+        "appleArtistId": "73699392",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/badman-ballad/724085490",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Shitmat"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:56:54.277Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/50/75/94/50759423-70ca-89ad-455c-d7de6d204770/mzaf_6067116245744249065.plus.aac.p.m4a",
+          "sha256": "1895645782736a594bbbf2e091df594995946e5efcf3ae202c97d3f1a492d930",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3521a5d37e0b9fabf07a19a0d9270dc3b1b84218de839c5376e17effa1d4cc81",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1342424150337296,
+          "checkedAt": "2026-12-18T04:56:54.277Z",
+          "recordingId": "apple_music:724085555",
+          "artist": "Shitmat",
+          "song": "Badman Ballad",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/50/75/94/50759423-70ca-89ad-455c-d7de6d204770/mzaf_6067116245744249065.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "02fb517ef9337e359407fbd1aa6ea201357e74a9f935e85d710340d88856638d",
+          "playbackRate": 3
+        },
+        "metadataSha256": "dc034dd7c3f6db9648025d6a6cab8a555f1eb3156e163e7c3ed7c3fa09a27657",
+        "anchorRecordingId": "apple_music:724085788",
+        "anchorArtistName": "Shitmat",
+        "anchorTrackName": "Haile Selassie Rules O.K."
+      }
+    },
+    {
+      "row": {
+        "style": "breakcore",
+        "artist": "Venetian Snares",
+        "song": "Cleaning Each Other",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/39/d4/5e/39d45e43-caff-c69a-ab45-85991f0c33a6/mzaf_3053712427033294115.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/cb/7a/dd/cb7addcf-891b-b7df-1f00-1cca35179106/8273.jpg/600x600bb.jpg",
+        "release_date": "2001-04-30",
+        "duration_sec": "231.533",
+        "artist_genre": "breakcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/chinaski/724389495?i=724389771&uo=4",
+        "source_url": "https://music.apple.com/us/album/cleaning-each-other/724389495?i=724390203&uo=4",
+        "recording_id": "apple_music:724390203",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "breakcore",
+        "artist": "Venetian Snares",
+        "song": "Cleaning Each Other",
+        "recordingUrl": "https://music.apple.com/us/album/cleaning-each-other/724389495?i=724390203&uo=4",
+        "recordingId": "apple_music:724390203",
+        "provider": "apple_music",
+        "appleTrackId": "724390203",
+        "releaseTitle": "Songs About My Cats",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/39/d4/5e/39d45e43-caff-c69a-ab45-85991f0c33a6/mzaf_3053712427033294115.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/chinaski/724389495?i=724389771&uo=4",
+        "evidenceLabel": "Songs About My Cats",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "724389495",
+        "appleArtistId": "27156818",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/cleaning-each-other/724389495",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Venetian Snares"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:56:41.044Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/39/d4/5e/39d45e43-caff-c69a-ab45-85991f0c33a6/mzaf_3053712427033294115.plus.aac.p.m4a",
+          "sha256": "cd809e4abf142ee89f19b46e70259afda84d34c61807d7e0771e49c5044c7a0a",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0a114f47e94fcb523c98f65973ccaa7bbe37afebb3de0fcc71af07eee2d6821d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3468900700142177,
+          "checkedAt": "2026-12-18T04:56:41.044Z",
+          "recordingId": "apple_music:724390203",
+          "artist": "Venetian Snares",
+          "song": "Cleaning Each Other",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/39/d4/5e/39d45e43-caff-c69a-ab45-85991f0c33a6/mzaf_3053712427033294115.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "34728cfc6fbe64a1f0eaabc2bd63dda67b17817c5708fc73f83b830c3b0d153c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "23ef711f3c075c4bc13010277f11b49ad334050389ffbdd0069ad0052ffd9ab6",
+        "anchorRecordingId": "apple_music:724389771",
+        "anchorArtistName": "Venetian Snares",
+        "anchorTrackName": "Chinaski"
+      }
+    },
+    {
+      "row": {
+        "style": "breakcore",
+        "artist": "Christoph De Babalon",
+        "song": "Damaged III",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2b/c9/f8/2bc9f8a1-c31a-08c8-e58c-ad94098dae4b/mzaf_11674696345142068141.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/8d/cd/c8/8dcdc87f-6ddb-2454-72ce-a118e2e381b4/cover.jpg/600x600bb.jpg",
+        "release_date": "1997-09-15",
+        "duration_sec": "269.427",
+        "artist_genre": "breakcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/nostep/909059218?i=909059235&uo=4",
+        "source_url": "https://music.apple.com/us/album/damaged-iii/909059218?i=909059246&uo=4",
+        "recording_id": "apple_music:909059246",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "breakcore",
+        "artist": "Christoph De Babalon",
+        "song": "Damaged III",
+        "recordingUrl": "https://music.apple.com/us/album/damaged-iii/909059218?i=909059246&uo=4",
+        "recordingId": "apple_music:909059246",
+        "provider": "apple_music",
+        "appleTrackId": "909059246",
+        "releaseTitle": "If You're Into It I'm Out of It",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2b/c9/f8/2bc9f8a1-c31a-08c8-e58c-ad94098dae4b/mzaf_11674696345142068141.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/nostep/909059218?i=909059235&uo=4",
+        "evidenceLabel": "If You're Into It I'm Out of It",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "909059218",
+        "appleArtistId": "75000329",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/damaged-iii/909059218",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Christoph De Babalon"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:56:45.861Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2b/c9/f8/2bc9f8a1-c31a-08c8-e58c-ad94098dae4b/mzaf_11674696345142068141.plus.aac.p.m4a",
+          "sha256": "55c0082b3815914937d7fce291977a01f5c7377a4727a355f4b8f314602543bd",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "58d35f4aeeef770311d206cd95ef434a55fd2f90e7b7b05953cde79ea8468572",
+          "width": 598,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.379930766981476,
+          "checkedAt": "2026-12-18T04:56:45.861Z",
+          "recordingId": "apple_music:909059246",
+          "artist": "Christoph De Babalon",
+          "song": "Damaged III",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2b/c9/f8/2bc9f8a1-c31a-08c8-e58c-ad94098dae4b/mzaf_11674696345142068141.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b7ceb8f66f7fcee81e3899ebe4eb7cda8e7dfe8b68319183b9847c95793b9cc2",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7b17483b1942d0cbdfd94bba056bcf9558519b53e687c0916d970789d6e2c93d",
+        "anchorRecordingId": "apple_music:909059235",
+        "anchorArtistName": "Christoph De Babalon",
+        "anchorTrackName": "Nostep"
+      }
+    },
+    {
+      "row": {
+        "style": "breakcore",
+        "artist": "Christoph De Babalon",
+        "song": "Release",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f7/c2/77/f7c277d1-3f15-8ed9-ecdd-47ff55d2666e/mzaf_3083505781768756956.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/8d/cd/c8/8dcdc87f-6ddb-2454-72ce-a118e2e381b4/cover.jpg/600x600bb.jpg",
+        "release_date": "1997-09-15",
+        "duration_sec": "266.84",
+        "artist_genre": "breakcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/nostep/909059218?i=909059235&uo=4",
+        "source_url": "https://music.apple.com/us/album/release/909059218?i=909059247&uo=4",
+        "recording_id": "apple_music:909059247",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "breakcore",
+        "artist": "Christoph De Babalon",
+        "song": "Release",
+        "recordingUrl": "https://music.apple.com/us/album/release/909059218?i=909059247&uo=4",
+        "recordingId": "apple_music:909059247",
+        "provider": "apple_music",
+        "appleTrackId": "909059247",
+        "releaseTitle": "If You're Into It I'm Out of It",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f7/c2/77/f7c277d1-3f15-8ed9-ecdd-47ff55d2666e/mzaf_3083505781768756956.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/nostep/909059218?i=909059235&uo=4",
+        "evidenceLabel": "If You're Into It I'm Out of It",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "909059218",
+        "appleArtistId": "75000329",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/release/909059218",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Christoph De Babalon"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:45.156Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f7/c2/77/f7c277d1-3f15-8ed9-ecdd-47ff55d2666e/mzaf_3083505781768756956.plus.aac.p.m4a",
+          "sha256": "7f0645ba2e6578f48727ef150559a45c1a6ab94f506a284d65b11bc2a50ee638",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "58d35f4aeeef770311d206cd95ef434a55fd2f90e7b7b05953cde79ea8468572",
+          "width": 598,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3265175729724907,
+          "checkedAt": "2026-12-18T05:01:45.156Z",
+          "recordingId": "apple_music:909059247",
+          "artist": "Christoph De Babalon",
+          "song": "Release",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f7/c2/77/f7c277d1-3f15-8ed9-ecdd-47ff55d2666e/mzaf_3083505781768756956.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "833427b2479399a7332599f9afe482b97afb3b8f346c9621cef02365ae73d8ee",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7b17483b1942d0cbdfd94bba056bcf9558519b53e687c0916d970789d6e2c93d",
+        "anchorRecordingId": "apple_music:909059235",
+        "anchorArtistName": "Christoph De Babalon",
+        "anchorTrackName": "Nostep"
+      }
+    },
+    {
+      "row": {
+        "style": "breakcore",
+        "artist": "Aphex Twin",
+        "song": "Produk 29 [101]",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cb/ce/55/cbce5518-5259-6ecd-a7f5-ec88eee30041/mzaf_2526726287455649802.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d5/7f/6e/d57f6e8e-068c-ef83-2a62-663e47d3f002/Syro_digital_packshot_RGB_1400.jpg/600x600bb.jpg",
+        "release_date": "2014-09-19",
+        "duration_sec": "303.92",
+        "artist_genre": "breakcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/180db-130/911319255?i=911319278&uo=4",
+        "source_url": "https://music.apple.com/us/album/produk-29-101/911319255?i=911319269&uo=4",
+        "recording_id": "apple_music:911319269",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "breakcore",
+        "artist": "Aphex Twin",
+        "song": "Produk 29 [101]",
+        "recordingUrl": "https://music.apple.com/us/album/produk-29-101/911319255?i=911319269&uo=4",
+        "recordingId": "apple_music:911319269",
+        "provider": "apple_music",
+        "appleTrackId": "911319269",
+        "releaseTitle": "Syro",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cb/ce/55/cbce5518-5259-6ecd-a7f5-ec88eee30041/mzaf_2526726287455649802.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/180db-130/911319255?i=911319278&uo=4",
+        "evidenceLabel": "Syro",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "911319255",
+        "appleArtistId": "39883194",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/produk-29-101/911319255",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Aphex Twin"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:57:17.888Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cb/ce/55/cbce5518-5259-6ecd-a7f5-ec88eee30041/mzaf_2526726287455649802.plus.aac.p.m4a",
+          "sha256": "9393284dec210125ca94dabb10d3aeafcaa9fbc04e2ca1816bfc1fb0790a2c33",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.019501,
+            "pcmBytes": 10590880
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b547f143d74bb77ffa1222150a3c929e8ee9cbc94ad9cea157a577a024e91d67",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.4613203949897686,
+          "checkedAt": "2026-12-18T04:57:17.888Z",
+          "recordingId": "apple_music:911319269",
+          "artist": "Aphex Twin",
+          "song": "Produk 29 [101]",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cb/ce/55/cbce5518-5259-6ecd-a7f5-ec88eee30041/mzaf_2526726287455649802.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "777c6bb45d81f5a503e32db9c79e556b0570b078afdc747bc2e6b79b14f93453",
+          "playbackRate": 3
+        },
+        "metadataSha256": "a25109117ed80f0dc8fed222b87623685a014398d480b5b64356e96740528244",
+        "anchorRecordingId": "apple_music:911319278",
+        "anchorArtistName": "Aphex Twin",
+        "anchorTrackName": "180db_ [130]"
       }
     }
   ],

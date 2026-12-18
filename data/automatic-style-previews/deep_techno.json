@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "deep_techno",
-  "checkedAt": "2026-12-18T03:25:32.653Z",
+  "checkedAt": "2026-12-18T05:19:44.909Z",
   "records": [
     {
       "row": {
@@ -2776,6 +2776,3144 @@
         "anchorRecordingId": "apple_music:556567543",
         "anchorArtistName": "Polar Inertia",
         "anchorTrackName": "The Last Vehicle"
+      }
+    },
+    {
+      "row": {
+        "style": "deep_techno",
+        "artist": "Deepbass",
+        "song": "Time and Again",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/37/b7/b1/37b7b1f0-ebfd-99e4-c622-018fa8403e52/mzaf_1185706661607235620.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/8a/26/0e/8a260ef2-4c5a-12b1-2212-f2ca76f4d5f7/8790001226661.png/600x600bb.jpg",
+        "release_date": "2018-01-11",
+        "duration_sec": "421.525",
+        "artist_genre": "deep techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/prospect/1332511480?i=1332511752&uo=4",
+        "source_url": "https://music.apple.com/us/album/time-and-again/1332511480?i=1332511753&uo=4",
+        "recording_id": "apple_music:1332511753",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deep_techno",
+        "artist": "Deepbass",
+        "song": "Time and Again",
+        "recordingUrl": "https://music.apple.com/us/album/time-and-again/1332511480?i=1332511753&uo=4",
+        "recordingId": "apple_music:1332511753",
+        "provider": "apple_music",
+        "appleTrackId": "1332511753",
+        "releaseTitle": "Gateway to Hyperspace",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/37/b7/b1/37b7b1f0-ebfd-99e4-c622-018fa8403e52/mzaf_1185706661607235620.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/prospect/1332511480?i=1332511752&uo=4",
+        "evidenceLabel": "Gateway to Hyperspace",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1332511480",
+        "appleArtistId": "326837023",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/time-and-again/1332511480",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Deepbass"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:52.338Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/37/b7/b1/37b7b1f0-ebfd-99e4-c622-018fa8403e52/mzaf_1185706661607235620.plus.aac.p.m4a",
+          "sha256": "d031bab9e50de38f74c8933d07e5acd2bf3abfbf3fa9166f3b47f7838f676d6a",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "128e794175d8e2ab15226b710154f1435da659313fec4828340b94de12634f69",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3378217919754327,
+          "checkedAt": "2026-12-18T05:01:52.338Z",
+          "recordingId": "apple_music:1332511753",
+          "artist": "Deepbass",
+          "song": "Time and Again",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/37/b7/b1/37b7b1f0-ebfd-99e4-c622-018fa8403e52/mzaf_1185706661607235620.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "fe7a808f3834b2dcc0a7d2429c0e73f036943270af34b0b5b153b1bba75b731d",
+          "playbackRate": 3
+        },
+        "metadataSha256": "55b0c0bc8e8598a9925d929955dd263a697df6ce0f781391a5ea567992ba4f4d",
+        "anchorRecordingId": "apple_music:1332511752",
+        "anchorArtistName": "Deepbass",
+        "anchorTrackName": "Prospect"
+      }
+    },
+    {
+      "row": {
+        "style": "deep_techno",
+        "artist": "Deepbass",
+        "song": "Rotor",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/34/e9/e7/34e9e70d-d95c-04a9-672d-3453c8d4991b/mzaf_1773436444669813987.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/8a/26/0e/8a260ef2-4c5a-12b1-2212-f2ca76f4d5f7/8790001226661.png/600x600bb.jpg",
+        "release_date": "2018-01-11",
+        "duration_sec": "388.129",
+        "artist_genre": "deep techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/prospect/1332511480?i=1332511752&uo=4",
+        "source_url": "https://music.apple.com/us/album/rotor/1332511480?i=1332511754&uo=4",
+        "recording_id": "apple_music:1332511754",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deep_techno",
+        "artist": "Deepbass",
+        "song": "Rotor",
+        "recordingUrl": "https://music.apple.com/us/album/rotor/1332511480?i=1332511754&uo=4",
+        "recordingId": "apple_music:1332511754",
+        "provider": "apple_music",
+        "appleTrackId": "1332511754",
+        "releaseTitle": "Gateway to Hyperspace",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/34/e9/e7/34e9e70d-d95c-04a9-672d-3453c8d4991b/mzaf_1773436444669813987.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/prospect/1332511480?i=1332511752&uo=4",
+        "evidenceLabel": "Gateway to Hyperspace",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1332511480",
+        "appleArtistId": "326837023",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/rotor/1332511480",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Deepbass"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:09:42.572Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/34/e9/e7/34e9e70d-d95c-04a9-672d-3453c8d4991b/mzaf_1773436444669813987.plus.aac.p.m4a",
+          "sha256": "a2226792edaca67166722ad5fdf49de3c5d61fb07435c7f5d5c967992811f94c",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "128e794175d8e2ab15226b710154f1435da659313fec4828340b94de12634f69",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3789349549940666,
+          "checkedAt": "2026-12-18T05:09:42.572Z",
+          "recordingId": "apple_music:1332511754",
+          "artist": "Deepbass",
+          "song": "Rotor",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/34/e9/e7/34e9e70d-d95c-04a9-672d-3453c8d4991b/mzaf_1773436444669813987.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "13c097c515b672ef093e0f6d2451b9a4858053782f2540e71157fdbb83cc2df1",
+          "playbackRate": 3
+        },
+        "metadataSha256": "55b0c0bc8e8598a9925d929955dd263a697df6ce0f781391a5ea567992ba4f4d",
+        "anchorRecordingId": "apple_music:1332511752",
+        "anchorArtistName": "Deepbass",
+        "anchorTrackName": "Prospect"
+      }
+    },
+    {
+      "row": {
+        "style": "deep_techno",
+        "artist": "Deepbass",
+        "song": "Stasis",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/98/df/e6/98dfe69e-16a9-4190-be67-a8a6767b8e83/mzaf_16847585381488891490.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/8a/26/0e/8a260ef2-4c5a-12b1-2212-f2ca76f4d5f7/8790001226661.png/600x600bb.jpg",
+        "release_date": "2018-01-11",
+        "duration_sec": "388.253",
+        "artist_genre": "deep techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/prospect/1332511480?i=1332511752&uo=4",
+        "source_url": "https://music.apple.com/us/album/stasis/1332511480?i=1332511755&uo=4",
+        "recording_id": "apple_music:1332511755",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deep_techno",
+        "artist": "Deepbass",
+        "song": "Stasis",
+        "recordingUrl": "https://music.apple.com/us/album/stasis/1332511480?i=1332511755&uo=4",
+        "recordingId": "apple_music:1332511755",
+        "provider": "apple_music",
+        "appleTrackId": "1332511755",
+        "releaseTitle": "Gateway to Hyperspace",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/98/df/e6/98dfe69e-16a9-4190-be67-a8a6767b8e83/mzaf_16847585381488891490.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/prospect/1332511480?i=1332511752&uo=4",
+        "evidenceLabel": "Gateway to Hyperspace",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1332511480",
+        "appleArtistId": "326837023",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/stasis/1332511480",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Deepbass"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:24.596Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/98/df/e6/98dfe69e-16a9-4190-be67-a8a6767b8e83/mzaf_16847585381488891490.plus.aac.p.m4a",
+          "sha256": "7c75f1fa50e4829c25b5d8eaa197021ca94ab5fcf187aefa1b27fb526a133204",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "128e794175d8e2ab15226b710154f1435da659313fec4828340b94de12634f69",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.4099328460232456,
+          "checkedAt": "2026-12-18T05:13:24.596Z",
+          "recordingId": "apple_music:1332511755",
+          "artist": "Deepbass",
+          "song": "Stasis",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/98/df/e6/98dfe69e-16a9-4190-be67-a8a6767b8e83/mzaf_16847585381488891490.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ba76fca3e96f66be8a3e29632fedb4268df2b3b69e5e4f2ec4f0d2c016b79947",
+          "playbackRate": 3
+        },
+        "metadataSha256": "55b0c0bc8e8598a9925d929955dd263a697df6ce0f781391a5ea567992ba4f4d",
+        "anchorRecordingId": "apple_music:1332511752",
+        "anchorArtistName": "Deepbass",
+        "anchorTrackName": "Prospect"
+      }
+    },
+    {
+      "row": {
+        "style": "deep_techno",
+        "artist": "Luigi Tozzi",
+        "song": "Leto",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/74/d0/d3/74d0d386-2c76-4606-3278-a698e96c8e97/mzaf_2815214265884042273.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/59/33/77/593377e0-8384-68b8-7047-f93a18c9de9a/4260544834653_3000.jpg/600x600bb.jpg",
+        "release_date": "2018-04-16",
+        "duration_sec": "400.32",
+        "artist_genre": "deep techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/ecate/1364968965?i=1364968981&uo=4",
+        "source_url": "https://music.apple.com/us/album/leto/1364968965?i=1364968982&uo=4",
+        "recording_id": "apple_music:1364968982",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deep_techno",
+        "artist": "Luigi Tozzi",
+        "song": "Leto",
+        "recordingUrl": "https://music.apple.com/us/album/leto/1364968965?i=1364968982&uo=4",
+        "recordingId": "apple_music:1364968982",
+        "provider": "apple_music",
+        "appleTrackId": "1364968982",
+        "releaseTitle": "Ecate - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/74/d0/d3/74d0d386-2c76-4606-3278-a698e96c8e97/mzaf_2815214265884042273.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/ecate/1364968965?i=1364968981&uo=4",
+        "evidenceLabel": "Ecate - Single",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1364968965",
+        "appleArtistId": "904632498",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/leto/1364968965",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Luigi Tozzi"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:51.374Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/74/d0/d3/74d0d386-2c76-4606-3278-a698e96c8e97/mzaf_2815214265884042273.plus.aac.p.m4a",
+          "sha256": "8bbf9b76c9421df7c264e79e26246694add8c8ef8d7c54a7b988e6c748c56b9e",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000907,
+            "pcmBytes": 10584320
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "54f9dcaa23fe8c48ffb79127f04dc4f6a0134891afd9595208b9b2c1c73f1e72",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2138903310207927,
+          "checkedAt": "2026-12-18T05:01:51.374Z",
+          "recordingId": "apple_music:1364968982",
+          "artist": "Luigi Tozzi",
+          "song": "Leto",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/74/d0/d3/74d0d386-2c76-4606-3278-a698e96c8e97/mzaf_2815214265884042273.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "70f6236e6a165f96ded7f04a36c4c53964d712671a35361272d904aee077de22",
+          "playbackRate": 3
+        },
+        "metadataSha256": "82770ebae5065c4edf34dfed8dc7995400d6c5a42de848630b6516e59733648a",
+        "anchorRecordingId": "apple_music:1364968981",
+        "anchorArtistName": "Luigi Tozzi",
+        "anchorTrackName": "Ecate"
+      }
+    },
+    {
+      "row": {
+        "style": "deep_techno",
+        "artist": "Luigi Tozzi",
+        "song": "Esperide",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/68/81/ea/6881eaa3-9df4-9ad9-391f-0aecae7e3c4e/mzaf_6607501832903895288.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/59/33/77/593377e0-8384-68b8-7047-f93a18c9de9a/4260544834653_3000.jpg/600x600bb.jpg",
+        "release_date": "2018-04-16",
+        "duration_sec": "430.14",
+        "artist_genre": "deep techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/ecate/1364968965?i=1364968981&uo=4",
+        "source_url": "https://music.apple.com/us/album/esperide/1364968965?i=1364968984&uo=4",
+        "recording_id": "apple_music:1364968984",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deep_techno",
+        "artist": "Luigi Tozzi",
+        "song": "Esperide",
+        "recordingUrl": "https://music.apple.com/us/album/esperide/1364968965?i=1364968984&uo=4",
+        "recordingId": "apple_music:1364968984",
+        "provider": "apple_music",
+        "appleTrackId": "1364968984",
+        "releaseTitle": "Ecate - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/68/81/ea/6881eaa3-9df4-9ad9-391f-0aecae7e3c4e/mzaf_6607501832903895288.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/ecate/1364968965?i=1364968981&uo=4",
+        "evidenceLabel": "Ecate - Single",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1364968965",
+        "appleArtistId": "904632498",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/esperide/1364968965",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Luigi Tozzi"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:55.970Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/68/81/ea/6881eaa3-9df4-9ad9-391f-0aecae7e3c4e/mzaf_6607501832903895288.plus.aac.p.m4a",
+          "sha256": "aa6b29568355da664c02890bc0e1b2d88e13359e57b7709f3bbf66d9211be8f3",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000907,
+            "pcmBytes": 10584320
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "54f9dcaa23fe8c48ffb79127f04dc4f6a0134891afd9595208b9b2c1c73f1e72",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2063184749885223,
+          "checkedAt": "2026-12-18T05:05:55.970Z",
+          "recordingId": "apple_music:1364968984",
+          "artist": "Luigi Tozzi",
+          "song": "Esperide",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/68/81/ea/6881eaa3-9df4-9ad9-391f-0aecae7e3c4e/mzaf_6607501832903895288.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1e3d0f293cf45b4dec2826205ae8c09274bf6873d83bc06c926094ba79dde077",
+          "playbackRate": 3
+        },
+        "metadataSha256": "82770ebae5065c4edf34dfed8dc7995400d6c5a42de848630b6516e59733648a",
+        "anchorRecordingId": "apple_music:1364968981",
+        "anchorArtistName": "Luigi Tozzi",
+        "anchorTrackName": "Ecate"
+      }
+    },
+    {
+      "row": {
+        "style": "deep_techno",
+        "artist": "Domshe",
+        "song": "Bass Track",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/21/e1/63/21e163bd-af72-35df-1d5b-79c3371af9fa/mzaf_3126663843794464032.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/6d/f6/bb/6df6bbdb-c28c-8df9-fbe5-b6027dc12491/cover.jpg/600x600bb.jpg",
+        "release_date": "2016-11-28",
+        "duration_sec": "437.79",
+        "artist_genre": "deep techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/bass-track/1466455030",
+        "source_url": "https://music.apple.com/us/album/bass-track/1466455030?i=1466455039&uo=4",
+        "recording_id": "apple_music:1466455039",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deep_techno",
+        "artist": "Domshe",
+        "song": "Bass Track",
+        "recordingUrl": "https://music.apple.com/us/album/bass-track/1466455030?i=1466455039&uo=4",
+        "recordingId": "apple_music:1466455039",
+        "provider": "apple_music",
+        "appleTrackId": "1466455039",
+        "releaseTitle": "Deep Techno",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/21/e1/63/21e163bd-af72-35df-1d5b-79c3371af9fa/mzaf_3126663843794464032.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/bass-track/1466455030",
+        "evidenceLabel": "Apple Music · Deep Techno",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1466455030",
+        "appleArtistId": "359461761",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/bass-track/1466455030",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Domshe"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:52.421Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/21/e1/63/21e163bd-af72-35df-1d5b-79c3371af9fa/mzaf_3126663843794464032.plus.aac.p.m4a",
+          "sha256": "a38af4c451ac3a46275fba675cf2ba230ae81f8a9968f833e988cf42b1ee98d3",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.010522,
+            "pcmBytes": 10587712
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "55fc87dd22f71fe57ed5bbe453ded1b4cffc9df6b88f114ce42d8d5117b4fbb8",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1955272570255304,
+          "checkedAt": "2026-12-18T05:13:52.421Z",
+          "recordingId": "apple_music:1466455039",
+          "artist": "Domshe",
+          "song": "Bass Track",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/21/e1/63/21e163bd-af72-35df-1d5b-79c3371af9fa/mzaf_3126663843794464032.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "20049fb469f04ffd45b2457a691e05a9208e259888c22eaa0ccea6c7bcd2d40f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "547a68a08890a690c05c67345b2abf5d41ccd4464e0f9876932f282922874f54"
+      }
+    },
+    {
+      "row": {
+        "style": "deep_techno",
+        "artist": "Vëlher",
+        "song": "Leech",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/42/28/d1/4228d104-110a-b945-38c2-d436d28a51ee/mzaf_11281905428456275140.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/6d/f6/bb/6df6bbdb-c28c-8df9-fbe5-b6027dc12491/cover.jpg/600x600bb.jpg",
+        "release_date": "2015-05-18",
+        "duration_sec": "456.98",
+        "artist_genre": "deep techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/leech/1466455030",
+        "source_url": "https://music.apple.com/us/album/leech/1466455030?i=1466455040&uo=4",
+        "recording_id": "apple_music:1466455040",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deep_techno",
+        "artist": "Vëlher",
+        "song": "Leech",
+        "recordingUrl": "https://music.apple.com/us/album/leech/1466455030?i=1466455040&uo=4",
+        "recordingId": "apple_music:1466455040",
+        "provider": "apple_music",
+        "appleTrackId": "1466455040",
+        "releaseTitle": "Deep Techno",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/42/28/d1/4228d104-110a-b945-38c2-d436d28a51ee/mzaf_11281905428456275140.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/leech/1466455030",
+        "evidenceLabel": "Apple Music · Deep Techno",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1466455030",
+        "appleArtistId": "985275462",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/leech/1466455030",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Vëlher"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:54.585Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/42/28/d1/4228d104-110a-b945-38c2-d436d28a51ee/mzaf_11281905428456275140.plus.aac.p.m4a",
+          "sha256": "e397f3a07659eb2653c92982182cbb38822e4c9f8a1e0a74ac2748883d7cf0b4",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.017982,
+            "pcmBytes": 10590344
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "55fc87dd22f71fe57ed5bbe453ded1b4cffc9df6b88f114ce42d8d5117b4fbb8",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2801341939990176,
+          "checkedAt": "2026-12-18T05:13:54.585Z",
+          "recordingId": "apple_music:1466455040",
+          "artist": "Vëlher",
+          "song": "Leech",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/42/28/d1/4228d104-110a-b945-38c2-d436d28a51ee/mzaf_11281905428456275140.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2d02507c0070178cba78062f4389fdc9254560dfa12e85f38e8635a197df4b53",
+          "playbackRate": 3
+        },
+        "metadataSha256": "547a68a08890a690c05c67345b2abf5d41ccd4464e0f9876932f282922874f54"
+      }
+    },
+    {
+      "row": {
+        "style": "deep_techno",
+        "artist": "Tomson",
+        "song": "Deep Throat",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ff/89/c4/ff89c400-2258-7f42-8693-610cabe163ed/mzaf_5353108717901960967.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/6d/f6/bb/6df6bbdb-c28c-8df9-fbe5-b6027dc12491/cover.jpg/600x600bb.jpg",
+        "release_date": "2017-07-16",
+        "duration_sec": "373.44",
+        "artist_genre": "deep techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/deep-throat/1466455030",
+        "source_url": "https://music.apple.com/us/album/deep-throat/1466455030?i=1466455045&uo=4",
+        "recording_id": "apple_music:1466455045",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deep_techno",
+        "artist": "Tomson",
+        "song": "Deep Throat",
+        "recordingUrl": "https://music.apple.com/us/album/deep-throat/1466455030?i=1466455045&uo=4",
+        "recordingId": "apple_music:1466455045",
+        "provider": "apple_music",
+        "appleTrackId": "1466455045",
+        "releaseTitle": "Deep Techno",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ff/89/c4/ff89c400-2258-7f42-8693-610cabe163ed/mzaf_5353108717901960967.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/deep-throat/1466455030",
+        "evidenceLabel": "Apple Music · Deep Techno",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1466455030",
+        "appleArtistId": "252774069",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/deep-throat/1466455030",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Tomson"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:55.234Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ff/89/c4/ff89c400-2258-7f42-8693-610cabe163ed/mzaf_5353108717901960967.plus.aac.p.m4a",
+          "sha256": "fccac6cf94dbbe3e0b5a1c593045d885f5b111685fda75bce9347d26ad3f36af",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.013424,
+            "pcmBytes": 10588736
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "55fc87dd22f71fe57ed5bbe453ded1b4cffc9df6b88f114ce42d8d5117b4fbb8",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.187851912982101,
+          "checkedAt": "2026-12-18T05:13:55.234Z",
+          "recordingId": "apple_music:1466455045",
+          "artist": "Tomson",
+          "song": "Deep Throat",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ff/89/c4/ff89c400-2258-7f42-8693-610cabe163ed/mzaf_5353108717901960967.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1a9e9acf180651b05b2c03c91b73291646f55058334f808b811bcc9c919e87fb",
+          "playbackRate": 3
+        },
+        "metadataSha256": "547a68a08890a690c05c67345b2abf5d41ccd4464e0f9876932f282922874f54"
+      }
+    },
+    {
+      "row": {
+        "style": "deep_techno",
+        "artist": "Tomboy",
+        "song": "Aticipate",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2a/d4/24/2ad42416-966c-c9e5-498c-d179bdfe0cf4/mzaf_1354235172908322187.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/6d/f6/bb/6df6bbdb-c28c-8df9-fbe5-b6027dc12491/cover.jpg/600x600bb.jpg",
+        "release_date": "2017-04-23",
+        "duration_sec": "304.762",
+        "artist_genre": "deep techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/aticipate/1466455030",
+        "source_url": "https://music.apple.com/us/album/aticipate/1466455030?i=1466455198&uo=4",
+        "recording_id": "apple_music:1466455198",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deep_techno",
+        "artist": "Tomboy",
+        "song": "Aticipate",
+        "recordingUrl": "https://music.apple.com/us/album/aticipate/1466455030?i=1466455198&uo=4",
+        "recordingId": "apple_music:1466455198",
+        "provider": "apple_music",
+        "appleTrackId": "1466455198",
+        "releaseTitle": "Deep Techno",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2a/d4/24/2ad42416-966c-c9e5-498c-d179bdfe0cf4/mzaf_1354235172908322187.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/aticipate/1466455030",
+        "evidenceLabel": "Apple Music · Deep Techno",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1466455030",
+        "appleArtistId": "17447334",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/aticipate/1466455030",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Tomboy"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:55.528Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2a/d4/24/2ad42416-966c-c9e5-498c-d179bdfe0cf4/mzaf_1354235172908322187.plus.aac.p.m4a",
+          "sha256": "d439686bcad9b2847c36ba97f73ddb6ce6e060c1c521d9c278ceeb2094947c18",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.01941,
+            "pcmBytes": 10590848
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "55fc87dd22f71fe57ed5bbe453ded1b4cffc9df6b88f114ce42d8d5117b4fbb8",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2571680840214223,
+          "checkedAt": "2026-12-18T05:13:55.528Z",
+          "recordingId": "apple_music:1466455198",
+          "artist": "Tomboy",
+          "song": "Aticipate",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2a/d4/24/2ad42416-966c-c9e5-498c-d179bdfe0cf4/mzaf_1354235172908322187.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "62394f4c2202af0ce7201a6c658f15fa1d7c4935012b5e0eb8d27a2ea96702cb",
+          "playbackRate": 3
+        },
+        "metadataSha256": "547a68a08890a690c05c67345b2abf5d41ccd4464e0f9876932f282922874f54"
+      }
+    },
+    {
+      "row": {
+        "style": "deep_techno",
+        "artist": "Decorum",
+        "song": "Lemon",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/40/ab/87/40ab870e-2d40-1b8f-bf1e-149912680583/mzaf_687854918031434244.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/6d/f6/bb/6df6bbdb-c28c-8df9-fbe5-b6027dc12491/cover.jpg/600x600bb.jpg",
+        "release_date": "2019-06-10",
+        "duration_sec": "370.782",
+        "artist_genre": "deep techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/lemon/1466455030",
+        "source_url": "https://music.apple.com/us/album/lemon/1466455030?i=1466455199&uo=4",
+        "recording_id": "apple_music:1466455199",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deep_techno",
+        "artist": "Decorum",
+        "song": "Lemon",
+        "recordingUrl": "https://music.apple.com/us/album/lemon/1466455030?i=1466455199&uo=4",
+        "recordingId": "apple_music:1466455199",
+        "provider": "apple_music",
+        "appleTrackId": "1466455199",
+        "releaseTitle": "Deep Techno",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/40/ab/87/40ab870e-2d40-1b8f-bf1e-149912680583/mzaf_687854918031434244.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/lemon/1466455030",
+        "evidenceLabel": "Apple Music · Deep Techno",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1466455030",
+        "appleArtistId": "683995042",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/lemon/1466455030",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Decorum"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:57.974Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/40/ab/87/40ab870e-2d40-1b8f-bf1e-149912680583/mzaf_687854918031434244.plus.aac.p.m4a",
+          "sha256": "88160518d07dbd9f44d3608392cb5ec4836aa9a15833efbea587cd65db873eb6",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.014966,
+            "pcmBytes": 10589280
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "55fc87dd22f71fe57ed5bbe453ded1b4cffc9df6b88f114ce42d8d5117b4fbb8",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.216076953990307,
+          "checkedAt": "2026-12-18T05:13:57.974Z",
+          "recordingId": "apple_music:1466455199",
+          "artist": "Decorum",
+          "song": "Lemon",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/40/ab/87/40ab870e-2d40-1b8f-bf1e-149912680583/mzaf_687854918031434244.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "118a5b67db3cd5d2c5bc9e2457bb94c96186514ec65836df07f55b78a2edaeef",
+          "playbackRate": 3
+        },
+        "metadataSha256": "547a68a08890a690c05c67345b2abf5d41ccd4464e0f9876932f282922874f54"
+      }
+    },
+    {
+      "row": {
+        "style": "deep_techno",
+        "artist": "Diego Villa",
+        "song": "Deep Vision",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d5/97/19/d59719ab-cc4b-2f32-ac3b-65c6e26e714f/mzaf_5408242473059851496.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/6d/f6/bb/6df6bbdb-c28c-8df9-fbe5-b6027dc12491/cover.jpg/600x600bb.jpg",
+        "release_date": "2019-05-20",
+        "duration_sec": "416.498",
+        "artist_genre": "deep techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/deep-vision/1466455030",
+        "source_url": "https://music.apple.com/us/album/deep-vision/1466455030?i=1466455200&uo=4",
+        "recording_id": "apple_music:1466455200",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deep_techno",
+        "artist": "Diego Villa",
+        "song": "Deep Vision",
+        "recordingUrl": "https://music.apple.com/us/album/deep-vision/1466455030?i=1466455200&uo=4",
+        "recordingId": "apple_music:1466455200",
+        "provider": "apple_music",
+        "appleTrackId": "1466455200",
+        "releaseTitle": "Deep Techno",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d5/97/19/d59719ab-cc4b-2f32-ac3b-65c6e26e714f/mzaf_5408242473059851496.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/deep-vision/1466455030",
+        "evidenceLabel": "Apple Music · Deep Techno",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1466455030",
+        "appleArtistId": "979617546",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/deep-vision/1466455030",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Diego Villa"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:57.869Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d5/97/19/d59719ab-cc4b-2f32-ac3b-65c6e26e714f/mzaf_5408242473059851496.plus.aac.p.m4a",
+          "sha256": "dcaf982917beffe60a7a0983dc2250720d0fd27985bb401bd2f1e0e802dd07ad",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.003991,
+            "pcmBytes": 10585408
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "55fc87dd22f71fe57ed5bbe453ded1b4cffc9df6b88f114ce42d8d5117b4fbb8",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.398719824018334,
+          "checkedAt": "2026-12-18T05:13:57.869Z",
+          "recordingId": "apple_music:1466455200",
+          "artist": "Diego Villa",
+          "song": "Deep Vision",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d5/97/19/d59719ab-cc4b-2f32-ac3b-65c6e26e714f/mzaf_5408242473059851496.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b9596003c5d1650de6fb3ca82b2190f13665608f5b9a4a097fde42755b4e9c08",
+          "playbackRate": 3
+        },
+        "metadataSha256": "547a68a08890a690c05c67345b2abf5d41ccd4464e0f9876932f282922874f54"
+      }
+    },
+    {
+      "row": {
+        "style": "deep_techno",
+        "artist": "Vadim Kasse",
+        "song": "Dos Raz Chernika",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/08/64/72/0864723d-a53c-faba-6e3c-91890037fdea/mzaf_1043948414849824939.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/6d/f6/bb/6df6bbdb-c28c-8df9-fbe5-b6027dc12491/cover.jpg/600x600bb.jpg",
+        "release_date": "2017-11-06",
+        "duration_sec": "374.0",
+        "artist_genre": "deep techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/dos-raz-chernika/1466455030",
+        "source_url": "https://music.apple.com/us/album/dos-raz-chernika/1466455030?i=1466455201&uo=4",
+        "recording_id": "apple_music:1466455201",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deep_techno",
+        "artist": "Vadim Kasse",
+        "song": "Dos Raz Chernika",
+        "recordingUrl": "https://music.apple.com/us/album/dos-raz-chernika/1466455030?i=1466455201&uo=4",
+        "recordingId": "apple_music:1466455201",
+        "provider": "apple_music",
+        "appleTrackId": "1466455201",
+        "releaseTitle": "Deep Techno",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/08/64/72/0864723d-a53c-faba-6e3c-91890037fdea/mzaf_1043948414849824939.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/dos-raz-chernika/1466455030",
+        "evidenceLabel": "Apple Music · Deep Techno",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1466455030",
+        "appleArtistId": "1061253080",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/dos-raz-chernika/1466455030",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Vadim Kasse"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:59.838Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/08/64/72/0864723d-a53c-faba-6e3c-91890037fdea/mzaf_1043948414849824939.plus.aac.p.m4a",
+          "sha256": "7be03eb436273510a0600f35442d5c1840067bb4470b201419cf7a421297e8dd",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.013424,
+            "pcmBytes": 10588736
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "55fc87dd22f71fe57ed5bbe453ded1b4cffc9df6b88f114ce42d8d5117b4fbb8",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.171714643021937,
+          "checkedAt": "2026-12-18T05:13:59.838Z",
+          "recordingId": "apple_music:1466455201",
+          "artist": "Vadim Kasse",
+          "song": "Dos Raz Chernika",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/08/64/72/0864723d-a53c-faba-6e3c-91890037fdea/mzaf_1043948414849824939.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0de99dd516928ecfa9d5823d0eb99f633078f7e1cc10391d6d1e64a4b7f90c1e",
+          "playbackRate": 3
+        },
+        "metadataSha256": "547a68a08890a690c05c67345b2abf5d41ccd4464e0f9876932f282922874f54"
+      }
+    },
+    {
+      "row": {
+        "style": "deep_techno",
+        "artist": "DIMTA",
+        "song": "Fetish",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/37/86/1c/37861ca0-34de-288a-d1dd-0a6cca456dc7/mzaf_13711625400615678997.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/6d/f6/bb/6df6bbdb-c28c-8df9-fbe5-b6027dc12491/cover.jpg/600x600bb.jpg",
+        "release_date": "2018-06-25",
+        "duration_sec": "516.005",
+        "artist_genre": "deep techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/fetish/1466455030",
+        "source_url": "https://music.apple.com/us/album/fetish/1466455030?i=1466455206&uo=4",
+        "recording_id": "apple_music:1466455206",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deep_techno",
+        "artist": "DIMTA",
+        "song": "Fetish",
+        "recordingUrl": "https://music.apple.com/us/album/fetish/1466455030?i=1466455206&uo=4",
+        "recordingId": "apple_music:1466455206",
+        "provider": "apple_music",
+        "appleTrackId": "1466455206",
+        "releaseTitle": "Deep Techno",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/37/86/1c/37861ca0-34de-288a-d1dd-0a6cca456dc7/mzaf_13711625400615678997.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/fetish/1466455030",
+        "evidenceLabel": "Apple Music · Deep Techno",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1466455030",
+        "appleArtistId": "890030183",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/fetish/1466455030",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DIMTA"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:14:00.363Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/37/86/1c/37861ca0-34de-288a-d1dd-0a6cca456dc7/mzaf_13711625400615678997.plus.aac.p.m4a",
+          "sha256": "107199efa14f46ecd509634c649bb78927b15edc5e6cb01a49dc03f5d958194d",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.02,
+            "pcmBytes": 10591056
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "55fc87dd22f71fe57ed5bbe453ded1b4cffc9df6b88f114ce42d8d5117b4fbb8",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.211528501999998,
+          "checkedAt": "2026-12-18T05:14:00.363Z",
+          "recordingId": "apple_music:1466455206",
+          "artist": "DIMTA",
+          "song": "Fetish",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/37/86/1c/37861ca0-34de-288a-d1dd-0a6cca456dc7/mzaf_13711625400615678997.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ba080ee3e8244d8eea0d7ba3096436b09e60f9903fb3731630bbcd59016bbc94",
+          "playbackRate": 3
+        },
+        "metadataSha256": "547a68a08890a690c05c67345b2abf5d41ccd4464e0f9876932f282922874f54"
+      }
+    },
+    {
+      "row": {
+        "style": "deep_techno",
+        "artist": "Luigi Tozzi",
+        "song": "Satyr",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/aa/0e/c1/aa0ec1fb-13a4-5637-d4ae-b596e5abba73/mzaf_859277583823431617.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1c/ae/fc/1caefc54-a86d-1502-4bfc-d89bb884bc24/5414165113140.png/600x600bb.jpg",
+        "release_date": "2020-01-17",
+        "duration_sec": "367.465",
+        "artist_genre": "deep techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/automa/1490461794?i=1490461795&uo=4",
+        "source_url": "https://music.apple.com/us/album/satyr/1490461794?i=1490461796&uo=4",
+        "recording_id": "apple_music:1490461796",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deep_techno",
+        "artist": "Luigi Tozzi",
+        "song": "Satyr",
+        "recordingUrl": "https://music.apple.com/us/album/satyr/1490461794?i=1490461796&uo=4",
+        "recordingId": "apple_music:1490461796",
+        "provider": "apple_music",
+        "appleTrackId": "1490461796",
+        "releaseTitle": "Automa / Lilith - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/aa/0e/c1/aa0ec1fb-13a4-5637-d4ae-b596e5abba73/mzaf_859277583823431617.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/automa/1490461794?i=1490461795&uo=4",
+        "evidenceLabel": "Automa / Lilith - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1490461794",
+        "appleArtistId": "904632498",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/satyr/1490461794",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Luigi Tozzi"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:57:02.003Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/aa/0e/c1/aa0ec1fb-13a4-5637-d4ae-b596e5abba73/mzaf_859277583823431617.plus.aac.p.m4a",
+          "sha256": "aa043aab5d8fe810418f77f5da1d936a4834e8f632b2b6d1646a1f3420ae7e62",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.019773,
+            "pcmBytes": 10590976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "10d19da9985625796d407596bf386dd453a9628cf404baf1d3633bb1761629e4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2963084089840278,
+          "checkedAt": "2026-12-18T04:57:02.003Z",
+          "recordingId": "apple_music:1490461796",
+          "artist": "Luigi Tozzi",
+          "song": "Satyr",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/aa/0e/c1/aa0ec1fb-13a4-5637-d4ae-b596e5abba73/mzaf_859277583823431617.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "173411b0c086ad8c1ee1c947dde77eddd6a334a61f5983e8b4600abebe62d26f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "82770ebae5065c4edf34dfed8dc7995400d6c5a42de848630b6516e59733648a",
+        "anchorRecordingId": "apple_music:1490461795",
+        "anchorArtistName": "Luigi Tozzi",
+        "anchorTrackName": "Automa"
+      }
+    },
+    {
+      "row": {
+        "style": "deep_techno",
+        "artist": "Deepbass",
+        "song": "Strato",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/cb/ca/09/cbca097e-2891-36be-a180-b49980467ac0/mzaf_11314431709482763013.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/32/64/ec/3264ec0d-5cbb-0945-8a2e-3a8b95599ed4/8790001315082.png/600x600bb.jpg",
+        "release_date": "2021-02-18",
+        "duration_sec": "357.486",
+        "artist_genre": "deep techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/diffraction/1553704786?i=1553704791&uo=4",
+        "source_url": "https://music.apple.com/us/album/strato/1553704786?i=1553704788&uo=4",
+        "recording_id": "apple_music:1553704788",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deep_techno",
+        "artist": "Deepbass",
+        "song": "Strato",
+        "recordingUrl": "https://music.apple.com/us/album/strato/1553704786?i=1553704788&uo=4",
+        "recordingId": "apple_music:1553704788",
+        "provider": "apple_music",
+        "appleTrackId": "1553704788",
+        "releaseTitle": "Atmos Lp",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/cb/ca/09/cbca097e-2891-36be-a180-b49980467ac0/mzaf_11314431709482763013.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/diffraction/1553704786?i=1553704791&uo=4",
+        "evidenceLabel": "Atmos Lp",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1553704786",
+        "appleArtistId": "326837023",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/strato/1553704786",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Deepbass"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:56:58.564Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/cb/ca/09/cbca097e-2891-36be-a180-b49980467ac0/mzaf_11314431709482763013.plus.aac.p.m4a",
+          "sha256": "e07bb24a2a4c30ccda22a9799f8279472a23489f60f8eafc4ca111b00b7f85d5",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "65a136b3f530635e2560244e81d1767e18ac329f2f9c2379f1da29aba7ac2b7b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.22220271997924,
+          "checkedAt": "2026-12-18T04:56:58.564Z",
+          "recordingId": "apple_music:1553704788",
+          "artist": "Deepbass",
+          "song": "Strato",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/cb/ca/09/cbca097e-2891-36be-a180-b49980467ac0/mzaf_11314431709482763013.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b25bd89cb313f142d60cb98f0d671ab88fd6ede31a9910a3ff4a6ecfba642fc1",
+          "playbackRate": 3
+        },
+        "metadataSha256": "55b0c0bc8e8598a9925d929955dd263a697df6ce0f781391a5ea567992ba4f4d",
+        "anchorRecordingId": "apple_music:1553704791",
+        "anchorArtistName": "Deepbass",
+        "anchorTrackName": "Diffraction"
+      }
+    },
+    {
+      "row": {
+        "style": "deep_techno",
+        "artist": "Deepbass",
+        "song": "Ion",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a5/e0/ca/a5e0caf2-e37d-15d1-042f-e4a3a9701ebc/mzaf_15471452786516533552.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/32/64/ec/3264ec0d-5cbb-0945-8a2e-3a8b95599ed4/8790001315082.png/600x600bb.jpg",
+        "release_date": "2021-02-18",
+        "duration_sec": "386.649",
+        "artist_genre": "deep techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/diffraction/1553704786?i=1553704791&uo=4",
+        "source_url": "https://music.apple.com/us/album/ion/1553704786?i=1553704789&uo=4",
+        "recording_id": "apple_music:1553704789",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deep_techno",
+        "artist": "Deepbass",
+        "song": "Ion",
+        "recordingUrl": "https://music.apple.com/us/album/ion/1553704786?i=1553704789&uo=4",
+        "recordingId": "apple_music:1553704789",
+        "provider": "apple_music",
+        "appleTrackId": "1553704789",
+        "releaseTitle": "Atmos Lp",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a5/e0/ca/a5e0caf2-e37d-15d1-042f-e4a3a9701ebc/mzaf_15471452786516533552.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/diffraction/1553704786?i=1553704791&uo=4",
+        "evidenceLabel": "Atmos Lp",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1553704786",
+        "appleArtistId": "326837023",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/ion/1553704786",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Deepbass"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:55.577Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a5/e0/ca/a5e0caf2-e37d-15d1-042f-e4a3a9701ebc/mzaf_15471452786516533552.plus.aac.p.m4a",
+          "sha256": "143076b6d0c19c55827aaa95eae1b8a78392451be57e196b5a4ffbd14ac44ed8",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "65a136b3f530635e2560244e81d1767e18ac329f2f9c2379f1da29aba7ac2b7b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1507299550000774,
+          "checkedAt": "2026-12-18T05:05:55.577Z",
+          "recordingId": "apple_music:1553704789",
+          "artist": "Deepbass",
+          "song": "Ion",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a5/e0/ca/a5e0caf2-e37d-15d1-042f-e4a3a9701ebc/mzaf_15471452786516533552.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b4d7304cba05d231aab07071b05651c6bfdb902aa7b4fbb2b04c82160ff840e0",
+          "playbackRate": 3
+        },
+        "metadataSha256": "55b0c0bc8e8598a9925d929955dd263a697df6ce0f781391a5ea567992ba4f4d",
+        "anchorRecordingId": "apple_music:1553704791",
+        "anchorArtistName": "Deepbass",
+        "anchorTrackName": "Diffraction"
+      }
+    },
+    {
+      "row": {
+        "style": "deep_techno",
+        "artist": "Deepbass",
+        "song": "Optics",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/3f/b6/0b/3fb60b70-50d8-90cb-be97-42c93b517a94/mzaf_15354993307875223593.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/32/64/ec/3264ec0d-5cbb-0945-8a2e-3a8b95599ed4/8790001315082.png/600x600bb.jpg",
+        "release_date": "2021-02-18",
+        "duration_sec": "410.32",
+        "artist_genre": "deep techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/diffraction/1553704786?i=1553704791&uo=4",
+        "source_url": "https://music.apple.com/us/album/optics/1553704786?i=1553704790&uo=4",
+        "recording_id": "apple_music:1553704790",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deep_techno",
+        "artist": "Deepbass",
+        "song": "Optics",
+        "recordingUrl": "https://music.apple.com/us/album/optics/1553704786?i=1553704790&uo=4",
+        "recordingId": "apple_music:1553704790",
+        "provider": "apple_music",
+        "appleTrackId": "1553704790",
+        "releaseTitle": "Atmos Lp",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/3f/b6/0b/3fb60b70-50d8-90cb-be97-42c93b517a94/mzaf_15354993307875223593.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/diffraction/1553704786?i=1553704791&uo=4",
+        "evidenceLabel": "Atmos Lp",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1553704786",
+        "appleArtistId": "326837023",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/optics/1553704786",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Deepbass"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:15:13.564Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/3f/b6/0b/3fb60b70-50d8-90cb-be97-42c93b517a94/mzaf_15354993307875223593.plus.aac.p.m4a",
+          "sha256": "6931ace5ffb8d1edee508c9fef939ed2b1faf7a9b9738bffbd9dfe59b035e1e5",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "65a136b3f530635e2560244e81d1767e18ac329f2f9c2379f1da29aba7ac2b7b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1726008329850273,
+          "checkedAt": "2026-12-18T05:15:13.564Z",
+          "recordingId": "apple_music:1553704790",
+          "artist": "Deepbass",
+          "song": "Optics",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/3f/b6/0b/3fb60b70-50d8-90cb-be97-42c93b517a94/mzaf_15354993307875223593.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2d285803f8fd7651b20ad4b89a17f94f77fc5e08cf33b66d08b6e847763c13a4",
+          "playbackRate": 3
+        },
+        "metadataSha256": "55b0c0bc8e8598a9925d929955dd263a697df6ce0f781391a5ea567992ba4f4d",
+        "anchorRecordingId": "apple_music:1553704791",
+        "anchorArtistName": "Deepbass",
+        "anchorTrackName": "Diffraction"
+      }
+    },
+    {
+      "row": {
+        "style": "deep_techno",
+        "artist": "Deepbass",
+        "song": "Exo",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/cc/f0/67/ccf067b2-b5ee-9387-d247-36d63e5d2e76/mzaf_16216909219279903339.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/32/64/ec/3264ec0d-5cbb-0945-8a2e-3a8b95599ed4/8790001315082.png/600x600bb.jpg",
+        "release_date": "2021-02-18",
+        "duration_sec": "367.436",
+        "artist_genre": "deep techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/diffraction/1553704786?i=1553704791&uo=4",
+        "source_url": "https://music.apple.com/us/album/exo/1553704786?i=1553704792&uo=4",
+        "recording_id": "apple_music:1553704792",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deep_techno",
+        "artist": "Deepbass",
+        "song": "Exo",
+        "recordingUrl": "https://music.apple.com/us/album/exo/1553704786?i=1553704792&uo=4",
+        "recordingId": "apple_music:1553704792",
+        "provider": "apple_music",
+        "appleTrackId": "1553704792",
+        "releaseTitle": "Atmos Lp",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/cc/f0/67/ccf067b2-b5ee-9387-d247-36d63e5d2e76/mzaf_16216909219279903339.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/diffraction/1553704786?i=1553704791&uo=4",
+        "evidenceLabel": "Atmos Lp",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1553704786",
+        "appleArtistId": "326837023",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/exo/1553704786",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Deepbass"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:16:43.792Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/cc/f0/67/ccf067b2-b5ee-9387-d247-36d63e5d2e76/mzaf_16216909219279903339.plus.aac.p.m4a",
+          "sha256": "f1fb1ff351632061a0a149972320030fb5f82258f437cd5e7f1d6bc8633d58bf",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "65a136b3f530635e2560244e81d1767e18ac329f2f9c2379f1da29aba7ac2b7b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.4345901729696773,
+          "checkedAt": "2026-12-18T05:16:43.792Z",
+          "recordingId": "apple_music:1553704792",
+          "artist": "Deepbass",
+          "song": "Exo",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/cc/f0/67/ccf067b2-b5ee-9387-d247-36d63e5d2e76/mzaf_16216909219279903339.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b04177c7842be81ac3847c92066fe794c03f6954362aecdf30f8670fcd00392a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "55b0c0bc8e8598a9925d929955dd263a697df6ce0f781391a5ea567992ba4f4d",
+        "anchorRecordingId": "apple_music:1553704791",
+        "anchorArtistName": "Deepbass",
+        "anchorTrackName": "Diffraction"
+      }
+    },
+    {
+      "row": {
+        "style": "deep_techno",
+        "artist": "Deepbass",
+        "song": "Atmos",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/ef/21/59/ef215941-9412-1a18-edfe-1b7c2c6193b6/mzaf_3386576276331951688.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/32/64/ec/3264ec0d-5cbb-0945-8a2e-3a8b95599ed4/8790001315082.png/600x600bb.jpg",
+        "release_date": "2021-02-18",
+        "duration_sec": "433.297",
+        "artist_genre": "deep techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/diffraction/1553704786?i=1553704791&uo=4",
+        "source_url": "https://music.apple.com/us/album/atmos/1553704786?i=1553704793&uo=4",
+        "recording_id": "apple_music:1553704793",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deep_techno",
+        "artist": "Deepbass",
+        "song": "Atmos",
+        "recordingUrl": "https://music.apple.com/us/album/atmos/1553704786?i=1553704793&uo=4",
+        "recordingId": "apple_music:1553704793",
+        "provider": "apple_music",
+        "appleTrackId": "1553704793",
+        "releaseTitle": "Atmos Lp",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/ef/21/59/ef215941-9412-1a18-edfe-1b7c2c6193b6/mzaf_3386576276331951688.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/diffraction/1553704786?i=1553704791&uo=4",
+        "evidenceLabel": "Atmos Lp",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1553704786",
+        "appleArtistId": "326837023",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/atmos/1553704786",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Deepbass"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:18:10.242Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/ef/21/59/ef215941-9412-1a18-edfe-1b7c2c6193b6/mzaf_3386576276331951688.plus.aac.p.m4a",
+          "sha256": "61752ece7e4802a09b305d21db5288ecc85ba18c13e1d35370d4c7989f3087a3",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "65a136b3f530635e2560244e81d1767e18ac329f2f9c2379f1da29aba7ac2b7b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.213383549003717,
+          "checkedAt": "2026-12-18T05:18:10.242Z",
+          "recordingId": "apple_music:1553704793",
+          "artist": "Deepbass",
+          "song": "Atmos",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/ef/21/59/ef215941-9412-1a18-edfe-1b7c2c6193b6/mzaf_3386576276331951688.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9a002718d914be19349999e497512fdc19338f3c151ad40850364c7b9d9374b0",
+          "playbackRate": 3
+        },
+        "metadataSha256": "55b0c0bc8e8598a9925d929955dd263a697df6ce0f781391a5ea567992ba4f4d",
+        "anchorRecordingId": "apple_music:1553704791",
+        "anchorArtistName": "Deepbass",
+        "anchorTrackName": "Diffraction"
+      }
+    },
+    {
+      "row": {
+        "style": "deep_techno",
+        "artist": "Deepbass",
+        "song": "Dispersion",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/a4/1f/c6/a41fc68c-8036-fe2b-fe59-53b373ed1d8d/mzaf_3933984188828749508.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/32/64/ec/3264ec0d-5cbb-0945-8a2e-3a8b95599ed4/8790001315082.png/600x600bb.jpg",
+        "release_date": "2021-02-18",
+        "duration_sec": "254.831",
+        "artist_genre": "deep techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/diffraction/1553704786?i=1553704791&uo=4",
+        "source_url": "https://music.apple.com/us/album/dispersion/1553704786?i=1553704795&uo=4",
+        "recording_id": "apple_music:1553704795",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deep_techno",
+        "artist": "Deepbass",
+        "song": "Dispersion",
+        "recordingUrl": "https://music.apple.com/us/album/dispersion/1553704786?i=1553704795&uo=4",
+        "recordingId": "apple_music:1553704795",
+        "provider": "apple_music",
+        "appleTrackId": "1553704795",
+        "releaseTitle": "Atmos Lp",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/a4/1f/c6/a41fc68c-8036-fe2b-fe59-53b373ed1d8d/mzaf_3933984188828749508.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/diffraction/1553704786?i=1553704791&uo=4",
+        "evidenceLabel": "Atmos Lp",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1553704786",
+        "appleArtistId": "326837023",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/dispersion/1553704786",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Deepbass"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:19:03.618Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/a4/1f/c6/a41fc68c-8036-fe2b-fe59-53b373ed1d8d/mzaf_3933984188828749508.plus.aac.p.m4a",
+          "sha256": "087fdfd0fbdd0aecb1d6781b2567a65a64792a64d850360694d8e68812065d14",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "65a136b3f530635e2560244e81d1767e18ac329f2f9c2379f1da29aba7ac2b7b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.207625950037629,
+          "checkedAt": "2026-12-18T05:19:03.618Z",
+          "recordingId": "apple_music:1553704795",
+          "artist": "Deepbass",
+          "song": "Dispersion",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/a4/1f/c6/a41fc68c-8036-fe2b-fe59-53b373ed1d8d/mzaf_3933984188828749508.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c23c547e3660331734f71683b299949b43869583625eef460347c904b711428a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "55b0c0bc8e8598a9925d929955dd263a697df6ce0f781391a5ea567992ba4f4d",
+        "anchorRecordingId": "apple_music:1553704791",
+        "anchorArtistName": "Deepbass",
+        "anchorTrackName": "Diffraction"
+      }
+    },
+    {
+      "row": {
+        "style": "deep_techno",
+        "artist": "Ness",
+        "song": "Psychotechnologies",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/22/32/22/223222ea-9ba0-27a3-5028-16bf31bab691/mzaf_1714636166076144528.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/fb/9b/a4/fb9ba460-e993-efd8-1f83-253c3a1d2861/cover.jpg/600x600bb.jpg",
+        "release_date": "2021-05-25",
+        "duration_sec": "356.171",
+        "artist_genre": "deep techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/trancemigration/1563516575?i=1563516756&uo=4",
+        "source_url": "https://music.apple.com/us/album/psychotechnologies/1563516575?i=1563516759&uo=4",
+        "recording_id": "apple_music:1563516759",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deep_techno",
+        "artist": "Ness",
+        "song": "Psychotechnologies",
+        "recordingUrl": "https://music.apple.com/us/album/psychotechnologies/1563516575?i=1563516759&uo=4",
+        "recordingId": "apple_music:1563516759",
+        "provider": "apple_music",
+        "appleTrackId": "1563516759",
+        "releaseTitle": "Trancemigration LP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/22/32/22/223222ea-9ba0-27a3-5028-16bf31bab691/mzaf_1714636166076144528.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/trancemigration/1563516575?i=1563516756&uo=4",
+        "evidenceLabel": "Trancemigration LP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1563516575",
+        "appleArtistId": "1878689063",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/psychotechnologies/1563516575",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ness"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:57:05.565Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/22/32/22/223222ea-9ba0-27a3-5028-16bf31bab691/mzaf_1714636166076144528.plus.aac.p.m4a",
+          "sha256": "123fcd6539301d533fa4b853ef0d5ba152fb5be04a8b50f9fd00d97ce0989d7e",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9870720a726101bbd318c1af2af1a5ab32b373b3934b7b97f4440e6858da1310",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.230305244008394,
+          "checkedAt": "2026-12-18T04:57:05.565Z",
+          "recordingId": "apple_music:1563516759",
+          "artist": "Ness",
+          "song": "Psychotechnologies",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/22/32/22/223222ea-9ba0-27a3-5028-16bf31bab691/mzaf_1714636166076144528.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0828962e1bee0646df47a78896a261e3ec5a045b8e49177513483369e344eb9f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f9b0ea7bf6c392e745eab951f66f9d7dcec1cc11f9179951c15470a1792b3039",
+        "anchorRecordingId": "apple_music:1563516756",
+        "anchorArtistName": "Ness",
+        "anchorTrackName": "Trancemigration"
+      }
+    },
+    {
+      "row": {
+        "style": "deep_techno",
+        "artist": "Ness",
+        "song": "De Vuelta",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f6/e4/0f/f6e40f6f-2cbf-e5de-ca4e-6f5258ffbefc/mzaf_16428672222401060972.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/fb/9b/a4/fb9ba460-e993-efd8-1f83-253c3a1d2861/cover.jpg/600x600bb.jpg",
+        "release_date": "2021-05-25",
+        "duration_sec": "343.574",
+        "artist_genre": "deep techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/trancemigration/1563516575?i=1563516756&uo=4",
+        "source_url": "https://music.apple.com/us/album/de-vuelta/1563516575?i=1563516761&uo=4",
+        "recording_id": "apple_music:1563516761",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deep_techno",
+        "artist": "Ness",
+        "song": "De Vuelta",
+        "recordingUrl": "https://music.apple.com/us/album/de-vuelta/1563516575?i=1563516761&uo=4",
+        "recordingId": "apple_music:1563516761",
+        "provider": "apple_music",
+        "appleTrackId": "1563516761",
+        "releaseTitle": "Trancemigration LP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f6/e4/0f/f6e40f6f-2cbf-e5de-ca4e-6f5258ffbefc/mzaf_16428672222401060972.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/trancemigration/1563516575?i=1563516756&uo=4",
+        "evidenceLabel": "Trancemigration LP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1563516575",
+        "appleArtistId": "1878689063",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/de-vuelta/1563516575",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ness"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:57.791Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f6/e4/0f/f6e40f6f-2cbf-e5de-ca4e-6f5258ffbefc/mzaf_16428672222401060972.plus.aac.p.m4a",
+          "sha256": "5dc2ca4e985601ede8110effba1ba412fc9f5be8c029a403ef3bc382ce8e6560",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9870720a726101bbd318c1af2af1a5ab32b373b3934b7b97f4440e6858da1310",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3416000310056857,
+          "checkedAt": "2026-12-18T05:01:57.791Z",
+          "recordingId": "apple_music:1563516761",
+          "artist": "Ness",
+          "song": "De Vuelta",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f6/e4/0f/f6e40f6f-2cbf-e5de-ca4e-6f5258ffbefc/mzaf_16428672222401060972.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "98d3f5a71d36f46c62a63ea3f924c8a01939c9f289ddc746fb9ed57b4a1fbb67",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f9b0ea7bf6c392e745eab951f66f9d7dcec1cc11f9179951c15470a1792b3039",
+        "anchorRecordingId": "apple_music:1563516756",
+        "anchorArtistName": "Ness",
+        "anchorTrackName": "Trancemigration"
+      }
+    },
+    {
+      "row": {
+        "style": "deep_techno",
+        "artist": "Ness",
+        "song": "Galaxy Bazaar",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/02/f5/0f/02f50ffe-f231-0870-a86c-389dddf28d4b/mzaf_10711851390453347725.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/fb/9b/a4/fb9ba460-e993-efd8-1f83-253c3a1d2861/cover.jpg/600x600bb.jpg",
+        "release_date": "2021-05-25",
+        "duration_sec": "336.028",
+        "artist_genre": "deep techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/trancemigration/1563516575?i=1563516756&uo=4",
+        "source_url": "https://music.apple.com/us/album/galaxy-bazaar/1563516575?i=1563516763&uo=4",
+        "recording_id": "apple_music:1563516763",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deep_techno",
+        "artist": "Ness",
+        "song": "Galaxy Bazaar",
+        "recordingUrl": "https://music.apple.com/us/album/galaxy-bazaar/1563516575?i=1563516763&uo=4",
+        "recordingId": "apple_music:1563516763",
+        "provider": "apple_music",
+        "appleTrackId": "1563516763",
+        "releaseTitle": "Trancemigration LP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/02/f5/0f/02f50ffe-f231-0870-a86c-389dddf28d4b/mzaf_10711851390453347725.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/trancemigration/1563516575?i=1563516756&uo=4",
+        "evidenceLabel": "Trancemigration LP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1563516575",
+        "appleArtistId": "1878689063",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/galaxy-bazaar/1563516575",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ness"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:06:01.402Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/02/f5/0f/02f50ffe-f231-0870-a86c-389dddf28d4b/mzaf_10711851390453347725.plus.aac.p.m4a",
+          "sha256": "05893fcfb86480000a8f10e1d444cbf9436a34c5b927857ccd9f256895788aa0",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9870720a726101bbd318c1af2af1a5ab32b373b3934b7b97f4440e6858da1310",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.363188902008532,
+          "checkedAt": "2026-12-18T05:06:01.402Z",
+          "recordingId": "apple_music:1563516763",
+          "artist": "Ness",
+          "song": "Galaxy Bazaar",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/02/f5/0f/02f50ffe-f231-0870-a86c-389dddf28d4b/mzaf_10711851390453347725.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "bf21dd12920a38e45d86353b788b82a15875e1afd29df57ef1ea680c560046af",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f9b0ea7bf6c392e745eab951f66f9d7dcec1cc11f9179951c15470a1792b3039",
+        "anchorRecordingId": "apple_music:1563516756",
+        "anchorArtistName": "Ness",
+        "anchorTrackName": "Trancemigration"
+      }
+    },
+    {
+      "row": {
+        "style": "deep_techno",
+        "artist": "Ness",
+        "song": "Together Lost",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/75/72/6f/75726f8e-d1a4-fecf-3dd9-5d171bb4c99d/mzaf_18054670095030203531.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/fb/9b/a4/fb9ba460-e993-efd8-1f83-253c3a1d2861/cover.jpg/600x600bb.jpg",
+        "release_date": "2021-05-25",
+        "duration_sec": "339.03",
+        "artist_genre": "deep techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/trancemigration/1563516575?i=1563516756&uo=4",
+        "source_url": "https://music.apple.com/us/album/together-lost/1563516575?i=1563516764&uo=4",
+        "recording_id": "apple_music:1563516764",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deep_techno",
+        "artist": "Ness",
+        "song": "Together Lost",
+        "recordingUrl": "https://music.apple.com/us/album/together-lost/1563516575?i=1563516764&uo=4",
+        "recordingId": "apple_music:1563516764",
+        "provider": "apple_music",
+        "appleTrackId": "1563516764",
+        "releaseTitle": "Trancemigration LP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/75/72/6f/75726f8e-d1a4-fecf-3dd9-5d171bb4c99d/mzaf_18054670095030203531.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/trancemigration/1563516575?i=1563516756&uo=4",
+        "evidenceLabel": "Trancemigration LP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1563516575",
+        "appleArtistId": "1878689063",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/together-lost/1563516575",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ness"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:09:49.351Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/75/72/6f/75726f8e-d1a4-fecf-3dd9-5d171bb4c99d/mzaf_18054670095030203531.plus.aac.p.m4a",
+          "sha256": "12743fd96289a57ab78143e45f37315f08390428aec73fae00446e2f3c265892",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9870720a726101bbd318c1af2af1a5ab32b373b3934b7b97f4440e6858da1310",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1036216560009975,
+          "checkedAt": "2026-12-18T05:09:49.351Z",
+          "recordingId": "apple_music:1563516764",
+          "artist": "Ness",
+          "song": "Together Lost",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/75/72/6f/75726f8e-d1a4-fecf-3dd9-5d171bb4c99d/mzaf_18054670095030203531.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "696d9091b0fa6f7b1aa6b65b288665087c63f1e41fa9824fd4ccc1d7b6b535ff",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f9b0ea7bf6c392e745eab951f66f9d7dcec1cc11f9179951c15470a1792b3039",
+        "anchorRecordingId": "apple_music:1563516756",
+        "anchorArtistName": "Ness",
+        "anchorTrackName": "Trancemigration"
+      }
+    },
+    {
+      "row": {
+        "style": "deep_techno",
+        "artist": "Shifted",
+        "song": "Mixen",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/32/94/89/32948904-27b4-5fca-8285-bd7a32080933/mzaf_4363177029126149089.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/4f/91/6e/4f916eaf-5aa3-4bb6-6672-b00f5fcea533/4251648406631.jpg/600x600bb.jpg",
+        "release_date": "2019-07-05",
+        "duration_sec": "364.954",
+        "artist_genre": "deep techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/seel/1589389940?i=1589389944&uo=4",
+        "source_url": "https://music.apple.com/gb/album/mixen/1589389940?i=1589389945&uo=4",
+        "recording_id": "apple_music:1589389945",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deep_techno",
+        "artist": "Shifted",
+        "song": "Mixen",
+        "recordingUrl": "https://music.apple.com/gb/album/mixen/1589389940?i=1589389945&uo=4",
+        "recordingId": "apple_music:1589389945",
+        "provider": "apple_music",
+        "appleTrackId": "1589389945",
+        "releaseTitle": "The Light Touch - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/32/94/89/32948904-27b4-5fca-8285-bd7a32080933/mzaf_4363177029126149089.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/seel/1589389940?i=1589389944&uo=4",
+        "evidenceLabel": "The Light Touch - Single",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1589389940",
+        "appleArtistId": "413467439",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/gb/album/mixen/1589389940",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Shifted"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:54.595Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/32/94/89/32948904-27b4-5fca-8285-bd7a32080933/mzaf_4363177029126149089.plus.aac.p.m4a",
+          "sha256": "ec64207b2011e02c497692c69cf9a777f0acba31d3accc523430923f27d11120",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "dacaf2ae8aa3bd88fd58ea70e373437fb1ce1ec954eb154c744d99c28dce6932",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2713334790072754,
+          "checkedAt": "2026-12-18T05:05:54.595Z",
+          "recordingId": "apple_music:1589389945",
+          "artist": "Shifted",
+          "song": "Mixen",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/32/94/89/32948904-27b4-5fca-8285-bd7a32080933/mzaf_4363177029126149089.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "944761f34100e7e12b33cf0e770eb74f789560c13c4d2eebe073e9b6bb80f238",
+          "playbackRate": 3
+        },
+        "metadataSha256": "3d04fac2785317be4fa96e3d0143b4129352ff080eabc2d2af3d7036150a4bc5",
+        "anchorRecordingId": "apple_music:1589389944",
+        "anchorArtistName": "Shifted",
+        "anchorTrackName": "Seel"
+      }
+    },
+    {
+      "row": {
+        "style": "deep_techno",
+        "artist": "Shifted",
+        "song": "Out of Tune",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/21/a7/e3/21a7e3da-5e71-2e14-3ad2-65f183814d52/mzaf_625340070955688257.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/12/02/45/120245c3-e6cb-071e-00da-20480dce89fa/5414165051121.jpg/600x600bb.jpg",
+        "release_date": "2012-04-16",
+        "duration_sec": "335.907",
+        "artist_genre": "deep techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/leather/510581204?i=510581236&uo=4",
+        "source_url": "https://music.apple.com/gb/album/out-of-tune/510581204?i=510581233&uo=4",
+        "recording_id": "apple_music:510581233",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deep_techno",
+        "artist": "Shifted",
+        "song": "Out of Tune",
+        "recordingUrl": "https://music.apple.com/gb/album/out-of-tune/510581204?i=510581233&uo=4",
+        "recordingId": "apple_music:510581233",
+        "provider": "apple_music",
+        "appleTrackId": "510581233",
+        "releaseTitle": "Crossed Paths",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/21/a7/e3/21a7e3da-5e71-2e14-3ad2-65f183814d52/mzaf_625340070955688257.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/leather/510581204?i=510581236&uo=4",
+        "evidenceLabel": "Crossed Paths",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "510581204",
+        "appleArtistId": "413467439",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/out-of-tune/510581204",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Shifted"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:56:59.151Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/21/a7/e3/21a7e3da-5e71-2e14-3ad2-65f183814d52/mzaf_625340070955688257.plus.aac.p.m4a",
+          "sha256": "41c018aee77aa8e191d04b1437398a83aae99370e98954dd0fc400d824ed6e09",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ff33f9e7a04c48c62250174fb0a8089f98f3c22bcda5b43985abd8d87b6bb964",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1900508830059557,
+          "checkedAt": "2026-12-18T04:56:59.151Z",
+          "recordingId": "apple_music:510581233",
+          "artist": "Shifted",
+          "song": "Out of Tune",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/21/a7/e3/21a7e3da-5e71-2e14-3ad2-65f183814d52/mzaf_625340070955688257.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2a5637345a85ee33dafa3bcbcd36de61ee96378eca42a92745d8cf9fe893c3fb",
+          "playbackRate": 3
+        },
+        "metadataSha256": "3d04fac2785317be4fa96e3d0143b4129352ff080eabc2d2af3d7036150a4bc5",
+        "anchorRecordingId": "apple_music:510581236",
+        "anchorArtistName": "Shifted",
+        "anchorTrackName": "Leather"
+      }
+    },
+    {
+      "row": {
+        "style": "deep_techno",
+        "artist": "Shifted",
+        "song": "Bleeding Through",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e1/9d/f4/e19df4ac-d1b1-ee77-b1b7-0dda172e11d7/mzaf_12820231434997111200.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/12/02/45/120245c3-e6cb-071e-00da-20480dce89fa/5414165051121.jpg/600x600bb.jpg",
+        "release_date": "2012-04-16",
+        "duration_sec": "463.507",
+        "artist_genre": "deep techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/leather/510581204?i=510581236&uo=4",
+        "source_url": "https://music.apple.com/gb/album/bleeding-through/510581204?i=510581234&uo=4",
+        "recording_id": "apple_music:510581234",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deep_techno",
+        "artist": "Shifted",
+        "song": "Bleeding Through",
+        "recordingUrl": "https://music.apple.com/gb/album/bleeding-through/510581204?i=510581234&uo=4",
+        "recordingId": "apple_music:510581234",
+        "provider": "apple_music",
+        "appleTrackId": "510581234",
+        "releaseTitle": "Crossed Paths",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e1/9d/f4/e19df4ac-d1b1-ee77-b1b7-0dda172e11d7/mzaf_12820231434997111200.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/leather/510581204?i=510581236&uo=4",
+        "evidenceLabel": "Crossed Paths",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "510581204",
+        "appleArtistId": "413467439",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/bleeding-through/510581204",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Shifted"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:52.969Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e1/9d/f4/e19df4ac-d1b1-ee77-b1b7-0dda172e11d7/mzaf_12820231434997111200.plus.aac.p.m4a",
+          "sha256": "5c03d982527bba9e31e456307cdbb314687d39db9da18b4a3704bec44a42f114",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ff33f9e7a04c48c62250174fb0a8089f98f3c22bcda5b43985abd8d87b6bb964",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.211091918987279,
+          "checkedAt": "2026-12-18T05:01:52.969Z",
+          "recordingId": "apple_music:510581234",
+          "artist": "Shifted",
+          "song": "Bleeding Through",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e1/9d/f4/e19df4ac-d1b1-ee77-b1b7-0dda172e11d7/mzaf_12820231434997111200.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "01100cb39e9c75e4edf9056de7c21b9d5441a6b48c063cd2a9e075d26b77adde",
+          "playbackRate": 3
+        },
+        "metadataSha256": "3d04fac2785317be4fa96e3d0143b4129352ff080eabc2d2af3d7036150a4bc5",
+        "anchorRecordingId": "apple_music:510581236",
+        "anchorArtistName": "Shifted",
+        "anchorTrackName": "Leather"
+      }
+    },
+    {
+      "row": {
+        "style": "deep_techno",
+        "artist": "Shifted",
+        "song": "Coax",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/83/37/ac/8337acd0-001b-1133-3a74-e29633e1e875/mzaf_184239206607957892.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/12/02/45/120245c3-e6cb-071e-00da-20480dce89fa/5414165051121.jpg/600x600bb.jpg",
+        "release_date": "2012-04-16",
+        "duration_sec": "396.653",
+        "artist_genre": "deep techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/leather/510581204?i=510581236&uo=4",
+        "source_url": "https://music.apple.com/gb/album/coax/510581204?i=510581235&uo=4",
+        "recording_id": "apple_music:510581235",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deep_techno",
+        "artist": "Shifted",
+        "song": "Coax",
+        "recordingUrl": "https://music.apple.com/gb/album/coax/510581204?i=510581235&uo=4",
+        "recordingId": "apple_music:510581235",
+        "provider": "apple_music",
+        "appleTrackId": "510581235",
+        "releaseTitle": "Crossed Paths",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/83/37/ac/8337acd0-001b-1133-3a74-e29633e1e875/mzaf_184239206607957892.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/leather/510581204?i=510581236&uo=4",
+        "evidenceLabel": "Crossed Paths",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "510581204",
+        "appleArtistId": "413467439",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/coax/510581204",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Shifted"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:09:42.402Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/83/37/ac/8337acd0-001b-1133-3a74-e29633e1e875/mzaf_184239206607957892.plus.aac.p.m4a",
+          "sha256": "386d37b5358bbb3b924f41262a8b1b29c2e2a53b17714c506b6b4f27561b7079",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ff33f9e7a04c48c62250174fb0a8089f98f3c22bcda5b43985abd8d87b6bb964",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3305979380082795,
+          "checkedAt": "2026-12-18T05:09:42.402Z",
+          "recordingId": "apple_music:510581235",
+          "artist": "Shifted",
+          "song": "Coax",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/83/37/ac/8337acd0-001b-1133-3a74-e29633e1e875/mzaf_184239206607957892.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "df21c319be1f364686e5494e8de72e0aa545a2c4c5ebf9bf3c6cdd292321fd37",
+          "playbackRate": 3
+        },
+        "metadataSha256": "3d04fac2785317be4fa96e3d0143b4129352ff080eabc2d2af3d7036150a4bc5",
+        "anchorRecordingId": "apple_music:510581236",
+        "anchorArtistName": "Shifted",
+        "anchorTrackName": "Leather"
+      }
+    },
+    {
+      "row": {
+        "style": "deep_techno",
+        "artist": "Shifted",
+        "song": "Colour of the Fall",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ef/a9/f3/efa9f3e4-bf66-cd71-657a-5880c09b0939/mzaf_10727397556781324968.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/12/02/45/120245c3-e6cb-071e-00da-20480dce89fa/5414165051121.jpg/600x600bb.jpg",
+        "release_date": "2012-04-16",
+        "duration_sec": "262.507",
+        "artist_genre": "deep techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/leather/510581204?i=510581236&uo=4",
+        "source_url": "https://music.apple.com/gb/album/colour-of-the-fall/510581204?i=510581237&uo=4",
+        "recording_id": "apple_music:510581237",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deep_techno",
+        "artist": "Shifted",
+        "song": "Colour of the Fall",
+        "recordingUrl": "https://music.apple.com/gb/album/colour-of-the-fall/510581204?i=510581237&uo=4",
+        "recordingId": "apple_music:510581237",
+        "provider": "apple_music",
+        "appleTrackId": "510581237",
+        "releaseTitle": "Crossed Paths",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ef/a9/f3/efa9f3e4-bf66-cd71-657a-5880c09b0939/mzaf_10727397556781324968.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/leather/510581204?i=510581236&uo=4",
+        "evidenceLabel": "Crossed Paths",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "510581204",
+        "appleArtistId": "413467439",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/colour-of-the-fall/510581204",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Shifted"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:26.058Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ef/a9/f3/efa9f3e4-bf66-cd71-657a-5880c09b0939/mzaf_10727397556781324968.plus.aac.p.m4a",
+          "sha256": "03ea43619317073e057506452d4eb8a26cb6ea2738784b737954aa75ef6e59f2",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ff33f9e7a04c48c62250174fb0a8089f98f3c22bcda5b43985abd8d87b6bb964",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.223110347992138,
+          "checkedAt": "2026-12-18T05:13:26.058Z",
+          "recordingId": "apple_music:510581237",
+          "artist": "Shifted",
+          "song": "Colour of the Fall",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ef/a9/f3/efa9f3e4-bf66-cd71-657a-5880c09b0939/mzaf_10727397556781324968.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "36046823a001afb55c6081602c40a10660c097fb741b8c7e6ea04c02bc63bfc0",
+          "playbackRate": 3
+        },
+        "metadataSha256": "3d04fac2785317be4fa96e3d0143b4129352ff080eabc2d2af3d7036150a4bc5",
+        "anchorRecordingId": "apple_music:510581236",
+        "anchorArtistName": "Shifted",
+        "anchorTrackName": "Leather"
+      }
+    },
+    {
+      "row": {
+        "style": "deep_techno",
+        "artist": "Shifted",
+        "song": "Suffocate",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/04/73/dc/0473dc0b-38f7-a17d-b287-951aa19180c5/mzaf_7550720039074982542.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/12/02/45/120245c3-e6cb-071e-00da-20480dce89fa/5414165051121.jpg/600x600bb.jpg",
+        "release_date": "2012-04-16",
+        "duration_sec": "327.933",
+        "artist_genre": "deep techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/leather/510581204?i=510581236&uo=4",
+        "source_url": "https://music.apple.com/gb/album/suffocate/510581204?i=510581238&uo=4",
+        "recording_id": "apple_music:510581238",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deep_techno",
+        "artist": "Shifted",
+        "song": "Suffocate",
+        "recordingUrl": "https://music.apple.com/gb/album/suffocate/510581204?i=510581238&uo=4",
+        "recordingId": "apple_music:510581238",
+        "provider": "apple_music",
+        "appleTrackId": "510581238",
+        "releaseTitle": "Crossed Paths",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/04/73/dc/0473dc0b-38f7-a17d-b287-951aa19180c5/mzaf_7550720039074982542.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/leather/510581204?i=510581236&uo=4",
+        "evidenceLabel": "Crossed Paths",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "510581204",
+        "appleArtistId": "413467439",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/suffocate/510581204",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Shifted"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:15:15.412Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/04/73/dc/0473dc0b-38f7-a17d-b287-951aa19180c5/mzaf_7550720039074982542.plus.aac.p.m4a",
+          "sha256": "2264a09875abc1cc90a4b65ff95f905c4cea6051440a3fa6309e1d0d376c67c3",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ff33f9e7a04c48c62250174fb0a8089f98f3c22bcda5b43985abd8d87b6bb964",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3524827240190733,
+          "checkedAt": "2026-12-18T05:15:15.412Z",
+          "recordingId": "apple_music:510581238",
+          "artist": "Shifted",
+          "song": "Suffocate",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/04/73/dc/0473dc0b-38f7-a17d-b287-951aa19180c5/mzaf_7550720039074982542.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4b84e6bdf29d17d2d5aa92c626a23c14335fc995604c36c9ace0e46cfca6d0a3",
+          "playbackRate": 3
+        },
+        "metadataSha256": "3d04fac2785317be4fa96e3d0143b4129352ff080eabc2d2af3d7036150a4bc5",
+        "anchorRecordingId": "apple_music:510581236",
+        "anchorArtistName": "Shifted",
+        "anchorTrackName": "Leather"
+      }
+    },
+    {
+      "row": {
+        "style": "deep_techno",
+        "artist": "Shifted",
+        "song": "Relict",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/aa/66/de/aa66dea7-7601-c2e7-1854-ab6be772dd86/mzaf_9106190584374848940.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/12/02/45/120245c3-e6cb-071e-00da-20480dce89fa/5414165051121.jpg/600x600bb.jpg",
+        "release_date": "2012-04-16",
+        "duration_sec": "439.6",
+        "artist_genre": "deep techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/leather/510581204?i=510581236&uo=4",
+        "source_url": "https://music.apple.com/gb/album/relict/510581204?i=510581239&uo=4",
+        "recording_id": "apple_music:510581239",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deep_techno",
+        "artist": "Shifted",
+        "song": "Relict",
+        "recordingUrl": "https://music.apple.com/gb/album/relict/510581204?i=510581239&uo=4",
+        "recordingId": "apple_music:510581239",
+        "provider": "apple_music",
+        "appleTrackId": "510581239",
+        "releaseTitle": "Crossed Paths",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/aa/66/de/aa66dea7-7601-c2e7-1854-ab6be772dd86/mzaf_9106190584374848940.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/leather/510581204?i=510581236&uo=4",
+        "evidenceLabel": "Crossed Paths",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "510581204",
+        "appleArtistId": "413467439",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/relict/510581204",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Shifted"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:16:49.036Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/aa/66/de/aa66dea7-7601-c2e7-1854-ab6be772dd86/mzaf_9106190584374848940.plus.aac.p.m4a",
+          "sha256": "4b177fb1b3289afd791dd9eea7906daed7213f3b682f944af8527695fc5faf35",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ff33f9e7a04c48c62250174fb0a8089f98f3c22bcda5b43985abd8d87b6bb964",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2461768709816856,
+          "checkedAt": "2026-12-18T05:16:49.036Z",
+          "recordingId": "apple_music:510581239",
+          "artist": "Shifted",
+          "song": "Relict",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/aa/66/de/aa66dea7-7601-c2e7-1854-ab6be772dd86/mzaf_9106190584374848940.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a0f68a4844b587f1e45d8e07124b854bf948e2aee8312376761ad35f7c010d6c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "3d04fac2785317be4fa96e3d0143b4129352ff080eabc2d2af3d7036150a4bc5",
+        "anchorRecordingId": "apple_music:510581236",
+        "anchorArtistName": "Shifted",
+        "anchorTrackName": "Leather"
+      }
+    },
+    {
+      "row": {
+        "style": "deep_techno",
+        "artist": "Shifted",
+        "song": "Lexis",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f3/69/39/f36939b8-36f3-33d3-b432-71f2a9f8e282/mzaf_11575821628728261784.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/12/02/45/120245c3-e6cb-071e-00da-20480dce89fa/5414165051121.jpg/600x600bb.jpg",
+        "release_date": "2012-04-16",
+        "duration_sec": "388.653",
+        "artist_genre": "deep techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/leather/510581204?i=510581236&uo=4",
+        "source_url": "https://music.apple.com/gb/album/lexis/510581204?i=510581240&uo=4",
+        "recording_id": "apple_music:510581240",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deep_techno",
+        "artist": "Shifted",
+        "song": "Lexis",
+        "recordingUrl": "https://music.apple.com/gb/album/lexis/510581204?i=510581240&uo=4",
+        "recordingId": "apple_music:510581240",
+        "provider": "apple_music",
+        "appleTrackId": "510581240",
+        "releaseTitle": "Crossed Paths",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f3/69/39/f36939b8-36f3-33d3-b432-71f2a9f8e282/mzaf_11575821628728261784.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/leather/510581204?i=510581236&uo=4",
+        "evidenceLabel": "Crossed Paths",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "510581204",
+        "appleArtistId": "413467439",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/lexis/510581204",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Shifted"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:18:12.142Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f3/69/39/f36939b8-36f3-33d3-b432-71f2a9f8e282/mzaf_11575821628728261784.plus.aac.p.m4a",
+          "sha256": "81a18dbc6c19bae834938b4fc3d58d99e1939d25225748a99bfb418b7b4b5499",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ff33f9e7a04c48c62250174fb0a8089f98f3c22bcda5b43985abd8d87b6bb964",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2717189539870537,
+          "checkedAt": "2026-12-18T05:18:12.142Z",
+          "recordingId": "apple_music:510581240",
+          "artist": "Shifted",
+          "song": "Lexis",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f3/69/39/f36939b8-36f3-33d3-b432-71f2a9f8e282/mzaf_11575821628728261784.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1211c01a5cdafbf61acab0c5cce57a3d3b1af48f2ea6fd2d21e22e6e37bb5e2e",
+          "playbackRate": 3
+        },
+        "metadataSha256": "3d04fac2785317be4fa96e3d0143b4129352ff080eabc2d2af3d7036150a4bc5",
+        "anchorRecordingId": "apple_music:510581236",
+        "anchorArtistName": "Shifted",
+        "anchorTrackName": "Leather"
+      }
+    },
+    {
+      "row": {
+        "style": "deep_techno",
+        "artist": "Shifted",
+        "song": "More Static",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/3a/76/16/3a7616e5-7aa4-c624-f0d1-3927474a4a0b/mzaf_16634814543316068667.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/12/02/45/120245c3-e6cb-071e-00da-20480dce89fa/5414165051121.jpg/600x600bb.jpg",
+        "release_date": "2012-04-16",
+        "duration_sec": "480.787",
+        "artist_genre": "deep techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/leather/510581204?i=510581236&uo=4",
+        "source_url": "https://music.apple.com/gb/album/more-static/510581204?i=510581241&uo=4",
+        "recording_id": "apple_music:510581241",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deep_techno",
+        "artist": "Shifted",
+        "song": "More Static",
+        "recordingUrl": "https://music.apple.com/gb/album/more-static/510581204?i=510581241&uo=4",
+        "recordingId": "apple_music:510581241",
+        "provider": "apple_music",
+        "appleTrackId": "510581241",
+        "releaseTitle": "Crossed Paths",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/3a/76/16/3a7616e5-7aa4-c624-f0d1-3927474a4a0b/mzaf_16634814543316068667.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/leather/510581204?i=510581236&uo=4",
+        "evidenceLabel": "Crossed Paths",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "510581204",
+        "appleArtistId": "413467439",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/more-static/510581204",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Shifted"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:19:07.886Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/3a/76/16/3a7616e5-7aa4-c624-f0d1-3927474a4a0b/mzaf_16634814543316068667.plus.aac.p.m4a",
+          "sha256": "d251b15ae16ed10876cfc97079170770734b78030050a33e3f4cbd8d4c567fd6",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ff33f9e7a04c48c62250174fb0a8089f98f3c22bcda5b43985abd8d87b6bb964",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1766276660144848,
+          "checkedAt": "2026-12-18T05:19:07.886Z",
+          "recordingId": "apple_music:510581241",
+          "artist": "Shifted",
+          "song": "More Static",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/3a/76/16/3a7616e5-7aa4-c624-f0d1-3927474a4a0b/mzaf_16634814543316068667.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5d26640c05715b05c9a9b0f22d1dfddd2ba4ae0f5ca83c53bb48632682e3a678",
+          "playbackRate": 3
+        },
+        "metadataSha256": "3d04fac2785317be4fa96e3d0143b4129352ff080eabc2d2af3d7036150a4bc5",
+        "anchorRecordingId": "apple_music:510581236",
+        "anchorArtistName": "Shifted",
+        "anchorTrackName": "Leather"
+      }
+    },
+    {
+      "row": {
+        "style": "deep_techno",
+        "artist": "Shifted",
+        "song": "Disconnected",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/7f/9f/b2/7f9fb2c5-ac67-0ad4-4dc9-9909a5065837/mzaf_8984709091334521976.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/12/02/45/120245c3-e6cb-071e-00da-20480dce89fa/5414165051121.jpg/600x600bb.jpg",
+        "release_date": "2012-04-16",
+        "duration_sec": "173.853",
+        "artist_genre": "deep techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/leather/510581204?i=510581236&uo=4",
+        "source_url": "https://music.apple.com/gb/album/disconnected/510581204?i=510581242&uo=4",
+        "recording_id": "apple_music:510581242",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deep_techno",
+        "artist": "Shifted",
+        "song": "Disconnected",
+        "recordingUrl": "https://music.apple.com/gb/album/disconnected/510581204?i=510581242&uo=4",
+        "recordingId": "apple_music:510581242",
+        "provider": "apple_music",
+        "appleTrackId": "510581242",
+        "releaseTitle": "Crossed Paths",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/7f/9f/b2/7f9fb2c5-ac67-0ad4-4dc9-9909a5065837/mzaf_8984709091334521976.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/leather/510581204?i=510581236&uo=4",
+        "evidenceLabel": "Crossed Paths",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "510581204",
+        "appleArtistId": "413467439",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/disconnected/510581204",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Shifted"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:19:44.909Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/7f/9f/b2/7f9fb2c5-ac67-0ad4-4dc9-9909a5065837/mzaf_8984709091334521976.plus.aac.p.m4a",
+          "sha256": "5a4fb9aa1fec35aa0b2bc265a89c1adb5aeea62e7ee22294b9155f5c6ee71710",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ff33f9e7a04c48c62250174fb0a8089f98f3c22bcda5b43985abd8d87b6bb964",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1104627639992866,
+          "checkedAt": "2026-12-18T05:19:44.909Z",
+          "recordingId": "apple_music:510581242",
+          "artist": "Shifted",
+          "song": "Disconnected",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/7f/9f/b2/7f9fb2c5-ac67-0ad4-4dc9-9909a5065837/mzaf_8984709091334521976.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d1c6f00e3f6d25f6d6a92345ac6142fbc14ed4b23e29621e1968a8267455a4cc",
+          "playbackRate": 3
+        },
+        "metadataSha256": "3d04fac2785317be4fa96e3d0143b4129352ff080eabc2d2af3d7036150a4bc5",
+        "anchorRecordingId": "apple_music:510581236",
+        "anchorArtistName": "Shifted",
+        "anchorTrackName": "Leather"
       }
     }
   ],

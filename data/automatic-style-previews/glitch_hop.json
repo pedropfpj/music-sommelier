@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "glitch_hop",
-  "checkedAt": "2026-12-18T03:22:14.044Z",
+  "checkedAt": "2026-12-18T05:19:41.343Z",
   "records": [
     {
       "row": {
@@ -2100,6 +2100,2214 @@
         "anchorRecordingId": "apple_music:367738907",
         "anchorArtistName": "The Glitch Mob",
         "anchorTrackName": "Fortune Days"
+      }
+    },
+    {
+      "row": {
+        "style": "glitch_hop",
+        "artist": "Opiuo",
+        "song": "Huxley Hustle",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/cf/76/89/cf768934-3695-79ac-2f9c-771afdbf607e/mzaf_2995624575449847625.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/2b/92/e4/2b92e4c6-a313-6647-a359-4fbdcc779c85/190374664349.jpg/600x600bb.jpg",
+        "release_date": "2016-06-03",
+        "duration_sec": "342.857",
+        "artist_genre": "glitch hop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/flanjitsu/1105899773?i=1105899909&uo=4",
+        "source_url": "https://music.apple.com/gb/album/huxley-hustle/1105899773?i=1105899893&uo=4",
+        "recording_id": "apple_music:1105899893",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "glitch_hop",
+        "artist": "Opiuo",
+        "song": "Huxley Hustle",
+        "recordingUrl": "https://music.apple.com/gb/album/huxley-hustle/1105899773?i=1105899893&uo=4",
+        "recordingId": "apple_music:1105899893",
+        "provider": "apple_music",
+        "appleTrackId": "1105899893",
+        "releaseTitle": "Omniversal",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/cf/76/89/cf768934-3695-79ac-2f9c-771afdbf607e/mzaf_2995624575449847625.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/flanjitsu/1105899773?i=1105899909&uo=4",
+        "evidenceLabel": "Omniversal",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1105899773",
+        "appleArtistId": "350121467",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/huxley-hustle/1105899773",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Opiuo"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:09:16.845Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/cf/76/89/cf768934-3695-79ac-2f9c-771afdbf607e/mzaf_2995624575449847625.plus.aac.p.m4a",
+          "sha256": "2a6fa0dc2d3c74209e14b59dc97db93245dc4a9a3d632c116bfbf40159f0854f",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "060200750eb619472e47423c151026f504b692484d7750c543576b57d98762f3",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.187306701997465,
+          "checkedAt": "2026-12-18T05:09:16.845Z",
+          "recordingId": "apple_music:1105899893",
+          "artist": "Opiuo",
+          "song": "Huxley Hustle",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/cf/76/89/cf768934-3695-79ac-2f9c-771afdbf607e/mzaf_2995624575449847625.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6855b240493d36464f1501ffd79ee945870cf8a0a0168f5516dbb1864dc481bb",
+          "playbackRate": 3
+        },
+        "metadataSha256": "63c9d974526b6d0707132ecde86e7325e12fd4cdf31688ccc2af3d61e51ff70d",
+        "anchorRecordingId": "apple_music:1105899909",
+        "anchorArtistName": "Opiuo",
+        "anchorTrackName": "Flanjitsu"
+      }
+    },
+    {
+      "row": {
+        "style": "glitch_hop",
+        "artist": "Opiuo",
+        "song": "Waxomole",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a1/1a/d2/a11ad2c5-13e1-5d4a-f4e4-200619283721/mzaf_11688897328783438132.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/2b/92/e4/2b92e4c6-a313-6647-a359-4fbdcc779c85/190374664349.jpg/600x600bb.jpg",
+        "release_date": "2016-06-03",
+        "duration_sec": "297.273",
+        "artist_genre": "glitch hop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/flanjitsu/1105899773?i=1105899909&uo=4",
+        "source_url": "https://music.apple.com/gb/album/waxomole/1105899773?i=1105899906&uo=4",
+        "recording_id": "apple_music:1105899906",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "glitch_hop",
+        "artist": "Opiuo",
+        "song": "Waxomole",
+        "recordingUrl": "https://music.apple.com/gb/album/waxomole/1105899773?i=1105899906&uo=4",
+        "recordingId": "apple_music:1105899906",
+        "provider": "apple_music",
+        "appleTrackId": "1105899906",
+        "releaseTitle": "Omniversal",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a1/1a/d2/a11ad2c5-13e1-5d4a-f4e4-200619283721/mzaf_11688897328783438132.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/flanjitsu/1105899773?i=1105899909&uo=4",
+        "evidenceLabel": "Omniversal",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1105899773",
+        "appleArtistId": "350121467",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/waxomole/1105899773",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Opiuo"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:16:36.349Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a1/1a/d2/a11ad2c5-13e1-5d4a-f4e4-200619283721/mzaf_11688897328783438132.plus.aac.p.m4a",
+          "sha256": "e5776cf9445031e34537e7d8c3c087cef1fd8fa5e5bf1816a23534715e6035ab",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "060200750eb619472e47423c151026f504b692484d7750c543576b57d98762f3",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1904521739936826,
+          "checkedAt": "2026-12-18T05:16:36.349Z",
+          "recordingId": "apple_music:1105899906",
+          "artist": "Opiuo",
+          "song": "Waxomole",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a1/1a/d2/a11ad2c5-13e1-5d4a-f4e4-200619283721/mzaf_11688897328783438132.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d7c8c0ff728609238ec49c547569e81498b38050378cec1c7f308f27ef50e8af",
+          "playbackRate": 3
+        },
+        "metadataSha256": "63c9d974526b6d0707132ecde86e7325e12fd4cdf31688ccc2af3d61e51ff70d",
+        "anchorRecordingId": "apple_music:1105899909",
+        "anchorArtistName": "Opiuo",
+        "anchorTrackName": "Flanjitsu"
+      }
+    },
+    {
+      "row": {
+        "style": "glitch_hop",
+        "artist": "Opiuo",
+        "song": "The Pepper",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4c/7f/0c/4c7f0c6f-3b2a-0b7a-be5b-6a3bdb937005/mzaf_6081606770895298185.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/2b/92/e4/2b92e4c6-a313-6647-a359-4fbdcc779c85/190374664349.jpg/600x600bb.jpg",
+        "release_date": "2016-06-03",
+        "duration_sec": "270.826",
+        "artist_genre": "glitch hop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/flanjitsu/1105899773?i=1105899909&uo=4",
+        "source_url": "https://music.apple.com/gb/album/the-pepper/1105899773?i=1105900201&uo=4",
+        "recording_id": "apple_music:1105900201",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "glitch_hop",
+        "artist": "Opiuo",
+        "song": "The Pepper",
+        "recordingUrl": "https://music.apple.com/gb/album/the-pepper/1105899773?i=1105900201&uo=4",
+        "recordingId": "apple_music:1105900201",
+        "provider": "apple_music",
+        "appleTrackId": "1105900201",
+        "releaseTitle": "Omniversal",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4c/7f/0c/4c7f0c6f-3b2a-0b7a-be5b-6a3bdb937005/mzaf_6081606770895298185.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/flanjitsu/1105899773?i=1105899909&uo=4",
+        "evidenceLabel": "Omniversal",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1105899773",
+        "appleArtistId": "350121467",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/the-pepper/1105899773",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Opiuo"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:18:58.360Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4c/7f/0c/4c7f0c6f-3b2a-0b7a-be5b-6a3bdb937005/mzaf_6081606770895298185.plus.aac.p.m4a",
+          "sha256": "ec5c71e47fbb61a15798f491cc8eea8142465da0ad3ce4bb2f57a1aeceea32fc",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "060200750eb619472e47423c151026f504b692484d7750c543576b57d98762f3",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1807993109766786,
+          "checkedAt": "2026-12-18T05:18:58.360Z",
+          "recordingId": "apple_music:1105900201",
+          "artist": "Opiuo",
+          "song": "The Pepper",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4c/7f/0c/4c7f0c6f-3b2a-0b7a-be5b-6a3bdb937005/mzaf_6081606770895298185.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a9dcfce0372ac5139c431c5c4fc39c718c6327087237a3931e6ad60540c0e3e9",
+          "playbackRate": 3
+        },
+        "metadataSha256": "63c9d974526b6d0707132ecde86e7325e12fd4cdf31688ccc2af3d61e51ff70d",
+        "anchorRecordingId": "apple_music:1105899909",
+        "anchorArtistName": "Opiuo",
+        "anchorTrackName": "Flanjitsu"
+      }
+    },
+    {
+      "row": {
+        "style": "glitch_hop",
+        "artist": "Opiuo",
+        "song": "Spuzzle Bucket",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fc/27/c9/fc27c961-80d4-3259-12df-ee04a0176b0d/mzaf_5428586713310845086.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music18/v4/69/69/a3/6969a3f8-ca94-c03c-2765-ca2ed1d729f9/190374693059.jpg/600x600bb.jpg",
+        "release_date": "2014-03-21",
+        "duration_sec": "254.587",
+        "artist_genre": "glitch hop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/snorkle/1112610635?i=1112610715&uo=4",
+        "source_url": "https://music.apple.com/gb/album/spuzzle-bucket/1112610635?i=1112611080&uo=4",
+        "recording_id": "apple_music:1112611080",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "glitch_hop",
+        "artist": "Opiuo",
+        "song": "Spuzzle Bucket",
+        "recordingUrl": "https://music.apple.com/gb/album/spuzzle-bucket/1112610635?i=1112611080&uo=4",
+        "recordingId": "apple_music:1112611080",
+        "provider": "apple_music",
+        "appleTrackId": "1112611080",
+        "releaseTitle": "Meraki",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fc/27/c9/fc27c961-80d4-3259-12df-ee04a0176b0d/mzaf_5428586713310845086.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/snorkle/1112610635?i=1112610715&uo=4",
+        "evidenceLabel": "Meraki",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1112610635",
+        "appleArtistId": "350121467",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/spuzzle-bucket/1112610635",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Opiuo"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:34:10.023Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fc/27/c9/fc27c961-80d4-3259-12df-ee04a0176b0d/mzaf_5428586713310845086.plus.aac.p.m4a",
+          "sha256": "7099b07b49c581d84064fa571d2aea2ac2acf689300a67d6b493cd1cd0a8d024",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "70530fed2a93240a0310524e053ecaefeb28347a5e2c954d2e4d3e0f761886e5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1393004239993725,
+          "checkedAt": "2026-12-18T04:34:10.023Z",
+          "recordingId": "apple_music:1112611080",
+          "artist": "Opiuo",
+          "song": "Spuzzle Bucket",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fc/27/c9/fc27c961-80d4-3259-12df-ee04a0176b0d/mzaf_5428586713310845086.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "990d990bd326d99d253602ae33bda8d2b6bc93522f40a76e03a51ddda91d85a7",
+          "playbackRate": 3
+        },
+        "metadataSha256": "63c9d974526b6d0707132ecde86e7325e12fd4cdf31688ccc2af3d61e51ff70d",
+        "anchorRecordingId": "apple_music:1112610715",
+        "anchorArtistName": "Opiuo",
+        "anchorTrackName": "Snorkle"
+      }
+    },
+    {
+      "row": {
+        "style": "glitch_hop",
+        "artist": "Opiuo",
+        "song": "Misty Digit",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4a/d1/85/4ad1857a-5091-9a66-af28-f4bad930d151/mzaf_13482024538114425581.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music18/v4/69/69/a3/6969a3f8-ca94-c03c-2765-ca2ed1d729f9/190374693059.jpg/600x600bb.jpg",
+        "release_date": "2014-03-21",
+        "duration_sec": "243.253",
+        "artist_genre": "glitch hop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/snorkle/1112610635?i=1112610715&uo=4",
+        "source_url": "https://music.apple.com/gb/album/misty-digit/1112610635?i=1112611083&uo=4",
+        "recording_id": "apple_music:1112611083",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "glitch_hop",
+        "artist": "Opiuo",
+        "song": "Misty Digit",
+        "recordingUrl": "https://music.apple.com/gb/album/misty-digit/1112610635?i=1112611083&uo=4",
+        "recordingId": "apple_music:1112611083",
+        "provider": "apple_music",
+        "appleTrackId": "1112611083",
+        "releaseTitle": "Meraki",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4a/d1/85/4ad1857a-5091-9a66-af28-f4bad930d151/mzaf_13482024538114425581.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/snorkle/1112610635?i=1112610715&uo=4",
+        "evidenceLabel": "Meraki",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1112610635",
+        "appleArtistId": "350121467",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/misty-digit/1112610635",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Opiuo"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:12.114Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4a/d1/85/4ad1857a-5091-9a66-af28-f4bad930d151/mzaf_13482024538114425581.plus.aac.p.m4a",
+          "sha256": "dad0c2bc6b4b34246eceeab82178f5ef6daa51d3ca48da42a7d688442629cf05",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "70530fed2a93240a0310524e053ecaefeb28347a5e2c954d2e4d3e0f761886e5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2502319129943347,
+          "checkedAt": "2026-12-18T05:01:12.114Z",
+          "recordingId": "apple_music:1112611083",
+          "artist": "Opiuo",
+          "song": "Misty Digit",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4a/d1/85/4ad1857a-5091-9a66-af28-f4bad930d151/mzaf_13482024538114425581.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b2ab7d499d474b1875a617d0792c147894409d9607ae6dbc90caaed5abc945a7",
+          "playbackRate": 3
+        },
+        "metadataSha256": "63c9d974526b6d0707132ecde86e7325e12fd4cdf31688ccc2af3d61e51ff70d",
+        "anchorRecordingId": "apple_music:1112610715",
+        "anchorArtistName": "Opiuo",
+        "anchorTrackName": "Snorkle"
+      }
+    },
+    {
+      "row": {
+        "style": "glitch_hop",
+        "artist": "Opiuo",
+        "song": "It Was",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/97/ca/53/97ca53e7-47e0-99ef-0311-61dac4bac6d8/mzaf_7077426689563635745.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music18/v4/69/69/a3/6969a3f8-ca94-c03c-2765-ca2ed1d729f9/190374693059.jpg/600x600bb.jpg",
+        "release_date": "2014-03-21",
+        "duration_sec": "164.573",
+        "artist_genre": "glitch hop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/snorkle/1112610635?i=1112610715&uo=4",
+        "source_url": "https://music.apple.com/gb/album/it-was/1112610635?i=1112611108&uo=4",
+        "recording_id": "apple_music:1112611108",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "glitch_hop",
+        "artist": "Opiuo",
+        "song": "It Was",
+        "recordingUrl": "https://music.apple.com/gb/album/it-was/1112610635?i=1112611108&uo=4",
+        "recordingId": "apple_music:1112611108",
+        "provider": "apple_music",
+        "appleTrackId": "1112611108",
+        "releaseTitle": "Meraki",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/97/ca/53/97ca53e7-47e0-99ef-0311-61dac4bac6d8/mzaf_7077426689563635745.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/snorkle/1112610635?i=1112610715&uo=4",
+        "evidenceLabel": "Meraki",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1112610635",
+        "appleArtistId": "350121467",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/it-was/1112610635",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Opiuo"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:11.992Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/97/ca/53/97ca53e7-47e0-99ef-0311-61dac4bac6d8/mzaf_7077426689563635745.plus.aac.p.m4a",
+          "sha256": "be82fd5f22216b1859596fdcced359a7cbb37e53ca645efa79cac55d1834cf8e",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "70530fed2a93240a0310524e053ecaefeb28347a5e2c954d2e4d3e0f761886e5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3203232669963643,
+          "checkedAt": "2026-12-18T05:05:11.992Z",
+          "recordingId": "apple_music:1112611108",
+          "artist": "Opiuo",
+          "song": "It Was",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/97/ca/53/97ca53e7-47e0-99ef-0311-61dac4bac6d8/mzaf_7077426689563635745.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "306df0b8f78836530226036da148c7ca133525f292a4373706534ac84df1ead6",
+          "playbackRate": 3
+        },
+        "metadataSha256": "63c9d974526b6d0707132ecde86e7325e12fd4cdf31688ccc2af3d61e51ff70d",
+        "anchorRecordingId": "apple_music:1112610715",
+        "anchorArtistName": "Opiuo",
+        "anchorTrackName": "Snorkle"
+      }
+    },
+    {
+      "row": {
+        "style": "glitch_hop",
+        "artist": "Opiuo",
+        "song": "Robo Booty",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/23/4a/8e/234a8e66-6fdd-7e5d-6e05-07094136be10/mzaf_946302607768128482.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/02/71/af/0271afda-33d0-2b14-cdf9-7877671efd4a/881034525642.jpg/600x600bb.jpg",
+        "release_date": "2010-07-01",
+        "duration_sec": "278.4",
+        "artist_genre": "glitch hop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/off-chops-feat-jess-chambers/1195487229?i=1195487380&uo=4",
+        "source_url": "https://music.apple.com/gb/album/robo-booty/1195487229?i=1195487288&uo=4",
+        "recording_id": "apple_music:1195487288",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "glitch_hop",
+        "artist": "Opiuo",
+        "song": "Robo Booty",
+        "recordingUrl": "https://music.apple.com/gb/album/robo-booty/1195487229?i=1195487288&uo=4",
+        "recordingId": "apple_music:1195487288",
+        "provider": "apple_music",
+        "appleTrackId": "1195487288",
+        "releaseTitle": "Slurp and Giggle",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/23/4a/8e/234a8e66-6fdd-7e5d-6e05-07094136be10/mzaf_946302607768128482.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/off-chops-feat-jess-chambers/1195487229?i=1195487380&uo=4",
+        "evidenceLabel": "Slurp and Giggle",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1195487229",
+        "appleArtistId": "350121467",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/robo-booty/1195487229",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Opiuo"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:12.587Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/23/4a/8e/234a8e66-6fdd-7e5d-6e05-07094136be10/mzaf_946302607768128482.plus.aac.p.m4a",
+          "sha256": "ceefa2fa9fa6d9be5ab286d4150a11a8706ff34ccfe1f5314b1c77635b141be9",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4ecfdcdbf0b18630b1ede4c43414e3993275f2631295ce991bc1ab2bde656185",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2618855870377836,
+          "checkedAt": "2026-12-18T05:13:12.587Z",
+          "recordingId": "apple_music:1195487288",
+          "artist": "Opiuo",
+          "song": "Robo Booty",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/23/4a/8e/234a8e66-6fdd-7e5d-6e05-07094136be10/mzaf_946302607768128482.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2b9d604e75b8b5838cc14e1966e52ea86b9f59448dea43c6296887410d50c145",
+          "playbackRate": 3
+        },
+        "metadataSha256": "63c9d974526b6d0707132ecde86e7325e12fd4cdf31688ccc2af3d61e51ff70d",
+        "anchorRecordingId": "apple_music:1195487380",
+        "anchorArtistName": "Opiuo",
+        "anchorTrackName": "Off Chops"
+      }
+    },
+    {
+      "row": {
+        "style": "glitch_hop",
+        "artist": "Opiuo",
+        "song": "Creamy Taco",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/3d/bd/85/3dbd85e9-61a9-a2f0-2bee-a3e1cf1e650c/mzaf_15983225975895711335.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/02/71/af/0271afda-33d0-2b14-cdf9-7877671efd4a/881034525642.jpg/600x600bb.jpg",
+        "release_date": "2010-07-01",
+        "duration_sec": "319.2",
+        "artist_genre": "glitch hop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/off-chops-feat-jess-chambers/1195487229?i=1195487380&uo=4",
+        "source_url": "https://music.apple.com/gb/album/creamy-taco/1195487229?i=1195487290&uo=4",
+        "recording_id": "apple_music:1195487290",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "glitch_hop",
+        "artist": "Opiuo",
+        "song": "Creamy Taco",
+        "recordingUrl": "https://music.apple.com/gb/album/creamy-taco/1195487229?i=1195487290&uo=4",
+        "recordingId": "apple_music:1195487290",
+        "provider": "apple_music",
+        "appleTrackId": "1195487290",
+        "releaseTitle": "Slurp and Giggle",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/3d/bd/85/3dbd85e9-61a9-a2f0-2bee-a3e1cf1e650c/mzaf_15983225975895711335.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/off-chops-feat-jess-chambers/1195487229?i=1195487380&uo=4",
+        "evidenceLabel": "Slurp and Giggle",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1195487229",
+        "appleArtistId": "350121467",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/creamy-taco/1195487229",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Opiuo"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:15:02.196Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/3d/bd/85/3dbd85e9-61a9-a2f0-2bee-a3e1cf1e650c/mzaf_15983225975895711335.plus.aac.p.m4a",
+          "sha256": "f888b6eac0d88af8fdc0d23efc29b5ff12be3daea911200f3da036f70bf65afb",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4ecfdcdbf0b18630b1ede4c43414e3993275f2631295ce991bc1ab2bde656185",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1025316299719012,
+          "checkedAt": "2026-12-18T05:15:02.196Z",
+          "recordingId": "apple_music:1195487290",
+          "artist": "Opiuo",
+          "song": "Creamy Taco",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/3d/bd/85/3dbd85e9-61a9-a2f0-2bee-a3e1cf1e650c/mzaf_15983225975895711335.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "53e574c359d1707b5f809e1b19f74499ba964362f55a9fdc712d043c91b4ade3",
+          "playbackRate": 3
+        },
+        "metadataSha256": "63c9d974526b6d0707132ecde86e7325e12fd4cdf31688ccc2af3d61e51ff70d",
+        "anchorRecordingId": "apple_music:1195487380",
+        "anchorArtistName": "Opiuo",
+        "anchorTrackName": "Off Chops"
+      }
+    },
+    {
+      "row": {
+        "style": "glitch_hop",
+        "artist": "Opiuo",
+        "song": "Tender Wrinkle",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/df/1e/5c/df1e5c00-e021-2b44-f407-ed1d7ff51578/mzaf_5121934620188869527.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/02/71/af/0271afda-33d0-2b14-cdf9-7877671efd4a/881034525642.jpg/600x600bb.jpg",
+        "release_date": "2010-07-01",
+        "duration_sec": "330.857",
+        "artist_genre": "glitch hop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/off-chops-feat-jess-chambers/1195487229?i=1195487380&uo=4",
+        "source_url": "https://music.apple.com/gb/album/tender-wrinkle/1195487229?i=1195487401&uo=4",
+        "recording_id": "apple_music:1195487401",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "glitch_hop",
+        "artist": "Opiuo",
+        "song": "Tender Wrinkle",
+        "recordingUrl": "https://music.apple.com/gb/album/tender-wrinkle/1195487229?i=1195487401&uo=4",
+        "recordingId": "apple_music:1195487401",
+        "provider": "apple_music",
+        "appleTrackId": "1195487401",
+        "releaseTitle": "Slurp and Giggle",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/df/1e/5c/df1e5c00-e021-2b44-f407-ed1d7ff51578/mzaf_5121934620188869527.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/off-chops-feat-jess-chambers/1195487229?i=1195487380&uo=4",
+        "evidenceLabel": "Slurp and Giggle",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1195487229",
+        "appleArtistId": "350121467",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/tender-wrinkle/1195487229",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Opiuo"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:18:05.439Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/df/1e/5c/df1e5c00-e021-2b44-f407-ed1d7ff51578/mzaf_5121934620188869527.plus.aac.p.m4a",
+          "sha256": "8b4bf5bc2235903eedeeb430c79406d13906ed9eff6eddc9f8b1d70334684161",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4ecfdcdbf0b18630b1ede4c43414e3993275f2631295ce991bc1ab2bde656185",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3924120560179496,
+          "checkedAt": "2026-12-18T05:18:05.439Z",
+          "recordingId": "apple_music:1195487401",
+          "artist": "Opiuo",
+          "song": "Tender Wrinkle",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/df/1e/5c/df1e5c00-e021-2b44-f407-ed1d7ff51578/mzaf_5121934620188869527.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "346e32eab12b0f5e3e9591b661d8094e4b82dda4d6c0b5ba962a02ff38ddb1da",
+          "playbackRate": 3
+        },
+        "metadataSha256": "63c9d974526b6d0707132ecde86e7325e12fd4cdf31688ccc2af3d61e51ff70d",
+        "anchorRecordingId": "apple_music:1195487380",
+        "anchorArtistName": "Opiuo",
+        "anchorTrackName": "Off Chops"
+      }
+    },
+    {
+      "row": {
+        "style": "glitch_hop",
+        "artist": "Opiuo",
+        "song": "Patchouli Dump Truck",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/d6/cf/84/d6cf84b9-c92d-8feb-a924-2db41f44df76/mzaf_13210038189654444536.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/02/71/af/0271afda-33d0-2b14-cdf9-7877671efd4a/881034525642.jpg/600x600bb.jpg",
+        "release_date": "2010-07-01",
+        "duration_sec": "309.6",
+        "artist_genre": "glitch hop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/off-chops-feat-jess-chambers/1195487229?i=1195487380&uo=4",
+        "source_url": "https://music.apple.com/gb/album/patchouli-dump-truck/1195487229?i=1195487403&uo=4",
+        "recording_id": "apple_music:1195487403",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "glitch_hop",
+        "artist": "Opiuo",
+        "song": "Patchouli Dump Truck",
+        "recordingUrl": "https://music.apple.com/gb/album/patchouli-dump-truck/1195487229?i=1195487403&uo=4",
+        "recordingId": "apple_music:1195487403",
+        "provider": "apple_music",
+        "appleTrackId": "1195487403",
+        "releaseTitle": "Slurp and Giggle",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/d6/cf/84/d6cf84b9-c92d-8feb-a924-2db41f44df76/mzaf_13210038189654444536.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/off-chops-feat-jess-chambers/1195487229?i=1195487380&uo=4",
+        "evidenceLabel": "Slurp and Giggle",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1195487229",
+        "appleArtistId": "350121467",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/patchouli-dump-truck/1195487229",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Opiuo"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:19:41.343Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/d6/cf/84/d6cf84b9-c92d-8feb-a924-2db41f44df76/mzaf_13210038189654444536.plus.aac.p.m4a",
+          "sha256": "62b950bc2b86f6a02bfee50ec1ba0222dafb4f64b8d3cff79048e919a7b21b26",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4ecfdcdbf0b18630b1ede4c43414e3993275f2631295ce991bc1ab2bde656185",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2080476970089595,
+          "checkedAt": "2026-12-18T05:19:41.343Z",
+          "recordingId": "apple_music:1195487403",
+          "artist": "Opiuo",
+          "song": "Patchouli Dump Truck",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/d6/cf/84/d6cf84b9-c92d-8feb-a924-2db41f44df76/mzaf_13210038189654444536.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "016aba4565e1feb26c6ab92e55e979ad00d43215a2c3550e443a1ad651174fb9",
+          "playbackRate": 3
+        },
+        "metadataSha256": "63c9d974526b6d0707132ecde86e7325e12fd4cdf31688ccc2af3d61e51ff70d",
+        "anchorRecordingId": "apple_music:1195487380",
+        "anchorArtistName": "Opiuo",
+        "anchorTrackName": "Off Chops"
+      }
+    },
+    {
+      "row": {
+        "style": "glitch_hop",
+        "artist": "The Glitch Mob",
+        "song": "Come Closer",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0a/72/28/0a722880-dc98-e659-96ca-1e523fb51249/mzaf_16442984899959006962.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ab/a0/7a/aba07a7d-463c-b706-70ab-a00b5fb55e13/192562994054.jpg/600x600bb.jpg",
+        "release_date": "2018-05-04",
+        "duration_sec": "326.429",
+        "artist_genre": "glitch hop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/way-out-is-in/1437391370?i=1437391535&uo=4",
+        "source_url": "https://music.apple.com/gb/album/come-closer/1437391370?i=1437391380&uo=4",
+        "recording_id": "apple_music:1437391380",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "glitch_hop",
+        "artist": "The Glitch Mob",
+        "song": "Come Closer",
+        "recordingUrl": "https://music.apple.com/gb/album/come-closer/1437391370?i=1437391380&uo=4",
+        "recordingId": "apple_music:1437391380",
+        "provider": "apple_music",
+        "appleTrackId": "1437391380",
+        "releaseTitle": "See Without Eyes (Deluxe)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0a/72/28/0a722880-dc98-e659-96ca-1e523fb51249/mzaf_16442984899959006962.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/way-out-is-in/1437391370?i=1437391535&uo=4",
+        "evidenceLabel": "See Without Eyes (Deluxe)",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1437391370",
+        "appleArtistId": "314913876",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/come-closer/1437391370",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "The Glitch Mob"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:14:53.931Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0a/72/28/0a722880-dc98-e659-96ca-1e523fb51249/mzaf_16442984899959006962.plus.aac.p.m4a",
+          "sha256": "9b140dbfa27251af09962493379fd876375a338ec4669d63c67b13e1a4d9c1b0",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3e1a53371eda0396cb3ed207aea612eda22e04ca05a5828ef50912f46298c9db",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.168749728985802,
+          "checkedAt": "2026-12-18T05:14:53.931Z",
+          "recordingId": "apple_music:1437391380",
+          "artist": "The Glitch Mob",
+          "song": "Come Closer",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0a/72/28/0a722880-dc98-e659-96ca-1e523fb51249/mzaf_16442984899959006962.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c1709488a0ba0dad26412973e1ab5bbe2339bf92f459aacc9a0fba06dd615b3e",
+          "playbackRate": 3
+        },
+        "metadataSha256": "63c9d974526b6d0707132ecde86e7325e12fd4cdf31688ccc2af3d61e51ff70d",
+        "anchorRecordingId": "apple_music:1437391535",
+        "anchorArtistName": "The Glitch Mob",
+        "anchorTrackName": "Way out is In"
+      }
+    },
+    {
+      "row": {
+        "style": "glitch_hop",
+        "artist": "Nick Kingsley",
+        "song": "Superballz",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/26/eb/9f/26eb9fc4-b794-bc24-4033-6ffc1634994e/mzaf_13624782619559895052.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d6/12/d5/d612d519-c497-eceb-eb84-f4279a21ce63/859716388151.jpg/600x600bb.jpg",
+        "release_date": "2015-08-11",
+        "duration_sec": "158.496",
+        "artist_genre": "glitch hop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/superballz/1757913103",
+        "source_url": "https://music.apple.com/us/album/superballz/1757913103?i=1757913299&uo=4",
+        "recording_id": "apple_music:1757913299",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "glitch_hop",
+        "artist": "Nick Kingsley",
+        "song": "Superballz",
+        "recordingUrl": "https://music.apple.com/us/album/superballz/1757913103?i=1757913299&uo=4",
+        "recordingId": "apple_music:1757913299",
+        "provider": "apple_music",
+        "appleTrackId": "1757913299",
+        "releaseTitle": "Glitch Hop 2",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/26/eb/9f/26eb9fc4-b794-bc24-4033-6ffc1634994e/mzaf_13624782619559895052.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/superballz/1757913103",
+        "evidenceLabel": "Apple Music · Glitch Hop 2",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1757913103",
+        "appleArtistId": "1018346568",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/superballz/1757913103",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Nick Kingsley"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:14:02.980Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/26/eb/9f/26eb9fc4-b794-bc24-4033-6ffc1634994e/mzaf_13624782619559895052.plus.aac.p.m4a",
+          "sha256": "51a4c83b751cf6a06a8d9c96e35f332e140bfb1c7acc4e2f874c3d8b83d739f8",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ae08da65d0ed9386600ceb07eab4616ae27bb9fb078a4e4fad6eb47b94b504ed",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1233658690130692,
+          "checkedAt": "2026-12-18T05:14:02.980Z",
+          "recordingId": "apple_music:1757913299",
+          "artist": "Nick Kingsley",
+          "song": "Superballz",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/26/eb/9f/26eb9fc4-b794-bc24-4033-6ffc1634994e/mzaf_13624782619559895052.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "38e7713de6e619529e52bb1e03b1c04b25b4e6896f21fe32cfee6c55d5a33cfe",
+          "playbackRate": 3
+        },
+        "metadataSha256": "1ecdd166fc8eaccfcfe88ac6118f56827b87d13cc50cd27f1816142ff214b3c0"
+      }
+    },
+    {
+      "row": {
+        "style": "glitch_hop",
+        "artist": "James Davies",
+        "song": "Use It or Lose It",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bd/37/34/bd373484-2443-72ca-81b2-79f55622a8fe/mzaf_3129691895307589462.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d6/12/d5/d612d519-c497-eceb-eb84-f4279a21ce63/859716388151.jpg/600x600bb.jpg",
+        "release_date": "2015-08-11",
+        "duration_sec": "151.2",
+        "artist_genre": "glitch hop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/use-it-or-lose-it/1757913103",
+        "source_url": "https://music.apple.com/us/album/use-it-or-lose-it/1757913103?i=1757913416&uo=4",
+        "recording_id": "apple_music:1757913416",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "glitch_hop",
+        "artist": "James Davies",
+        "song": "Use It or Lose It",
+        "recordingUrl": "https://music.apple.com/us/album/use-it-or-lose-it/1757913103?i=1757913416&uo=4",
+        "recordingId": "apple_music:1757913416",
+        "provider": "apple_music",
+        "appleTrackId": "1757913416",
+        "releaseTitle": "Glitch Hop 2",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bd/37/34/bd373484-2443-72ca-81b2-79f55622a8fe/mzaf_3129691895307589462.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/use-it-or-lose-it/1757913103",
+        "evidenceLabel": "Apple Music · Glitch Hop 2",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1757913103",
+        "appleArtistId": "1549589175",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/use-it-or-lose-it/1757913103",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "James Davies"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:14:03.082Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bd/37/34/bd373484-2443-72ca-81b2-79f55622a8fe/mzaf_3129691895307589462.plus.aac.p.m4a",
+          "sha256": "2ad298db20487078c0d241f1ecc58499eb46ca3eb495c283867a84070079680e",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ae08da65d0ed9386600ceb07eab4616ae27bb9fb078a4e4fad6eb47b94b504ed",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1781230320161407,
+          "checkedAt": "2026-12-18T05:14:03.082Z",
+          "recordingId": "apple_music:1757913416",
+          "artist": "James Davies",
+          "song": "Use It or Lose It",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bd/37/34/bd373484-2443-72ca-81b2-79f55622a8fe/mzaf_3129691895307589462.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9d441254b40181639ef2f1b4ec6b6c7195af8335888f39d7853e38b1cffaae61",
+          "playbackRate": 3
+        },
+        "metadataSha256": "1ecdd166fc8eaccfcfe88ac6118f56827b87d13cc50cd27f1816142ff214b3c0"
+      }
+    },
+    {
+      "row": {
+        "style": "glitch_hop",
+        "artist": "Audio Android",
+        "song": "Glass Haus",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4c/a4/b6/4ca4b64c-6ad8-c8b6-6d1e-5534ca428d90/mzaf_11957294839870769681.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d6/12/d5/d612d519-c497-eceb-eb84-f4279a21ce63/859716388151.jpg/600x600bb.jpg",
+        "release_date": "2015-08-11",
+        "duration_sec": "188.011",
+        "artist_genre": "glitch hop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/glass-haus/1757913103",
+        "source_url": "https://music.apple.com/us/album/glass-haus/1757913103?i=1757914021&uo=4",
+        "recording_id": "apple_music:1757914021",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "glitch_hop",
+        "artist": "Audio Android",
+        "song": "Glass Haus",
+        "recordingUrl": "https://music.apple.com/us/album/glass-haus/1757913103?i=1757914021&uo=4",
+        "recordingId": "apple_music:1757914021",
+        "provider": "apple_music",
+        "appleTrackId": "1757914021",
+        "releaseTitle": "Glitch Hop 2",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4c/a4/b6/4ca4b64c-6ad8-c8b6-6d1e-5534ca428d90/mzaf_11957294839870769681.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/glass-haus/1757913103",
+        "evidenceLabel": "Apple Music · Glitch Hop 2",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1757913103",
+        "appleArtistId": "525029759",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/glass-haus/1757913103",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Audio Android"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:14:04.027Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4c/a4/b6/4ca4b64c-6ad8-c8b6-6d1e-5534ca428d90/mzaf_11957294839870769681.plus.aac.p.m4a",
+          "sha256": "8cded064951a838151b291e3da3b85cd5f02a4a47e6aeeafc46cdca2ba55fbc7",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ae08da65d0ed9386600ceb07eab4616ae27bb9fb078a4e4fad6eb47b94b504ed",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1949889320174325,
+          "checkedAt": "2026-12-18T05:14:04.027Z",
+          "recordingId": "apple_music:1757914021",
+          "artist": "Audio Android",
+          "song": "Glass Haus",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4c/a4/b6/4ca4b64c-6ad8-c8b6-6d1e-5534ca428d90/mzaf_11957294839870769681.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "01c145d2dea39a67fdf864040dcf2fb700bc7ae5a8acb647fb6aa823a0300b2e",
+          "playbackRate": 3
+        },
+        "metadataSha256": "1ecdd166fc8eaccfcfe88ac6118f56827b87d13cc50cd27f1816142ff214b3c0"
+      }
+    },
+    {
+      "row": {
+        "style": "glitch_hop",
+        "artist": "Skrxlla",
+        "song": "Walk in Like a Boss",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a0/f4/a1/a0f4a10c-265f-c959-52f0-6f98d606fab5/mzaf_5985608559891083493.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f4/dd/44/f4dd445e-0350-118e-d277-4d297a8c2518/859744110960.jpg/600x600bb.jpg",
+        "release_date": "2020-12-02",
+        "duration_sec": "162.276",
+        "artist_genre": "glitch hop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/walk-in-like-a-boss/1841511433",
+        "source_url": "https://music.apple.com/us/album/walk-in-like-a-boss/1841511433?i=1841511434&uo=4",
+        "recording_id": "apple_music:1841511434",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "glitch_hop",
+        "artist": "Skrxlla",
+        "song": "Walk in Like a Boss",
+        "recordingUrl": "https://music.apple.com/us/album/walk-in-like-a-boss/1841511433?i=1841511434&uo=4",
+        "recordingId": "apple_music:1841511434",
+        "provider": "apple_music",
+        "appleTrackId": "1841511434",
+        "releaseTitle": "Glitch Hop",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a0/f4/a1/a0f4a10c-265f-c959-52f0-6f98d606fab5/mzaf_5985608559891083493.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/walk-in-like-a-boss/1841511433",
+        "evidenceLabel": "Apple Music · Glitch Hop",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1841511433",
+        "appleArtistId": "1526677649",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/walk-in-like-a-boss/1841511433",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Skrxlla"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:51.732Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a0/f4/a1/a0f4a10c-265f-c959-52f0-6f98d606fab5/mzaf_5985608559891083493.plus.aac.p.m4a",
+          "sha256": "87f1c2f4ffcf2e4406247a1446a56affc631e0f2b550af16a3b35e33852c1959",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a72ce16923a63ee2d9aa584d0e3b511920e525c62b59e5ef35bd796af704fbe4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1589348800195176,
+          "checkedAt": "2026-12-18T05:13:51.732Z",
+          "recordingId": "apple_music:1841511434",
+          "artist": "Skrxlla",
+          "song": "Walk in Like a Boss",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a0/f4/a1/a0f4a10c-265f-c959-52f0-6f98d606fab5/mzaf_5985608559891083493.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b8b55968f4ca0b7ddb29fd3ebdfb2faa49c3cf25526084d7840aa185969bdf47",
+          "playbackRate": 3
+        },
+        "metadataSha256": "644b93bfc174db0902580eae8dd15eb85195e1e53e1e304d7568fd3d4c8f93b3"
+      }
+    },
+    {
+      "row": {
+        "style": "glitch_hop",
+        "artist": "The Glitch Mob",
+        "song": "A Dream Within a Dream",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5d/45/70/5d45701d-08e5-a9c0-6763-a7392b1f8afd/mzaf_17073161927902587406.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/16/80/f1/1680f131-69da-6d55-6224-6114097d6d72/mzi.mejmfstx.jpg/600x600bb.jpg",
+        "release_date": "2010-05-25",
+        "duration_sec": "323.514",
+        "artist_genre": "glitch hop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/fortune-days/367738582?i=367738907&uo=4",
+        "source_url": "https://music.apple.com/us/album/a-dream-within-a-dream/367738582?i=367738792&uo=4",
+        "recording_id": "apple_music:367738792",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "glitch_hop",
+        "artist": "The Glitch Mob",
+        "song": "A Dream Within a Dream",
+        "recordingUrl": "https://music.apple.com/us/album/a-dream-within-a-dream/367738582?i=367738792&uo=4",
+        "recordingId": "apple_music:367738792",
+        "provider": "apple_music",
+        "appleTrackId": "367738792",
+        "releaseTitle": "Drink the Sea",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5d/45/70/5d45701d-08e5-a9c0-6763-a7392b1f8afd/mzaf_17073161927902587406.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/fortune-days/367738582?i=367738907&uo=4",
+        "evidenceLabel": "Drink the Sea",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "367738582",
+        "appleArtistId": "314913876",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/a-dream-within-a-dream/367738582",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "The Glitch Mob"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:33:48.112Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5d/45/70/5d45701d-08e5-a9c0-6763-a7392b1f8afd/mzaf_17073161927902587406.plus.aac.p.m4a",
+          "sha256": "b35e99125b1a80b6aaafa2a725f74a2cb838440dcaefe6ab717e26bfe7923248",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "14e18ee2f229f76d634b54c5e7429ba5c6f504e90f3380860da248d6cf8a9b09",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.277037047036212,
+          "checkedAt": "2026-12-18T04:33:48.112Z",
+          "recordingId": "apple_music:367738792",
+          "artist": "The Glitch Mob",
+          "song": "A Dream Within a Dream",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5d/45/70/5d45701d-08e5-a9c0-6763-a7392b1f8afd/mzaf_17073161927902587406.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9c663e30c53b8d18ebad0247d3491ebd6fd7c20f78528c105799001bec211dc3",
+          "playbackRate": 3
+        },
+        "metadataSha256": "644b93bfc174db0902580eae8dd15eb85195e1e53e1e304d7568fd3d4c8f93b3",
+        "anchorRecordingId": "apple_music:367738907",
+        "anchorArtistName": "The Glitch Mob",
+        "anchorTrackName": "Fortune Days"
+      }
+    },
+    {
+      "row": {
+        "style": "glitch_hop",
+        "artist": "The Glitch Mob",
+        "song": "Fistful of Silence",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/df/f5/87/dff58783-71d4-998a-207f-44362ac9a626/mzaf_12306331223771061267.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/16/80/f1/1680f131-69da-6d55-6224-6114097d6d72/mzi.mejmfstx.jpg/600x600bb.jpg",
+        "release_date": "2010-05-25",
+        "duration_sec": "311.052",
+        "artist_genre": "glitch hop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/fortune-days/367738582?i=367738907&uo=4",
+        "source_url": "https://music.apple.com/us/album/fistful-of-silence/367738582?i=367738796&uo=4",
+        "recording_id": "apple_music:367738796",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "glitch_hop",
+        "artist": "The Glitch Mob",
+        "song": "Fistful of Silence",
+        "recordingUrl": "https://music.apple.com/us/album/fistful-of-silence/367738582?i=367738796&uo=4",
+        "recordingId": "apple_music:367738796",
+        "provider": "apple_music",
+        "appleTrackId": "367738796",
+        "releaseTitle": "Drink the Sea",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/df/f5/87/dff58783-71d4-998a-207f-44362ac9a626/mzaf_12306331223771061267.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/fortune-days/367738582?i=367738907&uo=4",
+        "evidenceLabel": "Drink the Sea",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "367738582",
+        "appleArtistId": "314913876",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/fistful-of-silence/367738582",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "The Glitch Mob"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:04.005Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/df/f5/87/dff58783-71d4-998a-207f-44362ac9a626/mzaf_12306331223771061267.plus.aac.p.m4a",
+          "sha256": "aa76063099cecf056d05f8f224a29469d14d4fc927b3bbb662f7d9119596b11e",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "14e18ee2f229f76d634b54c5e7429ba5c6f504e90f3380860da248d6cf8a9b09",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.226517585989799,
+          "checkedAt": "2026-12-18T05:01:04.005Z",
+          "recordingId": "apple_music:367738796",
+          "artist": "The Glitch Mob",
+          "song": "Fistful of Silence",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/df/f5/87/dff58783-71d4-998a-207f-44362ac9a626/mzaf_12306331223771061267.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "539d4ae7d7d0e4d78c779d2287ce0d446b680f53ca5e47f98a30917a05afc31e",
+          "playbackRate": 3
+        },
+        "metadataSha256": "644b93bfc174db0902580eae8dd15eb85195e1e53e1e304d7568fd3d4c8f93b3",
+        "anchorRecordingId": "apple_music:367738907",
+        "anchorArtistName": "The Glitch Mob",
+        "anchorTrackName": "Fortune Days"
+      }
+    },
+    {
+      "row": {
+        "style": "glitch_hop",
+        "artist": "The Glitch Mob",
+        "song": "We Swarm",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5e/b9/af/5eb9afa4-f79b-a8dc-f1ee-2c2d899a1d48/mzaf_9588946072517803969.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/16/80/f1/1680f131-69da-6d55-6224-6114097d6d72/mzi.mejmfstx.jpg/600x600bb.jpg",
+        "release_date": "2010-05-25",
+        "duration_sec": "354.303",
+        "artist_genre": "glitch hop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/fortune-days/367738582?i=367738907&uo=4",
+        "source_url": "https://music.apple.com/us/album/we-swarm/367738582?i=367738896&uo=4",
+        "recording_id": "apple_music:367738896",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "glitch_hop",
+        "artist": "The Glitch Mob",
+        "song": "We Swarm",
+        "recordingUrl": "https://music.apple.com/us/album/we-swarm/367738582?i=367738896&uo=4",
+        "recordingId": "apple_music:367738896",
+        "provider": "apple_music",
+        "appleTrackId": "367738896",
+        "releaseTitle": "Drink the Sea",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5e/b9/af/5eb9afa4-f79b-a8dc-f1ee-2c2d899a1d48/mzaf_9588946072517803969.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/fortune-days/367738582?i=367738907&uo=4",
+        "evidenceLabel": "Drink the Sea",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "367738582",
+        "appleArtistId": "314913876",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/we-swarm/367738582",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "The Glitch Mob"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:05.210Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5e/b9/af/5eb9afa4-f79b-a8dc-f1ee-2c2d899a1d48/mzaf_9588946072517803969.plus.aac.p.m4a",
+          "sha256": "c922eeaa6d487acc441249a891379c980b711fb69d83fec3b736d06cd44d464d",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "14e18ee2f229f76d634b54c5e7429ba5c6f504e90f3380860da248d6cf8a9b09",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.132875835983031,
+          "checkedAt": "2026-12-18T05:05:05.210Z",
+          "recordingId": "apple_music:367738896",
+          "artist": "The Glitch Mob",
+          "song": "We Swarm",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5e/b9/af/5eb9afa4-f79b-a8dc-f1ee-2c2d899a1d48/mzaf_9588946072517803969.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "70daf8653b5a06d92a19311ef6a82f71670326e8508d000837dbf0f082fe6d06",
+          "playbackRate": 3
+        },
+        "metadataSha256": "644b93bfc174db0902580eae8dd15eb85195e1e53e1e304d7568fd3d4c8f93b3",
+        "anchorRecordingId": "apple_music:367738907",
+        "anchorArtistName": "The Glitch Mob",
+        "anchorTrackName": "Fortune Days"
+      }
+    },
+    {
+      "row": {
+        "style": "glitch_hop",
+        "artist": "The Glitch Mob",
+        "song": "Drive It Like You Stole It",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d0/49/f9/d049f9c7-721a-5c7c-3eca-3abf2fa99c30/mzaf_13452817931041763170.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/16/80/f1/1680f131-69da-6d55-6224-6114097d6d72/mzi.mejmfstx.jpg/600x600bb.jpg",
+        "release_date": "2010-05-25",
+        "duration_sec": "356.434",
+        "artist_genre": "glitch hop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/fortune-days/367738582?i=367738907&uo=4",
+        "source_url": "https://music.apple.com/us/album/drive-it-like-you-stole-it/367738582?i=367738900&uo=4",
+        "recording_id": "apple_music:367738900",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "glitch_hop",
+        "artist": "The Glitch Mob",
+        "song": "Drive It Like You Stole It",
+        "recordingUrl": "https://music.apple.com/us/album/drive-it-like-you-stole-it/367738582?i=367738900&uo=4",
+        "recordingId": "apple_music:367738900",
+        "provider": "apple_music",
+        "appleTrackId": "367738900",
+        "releaseTitle": "Drink the Sea",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d0/49/f9/d049f9c7-721a-5c7c-3eca-3abf2fa99c30/mzaf_13452817931041763170.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/fortune-days/367738582?i=367738907&uo=4",
+        "evidenceLabel": "Drink the Sea",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "367738582",
+        "appleArtistId": "314913876",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/drive-it-like-you-stole-it/367738582",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "The Glitch Mob"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:08:41.264Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d0/49/f9/d049f9c7-721a-5c7c-3eca-3abf2fa99c30/mzaf_13452817931041763170.plus.aac.p.m4a",
+          "sha256": "f54ab171e0616aeb05a9e720131f0871533687bd97adcb1d5a0ae686605013a8",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "14e18ee2f229f76d634b54c5e7429ba5c6f504e90f3380860da248d6cf8a9b09",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.28175191499779,
+          "checkedAt": "2026-12-18T05:08:41.264Z",
+          "recordingId": "apple_music:367738900",
+          "artist": "The Glitch Mob",
+          "song": "Drive It Like You Stole It",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d0/49/f9/d049f9c7-721a-5c7c-3eca-3abf2fa99c30/mzaf_13452817931041763170.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8daffa83209dd3bc166afd4a080ef9fe163fb2b1c71edef0c1b15cc78cede667",
+          "playbackRate": 3
+        },
+        "metadataSha256": "644b93bfc174db0902580eae8dd15eb85195e1e53e1e304d7568fd3d4c8f93b3",
+        "anchorRecordingId": "apple_music:367738907",
+        "anchorArtistName": "The Glitch Mob",
+        "anchorTrackName": "Fortune Days"
+      }
+    },
+    {
+      "row": {
+        "style": "glitch_hop",
+        "artist": "The Glitch Mob",
+        "song": "Starve the Ego, Feed the Soul",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/19/ed/37/19ed37ed-9bad-e4b1-852f-7d8637ed6714/mzaf_17110195080126699661.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/16/80/f1/1680f131-69da-6d55-6224-6114097d6d72/mzi.mejmfstx.jpg/600x600bb.jpg",
+        "release_date": "2010-05-25",
+        "duration_sec": "346.184",
+        "artist_genre": "glitch hop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/fortune-days/367738582?i=367738907&uo=4",
+        "source_url": "https://music.apple.com/us/album/starve-the-ego-feed-the-soul/367738582?i=367738914&uo=4",
+        "recording_id": "apple_music:367738914",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "glitch_hop",
+        "artist": "The Glitch Mob",
+        "song": "Starve the Ego, Feed the Soul",
+        "recordingUrl": "https://music.apple.com/us/album/starve-the-ego-feed-the-soul/367738582?i=367738914&uo=4",
+        "recordingId": "apple_music:367738914",
+        "provider": "apple_music",
+        "appleTrackId": "367738914",
+        "releaseTitle": "Drink the Sea",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/19/ed/37/19ed37ed-9bad-e4b1-852f-7d8637ed6714/mzaf_17110195080126699661.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/fortune-days/367738582?i=367738907&uo=4",
+        "evidenceLabel": "Drink the Sea",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "367738582",
+        "appleArtistId": "314913876",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/starve-the-ego-feed-the-soul/367738582",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "The Glitch Mob"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:12:59.450Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/19/ed/37/19ed37ed-9bad-e4b1-852f-7d8637ed6714/mzaf_17110195080126699661.plus.aac.p.m4a",
+          "sha256": "394c57438953bd1261eb6e4def7a2c762a7db023859e70303ba803e1e1730918",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "14e18ee2f229f76d634b54c5e7429ba5c6f504e90f3380860da248d6cf8a9b09",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.278147754003571,
+          "checkedAt": "2026-12-18T05:12:59.450Z",
+          "recordingId": "apple_music:367738914",
+          "artist": "The Glitch Mob",
+          "song": "Starve the Ego, Feed the Soul",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/19/ed/37/19ed37ed-9bad-e4b1-852f-7d8637ed6714/mzaf_17110195080126699661.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "44d67b5f51936647b02366490cd2fdbc69c60c72146d70d55c0928fded40332b",
+          "playbackRate": 3
+        },
+        "metadataSha256": "644b93bfc174db0902580eae8dd15eb85195e1e53e1e304d7568fd3d4c8f93b3",
+        "anchorRecordingId": "apple_music:367738907",
+        "anchorArtistName": "The Glitch Mob",
+        "anchorTrackName": "Fortune Days"
+      }
+    },
+    {
+      "row": {
+        "style": "glitch_hop",
+        "artist": "Spekrfreks",
+        "song": "Together",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/c4/7b/b4/c47bb421-5446-1873-92d2-a90337efc8e8/mzaf_1326450754911670429.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/4c/c9/b0/4cc9b056-7aba-b732-87f0-6dfa7a93ad75/STUDIGI195.jpg/600x600bb.jpg",
+        "release_date": "2014-03-31",
+        "duration_sec": "212.143",
+        "artist_genre": "glitch hop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/together/909419263",
+        "source_url": "https://music.apple.com/us/album/together/909419263?i=909419273&uo=4",
+        "recording_id": "apple_music:909419273",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "glitch_hop",
+        "artist": "Spekrfreks",
+        "song": "Together",
+        "recordingUrl": "https://music.apple.com/us/album/together/909419263?i=909419273&uo=4",
+        "recordingId": "apple_music:909419273",
+        "provider": "apple_music",
+        "appleTrackId": "909419273",
+        "releaseTitle": "Glitch Hop Jams",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/c4/7b/b4/c47bb421-5446-1873-92d2-a90337efc8e8/mzaf_1326450754911670429.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/together/909419263",
+        "evidenceLabel": "Apple Music · Glitch Hop Jams",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "909419263",
+        "appleArtistId": "269948654",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/together/909419263",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Spekrfreks"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:14:07.322Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/c4/7b/b4/c47bb421-5446-1873-92d2-a90337efc8e8/mzaf_1326450754911670429.plus.aac.p.m4a",
+          "sha256": "0651ae5d83a3d45f284af57b48a164ecfc28136344d8a9b5c13f3fb97ed1dedc",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2dd62224dc4d17856c987ce26bb69976090a6e0214cb4b48fa8ecd762664dfde",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3311245370239115,
+          "checkedAt": "2026-12-18T05:14:07.322Z",
+          "recordingId": "apple_music:909419273",
+          "artist": "Spekrfreks",
+          "song": "Together",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/c4/7b/b4/c47bb421-5446-1873-92d2-a90337efc8e8/mzaf_1326450754911670429.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c04ecdbd45cf204b857ad0106b832da33227ba04e8a7aa0e49aef475b5f1b13d",
+          "playbackRate": 3
+        },
+        "metadataSha256": "1ecdd166fc8eaccfcfe88ac6118f56827b87d13cc50cd27f1816142ff214b3c0"
+      }
+    },
+    {
+      "row": {
+        "style": "glitch_hop",
+        "artist": "FarfetchD",
+        "song": "Find Yourself",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/d4/fa/6e/d4fa6e4c-25aa-3d7f-018d-06261eb4d1a9/mzaf_8262864171381314322.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/4c/c9/b0/4cc9b056-7aba-b732-87f0-6dfa7a93ad75/STUDIGI195.jpg/600x600bb.jpg",
+        "release_date": "2014-01-20",
+        "duration_sec": "285.688",
+        "artist_genre": "glitch hop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/find-yourself/909419263",
+        "source_url": "https://music.apple.com/us/album/find-yourself/909419263?i=909419274&uo=4",
+        "recording_id": "apple_music:909419274",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "glitch_hop",
+        "artist": "FarfetchD",
+        "song": "Find Yourself",
+        "recordingUrl": "https://music.apple.com/us/album/find-yourself/909419263?i=909419274&uo=4",
+        "recordingId": "apple_music:909419274",
+        "provider": "apple_music",
+        "appleTrackId": "909419274",
+        "releaseTitle": "Glitch Hop Jams",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/d4/fa/6e/d4fa6e4c-25aa-3d7f-018d-06261eb4d1a9/mzaf_8262864171381314322.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/find-yourself/909419263",
+        "evidenceLabel": "Apple Music · Glitch Hop Jams",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "909419263",
+        "appleArtistId": "519131411",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/find-yourself/909419263",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "FarfetchD"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:14:09.558Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/d4/fa/6e/d4fa6e4c-25aa-3d7f-018d-06261eb4d1a9/mzaf_8262864171381314322.plus.aac.p.m4a",
+          "sha256": "692d9b7b65e89a48295a39791fba1a6aaad9d4527c2671acd11f6bd7ac78550f",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2dd62224dc4d17856c987ce26bb69976090a6e0214cb4b48fa8ecd762664dfde",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.150615514980678,
+          "checkedAt": "2026-12-18T05:14:09.558Z",
+          "recordingId": "apple_music:909419274",
+          "artist": "FarfetchD",
+          "song": "Find Yourself",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/d4/fa/6e/d4fa6e4c-25aa-3d7f-018d-06261eb4d1a9/mzaf_8262864171381314322.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "630c5ab504ed9f0ea5e1b08cdb6a13dd55f20da1b944bff162827e48df834bc1",
+          "playbackRate": 3
+        },
+        "metadataSha256": "1ecdd166fc8eaccfcfe88ac6118f56827b87d13cc50cd27f1816142ff214b3c0"
+      }
+    },
+    {
+      "row": {
+        "style": "glitch_hop",
+        "artist": "Access Denied",
+        "song": "Funk You",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ca/b3/b0/cab3b0fb-3811-1b93-0ec8-6d26555e0d73/mzaf_15778443055629928598.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/4c/c9/b0/4cc9b056-7aba-b732-87f0-6dfa7a93ad75/STUDIGI195.jpg/600x600bb.jpg",
+        "release_date": "2014-04-19",
+        "duration_sec": "228.527",
+        "artist_genre": "glitch hop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/funk-you/909419263",
+        "source_url": "https://music.apple.com/us/album/funk-you/909419263?i=909419275&uo=4",
+        "recording_id": "apple_music:909419275",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "glitch_hop",
+        "artist": "Access Denied",
+        "song": "Funk You",
+        "recordingUrl": "https://music.apple.com/us/album/funk-you/909419263?i=909419275&uo=4",
+        "recordingId": "apple_music:909419275",
+        "provider": "apple_music",
+        "appleTrackId": "909419275",
+        "releaseTitle": "Glitch Hop Jams",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ca/b3/b0/cab3b0fb-3811-1b93-0ec8-6d26555e0d73/mzaf_15778443055629928598.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/funk-you/909419263",
+        "evidenceLabel": "Apple Music · Glitch Hop Jams",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "909419263",
+        "appleArtistId": "261867205",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/funk-you/909419263",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Access Denied"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:14:10.068Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ca/b3/b0/cab3b0fb-3811-1b93-0ec8-6d26555e0d73/mzaf_15778443055629928598.plus.aac.p.m4a",
+          "sha256": "56bd4823b4329233909e9a01267b81caf31870643ec435888cd34a40ea3a8717",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2dd62224dc4d17856c987ce26bb69976090a6e0214cb4b48fa8ecd762664dfde",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.381953205983308,
+          "checkedAt": "2026-12-18T05:14:10.068Z",
+          "recordingId": "apple_music:909419275",
+          "artist": "Access Denied",
+          "song": "Funk You",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ca/b3/b0/cab3b0fb-3811-1b93-0ec8-6d26555e0d73/mzaf_15778443055629928598.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2cc35815b91b9948776fe8bc239411e8194eed214999c9da18326f63d496ddd1",
+          "playbackRate": 3
+        },
+        "metadataSha256": "1ecdd166fc8eaccfcfe88ac6118f56827b87d13cc50cd27f1816142ff214b3c0"
+      }
+    },
+    {
+      "row": {
+        "style": "glitch_hop",
+        "artist": "Beat Fatigue",
+        "song": "Funky Borderline",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c5/e7/76/c5e7766b-2f0c-b92f-dda0-05ef9f8a47b1/mzaf_14647644826011302183.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/4c/c9/b0/4cc9b056-7aba-b732-87f0-6dfa7a93ad75/STUDIGI195.jpg/600x600bb.jpg",
+        "release_date": "2014-05-02",
+        "duration_sec": "294.653",
+        "artist_genre": "glitch hop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/funky-borderline/909419263",
+        "source_url": "https://music.apple.com/us/album/funky-borderline/909419263?i=909419276&uo=4",
+        "recording_id": "apple_music:909419276",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "glitch_hop",
+        "artist": "Beat Fatigue",
+        "song": "Funky Borderline",
+        "recordingUrl": "https://music.apple.com/us/album/funky-borderline/909419263?i=909419276&uo=4",
+        "recordingId": "apple_music:909419276",
+        "provider": "apple_music",
+        "appleTrackId": "909419276",
+        "releaseTitle": "Glitch Hop Jams",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c5/e7/76/c5e7766b-2f0c-b92f-dda0-05ef9f8a47b1/mzaf_14647644826011302183.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/funky-borderline/909419263",
+        "evidenceLabel": "Apple Music · Glitch Hop Jams",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "909419263",
+        "appleArtistId": "700647101",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/funky-borderline/909419263",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Beat Fatigue"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:14:11.081Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c5/e7/76/c5e7766b-2f0c-b92f-dda0-05ef9f8a47b1/mzaf_14647644826011302183.plus.aac.p.m4a",
+          "sha256": "9ed4ff19508674065f558827179a350e0e574f9841a254f09ee945e71f327d19",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2dd62224dc4d17856c987ce26bb69976090a6e0214cb4b48fa8ecd762664dfde",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.266718803009372,
+          "checkedAt": "2026-12-18T05:14:11.081Z",
+          "recordingId": "apple_music:909419276",
+          "artist": "Beat Fatigue",
+          "song": "Funky Borderline",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c5/e7/76/c5e7766b-2f0c-b92f-dda0-05ef9f8a47b1/mzaf_14647644826011302183.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "12ff26c39854b5b215e3d8fcbf8f39b2a3099015b35f6d772cf01065f1b7957e",
+          "playbackRate": 3
+        },
+        "metadataSha256": "1ecdd166fc8eaccfcfe88ac6118f56827b87d13cc50cd27f1816142ff214b3c0"
       }
     }
   ],

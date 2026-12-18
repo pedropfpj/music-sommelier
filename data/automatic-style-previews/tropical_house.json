@@ -1601,12 +1601,303 @@
           "receiptSha256": "40a38954b250dc58922875ac0360f1116e2505704b4c8ef9a033b2614fd687a4"
         }
       }
+    },
+    {
+      "row": {
+        "style": "tropical_house",
+        "artist": "Throttle",
+        "song": "September",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e6/45/10/e6451012-89ef-acb2-69e7-18c8f19e7a08/mzaf_3006839223209835073.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/1a/01/b6/1a01b695-a91b-44df-6fed-58313eaf5efb/mzm.zutjjoot.jpg/600x600bb.jpg",
+        "release_date": "2015-11-13",
+        "duration_sec": "256.622",
+        "artist_genre": "tropical house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/playlist/best-of-tropical-house/pl.011748291b9248c7a0c882321f504187",
+        "source_url": "https://music.apple.com/us/album/september/1055537915?i=1055538164&uo=4",
+        "recording_id": "apple_music:1055538164",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "tropical_house",
+        "artist": "Throttle",
+        "song": "September",
+        "recordingUrl": "https://music.apple.com/us/album/september/1055537915?i=1055538164&uo=4",
+        "recordingId": "apple_music:1055538164",
+        "provider": "apple_music",
+        "appleTrackId": "1055538164",
+        "releaseTitle": "September - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e6/45/10/e6451012-89ef-acb2-69e7-18c8f19e7a08/mzaf_3006839223209835073.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/playlist/best-of-tropical-house/pl.011748291b9248c7a0c882321f504187",
+        "evidenceLabel": "Apple Music Dance · Best of Tropical House · September",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1055537915",
+        "appleArtistId": "1017064918",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/september/1055537915",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Throttle"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:50:30.328Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e6/45/10/e6451012-89ef-acb2-69e7-18c8f19e7a08/mzaf_3006839223209835073.plus.aac.p.m4a",
+          "sha256": "9fa42b3786cc80112c051e305c134a22314b8447c5bb497389b038d103624edd",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.01898,
+            "pcmBytes": 10590696
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e83d292ba207e973ce4283dbbef4205e96f989e34b5a1f1e7dd87b7818fda8bf",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 9.136732943994266,
+          "checkedAt": "2026-12-18T04:50:30.328Z",
+          "recordingId": "apple_music:1055538164",
+          "artist": "Throttle",
+          "song": "September",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e6/45/10/e6451012-89ef-acb2-69e7-18c8f19e7a08/mzaf_3006839223209835073.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5344f3fce91a4f42b8d2a500d6c1ff1198fc73ed452a6adfcd43c83f16f2e69f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "30b074fcd3460d6af2a752516519c03df083354f882a90951a0ebbfdc86565a7",
+        "playlist": {
+          "name": "Best of Tropical House",
+          "position": 22,
+          "url": "https://music.apple.com/gb/song/september/1055538164",
+          "observedAt": "2026-12-18T04:29:41.111Z",
+          "sha256": "37f6a8d0c58380c79f23364b770d72e738270de4fbb31388efa916521447bf9e"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "tropical_house",
+        "artist": "Duck House",
+        "song": "Closer",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/21/6f/99/216f9974-4448-8dff-d426-97c83f48cdc4/mzaf_6248317853454960050.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/74/84/fe/7484fe95-46f9-3db8-9d47-808360f4f27f/825646882311_cover.jpg/600x600bb.jpg",
+        "release_date": "2015-10-23",
+        "duration_sec": "213.342",
+        "artist_genre": "tropical house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/playlist/best-of-tropical-house/pl.011748291b9248c7a0c882321f504187",
+        "source_url": "https://music.apple.com/us/album/closer/1673667275?i=1673667281&uo=4",
+        "recording_id": "apple_music:1673667281",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "tropical_house",
+        "artist": "Duck House",
+        "song": "Closer",
+        "recordingUrl": "https://music.apple.com/us/album/closer/1673667275?i=1673667281&uo=4",
+        "recordingId": "apple_music:1673667281",
+        "provider": "apple_music",
+        "appleTrackId": "1673667281",
+        "releaseTitle": "Closer - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/21/6f/99/216f9974-4448-8dff-d426-97c83f48cdc4/mzaf_6248317853454960050.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/playlist/best-of-tropical-house/pl.011748291b9248c7a0c882321f504187",
+        "evidenceLabel": "Apple Music Dance · Best of Tropical House · Closer",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1673667275",
+        "appleArtistId": "791104252",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/closer/1673667275",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Duck House"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:50:30.246Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/21/6f/99/216f9974-4448-8dff-d426-97c83f48cdc4/mzaf_6248317853454960050.plus.aac.p.m4a",
+          "sha256": "d39fbc7dcd519d34cfd89b03a029375e573ae4f9f0d1586e84d506412d16447d",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f5963c825c70b9643d0435a29fe333996ad0da0c408d9660003bfde51e2c140d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 9.385308055013027,
+          "checkedAt": "2026-12-18T04:50:30.246Z",
+          "recordingId": "apple_music:1673667281",
+          "artist": "Duck House",
+          "song": "Closer",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/21/6f/99/216f9974-4448-8dff-d426-97c83f48cdc4/mzaf_6248317853454960050.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b2febe502a51092b6a5bca99bc4102369ec20e7241b0cd624f15153904b783ce",
+          "playbackRate": 3
+        },
+        "metadataSha256": "30b074fcd3460d6af2a752516519c03df083354f882a90951a0ebbfdc86565a7",
+        "playlist": {
+          "name": "Best of Tropical House",
+          "position": 21,
+          "url": "https://music.apple.com/gb/song/closer/1673667281",
+          "observedAt": "2026-12-18T04:29:41.111Z",
+          "sha256": "37f6a8d0c58380c79f23364b770d72e738270de4fbb31388efa916521447bf9e"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "tropical_house",
+        "artist": "Naxxos",
+        "song": "New Orleans",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b8/8f/64/b88f6468-0c44-5d91-aec5-8070d7f68a71/mzaf_12039076831221467533.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ff/29/cf/ff29cf11-93b4-c475-f5d6-a56807655c8c/cover.jpg/600x600bb.jpg",
+        "release_date": "2014-07-14",
+        "duration_sec": "320.0",
+        "artist_genre": "tropical house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/playlist/best-of-tropical-house/pl.011748291b9248c7a0c882321f504187",
+        "source_url": "https://music.apple.com/us/album/new-orleans/1739785309?i=1739785312&uo=4",
+        "recording_id": "apple_music:1739785312",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "tropical_house",
+        "artist": "Naxxos",
+        "song": "New Orleans",
+        "recordingUrl": "https://music.apple.com/us/album/new-orleans/1739785309?i=1739785312&uo=4",
+        "recordingId": "apple_music:1739785312",
+        "provider": "apple_music",
+        "appleTrackId": "1739785312",
+        "releaseTitle": "New Orleans - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b8/8f/64/b88f6468-0c44-5d91-aec5-8070d7f68a71/mzaf_12039076831221467533.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/playlist/best-of-tropical-house/pl.011748291b9248c7a0c882321f504187",
+        "evidenceLabel": "Apple Music Dance · Best of Tropical House · New Orleans",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1739785309",
+        "appleArtistId": "588698531",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/new-orleans/1739785309",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Naxxos"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:50:29.316Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b8/8f/64/b88f6468-0c44-5d91-aec5-8070d7f68a71/mzaf_12039076831221467533.plus.aac.p.m4a",
+          "sha256": "1dd5bc6ee8d8cb5c488e67fa7205d85fc20da4bb960fa335591ff490b0619b69",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.008617,
+            "pcmBytes": 10587040
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8c2b9d36f39655556433e49487f7c33f610b9108c205d5c9cc360c97337e02d9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 7.144999449014797,
+          "checkedAt": "2026-12-18T04:50:29.316Z",
+          "recordingId": "apple_music:1739785312",
+          "artist": "Naxxos",
+          "song": "New Orleans",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b8/8f/64/b88f6468-0c44-5d91-aec5-8070d7f68a71/mzaf_12039076831221467533.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2389882c1a554a36edc7a9b157ea99f5054605929813047504b0817f2d4bfa0d",
+          "playbackRate": 3
+        },
+        "metadataSha256": "30b074fcd3460d6af2a752516519c03df083354f882a90951a0ebbfdc86565a7",
+        "playlist": {
+          "name": "Best of Tropical House",
+          "position": 24,
+          "url": "https://music.apple.com/gb/song/new-orleans/1739785312",
+          "observedAt": "2026-12-18T04:29:41.111Z",
+          "sha256": "37f6a8d0c58380c79f23364b770d72e738270de4fbb31388efa916521447bf9e"
+        }
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-17T20:07:08.869Z",
+  "checkedAt": "2026-12-18T04:50:30.328Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:1506867530",

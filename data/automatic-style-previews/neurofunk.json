@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "neurofunk",
-  "checkedAt": "2026-12-18T03:27:33.106Z",
+  "checkedAt": "2026-12-18T05:17:46.164Z",
   "records": [
     {
       "row": {
@@ -2811,6 +2811,2394 @@
           "muted": true,
           "extraPlayCalls": 0,
           "receiptSha256": "d4411810d75aa886c0c3b74332fea46b5dc470a03d5bda09de243e5ed361dee9"
+        },
+        "metadataSha256": "877680bbc74cabcb9174982f1bbe577c49d6458f8db5f1cf9088143416638601"
+      }
+    },
+    {
+      "row": {
+        "style": "neurofunk",
+        "artist": "The Upbeats",
+        "song": "No Surprises",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/fd/a1/04/fda104d6-9c01-57bb-4c67-c789a7d35964/mzaf_16091826694927011830.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music20/v4/b6/cb/c4/b6cbc4f1-0e93-9370-24d0-47be8b0de906/5057272000684.png/600x600bb.jpg",
+        "release_date": "2016-08-05",
+        "duration_sec": "159.529",
+        "artist_genre": "neurofunk",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/say-go-feat-mara-tk/1135837419?i=1135837427&uo=4",
+        "source_url": "https://music.apple.com/gb/album/no-surprises/1135837419?i=1135837436&uo=4",
+        "recording_id": "apple_music:1135837436",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "neurofunk",
+        "artist": "The Upbeats",
+        "song": "No Surprises",
+        "recordingUrl": "https://music.apple.com/gb/album/no-surprises/1135837419?i=1135837436&uo=4",
+        "recordingId": "apple_music:1135837436",
+        "provider": "apple_music",
+        "appleTrackId": "1135837436",
+        "releaseTitle": "De - Evolution Part II - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/fd/a1/04/fda104d6-9c01-57bb-4c67-c789a7d35964/mzaf_16091826694927011830.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/say-go-feat-mara-tk/1135837419?i=1135837427&uo=4",
+        "evidenceLabel": "De - Evolution Part II - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1135837419",
+        "appleArtistId": "32977858",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/no-surprises/1135837419",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "The Upbeats"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:32:16.704Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/fd/a1/04/fda104d6-9c01-57bb-4c67-c789a7d35964/mzaf_16091826694927011830.plus.aac.p.m4a",
+          "sha256": "29e28695c2e3366aaec4b8cfe19aa4fd33dcfa09be13f194acab6b262c6bbea4",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6205f507e808e73717b206c95051130266d93f0ccf0443e2518972ac3829c3c1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.340543800001998,
+          "checkedAt": "2026-12-18T04:32:16.704Z",
+          "recordingId": "apple_music:1135837436",
+          "artist": "The Upbeats",
+          "song": "No Surprises",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/fd/a1/04/fda104d6-9c01-57bb-4c67-c789a7d35964/mzaf_16091826694927011830.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7bcd8ee422d44910ec723b65fe4377dc1ffeffa0ec1429292e5659b8db8dcb70",
+          "playbackRate": 3
+        },
+        "metadataSha256": "62ebe533b848e60be083b1c9d2ae9fb14826f1ea4822dad5f39b6d9e5510f88e",
+        "anchorRecordingId": "apple_music:1135837427",
+        "anchorArtistName": "The Upbeats",
+        "anchorTrackName": "Say Go"
+      }
+    },
+    {
+      "row": {
+        "style": "neurofunk",
+        "artist": "Optical",
+        "song": "Dark Skies",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a7/c1/06/a7c10651-de63-f02a-6ffe-d2458e2160f4/mzaf_6224148896551421501.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/b4/1c/18/b41c1890-c84e-195b-b779-753eda116da6/5051142087638_cover.jpg/600x600bb.jpg",
+        "release_date": "2016-09-16",
+        "duration_sec": "519.617",
+        "artist_genre": "neurofunk",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/moving-808s/1286214747?i=1286216201&uo=4",
+        "source_url": "https://music.apple.com/gb/album/dark-skies/1286214747?i=1286216213&uo=4",
+        "recording_id": "apple_music:1286216213",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "neurofunk",
+        "artist": "Optical",
+        "song": "Dark Skies",
+        "recordingUrl": "https://music.apple.com/gb/album/dark-skies/1286214747?i=1286216213&uo=4",
+        "recordingId": "apple_music:1286216213",
+        "provider": "apple_music",
+        "appleTrackId": "1286216213",
+        "releaseTitle": "20YearsOfOptical, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a7/c1/06/a7c10651-de63-f02a-6ffe-d2458e2160f4/mzaf_6224148896551421501.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/moving-808s/1286214747?i=1286216201&uo=4",
+        "evidenceLabel": "20YearsOfOptical, Vol. 1",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1286214747",
+        "appleArtistId": "29372379",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/dark-skies/1286214747",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Optical"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:31:56.690Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a7/c1/06/a7c10651-de63-f02a-6ffe-d2458e2160f4/mzaf_6224148896551421501.plus.aac.p.m4a",
+          "sha256": "2117026da033e3181eeacb7009ca15bbe21512099ce633260bba7e78f2786f40",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "038dc775cf7e423ddf8321c14076e88ebe355340bc864fe2c0c29db7e2fec51e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.23148275100107,
+          "checkedAt": "2026-12-18T04:31:56.690Z",
+          "recordingId": "apple_music:1286216213",
+          "artist": "Optical",
+          "song": "Dark Skies",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a7/c1/06/a7c10651-de63-f02a-6ffe-d2458e2160f4/mzaf_6224148896551421501.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b4f71c97c2ae3b03e315dd70bd31f6a1d430c01a42efc7e3152abb2c89021f6a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "c7fd47bf8ffabf924534eebf65f9f82cfd349de9c5cfe3aa3d9ab2791490ff5f",
+        "anchorRecordingId": "apple_music:1286216201",
+        "anchorArtistName": "Optical",
+        "anchorTrackName": "Moving 808's"
+      }
+    },
+    {
+      "row": {
+        "style": "neurofunk",
+        "artist": "Optical",
+        "song": "Hitek-Dreams",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/45/c8/39/45c8393e-1088-7e5b-12a6-2173aebe55ee/mzaf_8249751685635467200.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/b4/1c/18/b41c1890-c84e-195b-b779-753eda116da6/5051142087638_cover.jpg/600x600bb.jpg",
+        "release_date": "2005-10-31",
+        "duration_sec": "412.954",
+        "artist_genre": "neurofunk",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/moving-808s/1286214747?i=1286216201&uo=4",
+        "source_url": "https://music.apple.com/gb/album/hitek-dreams/1286214747?i=1286216222&uo=4",
+        "recording_id": "apple_music:1286216222",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "neurofunk",
+        "artist": "Optical",
+        "song": "Hitek-Dreams",
+        "recordingUrl": "https://music.apple.com/gb/album/hitek-dreams/1286214747?i=1286216222&uo=4",
+        "recordingId": "apple_music:1286216222",
+        "provider": "apple_music",
+        "appleTrackId": "1286216222",
+        "releaseTitle": "20YearsOfOptical, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/45/c8/39/45c8393e-1088-7e5b-12a6-2173aebe55ee/mzaf_8249751685635467200.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/moving-808s/1286214747?i=1286216201&uo=4",
+        "evidenceLabel": "20YearsOfOptical, Vol. 1",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1286214747",
+        "appleArtistId": "29372379",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/hitek-dreams/1286214747",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Optical"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:00:45.044Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/45/c8/39/45c8393e-1088-7e5b-12a6-2173aebe55ee/mzaf_8249751685635467200.plus.aac.p.m4a",
+          "sha256": "bc5ac9da26b4728689a8647789166fa817089aaff980f168845f74d4feae2db9",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "038dc775cf7e423ddf8321c14076e88ebe355340bc864fe2c0c29db7e2fec51e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2253053280023636,
+          "checkedAt": "2026-12-18T05:00:45.044Z",
+          "recordingId": "apple_music:1286216222",
+          "artist": "Optical",
+          "song": "Hitek-Dreams",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/45/c8/39/45c8393e-1088-7e5b-12a6-2173aebe55ee/mzaf_8249751685635467200.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7cc29cfd9b2b32269f793f5f1853b845c98391201090b2e46fd0ed5eaebbd069",
+          "playbackRate": 3
+        },
+        "metadataSha256": "c7fd47bf8ffabf924534eebf65f9f82cfd349de9c5cfe3aa3d9ab2791490ff5f",
+        "anchorRecordingId": "apple_music:1286216201",
+        "anchorArtistName": "Optical",
+        "anchorTrackName": "Moving 808's"
+      }
+    },
+    {
+      "row": {
+        "style": "neurofunk",
+        "artist": "Optical",
+        "song": "To Shape the Future",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/31/88/fc/3188fceb-4b66-f2ec-5963-c0bff9d08d78/mzaf_18040156281793026261.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/b4/1c/18/b41c1890-c84e-195b-b779-753eda116da6/5051142087638_cover.jpg/600x600bb.jpg",
+        "release_date": "1997-04-28",
+        "duration_sec": "351.893",
+        "artist_genre": "neurofunk",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/moving-808s/1286214747?i=1286216201&uo=4",
+        "source_url": "https://music.apple.com/gb/album/to-shape-the-future/1286214747?i=1286216712&uo=4",
+        "recording_id": "apple_music:1286216712",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "neurofunk",
+        "artist": "Optical",
+        "song": "To Shape the Future",
+        "recordingUrl": "https://music.apple.com/gb/album/to-shape-the-future/1286214747?i=1286216712&uo=4",
+        "recordingId": "apple_music:1286216712",
+        "provider": "apple_music",
+        "appleTrackId": "1286216712",
+        "releaseTitle": "20YearsOfOptical, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/31/88/fc/3188fceb-4b66-f2ec-5963-c0bff9d08d78/mzaf_18040156281793026261.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/moving-808s/1286214747?i=1286216201&uo=4",
+        "evidenceLabel": "20YearsOfOptical, Vol. 1",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1286214747",
+        "appleArtistId": "29372379",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/to-shape-the-future/1286214747",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Optical"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:04:47.475Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/31/88/fc/3188fceb-4b66-f2ec-5963-c0bff9d08d78/mzaf_18040156281793026261.plus.aac.p.m4a",
+          "sha256": "d09f4d1dda13f1305033fcae500e50866a2be50a0a1ebc89bc0d37cc81285103",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "038dc775cf7e423ddf8321c14076e88ebe355340bc864fe2c0c29db7e2fec51e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.255675422986944,
+          "checkedAt": "2026-12-18T05:04:47.475Z",
+          "recordingId": "apple_music:1286216712",
+          "artist": "Optical",
+          "song": "To Shape the Future",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/31/88/fc/3188fceb-4b66-f2ec-5963-c0bff9d08d78/mzaf_18040156281793026261.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "494149f3e234356c4516773fe4a7a01a053b233fba6b51a8dba9a8fc2a3257fc",
+          "playbackRate": 3
+        },
+        "metadataSha256": "c7fd47bf8ffabf924534eebf65f9f82cfd349de9c5cfe3aa3d9ab2791490ff5f",
+        "anchorRecordingId": "apple_music:1286216201",
+        "anchorArtistName": "Optical",
+        "anchorTrackName": "Moving 808's"
+      }
+    },
+    {
+      "row": {
+        "style": "neurofunk",
+        "artist": "Optical",
+        "song": "The Shining",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d0/a8/cc/d0a8cc05-c8e8-24d3-489d-8471c75e3bd9/mzaf_5831648664847832199.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/b4/1c/18/b41c1890-c84e-195b-b779-753eda116da6/5051142087638_cover.jpg/600x600bb.jpg",
+        "release_date": "1997-11-10",
+        "duration_sec": "358.296",
+        "artist_genre": "neurofunk",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/moving-808s/1286214747?i=1286216201&uo=4",
+        "source_url": "https://music.apple.com/gb/album/the-shining/1286214747?i=1286217383&uo=4",
+        "recording_id": "apple_music:1286217383",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "neurofunk",
+        "artist": "Optical",
+        "song": "The Shining",
+        "recordingUrl": "https://music.apple.com/gb/album/the-shining/1286214747?i=1286217383&uo=4",
+        "recordingId": "apple_music:1286217383",
+        "provider": "apple_music",
+        "appleTrackId": "1286217383",
+        "releaseTitle": "20YearsOfOptical, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d0/a8/cc/d0a8cc05-c8e8-24d3-489d-8471c75e3bd9/mzaf_5831648664847832199.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/moving-808s/1286214747?i=1286216201&uo=4",
+        "evidenceLabel": "20YearsOfOptical, Vol. 1",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1286214747",
+        "appleArtistId": "29372379",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/the-shining/1286214747",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Optical"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:08:21.124Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d0/a8/cc/d0a8cc05-c8e8-24d3-489d-8471c75e3bd9/mzaf_5831648664847832199.plus.aac.p.m4a",
+          "sha256": "5671f68b1acd6b806645e481899191ef58785dce5582d2becb9aa4daf6dddc35",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "038dc775cf7e423ddf8321c14076e88ebe355340bc864fe2c0c29db7e2fec51e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3966434729583366,
+          "checkedAt": "2026-12-18T05:08:21.124Z",
+          "recordingId": "apple_music:1286217383",
+          "artist": "Optical",
+          "song": "The Shining",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d0/a8/cc/d0a8cc05-c8e8-24d3-489d-8471c75e3bd9/mzaf_5831648664847832199.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1b835ce8d9daabd3a08eb781a91d7e5d3f2e4a0ae9a72a0bca3d9d3482debaf4",
+          "playbackRate": 3
+        },
+        "metadataSha256": "c7fd47bf8ffabf924534eebf65f9f82cfd349de9c5cfe3aa3d9ab2791490ff5f",
+        "anchorRecordingId": "apple_music:1286216201",
+        "anchorArtistName": "Optical",
+        "anchorTrackName": "Moving 808's"
+      }
+    },
+    {
+      "row": {
+        "style": "neurofunk",
+        "artist": "Optical",
+        "song": "Swift Glide",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/38/c4/2f/38c42f75-c956-84e3-78c7-c4161c5c7e21/mzaf_6136741961516442710.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/b4/1c/18/b41c1890-c84e-195b-b779-753eda116da6/5051142087638_cover.jpg/600x600bb.jpg",
+        "release_date": "2016-09-16",
+        "duration_sec": "480.267",
+        "artist_genre": "neurofunk",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/moving-808s/1286214747?i=1286216201&uo=4",
+        "source_url": "https://music.apple.com/gb/album/swift-glide/1286214747?i=1286217439&uo=4",
+        "recording_id": "apple_music:1286217439",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "neurofunk",
+        "artist": "Optical",
+        "song": "Swift Glide",
+        "recordingUrl": "https://music.apple.com/gb/album/swift-glide/1286214747?i=1286217439&uo=4",
+        "recordingId": "apple_music:1286217439",
+        "provider": "apple_music",
+        "appleTrackId": "1286217439",
+        "releaseTitle": "20YearsOfOptical, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/38/c4/2f/38c42f75-c956-84e3-78c7-c4161c5c7e21/mzaf_6136741961516442710.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/moving-808s/1286214747?i=1286216201&uo=4",
+        "evidenceLabel": "20YearsOfOptical, Vol. 1",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1286214747",
+        "appleArtistId": "29372379",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/swift-glide/1286214747",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Optical"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:12:45.600Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/38/c4/2f/38c42f75-c956-84e3-78c7-c4161c5c7e21/mzaf_6136741961516442710.plus.aac.p.m4a",
+          "sha256": "081fd45cfe478aa2b4196432d7674daeefdd9cfe553c664bdee763fee6420c27",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "038dc775cf7e423ddf8321c14076e88ebe355340bc864fe2c0c29db7e2fec51e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1944514239752166,
+          "checkedAt": "2026-12-18T05:12:45.600Z",
+          "recordingId": "apple_music:1286217439",
+          "artist": "Optical",
+          "song": "Swift Glide",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/38/c4/2f/38c42f75-c956-84e3-78c7-c4161c5c7e21/mzaf_6136741961516442710.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9362bbc59fa810598a3388bec88915dc5bb9af0ebdfbfdd0d05ce3a5303699af",
+          "playbackRate": 3
+        },
+        "metadataSha256": "c7fd47bf8ffabf924534eebf65f9f82cfd349de9c5cfe3aa3d9ab2791490ff5f",
+        "anchorRecordingId": "apple_music:1286216201",
+        "anchorArtistName": "Optical",
+        "anchorTrackName": "Moving 808's"
+      }
+    },
+    {
+      "row": {
+        "style": "neurofunk",
+        "artist": "Optical",
+        "song": "The End, Pt. 1",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ea/49/7f/ea497f7e-1d16-7b3b-b8ff-549ea9043b63/mzaf_7680585397976932188.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/b4/1c/18/b41c1890-c84e-195b-b779-753eda116da6/5051142087638_cover.jpg/600x600bb.jpg",
+        "release_date": "2016-09-16",
+        "duration_sec": "383.518",
+        "artist_genre": "neurofunk",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/moving-808s/1286214747?i=1286216201&uo=4",
+        "source_url": "https://music.apple.com/gb/album/the-end-pt-1/1286214747?i=1286217448&uo=4",
+        "recording_id": "apple_music:1286217448",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "neurofunk",
+        "artist": "Optical",
+        "song": "The End, Pt. 1",
+        "recordingUrl": "https://music.apple.com/gb/album/the-end-pt-1/1286214747?i=1286217448&uo=4",
+        "recordingId": "apple_music:1286217448",
+        "provider": "apple_music",
+        "appleTrackId": "1286217448",
+        "releaseTitle": "20YearsOfOptical, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ea/49/7f/ea497f7e-1d16-7b3b-b8ff-549ea9043b63/mzaf_7680585397976932188.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/moving-808s/1286214747?i=1286216201&uo=4",
+        "evidenceLabel": "20YearsOfOptical, Vol. 1",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1286214747",
+        "appleArtistId": "29372379",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/the-end-pt-1/1286214747",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Optical"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:14:40.794Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ea/49/7f/ea497f7e-1d16-7b3b-b8ff-549ea9043b63/mzaf_7680585397976932188.plus.aac.p.m4a",
+          "sha256": "3d76945139379a8aaeb59e750e776f8e32914d26ec025c4dc0c607ad3eeb8907",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "038dc775cf7e423ddf8321c14076e88ebe355340bc864fe2c0c29db7e2fec51e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.182662082003063,
+          "checkedAt": "2026-12-18T05:14:40.794Z",
+          "recordingId": "apple_music:1286217448",
+          "artist": "Optical",
+          "song": "The End, Pt. 1",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ea/49/7f/ea497f7e-1d16-7b3b-b8ff-549ea9043b63/mzaf_7680585397976932188.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "417cf322fd5520f414b884128b9eb175db02b433508cd09bfd050116b45bf9c2",
+          "playbackRate": 3
+        },
+        "metadataSha256": "c7fd47bf8ffabf924534eebf65f9f82cfd349de9c5cfe3aa3d9ab2791490ff5f",
+        "anchorRecordingId": "apple_music:1286216201",
+        "anchorArtistName": "Optical",
+        "anchorTrackName": "Moving 808's"
+      }
+    },
+    {
+      "row": {
+        "style": "neurofunk",
+        "artist": "Optical",
+        "song": "What's the Difference?",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/33/26/9d/33269dec-e6cd-50ef-3840-d64afbe5034f/mzaf_5487652326218888530.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/b4/1c/18/b41c1890-c84e-195b-b779-753eda116da6/5051142087638_cover.jpg/600x600bb.jpg",
+        "release_date": "2016-09-16",
+        "duration_sec": "416.15",
+        "artist_genre": "neurofunk",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/moving-808s/1286214747?i=1286216201&uo=4",
+        "source_url": "https://music.apple.com/gb/album/whats-the-difference/1286214747?i=1286217928&uo=4",
+        "recording_id": "apple_music:1286217928",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "neurofunk",
+        "artist": "Optical",
+        "song": "What's the Difference?",
+        "recordingUrl": "https://music.apple.com/gb/album/whats-the-difference/1286214747?i=1286217928&uo=4",
+        "recordingId": "apple_music:1286217928",
+        "provider": "apple_music",
+        "appleTrackId": "1286217928",
+        "releaseTitle": "20YearsOfOptical, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/33/26/9d/33269dec-e6cd-50ef-3840-d64afbe5034f/mzaf_5487652326218888530.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/moving-808s/1286214747?i=1286216201&uo=4",
+        "evidenceLabel": "20YearsOfOptical, Vol. 1",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1286214747",
+        "appleArtistId": "29372379",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/whats-the-difference/1286214747",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Optical"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:16:17.583Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/33/26/9d/33269dec-e6cd-50ef-3840-d64afbe5034f/mzaf_5487652326218888530.plus.aac.p.m4a",
+          "sha256": "c32e9602b6f6aaba1a9c05dc0b5cbbee8e11c0dcc9f8916bd0e5d9847d20caa6",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "038dc775cf7e423ddf8321c14076e88ebe355340bc864fe2c0c29db7e2fec51e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.233232260995633,
+          "checkedAt": "2026-12-18T05:16:17.583Z",
+          "recordingId": "apple_music:1286217928",
+          "artist": "Optical",
+          "song": "What's the Difference?",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/33/26/9d/33269dec-e6cd-50ef-3840-d64afbe5034f/mzaf_5487652326218888530.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8b3b5df6767ddb4f8b641453a4ea454b00bdd71dc031ed028d681406c9f23beb",
+          "playbackRate": 3
+        },
+        "metadataSha256": "c7fd47bf8ffabf924534eebf65f9f82cfd349de9c5cfe3aa3d9ab2791490ff5f",
+        "anchorRecordingId": "apple_music:1286216201",
+        "anchorArtistName": "Optical",
+        "anchorTrackName": "Moving 808's"
+      }
+    },
+    {
+      "row": {
+        "style": "neurofunk",
+        "artist": "Agressor Bunx",
+        "song": "Black Demon",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/a5/68/ee/a568ee01-1a80-d6b4-cf3a-2a2c6b135077/mzaf_14069745375357777063.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f1/c8/b8/f1c8b894-3ebe-5060-3999-a4eb2289973f/8790001344006.png/600x600bb.jpg",
+        "release_date": "2021-12-10",
+        "duration_sec": "286.907",
+        "artist_genre": "neurofunk",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/de/album/eternal-frost/1598480612?i=1598481104&uo=4",
+        "source_url": "https://music.apple.com/de/album/black-demon/1598480612?i=1598481097&uo=4",
+        "recording_id": "apple_music:1598481097",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "neurofunk",
+        "artist": "Agressor Bunx",
+        "song": "Black Demon",
+        "recordingUrl": "https://music.apple.com/de/album/black-demon/1598480612?i=1598481097&uo=4",
+        "recordingId": "apple_music:1598481097",
+        "provider": "apple_music",
+        "appleTrackId": "1598481097",
+        "releaseTitle": "Ensuing Cataclysm",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/a5/68/ee/a568ee01-1a80-d6b4-cf3a-2a2c6b135077/mzaf_14069745375357777063.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/de/album/eternal-frost/1598480612?i=1598481104&uo=4",
+        "evidenceLabel": "Ensuing Cataclysm",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1598480612",
+        "appleArtistId": "440423186",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/de/album/black-demon/1598480612",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Agressor Bunx"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:32:02.627Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/a5/68/ee/a568ee01-1a80-d6b4-cf3a-2a2c6b135077/mzaf_14069745375357777063.plus.aac.p.m4a",
+          "sha256": "8dd14c072c034938eb5ece5f1885cb169f6e049ac97540392c02e55716be37f2",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "386fd8c71a62158caf254d4fe06e9da251127c3c131f1f8ac46a19fda0f72d37",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1193294830096634,
+          "checkedAt": "2026-12-18T04:32:02.627Z",
+          "recordingId": "apple_music:1598481097",
+          "artist": "Agressor Bunx",
+          "song": "Black Demon",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/a5/68/ee/a568ee01-1a80-d6b4-cf3a-2a2c6b135077/mzaf_14069745375357777063.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a15d63853a6f99d034c3604902ebb354c9efdc273a3de0798f18672371bf544c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "76cdd56c9d6594b5c37a87e2216083c129aef0331126c3400cd80ea7f2d6f6af",
+        "anchorRecordingId": "apple_music:1598481104",
+        "anchorArtistName": "Agressor Bunx",
+        "anchorTrackName": "Eternal Frost"
+      }
+    },
+    {
+      "row": {
+        "style": "neurofunk",
+        "artist": "Agressor Bunx",
+        "song": "Excursion",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/95/86/97/95869706-af43-03ec-1995-1a8ba8c5eded/mzaf_1620876872982577188.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f1/c8/b8/f1c8b894-3ebe-5060-3999-a4eb2289973f/8790001344006.png/600x600bb.jpg",
+        "release_date": "2021-12-10",
+        "duration_sec": "250.356",
+        "artist_genre": "neurofunk",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/de/album/eternal-frost/1598480612?i=1598481104&uo=4",
+        "source_url": "https://music.apple.com/de/album/excursion/1598480612?i=1598481098&uo=4",
+        "recording_id": "apple_music:1598481098",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "neurofunk",
+        "artist": "Agressor Bunx",
+        "song": "Excursion",
+        "recordingUrl": "https://music.apple.com/de/album/excursion/1598480612?i=1598481098&uo=4",
+        "recordingId": "apple_music:1598481098",
+        "provider": "apple_music",
+        "appleTrackId": "1598481098",
+        "releaseTitle": "Ensuing Cataclysm",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/95/86/97/95869706-af43-03ec-1995-1a8ba8c5eded/mzaf_1620876872982577188.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/de/album/eternal-frost/1598480612?i=1598481104&uo=4",
+        "evidenceLabel": "Ensuing Cataclysm",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1598480612",
+        "appleArtistId": "440423186",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/de/album/excursion/1598480612",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Agressor Bunx"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:00:44.623Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/95/86/97/95869706-af43-03ec-1995-1a8ba8c5eded/mzaf_1620876872982577188.plus.aac.p.m4a",
+          "sha256": "19b41aa8aed6d68325ed4471a071592e4d5cb9729b518cea5d1fa021c322a70a",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "386fd8c71a62158caf254d4fe06e9da251127c3c131f1f8ac46a19fda0f72d37",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.241286623982103,
+          "checkedAt": "2026-12-18T05:00:44.623Z",
+          "recordingId": "apple_music:1598481098",
+          "artist": "Agressor Bunx",
+          "song": "Excursion",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/95/86/97/95869706-af43-03ec-1995-1a8ba8c5eded/mzaf_1620876872982577188.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "94220781c70f0a63d73ef495bf2306bd54a701ad80c1a0e346b47934dd67ecff",
+          "playbackRate": 3
+        },
+        "metadataSha256": "76cdd56c9d6594b5c37a87e2216083c129aef0331126c3400cd80ea7f2d6f6af",
+        "anchorRecordingId": "apple_music:1598481104",
+        "anchorArtistName": "Agressor Bunx",
+        "anchorTrackName": "Eternal Frost"
+      }
+    },
+    {
+      "row": {
+        "style": "neurofunk",
+        "artist": "Agressor Bunx",
+        "song": "Deadline",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/81/74/ab/8174abb3-67e9-856b-4012-791eed5b1812/mzaf_4775760558433963823.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f1/c8/b8/f1c8b894-3ebe-5060-3999-a4eb2289973f/8790001344006.png/600x600bb.jpg",
+        "release_date": "2021-12-10",
+        "duration_sec": "275.873",
+        "artist_genre": "neurofunk",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/de/album/eternal-frost/1598480612?i=1598481104&uo=4",
+        "source_url": "https://music.apple.com/de/album/deadline/1598480612?i=1598481099&uo=4",
+        "recording_id": "apple_music:1598481099",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "neurofunk",
+        "artist": "Agressor Bunx",
+        "song": "Deadline",
+        "recordingUrl": "https://music.apple.com/de/album/deadline/1598480612?i=1598481099&uo=4",
+        "recordingId": "apple_music:1598481099",
+        "provider": "apple_music",
+        "appleTrackId": "1598481099",
+        "releaseTitle": "Ensuing Cataclysm",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/81/74/ab/8174abb3-67e9-856b-4012-791eed5b1812/mzaf_4775760558433963823.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/de/album/eternal-frost/1598480612?i=1598481104&uo=4",
+        "evidenceLabel": "Ensuing Cataclysm",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1598480612",
+        "appleArtistId": "440423186",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/de/album/deadline/1598480612",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Agressor Bunx"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:04:47.394Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/81/74/ab/8174abb3-67e9-856b-4012-791eed5b1812/mzaf_4775760558433963823.plus.aac.p.m4a",
+          "sha256": "39705ebf29a9bd80e813078809451d47940655e8164d86c44f57f8f97ede7f82",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "386fd8c71a62158caf254d4fe06e9da251127c3c131f1f8ac46a19fda0f72d37",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2564462790008717,
+          "checkedAt": "2026-12-18T05:04:47.394Z",
+          "recordingId": "apple_music:1598481099",
+          "artist": "Agressor Bunx",
+          "song": "Deadline",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/81/74/ab/8174abb3-67e9-856b-4012-791eed5b1812/mzaf_4775760558433963823.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0d0bc168e8e88f2662296507241651eefe989008feba7ab054504703609012ed",
+          "playbackRate": 3
+        },
+        "metadataSha256": "76cdd56c9d6594b5c37a87e2216083c129aef0331126c3400cd80ea7f2d6f6af",
+        "anchorRecordingId": "apple_music:1598481104",
+        "anchorArtistName": "Agressor Bunx",
+        "anchorTrackName": "Eternal Frost"
+      }
+    },
+    {
+      "row": {
+        "style": "neurofunk",
+        "artist": "Agressor Bunx",
+        "song": "Dissolve",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/2c/ae/5b/2cae5b3a-f5c6-f04f-d7cb-7184ed0c3978/mzaf_2683633668327173433.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f1/c8/b8/f1c8b894-3ebe-5060-3999-a4eb2289973f/8790001344006.png/600x600bb.jpg",
+        "release_date": "2021-12-10",
+        "duration_sec": "260.847",
+        "artist_genre": "neurofunk",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/de/album/eternal-frost/1598480612?i=1598481104&uo=4",
+        "source_url": "https://music.apple.com/us/album/dissolve/1598480612?i=1598481101&uo=4",
+        "recording_id": "apple_music:1598481101",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "neurofunk",
+        "artist": "Agressor Bunx",
+        "song": "Dissolve",
+        "recordingUrl": "https://music.apple.com/us/album/dissolve/1598480612?i=1598481101&uo=4",
+        "recordingId": "apple_music:1598481101",
+        "provider": "apple_music",
+        "appleTrackId": "1598481101",
+        "releaseTitle": "Ensuing Cataclysm",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/2c/ae/5b/2cae5b3a-f5c6-f04f-d7cb-7184ed0c3978/mzaf_2683633668327173433.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/de/album/eternal-frost/1598480612?i=1598481104&uo=4",
+        "evidenceLabel": "Ensuing Cataclysm",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1598480612",
+        "appleArtistId": "440423186",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/dissolve/1598480612",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Agressor Bunx"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:08:25.305Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/2c/ae/5b/2cae5b3a-f5c6-f04f-d7cb-7184ed0c3978/mzaf_2683633668327173433.plus.aac.p.m4a",
+          "sha256": "ee652aa1a2540f0cbf6e23f57ebfb863ce09dd8fe0bf435f973122b50d5aefa9",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "386fd8c71a62158caf254d4fe06e9da251127c3c131f1f8ac46a19fda0f72d37",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3496503379821503,
+          "checkedAt": "2026-12-18T05:08:25.305Z",
+          "recordingId": "apple_music:1598481101",
+          "artist": "Agressor Bunx",
+          "song": "Dissolve",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/2c/ae/5b/2cae5b3a-f5c6-f04f-d7cb-7184ed0c3978/mzaf_2683633668327173433.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5b1341430cb20c7d3a095449936420d28596cd9ab0b530b98c726412d7f7a837",
+          "playbackRate": 3
+        },
+        "metadataSha256": "b6c9a683d8c48941bb28225177c7425403a4a5cc0215705447cd895e02e537a3",
+        "anchorRecordingId": "apple_music:1598481104",
+        "anchorArtistName": "Agressor Bunx",
+        "anchorTrackName": "Eternal Frost"
+      }
+    },
+    {
+      "row": {
+        "style": "neurofunk",
+        "artist": "Agressor Bunx",
+        "song": "Final Mission",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/28/f3/7d/28f37d47-e69e-dc61-2098-ade2ecc2b60f/mzaf_8282781189114105467.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f1/c8/b8/f1c8b894-3ebe-5060-3999-a4eb2289973f/8790001344006.png/600x600bb.jpg",
+        "release_date": "2021-12-10",
+        "duration_sec": "240.36",
+        "artist_genre": "neurofunk",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/de/album/eternal-frost/1598480612?i=1598481104&uo=4",
+        "source_url": "https://music.apple.com/de/album/final-mission/1598480612?i=1598481103&uo=4",
+        "recording_id": "apple_music:1598481103",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "neurofunk",
+        "artist": "Agressor Bunx",
+        "song": "Final Mission",
+        "recordingUrl": "https://music.apple.com/de/album/final-mission/1598480612?i=1598481103&uo=4",
+        "recordingId": "apple_music:1598481103",
+        "provider": "apple_music",
+        "appleTrackId": "1598481103",
+        "releaseTitle": "Ensuing Cataclysm",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/28/f3/7d/28f37d47-e69e-dc61-2098-ade2ecc2b60f/mzaf_8282781189114105467.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/de/album/eternal-frost/1598480612?i=1598481104&uo=4",
+        "evidenceLabel": "Ensuing Cataclysm",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1598480612",
+        "appleArtistId": "440423186",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/de/album/final-mission/1598480612",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Agressor Bunx"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:12:45.516Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/28/f3/7d/28f37d47-e69e-dc61-2098-ade2ecc2b60f/mzaf_8282781189114105467.plus.aac.p.m4a",
+          "sha256": "a34c517225777fdd23ba826f678a8544c95e7ed4d00bb6d81225d8a7e63fef69",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "386fd8c71a62158caf254d4fe06e9da251127c3c131f1f8ac46a19fda0f72d37",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.151665360981095,
+          "checkedAt": "2026-12-18T05:12:45.516Z",
+          "recordingId": "apple_music:1598481103",
+          "artist": "Agressor Bunx",
+          "song": "Final Mission",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/28/f3/7d/28f37d47-e69e-dc61-2098-ade2ecc2b60f/mzaf_8282781189114105467.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "bb4a0ded5b961db3137663a0c7a3e126c029105624ecf45736bb0cd6a00d3f14",
+          "playbackRate": 3
+        },
+        "metadataSha256": "76cdd56c9d6594b5c37a87e2216083c129aef0331126c3400cd80ea7f2d6f6af",
+        "anchorRecordingId": "apple_music:1598481104",
+        "anchorArtistName": "Agressor Bunx",
+        "anchorTrackName": "Eternal Frost"
+      }
+    },
+    {
+      "row": {
+        "style": "neurofunk",
+        "artist": "Agressor Bunx",
+        "song": "Clan",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/35/bf/e5/35bfe5db-2f10-99fa-14c7-25edc105b2d3/mzaf_7668118398006291097.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f1/c8/b8/f1c8b894-3ebe-5060-3999-a4eb2289973f/8790001344006.png/600x600bb.jpg",
+        "release_date": "2021-12-10",
+        "duration_sec": "220.722",
+        "artist_genre": "neurofunk",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/de/album/eternal-frost/1598480612?i=1598481104&uo=4",
+        "source_url": "https://music.apple.com/de/album/clan/1598480612?i=1598481105&uo=4",
+        "recording_id": "apple_music:1598481105",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "neurofunk",
+        "artist": "Agressor Bunx",
+        "song": "Clan",
+        "recordingUrl": "https://music.apple.com/de/album/clan/1598480612?i=1598481105&uo=4",
+        "recordingId": "apple_music:1598481105",
+        "provider": "apple_music",
+        "appleTrackId": "1598481105",
+        "releaseTitle": "Ensuing Cataclysm",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/35/bf/e5/35bfe5db-2f10-99fa-14c7-25edc105b2d3/mzaf_7668118398006291097.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/de/album/eternal-frost/1598480612?i=1598481104&uo=4",
+        "evidenceLabel": "Ensuing Cataclysm",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1598480612",
+        "appleArtistId": "440423186",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/de/album/clan/1598480612",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Agressor Bunx"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:14:43.169Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/35/bf/e5/35bfe5db-2f10-99fa-14c7-25edc105b2d3/mzaf_7668118398006291097.plus.aac.p.m4a",
+          "sha256": "c3260839b51be8a1330b5840beca0a16fd0c585d22ccc1a6f6774855bef07f62",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "386fd8c71a62158caf254d4fe06e9da251127c3c131f1f8ac46a19fda0f72d37",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.385728827004963,
+          "checkedAt": "2026-12-18T05:14:43.169Z",
+          "recordingId": "apple_music:1598481105",
+          "artist": "Agressor Bunx",
+          "song": "Clan",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/35/bf/e5/35bfe5db-2f10-99fa-14c7-25edc105b2d3/mzaf_7668118398006291097.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1108be621f9ad7c48c8b870b38d6cc5777b67877bdaa46f562b5a5c67b8af141",
+          "playbackRate": 3
+        },
+        "metadataSha256": "76cdd56c9d6594b5c37a87e2216083c129aef0331126c3400cd80ea7f2d6f6af",
+        "anchorRecordingId": "apple_music:1598481104",
+        "anchorArtistName": "Agressor Bunx",
+        "anchorTrackName": "Eternal Frost"
+      }
+    },
+    {
+      "row": {
+        "style": "neurofunk",
+        "artist": "Agressor Bunx",
+        "song": "Incoming Transmission",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/6f/35/08/6f350872-6082-fbae-502b-41b6ce637dd3/mzaf_1004576814352046510.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f1/c8/b8/f1c8b894-3ebe-5060-3999-a4eb2289973f/8790001344006.png/600x600bb.jpg",
+        "release_date": "2021-12-10",
+        "duration_sec": "272.073",
+        "artist_genre": "neurofunk",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/de/album/eternal-frost/1598480612?i=1598481104&uo=4",
+        "source_url": "https://music.apple.com/de/album/incoming-transmission/1598480612?i=1598481106&uo=4",
+        "recording_id": "apple_music:1598481106",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "neurofunk",
+        "artist": "Agressor Bunx",
+        "song": "Incoming Transmission",
+        "recordingUrl": "https://music.apple.com/de/album/incoming-transmission/1598480612?i=1598481106&uo=4",
+        "recordingId": "apple_music:1598481106",
+        "provider": "apple_music",
+        "appleTrackId": "1598481106",
+        "releaseTitle": "Ensuing Cataclysm",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/6f/35/08/6f350872-6082-fbae-502b-41b6ce637dd3/mzaf_1004576814352046510.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/de/album/eternal-frost/1598480612?i=1598481104&uo=4",
+        "evidenceLabel": "Ensuing Cataclysm",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1598480612",
+        "appleArtistId": "440423186",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/de/album/incoming-transmission/1598480612",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Agressor Bunx"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:16:17.167Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/6f/35/08/6f350872-6082-fbae-502b-41b6ce637dd3/mzaf_1004576814352046510.plus.aac.p.m4a",
+          "sha256": "a28d2af662d813342cb680725daf8b439c214cccde61bbba227f6ccfdf74408b",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "386fd8c71a62158caf254d4fe06e9da251127c3c131f1f8ac46a19fda0f72d37",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2779545240069847,
+          "checkedAt": "2026-12-18T05:16:17.167Z",
+          "recordingId": "apple_music:1598481106",
+          "artist": "Agressor Bunx",
+          "song": "Incoming Transmission",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/6f/35/08/6f350872-6082-fbae-502b-41b6ce637dd3/mzaf_1004576814352046510.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b1667f0cf5d9d0c4f1f02fd27f5b8374256d1c0bc3ca168fe0197ab48e05ad92",
+          "playbackRate": 3
+        },
+        "metadataSha256": "76cdd56c9d6594b5c37a87e2216083c129aef0331126c3400cd80ea7f2d6f6af",
+        "anchorRecordingId": "apple_music:1598481104",
+        "anchorArtistName": "Agressor Bunx",
+        "anchorTrackName": "Eternal Frost"
+      }
+    },
+    {
+      "row": {
+        "style": "neurofunk",
+        "artist": "Agressor Bunx",
+        "song": "Quantum Theory",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/f6/a8/29/f6a8291a-1b86-221c-4519-be2505dce20d/mzaf_12773901339016045704.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f1/c8/b8/f1c8b894-3ebe-5060-3999-a4eb2289973f/8790001344006.png/600x600bb.jpg",
+        "release_date": "2021-12-10",
+        "duration_sec": "285.062",
+        "artist_genre": "neurofunk",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/de/album/eternal-frost/1598480612?i=1598481104&uo=4",
+        "source_url": "https://music.apple.com/de/album/quantum-theory/1598480612?i=1598481110&uo=4",
+        "recording_id": "apple_music:1598481110",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "neurofunk",
+        "artist": "Agressor Bunx",
+        "song": "Quantum Theory",
+        "recordingUrl": "https://music.apple.com/de/album/quantum-theory/1598480612?i=1598481110&uo=4",
+        "recordingId": "apple_music:1598481110",
+        "provider": "apple_music",
+        "appleTrackId": "1598481110",
+        "releaseTitle": "Ensuing Cataclysm",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/f6/a8/29/f6a8291a-1b86-221c-4519-be2505dce20d/mzaf_12773901339016045704.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/de/album/eternal-frost/1598480612?i=1598481104&uo=4",
+        "evidenceLabel": "Ensuing Cataclysm",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1598480612",
+        "appleArtistId": "440423186",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/de/album/quantum-theory/1598480612",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Agressor Bunx"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:17:46.164Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/f6/a8/29/f6a8291a-1b86-221c-4519-be2505dce20d/mzaf_12773901339016045704.plus.aac.p.m4a",
+          "sha256": "212a9f7caf374ed0cdcedcb394b6aed34ea81e320f46c33f791d3f9379125186",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "386fd8c71a62158caf254d4fe06e9da251127c3c131f1f8ac46a19fda0f72d37",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.350475861988717,
+          "checkedAt": "2026-12-18T05:17:46.164Z",
+          "recordingId": "apple_music:1598481110",
+          "artist": "Agressor Bunx",
+          "song": "Quantum Theory",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/f6/a8/29/f6a8291a-1b86-221c-4519-be2505dce20d/mzaf_12773901339016045704.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a31a4147e8720c0c15afd50c7488beefc33aa16b8920e658914d63fb1b399863",
+          "playbackRate": 3
+        },
+        "metadataSha256": "76cdd56c9d6594b5c37a87e2216083c129aef0331126c3400cd80ea7f2d6f6af",
+        "anchorRecordingId": "apple_music:1598481104",
+        "anchorArtistName": "Agressor Bunx",
+        "anchorTrackName": "Eternal Frost"
+      }
+    },
+    {
+      "row": {
+        "style": "neurofunk",
+        "artist": "DOOM",
+        "song": "Evil",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/74/20/a8/7420a804-c1b8-5a95-afd7-d277b14938d2/mzaf_4087247302634408414.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/bd/0d/5f/bd0d5f28-ff03-54e9-8329-7ea05673b2ee/5057272505288_cover.jpg/600x600bb.jpg",
+        "release_date": "2018-05-14",
+        "duration_sec": "264.557",
+        "artist_genre": "neurofunk",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/evil/1729651118",
+        "source_url": "https://music.apple.com/us/album/evil/1729651118?i=1729651123&uo=4",
+        "recording_id": "apple_music:1729651123",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "neurofunk",
+        "artist": "DOOM",
+        "song": "Evil",
+        "recordingUrl": "https://music.apple.com/us/album/evil/1729651118?i=1729651123&uo=4",
+        "recordingId": "apple_music:1729651123",
+        "provider": "apple_music",
+        "appleTrackId": "1729651123",
+        "releaseTitle": "Neurofunk 2.0",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/74/20/a8/7420a804-c1b8-5a95-afd7-d277b14938d2/mzaf_4087247302634408414.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/evil/1729651118",
+        "evidenceLabel": "Apple Music · Neurofunk 2.0",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1729651118",
+        "appleArtistId": "41361664",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/us/album/evil/1729651118",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DOOM"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:12:29.542Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/74/20/a8/7420a804-c1b8-5a95-afd7-d277b14938d2/mzaf_4087247302634408414.plus.aac.p.m4a",
+          "sha256": "f9d4400abea5f3bccf9287697aa07ae103d3518188ea95fb5df1765039eb37e6",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f60d913191fe65128f545ab4c0a980a42ae7e7b372a5959b46b47fa524dd439f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3675565209937464,
+          "checkedAt": "2026-12-18T05:12:29.542Z",
+          "recordingId": "apple_music:1729651123",
+          "artist": "DOOM",
+          "song": "Evil",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/74/20/a8/7420a804-c1b8-5a95-afd7-d277b14938d2/mzaf_4087247302634408414.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "28aec9671f21adb8d6a1fb4a31e1cb71a087a2392082d137728fcb4856761502",
+          "playbackRate": 3
+        },
+        "metadataSha256": "9523419b507d5547ec5650fde44e37d7765560cd3dcda65d9ef296eecb303ce0"
+      }
+    },
+    {
+      "row": {
+        "style": "neurofunk",
+        "artist": "Golavr",
+        "song": "Dusk Maze",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/32/b9/d6/32b9d6bc-27ec-b72d-5acb-dbf897597649/mzaf_12779121266806667572.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/bd/0d/5f/bd0d5f28-ff03-54e9-8329-7ea05673b2ee/5057272505288_cover.jpg/600x600bb.jpg",
+        "release_date": "2019-07-08",
+        "duration_sec": "327.972",
+        "artist_genre": "neurofunk",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/dusk-maze/1729651118",
+        "source_url": "https://music.apple.com/us/album/dusk-maze/1729651118?i=1729651124&uo=4",
+        "recording_id": "apple_music:1729651124",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "neurofunk",
+        "artist": "Golavr",
+        "song": "Dusk Maze",
+        "recordingUrl": "https://music.apple.com/us/album/dusk-maze/1729651118?i=1729651124&uo=4",
+        "recordingId": "apple_music:1729651124",
+        "provider": "apple_music",
+        "appleTrackId": "1729651124",
+        "releaseTitle": "Neurofunk 2.0",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/32/b9/d6/32b9d6bc-27ec-b72d-5acb-dbf897597649/mzaf_12779121266806667572.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/dusk-maze/1729651118",
+        "evidenceLabel": "Apple Music · Neurofunk 2.0",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1729651118",
+        "appleArtistId": "1472992571",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/us/album/dusk-maze/1729651118",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Golavr"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:12:33.913Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/32/b9/d6/32b9d6bc-27ec-b72d-5acb-dbf897597649/mzaf_12779121266806667572.plus.aac.p.m4a",
+          "sha256": "0ac5067fe70220779a9ecdc9e9115e7eec4f09316561fe0332e5d09ed8013ce4",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f60d913191fe65128f545ab4c0a980a42ae7e7b372a5959b46b47fa524dd439f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.5270720110074674,
+          "checkedAt": "2026-12-18T05:12:33.913Z",
+          "recordingId": "apple_music:1729651124",
+          "artist": "Golavr",
+          "song": "Dusk Maze",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/32/b9/d6/32b9d6bc-27ec-b72d-5acb-dbf897597649/mzaf_12779121266806667572.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e90c3796327bf16cac75c6b3352f30c34dbd69951ed5aed6580b62b62c47b1df",
+          "playbackRate": 3
+        },
+        "metadataSha256": "9523419b507d5547ec5650fde44e37d7765560cd3dcda65d9ef296eecb303ce0"
+      }
+    },
+    {
+      "row": {
+        "style": "neurofunk",
+        "artist": "CollapseR",
+        "song": "Cyberskull",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/21/d0/ac/21d0ac2e-1887-306e-7e72-cfab70fa3a88/mzaf_2246559612364032387.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/bd/0d/5f/bd0d5f28-ff03-54e9-8329-7ea05673b2ee/5057272505288_cover.jpg/600x600bb.jpg",
+        "release_date": "2018-05-14",
+        "duration_sec": "226.54",
+        "artist_genre": "neurofunk",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/cyberskull/1729651118",
+        "source_url": "https://music.apple.com/us/album/cyberskull/1729651118?i=1729651125&uo=4",
+        "recording_id": "apple_music:1729651125",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "neurofunk",
+        "artist": "CollapseR",
+        "song": "Cyberskull",
+        "recordingUrl": "https://music.apple.com/us/album/cyberskull/1729651118?i=1729651125&uo=4",
+        "recordingId": "apple_music:1729651125",
+        "provider": "apple_music",
+        "appleTrackId": "1729651125",
+        "releaseTitle": "Neurofunk 2.0",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/21/d0/ac/21d0ac2e-1887-306e-7e72-cfab70fa3a88/mzaf_2246559612364032387.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/cyberskull/1729651118",
+        "evidenceLabel": "Apple Music · Neurofunk 2.0",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1729651118",
+        "appleArtistId": "1382878473",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/us/album/cyberskull/1729651118",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "CollapseR"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:12:33.882Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/21/d0/ac/21d0ac2e-1887-306e-7e72-cfab70fa3a88/mzaf_2246559612364032387.plus.aac.p.m4a",
+          "sha256": "4bc83c7c363888a0ad5bd6012fbc7cc05294ddc91ecc5134f6332d2e23b440d2",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f60d913191fe65128f545ab4c0a980a42ae7e7b372a5959b46b47fa524dd439f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.148006953968919,
+          "checkedAt": "2026-12-18T05:12:33.882Z",
+          "recordingId": "apple_music:1729651125",
+          "artist": "CollapseR",
+          "song": "Cyberskull",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/21/d0/ac/21d0ac2e-1887-306e-7e72-cfab70fa3a88/mzaf_2246559612364032387.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "361234e2f5ba7c9bc0d06488a85501158cb66b26589a3553e250ea67479ae412",
+          "playbackRate": 3
+        },
+        "metadataSha256": "9523419b507d5547ec5650fde44e37d7765560cd3dcda65d9ef296eecb303ce0"
+      }
+    },
+    {
+      "row": {
+        "style": "neurofunk",
+        "artist": "TNTKLZ",
+        "song": "Affirmative",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/4a/5d/0c/4a5d0cf2-c961-d627-ff9c-15ed1fbc6169/mzaf_2547937887498758992.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/bd/0d/5f/bd0d5f28-ff03-54e9-8329-7ea05673b2ee/5057272505288_cover.jpg/600x600bb.jpg",
+        "release_date": "2020-02-21",
+        "duration_sec": "264.838",
+        "artist_genre": "neurofunk",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/affirmative/1729651118",
+        "source_url": "https://music.apple.com/us/album/affirmative/1729651118?i=1729651187&uo=4",
+        "recording_id": "apple_music:1729651187",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "neurofunk",
+        "artist": "TNTKLZ",
+        "song": "Affirmative",
+        "recordingUrl": "https://music.apple.com/us/album/affirmative/1729651118?i=1729651187&uo=4",
+        "recordingId": "apple_music:1729651187",
+        "provider": "apple_music",
+        "appleTrackId": "1729651187",
+        "releaseTitle": "Neurofunk 2.0",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/4a/5d/0c/4a5d0cf2-c961-d627-ff9c-15ed1fbc6169/mzaf_2547937887498758992.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/affirmative/1729651118",
+        "evidenceLabel": "Apple Music · Neurofunk 2.0",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1729651118",
+        "appleArtistId": "1499343106",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/us/album/affirmative/1729651118",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "TNTKLZ"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:12:33.975Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/4a/5d/0c/4a5d0cf2-c961-d627-ff9c-15ed1fbc6169/mzaf_2547937887498758992.plus.aac.p.m4a",
+          "sha256": "2a60a12c0581e10d69eed390443525f8cfefdfc9c9adf351e3a3d20d4e404396",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f60d913191fe65128f545ab4c0a980a42ae7e7b372a5959b46b47fa524dd439f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3398406109777388,
+          "checkedAt": "2026-12-18T05:12:33.975Z",
+          "recordingId": "apple_music:1729651187",
+          "artist": "TNTKLZ",
+          "song": "Affirmative",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/4a/5d/0c/4a5d0cf2-c961-d627-ff9c-15ed1fbc6169/mzaf_2547937887498758992.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "628a888fd20505af0794c38678aa83189c02fa549cc527e6a397b87cd6ead083",
+          "playbackRate": 3
+        },
+        "metadataSha256": "9523419b507d5547ec5650fde44e37d7765560cd3dcda65d9ef296eecb303ce0"
+      }
+    },
+    {
+      "row": {
+        "style": "neurofunk",
+        "artist": "Skyshok",
+        "song": "Panic",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/2e/87/c8/2e87c8e5-fa0d-8e99-2ab9-96027a31b2b3/mzaf_5400105266989448835.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/bd/0d/5f/bd0d5f28-ff03-54e9-8329-7ea05673b2ee/5057272505288_cover.jpg/600x600bb.jpg",
+        "release_date": "2017-04-01",
+        "duration_sec": "180.144",
+        "artist_genre": "neurofunk",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/panic/1729651118",
+        "source_url": "https://music.apple.com/us/album/panic/1729651118?i=1729651188&uo=4",
+        "recording_id": "apple_music:1729651188",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "neurofunk",
+        "artist": "Skyshok",
+        "song": "Panic",
+        "recordingUrl": "https://music.apple.com/us/album/panic/1729651118?i=1729651188&uo=4",
+        "recordingId": "apple_music:1729651188",
+        "provider": "apple_music",
+        "appleTrackId": "1729651188",
+        "releaseTitle": "Neurofunk 2.0",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/2e/87/c8/2e87c8e5-fa0d-8e99-2ab9-96027a31b2b3/mzaf_5400105266989448835.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/panic/1729651118",
+        "evidenceLabel": "Apple Music · Neurofunk 2.0",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1729651118",
+        "appleArtistId": "909878655",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/us/album/panic/1729651118",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Skyshok"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:12:37.227Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/2e/87/c8/2e87c8e5-fa0d-8e99-2ab9-96027a31b2b3/mzaf_5400105266989448835.plus.aac.p.m4a",
+          "sha256": "3d452bb85c5fd314cd44147f1460103f7886470c579f77a889fe28945d21c681",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f60d913191fe65128f545ab4c0a980a42ae7e7b372a5959b46b47fa524dd439f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3828862100033006,
+          "checkedAt": "2026-12-18T05:12:37.227Z",
+          "recordingId": "apple_music:1729651188",
+          "artist": "Skyshok",
+          "song": "Panic",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/2e/87/c8/2e87c8e5-fa0d-8e99-2ab9-96027a31b2b3/mzaf_5400105266989448835.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e626897bf118c9d8ee8ee537f504282f7f21b3e03971a757c83761945870dfa4",
+          "playbackRate": 3
+        },
+        "metadataSha256": "9523419b507d5547ec5650fde44e37d7765560cd3dcda65d9ef296eecb303ce0"
+      }
+    },
+    {
+      "row": {
+        "style": "neurofunk",
+        "artist": "SHOCKER",
+        "song": "Sunchronized",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/b6/f5/80/b6f580a8-dfe3-4ea8-2c7e-130667b2bf1e/mzaf_6505752089850861538.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/bd/0d/5f/bd0d5f28-ff03-54e9-8329-7ea05673b2ee/5057272505288_cover.jpg/600x600bb.jpg",
+        "release_date": "2020-11-27",
+        "duration_sec": "305.181",
+        "artist_genre": "neurofunk",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/sunchronized/1729651118",
+        "source_url": "https://music.apple.com/us/album/sunchronized/1729651118?i=1729651190&uo=4",
+        "recording_id": "apple_music:1729651190",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "neurofunk",
+        "artist": "SHOCKER",
+        "song": "Sunchronized",
+        "recordingUrl": "https://music.apple.com/us/album/sunchronized/1729651118?i=1729651190&uo=4",
+        "recordingId": "apple_music:1729651190",
+        "provider": "apple_music",
+        "appleTrackId": "1729651190",
+        "releaseTitle": "Neurofunk 2.0",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/b6/f5/80/b6f580a8-dfe3-4ea8-2c7e-130667b2bf1e/mzaf_6505752089850861538.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/sunchronized/1729651118",
+        "evidenceLabel": "Apple Music · Neurofunk 2.0",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1729651118",
+        "appleArtistId": "1717986933",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/us/album/sunchronized/1729651118",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "SHOCKER"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:12:37.394Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/b6/f5/80/b6f580a8-dfe3-4ea8-2c7e-130667b2bf1e/mzaf_6505752089850861538.plus.aac.p.m4a",
+          "sha256": "b7cbb2017d0ddf568e5d489555c0d1146a5ff05aa7bb1b3bf461c2c6b157e93a",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f60d913191fe65128f545ab4c0a980a42ae7e7b372a5959b46b47fa524dd439f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3903158670199405,
+          "checkedAt": "2026-12-18T05:12:37.394Z",
+          "recordingId": "apple_music:1729651190",
+          "artist": "SHOCKER",
+          "song": "Sunchronized",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/b6/f5/80/b6f580a8-dfe3-4ea8-2c7e-130667b2bf1e/mzaf_6505752089850861538.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4fecda621d31992de061a18f7cd8ac2203201d2366c9728a7bc243530e23f2a1",
+          "playbackRate": 3
+        },
+        "metadataSha256": "9523419b507d5547ec5650fde44e37d7765560cd3dcda65d9ef296eecb303ce0"
+      }
+    },
+    {
+      "row": {
+        "style": "neurofunk",
+        "artist": "Michael Rogel",
+        "song": "Gone",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/3a/63/2a/3a632ad6-87e3-5b34-2d6f-be94ba3fee57/mzaf_4723135829253127221.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/71/a4/32/71a43246-1c00-91e4-95de-974d72e63fd0/5057272374990_cover.jpg/600x600bb.jpg",
+        "release_date": "2017-04-14",
+        "duration_sec": "193.333",
+        "artist_genre": "neurofunk",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/gone/1730411999",
+        "source_url": "https://music.apple.com/us/album/gone/1730411999?i=1730412007&uo=4",
+        "recording_id": "apple_music:1730412007",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "neurofunk",
+        "artist": "Michael Rogel",
+        "song": "Gone",
+        "recordingUrl": "https://music.apple.com/us/album/gone/1730411999?i=1730412007&uo=4",
+        "recordingId": "apple_music:1730412007",
+        "provider": "apple_music",
+        "appleTrackId": "1730412007",
+        "releaseTitle": "Neurofunk Vol 2",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/3a/63/2a/3a632ad6-87e3-5b34-2d6f-be94ba3fee57/mzaf_4723135829253127221.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/gone/1730411999",
+        "evidenceLabel": "Apple Music · Neurofunk Vol 2",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1730411999",
+        "appleArtistId": "939327403",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/us/album/gone/1730411999",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Michael Rogel"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:12:40.787Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/3a/63/2a/3a632ad6-87e3-5b34-2d6f-be94ba3fee57/mzaf_4723135829253127221.plus.aac.p.m4a",
+          "sha256": "db98ad52e3757c5122a602381aa72665e98e4b0793c83016aa15f4965e9c74e2",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d5ad38bfa5c3e44e516b26c34fa74c7ba2e1c56f1dfcab46ec4e70452b5fe11b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.237214036993033,
+          "checkedAt": "2026-12-18T05:12:40.787Z",
+          "recordingId": "apple_music:1730412007",
+          "artist": "Michael Rogel",
+          "song": "Gone",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/3a/63/2a/3a632ad6-87e3-5b34-2d6f-be94ba3fee57/mzaf_4723135829253127221.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c1c49d457be50efb11dfedfb371ceb22b59f4fe9cd9d42d07cc83ffe1c04ddb1",
+          "playbackRate": 3
+        },
+        "metadataSha256": "9523419b507d5547ec5650fde44e37d7765560cd3dcda65d9ef296eecb303ce0"
+      }
+    },
+    {
+      "row": {
+        "style": "neurofunk",
+        "artist": "Inneri Duo",
+        "song": "Memory Lost",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/1a/43/b7/1a43b764-2b5b-8bd1-ff4f-2d378e92dcf3/mzaf_1721185512547332344.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/71/a4/32/71a43246-1c00-91e4-95de-974d72e63fd0/5057272374990_cover.jpg/600x600bb.jpg",
+        "release_date": "2018-08-06",
+        "duration_sec": "314.483",
+        "artist_genre": "neurofunk",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/memory-lost/1730411999",
+        "source_url": "https://music.apple.com/us/album/memory-lost/1730411999?i=1730412009&uo=4",
+        "recording_id": "apple_music:1730412009",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "neurofunk",
+        "artist": "Inneri Duo",
+        "song": "Memory Lost",
+        "recordingUrl": "https://music.apple.com/us/album/memory-lost/1730411999?i=1730412009&uo=4",
+        "recordingId": "apple_music:1730412009",
+        "provider": "apple_music",
+        "appleTrackId": "1730412009",
+        "releaseTitle": "Neurofunk Vol 2",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/1a/43/b7/1a43b764-2b5b-8bd1-ff4f-2d378e92dcf3/mzaf_1721185512547332344.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/memory-lost/1730411999",
+        "evidenceLabel": "Apple Music · Neurofunk Vol 2",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1730411999",
+        "appleArtistId": "1164749419",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/us/album/memory-lost/1730411999",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Inneri Duo"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:12:42.516Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/1a/43/b7/1a43b764-2b5b-8bd1-ff4f-2d378e92dcf3/mzaf_1721185512547332344.plus.aac.p.m4a",
+          "sha256": "105bb82aa0e3ad75bbf102c8e66621200749b75ff1cc264a7182c327887f479f",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d5ad38bfa5c3e44e516b26c34fa74c7ba2e1c56f1dfcab46ec4e70452b5fe11b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.332363132015351,
+          "checkedAt": "2026-12-18T05:12:42.516Z",
+          "recordingId": "apple_music:1730412009",
+          "artist": "Inneri Duo",
+          "song": "Memory Lost",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/1a/43/b7/1a43b764-2b5b-8bd1-ff4f-2d378e92dcf3/mzaf_1721185512547332344.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "cb6e9c89a82f50cbc6faea5dfc8692d68c1da9ee7f1884275ed883b83a7ba243",
+          "playbackRate": 3
+        },
+        "metadataSha256": "9523419b507d5547ec5650fde44e37d7765560cd3dcda65d9ef296eecb303ce0"
+      }
+    },
+    {
+      "row": {
+        "style": "neurofunk",
+        "artist": "SeekFlow",
+        "song": "Abduction Space",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/d1/36/84/d136848c-9b0d-105e-b2ee-360a82f6dfd2/mzaf_15852364076094276992.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/71/a4/32/71a43246-1c00-91e4-95de-974d72e63fd0/5057272374990_cover.jpg/600x600bb.jpg",
+        "release_date": "2020-05-25",
+        "duration_sec": "274.286",
+        "artist_genre": "neurofunk",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/abduction-space/1730411999",
+        "source_url": "https://music.apple.com/us/album/abduction-space/1730411999?i=1730412010&uo=4",
+        "recording_id": "apple_music:1730412010",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "neurofunk",
+        "artist": "SeekFlow",
+        "song": "Abduction Space",
+        "recordingUrl": "https://music.apple.com/us/album/abduction-space/1730411999?i=1730412010&uo=4",
+        "recordingId": "apple_music:1730412010",
+        "provider": "apple_music",
+        "appleTrackId": "1730412010",
+        "releaseTitle": "Neurofunk Vol 2",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/d1/36/84/d136848c-9b0d-105e-b2ee-360a82f6dfd2/mzaf_15852364076094276992.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/abduction-space/1730411999",
+        "evidenceLabel": "Apple Music · Neurofunk Vol 2",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1730411999",
+        "appleArtistId": "1348730443",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/us/album/abduction-space/1730411999",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "SeekFlow"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:12:44.640Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/d1/36/84/d136848c-9b0d-105e-b2ee-360a82f6dfd2/mzaf_15852364076094276992.plus.aac.p.m4a",
+          "sha256": "265da8583aee4ccf762e53f7a053b887483215f70db0fdc5f5fc35201fceb1ad",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d5ad38bfa5c3e44e516b26c34fa74c7ba2e1c56f1dfcab46ec4e70452b5fe11b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.326364127971047,
+          "checkedAt": "2026-12-18T05:12:44.640Z",
+          "recordingId": "apple_music:1730412010",
+          "artist": "SeekFlow",
+          "song": "Abduction Space",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/d1/36/84/d136848c-9b0d-105e-b2ee-360a82f6dfd2/mzaf_15852364076094276992.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "36a8861d9cac1eb25ab44da68cc44d7a375049400bf489b193c5197d85ba9c00",
+          "playbackRate": 3
+        },
+        "metadataSha256": "9523419b507d5547ec5650fde44e37d7765560cd3dcda65d9ef296eecb303ce0"
+      }
+    },
+    {
+      "row": {
+        "style": "neurofunk",
+        "artist": "neurofunk",
+        "song": "Neurofunk Mainframe",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e9/36/84/e9368408-00b2-a678-c42a-8a9d1b70a6ee/mzaf_8478378276683535607.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/78/a7/18/78a718ee-62b6-213e-49c0-7aa768b28e9e/7422400077049.jpg/600x600bb.jpg",
+        "release_date": "2026-05-07",
+        "duration_sec": "176.76",
+        "artist_genre": "neurofunk",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/neurofunk-mainframe/6773176164",
+        "source_url": "https://music.apple.com/us/album/neurofunk-mainframe/6773176164?i=6773176167&uo=4",
+        "recording_id": "apple_music:6773176167",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "neurofunk",
+        "artist": "neurofunk",
+        "song": "Neurofunk Mainframe",
+        "recordingUrl": "https://music.apple.com/us/album/neurofunk-mainframe/6773176164?i=6773176167&uo=4",
+        "recordingId": "apple_music:6773176167",
+        "provider": "apple_music",
+        "appleTrackId": "6773176167",
+        "releaseTitle": "Neurofunk",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e9/36/84/e9368408-00b2-a678-c42a-8a9d1b70a6ee/mzaf_8478378276683535607.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/neurofunk-mainframe/6773176164",
+        "evidenceLabel": "Apple Music · Neurofunk",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6773176164",
+        "appleArtistId": "1652373281",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/us/album/neurofunk-mainframe/6773176164",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "neurofunk"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:12:29.675Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e9/36/84/e9368408-00b2-a678-c42a-8a9d1b70a6ee/mzaf_8478378276683535607.plus.aac.p.m4a",
+          "sha256": "3ce374e2a8301012a72a943503ec548ab18856bcac9544c3083675c26c0219c7",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3f3d38dae37d2ff1541947a0a86b2c827aed882fe71ce1824420f22ab218994e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3308724280109683,
+          "checkedAt": "2026-12-18T05:12:29.675Z",
+          "recordingId": "apple_music:6773176167",
+          "artist": "neurofunk",
+          "song": "Neurofunk Mainframe",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e9/36/84/e9368408-00b2-a678-c42a-8a9d1b70a6ee/mzaf_8478378276683535607.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9209641af0b74685b8be904b989d26183bd1e711ff33959a110cadc627c014b9",
+          "playbackRate": 3
         },
         "metadataSha256": "877680bbc74cabcb9174982f1bbe577c49d6458f8db5f1cf9088143416638601"
       }

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "tribal_techno",
-  "checkedAt": "2026-12-18T03:30:28.936Z",
+  "checkedAt": "2026-12-18T05:18:36.553Z",
   "records": [
     {
       "row": {
@@ -2341,6 +2341,2295 @@
         "anchorRecordingId": "apple_music:438635544",
         "anchorArtistName": "Ben Sims",
         "anchorTrackName": "Dubs 3"
+      }
+    },
+    {
+      "row": {
+        "style": "tribal_techno",
+        "artist": "Andy Bsk",
+        "song": "Back to the Roots",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/8b/64/f6/8b64f648-bbc1-04d2-2270-bae46ebd3c35/mzaf_6223040691027604054.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/ee/9c/96/ee9c968a-e8f3-9b16-e058-eb5468688386/cover_10112945.jpg/600x600bb.jpg",
+        "release_date": "2016-08-16",
+        "duration_sec": "439.513",
+        "artist_genre": "tribal techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/back-to-the-roots/1169471300",
+        "source_url": "https://music.apple.com/us/album/back-to-the-roots/1169471300?i=1169472389&uo=4",
+        "recording_id": "apple_music:1169472389",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "tribal_techno",
+        "artist": "Andy Bsk",
+        "song": "Back to the Roots",
+        "recordingUrl": "https://music.apple.com/us/album/back-to-the-roots/1169471300?i=1169472389&uo=4",
+        "recordingId": "apple_music:1169472389",
+        "provider": "apple_music",
+        "appleTrackId": "1169472389",
+        "releaseTitle": "Tribal Techno Schranz 2016",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/8b/64/f6/8b64f648-bbc1-04d2-2270-bae46ebd3c35/mzaf_6223040691027604054.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/back-to-the-roots/1169471300",
+        "evidenceLabel": "Apple Music · Tribal Techno Schranz 2016",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1169471300",
+        "appleArtistId": "518192640",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/back-to-the-roots/1169471300",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Andy Bsk"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:11:56.823Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/8b/64/f6/8b64f648-bbc1-04d2-2270-bae46ebd3c35/mzaf_6223040691027604054.plus.aac.p.m4a",
+          "sha256": "e21f44dbdff00f093d2f25b67397fee90cf0bf9d7fa46437213a740cda6296c1",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "64ce306806d649b689d7f3869acec1c5f1129123a19096379cc6bf02181fee87",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2700259600089763,
+          "checkedAt": "2026-12-18T05:11:56.823Z",
+          "recordingId": "apple_music:1169472389",
+          "artist": "Andy Bsk",
+          "song": "Back to the Roots",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/8b/64/f6/8b64f648-bbc1-04d2-2270-bae46ebd3c35/mzaf_6223040691027604054.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6107dfee8d31dd70fbc682796d4bdaf43047f282edf4b7ee10103657ef7bb7ba",
+          "playbackRate": 3
+        },
+        "metadataSha256": "95db74ee0cf2441f2152b87f7339e284a12637f35786c69be158bd21633dc493"
+      }
+    },
+    {
+      "row": {
+        "style": "tribal_techno",
+        "artist": "Evil Modem",
+        "song": "Alpe D'Huez",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/ba/cf/19/bacf196e-d048-f8f3-9722-e5bed2671ad4/mzaf_7474030378634392694.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/ee/9c/96/ee9c968a-e8f3-9b16-e058-eb5468688386/cover_10112945.jpg/600x600bb.jpg",
+        "release_date": "2016-11-25",
+        "duration_sec": "331.034",
+        "artist_genre": "tribal techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/alpe-dhuez/1169471300",
+        "source_url": "https://music.apple.com/us/album/alpe-dhuez/1169471300?i=1169472390&uo=4",
+        "recording_id": "apple_music:1169472390",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "tribal_techno",
+        "artist": "Evil Modem",
+        "song": "Alpe D'Huez",
+        "recordingUrl": "https://music.apple.com/us/album/alpe-dhuez/1169471300?i=1169472390&uo=4",
+        "recordingId": "apple_music:1169472390",
+        "provider": "apple_music",
+        "appleTrackId": "1169472390",
+        "releaseTitle": "Tribal Techno Schranz 2016",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/ba/cf/19/bacf196e-d048-f8f3-9722-e5bed2671ad4/mzaf_7474030378634392694.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/alpe-dhuez/1169471300",
+        "evidenceLabel": "Apple Music · Tribal Techno Schranz 2016",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1169471300",
+        "appleArtistId": "765742588",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/alpe-dhuez/1169471300",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Evil Modem"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:12:01.732Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/ba/cf/19/bacf196e-d048-f8f3-9722-e5bed2671ad4/mzaf_7474030378634392694.plus.aac.p.m4a",
+          "sha256": "ca86d3ceab3487da331967dceb2ed9f9b300dce0bcbdf833439103500b374e8c",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "64ce306806d649b689d7f3869acec1c5f1129123a19096379cc6bf02181fee87",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.253865672969596,
+          "checkedAt": "2026-12-18T05:12:01.732Z",
+          "recordingId": "apple_music:1169472390",
+          "artist": "Evil Modem",
+          "song": "Alpe D'Huez",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/ba/cf/19/bacf196e-d048-f8f3-9722-e5bed2671ad4/mzaf_7474030378634392694.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "af49774e43614656e15d43236c96cfc7be6819cad42899cf1cbfce75398d3b4d",
+          "playbackRate": 3
+        },
+        "metadataSha256": "95db74ee0cf2441f2152b87f7339e284a12637f35786c69be158bd21633dc493"
+      }
+    },
+    {
+      "row": {
+        "style": "tribal_techno",
+        "artist": "Instigator",
+        "song": "10 Fold",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/bf/2f/56/bf2f56d7-07a7-4423-a0f6-1369ceaa9d9f/mzaf_3678451314833295190.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/ee/9c/96/ee9c968a-e8f3-9b16-e058-eb5468688386/cover_10112945.jpg/600x600bb.jpg",
+        "release_date": "2016-10-03",
+        "duration_sec": "366.054",
+        "artist_genre": "tribal techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/10-fold/1169471300",
+        "source_url": "https://music.apple.com/us/album/10-fold/1169471300?i=1169472392&uo=4",
+        "recording_id": "apple_music:1169472392",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "tribal_techno",
+        "artist": "Instigator",
+        "song": "10 Fold",
+        "recordingUrl": "https://music.apple.com/us/album/10-fold/1169471300?i=1169472392&uo=4",
+        "recordingId": "apple_music:1169472392",
+        "provider": "apple_music",
+        "appleTrackId": "1169472392",
+        "releaseTitle": "Tribal Techno Schranz 2016",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/bf/2f/56/bf2f56d7-07a7-4423-a0f6-1369ceaa9d9f/mzaf_3678451314833295190.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/10-fold/1169471300",
+        "evidenceLabel": "Apple Music · Tribal Techno Schranz 2016",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1169471300",
+        "appleArtistId": "4323014",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/10-fold/1169471300",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Instigator"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:12:01.773Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/bf/2f/56/bf2f56d7-07a7-4423-a0f6-1369ceaa9d9f/mzaf_3678451314833295190.plus.aac.p.m4a",
+          "sha256": "1e421ef0bbf359bab16713b537cef6563dbd2811e81d1bbb8fdf8ed3410d6071",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "64ce306806d649b689d7f3869acec1c5f1129123a19096379cc6bf02181fee87",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.160522826009872,
+          "checkedAt": "2026-12-18T05:12:01.773Z",
+          "recordingId": "apple_music:1169472392",
+          "artist": "Instigator",
+          "song": "10 Fold",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/bf/2f/56/bf2f56d7-07a7-4423-a0f6-1369ceaa9d9f/mzaf_3678451314833295190.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "fbc89752999c580d1a21aff8a67c749e9a79edb7657174f6c20db5c9fab7dbd8",
+          "playbackRate": 3
+        },
+        "metadataSha256": "95db74ee0cf2441f2152b87f7339e284a12637f35786c69be158bd21633dc493"
+      }
+    },
+    {
+      "row": {
+        "style": "tribal_techno",
+        "artist": "Jason Little",
+        "song": "Party",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/e2/06/21/e2062104-051b-604a-b7b2-f73fb817d037/mzaf_1315407510447870448.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/ee/9c/96/ee9c968a-e8f3-9b16-e058-eb5468688386/cover_10112945.jpg/600x600bb.jpg",
+        "release_date": "2016-09-22",
+        "duration_sec": "323.132",
+        "artist_genre": "tribal techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/party/1169471300",
+        "source_url": "https://music.apple.com/us/album/party/1169471300?i=1169472393&uo=4",
+        "recording_id": "apple_music:1169472393",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "tribal_techno",
+        "artist": "Jason Little",
+        "song": "Party",
+        "recordingUrl": "https://music.apple.com/us/album/party/1169471300?i=1169472393&uo=4",
+        "recordingId": "apple_music:1169472393",
+        "provider": "apple_music",
+        "appleTrackId": "1169472393",
+        "releaseTitle": "Tribal Techno Schranz 2016",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/e2/06/21/e2062104-051b-604a-b7b2-f73fb817d037/mzaf_1315407510447870448.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/party/1169471300",
+        "evidenceLabel": "Apple Music · Tribal Techno Schranz 2016",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1169471300",
+        "appleArtistId": "159638642",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/party/1169471300",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Jason Little"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:12:02.125Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/e2/06/21/e2062104-051b-604a-b7b2-f73fb817d037/mzaf_1315407510447870448.plus.aac.p.m4a",
+          "sha256": "9b21be8c4b7d2d070b5d3ef19441c0ed39c0931e147cfdd0132771298723c1cd",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "64ce306806d649b689d7f3869acec1c5f1129123a19096379cc6bf02181fee87",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3938291380222836,
+          "checkedAt": "2026-12-18T05:12:02.125Z",
+          "recordingId": "apple_music:1169472393",
+          "artist": "Jason Little",
+          "song": "Party",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/e2/06/21/e2062104-051b-604a-b7b2-f73fb817d037/mzaf_1315407510447870448.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "36b06742d3247268a70d586e08a6c2918a160a723906c2a1814cda9d3e538c4b",
+          "playbackRate": 3
+        },
+        "metadataSha256": "95db74ee0cf2441f2152b87f7339e284a12637f35786c69be158bd21633dc493"
+      }
+    },
+    {
+      "row": {
+        "style": "tribal_techno",
+        "artist": "Volodia Rizak",
+        "song": "Fist",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/18/b9/89/18b989eb-98c3-22d5-7a5e-a2e96d0c9c9c/mzaf_8723560468240201038.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/ee/9c/96/ee9c968a-e8f3-9b16-e058-eb5468688386/cover_10112945.jpg/600x600bb.jpg",
+        "release_date": "2016-09-26",
+        "duration_sec": "447.697",
+        "artist_genre": "tribal techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/fist/1169471300",
+        "source_url": "https://music.apple.com/us/album/fist/1169471300?i=1169472395&uo=4",
+        "recording_id": "apple_music:1169472395",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "tribal_techno",
+        "artist": "Volodia Rizak",
+        "song": "Fist",
+        "recordingUrl": "https://music.apple.com/us/album/fist/1169471300?i=1169472395&uo=4",
+        "recordingId": "apple_music:1169472395",
+        "provider": "apple_music",
+        "appleTrackId": "1169472395",
+        "releaseTitle": "Tribal Techno Schranz 2016",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/18/b9/89/18b989eb-98c3-22d5-7a5e-a2e96d0c9c9c/mzaf_8723560468240201038.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/fist/1169471300",
+        "evidenceLabel": "Apple Music · Tribal Techno Schranz 2016",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1169471300",
+        "appleArtistId": "920637278",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/fist/1169471300",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Volodia Rizak"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:12:09.330Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/18/b9/89/18b989eb-98c3-22d5-7a5e-a2e96d0c9c9c/mzaf_8723560468240201038.plus.aac.p.m4a",
+          "sha256": "759899969a44180a37041eb32a25f7b97098e44d902614de65caff0d0672334c",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "64ce306806d649b689d7f3869acec1c5f1129123a19096379cc6bf02181fee87",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3721724289877923,
+          "checkedAt": "2026-12-18T05:12:09.330Z",
+          "recordingId": "apple_music:1169472395",
+          "artist": "Volodia Rizak",
+          "song": "Fist",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/18/b9/89/18b989eb-98c3-22d5-7a5e-a2e96d0c9c9c/mzaf_8723560468240201038.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4b74406a48ef98a229ad842a6ba5ec42ee1f0332440b2dad8906aff618595634",
+          "playbackRate": 3
+        },
+        "metadataSha256": "95db74ee0cf2441f2152b87f7339e284a12637f35786c69be158bd21633dc493"
+      }
+    },
+    {
+      "row": {
+        "style": "tribal_techno",
+        "artist": "Sandro Galli",
+        "song": "Under Control",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/15/b2/2c/15b22cd7-454a-0303-c2c7-64db8f354e98/mzaf_967424537260959442.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/ee/9c/96/ee9c968a-e8f3-9b16-e058-eb5468688386/cover_10112945.jpg/600x600bb.jpg",
+        "release_date": "2016-09-19",
+        "duration_sec": "540.0",
+        "artist_genre": "tribal techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/under-control/1169471300",
+        "source_url": "https://music.apple.com/us/album/under-control/1169471300?i=1169472396&uo=4",
+        "recording_id": "apple_music:1169472396",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "tribal_techno",
+        "artist": "Sandro Galli",
+        "song": "Under Control",
+        "recordingUrl": "https://music.apple.com/us/album/under-control/1169471300?i=1169472396&uo=4",
+        "recordingId": "apple_music:1169472396",
+        "provider": "apple_music",
+        "appleTrackId": "1169472396",
+        "releaseTitle": "Tribal Techno Schranz 2016",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/15/b2/2c/15b22cd7-454a-0303-c2c7-64db8f354e98/mzaf_967424537260959442.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/under-control/1169471300",
+        "evidenceLabel": "Apple Music · Tribal Techno Schranz 2016",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1169471300",
+        "appleArtistId": "388637368",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/under-control/1169471300",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sandro Galli"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:12:09.806Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/15/b2/2c/15b22cd7-454a-0303-c2c7-64db8f354e98/mzaf_967424537260959442.plus.aac.p.m4a",
+          "sha256": "21ea9cb77b0e70677933707763e621bebdb0f21574fb8564455feafaa371fc73",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "64ce306806d649b689d7f3869acec1c5f1129123a19096379cc6bf02181fee87",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.309936506026278,
+          "checkedAt": "2026-12-18T05:12:09.806Z",
+          "recordingId": "apple_music:1169472396",
+          "artist": "Sandro Galli",
+          "song": "Under Control",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/15/b2/2c/15b22cd7-454a-0303-c2c7-64db8f354e98/mzaf_967424537260959442.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c13f4466c2059682fc4960119874cd5d20f8009b76eb908b9bb11a3e30697188",
+          "playbackRate": 3
+        },
+        "metadataSha256": "95db74ee0cf2441f2152b87f7339e284a12637f35786c69be158bd21633dc493"
+      }
+    },
+    {
+      "row": {
+        "style": "tribal_techno",
+        "artist": "Kurt Rk",
+        "song": "Mucho Es Poco",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/39/41/3d/39413de4-d820-5a6a-9f98-49fe3aa06b50/mzaf_1785784157714711255.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/ee/9c/96/ee9c968a-e8f3-9b16-e058-eb5468688386/cover_10112945.jpg/600x600bb.jpg",
+        "release_date": "2016-08-23",
+        "duration_sec": "470.522",
+        "artist_genre": "tribal techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/mucho-es-poco/1169471300",
+        "source_url": "https://music.apple.com/us/album/mucho-es-poco/1169471300?i=1169472397&uo=4",
+        "recording_id": "apple_music:1169472397",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "tribal_techno",
+        "artist": "Kurt Rk",
+        "song": "Mucho Es Poco",
+        "recordingUrl": "https://music.apple.com/us/album/mucho-es-poco/1169471300?i=1169472397&uo=4",
+        "recordingId": "apple_music:1169472397",
+        "provider": "apple_music",
+        "appleTrackId": "1169472397",
+        "releaseTitle": "Tribal Techno Schranz 2016",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/39/41/3d/39413de4-d820-5a6a-9f98-49fe3aa06b50/mzaf_1785784157714711255.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/mucho-es-poco/1169471300",
+        "evidenceLabel": "Apple Music · Tribal Techno Schranz 2016",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1169471300",
+        "appleArtistId": "896610074",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/mucho-es-poco/1169471300",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kurt Rk"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:12:09.372Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/39/41/3d/39413de4-d820-5a6a-9f98-49fe3aa06b50/mzaf_1785784157714711255.plus.aac.p.m4a",
+          "sha256": "1cc7b0d3d8dece51c049a68340abe97a5a26b555893d6b01acb6ddff995af18d",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "64ce306806d649b689d7f3869acec1c5f1129123a19096379cc6bf02181fee87",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2567525200093534,
+          "checkedAt": "2026-12-18T05:12:09.372Z",
+          "recordingId": "apple_music:1169472397",
+          "artist": "Kurt Rk",
+          "song": "Mucho Es Poco",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/39/41/3d/39413de4-d820-5a6a-9f98-49fe3aa06b50/mzaf_1785784157714711255.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b53c85d297ec3ec3bc8767cfdeca952b6e833b0f032c72226e34dab28fc4dbc3",
+          "playbackRate": 3
+        },
+        "metadataSha256": "95db74ee0cf2441f2152b87f7339e284a12637f35786c69be158bd21633dc493"
+      }
+    },
+    {
+      "row": {
+        "style": "tribal_techno",
+        "artist": "Mox",
+        "song": "Crossroads",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/c9/a4/ef/c9a4ef2f-eeac-5534-0f19-e1eb7f2916fe/mzaf_4791356230149563927.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/ee/9c/96/ee9c968a-e8f3-9b16-e058-eb5468688386/cover_10112945.jpg/600x600bb.jpg",
+        "release_date": "2016-08-12",
+        "duration_sec": "375.593",
+        "artist_genre": "tribal techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/crossroads/1169471300",
+        "source_url": "https://music.apple.com/us/album/crossroads/1169471300?i=1169472399&uo=4",
+        "recording_id": "apple_music:1169472399",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "tribal_techno",
+        "artist": "Mox",
+        "song": "Crossroads",
+        "recordingUrl": "https://music.apple.com/us/album/crossroads/1169471300?i=1169472399&uo=4",
+        "recordingId": "apple_music:1169472399",
+        "provider": "apple_music",
+        "appleTrackId": "1169472399",
+        "releaseTitle": "Tribal Techno Schranz 2016",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/c9/a4/ef/c9a4ef2f-eeac-5534-0f19-e1eb7f2916fe/mzaf_4791356230149563927.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/crossroads/1169471300",
+        "evidenceLabel": "Apple Music · Tribal Techno Schranz 2016",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1169471300",
+        "appleArtistId": "1475305923",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/crossroads/1169471300",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Mox"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:12:14.105Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/c9/a4/ef/c9a4ef2f-eeac-5534-0f19-e1eb7f2916fe/mzaf_4791356230149563927.plus.aac.p.m4a",
+          "sha256": "5b7859460c2f4a9a56532b2281dbe44d074902e8280c62291cc24c9f8c672c6e",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "64ce306806d649b689d7f3869acec1c5f1129123a19096379cc6bf02181fee87",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3779415010132845,
+          "checkedAt": "2026-12-18T05:12:14.105Z",
+          "recordingId": "apple_music:1169472399",
+          "artist": "Mox",
+          "song": "Crossroads",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/c9/a4/ef/c9a4ef2f-eeac-5534-0f19-e1eb7f2916fe/mzaf_4791356230149563927.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8b664630c933732230f548b0625e2f4585e031bffeeaedb6af5ba72e8b4c9413",
+          "playbackRate": 3
+        },
+        "metadataSha256": "95db74ee0cf2441f2152b87f7339e284a12637f35786c69be158bd21633dc493"
+      }
+    },
+    {
+      "row": {
+        "style": "tribal_techno",
+        "artist": "Ceren Tekno",
+        "song": "Justice",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/99/e0/8f/99e08fed-5a6f-6079-b42a-0b013619387a/mzaf_8961500437711505383.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/ee/9c/96/ee9c968a-e8f3-9b16-e058-eb5468688386/cover_10112945.jpg/600x600bb.jpg",
+        "release_date": "2016-12-01",
+        "duration_sec": "334.154",
+        "artist_genre": "tribal techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/justice/1169471300",
+        "source_url": "https://music.apple.com/us/album/justice/1169471300?i=1169472492&uo=4",
+        "recording_id": "apple_music:1169472492",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "tribal_techno",
+        "artist": "Ceren Tekno",
+        "song": "Justice",
+        "recordingUrl": "https://music.apple.com/us/album/justice/1169471300?i=1169472492&uo=4",
+        "recordingId": "apple_music:1169472492",
+        "provider": "apple_music",
+        "appleTrackId": "1169472492",
+        "releaseTitle": "Tribal Techno Schranz 2016",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/99/e0/8f/99e08fed-5a6f-6079-b42a-0b013619387a/mzaf_8961500437711505383.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/justice/1169471300",
+        "evidenceLabel": "Apple Music · Tribal Techno Schranz 2016",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1169471300",
+        "appleArtistId": "827662151",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/justice/1169471300",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ceren Tekno"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:12:14.507Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/99/e0/8f/99e08fed-5a6f-6079-b42a-0b013619387a/mzaf_8961500437711505383.plus.aac.p.m4a",
+          "sha256": "c7798440a7cd3b6ffa53400a021765c95b35030acf613f75cc3ae65eb4f09071",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "64ce306806d649b689d7f3869acec1c5f1129123a19096379cc6bf02181fee87",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.175087148997639,
+          "checkedAt": "2026-12-18T05:12:14.507Z",
+          "recordingId": "apple_music:1169472492",
+          "artist": "Ceren Tekno",
+          "song": "Justice",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/99/e0/8f/99e08fed-5a6f-6079-b42a-0b013619387a/mzaf_8961500437711505383.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "15c42965187296b120d47bf490290a9cfa1da0d1fc0322bb2f7449ae98fa66b1",
+          "playbackRate": 3
+        },
+        "metadataSha256": "95db74ee0cf2441f2152b87f7339e284a12637f35786c69be158bd21633dc493"
+      }
+    },
+    {
+      "row": {
+        "style": "tribal_techno",
+        "artist": "21 ROOM",
+        "song": "Tribal",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/6e/c9/60/6ec960ac-bf14-43cc-fb2c-4ccda195bfaa/mzaf_807173661587933623.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/59/a5/7d/59a57d8a-957c-97a0-10e1-6377aca33431/RID_0000290642.jpg/600x600bb.jpg",
+        "release_date": "2023-05-14",
+        "duration_sec": "399.36",
+        "artist_genre": "tribal techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/tribal/1370995189",
+        "source_url": "https://music.apple.com/us/album/tribal/1370995189?i=1370995204&uo=4",
+        "recording_id": "apple_music:1370995204",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "tribal_techno",
+        "artist": "21 ROOM",
+        "song": "Tribal",
+        "recordingUrl": "https://music.apple.com/us/album/tribal/1370995189?i=1370995204&uo=4",
+        "recordingId": "apple_music:1370995204",
+        "provider": "apple_music",
+        "appleTrackId": "1370995204",
+        "releaseTitle": "Tribal Techno",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/6e/c9/60/6ec960ac-bf14-43cc-fb2c-4ccda195bfaa/mzaf_807173661587933623.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/tribal/1370995189",
+        "evidenceLabel": "Apple Music · Tribal Techno",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1370995189",
+        "appleArtistId": "1172630373",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/tribal/1370995189",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "21 ROOM"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:11:53.177Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/6e/c9/60/6ec960ac-bf14-43cc-fb2c-4ccda195bfaa/mzaf_807173661587933623.plus.aac.p.m4a",
+          "sha256": "d14faf760833ce1857e97e23cf972f08e2dd94706b9f9ee2d9a61a33b526afd9",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0583a9d7852d53f81a984d80df5c5ef6d09a9f78fad4145af9b224b068fd033f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3007304750005932,
+          "checkedAt": "2026-12-18T05:11:53.177Z",
+          "recordingId": "apple_music:1370995204",
+          "artist": "21 ROOM",
+          "song": "Tribal",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/6e/c9/60/6ec960ac-bf14-43cc-fb2c-4ccda195bfaa/mzaf_807173661587933623.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "42a542a995eeb356fed266d8a1fa87c167f0dd057dd0d471bef1e4f8588e4454",
+          "playbackRate": 3
+        },
+        "metadataSha256": "95db74ee0cf2441f2152b87f7339e284a12637f35786c69be158bd21633dc493"
+      }
+    },
+    {
+      "row": {
+        "style": "tribal_techno",
+        "artist": "Techno Red",
+        "song": "Unexpected Sound",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/8b/61/4f/8b614fa1-af85-954a-cb0c-9e3d7576056b/mzaf_440903393629081084.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/59/a5/7d/59a57d8a-957c-97a0-10e1-6377aca33431/RID_0000290642.jpg/600x600bb.jpg",
+        "release_date": "2018-03-11",
+        "duration_sec": "437.073",
+        "artist_genre": "tribal techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/unexpected-sound/1370995189",
+        "source_url": "https://music.apple.com/us/album/unexpected-sound/1370995189?i=1370995207&uo=4",
+        "recording_id": "apple_music:1370995207",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "tribal_techno",
+        "artist": "Techno Red",
+        "song": "Unexpected Sound",
+        "recordingUrl": "https://music.apple.com/us/album/unexpected-sound/1370995189?i=1370995207&uo=4",
+        "recordingId": "apple_music:1370995207",
+        "provider": "apple_music",
+        "appleTrackId": "1370995207",
+        "releaseTitle": "Tribal Techno",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/8b/61/4f/8b614fa1-af85-954a-cb0c-9e3d7576056b/mzaf_440903393629081084.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/unexpected-sound/1370995189",
+        "evidenceLabel": "Apple Music · Tribal Techno",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1370995189",
+        "appleArtistId": "1193929716",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/unexpected-sound/1370995189",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Techno Red"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:11:55.692Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/8b/61/4f/8b614fa1-af85-954a-cb0c-9e3d7576056b/mzaf_440903393629081084.plus.aac.p.m4a",
+          "sha256": "c37ffade364159eaa41d9583d280fd4c884a8287d9e7b1fbe48d3ab21a92e2f1",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0583a9d7852d53f81a984d80df5c5ef6d09a9f78fad4145af9b224b068fd033f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3460702759872185,
+          "checkedAt": "2026-12-18T05:11:55.692Z",
+          "recordingId": "apple_music:1370995207",
+          "artist": "Techno Red",
+          "song": "Unexpected Sound",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/8b/61/4f/8b614fa1-af85-954a-cb0c-9e3d7576056b/mzaf_440903393629081084.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5f7156786dffa6e300f34f55e05af79f8d325acede4c22ca12314e06e9158d6a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "95db74ee0cf2441f2152b87f7339e284a12637f35786c69be158bd21633dc493"
+      }
+    },
+    {
+      "row": {
+        "style": "tribal_techno",
+        "artist": "Reeko",
+        "song": "Never Again",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/51/47/ea/5147eadc-0d4f-09d8-27f9-96fa9c7ac5cd/mzaf_11166868519049772231.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/47/e1/bc/47e1bc4e-b7ce-0cb4-086c-b78183f4c8d4/8790001239494.png/600x600bb.jpg",
+        "release_date": "2018-09-28",
+        "duration_sec": "340.556",
+        "artist_genre": "tribal techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/a-bad-day/1437215478?i=1437215481&uo=4",
+        "source_url": "https://music.apple.com/gb/album/never-again/1437215478?i=1437215484&uo=4",
+        "recording_id": "apple_music:1437215484",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "tribal_techno",
+        "artist": "Reeko",
+        "song": "Never Again",
+        "recordingUrl": "https://music.apple.com/gb/album/never-again/1437215478?i=1437215484&uo=4",
+        "recordingId": "apple_music:1437215484",
+        "provider": "apple_music",
+        "appleTrackId": "1437215484",
+        "releaseTitle": "Archives",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/51/47/ea/5147eadc-0d4f-09d8-27f9-96fa9c7ac5cd/mzaf_11166868519049772231.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/a-bad-day/1437215478?i=1437215481&uo=4",
+        "evidenceLabel": "Archives",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1437215478",
+        "appleArtistId": "1823675597",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/gb/album/never-again/1437215478",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Reeko"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:28:32.933Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/51/47/ea/5147eadc-0d4f-09d8-27f9-96fa9c7ac5cd/mzaf_11166868519049772231.plus.aac.p.m4a",
+          "sha256": "4f4167a7a2dec63dd429ac717379055f36077c278b132e0990a69b7e384c30d3",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5dcf5b2e40a1d6ad81645a0616ef44f023b48a395f9e253b8f98ba6d71d955a5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2235344966524186,
+          "checkedAt": "2026-12-18T04:28:32.933Z",
+          "recordingId": "apple_music:1437215484",
+          "artist": "Reeko",
+          "song": "Never Again",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/51/47/ea/5147eadc-0d4f-09d8-27f9-96fa9c7ac5cd/mzaf_11166868519049772231.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "32742f60b11cc4b3e6bc1fc2795113785df76a00be82b154d28b60dd8bb75e2e",
+          "playbackRate": 2
+        },
+        "metadataSha256": "0cd8c46c6e390923e938e8937f26d8798079acbe2e5d2e4ff189d083efcd06e8",
+        "anchorRecordingId": "apple_music:1437215481",
+        "anchorArtistName": "Reeko",
+        "anchorTrackName": "A bad day"
+      }
+    },
+    {
+      "row": {
+        "style": "tribal_techno",
+        "artist": "Reeko",
+        "song": "Sangre",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/2b/fe/f3/2bfef354-be49-a1e8-5c34-d4beebd717cd/mzaf_281445566681152616.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/47/e1/bc/47e1bc4e-b7ce-0cb4-086c-b78183f4c8d4/8790001239494.png/600x600bb.jpg",
+        "release_date": "2012-04-02",
+        "duration_sec": "374.986",
+        "artist_genre": "tribal techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/a-bad-day/1437215478?i=1437215481&uo=4",
+        "source_url": "https://music.apple.com/gb/album/sangre/1437215478?i=1437215485&uo=4",
+        "recording_id": "apple_music:1437215485",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "tribal_techno",
+        "artist": "Reeko",
+        "song": "Sangre",
+        "recordingUrl": "https://music.apple.com/gb/album/sangre/1437215478?i=1437215485&uo=4",
+        "recordingId": "apple_music:1437215485",
+        "provider": "apple_music",
+        "appleTrackId": "1437215485",
+        "releaseTitle": "Archives",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/2b/fe/f3/2bfef354-be49-a1e8-5c34-d4beebd717cd/mzaf_281445566681152616.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/a-bad-day/1437215478?i=1437215481&uo=4",
+        "evidenceLabel": "Archives",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1437215478",
+        "appleArtistId": "1823675597",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/gb/album/sangre/1437215478",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Reeko"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:52.266Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/2b/fe/f3/2bfef354-be49-a1e8-5c34-d4beebd717cd/mzaf_281445566681152616.plus.aac.p.m4a",
+          "sha256": "f55f2859a58c1f88720ffdfd2725d485b58cde54969c0aaf67bca53f6e523e48",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5dcf5b2e40a1d6ad81645a0616ef44f023b48a395f9e253b8f98ba6d71d955a5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3496993609905936,
+          "checkedAt": "2026-12-18T04:59:52.266Z",
+          "recordingId": "apple_music:1437215485",
+          "artist": "Reeko",
+          "song": "Sangre",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/2b/fe/f3/2bfef354-be49-a1e8-5c34-d4beebd717cd/mzaf_281445566681152616.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6e8d2ffb3563c705199ceeaba7ac7ec5f88b3a969aa624630e4d70ea5a6bd347",
+          "playbackRate": 3
+        },
+        "metadataSha256": "0cd8c46c6e390923e938e8937f26d8798079acbe2e5d2e4ff189d083efcd06e8",
+        "anchorRecordingId": "apple_music:1437215481",
+        "anchorArtistName": "Reeko",
+        "anchorTrackName": "A bad day"
+      }
+    },
+    {
+      "row": {
+        "style": "tribal_techno",
+        "artist": "Reeko",
+        "song": "He's Coming",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/50/9d/b3/509db3c2-0301-2c61-9f61-4e91182b3558/mzaf_5937370359777360106.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/47/e1/bc/47e1bc4e-b7ce-0cb4-086c-b78183f4c8d4/8790001239494.png/600x600bb.jpg",
+        "release_date": "2018-09-28",
+        "duration_sec": "387.577",
+        "artist_genre": "tribal techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/a-bad-day/1437215478?i=1437215481&uo=4",
+        "source_url": "https://music.apple.com/us/album/hes-coming/1437215478?i=1437215486&uo=4",
+        "recording_id": "apple_music:1437215486",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "tribal_techno",
+        "artist": "Reeko",
+        "song": "He's Coming",
+        "recordingUrl": "https://music.apple.com/us/album/hes-coming/1437215478?i=1437215486&uo=4",
+        "recordingId": "apple_music:1437215486",
+        "provider": "apple_music",
+        "appleTrackId": "1437215486",
+        "releaseTitle": "Archives",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/50/9d/b3/509db3c2-0301-2c61-9f61-4e91182b3558/mzaf_5937370359777360106.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/a-bad-day/1437215478?i=1437215481&uo=4",
+        "evidenceLabel": "Archives",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1437215478",
+        "appleArtistId": "1823675597",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/hes-coming/1437215478",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Reeko"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:03:37.596Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/50/9d/b3/509db3c2-0301-2c61-9f61-4e91182b3558/mzaf_5937370359777360106.plus.aac.p.m4a",
+          "sha256": "d9e99f56a7fd83a617a753b53534f650728e10d06a398a5b1e437f7d41cda55b",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5dcf5b2e40a1d6ad81645a0616ef44f023b48a395f9e253b8f98ba6d71d955a5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.20093407100239,
+          "checkedAt": "2026-12-18T05:03:37.596Z",
+          "recordingId": "apple_music:1437215486",
+          "artist": "Reeko",
+          "song": "He's Coming",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/50/9d/b3/509db3c2-0301-2c61-9f61-4e91182b3558/mzaf_5937370359777360106.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "049c6637623a8827ad3d8eddd9143d75c9ef7c75047f50204b97e89e53fd6498",
+          "playbackRate": 3
+        },
+        "metadataSha256": "ec31ef45f32e4e71b23f4a51f6194b0c8ac70f4d633d8e06a5fd95501faf5843",
+        "anchorRecordingId": "apple_music:1437215481",
+        "anchorArtistName": "Reeko",
+        "anchorTrackName": "A bad day"
+      }
+    },
+    {
+      "row": {
+        "style": "tribal_techno",
+        "artist": "Surgeon",
+        "song": "Raw Trax 10",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ea/4a/1c/ea4a1ce9-99de-a909-da29-10f042064c8f/mzaf_8855952370622202506.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/db/0b/99/db0b9960-5bde-95cb-a0b9-05058b1fcbde/3663729082671_cover.jpg/600x600bb.jpg",
+        "release_date": "2019-06-14",
+        "duration_sec": "323.817",
+        "artist_genre": "tribal techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/raw-trax-5/1462275579?i=1462275586&uo=4",
+        "source_url": "https://music.apple.com/us/album/raw-trax-10/1462275579?i=1462275760&uo=4",
+        "recording_id": "apple_music:1462275760",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "tribal_techno",
+        "artist": "Surgeon",
+        "song": "Raw Trax 10",
+        "recordingUrl": "https://music.apple.com/us/album/raw-trax-10/1462275579?i=1462275760&uo=4",
+        "recordingId": "apple_music:1462275760",
+        "provider": "apple_music",
+        "appleTrackId": "1462275760",
+        "releaseTitle": "Raw Trax 2 - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ea/4a/1c/ea4a1ce9-99de-a909-da29-10f042064c8f/mzaf_8855952370622202506.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/raw-trax-5/1462275579?i=1462275586&uo=4",
+        "evidenceLabel": "Raw Trax 2 - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1462275579",
+        "appleArtistId": "1282770140",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/raw-trax-10/1462275579",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Surgeon"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:03:38.127Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ea/4a/1c/ea4a1ce9-99de-a909-da29-10f042064c8f/mzaf_8855952370622202506.plus.aac.p.m4a",
+          "sha256": "4f65b7e5687867503111ff24c9ce9c3d1e3cc61f443893701d2ef099cdbfe1d6",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "500309b6483d3454854795abbfb4f45ca28775786e22cf7d3ed301b2e6c6b5a8",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2838142599882922,
+          "checkedAt": "2026-12-18T05:03:38.127Z",
+          "recordingId": "apple_music:1462275760",
+          "artist": "Surgeon",
+          "song": "Raw Trax 10",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ea/4a/1c/ea4a1ce9-99de-a909-da29-10f042064c8f/mzaf_8855952370622202506.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "24c03c727557b5f905b0921a05c4443ecb9388a3cc8d4c1b7edfd98e3edf173b",
+          "playbackRate": 3
+        },
+        "metadataSha256": "2af786f6c7326656cc46f3adba51d7e95e8201944d034a95f613e088b35e3c0f",
+        "anchorRecordingId": "apple_music:1462275586",
+        "anchorArtistName": "Surgeon",
+        "anchorTrackName": "Raw Trax 5"
+      }
+    },
+    {
+      "row": {
+        "style": "tribal_techno",
+        "artist": "Surgeon",
+        "song": "Raw Trax 7",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/08/79/cc/0879cca8-2d32-c610-9b51-b23544420029/mzaf_16731195589034871123.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/db/0b/99/db0b9960-5bde-95cb-a0b9-05058b1fcbde/3663729082671_cover.jpg/600x600bb.jpg",
+        "release_date": "2019-06-14",
+        "duration_sec": "324.723",
+        "artist_genre": "tribal techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/raw-trax-5/1462275579?i=1462275586&uo=4",
+        "source_url": "https://music.apple.com/us/album/raw-trax-7/1462275579?i=1462275763&uo=4",
+        "recording_id": "apple_music:1462275763",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "tribal_techno",
+        "artist": "Surgeon",
+        "song": "Raw Trax 7",
+        "recordingUrl": "https://music.apple.com/us/album/raw-trax-7/1462275579?i=1462275763&uo=4",
+        "recordingId": "apple_music:1462275763",
+        "provider": "apple_music",
+        "appleTrackId": "1462275763",
+        "releaseTitle": "Raw Trax 2 - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/08/79/cc/0879cca8-2d32-c610-9b51-b23544420029/mzaf_16731195589034871123.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/raw-trax-5/1462275579?i=1462275586&uo=4",
+        "evidenceLabel": "Raw Trax 2 - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1462275579",
+        "appleArtistId": "1282770140",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/raw-trax-7/1462275579",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Surgeon"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:11:55.704Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/08/79/cc/0879cca8-2d32-c610-9b51-b23544420029/mzaf_16731195589034871123.plus.aac.p.m4a",
+          "sha256": "cb671b005319db8925abc3b5dc1445013c45696547c5a4adc3e82e2a37ee9fc0",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "500309b6483d3454854795abbfb4f45ca28775786e22cf7d3ed301b2e6c6b5a8",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.25552166100178,
+          "checkedAt": "2026-12-18T05:11:55.704Z",
+          "recordingId": "apple_music:1462275763",
+          "artist": "Surgeon",
+          "song": "Raw Trax 7",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/08/79/cc/0879cca8-2d32-c610-9b51-b23544420029/mzaf_16731195589034871123.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8af981a0333d2a606b314fcb0cf91334e9ef4a05f25d7fbefa6225d6d294d1be",
+          "playbackRate": 3
+        },
+        "metadataSha256": "2af786f6c7326656cc46f3adba51d7e95e8201944d034a95f613e088b35e3c0f",
+        "anchorRecordingId": "apple_music:1462275586",
+        "anchorArtistName": "Surgeon",
+        "anchorTrackName": "Raw Trax 5"
+      }
+    },
+    {
+      "row": {
+        "style": "tribal_techno",
+        "artist": "Paco Osuna",
+        "song": "Pum Pum",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/95/b8/86/95b8862e-e080-a22e-9cd8-1d0b73c65267/mzaf_17016559469603902000.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/f8/92/ec/f892ec39-5e00-b39e-19fe-694d1603caf6/00815349011101_Cover.jpg/600x600bb.jpg",
+        "release_date": "2011-07-20",
+        "duration_sec": "374.75",
+        "artist_genre": "tribal techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/atopisimo/1488552289?i=1488552290&uo=4",
+        "source_url": "https://music.apple.com/us/album/pum-pum/1488552289?i=1488552296&uo=4",
+        "recording_id": "apple_music:1488552296",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "tribal_techno",
+        "artist": "Paco Osuna",
+        "song": "Pum Pum",
+        "recordingUrl": "https://music.apple.com/us/album/pum-pum/1488552289?i=1488552296&uo=4",
+        "recordingId": "apple_music:1488552296",
+        "provider": "apple_music",
+        "appleTrackId": "1488552296",
+        "releaseTitle": "Four - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/95/b8/86/95b8862e-e080-a22e-9cd8-1d0b73c65267/mzaf_17016559469603902000.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/atopisimo/1488552289?i=1488552290&uo=4",
+        "evidenceLabel": "Four - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1488552289",
+        "appleArtistId": "136038933",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/pum-pum/1488552289",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Paco Osuna"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:28:29.913Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/95/b8/86/95b8862e-e080-a22e-9cd8-1d0b73c65267/mzaf_17016559469603902000.plus.aac.p.m4a",
+          "sha256": "f0e95ff8635baeac11afe5190b5b9707a8217b685f29c30d542cd55dd0d1101c",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d684a53f43b425118d4279e476a65696704370ec680d154b0b730357cc9bae10",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.255382165329914,
+          "checkedAt": "2026-12-18T04:28:29.913Z",
+          "recordingId": "apple_music:1488552296",
+          "artist": "Paco Osuna",
+          "song": "Pum Pum",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/95/b8/86/95b8862e-e080-a22e-9cd8-1d0b73c65267/mzaf_17016559469603902000.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "25ef497a3c4368891ce8c46fc18d5a850893be03421096f6c4899f10947c3685",
+          "playbackRate": 2
+        },
+        "metadataSha256": "1d560a271ade62d5d99bd599795094c919febbdd5fefaff85af67c74b7a9a6f8",
+        "anchorRecordingId": "apple_music:1488552290",
+        "anchorArtistName": "Paco Osuna",
+        "anchorTrackName": "Atopisimo"
+      }
+    },
+    {
+      "row": {
+        "style": "tribal_techno",
+        "artist": "Surgeon",
+        "song": "Oak Bank",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/71/bd/66/71bd6613-9b2f-d22d-c4fc-1462da503200/mzaf_7425041556212705230.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/b7/b0/39/b7b03942-ba16-4399-c977-41aeb7304e25/4251804153867_3000.jpg/600x600bb.jpg",
+        "release_date": "2023-03-17",
+        "duration_sec": "396.993",
+        "artist_genre": "tribal techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/subcultures/1660794644?i=1660795309&uo=4",
+        "source_url": "https://music.apple.com/us/album/oak-bank/1660794644?i=1660794866&uo=4",
+        "recording_id": "apple_music:1660794866",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "tribal_techno",
+        "artist": "Surgeon",
+        "song": "Oak Bank",
+        "recordingUrl": "https://music.apple.com/us/album/oak-bank/1660794644?i=1660794866&uo=4",
+        "recordingId": "apple_music:1660794866",
+        "provider": "apple_music",
+        "appleTrackId": "1660794866",
+        "releaseTitle": "Crash Recoil",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/71/bd/66/71bd6613-9b2f-d22d-c4fc-1462da503200/mzaf_7425041556212705230.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/subcultures/1660794644?i=1660795309&uo=4",
+        "evidenceLabel": "Crash Recoil",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1660794644",
+        "appleArtistId": "1282770140",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/oak-bank/1660794644",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Surgeon"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:28:39.066Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/71/bd/66/71bd6613-9b2f-d22d-c4fc-1462da503200/mzaf_7425041556212705230.plus.aac.p.m4a",
+          "sha256": "f4b5ccd704e6a8ff118b1aa7fbe8760099fdb1bef14f8823c0a4e9923906b68b",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0dc829996e84b96a293ed61bf8a827fed255fd17bca2aa6886ac14a617d45ced",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1447716473456664,
+          "checkedAt": "2026-12-18T04:28:39.066Z",
+          "recordingId": "apple_music:1660794866",
+          "artist": "Surgeon",
+          "song": "Oak Bank",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/71/bd/66/71bd6613-9b2f-d22d-c4fc-1462da503200/mzaf_7425041556212705230.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "41951a7c7e084078d45c16f36782e4cd7d7336e45ea9868257a84d4b35a2592b",
+          "playbackRate": 2
+        },
+        "metadataSha256": "2af786f6c7326656cc46f3adba51d7e95e8201944d034a95f613e088b35e3c0f",
+        "anchorRecordingId": "apple_music:1660795309",
+        "anchorArtistName": "Surgeon",
+        "anchorTrackName": "Subcultures"
+      }
+    },
+    {
+      "row": {
+        "style": "tribal_techno",
+        "artist": "Surgeon",
+        "song": "Second Magnitude Stars",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/21/6a/21/216a210d-0cf6-8c41-a697-75e0bf4549e9/mzaf_11507694867303007978.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/b7/b0/39/b7b03942-ba16-4399-c977-41aeb7304e25/4251804153867_3000.jpg/600x600bb.jpg",
+        "release_date": "2023-03-17",
+        "duration_sec": "401.172",
+        "artist_genre": "tribal techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/subcultures/1660794644?i=1660795309&uo=4",
+        "source_url": "https://music.apple.com/us/album/second-magnitude-stars/1660794644?i=1660794878&uo=4",
+        "recording_id": "apple_music:1660794878",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "tribal_techno",
+        "artist": "Surgeon",
+        "song": "Second Magnitude Stars",
+        "recordingUrl": "https://music.apple.com/us/album/second-magnitude-stars/1660794644?i=1660794878&uo=4",
+        "recordingId": "apple_music:1660794878",
+        "provider": "apple_music",
+        "appleTrackId": "1660794878",
+        "releaseTitle": "Crash Recoil",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/21/6a/21/216a210d-0cf6-8c41-a697-75e0bf4549e9/mzaf_11507694867303007978.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/subcultures/1660794644?i=1660795309&uo=4",
+        "evidenceLabel": "Crash Recoil",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1660794644",
+        "appleArtistId": "1282770140",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/second-magnitude-stars/1660794644",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Surgeon"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:55.147Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/21/6a/21/216a210d-0cf6-8c41-a697-75e0bf4549e9/mzaf_11507694867303007978.plus.aac.p.m4a",
+          "sha256": "c6bc7d4f609b9f6ed1570e097fc9681656dca798453be958e81a68562348596f",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0dc829996e84b96a293ed61bf8a827fed255fd17bca2aa6886ac14a617d45ced",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.284952327999278,
+          "checkedAt": "2026-12-18T04:59:55.147Z",
+          "recordingId": "apple_music:1660794878",
+          "artist": "Surgeon",
+          "song": "Second Magnitude Stars",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/21/6a/21/216a210d-0cf6-8c41-a697-75e0bf4549e9/mzaf_11507694867303007978.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "11a593789b4448fa16aada8a97227756971c6a17ba0b7c8ce4c3d368a5daae38",
+          "playbackRate": 3
+        },
+        "metadataSha256": "2af786f6c7326656cc46f3adba51d7e95e8201944d034a95f613e088b35e3c0f",
+        "anchorRecordingId": "apple_music:1660795309",
+        "anchorArtistName": "Surgeon",
+        "anchorTrackName": "Subcultures"
+      }
+    },
+    {
+      "row": {
+        "style": "tribal_techno",
+        "artist": "Surgeon",
+        "song": "Metal Pig",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/73/39/ab/7339ab41-b3ad-22ba-885d-847e5ce8c0cf/mzaf_17851414155902830429.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/b7/b0/39/b7b03942-ba16-4399-c977-41aeb7304e25/4251804153867_3000.jpg/600x600bb.jpg",
+        "release_date": "2023-03-17",
+        "duration_sec": "415.108",
+        "artist_genre": "tribal techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/subcultures/1660794644?i=1660795309&uo=4",
+        "source_url": "https://music.apple.com/us/album/metal-pig/1660794644?i=1660794880&uo=4",
+        "recording_id": "apple_music:1660794880",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "tribal_techno",
+        "artist": "Surgeon",
+        "song": "Metal Pig",
+        "recordingUrl": "https://music.apple.com/us/album/metal-pig/1660794644?i=1660794880&uo=4",
+        "recordingId": "apple_music:1660794880",
+        "provider": "apple_music",
+        "appleTrackId": "1660794880",
+        "releaseTitle": "Crash Recoil",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/73/39/ab/7339ab41-b3ad-22ba-885d-847e5ce8c0cf/mzaf_17851414155902830429.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/subcultures/1660794644?i=1660795309&uo=4",
+        "evidenceLabel": "Crash Recoil",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1660794644",
+        "appleArtistId": "1282770140",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/metal-pig/1660794644",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Surgeon"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:07:36.246Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/73/39/ab/7339ab41-b3ad-22ba-885d-847e5ce8c0cf/mzaf_17851414155902830429.plus.aac.p.m4a",
+          "sha256": "92731c3149d773fee14013073ac05522a80fe345736f3889be57a5af5723a896",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0dc829996e84b96a293ed61bf8a827fed255fd17bca2aa6886ac14a617d45ced",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3266674959595117,
+          "checkedAt": "2026-12-18T05:07:36.246Z",
+          "recordingId": "apple_music:1660794880",
+          "artist": "Surgeon",
+          "song": "Metal Pig",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/73/39/ab/7339ab41-b3ad-22ba-885d-847e5ce8c0cf/mzaf_17851414155902830429.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "74f65ffbc3bb3163d4cd351e3a67fa109aaa95176c51d78eaaf6cf4dcba97e59",
+          "playbackRate": 3
+        },
+        "metadataSha256": "2af786f6c7326656cc46f3adba51d7e95e8201944d034a95f613e088b35e3c0f",
+        "anchorRecordingId": "apple_music:1660795309",
+        "anchorArtistName": "Surgeon",
+        "anchorTrackName": "Subcultures"
+      }
+    },
+    {
+      "row": {
+        "style": "tribal_techno",
+        "artist": "Surgeon",
+        "song": "We Laugh and Clap At the Circus",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/79/2d/f0/792df0f3-3e7e-70e6-a57d-28956253423e/mzaf_15185220927909061910.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/b7/b0/39/b7b03942-ba16-4399-c977-41aeb7304e25/4251804153867_3000.jpg/600x600bb.jpg",
+        "release_date": "2023-03-17",
+        "duration_sec": "340.793",
+        "artist_genre": "tribal techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/subcultures/1660794644?i=1660795309&uo=4",
+        "source_url": "https://music.apple.com/us/album/we-laugh-and-clap-at-the-circus/1660794644?i=1660795219&uo=4",
+        "recording_id": "apple_music:1660795219",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "tribal_techno",
+        "artist": "Surgeon",
+        "song": "We Laugh and Clap At the Circus",
+        "recordingUrl": "https://music.apple.com/us/album/we-laugh-and-clap-at-the-circus/1660794644?i=1660795219&uo=4",
+        "recordingId": "apple_music:1660795219",
+        "provider": "apple_music",
+        "appleTrackId": "1660795219",
+        "releaseTitle": "Crash Recoil",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/79/2d/f0/792df0f3-3e7e-70e6-a57d-28956253423e/mzaf_15185220927909061910.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/subcultures/1660794644?i=1660795309&uo=4",
+        "evidenceLabel": "Crash Recoil",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1660794644",
+        "appleArtistId": "1282770140",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/we-laugh-and-clap-at-the-circus/1660794644",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Surgeon"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:14:14.706Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/79/2d/f0/792df0f3-3e7e-70e6-a57d-28956253423e/mzaf_15185220927909061910.plus.aac.p.m4a",
+          "sha256": "50544f20034e57a70872f4f358c5192ca4919635633b2ceeb4c4026aa18a87f0",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0dc829996e84b96a293ed61bf8a827fed255fd17bca2aa6886ac14a617d45ced",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2537518540279975,
+          "checkedAt": "2026-12-18T05:14:14.706Z",
+          "recordingId": "apple_music:1660795219",
+          "artist": "Surgeon",
+          "song": "We Laugh and Clap At the Circus",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/79/2d/f0/792df0f3-3e7e-70e6-a57d-28956253423e/mzaf_15185220927909061910.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c3708c281996d15b4abf7bd934cdb44f6ea391de53fd3f41c2365e5a793df217",
+          "playbackRate": 3
+        },
+        "metadataSha256": "2af786f6c7326656cc46f3adba51d7e95e8201944d034a95f613e088b35e3c0f",
+        "anchorRecordingId": "apple_music:1660795309",
+        "anchorArtistName": "Surgeon",
+        "anchorTrackName": "Subcultures"
+      }
+    },
+    {
+      "row": {
+        "style": "tribal_techno",
+        "artist": "Surgeon",
+        "song": "Leadership Contest",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/67/c0/fa/67c0fa78-e613-4fb0-d1a7-64275ba509a3/mzaf_12968249535938975176.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/b7/b0/39/b7b03942-ba16-4399-c977-41aeb7304e25/4251804153867_3000.jpg/600x600bb.jpg",
+        "release_date": "2023-03-17",
+        "duration_sec": "393.883",
+        "artist_genre": "tribal techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/subcultures/1660794644?i=1660795309&uo=4",
+        "source_url": "https://music.apple.com/us/album/leadership-contest/1660794644?i=1660795228&uo=4",
+        "recording_id": "apple_music:1660795228",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "tribal_techno",
+        "artist": "Surgeon",
+        "song": "Leadership Contest",
+        "recordingUrl": "https://music.apple.com/us/album/leadership-contest/1660794644?i=1660795228&uo=4",
+        "recordingId": "apple_music:1660795228",
+        "provider": "apple_music",
+        "appleTrackId": "1660795228",
+        "releaseTitle": "Crash Recoil",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/67/c0/fa/67c0fa78-e613-4fb0-d1a7-64275ba509a3/mzaf_12968249535938975176.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/subcultures/1660794644?i=1660795309&uo=4",
+        "evidenceLabel": "Crash Recoil",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1660794644",
+        "appleArtistId": "1282770140",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/leadership-contest/1660794644",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Surgeon"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:15:52.049Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/67/c0/fa/67c0fa78-e613-4fb0-d1a7-64275ba509a3/mzaf_12968249535938975176.plus.aac.p.m4a",
+          "sha256": "acf947a22bdd56cbb54c36b3c9f50d2decb0a31cef37c818138c10d244a2dc7a",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0dc829996e84b96a293ed61bf8a827fed255fd17bca2aa6886ac14a617d45ced",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1227072680186225,
+          "checkedAt": "2026-12-18T05:15:52.049Z",
+          "recordingId": "apple_music:1660795228",
+          "artist": "Surgeon",
+          "song": "Leadership Contest",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/67/c0/fa/67c0fa78-e613-4fb0-d1a7-64275ba509a3/mzaf_12968249535938975176.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4f545510b794e6bbdf4f814623471627144c1f261a9be53fb5ef9324029569ad",
+          "playbackRate": 3
+        },
+        "metadataSha256": "754e517ffe9970b7c77aae00c16be35faec97e0509e64d7da0002ed5ce54a7c3",
+        "anchorRecordingId": "apple_music:1660795309",
+        "anchorArtistName": "Surgeon",
+        "anchorTrackName": "Subcultures"
+      }
+    },
+    {
+      "row": {
+        "style": "tribal_techno",
+        "artist": "Surgeon",
+        "song": "Masks & Archetypes",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/07/2d/39/072d391e-55b9-60d6-ac75-b2fd234e6368/mzaf_16975246898306871661.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/b7/b0/39/b7b03942-ba16-4399-c977-41aeb7304e25/4251804153867_3000.jpg/600x600bb.jpg",
+        "release_date": "2023-03-17",
+        "duration_sec": "377.38",
+        "artist_genre": "tribal techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/subcultures/1660794644?i=1660795309&uo=4",
+        "source_url": "https://music.apple.com/us/album/masks-archetypes/1660794644?i=1660795241&uo=4",
+        "recording_id": "apple_music:1660795241",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "tribal_techno",
+        "artist": "Surgeon",
+        "song": "Masks & Archetypes",
+        "recordingUrl": "https://music.apple.com/us/album/masks-archetypes/1660794644?i=1660795241&uo=4",
+        "recordingId": "apple_music:1660795241",
+        "provider": "apple_music",
+        "appleTrackId": "1660795241",
+        "releaseTitle": "Crash Recoil",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/07/2d/39/072d391e-55b9-60d6-ac75-b2fd234e6368/mzaf_16975246898306871661.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/subcultures/1660794644?i=1660795309&uo=4",
+        "evidenceLabel": "Crash Recoil",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1660794644",
+        "appleArtistId": "1282770140",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/masks-archetypes/1660794644",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Surgeon"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:17:23.880Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/07/2d/39/072d391e-55b9-60d6-ac75-b2fd234e6368/mzaf_16975246898306871661.plus.aac.p.m4a",
+          "sha256": "9c6efa53d34d8077a3643aa001b37aa1dcd3e672d9c0fc9580cacd58ad57d019",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0dc829996e84b96a293ed61bf8a827fed255fd17bca2aa6886ac14a617d45ced",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.121298454009438,
+          "checkedAt": "2026-12-18T05:17:23.880Z",
+          "recordingId": "apple_music:1660795241",
+          "artist": "Surgeon",
+          "song": "Masks & Archetypes",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/07/2d/39/072d391e-55b9-60d6-ac75-b2fd234e6368/mzaf_16975246898306871661.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3d611cebacc7dde9597af4bb54de1352ccad0d59f2fba4244caa8c44d65ad748",
+          "playbackRate": 3
+        },
+        "metadataSha256": "2af786f6c7326656cc46f3adba51d7e95e8201944d034a95f613e088b35e3c0f",
+        "anchorRecordingId": "apple_music:1660795309",
+        "anchorArtistName": "Surgeon",
+        "anchorTrackName": "Subcultures"
+      }
+    },
+    {
+      "row": {
+        "style": "tribal_techno",
+        "artist": "Surgeon",
+        "song": "Hope Not Hate",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/91/c3/17/91c3170f-dceb-f916-cc10-b5cd9de3025c/mzaf_10640716308324364770.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/b7/b0/39/b7b03942-ba16-4399-c977-41aeb7304e25/4251804153867_3000.jpg/600x600bb.jpg",
+        "release_date": "2023-03-17",
+        "duration_sec": "357.097",
+        "artist_genre": "tribal techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/subcultures/1660794644?i=1660795309&uo=4",
+        "source_url": "https://music.apple.com/us/album/hope-not-hate/1660794644?i=1660795316&uo=4",
+        "recording_id": "apple_music:1660795316",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "tribal_techno",
+        "artist": "Surgeon",
+        "song": "Hope Not Hate",
+        "recordingUrl": "https://music.apple.com/us/album/hope-not-hate/1660794644?i=1660795316&uo=4",
+        "recordingId": "apple_music:1660795316",
+        "provider": "apple_music",
+        "appleTrackId": "1660795316",
+        "releaseTitle": "Crash Recoil",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/91/c3/17/91c3170f-dceb-f916-cc10-b5cd9de3025c/mzaf_10640716308324364770.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/subcultures/1660794644?i=1660795309&uo=4",
+        "evidenceLabel": "Crash Recoil",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1660794644",
+        "appleArtistId": "1282770140",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/hope-not-hate/1660794644",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Surgeon"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:18:36.553Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/91/c3/17/91c3170f-dceb-f916-cc10-b5cd9de3025c/mzaf_10640716308324364770.plus.aac.p.m4a",
+          "sha256": "856a3298e2082c27f7d5e5c9b9f083bc01afc515d047d72a935fb3589c3958bd",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0dc829996e84b96a293ed61bf8a827fed255fd17bca2aa6886ac14a617d45ced",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.300581434994941,
+          "checkedAt": "2026-12-18T05:18:36.553Z",
+          "recordingId": "apple_music:1660795316",
+          "artist": "Surgeon",
+          "song": "Hope Not Hate",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/91/c3/17/91c3170f-dceb-f916-cc10-b5cd9de3025c/mzaf_10640716308324364770.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a875eef457ea9c291add27a0c9ea13e7fee9ee984b66b9df0919930e29c5a2f6",
+          "playbackRate": 3
+        },
+        "metadataSha256": "754e517ffe9970b7c77aae00c16be35faec97e0509e64d7da0002ed5ce54a7c3",
+        "anchorRecordingId": "apple_music:1660795309",
+        "anchorArtistName": "Surgeon",
+        "anchorTrackName": "Subcultures"
+      }
+    },
+    {
+      "row": {
+        "style": "tribal_techno",
+        "artist": "Andrei Freitas",
+        "song": "Vamo Samba (Original)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a1/ab/b9/a1abb9d5-0ad7-abeb-decb-daaf7dfe140b/mzaf_12016018916069004414.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/d6/bb/8c/mzi.mxznadlx.jpg/600x600bb.jpg",
+        "release_date": "2011-07-16",
+        "duration_sec": "418.14",
+        "artist_genre": "tribal techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/vamo-samba-original/483084186",
+        "source_url": "https://music.apple.com/us/album/vamo-samba-original/483084186?i=483084187&uo=4",
+        "recording_id": "apple_music:483084187",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "tribal_techno",
+        "artist": "Andrei Freitas",
+        "song": "Vamo Samba (Original)",
+        "recordingUrl": "https://music.apple.com/us/album/vamo-samba-original/483084186?i=483084187&uo=4",
+        "recordingId": "apple_music:483084187",
+        "provider": "apple_music",
+        "appleTrackId": "483084187",
+        "releaseTitle": "Tribal Techno Deluxe",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a1/ab/b9/a1abb9d5-0ad7-abeb-decb-daaf7dfe140b/mzaf_12016018916069004414.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/vamo-samba-original/483084186",
+        "evidenceLabel": "Apple Music · Tribal Techno Deluxe",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "483084186",
+        "appleArtistId": "427779161",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/vamo-samba-original/483084186",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Andrei Freitas"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:11:56.941Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a1/ab/b9/a1abb9d5-0ad7-abeb-decb-daaf7dfe140b/mzaf_12016018916069004414.plus.aac.p.m4a",
+          "sha256": "e7ea5ad57518460bf15b128543b136d713a061c28755b1b8d75692417e04f65c",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ed7fe221411a2b2604768f3996913fd3d31c67140fa360c857791a13e98f0cc7",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3467400809849854,
+          "checkedAt": "2026-12-18T05:11:56.941Z",
+          "recordingId": "apple_music:483084187",
+          "artist": "Andrei Freitas",
+          "song": "Vamo Samba (Original)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a1/ab/b9/a1abb9d5-0ad7-abeb-decb-daaf7dfe140b/mzaf_12016018916069004414.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2ee581dd4bcda7021f2f75caaa2639d472630580173db7907c5e6c5c734b4fa6",
+          "playbackRate": 3
+        },
+        "metadataSha256": "95db74ee0cf2441f2152b87f7339e284a12637f35786c69be158bd21633dc493"
       }
     }
   ],

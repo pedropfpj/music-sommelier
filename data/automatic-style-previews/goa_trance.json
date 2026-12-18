@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "goa_trance",
-  "checkedAt": "2026-12-18T03:19:57.777Z",
+  "checkedAt": "2026-12-18T05:14:19.910Z",
   "records": [
     {
       "row": {
@@ -871,6 +871,2028 @@
         "anchorRecordingId": "apple_music:1733242597",
         "anchorArtistName": "California Sunshine",
         "anchorTrackName": "Spirala"
+      }
+    },
+    {
+      "row": {
+        "style": "goa_trance",
+        "artist": "Astral Projection",
+        "song": "H2H3",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e6/62/f4/e662f4da-bb15-3537-1aa3-2db2b2a4021f/mzaf_14888135734871840895.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/7b/c7/ff/mzi.nkamehya.jpg/600x600bb.jpg",
+        "release_date": "1998-10-20",
+        "duration_sec": "427.84",
+        "artist_genre": "goa trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/reaching-out/123069103?i=123069354&uo=4",
+        "source_url": "https://music.apple.com/gb/album/h2h3/123069103?i=123069313&uo=4",
+        "recording_id": "apple_music:123069313",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "goa_trance",
+        "artist": "Astral Projection",
+        "song": "H2H3",
+        "recordingUrl": "https://music.apple.com/gb/album/h2h3/123069103?i=123069313&uo=4",
+        "recordingId": "apple_music:123069313",
+        "provider": "apple_music",
+        "appleTrackId": "123069313",
+        "releaseTitle": "SFX: The Unreleased Tracks 89-94",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e6/62/f4/e662f4da-bb15-3537-1aa3-2db2b2a4021f/mzaf_14888135734871840895.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/reaching-out/123069103?i=123069354&uo=4",
+        "evidenceLabel": "SFX: The Unreleased Tracks 89-94",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "123069103",
+        "appleArtistId": "135692863",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/h2h3/123069103",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Astral Projection"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:33:39.435Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e6/62/f4/e662f4da-bb15-3537-1aa3-2db2b2a4021f/mzaf_14888135734871840895.plus.aac.p.m4a",
+          "sha256": "48429df46b2c89e86e0785b27835ebc0374293c2b639fce05176ee06bfa452fa",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e05ff0a72b4242879a9a7d9408f14608a3c52c13b8d596965cc47c6acbbffc37",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.337985858004988,
+          "checkedAt": "2026-12-18T04:33:39.435Z",
+          "recordingId": "apple_music:123069313",
+          "artist": "Astral Projection",
+          "song": "H2H3",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e6/62/f4/e662f4da-bb15-3537-1aa3-2db2b2a4021f/mzaf_14888135734871840895.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3876c2c07106d836733e93a4af7bdcff6e7a870f5f4004abaadf251aa5351afb",
+          "playbackRate": 3
+        },
+        "metadataSha256": "8cf3403a3646286a5b6450bc9c777116072c3f7c4246216a9607e31ac9d968a0",
+        "anchorRecordingId": "apple_music:123069354",
+        "anchorArtistName": "Astral Projection",
+        "anchorTrackName": "Reaching Out"
+      }
+    },
+    {
+      "row": {
+        "style": "goa_trance",
+        "artist": "Dimension 5",
+        "song": "Antidote",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/c6/74/34/c67434c4-68ba-70f9-7a91-bff8b70e286e/mzaf_4287864227941742192.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/97/ae/b7/97aeb75b-ccbf-8003-2dbb-bc278e7ee001/cover.jpg/600x600bb.jpg",
+        "release_date": "1997-06-02",
+        "duration_sec": "402.627",
+        "artist_genre": "goa trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/deep-space-5d/1427679840?i=1427680756&uo=4",
+        "source_url": "https://music.apple.com/gb/album/antidote/1427679840?i=1427680754&uo=4",
+        "recording_id": "apple_music:1427680754",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "goa_trance",
+        "artist": "Dimension 5",
+        "song": "Antidote",
+        "recordingUrl": "https://music.apple.com/gb/album/antidote/1427679840?i=1427680754&uo=4",
+        "recordingId": "apple_music:1427680754",
+        "provider": "apple_music",
+        "appleTrackId": "1427680754",
+        "releaseTitle": "Transdimensional",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/c6/74/34/c67434c4-68ba-70f9-7a91-bff8b70e286e/mzaf_4287864227941742192.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/deep-space-5d/1427679840?i=1427680756&uo=4",
+        "evidenceLabel": "Transdimensional",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1427679840",
+        "appleArtistId": "80417999",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/antidote/1427679840",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dimension 5"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:33:39.167Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/c6/74/34/c67434c4-68ba-70f9-7a91-bff8b70e286e/mzaf_4287864227941742192.plus.aac.p.m4a",
+          "sha256": "2d19ed08968db5dd7b4c20c536a0bff400e16052ed3a6aab0fdaf50451dde635",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "17e52a088f2aaa59dcad4738e872a7d8faed4b5db433947125bf4470fae8f586",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2473896120179875,
+          "checkedAt": "2026-12-18T04:33:39.167Z",
+          "recordingId": "apple_music:1427680754",
+          "artist": "Dimension 5",
+          "song": "Antidote",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/c6/74/34/c67434c4-68ba-70f9-7a91-bff8b70e286e/mzaf_4287864227941742192.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "aacd504c1cb1562f0a16f6c146cd563657872496ff388b63c88bf611bf45a269",
+          "playbackRate": 3
+        },
+        "metadataSha256": "ac18e73d687e1538e8e7d13dd0e1dc19eb233239112d9407d7da35ed2e0ff104",
+        "anchorRecordingId": "apple_music:1427680756",
+        "anchorArtistName": "Dimension 5",
+        "anchorTrackName": "Deep Space 5D"
+      }
+    },
+    {
+      "row": {
+        "style": "goa_trance",
+        "artist": "Goasia",
+        "song": "Mental Mutator",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/3b/4c/46/3b4c46ff-d12d-1178-c270-102bd97af8e9/mzaf_209913543981762948.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/fd/4d/e8/fd4de84a-4c99-18db-299c-0020928344d8/cover.jpg/600x600bb.jpg",
+        "release_date": "2014-09-17",
+        "duration_sec": "516.987",
+        "artist_genre": "goa trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/the-new-orient/1427728641?i=1427728644&uo=4",
+        "source_url": "https://music.apple.com/us/album/mental-mutator/1427728641?i=1427728645&uo=4",
+        "recording_id": "apple_music:1427728645",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "goa_trance",
+        "artist": "Goasia",
+        "song": "Mental Mutator",
+        "recordingUrl": "https://music.apple.com/us/album/mental-mutator/1427728641?i=1427728645&uo=4",
+        "recordingId": "apple_music:1427728645",
+        "provider": "apple_music",
+        "appleTrackId": "1427728645",
+        "releaseTitle": "Amphibians On Spacedock",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/3b/4c/46/3b4c46ff-d12d-1178-c270-102bd97af8e9/mzaf_209913543981762948.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/the-new-orient/1427728641?i=1427728644&uo=4",
+        "evidenceLabel": "Amphibians On Spacedock",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1427728641",
+        "appleArtistId": "27774670",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/mental-mutator/1427728641",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Goasia"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:33:41.058Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/3b/4c/46/3b4c46ff-d12d-1178-c270-102bd97af8e9/mzaf_209913543981762948.plus.aac.p.m4a",
+          "sha256": "f2c333a6d99cb661c9bcf9f056e4637e40de05b91e56cf9c7784dca50082e670",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "83bbcab5e3570f57be1b0c39ed459f271c68b612cad4928ecf0088dd880b1f14",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2616629210111125,
+          "checkedAt": "2026-12-18T04:33:41.058Z",
+          "recordingId": "apple_music:1427728645",
+          "artist": "Goasia",
+          "song": "Mental Mutator",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/3b/4c/46/3b4c46ff-d12d-1178-c270-102bd97af8e9/mzaf_209913543981762948.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "cc3d2b4ea6ed6fdfaacc2916d4261abc654652538fe17708987a450d0f96559a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "0b864b4f413d561cfb3ac5eb7084451ff5021ca206f67f23031679f0821acb5d",
+        "anchorRecordingId": "apple_music:1427728644",
+        "anchorArtistName": "Goasia",
+        "anchorTrackName": "The New Orient"
+      }
+    },
+    {
+      "row": {
+        "style": "goa_trance",
+        "artist": "Hi Profile",
+        "song": "Corporation X",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/89/7f/38/897f38ea-a498-130e-f51d-47e0d3cedd61/mzaf_15930978855323904822.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/d0/26/86/d02686b6-dec2-7131-fc92-914ce82f59e1/4059473221661_cover.jpg/600x600bb.jpg",
+        "release_date": "2013-04-14",
+        "duration_sec": "599.507",
+        "artist_genre": "goa trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/corporation-x/1472136043",
+        "source_url": "https://music.apple.com/us/album/corporation-x/1472136043?i=1472136122&uo=4",
+        "recording_id": "apple_music:1472136122",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "goa_trance",
+        "artist": "Hi Profile",
+        "song": "Corporation X",
+        "recordingUrl": "https://music.apple.com/us/album/corporation-x/1472136043?i=1472136122&uo=4",
+        "recordingId": "apple_music:1472136122",
+        "provider": "apple_music",
+        "appleTrackId": "1472136122",
+        "releaseTitle": "Goa Trance 2019",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/89/7f/38/897f38ea-a498-130e-f51d-47e0d3cedd61/mzaf_15930978855323904822.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/corporation-x/1472136043",
+        "evidenceLabel": "Apple Music · Goa Trance 2019",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1472136043",
+        "appleArtistId": "326276739",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/corporation-x/1472136043",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Hi Profile"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:14:12.920Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/89/7f/38/897f38ea-a498-130e-f51d-47e0d3cedd61/mzaf_15930978855323904822.plus.aac.p.m4a",
+          "sha256": "ca6bd01c4986fd1e818449c7b6d0848a2b3faec77179f8d203d6ad816748eed0",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "036eea8be2dbd7919f34fdf58e0f9ac312e9050a4f3ed3fb5a7523403978d606",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.196660141020591,
+          "checkedAt": "2026-12-18T05:14:12.920Z",
+          "recordingId": "apple_music:1472136122",
+          "artist": "Hi Profile",
+          "song": "Corporation X",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/89/7f/38/897f38ea-a498-130e-f51d-47e0d3cedd61/mzaf_15930978855323904822.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "cf659d8bf371bad19195331643f278cace00ac5ead2a893db46fd7ba88034611",
+          "playbackRate": 3
+        },
+        "metadataSha256": "ad5ef3683e0d22abb8106b2473f2906be23c80401658612113519ac8afc61fa0"
+      }
+    },
+    {
+      "row": {
+        "style": "goa_trance",
+        "artist": "Suntree",
+        "song": "Dusty Hofman",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d1/b0/a4/d1b0a48c-df40-cf6d-52d5-fb53bdbf3538/mzaf_72736901646928386.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/d0/26/86/d02686b6-dec2-7131-fc92-914ce82f59e1/4059473221661_cover.jpg/600x600bb.jpg",
+        "release_date": "2009-11-24",
+        "duration_sec": "477.533",
+        "artist_genre": "goa trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/dusty-hofman/1472136043",
+        "source_url": "https://music.apple.com/gb/album/dusty-hofman/1472136043?i=1472136150&uo=4",
+        "recording_id": "apple_music:1472136150",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "goa_trance",
+        "artist": "Suntree",
+        "song": "Dusty Hofman",
+        "recordingUrl": "https://music.apple.com/gb/album/dusty-hofman/1472136043?i=1472136150&uo=4",
+        "recordingId": "apple_music:1472136150",
+        "provider": "apple_music",
+        "appleTrackId": "1472136150",
+        "releaseTitle": "Goa Trance 2019",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d1/b0/a4/d1b0a48c-df40-cf6d-52d5-fb53bdbf3538/mzaf_72736901646928386.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/dusty-hofman/1472136043",
+        "evidenceLabel": "Apple Music · Goa Trance 2019",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1472136043",
+        "appleArtistId": "251784681",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/dusty-hofman/1472136043",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Suntree"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:14:13.031Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d1/b0/a4/d1b0a48c-df40-cf6d-52d5-fb53bdbf3538/mzaf_72736901646928386.plus.aac.p.m4a",
+          "sha256": "e8504c55f1e841849a8068a9d776befc0b3bbe46b438847434aaf4d3503adb00",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "036eea8be2dbd7919f34fdf58e0f9ac312e9050a4f3ed3fb5a7523403978d606",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2514323799634597,
+          "checkedAt": "2026-12-18T05:14:13.031Z",
+          "recordingId": "apple_music:1472136150",
+          "artist": "Suntree",
+          "song": "Dusty Hofman",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d1/b0/a4/d1b0a48c-df40-cf6d-52d5-fb53bdbf3538/mzaf_72736901646928386.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2ac5a9d28662c8f2c41cc9d295dffd4c0bca8c52f67a037c7e4c9ae1592d4d00",
+          "playbackRate": 3
+        },
+        "metadataSha256": "65d7ff7e8d436428c14d8aceda374f6d1661d0707a26081e70de1fd93a4db6a6"
+      }
+    },
+    {
+      "row": {
+        "style": "goa_trance",
+        "artist": "Omiki",
+        "song": "Boom on You",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/63/58/44/63584485-8a15-39ed-3946-f5ca734ebb84/mzaf_16572360602249343004.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/99/57/e0/9957e01c-91f7-42a9-5c81-bace9c325dff/4059473222804_cover.jpg/600x600bb.jpg",
+        "release_date": "2014-01-17",
+        "duration_sec": "442.019",
+        "artist_genre": "goa trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/boom-on-you/1472778934",
+        "source_url": "https://music.apple.com/gb/album/boom-on-you/1472778934?i=1472778939&uo=4",
+        "recording_id": "apple_music:1472778939",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "goa_trance",
+        "artist": "Omiki",
+        "song": "Boom on You",
+        "recordingUrl": "https://music.apple.com/gb/album/boom-on-you/1472778934?i=1472778939&uo=4",
+        "recordingId": "apple_music:1472778939",
+        "provider": "apple_music",
+        "appleTrackId": "1472778939",
+        "releaseTitle": "Goa Trance 2019",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/63/58/44/63584485-8a15-39ed-3946-f5ca734ebb84/mzaf_16572360602249343004.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/boom-on-you/1472778934",
+        "evidenceLabel": "Apple Music · Goa Trance 2019",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1472778934",
+        "appleArtistId": "532617791",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/boom-on-you/1472778934",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Omiki"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:14:13.411Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/63/58/44/63584485-8a15-39ed-3946-f5ca734ebb84/mzaf_16572360602249343004.plus.aac.p.m4a",
+          "sha256": "62a7984f064204f87740ac965c60d865123d0b94ef761ddf7eafc3babcf19ee0",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0d68fbf0fbe7b8ab879c85280ca74fca4faff523eb0f557a095b208a415a9bd9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.183868220005631,
+          "checkedAt": "2026-12-18T05:14:13.411Z",
+          "recordingId": "apple_music:1472778939",
+          "artist": "Omiki",
+          "song": "Boom on You",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/63/58/44/63584485-8a15-39ed-3946-f5ca734ebb84/mzaf_16572360602249343004.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7cf1e12be2decf31e0c8e5099da31407f06d1022b128a870e42b88a741e6ac95",
+          "playbackRate": 3
+        },
+        "metadataSha256": "1286b9f4716f77ffbea7440aa36df9ad026f77170d183992b7b144d84cfda79c"
+      }
+    },
+    {
+      "row": {
+        "style": "goa_trance",
+        "artist": "WeirBo",
+        "song": "Asylum",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f7/4d/1f/f74d1f76-8906-ea6a-94a9-62b3cac6f2db/mzaf_2587653228760454699.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/fe/0a/de/fe0ade1e-10f7-34b5-ef8f-e071b3547a3a/191079367276_cover.jpg/600x600bb.jpg",
+        "release_date": "2020-11-13",
+        "duration_sec": "421.224",
+        "artist_genre": "goa trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/asylum/1542862604",
+        "source_url": "https://music.apple.com/us/album/asylum/1542862604?i=1542862621&uo=4",
+        "recording_id": "apple_music:1542862621",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "goa_trance",
+        "artist": "WeirBo",
+        "song": "Asylum",
+        "recordingUrl": "https://music.apple.com/us/album/asylum/1542862604?i=1542862621&uo=4",
+        "recordingId": "apple_music:1542862621",
+        "provider": "apple_music",
+        "appleTrackId": "1542862621",
+        "releaseTitle": "Goa Trance Party",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f7/4d/1f/f74d1f76-8906-ea6a-94a9-62b3cac6f2db/mzaf_2587653228760454699.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/asylum/1542862604",
+        "evidenceLabel": "Apple Music · Goa Trance Party",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1542862604",
+        "appleArtistId": "1362117338",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/asylum/1542862604",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "WeirBo"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:14:16.212Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f7/4d/1f/f74d1f76-8906-ea6a-94a9-62b3cac6f2db/mzaf_2587653228760454699.plus.aac.p.m4a",
+          "sha256": "1b1911a7fd7d88157f6a37ea1bb4b6d96d7d133c6e14cce2ee8015ad8a8b0bbe",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a66bd98590f57ff8af74e87b8724f0cd25342c6ea08ee59dfb2faff84a1c0be3",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3792724719759346,
+          "checkedAt": "2026-12-18T05:14:16.212Z",
+          "recordingId": "apple_music:1542862621",
+          "artist": "WeirBo",
+          "song": "Asylum",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f7/4d/1f/f74d1f76-8906-ea6a-94a9-62b3cac6f2db/mzaf_2587653228760454699.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "bba4a1d3f83ee9987e2012cb3177cab30c031a1eacdf4266acd65874ea4c2e23",
+          "playbackRate": 3
+        },
+        "metadataSha256": "9263b7ac7ab51ca41b6a3b1642f5f0f9f060b49c667cbde23168a14dda0696ac"
+      }
+    },
+    {
+      "row": {
+        "style": "goa_trance",
+        "artist": "Filteria",
+        "song": "Pyrogen",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/f5/c1/d1/f5c1d133-3714-61ea-7c4d-69be9ff26999/mzaf_13673591078176338341.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/23/86/c1/2386c190-d3fa-89eb-bcfe-19554ff0d81c/7321170535707.png/600x600bb.jpg",
+        "release_date": "2006-02-10",
+        "duration_sec": "537.533",
+        "artist_genre": "goa trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/rotate-to-vibrate/1630742056?i=1630742062&uo=4",
+        "source_url": "https://music.apple.com/us/album/pyrogen/1630742056?i=1630742061&uo=4",
+        "recording_id": "apple_music:1630742061",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "goa_trance",
+        "artist": "Filteria",
+        "song": "Pyrogen",
+        "recordingUrl": "https://music.apple.com/us/album/pyrogen/1630742056?i=1630742061&uo=4",
+        "recordingId": "apple_music:1630742061",
+        "provider": "apple_music",
+        "appleTrackId": "1630742061",
+        "releaseTitle": "Heliopolis",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/f5/c1/d1/f5c1d133-3714-61ea-7c4d-69be9ff26999/mzaf_13673591078176338341.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/rotate-to-vibrate/1630742056?i=1630742062&uo=4",
+        "evidenceLabel": "Heliopolis",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1630742056",
+        "appleArtistId": "255529693",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/pyrogen/1630742056",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Filteria"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:34:01.052Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/f5/c1/d1/f5c1d133-3714-61ea-7c4d-69be9ff26999/mzaf_13673591078176338341.plus.aac.p.m4a",
+          "sha256": "ff56efa38ed17e7b5f4133adb5d3e42882951924740690fb04da2e2fcefd5907",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3baa8b8b212e8b8049cb20517eaa30cf5b0d7fb773717939d28730b6f3d3f814",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 8.771974605997007,
+          "checkedAt": "2026-12-18T04:34:01.052Z",
+          "recordingId": "apple_music:1630742061",
+          "artist": "Filteria",
+          "song": "Pyrogen",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/f5/c1/d1/f5c1d133-3714-61ea-7c4d-69be9ff26999/mzaf_13673591078176338341.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a7417949068b51230807b4622678e1d8ef65808e9e10c162fe93518002e85e10",
+          "playbackRate": 3
+        },
+        "metadataSha256": "e664dce8b26608798423f41e8f47eb706cb8cbda26e7d1b72a5f196e3a0d2fd5",
+        "anchorRecordingId": "apple_music:1630742062",
+        "anchorArtistName": "Filteria",
+        "anchorTrackName": "Rotate To Vibrate"
+      }
+    },
+    {
+      "row": {
+        "style": "goa_trance",
+        "artist": "California Sunshine",
+        "song": "Phantom",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/b5/0a/9d/b50a9d4f-8727-5329-e2a4-f74e8b20441d/mzaf_10001801130263620794.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/99/94/9c/99949c31-04c2-b75e-9cb9-9064386d7cf9/cover.jpg/600x600bb.jpg",
+        "release_date": "2024-04-05",
+        "duration_sec": "560.816",
+        "artist_genre": "goa trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/spirala/1733242596?i=1733242597&uo=4",
+        "source_url": "https://music.apple.com/us/album/phantom/1733242596?i=1733242604&uo=4",
+        "recording_id": "apple_music:1733242604",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "goa_trance",
+        "artist": "California Sunshine",
+        "song": "Phantom",
+        "recordingUrl": "https://music.apple.com/us/album/phantom/1733242596?i=1733242604&uo=4",
+        "recordingId": "apple_music:1733242604",
+        "provider": "apple_music",
+        "appleTrackId": "1733242604",
+        "releaseTitle": "I Am Time",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/b5/0a/9d/b50a9d4f-8727-5329-e2a4-f74e8b20441d/mzaf_10001801130263620794.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/spirala/1733242596?i=1733242597&uo=4",
+        "evidenceLabel": "I Am Time",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1733242596",
+        "appleArtistId": "319656973",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/phantom/1733242596",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "California Sunshine"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:33:32.707Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/b5/0a/9d/b50a9d4f-8727-5329-e2a4-f74e8b20441d/mzaf_10001801130263620794.plus.aac.p.m4a",
+          "sha256": "f5a554f206a49e35417bbb72a913827842b334c2cecca1d2d3d92cc19cc52fbd",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.0078,
+            "pcmBytes": 5297472
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "13fd4d3a0f7966ca06286bb5a6f49a2dd25f5b6a1b8ef659cbf409427756270a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3899108659935915,
+          "checkedAt": "2026-12-18T04:33:32.707Z",
+          "recordingId": "apple_music:1733242604",
+          "artist": "California Sunshine",
+          "song": "Phantom",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/b5/0a/9d/b50a9d4f-8727-5329-e2a4-f74e8b20441d/mzaf_10001801130263620794.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3a1ecd84ec4828f18e114d19c8e8fbd44e61e463376365d84e598acf46d1551c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "329c5dc05e44f8cb13e83a9a2c9052804c8c2bad5a1096d82ed648be237d82c6",
+        "anchorRecordingId": "apple_music:1733242597",
+        "anchorArtistName": "California Sunshine",
+        "anchorTrackName": "Spirala"
+      }
+    },
+    {
+      "row": {
+        "style": "goa_trance",
+        "artist": "Chi-A.D.",
+        "song": "The Ocean Also Dreams",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7b/99/21/7b99214b-990c-dcf5-9638-99995213c258/mzaf_3857908654059431555.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2b/31/05/2b3105cb-a00e-a1ac-5daa-48983c92f886/cover.jpg/600x600bb.jpg",
+        "release_date": "1997-11-24",
+        "duration_sec": "451.467",
+        "artist_genre": "goa trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/astral-warrior/1840424796?i=1840424799&uo=4",
+        "source_url": "https://music.apple.com/gb/album/the-ocean-also-dreams/1840424796?i=1840424798&uo=4",
+        "recording_id": "apple_music:1840424798",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "goa_trance",
+        "artist": "Chi-A.D.",
+        "song": "The Ocean Also Dreams",
+        "recordingUrl": "https://music.apple.com/gb/album/the-ocean-also-dreams/1840424796?i=1840424798&uo=4",
+        "recordingId": "apple_music:1840424798",
+        "provider": "apple_music",
+        "appleTrackId": "1840424798",
+        "releaseTitle": "Virtual Spirit",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7b/99/21/7b99214b-990c-dcf5-9638-99995213c258/mzaf_3857908654059431555.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/astral-warrior/1840424796?i=1840424799&uo=4",
+        "evidenceLabel": "Virtual Spirit",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1840424796",
+        "appleArtistId": "94673521",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/the-ocean-also-dreams/1840424796",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Chi-A.D."
+          }
+        ],
+        "checkedAt": "2026-12-18T04:33:54.027Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7b/99/21/7b99214b-990c-dcf5-9638-99995213c258/mzaf_3857908654059431555.plus.aac.p.m4a",
+          "sha256": "18ec70e308c84f84f7141fefc1336a2fb4dc5a1ac2e8e05b64bb42f1ad23f50f",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.022948,
+            "pcmBytes": 5300144
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "59d6cc2dde25bca9729af62988a017e93a2dd10847440b2ad1182ae90450de8c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 4.580790506026834,
+          "checkedAt": "2026-12-18T04:33:54.027Z",
+          "recordingId": "apple_music:1840424798",
+          "artist": "Chi-A.D.",
+          "song": "The Ocean Also Dreams",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7b/99/21/7b99214b-990c-dcf5-9638-99995213c258/mzaf_3857908654059431555.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "fce308dfa577a9954b7bb805965f059483a8ac4763d7a767d904e4d7814f8c75",
+          "playbackRate": 3
+        },
+        "metadataSha256": "ac18e73d687e1538e8e7d13dd0e1dc19eb233239112d9407d7da35ed2e0ff104",
+        "anchorRecordingId": "apple_music:1840424799",
+        "anchorArtistName": "Chi-A.D.",
+        "anchorTrackName": "Astral Warrior"
+      }
+    },
+    {
+      "row": {
+        "style": "goa_trance",
+        "artist": "MFG",
+        "song": "Save Yourselves",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8c/fe/14/8cfe146d-a459-f78f-5cfa-0996747a8afa/mzaf_984842363319913932.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/90/fa/a5/90faa5bd-c3f8-f649-0232-810648faa224/cover.jpg/600x600bb.jpg",
+        "release_date": "2006-01-01",
+        "duration_sec": "543.904",
+        "artist_genre": "goa trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/positive-energy/1840435360?i=1840435364&uo=4",
+        "source_url": "https://music.apple.com/gb/album/save-yourselves/1840435360?i=1840435361&uo=4",
+        "recording_id": "apple_music:1840435361",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "goa_trance",
+        "artist": "MFG",
+        "song": "Save Yourselves",
+        "recordingUrl": "https://music.apple.com/gb/album/save-yourselves/1840435360?i=1840435361&uo=4",
+        "recordingId": "apple_music:1840435361",
+        "provider": "apple_music",
+        "appleTrackId": "1840435361",
+        "releaseTitle": "Message from God",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8c/fe/14/8cfe146d-a459-f78f-5cfa-0996747a8afa/mzaf_984842363319913932.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/positive-energy/1840435360?i=1840435364&uo=4",
+        "evidenceLabel": "Message from God",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1840435360",
+        "appleArtistId": "153645354",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/save-yourselves/1840435360",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "MFG"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:33:45.019Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8c/fe/14/8cfe146d-a459-f78f-5cfa-0996747a8afa/mzaf_984842363319913932.plus.aac.p.m4a",
+          "sha256": "1d7b48fc936022eb76c505f7b7011815953dcc87e9c8b7d2ae55c88ab53ca819",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.021678,
+            "pcmBytes": 5299920
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "83effa4720c36d2ff4964fa86d5a75ad1cfbe288641ab914f35d66afd1773099",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2181368469783656,
+          "checkedAt": "2026-12-18T04:33:45.019Z",
+          "recordingId": "apple_music:1840435361",
+          "artist": "MFG",
+          "song": "Save Yourselves",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8c/fe/14/8cfe146d-a459-f78f-5cfa-0996747a8afa/mzaf_984842363319913932.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ca422fa4106ab5defc819ba7eff6d475b3a5387edf6b8a0f41570fec16b0c09f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "ac18e73d687e1538e8e7d13dd0e1dc19eb233239112d9407d7da35ed2e0ff104",
+        "anchorRecordingId": "apple_music:1840435364",
+        "anchorArtistName": "MFG",
+        "anchorTrackName": "Positive Energy"
+      }
+    },
+    {
+      "row": {
+        "style": "goa_trance",
+        "artist": "Mindsphere",
+        "song": "Take My Hand",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/83/c4/52/83c45285-1dfa-8223-25f5-60d4853ac4df/mzaf_14680736573108942513.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d6/8e/0c/d68e0c04-877f-0ddb-9106-beac2303637e/cover.jpg/600x600bb.jpg",
+        "release_date": "2025-10-17",
+        "duration_sec": "551.468",
+        "artist_genre": "goa trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/sacred-phase/1844682346?i=1844682350&uo=4",
+        "source_url": "https://music.apple.com/us/album/take-my-hand/1844682346?i=1844682347&uo=4",
+        "recording_id": "apple_music:1844682347",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "goa_trance",
+        "artist": "Mindsphere",
+        "song": "Take My Hand",
+        "recordingUrl": "https://music.apple.com/us/album/take-my-hand/1844682346?i=1844682347&uo=4",
+        "recordingId": "apple_music:1844682347",
+        "provider": "apple_music",
+        "appleTrackId": "1844682347",
+        "releaseTitle": "The Path",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/83/c4/52/83c45285-1dfa-8223-25f5-60d4853ac4df/mzaf_14680736573108942513.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/sacred-phase/1844682346?i=1844682350&uo=4",
+        "evidenceLabel": "The Path",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1844682346",
+        "appleArtistId": "419878056",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/take-my-hand/1844682346",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Mindsphere"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:33:44.651Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/83/c4/52/83c45285-1dfa-8223-25f5-60d4853ac4df/mzaf_14680736573108942513.plus.aac.p.m4a",
+          "sha256": "14d10411f70d043d370ce51f35d935da6ddc12227f671189e7e8867f7bb18c6c",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.01551,
+            "pcmBytes": 5298832
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "846d5be2bd5e504db1fc850eddc58047eb3e3b66e290dcde0f8718e792be7d28",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.4035294609906925,
+          "checkedAt": "2026-12-18T04:33:44.651Z",
+          "recordingId": "apple_music:1844682347",
+          "artist": "Mindsphere",
+          "song": "Take My Hand",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/83/c4/52/83c45285-1dfa-8223-25f5-60d4853ac4df/mzaf_14680736573108942513.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "cb11a7b2911ebbd294b7e83907e44c02906f63e3635edd2b8f53109e4540122b",
+          "playbackRate": 3
+        },
+        "metadataSha256": "0252f0348c4d98921f482d68a2107c7d015600b207c3207bf3a1155b1ffcfd28",
+        "anchorRecordingId": "apple_music:1844682350",
+        "anchorArtistName": "Mindsphere",
+        "anchorTrackName": "Sacred Phase"
+      }
+    },
+    {
+      "row": {
+        "style": "goa_trance",
+        "artist": "Median Project",
+        "song": "On Saturn",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ce/80/41/ce80417b-fac3-dc3d-65af-283fdc6a1bc1/mzaf_4604034726079713234.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0b/e8/36/0be8365f-3b01-c220-dc6a-3c0e41337575/199257763940_cover.jpg/600x600bb.jpg",
+        "release_date": "2017-12-04",
+        "duration_sec": "464.824",
+        "artist_genre": "goa trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/behind-closed-doors/1856641015?i=1856641016&uo=4",
+        "source_url": "https://music.apple.com/gb/album/on-saturn/1856641015?i=1856641017&uo=4",
+        "recording_id": "apple_music:1856641017",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "goa_trance",
+        "artist": "Median Project",
+        "song": "On Saturn",
+        "recordingUrl": "https://music.apple.com/gb/album/on-saturn/1856641015?i=1856641017&uo=4",
+        "recordingId": "apple_music:1856641017",
+        "provider": "apple_music",
+        "appleTrackId": "1856641017",
+        "releaseTitle": "Made In Goa",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ce/80/41/ce80417b-fac3-dc3d-65af-283fdc6a1bc1/mzaf_4604034726079713234.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/behind-closed-doors/1856641015?i=1856641016&uo=4",
+        "evidenceLabel": "Made In Goa",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1856641015",
+        "appleArtistId": "1233389195",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/on-saturn/1856641015",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Median Project"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:33:56.367Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ce/80/41/ce80417b-fac3-dc3d-65af-283fdc6a1bc1/mzaf_4604034726079713234.plus.aac.p.m4a",
+          "sha256": "a303b744aa951b2d91e82a6c04faf367dda0a522bd934c684d6e1bf85574d2ce",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000544,
+            "pcmBytes": 5296192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bda518243148cd4d6b3065ca021e9ece0c80a558b531a4554b7e4565a8c048c4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.408641376016912,
+          "checkedAt": "2026-12-18T04:33:56.367Z",
+          "recordingId": "apple_music:1856641017",
+          "artist": "Median Project",
+          "song": "On Saturn",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ce/80/41/ce80417b-fac3-dc3d-65af-283fdc6a1bc1/mzaf_4604034726079713234.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "22bdbe2b5bf0a3298b6b853ef05a2ce625e1a460859315fe62a01362333d1154",
+          "playbackRate": 3
+        },
+        "metadataSha256": "8cf3403a3646286a5b6450bc9c777116072c3f7c4246216a9607e31ac9d968a0",
+        "anchorRecordingId": "apple_music:1856641016",
+        "anchorArtistName": "Median Project",
+        "anchorTrackName": "Behind Closed Doors"
+      }
+    },
+    {
+      "row": {
+        "style": "goa_trance",
+        "artist": "Glasswalker",
+        "song": "When Worlds Collide",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d1/27/ed/d127ed4b-8a21-1052-9c4e-95b6b43f2eab/mzaf_2500614214207437278.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/db/3e/bc/mzi.usqnpigl.jpg/600x600bb.jpg",
+        "release_date": "1996-07-10",
+        "duration_sec": "424.16",
+        "artist_genre": "goa trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/when-worlds-collide/273724395",
+        "source_url": "https://music.apple.com/us/album/when-worlds-collide/273724395?i=273724956&uo=4",
+        "recording_id": "apple_music:273724956",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "goa_trance",
+        "artist": "Glasswalker",
+        "song": "When Worlds Collide",
+        "recordingUrl": "https://music.apple.com/us/album/when-worlds-collide/273724395?i=273724956&uo=4",
+        "recordingId": "apple_music:273724956",
+        "provider": "apple_music",
+        "appleTrackId": "273724956",
+        "releaseTitle": "Goa Trance, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d1/27/ed/d127ed4b-8a21-1052-9c4e-95b6b43f2eab/mzaf_2500614214207437278.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/when-worlds-collide/273724395",
+        "evidenceLabel": "Apple Music · Goa Trance, Vol. 1",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "273724395",
+        "appleArtistId": "273724961",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/when-worlds-collide/273724395",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Glasswalker"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:14:17.121Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d1/27/ed/d127ed4b-8a21-1052-9c4e-95b6b43f2eab/mzaf_2500614214207437278.plus.aac.p.m4a",
+          "sha256": "9f0fa9299100f8d25e91dd7a469efdf8e6920d3fdfd9c57a059b7a87d17b9367",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2660789d7ddf65be96b0267ba9e9b39d03448253ed1d1f258f0ac18a3cf95575",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2777245080122235,
+          "checkedAt": "2026-12-18T05:14:17.121Z",
+          "recordingId": "apple_music:273724956",
+          "artist": "Glasswalker",
+          "song": "When Worlds Collide",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d1/27/ed/d127ed4b-8a21-1052-9c4e-95b6b43f2eab/mzaf_2500614214207437278.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7efd55aaf323e1b5bd30846dc85c681bf8c5c88184b6fa16a0fd06899b216f00",
+          "playbackRate": 3
+        },
+        "metadataSha256": "1ecdd166fc8eaccfcfe88ac6118f56827b87d13cc50cd27f1816142ff214b3c0"
+      }
+    },
+    {
+      "row": {
+        "style": "goa_trance",
+        "artist": "Planet Of X-Tacy",
+        "song": "Planet E.",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b5/88/a4/b588a49c-d6c3-fed9-510a-8c41baa9bde7/mzaf_11665194880022918066.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/db/3e/bc/mzi.usqnpigl.jpg/600x600bb.jpg",
+        "release_date": "1995-03-20",
+        "duration_sec": "282.467",
+        "artist_genre": "goa trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/planet-e/273724395",
+        "source_url": "https://music.apple.com/us/album/planet-e/273724395?i=273725093&uo=4",
+        "recording_id": "apple_music:273725093",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "goa_trance",
+        "artist": "Planet Of X-Tacy",
+        "song": "Planet E.",
+        "recordingUrl": "https://music.apple.com/us/album/planet-e/273724395?i=273725093&uo=4",
+        "recordingId": "apple_music:273725093",
+        "provider": "apple_music",
+        "appleTrackId": "273725093",
+        "releaseTitle": "Goa Trance, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b5/88/a4/b588a49c-d6c3-fed9-510a-8c41baa9bde7/mzaf_11665194880022918066.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/planet-e/273724395",
+        "evidenceLabel": "Apple Music · Goa Trance, Vol. 1",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "273724395",
+        "appleArtistId": "273725094",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/planet-e/273724395",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Planet Of X-Tacy"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:14:17.520Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b5/88/a4/b588a49c-d6c3-fed9-510a-8c41baa9bde7/mzaf_11665194880022918066.plus.aac.p.m4a",
+          "sha256": "ed43e1a31ba0b1e90d2f9af28f739a9b7e6d2a19b602fed3a4de4d3d87d13ca4",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2660789d7ddf65be96b0267ba9e9b39d03448253ed1d1f258f0ac18a3cf95575",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.209956655029575,
+          "checkedAt": "2026-12-18T05:14:17.520Z",
+          "recordingId": "apple_music:273725093",
+          "artist": "Planet Of X-Tacy",
+          "song": "Planet E.",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b5/88/a4/b588a49c-d6c3-fed9-510a-8c41baa9bde7/mzaf_11665194880022918066.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a80c2d199c7294bf05ea764d97ba4e8bd2bed39f77c80d87cd8f0e32a4c1e2f8",
+          "playbackRate": 3
+        },
+        "metadataSha256": "1ecdd166fc8eaccfcfe88ac6118f56827b87d13cc50cd27f1816142ff214b3c0"
+      }
+    },
+    {
+      "row": {
+        "style": "goa_trance",
+        "artist": "Gigamorphosys",
+        "song": "Acid Bleep",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b7/07/2a/b7072a61-5459-1369-0f89-0c8898639980/mzaf_17421680449966705570.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/db/3e/bc/mzi.usqnpigl.jpg/600x600bb.jpg",
+        "release_date": "1996-07-10",
+        "duration_sec": "364.2",
+        "artist_genre": "goa trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/acid-bleep/273724395",
+        "source_url": "https://music.apple.com/us/album/acid-bleep/273724395?i=273725179&uo=4",
+        "recording_id": "apple_music:273725179",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "goa_trance",
+        "artist": "Gigamorphosys",
+        "song": "Acid Bleep",
+        "recordingUrl": "https://music.apple.com/us/album/acid-bleep/273724395?i=273725179&uo=4",
+        "recordingId": "apple_music:273725179",
+        "provider": "apple_music",
+        "appleTrackId": "273725179",
+        "releaseTitle": "Goa Trance, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b7/07/2a/b7072a61-5459-1369-0f89-0c8898639980/mzaf_17421680449966705570.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/acid-bleep/273724395",
+        "evidenceLabel": "Apple Music · Goa Trance, Vol. 1",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "273724395",
+        "appleArtistId": "265667911",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/acid-bleep/273724395",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Gigamorphosys"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:14:19.006Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b7/07/2a/b7072a61-5459-1369-0f89-0c8898639980/mzaf_17421680449966705570.plus.aac.p.m4a",
+          "sha256": "240cc7d400215418598ae3ca05be2c00e273b5a0d21db291745f19b3770c8ec5",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2660789d7ddf65be96b0267ba9e9b39d03448253ed1d1f258f0ac18a3cf95575",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2845608460356304,
+          "checkedAt": "2026-12-18T05:14:19.006Z",
+          "recordingId": "apple_music:273725179",
+          "artist": "Gigamorphosys",
+          "song": "Acid Bleep",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b7/07/2a/b7072a61-5459-1369-0f89-0c8898639980/mzaf_17421680449966705570.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7793d99dca12ef987d3af2cb3f7485545ff40db540367c5b73aab18408bb8bf7",
+          "playbackRate": 3
+        },
+        "metadataSha256": "1ecdd166fc8eaccfcfe88ac6118f56827b87d13cc50cd27f1816142ff214b3c0"
+      }
+    },
+    {
+      "row": {
+        "style": "goa_trance",
+        "artist": "Trancelator",
+        "song": "Black Hole",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/6d/59/dd/6d59dd1d-0e20-ec40-3315-43c5dcf6fa11/mzaf_13715823502785785848.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/db/3e/bc/mzi.usqnpigl.jpg/600x600bb.jpg",
+        "release_date": "1996-07-10",
+        "duration_sec": "387.707",
+        "artist_genre": "goa trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/black-hole/273724395",
+        "source_url": "https://music.apple.com/us/album/black-hole/273724395?i=273725685&uo=4",
+        "recording_id": "apple_music:273725685",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "goa_trance",
+        "artist": "Trancelator",
+        "song": "Black Hole",
+        "recordingUrl": "https://music.apple.com/us/album/black-hole/273724395?i=273725685&uo=4",
+        "recordingId": "apple_music:273725685",
+        "provider": "apple_music",
+        "appleTrackId": "273725685",
+        "releaseTitle": "Goa Trance, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/6d/59/dd/6d59dd1d-0e20-ec40-3315-43c5dcf6fa11/mzaf_13715823502785785848.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/black-hole/273724395",
+        "evidenceLabel": "Apple Music · Goa Trance, Vol. 1",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "273724395",
+        "appleArtistId": "265667961",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/black-hole/273724395",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Trancelator"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:14:19.910Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/6d/59/dd/6d59dd1d-0e20-ec40-3315-43c5dcf6fa11/mzaf_13715823502785785848.plus.aac.p.m4a",
+          "sha256": "36e7e261db4f159866b1d6567d5865dae797758d3aa5148a1f74b96bbb967f82",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2660789d7ddf65be96b0267ba9e9b39d03448253ed1d1f258f0ac18a3cf95575",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.193911613963115,
+          "checkedAt": "2026-12-18T05:14:19.910Z",
+          "recordingId": "apple_music:273725685",
+          "artist": "Trancelator",
+          "song": "Black Hole",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/6d/59/dd/6d59dd1d-0e20-ec40-3315-43c5dcf6fa11/mzaf_13715823502785785848.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "262f050bb73a7c97805f99b3f969fc05767c5c17b2bb59baf609019c86108635",
+          "playbackRate": 3
+        },
+        "metadataSha256": "1ecdd166fc8eaccfcfe88ac6118f56827b87d13cc50cd27f1816142ff214b3c0"
+      }
+    },
+    {
+      "row": {
+        "style": "goa_trance",
+        "artist": "Transwave",
+        "song": "Phototropic",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/29/8a/17/298a17c1-4e0d-7806-e15e-d08bccb188be/mzaf_14103249804140413641.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/a5/24/ef/mzi.wsrdprtp.jpg/600x600bb.jpg",
+        "release_date": "1996-11-11",
+        "duration_sec": "456.76",
+        "artist_genre": "goa trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/absolum/318566007?i=318566027&uo=4",
+        "source_url": "https://music.apple.com/us/album/phototropic/318566007?i=318566011&uo=4",
+        "recording_id": "apple_music:318566011",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "goa_trance",
+        "artist": "Transwave",
+        "song": "Phototropic",
+        "recordingUrl": "https://music.apple.com/us/album/phototropic/318566007?i=318566011&uo=4",
+        "recordingId": "apple_music:318566011",
+        "provider": "apple_music",
+        "appleTrackId": "318566011",
+        "releaseTitle": "Phototropic",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/29/8a/17/298a17c1-4e0d-7806-e15e-d08bccb188be/mzaf_14103249804140413641.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/absolum/318566007?i=318566027&uo=4",
+        "evidenceLabel": "Phototropic",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "318566007",
+        "appleArtistId": "268649721",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/phototropic/318566007",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Transwave"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:33:51.354Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/29/8a/17/298a17c1-4e0d-7806-e15e-d08bccb188be/mzaf_14103249804140413641.plus.aac.p.m4a",
+          "sha256": "4346ac0cc4cab7d0db1bda51c3631de8232ae076c872308273fd797f46e4a882",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "516f5de3015b8ad6206ce290ab0d50d77431148c63a27b5b37b6bd76034bbad4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.5444739610130886,
+          "checkedAt": "2026-12-18T04:33:51.354Z",
+          "recordingId": "apple_music:318566011",
+          "artist": "Transwave",
+          "song": "Phototropic",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/29/8a/17/298a17c1-4e0d-7806-e15e-d08bccb188be/mzaf_14103249804140413641.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "12912286f51ccd1bde1b95b0525f93a2924b31d3f5848743e7818599eba249fe",
+          "playbackRate": 3
+        },
+        "metadataSha256": "2680fe612eb8a03bc76e88d414f0dc3dc81ef855e7811d286377e71edc278c3f",
+        "anchorRecordingId": "apple_music:318566027",
+        "anchorArtistName": "Transwave",
+        "anchorTrackName": "Absolum"
+      }
+    },
+    {
+      "row": {
+        "style": "goa_trance",
+        "artist": "Pleiadians",
+        "song": "I Believe",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/17/5c/71/175c7124-6ed3-67d7-ca49-c0d21e5afb45/mzaf_9626192195349718412.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/e9/1e/f4/mzi.pwzhviir.jpg/600x600bb.jpg",
+        "release_date": "2006-11-07",
+        "duration_sec": "517.044",
+        "artist_genre": "goa trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/starbase-11/345524159?i=345524215&uo=4",
+        "source_url": "https://music.apple.com/gb/album/i-believe/345524159?i=345524168&uo=4",
+        "recording_id": "apple_music:345524168",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "goa_trance",
+        "artist": "Pleiadians",
+        "song": "I Believe",
+        "recordingUrl": "https://music.apple.com/gb/album/i-believe/345524159?i=345524168&uo=4",
+        "recordingId": "apple_music:345524168",
+        "provider": "apple_music",
+        "appleTrackId": "345524168",
+        "releaseTitle": "Seven Sisters",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/17/5c/71/175c7124-6ed3-67d7-ca49-c0d21e5afb45/mzaf_9626192195349718412.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/starbase-11/345524159?i=345524215&uo=4",
+        "evidenceLabel": "Seven Sisters",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "345524159",
+        "appleArtistId": "15578110",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/i-believe/345524159",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Pleiadians"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:33:45.623Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/17/5c/71/175c7124-6ed3-67d7-ca49-c0d21e5afb45/mzaf_9626192195349718412.plus.aac.p.m4a",
+          "sha256": "2e1d3221b9bd1bb406b0761719b8b9b2609de13759b4fe46d1436c6639fdd7fa",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "cfa2f88f816d29eb99453eb7d3043ca0f8f14aae95b238abc5259308beafa178",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.250017269976377,
+          "checkedAt": "2026-12-18T04:33:45.623Z",
+          "recordingId": "apple_music:345524168",
+          "artist": "Pleiadians",
+          "song": "I Believe",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/17/5c/71/175c7124-6ed3-67d7-ca49-c0d21e5afb45/mzaf_9626192195349718412.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "97f81556d0c250dc496a1e548f11a54fc2b669b22f3e5c81d990e9833a0b8e3a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "45cf6f3def63539e7279e9945a89c2d87a797aabc7a79a1d0ffe8419647d9110",
+        "anchorRecordingId": "apple_music:345524215",
+        "anchorArtistName": "Pleiadians",
+        "anchorTrackName": "Starbase 11"
+      }
+    },
+    {
+      "row": {
+        "style": "goa_trance",
+        "artist": "Juno Reactor",
+        "song": "Conquistador I",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4d/a5/fe/4da5fee9-cbb0-379a-a4a9-8042ce23b4a5/mzaf_14825423382100800364.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/52/ef/39/52ef3982-75cb-0abb-0354-99e104e3a925/782388034661_Cover.jpg/600x600bb.jpg",
+        "release_date": "2004-10-26",
+        "duration_sec": "362.973",
+        "artist_genre": "goa trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/navras/413137394?i=413137547&uo=4",
+        "source_url": "https://music.apple.com/us/album/conquistador-i/413137394?i=413137396&uo=4",
+        "recording_id": "apple_music:413137396",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "goa_trance",
+        "artist": "Juno Reactor",
+        "song": "Conquistador I",
+        "recordingUrl": "https://music.apple.com/us/album/conquistador-i/413137394?i=413137396&uo=4",
+        "recordingId": "apple_music:413137396",
+        "provider": "apple_music",
+        "appleTrackId": "413137396",
+        "releaseTitle": "Labyrinth",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4d/a5/fe/4da5fee9-cbb0-379a-a4a9-8042ce23b4a5/mzaf_14825423382100800364.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/navras/413137394?i=413137547&uo=4",
+        "evidenceLabel": "Labyrinth",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "413137394",
+        "appleArtistId": "76125520",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/conquistador-i/413137394",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Juno Reactor"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:34:19.187Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4d/a5/fe/4da5fee9-cbb0-379a-a4a9-8042ce23b4a5/mzaf_14825423382100800364.plus.aac.p.m4a",
+          "sha256": "c2330e9bead6a8da568fa6993f151fa11a3d168fd0ceaf3a45bfd433f6b3e59c",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "453d51096ac38ab48af45057d75914b0818fd71336fd107e0c9d188951a36777",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2972166219628227,
+          "checkedAt": "2026-12-18T04:34:19.187Z",
+          "recordingId": "apple_music:413137396",
+          "artist": "Juno Reactor",
+          "song": "Conquistador I",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4d/a5/fe/4da5fee9-cbb0-379a-a4a9-8042ce23b4a5/mzaf_14825423382100800364.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "606b5e42e9d1dadf838d05de6a8d1bb3f493531d9d6f0b1390988795ff8b9e6b",
+          "playbackRate": 3
+        },
+        "metadataSha256": "3c1f044ae803d245db23c9d55215c2e69fc2015a65aeecae7454040ec89a2062",
+        "anchorRecordingId": "apple_music:413137547",
+        "anchorArtistName": "Juno Reactor",
+        "anchorTrackName": "Navras"
+      }
+    },
+    {
+      "row": {
+        "style": "goa_trance",
+        "artist": "Hallucinogen",
+        "song": "Orphic Thrench",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/cb/99/5e/cb995e90-642c-20fb-49c1-c9b012b94bab/mzaf_757263496509253375.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/y2004/m02/d03/h20/s05.xpaipbme.jpg/600x600bb.jpg",
+        "release_date": "1996-10-01",
+        "duration_sec": "442.105",
+        "artist_genre": "goa trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/l-s-d/5352394?i=5352378&uo=4",
+        "source_url": "https://music.apple.com/gb/album/orphic-thrench/5352394?i=5352380&uo=4",
+        "recording_id": "apple_music:5352380",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "goa_trance",
+        "artist": "Hallucinogen",
+        "song": "Orphic Thrench",
+        "recordingUrl": "https://music.apple.com/gb/album/orphic-thrench/5352394?i=5352380&uo=4",
+        "recordingId": "apple_music:5352380",
+        "provider": "apple_music",
+        "appleTrackId": "5352380",
+        "releaseTitle": "Twisted",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/cb/99/5e/cb995e90-642c-20fb-49c1-c9b012b94bab/mzaf_757263496509253375.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/l-s-d/5352394?i=5352378&uo=4",
+        "evidenceLabel": "Twisted",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "5352394",
+        "appleArtistId": "4212435",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/orphic-thrench/5352394",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Hallucinogen"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:33:51.129Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/cb/99/5e/cb995e90-642c-20fb-49c1-c9b012b94bab/mzaf_757263496509253375.plus.aac.p.m4a",
+          "sha256": "055732a15f0ed125f58bc041bdadb825b9937b60b78e2cae58b0a66d8ba8060e",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "99ee40e319e5360c4ab1b028e3bead980682e1262ac63d1e7c5652004dd8b96f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.320123710017959,
+          "checkedAt": "2026-12-18T04:33:51.129Z",
+          "recordingId": "apple_music:5352380",
+          "artist": "Hallucinogen",
+          "song": "Orphic Thrench",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/cb/99/5e/cb995e90-642c-20fb-49c1-c9b012b94bab/mzaf_757263496509253375.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f17e83eb907cbf47fdcb66a4bc5d02f2b78d21f2014d6abb7f6f1eb76e806e8f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "ac18e73d687e1538e8e7d13dd0e1dc19eb233239112d9407d7da35ed2e0ff104",
+        "anchorRecordingId": "apple_music:5352378",
+        "anchorArtistName": "Hallucinogen",
+        "anchorTrackName": "L.S.D."
+      }
+    },
+    {
+      "row": {
+        "style": "goa_trance",
+        "artist": "Ephedra",
+        "song": "We Are Not Alone in the Universe",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c0/98/80/c0988080-2a42-5525-dd1c-e6202cdc0983/mzaf_16549907742846952089.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/cd/c0/7b/cdc07b8a-479a-4218-dbc5-772c649a7cbc/cover.jpg/600x600bb.jpg",
+        "release_date": "2014-10-28",
+        "duration_sec": "476.253",
+        "artist_genre": "goa trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/experiments/927075748?i=927078157&uo=4",
+        "source_url": "https://music.apple.com/gb/album/we-are-not-alone-in-the-universe/927075748?i=927078150&uo=4",
+        "recording_id": "apple_music:927078150",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "goa_trance",
+        "artist": "Ephedra",
+        "song": "We Are Not Alone in the Universe",
+        "recordingUrl": "https://music.apple.com/gb/album/we-are-not-alone-in-the-universe/927075748?i=927078150&uo=4",
+        "recordingId": "apple_music:927078150",
+        "provider": "apple_music",
+        "appleTrackId": "927078150",
+        "releaseTitle": "Journey Through My Head",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c0/98/80/c0988080-2a42-5525-dd1c-e6202cdc0983/mzaf_16549907742846952089.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/experiments/927075748?i=927078157&uo=4",
+        "evidenceLabel": "Journey Through My Head",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "927075748",
+        "appleArtistId": "492200114",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/we-are-not-alone-in-the-universe/927075748",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ephedra"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:34:19.161Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c0/98/80/c0988080-2a42-5525-dd1c-e6202cdc0983/mzaf_16549907742846952089.plus.aac.p.m4a",
+          "sha256": "8fa203ee4336dbfcf2009143d0ab2b4c4882dd61909d7ec4813be9886e337ddc",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4d862609d4dd066331992b1fc0bb2892ae20b596c35782d61ae25c7cf6b6a3a2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.302146315018263,
+          "checkedAt": "2026-12-18T04:34:19.161Z",
+          "recordingId": "apple_music:927078150",
+          "artist": "Ephedra",
+          "song": "We Are Not Alone in the Universe",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c0/98/80/c0988080-2a42-5525-dd1c-e6202cdc0983/mzaf_16549907742846952089.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "072d0f273f0bd2d6d5e9210be66d580704c89400e631b3ddf34f894fc0cf0996",
+          "playbackRate": 3
+        },
+        "metadataSha256": "45cf6f3def63539e7279e9945a89c2d87a797aabc7a79a1d0ffe8419647d9110",
+        "anchorRecordingId": "apple_music:927078157",
+        "anchorArtistName": "Ephedra",
+        "anchorTrackName": "Experiments"
       }
     }
   ],

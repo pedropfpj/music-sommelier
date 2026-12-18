@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "brostep",
-  "checkedAt": "2026-12-18T03:27:30.214Z",
+  "checkedAt": "2026-12-18T05:19:44.399Z",
   "records": [
     {
       "row": {
@@ -2281,6 +2281,2298 @@
         "anchorRecordingId": "apple_music:962279235",
         "anchorArtistName": "Excision",
         "anchorTrackName": "Codename X"
+      }
+    },
+    {
+      "row": {
+        "style": "brostep",
+        "artist": "Crop",
+        "song": "Broken Promises",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/99/8f/24/998f2400-2399-f4ed-293c-24bb7d55b5c6/mzaf_8190956712944260561.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/37/58/e9/3758e908-658b-8dd1-053f-cc9bdd811b99/811868883809_cover.jpg/600x600bb.jpg",
+        "release_date": "2014-11-19",
+        "duration_sec": "359.055",
+        "artist_genre": "brostep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/broken-promises/1067146716",
+        "source_url": "https://music.apple.com/us/album/broken-promises/1067146716?i=1067147472&uo=4",
+        "recording_id": "apple_music:1067147472",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "brostep",
+        "artist": "Crop",
+        "song": "Broken Promises",
+        "recordingUrl": "https://music.apple.com/us/album/broken-promises/1067146716?i=1067147472&uo=4",
+        "recordingId": "apple_music:1067147472",
+        "provider": "apple_music",
+        "appleTrackId": "1067147472",
+        "releaseTitle": "Dubstep 2016 (30 Top Best of Hits, Drumstep, Trap, Electro Bass, Grime, Filth, Hyph, 140, Brostep)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/99/8f/24/998f2400-2399-f4ed-293c-24bb7d55b5c6/mzaf_8190956712944260561.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/broken-promises/1067146716",
+        "evidenceLabel": "Apple Music · Dubstep 2016 (30 Top Best of Hits, Drumstep, Trap, Electro Bass, Grime, Filth, Hyph, 140, Brostep)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1067146716",
+        "appleArtistId": "1645333156",
+        "applePrimaryGenre": "Dubstep",
+        "metadataUrl": "https://music.apple.com/us/album/broken-promises/1067146716",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Crop"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:07.049Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/99/8f/24/998f2400-2399-f4ed-293c-24bb7d55b5c6/mzaf_8190956712944260561.plus.aac.p.m4a",
+          "sha256": "d93fba84660a05024a7e01441f538b7d5e4883aea168a7862b0828fecc5eb3ca",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "238d8f4d0066b2505e83cf152cb6832e2a007bd94ba49dc5ca315f9465b05506",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2214489129981048,
+          "checkedAt": "2026-12-18T05:01:07.049Z",
+          "recordingId": "apple_music:1067147472",
+          "artist": "Crop",
+          "song": "Broken Promises",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/99/8f/24/998f2400-2399-f4ed-293c-24bb7d55b5c6/mzaf_8190956712944260561.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a7704a00cfc2846705c5f222d4609a228f9f2f5ff4bb556e80a9e04c91644706",
+          "playbackRate": 3
+        },
+        "metadataSha256": "b62526c1e2fcb526a60e191f9fbfd7f907b5abc2575404e812e905c8859414a5"
+      }
+    },
+    {
+      "row": {
+        "style": "brostep",
+        "artist": "Filthgrinder",
+        "song": "Squidtrap",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c6/8d/47/c68d478e-6ba1-0b53-dd1f-7938a1ae30fb/mzaf_17885924654445937459.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/37/58/e9/3758e908-658b-8dd1-053f-cc9bdd811b99/811868883809_cover.jpg/600x600bb.jpg",
+        "release_date": "2015-02-14",
+        "duration_sec": "253.714",
+        "artist_genre": "brostep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/squidtrap/1067146716",
+        "source_url": "https://music.apple.com/us/album/squidtrap/1067146716?i=1067147486&uo=4",
+        "recording_id": "apple_music:1067147486",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "brostep",
+        "artist": "Filthgrinder",
+        "song": "Squidtrap",
+        "recordingUrl": "https://music.apple.com/us/album/squidtrap/1067146716?i=1067147486&uo=4",
+        "recordingId": "apple_music:1067147486",
+        "provider": "apple_music",
+        "appleTrackId": "1067147486",
+        "releaseTitle": "Dubstep 2016 (30 Top Best of Hits, Drumstep, Trap, Electro Bass, Grime, Filth, Hyph, 140, Brostep)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c6/8d/47/c68d478e-6ba1-0b53-dd1f-7938a1ae30fb/mzaf_17885924654445937459.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/squidtrap/1067146716",
+        "evidenceLabel": "Apple Music · Dubstep 2016 (30 Top Best of Hits, Drumstep, Trap, Electro Bass, Grime, Filth, Hyph, 140, Brostep)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1067146716",
+        "appleArtistId": "965278123",
+        "applePrimaryGenre": "Dubstep",
+        "metadataUrl": "https://music.apple.com/us/album/squidtrap/1067146716",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Filthgrinder"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:07.831Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c6/8d/47/c68d478e-6ba1-0b53-dd1f-7938a1ae30fb/mzaf_17885924654445937459.plus.aac.p.m4a",
+          "sha256": "54e05aecb0f176fbfe4b9dee7cf7e68ee646cb4352e2258ac2867563ce8f79ac",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "238d8f4d0066b2505e83cf152cb6832e2a007bd94ba49dc5ca315f9465b05506",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2584511699967895,
+          "checkedAt": "2026-12-18T05:01:07.831Z",
+          "recordingId": "apple_music:1067147486",
+          "artist": "Filthgrinder",
+          "song": "Squidtrap",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c6/8d/47/c68d478e-6ba1-0b53-dd1f-7938a1ae30fb/mzaf_17885924654445937459.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "36274bc2aad4700f39bd178053aca2be6b438112a6f30cd8bc96dcdedc641ff1",
+          "playbackRate": 3
+        },
+        "metadataSha256": "b62526c1e2fcb526a60e191f9fbfd7f907b5abc2575404e812e905c8859414a5"
+      }
+    },
+    {
+      "row": {
+        "style": "brostep",
+        "artist": "Zomboy",
+        "song": "Airborne",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/87/d4/38/87d43872-48ed-c85a-9fb5-dcbf5b410860/mzaf_14779186106702030746.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ed/41/ee/ed41ee9c-3d7c-fb62-93f4-42619fabd0d6/616086688713.png/600x600bb.jpg",
+        "release_date": "2014-08-04",
+        "duration_sec": "330.0",
+        "artist_genre": "brostep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/beast-in-the-belly/1373262827?i=1373262847&uo=4",
+        "source_url": "https://music.apple.com/us/album/airborne/1373262827?i=1373262846&uo=4",
+        "recording_id": "apple_music:1373262846",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "brostep",
+        "artist": "Zomboy",
+        "song": "Airborne",
+        "recordingUrl": "https://music.apple.com/us/album/airborne/1373262827?i=1373262846&uo=4",
+        "recordingId": "apple_music:1373262846",
+        "provider": "apple_music",
+        "appleTrackId": "1373262846",
+        "releaseTitle": "The Outbreak",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/87/d4/38/87d43872-48ed-c85a-9fb5-dcbf5b410860/mzaf_14779186106702030746.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/beast-in-the-belly/1373262827?i=1373262847&uo=4",
+        "evidenceLabel": "The Outbreak",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1373262827",
+        "appleArtistId": "459440652",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/airborne/1373262827",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Zomboy"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:40.005Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/87/d4/38/87d43872-48ed-c85a-9fb5-dcbf5b410860/mzaf_14779186106702030746.plus.aac.p.m4a",
+          "sha256": "845361f051fed3d414f5c346d5ccf1e5091e8f73edaedf15cf4bafffd3173945",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.007982,
+            "pcmBytes": 10586816
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bed2b8db51ee63aaf523c88ac85b4573f7b31d5ff350715911bdb9117503e62e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1735823950235353,
+          "checkedAt": "2026-12-18T05:05:40.005Z",
+          "recordingId": "apple_music:1373262846",
+          "artist": "Zomboy",
+          "song": "Airborne",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/87/d4/38/87d43872-48ed-c85a-9fb5-dcbf5b410860/mzaf_14779186106702030746.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c948b717bc39c1a21230a6db396fb0a7d89c26c89a7fee23385eaaa294278911",
+          "playbackRate": 3
+        },
+        "metadataSha256": "3663196f5789ce3edfd8a38bc60386be76f9895f4f7e7a25b01d236402a43652",
+        "anchorRecordingId": "apple_music:1373262847",
+        "anchorArtistName": "Zomboy",
+        "anchorTrackName": "Beast In The Belly"
+      }
+    },
+    {
+      "row": {
+        "style": "brostep",
+        "artist": "Zomboy",
+        "song": "Skull 'n' Bones",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1c/20/91/1c20911f-cd0a-a1b9-3c23-a4a2ca1e77d3/mzaf_2763213407426858642.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ed/41/ee/ed41ee9c-3d7c-fb62-93f4-42619fabd0d6/616086688713.png/600x600bb.jpg",
+        "release_date": "2014-08-04",
+        "duration_sec": "233.357",
+        "artist_genre": "brostep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/beast-in-the-belly/1373262827?i=1373262847&uo=4",
+        "source_url": "https://music.apple.com/us/album/skull-n-bones/1373262827?i=1373262848&uo=4",
+        "recording_id": "apple_music:1373262848",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "brostep",
+        "artist": "Zomboy",
+        "song": "Skull 'n' Bones",
+        "recordingUrl": "https://music.apple.com/us/album/skull-n-bones/1373262827?i=1373262848&uo=4",
+        "recordingId": "apple_music:1373262848",
+        "provider": "apple_music",
+        "appleTrackId": "1373262848",
+        "releaseTitle": "The Outbreak",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1c/20/91/1c20911f-cd0a-a1b9-3c23-a4a2ca1e77d3/mzaf_2763213407426858642.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/beast-in-the-belly/1373262827?i=1373262847&uo=4",
+        "evidenceLabel": "The Outbreak",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1373262827",
+        "appleArtistId": "459440652",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/skull-n-bones/1373262827",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Zomboy"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:15:05.122Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1c/20/91/1c20911f-cd0a-a1b9-3c23-a4a2ca1e77d3/mzaf_2763213407426858642.plus.aac.p.m4a",
+          "sha256": "99af2f53c236d2e55e92985daeef3a0c919f79776b387d789428317c423cf609",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.007982,
+            "pcmBytes": 10586816
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bed2b8db51ee63aaf523c88ac85b4573f7b31d5ff350715911bdb9117503e62e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.208288197007636,
+          "checkedAt": "2026-12-18T05:15:05.122Z",
+          "recordingId": "apple_music:1373262848",
+          "artist": "Zomboy",
+          "song": "Skull 'n' Bones",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1c/20/91/1c20911f-cd0a-a1b9-3c23-a4a2ca1e77d3/mzaf_2763213407426858642.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4b584962392a9b485285b03083ffe657412551495c035c9855a8e281b1a0fe38",
+          "playbackRate": 3
+        },
+        "metadataSha256": "3663196f5789ce3edfd8a38bc60386be76f9895f4f7e7a25b01d236402a43652",
+        "anchorRecordingId": "apple_music:1373262847",
+        "anchorArtistName": "Zomboy",
+        "anchorTrackName": "Beast In The Belly"
+      }
+    },
+    {
+      "row": {
+        "style": "brostep",
+        "artist": "Zomboy",
+        "song": "Wtf!?",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c6/19/3a/c6193ad8-ea71-fb20-1fb4-156abd4ede64/mzaf_3017838831471261465.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ed/41/ee/ed41ee9c-3d7c-fb62-93f4-42619fabd0d6/616086688713.png/600x600bb.jpg",
+        "release_date": "2014-05-19",
+        "duration_sec": "219.375",
+        "artist_genre": "brostep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/beast-in-the-belly/1373262827?i=1373262847&uo=4",
+        "source_url": "https://music.apple.com/us/album/wtf/1373262827?i=1373262849&uo=4",
+        "recording_id": "apple_music:1373262849",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "brostep",
+        "artist": "Zomboy",
+        "song": "Wtf!?",
+        "recordingUrl": "https://music.apple.com/us/album/wtf/1373262827?i=1373262849&uo=4",
+        "recordingId": "apple_music:1373262849",
+        "provider": "apple_music",
+        "appleTrackId": "1373262849",
+        "releaseTitle": "The Outbreak",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c6/19/3a/c6193ad8-ea71-fb20-1fb4-156abd4ede64/mzaf_3017838831471261465.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/beast-in-the-belly/1373262827?i=1373262847&uo=4",
+        "evidenceLabel": "The Outbreak",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1373262827",
+        "appleArtistId": "459440652",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/wtf/1373262827",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Zomboy"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:16:40.054Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c6/19/3a/c6193ad8-ea71-fb20-1fb4-156abd4ede64/mzaf_3017838831471261465.plus.aac.p.m4a",
+          "sha256": "bcaeb4346db1d70c3644685f4076909a87e85cfe0dc3a287253583b83cf606e9",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.007982,
+            "pcmBytes": 10586816
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bed2b8db51ee63aaf523c88ac85b4573f7b31d5ff350715911bdb9117503e62e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.357347588974765,
+          "checkedAt": "2026-12-18T05:16:40.054Z",
+          "recordingId": "apple_music:1373262849",
+          "artist": "Zomboy",
+          "song": "Wtf!?",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c6/19/3a/c6193ad8-ea71-fb20-1fb4-156abd4ede64/mzaf_3017838831471261465.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "afb2c549ea249cd1edc40c0e3ac24d34d27b24ed361b284806e51b29b919e1cc",
+          "playbackRate": 3
+        },
+        "metadataSha256": "3663196f5789ce3edfd8a38bc60386be76f9895f4f7e7a25b01d236402a43652",
+        "anchorRecordingId": "apple_music:1373262847",
+        "anchorArtistName": "Zomboy",
+        "anchorTrackName": "Beast In The Belly"
+      }
+    },
+    {
+      "row": {
+        "style": "brostep",
+        "artist": "Zomboy",
+        "song": "Patient Zero",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4c/1f/d2/4c1fd2e4-f632-9e1d-ce40-bbc71c73c86e/mzaf_6174005533517953440.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ed/41/ee/ed41ee9c-3d7c-fb62-93f4-42619fabd0d6/616086688713.png/600x600bb.jpg",
+        "release_date": "2014-08-04",
+        "duration_sec": "288.75",
+        "artist_genre": "brostep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/beast-in-the-belly/1373262827?i=1373262847&uo=4",
+        "source_url": "https://music.apple.com/us/album/patient-zero/1373262827?i=1373262852&uo=4",
+        "recording_id": "apple_music:1373262852",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "brostep",
+        "artist": "Zomboy",
+        "song": "Patient Zero",
+        "recordingUrl": "https://music.apple.com/us/album/patient-zero/1373262827?i=1373262852&uo=4",
+        "recordingId": "apple_music:1373262852",
+        "provider": "apple_music",
+        "appleTrackId": "1373262852",
+        "releaseTitle": "The Outbreak",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4c/1f/d2/4c1fd2e4-f632-9e1d-ce40-bbc71c73c86e/mzaf_6174005533517953440.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/beast-in-the-belly/1373262827?i=1373262847&uo=4",
+        "evidenceLabel": "The Outbreak",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1373262827",
+        "appleArtistId": "459440652",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/patient-zero/1373262827",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Zomboy"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:19:00.640Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4c/1f/d2/4c1fd2e4-f632-9e1d-ce40-bbc71c73c86e/mzaf_6174005533517953440.plus.aac.p.m4a",
+          "sha256": "4d1313cccf3ea1fd05f8c744c9b690d7e15361be6b4f859f7f30f44ec2925a9b",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.007982,
+            "pcmBytes": 10586816
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bed2b8db51ee63aaf523c88ac85b4573f7b31d5ff350715911bdb9117503e62e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1012468999793423,
+          "checkedAt": "2026-12-18T05:19:00.640Z",
+          "recordingId": "apple_music:1373262852",
+          "artist": "Zomboy",
+          "song": "Patient Zero",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4c/1f/d2/4c1fd2e4-f632-9e1d-ce40-bbc71c73c86e/mzaf_6174005533517953440.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9f39365aae3623f8101e54394cac9bec0d3365b03b5ebf489c11cee618344f28",
+          "playbackRate": 3
+        },
+        "metadataSha256": "3663196f5789ce3edfd8a38bc60386be76f9895f4f7e7a25b01d236402a43652",
+        "anchorRecordingId": "apple_music:1373262847",
+        "anchorArtistName": "Zomboy",
+        "anchorTrackName": "Beast In The Belly"
+      }
+    },
+    {
+      "row": {
+        "style": "brostep",
+        "artist": "Zomboy",
+        "song": "Immunity",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/da/8a/3a/da8a3af0-a7da-9292-1c57-838f48ae8f84/mzaf_7485508474813736437.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ed/41/ee/ed41ee9c-3d7c-fb62-93f4-42619fabd0d6/616086688713.png/600x600bb.jpg",
+        "release_date": "2014-08-04",
+        "duration_sec": "309.268",
+        "artist_genre": "brostep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/beast-in-the-belly/1373262827?i=1373262847&uo=4",
+        "source_url": "https://music.apple.com/us/album/immunity/1373262827?i=1373262853&uo=4",
+        "recording_id": "apple_music:1373262853",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "brostep",
+        "artist": "Zomboy",
+        "song": "Immunity",
+        "recordingUrl": "https://music.apple.com/us/album/immunity/1373262827?i=1373262853&uo=4",
+        "recordingId": "apple_music:1373262853",
+        "provider": "apple_music",
+        "appleTrackId": "1373262853",
+        "releaseTitle": "The Outbreak",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/da/8a/3a/da8a3af0-a7da-9292-1c57-838f48ae8f84/mzaf_7485508474813736437.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/beast-in-the-belly/1373262827?i=1373262847&uo=4",
+        "evidenceLabel": "The Outbreak",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1373262827",
+        "appleArtistId": "459440652",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/immunity/1373262827",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Zomboy"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:19:44.399Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/da/8a/3a/da8a3af0-a7da-9292-1c57-838f48ae8f84/mzaf_7485508474813736437.plus.aac.p.m4a",
+          "sha256": "a046e0fbb32a7bf4555c64dc84a9e8e9e56f3a1f1372a75ec76de436b2c0ecfc",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.007982,
+            "pcmBytes": 10586816
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bed2b8db51ee63aaf523c88ac85b4573f7b31d5ff350715911bdb9117503e62e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.134459326983511,
+          "checkedAt": "2026-12-18T05:19:44.399Z",
+          "recordingId": "apple_music:1373262853",
+          "artist": "Zomboy",
+          "song": "Immunity",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/da/8a/3a/da8a3af0-a7da-9292-1c57-838f48ae8f84/mzaf_7485508474813736437.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "62b9f3c6688c20a58211b5a1cf877771eca6a9af5d959f3adf6ac323a52d5fbe",
+          "playbackRate": 3
+        },
+        "metadataSha256": "3663196f5789ce3edfd8a38bc60386be76f9895f4f7e7a25b01d236402a43652",
+        "anchorRecordingId": "apple_music:1373262847",
+        "anchorArtistName": "Zomboy",
+        "anchorTrackName": "Beast In The Belly"
+      }
+    },
+    {
+      "row": {
+        "style": "brostep",
+        "artist": "Zomboy",
+        "song": "Vancouver Beatdown",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/29/f2/8d/29f28d89-6fa6-0b46-584b-6f5f3c0b6f42/mzaf_9080533606400422613.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f9/af/a1/f9afa192-9d0b-bd7b-1a1b-3515d11e08e5/616086693168.png/600x600bb.jpg",
+        "release_date": "2012-09-03",
+        "duration_sec": "324.375",
+        "artist_genre": "brostep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/nuclear-hands-up/1373268486?i=1373268657&uo=4",
+        "source_url": "https://music.apple.com/gb/album/vancouver-beatdown/1373268486?i=1373268659&uo=4",
+        "recording_id": "apple_music:1373268659",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "brostep",
+        "artist": "Zomboy",
+        "song": "Vancouver Beatdown",
+        "recordingUrl": "https://music.apple.com/gb/album/vancouver-beatdown/1373268486?i=1373268659&uo=4",
+        "recordingId": "apple_music:1373268659",
+        "provider": "apple_music",
+        "appleTrackId": "1373268659",
+        "releaseTitle": "The Dead Symphonic - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/29/f2/8d/29f28d89-6fa6-0b46-584b-6f5f3c0b6f42/mzaf_9080533606400422613.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/nuclear-hands-up/1373268486?i=1373268657&uo=4",
+        "evidenceLabel": "The Dead Symphonic - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1373268486",
+        "appleArtistId": "459440652",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/vancouver-beatdown/1373268486",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Zomboy"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:32.490Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/29/f2/8d/29f28d89-6fa6-0b46-584b-6f5f3c0b6f42/mzaf_9080533606400422613.plus.aac.p.m4a",
+          "sha256": "577cc44987087012da75fcdbce4e3ed418d7858f25fbff5cdf2f714f2688ad92",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.007982,
+            "pcmBytes": 10586816
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b4b74e1020c90260c2195c37cad8f61a361c2f34ffc0e0a5ce7781fe8637d4d4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.222446203003352,
+          "checkedAt": "2026-12-18T05:01:32.490Z",
+          "recordingId": "apple_music:1373268659",
+          "artist": "Zomboy",
+          "song": "Vancouver Beatdown",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/29/f2/8d/29f28d89-6fa6-0b46-584b-6f5f3c0b6f42/mzaf_9080533606400422613.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a008663ceea50f70a40b853791db696d489c064fc74a56e857111065ee3dd662",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7f0f6a05b61990112ca68b5d2686685a24cb066d75dd1e6e3ae2a9f1cfd23019",
+        "anchorRecordingId": "apple_music:1373268657",
+        "anchorArtistName": "Zomboy",
+        "anchorTrackName": "Nuclear (Hands Up)"
+      }
+    },
+    {
+      "row": {
+        "style": "brostep",
+        "artist": "Zomboy",
+        "song": "Deadweight",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/68/86/08/688608c9-bb2e-f7d9-9e06-d348e80b7d8a/mzaf_11213658537408357544.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f9/af/a1/f9afa192-9d0b-bd7b-1a1b-3515d11e08e5/616086693168.png/600x600bb.jpg",
+        "release_date": "2012-09-03",
+        "duration_sec": "265.714",
+        "artist_genre": "brostep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/nuclear-hands-up/1373268486?i=1373268657&uo=4",
+        "source_url": "https://music.apple.com/gb/album/deadweight/1373268486?i=1373268666&uo=4",
+        "recording_id": "apple_music:1373268666",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "brostep",
+        "artist": "Zomboy",
+        "song": "Deadweight",
+        "recordingUrl": "https://music.apple.com/gb/album/deadweight/1373268486?i=1373268666&uo=4",
+        "recordingId": "apple_music:1373268666",
+        "provider": "apple_music",
+        "appleTrackId": "1373268666",
+        "releaseTitle": "The Dead Symphonic - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/68/86/08/688608c9-bb2e-f7d9-9e06-d348e80b7d8a/mzaf_11213658537408357544.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/nuclear-hands-up/1373268486?i=1373268657&uo=4",
+        "evidenceLabel": "The Dead Symphonic - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1373268486",
+        "appleArtistId": "459440652",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/deadweight/1373268486",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Zomboy"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:15.970Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/68/86/08/688608c9-bb2e-f7d9-9e06-d348e80b7d8a/mzaf_11213658537408357544.plus.aac.p.m4a",
+          "sha256": "7712da21b6f3b50eac30a27be7b321aa27db87c987ecf0ced18ae119d0dac38b",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.007982,
+            "pcmBytes": 10586816
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b4b74e1020c90260c2195c37cad8f61a361c2f34ffc0e0a5ce7781fe8637d4d4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1742643600034923,
+          "checkedAt": "2026-12-18T05:13:15.970Z",
+          "recordingId": "apple_music:1373268666",
+          "artist": "Zomboy",
+          "song": "Deadweight",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/68/86/08/688608c9-bb2e-f7d9-9e06-d348e80b7d8a/mzaf_11213658537408357544.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "040209f34539d20f5d86661c5a83bb63966877d9d60024bec5c7ec3f9af36fe9",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7f0f6a05b61990112ca68b5d2686685a24cb066d75dd1e6e3ae2a9f1cfd23019",
+        "anchorRecordingId": "apple_music:1373268657",
+        "anchorArtistName": "Zomboy",
+        "anchorTrackName": "Nuclear (Hands Up)"
+      }
+    },
+    {
+      "row": {
+        "style": "brostep",
+        "artist": "Zomboy",
+        "song": "Gorilla March",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/12/9c/8b/129c8b5c-010c-d502-e199-c82735176c3d/mzaf_16213211327528946566.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f9/af/a1/f9afa192-9d0b-bd7b-1a1b-3515d11e08e5/616086693168.png/600x600bb.jpg",
+        "release_date": "2012-09-03",
+        "duration_sec": "265.56",
+        "artist_genre": "brostep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/nuclear-hands-up/1373268486?i=1373268657&uo=4",
+        "source_url": "https://music.apple.com/gb/album/gorilla-march/1373268486?i=1373268667&uo=4",
+        "recording_id": "apple_music:1373268667",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "brostep",
+        "artist": "Zomboy",
+        "song": "Gorilla March",
+        "recordingUrl": "https://music.apple.com/gb/album/gorilla-march/1373268486?i=1373268667&uo=4",
+        "recordingId": "apple_music:1373268667",
+        "provider": "apple_music",
+        "appleTrackId": "1373268667",
+        "releaseTitle": "The Dead Symphonic - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/12/9c/8b/129c8b5c-010c-d502-e199-c82735176c3d/mzaf_16213211327528946566.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/nuclear-hands-up/1373268486?i=1373268657&uo=4",
+        "evidenceLabel": "The Dead Symphonic - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1373268486",
+        "appleArtistId": "459440652",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/gorilla-march/1373268486",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Zomboy"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:18:07.517Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/12/9c/8b/129c8b5c-010c-d502-e199-c82735176c3d/mzaf_16213211327528946566.plus.aac.p.m4a",
+          "sha256": "3286decb9096fae9444332a1495beb9c2426b98cfd75b908281568f1c24a9c03",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.007982,
+            "pcmBytes": 10586816
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b4b74e1020c90260c2195c37cad8f61a361c2f34ffc0e0a5ce7781fe8637d4d4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2353037559863114,
+          "checkedAt": "2026-12-18T05:18:07.517Z",
+          "recordingId": "apple_music:1373268667",
+          "artist": "Zomboy",
+          "song": "Gorilla March",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/12/9c/8b/129c8b5c-010c-d502-e199-c82735176c3d/mzaf_16213211327528946566.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ff6a3664a935e61992e3fb50256d74855cbfbad82ee772494f83e45fad75681b",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7f0f6a05b61990112ca68b5d2686685a24cb066d75dd1e6e3ae2a9f1cfd23019",
+        "anchorRecordingId": "apple_music:1373268657",
+        "anchorArtistName": "Zomboy",
+        "anchorTrackName": "Nuclear (Hands Up)"
+      }
+    },
+    {
+      "row": {
+        "style": "brostep",
+        "artist": "Zomboy",
+        "song": "Braindead",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/07/7b/9f/077b9fec-5428-b387-8f27-67b2698939ae/mzaf_6653330582879313995.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/72/25/cf/7225cfc4-4fcf-f776-d19c-1a58dd52c25f/616086693267.png/600x600bb.jpg",
+        "release_date": "2013-09-09",
+        "duration_sec": "251.182",
+        "artist_genre": "brostep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/bad-intentions/1373365107?i=1373366774&uo=4",
+        "source_url": "https://music.apple.com/gb/album/braindead/1373365107?i=1373366771&uo=4",
+        "recording_id": "apple_music:1373366771",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "brostep",
+        "artist": "Zomboy",
+        "song": "Braindead",
+        "recordingUrl": "https://music.apple.com/gb/album/braindead/1373365107?i=1373366771&uo=4",
+        "recordingId": "apple_music:1373366771",
+        "provider": "apple_music",
+        "appleTrackId": "1373366771",
+        "releaseTitle": "Reanimated - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/07/7b/9f/077b9fec-5428-b387-8f27-67b2698939ae/mzaf_6653330582879313995.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/bad-intentions/1373365107?i=1373366774&uo=4",
+        "evidenceLabel": "Reanimated - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1373365107",
+        "appleArtistId": "459440652",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/braindead/1373365107",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Zomboy"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:56:09.872Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/07/7b/9f/077b9fec-5428-b387-8f27-67b2698939ae/mzaf_6653330582879313995.plus.aac.p.m4a",
+          "sha256": "2d83052790385305c1c6d664f778951ad10a093ad0bec52a5f5f6b9d238960ff",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.007982,
+            "pcmBytes": 10586816
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "83bba8794200a183ef7ed3c1913162ba60e637b6a9181f2d3253922c6051ec7c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2452232740060256,
+          "checkedAt": "2026-12-18T04:56:09.872Z",
+          "recordingId": "apple_music:1373366771",
+          "artist": "Zomboy",
+          "song": "Braindead",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/07/7b/9f/077b9fec-5428-b387-8f27-67b2698939ae/mzaf_6653330582879313995.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "055e9e6dc64cd772a16bcd614025221dba7f59e9ef39f87015c369379859d7f0",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7f0f6a05b61990112ca68b5d2686685a24cb066d75dd1e6e3ae2a9f1cfd23019",
+        "anchorRecordingId": "apple_music:1373366774",
+        "anchorArtistName": "Zomboy",
+        "anchorTrackName": "Bad Intentions"
+      }
+    },
+    {
+      "row": {
+        "style": "brostep",
+        "artist": "Zomboy",
+        "song": "Raptor",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/34/4c/8e/344c8e0f-d2f3-1947-e6fd-f7b85953d97c/mzaf_11178285637652648030.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/72/25/cf/7225cfc4-4fcf-f776-d19c-1a58dd52c25f/616086693267.png/600x600bb.jpg",
+        "release_date": "2013-09-09",
+        "duration_sec": "292.5",
+        "artist_genre": "brostep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/bad-intentions/1373365107?i=1373366774&uo=4",
+        "source_url": "https://music.apple.com/gb/album/raptor/1373365107?i=1373366773&uo=4",
+        "recording_id": "apple_music:1373366773",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "brostep",
+        "artist": "Zomboy",
+        "song": "Raptor",
+        "recordingUrl": "https://music.apple.com/gb/album/raptor/1373365107?i=1373366773&uo=4",
+        "recordingId": "apple_music:1373366773",
+        "provider": "apple_music",
+        "appleTrackId": "1373366773",
+        "releaseTitle": "Reanimated - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/34/4c/8e/344c8e0f-d2f3-1947-e6fd-f7b85953d97c/mzaf_11178285637652648030.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/bad-intentions/1373365107?i=1373366774&uo=4",
+        "evidenceLabel": "Reanimated - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1373365107",
+        "appleArtistId": "459440652",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/raptor/1373365107",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Zomboy"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:09:23.335Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/34/4c/8e/344c8e0f-d2f3-1947-e6fd-f7b85953d97c/mzaf_11178285637652648030.plus.aac.p.m4a",
+          "sha256": "56e16f1341ecf79f43f0decbfa4311bd17830f0c5c1d34f66fd66eaaae4c2c4f",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.007982,
+            "pcmBytes": 10586816
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "83bba8794200a183ef7ed3c1913162ba60e637b6a9181f2d3253922c6051ec7c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.142779023988704,
+          "checkedAt": "2026-12-18T05:09:23.335Z",
+          "recordingId": "apple_music:1373366773",
+          "artist": "Zomboy",
+          "song": "Raptor",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/34/4c/8e/344c8e0f-d2f3-1947-e6fd-f7b85953d97c/mzaf_11178285637652648030.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "180cf777737b882b52caefa31cda21d54cc0c9e2cbfcdba821ecfb49b240c117",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7f0f6a05b61990112ca68b5d2686685a24cb066d75dd1e6e3ae2a9f1cfd23019",
+        "anchorRecordingId": "apple_music:1373366774",
+        "anchorArtistName": "Zomboy",
+        "anchorTrackName": "Bad Intentions"
+      }
+    },
+    {
+      "row": {
+        "style": "brostep",
+        "artist": "Tridoxone",
+        "song": "Open Your Eyez",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/b9/e6/0f/b9e60f92-c27d-11eb-cd34-dbbc819ea6ca/mzaf_5520184813892172629.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/8c/68/91/8c6891c8-9be7-8587-01e8-b88af48714ae/Skrillex_Bangarang_Scary_Monster_-_Ultra_BroStep_Brutal_Dubstep_Drops.jpg/600x600bb.jpg",
+        "release_date": "2020-03-30",
+        "duration_sec": "222.379",
+        "artist_genre": "brostep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/open-your-eyez/1505724024",
+        "source_url": "https://music.apple.com/us/album/open-your-eyez/1505724024?i=1505724187&uo=4",
+        "recording_id": "apple_music:1505724187",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "brostep",
+        "artist": "Tridoxone",
+        "song": "Open Your Eyez",
+        "recordingUrl": "https://music.apple.com/us/album/open-your-eyez/1505724024?i=1505724187&uo=4",
+        "recordingId": "apple_music:1505724187",
+        "provider": "apple_music",
+        "appleTrackId": "1505724187",
+        "releaseTitle": "Ultra Brostep (Brutal Dubstep Drops)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/b9/e6/0f/b9e60f92-c27d-11eb-cd34-dbbc819ea6ca/mzaf_5520184813892172629.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/open-your-eyez/1505724024",
+        "evidenceLabel": "Apple Music · Ultra Brostep (Brutal Dubstep Drops)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1505724024",
+        "appleArtistId": "1505724188",
+        "applePrimaryGenre": "Dubstep",
+        "metadataUrl": "https://music.apple.com/us/album/open-your-eyez/1505724024",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Tridoxone"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:09.106Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/b9/e6/0f/b9e60f92-c27d-11eb-cd34-dbbc819ea6ca/mzaf_5520184813892172629.plus.aac.p.m4a",
+          "sha256": "82814997cfa60f1dffa0d09902a3eea2ae56f22ae697a3fce660806b9283a963",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "148810add3bc8c522de79dba53fe59ca7e7f9e3fbffd46cc7593f1faa86cf700",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2430319469776956,
+          "checkedAt": "2026-12-18T05:01:09.106Z",
+          "recordingId": "apple_music:1505724187",
+          "artist": "Tridoxone",
+          "song": "Open Your Eyez",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/b9/e6/0f/b9e60f92-c27d-11eb-cd34-dbbc819ea6ca/mzaf_5520184813892172629.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "28866cbf1d06d73adb2c2ce3d56dd11632f90538b2154fc0db15a0965ca2862b",
+          "playbackRate": 3
+        },
+        "metadataSha256": "b62526c1e2fcb526a60e191f9fbfd7f907b5abc2575404e812e905c8859414a5"
+      }
+    },
+    {
+      "row": {
+        "style": "brostep",
+        "artist": "ARC",
+        "song": "Brostep",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/6d/df/03/6ddf03ee-717d-e7ad-6fa9-6b12ce5cb7ba/mzaf_2700727174476319792.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/56/21/0e/56210e52-5bfc-c12a-0b02-98c5d23af47d/859725736455_cover.jpg/600x600bb.jpg",
+        "release_date": "2020-12-08",
+        "duration_sec": "162.715",
+        "artist_genre": "brostep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/brostep/1542887030",
+        "source_url": "https://music.apple.com/us/album/brostep/1542887030?i=1542887031&uo=4",
+        "recording_id": "apple_music:1542887031",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "brostep",
+        "artist": "ARC",
+        "song": "Brostep",
+        "recordingUrl": "https://music.apple.com/us/album/brostep/1542887030?i=1542887031&uo=4",
+        "recordingId": "apple_music:1542887031",
+        "provider": "apple_music",
+        "appleTrackId": "1542887031",
+        "releaseTitle": "Brostep - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/6d/df/03/6ddf03ee-717d-e7ad-6fa9-6b12ce5cb7ba/mzaf_2700727174476319792.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/brostep/1542887030",
+        "evidenceLabel": "Apple Music · Brostep - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1542887030",
+        "appleArtistId": "1458446231",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/brostep/1542887030",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "ARC"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:00:56.652Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/6d/df/03/6ddf03ee-717d-e7ad-6fa9-6b12ce5cb7ba/mzaf_2700727174476319792.plus.aac.p.m4a",
+          "sha256": "c27326737ba8921be2e5c08b791c8d2bcd1d55dab597af5da028172c5bea04ca",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3e9319f3675fba1ad64180481b8d3f13b98c5c6fe91956ead4a7494e90a815db",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2156703470009314,
+          "checkedAt": "2026-12-18T05:00:56.652Z",
+          "recordingId": "apple_music:1542887031",
+          "artist": "ARC",
+          "song": "Brostep",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/6d/df/03/6ddf03ee-717d-e7ad-6fa9-6b12ce5cb7ba/mzaf_2700727174476319792.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6f8f436e5d62ca1148bcb635bc2c21f541d20a8e4cf4068b1e0710436eccedf1",
+          "playbackRate": 3
+        },
+        "metadataSha256": "b62526c1e2fcb526a60e191f9fbfd7f907b5abc2575404e812e905c8859414a5"
+      }
+    },
+    {
+      "row": {
+        "style": "brostep",
+        "artist": "The Living Proof",
+        "song": "Brostep Warrior",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b8/de/26/b8de26e0-6856-4aa7-a204-6d517e73b069/mzaf_1826313869224358097.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/30/b2/35/30b23569-5ba9-f53e-620c-e4132e13390f/199257677698_cover.jpg/600x600bb.jpg",
+        "release_date": "2025-06-10",
+        "duration_sec": "219.2",
+        "artist_genre": "brostep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/brostep-warrior/1817731021",
+        "source_url": "https://music.apple.com/us/album/brostep-warrior/1817731021?i=1817731022&uo=4",
+        "recording_id": "apple_music:1817731022",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "brostep",
+        "artist": "The Living Proof",
+        "song": "Brostep Warrior",
+        "recordingUrl": "https://music.apple.com/us/album/brostep-warrior/1817731021?i=1817731022&uo=4",
+        "recordingId": "apple_music:1817731022",
+        "provider": "apple_music",
+        "appleTrackId": "1817731022",
+        "releaseTitle": "Brostep Warrior - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b8/de/26/b8de26e0-6856-4aa7-a204-6d517e73b069/mzaf_1826313869224358097.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/brostep-warrior/1817731021",
+        "evidenceLabel": "Apple Music · Brostep Warrior - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1817731021",
+        "appleArtistId": "1387165800",
+        "applePrimaryGenre": "Dubstep",
+        "metadataUrl": "https://music.apple.com/us/album/brostep-warrior/1817731021",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "The Living Proof"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:01.620Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b8/de/26/b8de26e0-6856-4aa7-a204-6d517e73b069/mzaf_1826313869224358097.plus.aac.p.m4a",
+          "sha256": "53fcc0746410ae4a5896ec0c7c10cbbcd74ede877b11be3ed7babc3e83f6aafd",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e3c9cce6fc2fd61b4503254ad089f1c1c17664f8af0ff76c4b8427cd76215eeb",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2873175919985536,
+          "checkedAt": "2026-12-18T05:01:01.620Z",
+          "recordingId": "apple_music:1817731022",
+          "artist": "The Living Proof",
+          "song": "Brostep Warrior",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b8/de/26/b8de26e0-6856-4aa7-a204-6d517e73b069/mzaf_1826313869224358097.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "77117bea290f6bb60ac18c183a9baf9b06c6e7e4ab502482f051998c9c65d3f3",
+          "playbackRate": 3
+        },
+        "metadataSha256": "b62526c1e2fcb526a60e191f9fbfd7f907b5abc2575404e812e905c8859414a5"
+      }
+    },
+    {
+      "row": {
+        "style": "brostep",
+        "artist": "ELEPS",
+        "song": "Bring Back Brostep",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5a/26/b0/5a26b0ad-9b0f-2c2f-c497-31186879f349/mzaf_15430970825885392113.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7a/c5/ca/7ac5ca49-191e-b6d2-a331-a7b1140f0ddb/199502411749_cover.jpg/600x600bb.jpg",
+        "release_date": "2025-10-18",
+        "duration_sec": "225.6",
+        "artist_genre": "brostep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/bring-back-brostep/1845905363",
+        "source_url": "https://music.apple.com/us/album/bring-back-brostep/1845905363?i=1845905364&uo=4",
+        "recording_id": "apple_music:1845905364",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "brostep",
+        "artist": "ELEPS",
+        "song": "Bring Back Brostep",
+        "recordingUrl": "https://music.apple.com/us/album/bring-back-brostep/1845905363?i=1845905364&uo=4",
+        "recordingId": "apple_music:1845905364",
+        "provider": "apple_music",
+        "appleTrackId": "1845905364",
+        "releaseTitle": "Bring Back Brostep - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5a/26/b0/5a26b0ad-9b0f-2c2f-c497-31186879f349/mzaf_15430970825885392113.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/bring-back-brostep/1845905363",
+        "evidenceLabel": "Apple Music · Bring Back Brostep - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1845905363",
+        "appleArtistId": "1302846698",
+        "applePrimaryGenre": "Dubstep",
+        "metadataUrl": "https://music.apple.com/us/album/bring-back-brostep/1845905363",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "ELEPS"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:00:58.674Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5a/26/b0/5a26b0ad-9b0f-2c2f-c497-31186879f349/mzaf_15430970825885392113.plus.aac.p.m4a",
+          "sha256": "dc3c6d3b0364d35429110d1f7514429b167f515c279f29fffe729a76988ee114",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9035d556b1b88d0f9b7495199c95909fb71b681265e3266b114d349452850aad",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1570149969959562,
+          "checkedAt": "2026-12-18T05:00:58.674Z",
+          "recordingId": "apple_music:1845905364",
+          "artist": "ELEPS",
+          "song": "Bring Back Brostep",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5a/26/b0/5a26b0ad-9b0f-2c2f-c497-31186879f349/mzaf_15430970825885392113.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d3bede283f350565cd6b62bf2b998742bd9f1209b81a28591c58f295f2ec470d",
+          "playbackRate": 3
+        },
+        "metadataSha256": "b62526c1e2fcb526a60e191f9fbfd7f907b5abc2575404e812e905c8859414a5"
+      }
+    },
+    {
+      "row": {
+        "style": "brostep",
+        "artist": "Splasher",
+        "song": "Sheriff's Brostep",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a9/a1/91/a9a191ba-9f06-420d-d68f-05fa0b650e13/mzaf_12775154439687488671.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8d/de/7f/8dde7f70-ca36-1c23-9d3e-7fc946723c3a/7330178154384.png/600x600bb.jpg",
+        "release_date": "2025-11-06",
+        "duration_sec": "199.779",
+        "artist_genre": "brostep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/sheriffs-brostep/1846912070",
+        "source_url": "https://music.apple.com/us/album/sheriffs-brostep/1846912070?i=1846912071&uo=4",
+        "recording_id": "apple_music:1846912071",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "brostep",
+        "artist": "Splasher",
+        "song": "Sheriff's Brostep",
+        "recordingUrl": "https://music.apple.com/us/album/sheriffs-brostep/1846912070?i=1846912071&uo=4",
+        "recordingId": "apple_music:1846912071",
+        "provider": "apple_music",
+        "appleTrackId": "1846912071",
+        "releaseTitle": "Sheriff's Brostep - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a9/a1/91/a9a191ba-9f06-420d-d68f-05fa0b650e13/mzaf_12775154439687488671.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/sheriffs-brostep/1846912070",
+        "evidenceLabel": "Apple Music · Sheriff's Brostep - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1846912070",
+        "appleArtistId": "684308547",
+        "applePrimaryGenre": "Dubstep",
+        "metadataUrl": "https://music.apple.com/us/album/sheriffs-brostep/1846912070",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Splasher"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:03.666Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a9/a1/91/a9a191ba-9f06-420d-d68f-05fa0b650e13/mzaf_12775154439687488671.plus.aac.p.m4a",
+          "sha256": "66bbf7a7cb3efbceedd59871ab00eff3bb70b960570b60867106405ed6239b46",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7ec9271e33abe4955870182e8f73cac194b1170be5a9e633ccf5ff54023579c6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2977714990279554,
+          "checkedAt": "2026-12-18T05:01:03.666Z",
+          "recordingId": "apple_music:1846912071",
+          "artist": "Splasher",
+          "song": "Sheriff's Brostep",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a9/a1/91/a9a191ba-9f06-420d-d68f-05fa0b650e13/mzaf_12775154439687488671.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4dbcab077811d748c427b2b2129f57533f5d3617122d7dc2330bcb217b0ebd8a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "b62526c1e2fcb526a60e191f9fbfd7f907b5abc2575404e812e905c8859414a5"
+      }
+    },
+    {
+      "row": {
+        "style": "brostep",
+        "artist": "God's Warrior",
+        "song": "Bring the House Down",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/94/f3/96/94f3968e-176a-31f2-ec4b-e0e3f2930606/mzaf_13510283780024943377.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e9/e9/21/e9e9212b-d45b-ca6c-c57d-7a5f6b7666f8/823191295297_cover.jpg/600x600bb.jpg",
+        "release_date": "2020-05-02",
+        "duration_sec": "166.455",
+        "artist_genre": "brostep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/brostep-love/1888760428?i=1888760436&uo=4",
+        "source_url": "https://music.apple.com/us/album/bring-the-house-down/1888760428?i=1888760439&uo=4",
+        "recording_id": "apple_music:1888760439",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "brostep",
+        "artist": "God's Warrior",
+        "song": "Bring the House Down",
+        "recordingUrl": "https://music.apple.com/us/album/bring-the-house-down/1888760428?i=1888760439&uo=4",
+        "recordingId": "apple_music:1888760439",
+        "provider": "apple_music",
+        "appleTrackId": "1888760439",
+        "releaseTitle": "Brostep Love",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/94/f3/96/94f3968e-176a-31f2-ec4b-e0e3f2930606/mzaf_13510283780024943377.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/brostep-love/1888760428?i=1888760436&uo=4",
+        "evidenceLabel": "Brostep Love",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1888760428",
+        "appleArtistId": "1430185148",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/bring-the-house-down/1888760428",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "God's Warrior"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:56:21.323Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/94/f3/96/94f3968e-176a-31f2-ec4b-e0e3f2930606/mzaf_13510283780024943377.plus.aac.p.m4a",
+          "sha256": "5b9194a22e1cdb27086aa11e1ef0d944c98849303f1fecef78ecb1643785e47e",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8f5ee7940379ac153838b6b9257f11f498a732b718171a64b628a145f8530eb4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.264328074990726,
+          "checkedAt": "2026-12-18T04:56:21.323Z",
+          "recordingId": "apple_music:1888760439",
+          "artist": "God's Warrior",
+          "song": "Bring the House Down",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/94/f3/96/94f3968e-176a-31f2-ec4b-e0e3f2930606/mzaf_13510283780024943377.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f70e539ba98ab7904abc43659e82e3c0613b87871026d82e7781d6a0531e91a8",
+          "playbackRate": 3
+        },
+        "metadataSha256": "a54ce06d3351ad5ec8c8e74d8d7a6798eb71928c8aaca0fe36ccdd2e8fcdee61",
+        "anchorRecordingId": "apple_music:1888760436",
+        "anchorArtistName": "God's Warrior",
+        "anchorTrackName": "Brostep Love"
+      }
+    },
+    {
+      "row": {
+        "style": "brostep",
+        "artist": "God's Warrior",
+        "song": "Bounce Now",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/52/b5/45/52b5458d-fc6b-33e4-da22-03c5d07b8993/mzaf_4533750720196601034.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e9/e9/21/e9e9212b-d45b-ca6c-c57d-7a5f6b7666f8/823191295297_cover.jpg/600x600bb.jpg",
+        "release_date": "2020-05-02",
+        "duration_sec": "183.594",
+        "artist_genre": "brostep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/brostep-love/1888760428?i=1888760436&uo=4",
+        "source_url": "https://music.apple.com/us/album/bounce-now/1888760428?i=1888760440&uo=4",
+        "recording_id": "apple_music:1888760440",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "brostep",
+        "artist": "God's Warrior",
+        "song": "Bounce Now",
+        "recordingUrl": "https://music.apple.com/us/album/bounce-now/1888760428?i=1888760440&uo=4",
+        "recordingId": "apple_music:1888760440",
+        "provider": "apple_music",
+        "appleTrackId": "1888760440",
+        "releaseTitle": "Brostep Love",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/52/b5/45/52b5458d-fc6b-33e4-da22-03c5d07b8993/mzaf_4533750720196601034.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/brostep-love/1888760428?i=1888760436&uo=4",
+        "evidenceLabel": "Brostep Love",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1888760428",
+        "appleArtistId": "1430185148",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/bounce-now/1888760428",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "God's Warrior"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:37.115Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/52/b5/45/52b5458d-fc6b-33e4-da22-03c5d07b8993/mzaf_4533750720196601034.plus.aac.p.m4a",
+          "sha256": "8f9ed1493a1360e6008b968b0079d322d81d3999b6b7686e6c5e34e906b72cdc",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8f5ee7940379ac153838b6b9257f11f498a732b718171a64b628a145f8530eb4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.256548239960337,
+          "checkedAt": "2026-12-18T05:01:37.115Z",
+          "recordingId": "apple_music:1888760440",
+          "artist": "God's Warrior",
+          "song": "Bounce Now",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/52/b5/45/52b5458d-fc6b-33e4-da22-03c5d07b8993/mzaf_4533750720196601034.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "20a85005a3c0ef36fcdf33a5c8a2832ca141df2fa96000717bff5cef8720d3c5",
+          "playbackRate": 3
+        },
+        "metadataSha256": "a54ce06d3351ad5ec8c8e74d8d7a6798eb71928c8aaca0fe36ccdd2e8fcdee61",
+        "anchorRecordingId": "apple_music:1888760436",
+        "anchorArtistName": "God's Warrior",
+        "anchorTrackName": "Brostep Love"
+      }
+    },
+    {
+      "row": {
+        "style": "brostep",
+        "artist": "God's Warrior",
+        "song": "Last Forever",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f8/23/d0/f823d0eb-458d-9c54-997d-e54d877efbe7/mzaf_6697727123160376432.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e9/e9/21/e9e9212b-d45b-ca6c-c57d-7a5f6b7666f8/823191295297_cover.jpg/600x600bb.jpg",
+        "release_date": "2020-05-02",
+        "duration_sec": "179.126",
+        "artist_genre": "brostep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/brostep-love/1888760428?i=1888760436&uo=4",
+        "source_url": "https://music.apple.com/us/album/last-forever/1888760428?i=1888760442&uo=4",
+        "recording_id": "apple_music:1888760442",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "brostep",
+        "artist": "God's Warrior",
+        "song": "Last Forever",
+        "recordingUrl": "https://music.apple.com/us/album/last-forever/1888760428?i=1888760442&uo=4",
+        "recordingId": "apple_music:1888760442",
+        "provider": "apple_music",
+        "appleTrackId": "1888760442",
+        "releaseTitle": "Brostep Love",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f8/23/d0/f823d0eb-458d-9c54-997d-e54d877efbe7/mzaf_6697727123160376432.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/brostep-love/1888760428?i=1888760436&uo=4",
+        "evidenceLabel": "Brostep Love",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1888760428",
+        "appleArtistId": "1430185148",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/last-forever/1888760428",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "God's Warrior"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:43.272Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f8/23/d0/f823d0eb-458d-9c54-997d-e54d877efbe7/mzaf_6697727123160376432.plus.aac.p.m4a",
+          "sha256": "bb77a9873006d92b53c7045f348ecd92c9f3574c060f0e92a1f03b95adc9332b",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8f5ee7940379ac153838b6b9257f11f498a732b718171a64b628a145f8530eb4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.388187562994643,
+          "checkedAt": "2026-12-18T05:05:43.272Z",
+          "recordingId": "apple_music:1888760442",
+          "artist": "God's Warrior",
+          "song": "Last Forever",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f8/23/d0/f823d0eb-458d-9c54-997d-e54d877efbe7/mzaf_6697727123160376432.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9ae6a5a1d3e4493f90c4247be62f0c17a82c338624b69d2d52cf0a0281157b79",
+          "playbackRate": 3
+        },
+        "metadataSha256": "a54ce06d3351ad5ec8c8e74d8d7a6798eb71928c8aaca0fe36ccdd2e8fcdee61",
+        "anchorRecordingId": "apple_music:1888760436",
+        "anchorArtistName": "God's Warrior",
+        "anchorTrackName": "Brostep Love"
+      }
+    },
+    {
+      "row": {
+        "style": "brostep",
+        "artist": "God's Warrior",
+        "song": "Won't Stop",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/22/62/52/2262521d-4f37-e3da-4750-f6d8f38bc024/mzaf_12686907225200592962.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e9/e9/21/e9e9212b-d45b-ca6c-c57d-7a5f6b7666f8/823191295297_cover.jpg/600x600bb.jpg",
+        "release_date": "2020-05-02",
+        "duration_sec": "269.8",
+        "artist_genre": "brostep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/brostep-love/1888760428?i=1888760436&uo=4",
+        "source_url": "https://music.apple.com/us/album/wont-stop/1888760428?i=1888760443&uo=4",
+        "recording_id": "apple_music:1888760443",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "brostep",
+        "artist": "God's Warrior",
+        "song": "Won't Stop",
+        "recordingUrl": "https://music.apple.com/us/album/wont-stop/1888760428?i=1888760443&uo=4",
+        "recordingId": "apple_music:1888760443",
+        "provider": "apple_music",
+        "appleTrackId": "1888760443",
+        "releaseTitle": "Brostep Love",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/22/62/52/2262521d-4f37-e3da-4750-f6d8f38bc024/mzaf_12686907225200592962.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/brostep-love/1888760428?i=1888760436&uo=4",
+        "evidenceLabel": "Brostep Love",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1888760428",
+        "appleArtistId": "1430185148",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/wont-stop/1888760428",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "God's Warrior"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:09:27.020Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/22/62/52/2262521d-4f37-e3da-4750-f6d8f38bc024/mzaf_12686907225200592962.plus.aac.p.m4a",
+          "sha256": "206156394e608d51c884b2268ee9ae67b1eaadda473d42031983cc8f3df38cde",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8f5ee7940379ac153838b6b9257f11f498a732b718171a64b628a145f8530eb4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.195441341017994,
+          "checkedAt": "2026-12-18T05:09:27.020Z",
+          "recordingId": "apple_music:1888760443",
+          "artist": "God's Warrior",
+          "song": "Won't Stop",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/22/62/52/2262521d-4f37-e3da-4750-f6d8f38bc024/mzaf_12686907225200592962.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "647e2a7c01d9febd743edfe21e6cd692440d5a79a9300dcf80ef3a7ac8170704",
+          "playbackRate": 3
+        },
+        "metadataSha256": "a54ce06d3351ad5ec8c8e74d8d7a6798eb71928c8aaca0fe36ccdd2e8fcdee61",
+        "anchorRecordingId": "apple_music:1888760436",
+        "anchorArtistName": "God's Warrior",
+        "anchorTrackName": "Brostep Love"
+      }
+    },
+    {
+      "row": {
+        "style": "brostep",
+        "artist": "Au5",
+        "song": "Singularity",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/14/2a/b2/142ab2fa-594e-5ab5-eb8e-0470605d8377/mzaf_15203299902136338557.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/48/90/19/48901988-07d2-44e0-02d8-a553a878c104/cover.jpg/600x600bb.jpg",
+        "release_date": "2013-03-04",
+        "duration_sec": "382.071",
+        "artist_genre": "brostep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/singularity/635625715",
+        "source_url": "https://music.apple.com/us/album/singularity/635625715?i=635625847&uo=4",
+        "recording_id": "apple_music:635625847",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "brostep",
+        "artist": "Au5",
+        "song": "Singularity",
+        "recordingUrl": "https://music.apple.com/us/album/singularity/635625715?i=635625847&uo=4",
+        "recordingId": "apple_music:635625847",
+        "provider": "apple_music",
+        "appleTrackId": "635625847",
+        "releaseTitle": "Essential Dubstep Vol. 5 (Best of Underground Dubstep / Brostep 2013)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/14/2a/b2/142ab2fa-594e-5ab5-eb8e-0470605d8377/mzaf_15203299902136338557.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/singularity/635625715",
+        "evidenceLabel": "Apple Music · Essential Dubstep Vol. 5 (Best of Underground Dubstep / Brostep 2013)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "635625715",
+        "appleArtistId": "395824232",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/singularity/635625715",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Au5"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:06.135Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/14/2a/b2/142ab2fa-594e-5ab5-eb8e-0470605d8377/mzaf_15203299902136338557.plus.aac.p.m4a",
+          "sha256": "2d4848b37867befcb3ceb3ee86acb6ec178e9fb1868d7223dfab9bc921671986",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "66df94582060b7054a06f1b5617610c8df074c33e3b7e91dd0c64e800cf3c3a5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.285768726963015,
+          "checkedAt": "2026-12-18T05:01:06.135Z",
+          "recordingId": "apple_music:635625847",
+          "artist": "Au5",
+          "song": "Singularity",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/14/2a/b2/142ab2fa-594e-5ab5-eb8e-0470605d8377/mzaf_15203299902136338557.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "312cfd06a039f7bea1110a995e4dc5a1bb3b0b1b4b9539977b35344de5a54bb6",
+          "playbackRate": 3
+        },
+        "metadataSha256": "b62526c1e2fcb526a60e191f9fbfd7f907b5abc2575404e812e905c8859414a5"
+      }
+    },
+    {
+      "row": {
+        "style": "brostep",
+        "artist": "EFE MUSIC",
+        "song": "BROSTEP IS BACK",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/39/85/30/398530e5-b6db-9f5c-8580-8f55f160448d/mzaf_8734610808563334602.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ea/d8/74/ead874d3-a302-e54d-e21e-d585b6b896ef/565495.jpg/600x600bb.jpg",
+        "release_date": "2026-01-06",
+        "duration_sec": "228.4",
+        "artist_genre": "brostep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/brostep-is-back/6775059439",
+        "source_url": "https://music.apple.com/us/album/brostep-is-back/6775059439?i=6775059440&uo=4",
+        "recording_id": "apple_music:6775059440",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "brostep",
+        "artist": "EFE MUSIC",
+        "song": "BROSTEP IS BACK",
+        "recordingUrl": "https://music.apple.com/us/album/brostep-is-back/6775059439?i=6775059440&uo=4",
+        "recordingId": "apple_music:6775059440",
+        "provider": "apple_music",
+        "appleTrackId": "6775059440",
+        "releaseTitle": "BROSTEP IS BACK - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/39/85/30/398530e5-b6db-9f5c-8580-8f55f160448d/mzaf_8734610808563334602.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/brostep-is-back/6775059439",
+        "evidenceLabel": "Apple Music · BROSTEP IS BACK - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6775059439",
+        "appleArtistId": "1499891669",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/brostep-is-back/6775059439",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "EFE MUSIC"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:04.639Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/39/85/30/398530e5-b6db-9f5c-8580-8f55f160448d/mzaf_8734610808563334602.plus.aac.p.m4a",
+          "sha256": "7461443195849cfdf3d36834a089342f0749ce93d08a3957c313f20bb9d174c4",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.017506,
+            "pcmBytes": 10590176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "79f2b5f78d2ac4b9c11e36f66e016b2d43349930e19c8015ca9f6fb34d60cc88",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2322834799879447,
+          "checkedAt": "2026-12-18T05:01:04.639Z",
+          "recordingId": "apple_music:6775059440",
+          "artist": "EFE MUSIC",
+          "song": "BROSTEP IS BACK",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/39/85/30/398530e5-b6db-9f5c-8580-8f55f160448d/mzaf_8734610808563334602.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "bab25717cd3759e28a5e956595760c50a02abd6f03e9b1f862e6c346fa6d48cd",
+          "playbackRate": 3
+        },
+        "metadataSha256": "b62526c1e2fcb526a60e191f9fbfd7f907b5abc2575404e812e905c8859414a5"
+      }
+    },
+    {
+      "row": {
+        "style": "brostep",
+        "artist": "TheMonsternme",
+        "song": "It's Called Brostep, Bro",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/59/f6/7b/59f67b41-f5d0-e477-931a-07d0958b4aa1/mzaf_7189087717055368495.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9d/b3/75/9db37576-f99d-80f0-424d-df7b9e6cdfb7/0859732107064.png/600x600bb.jpg",
+        "release_date": "2019-05-21",
+        "duration_sec": "257.889",
+        "artist_genre": "brostep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/its-called-brostep-bro/6805621926",
+        "source_url": "https://music.apple.com/us/album/its-called-brostep-bro/6805621926?i=6805621928&uo=4",
+        "recording_id": "apple_music:6805621928",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "brostep",
+        "artist": "TheMonsternme",
+        "song": "It's Called Brostep, Bro",
+        "recordingUrl": "https://music.apple.com/us/album/its-called-brostep-bro/6805621926?i=6805621928&uo=4",
+        "recordingId": "apple_music:6805621928",
+        "provider": "apple_music",
+        "appleTrackId": "6805621928",
+        "releaseTitle": "It's Called Brostep, Bro - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/59/f6/7b/59f67b41-f5d0-e477-931a-07d0958b4aa1/mzaf_7189087717055368495.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/its-called-brostep-bro/6805621926",
+        "evidenceLabel": "Apple Music · It's Called Brostep, Bro - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6805621926",
+        "appleArtistId": "1243023859",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/its-called-brostep-bro/6805621926",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "TheMonsternme"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:00:59.312Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/59/f6/7b/59f67b41-f5d0-e477-931a-07d0958b4aa1/mzaf_7189087717055368495.plus.aac.p.m4a",
+          "sha256": "7da6217df1be43076d100fea90cce2edf93a5e2f8ca8f536fec7d98df7d63ff5",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "44c4e0d8609705be36abb03377f80473c1647e37c67b50d783458b270a6f8e8e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.260596125969659,
+          "checkedAt": "2026-12-18T05:00:59.312Z",
+          "recordingId": "apple_music:6805621928",
+          "artist": "TheMonsternme",
+          "song": "It's Called Brostep, Bro",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/59/f6/7b/59f67b41-f5d0-e477-931a-07d0958b4aa1/mzaf_7189087717055368495.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "227ed86d39bc6054d3ee3474940a68096c63ef155a5f3024c8d8c14d6d017ab4",
+          "playbackRate": 3
+        },
+        "metadataSha256": "b62526c1e2fcb526a60e191f9fbfd7f907b5abc2575404e812e905c8859414a5"
+      }
+    },
+    {
+      "row": {
+        "style": "brostep",
+        "artist": "raresend",
+        "song": "Brostep Anthem",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/06/8f/9c/068f9c0e-dcf4-17ab-6196-19adf2f3d2fb/mzaf_15814998877206818080.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/09/9f/13/099f130d-c693-1e92-f88a-af2a628bee16/artwork.jpg/600x600bb.jpg",
+        "release_date": "2026-11-06",
+        "duration_sec": "193.808",
+        "artist_genre": "brostep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/brostep-anthem/6825052462",
+        "source_url": "https://music.apple.com/us/album/brostep-anthem/6825052462?i=6825052463&uo=4",
+        "recording_id": "apple_music:6825052463",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "brostep",
+        "artist": "raresend",
+        "song": "Brostep Anthem",
+        "recordingUrl": "https://music.apple.com/us/album/brostep-anthem/6825052462?i=6825052463&uo=4",
+        "recordingId": "apple_music:6825052463",
+        "provider": "apple_music",
+        "appleTrackId": "6825052463",
+        "releaseTitle": "Brostep Anthem - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/06/8f/9c/068f9c0e-dcf4-17ab-6196-19adf2f3d2fb/mzaf_15814998877206818080.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/brostep-anthem/6825052462",
+        "evidenceLabel": "Apple Music · Brostep Anthem - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6825052462",
+        "appleArtistId": "1544496722",
+        "applePrimaryGenre": "Dubstep",
+        "metadataUrl": "https://music.apple.com/us/album/brostep-anthem/6825052462",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "raresend"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:00.816Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/06/8f/9c/068f9c0e-dcf4-17ab-6196-19adf2f3d2fb/mzaf_15814998877206818080.plus.aac.p.m4a",
+          "sha256": "eaf73db30b340c4ace69dacf1e8bc3d784721045b859aa5902c44033f4694c2c",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.017506,
+            "pcmBytes": 10590176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "fa29cbdb76fdcd32225e786334b4d6b2f71930f8fdf048e887416b7d26d680bf",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.202009954984081,
+          "checkedAt": "2026-12-18T05:01:00.816Z",
+          "recordingId": "apple_music:6825052463",
+          "artist": "raresend",
+          "song": "Brostep Anthem",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/06/8f/9c/068f9c0e-dcf4-17ab-6196-19adf2f3d2fb/mzaf_15814998877206818080.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "db5c088387c9e2cb92c5b7b07e55d5977e91d2e7aeb1d31b08a8852ca3a496bd",
+          "playbackRate": 3
+        },
+        "metadataSha256": "b62526c1e2fcb526a60e191f9fbfd7f907b5abc2575404e812e905c8859414a5"
       }
     }
   ],

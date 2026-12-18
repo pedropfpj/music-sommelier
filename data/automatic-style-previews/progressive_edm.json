@@ -857,12 +857,732 @@
           "receiptSha256": "86d492a3b17abbd2ccd5bf54a2f464591a48b5d319f3452ab76626f9318f5422"
         }
       }
+    },
+    {
+      "row": {
+        "style": "progressive_edm",
+        "artist": "Saby Davis",
+        "song": "Return of the Saw",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview30/v4/99/0b/2e/990b2e87-65d3-3917-50d6-ecd0c0bb8b99/mzaf_1018373705914144516.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music30/v4/00/3b/93/003b9382-90bd-1445-43c8-341fd4579b65/cover.jpg/600x600bb.jpg",
+        "release_date": "2013-03-11",
+        "duration_sec": "369.114",
+        "artist_genre": "progressive edm",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/return-of-the-saw/1130789735",
+        "source_url": "https://music.apple.com/us/album/return-of-the-saw/1130789735?i=1130789938&uo=4",
+        "recording_id": "apple_music:1130789938",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "progressive_edm",
+        "artist": "Saby Davis",
+        "song": "Return of the Saw",
+        "recordingUrl": "https://music.apple.com/us/album/return-of-the-saw/1130789735?i=1130789938&uo=4",
+        "recordingId": "apple_music:1130789938",
+        "provider": "apple_music",
+        "appleTrackId": "1130789938",
+        "releaseTitle": "Absolute Miami 2014: Progressive EDM",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview30/v4/99/0b/2e/990b2e87-65d3-3917-50d6-ecd0c0bb8b99/mzaf_1018373705914144516.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/return-of-the-saw/1130789735",
+        "evidenceLabel": "Apple Music · Absolute Miami 2014: Progressive EDM",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1130789735",
+        "appleArtistId": "545065451",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/return-of-the-saw/1130789735",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Saby Davis"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:52.294Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview30/v4/99/0b/2e/990b2e87-65d3-3917-50d6-ecd0c0bb8b99/mzaf_1018373705914144516.plus.aac.p.m4a",
+          "sha256": "8bfae889d017ec729fcc5185a1bf173838e21d7601008e59aad9ebc8e224cb88",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b1d0fef33beafa7b245cb73629bb2bc19c67f8dc9282bf8f0823acf0cb6b58d5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.181185542994873,
+          "checkedAt": "2026-12-18T05:05:52.294Z",
+          "recordingId": "apple_music:1130789938",
+          "artist": "Saby Davis",
+          "song": "Return of the Saw",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview30/v4/99/0b/2e/990b2e87-65d3-3917-50d6-ecd0c0bb8b99/mzaf_1018373705914144516.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "40eb7b053e2dfca846a499ef2d4c20484b5870acf909afb2b8da5049d04f83f3",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7a21788d65da6fad829a6ff3d7335487d885e1cf59c99447d94b7e1d3fb75c81"
+      }
+    },
+    {
+      "row": {
+        "style": "progressive_edm",
+        "artist": "A.C.K. & Seal De Green",
+        "song": "Sometimes(Here We Go Again)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview18/v4/4d/90/46/4d9046a3-5ce6-19d4-a63d-0d0f126e86e1/mzaf_3791701867428080515.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music30/v4/00/3b/93/003b9382-90bd-1445-43c8-341fd4579b65/cover.jpg/600x600bb.jpg",
+        "release_date": "1970-01-17",
+        "duration_sec": "273.75",
+        "artist_genre": "progressive edm",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/sometimes-here-we-go-again/1130789735",
+        "source_url": "https://music.apple.com/us/album/sometimes-here-we-go-again/1130789735?i=1130789939&uo=4",
+        "recording_id": "apple_music:1130789939",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "progressive_edm",
+        "artist": "A.C.K. & Seal De Green",
+        "song": "Sometimes(Here We Go Again)",
+        "recordingUrl": "https://music.apple.com/us/album/sometimes-here-we-go-again/1130789735?i=1130789939&uo=4",
+        "recordingId": "apple_music:1130789939",
+        "provider": "apple_music",
+        "appleTrackId": "1130789939",
+        "releaseTitle": "Absolute Miami 2014: Progressive EDM",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview18/v4/4d/90/46/4d9046a3-5ce6-19d4-a63d-0d0f126e86e1/mzaf_3791701867428080515.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/sometimes-here-we-go-again/1130789735",
+        "evidenceLabel": "Apple Music · Absolute Miami 2014: Progressive EDM",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1130789735",
+        "appleArtistId": "1473970548",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/sometimes-here-we-go-again/1130789735",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "A.C.K. & Seal De Green"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:52.578Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview18/v4/4d/90/46/4d9046a3-5ce6-19d4-a63d-0d0f126e86e1/mzaf_3791701867428080515.plus.aac.p.m4a",
+          "sha256": "d0acced92c549d02a74438413e674c362b152019439ab9670d1db2573d6d5680",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b1d0fef33beafa7b245cb73629bb2bc19c67f8dc9282bf8f0823acf0cb6b58d5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3692581210015247,
+          "checkedAt": "2026-12-18T05:05:52.578Z",
+          "recordingId": "apple_music:1130789939",
+          "artist": "A.C.K. & Seal De Green",
+          "song": "Sometimes(Here We Go Again)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview18/v4/4d/90/46/4d9046a3-5ce6-19d4-a63d-0d0f126e86e1/mzaf_3791701867428080515.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "36fd759998831d64ee2b73d0d0893992fdf5eee6833087783c1acac604a14a6e",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7a21788d65da6fad829a6ff3d7335487d885e1cf59c99447d94b7e1d3fb75c81"
+      }
+    },
+    {
+      "row": {
+        "style": "progressive_edm",
+        "artist": "Keshia Fhazuella",
+        "song": "Alfred",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview30/v4/02/e5/06/02e506d1-ff8c-0911-ff58-7c3ec1ec45a2/mzaf_2997858030056465926.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music30/v4/00/3b/93/003b9382-90bd-1445-43c8-341fd4579b65/cover.jpg/600x600bb.jpg",
+        "release_date": "2013-03-11",
+        "duration_sec": "277.591",
+        "artist_genre": "progressive edm",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/alfred/1130789735",
+        "source_url": "https://music.apple.com/us/album/alfred/1130789735?i=1130789942&uo=4",
+        "recording_id": "apple_music:1130789942",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "progressive_edm",
+        "artist": "Keshia Fhazuella",
+        "song": "Alfred",
+        "recordingUrl": "https://music.apple.com/us/album/alfred/1130789735?i=1130789942&uo=4",
+        "recordingId": "apple_music:1130789942",
+        "provider": "apple_music",
+        "appleTrackId": "1130789942",
+        "releaseTitle": "Absolute Miami 2014: Progressive EDM",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview30/v4/02/e5/06/02e506d1-ff8c-0911-ff58-7c3ec1ec45a2/mzaf_2997858030056465926.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/alfred/1130789735",
+        "evidenceLabel": "Apple Music · Absolute Miami 2014: Progressive EDM",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1130789735",
+        "appleArtistId": "818523043",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/alfred/1130789735",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Keshia Fhazuella"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:47.151Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview30/v4/02/e5/06/02e506d1-ff8c-0911-ff58-7c3ec1ec45a2/mzaf_2997858030056465926.plus.aac.p.m4a",
+          "sha256": "19c9cda028d96e9af61366abff20f44bca328b059f1eb5c5be5c672e6d7cc7d5",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b1d0fef33beafa7b245cb73629bb2bc19c67f8dc9282bf8f0823acf0cb6b58d5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.385596750007759,
+          "checkedAt": "2026-12-18T05:05:47.151Z",
+          "recordingId": "apple_music:1130789942",
+          "artist": "Keshia Fhazuella",
+          "song": "Alfred",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview30/v4/02/e5/06/02e506d1-ff8c-0911-ff58-7c3ec1ec45a2/mzaf_2997858030056465926.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8ccfeaa426b8897f826ddd25df0f75cb4b719326f7223e93b8af64b0544548f1",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7a21788d65da6fad829a6ff3d7335487d885e1cf59c99447d94b7e1d3fb75c81"
+      }
+    },
+    {
+      "row": {
+        "style": "progressive_edm",
+        "artist": "Dave E",
+        "song": "Let's Go Crazy",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview60/v4/86/cb/d2/86cbd285-95ac-d3b6-433d-9ce2033b7435/mzaf_6444416075515930807.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music30/v4/00/3b/93/003b9382-90bd-1445-43c8-341fd4579b65/cover.jpg/600x600bb.jpg",
+        "release_date": "2013-03-11",
+        "duration_sec": "325.93",
+        "artist_genre": "progressive edm",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/lets-go-crazy/1130789735",
+        "source_url": "https://music.apple.com/us/album/lets-go-crazy/1130789735?i=1130789943&uo=4",
+        "recording_id": "apple_music:1130789943",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "progressive_edm",
+        "artist": "Dave E",
+        "song": "Let's Go Crazy",
+        "recordingUrl": "https://music.apple.com/us/album/lets-go-crazy/1130789735?i=1130789943&uo=4",
+        "recordingId": "apple_music:1130789943",
+        "provider": "apple_music",
+        "appleTrackId": "1130789943",
+        "releaseTitle": "Absolute Miami 2014: Progressive EDM",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview60/v4/86/cb/d2/86cbd285-95ac-d3b6-433d-9ce2033b7435/mzaf_6444416075515930807.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/lets-go-crazy/1130789735",
+        "evidenceLabel": "Apple Music · Absolute Miami 2014: Progressive EDM",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1130789735",
+        "appleArtistId": "516870426",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/lets-go-crazy/1130789735",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dave E"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:50.477Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview60/v4/86/cb/d2/86cbd285-95ac-d3b6-433d-9ce2033b7435/mzaf_6444416075515930807.plus.aac.p.m4a",
+          "sha256": "55df7a74ab993de797383ed16b24dc9443d366d8fd3dbf78004cc9a3fd5864d6",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b1d0fef33beafa7b245cb73629bb2bc19c67f8dc9282bf8f0823acf0cb6b58d5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.202050089997301,
+          "checkedAt": "2026-12-18T05:05:50.477Z",
+          "recordingId": "apple_music:1130789943",
+          "artist": "Dave E",
+          "song": "Let's Go Crazy",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview60/v4/86/cb/d2/86cbd285-95ac-d3b6-433d-9ce2033b7435/mzaf_6444416075515930807.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d60bcf125ee75d2d8ac89f0c33892fbd97137ad7f8544f2fa0ddd3d34cb80d43",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7a21788d65da6fad829a6ff3d7335487d885e1cf59c99447d94b7e1d3fb75c81"
+      }
+    },
+    {
+      "row": {
+        "style": "progressive_edm",
+        "artist": "Older Grand",
+        "song": "Pump Up the Bass",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview30/v4/5d/63/98/5d639815-6fe6-1c31-0440-6265f1a23c29/mzaf_3504298977767358130.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music30/v4/00/3b/93/003b9382-90bd-1445-43c8-341fd4579b65/cover.jpg/600x600bb.jpg",
+        "release_date": "2013-03-11",
+        "duration_sec": "243.774",
+        "artist_genre": "progressive edm",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/pump-up-the-bass/1130789735",
+        "source_url": "https://music.apple.com/us/album/pump-up-the-bass/1130789735?i=1130789945&uo=4",
+        "recording_id": "apple_music:1130789945",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "progressive_edm",
+        "artist": "Older Grand",
+        "song": "Pump Up the Bass",
+        "recordingUrl": "https://music.apple.com/us/album/pump-up-the-bass/1130789735?i=1130789945&uo=4",
+        "recordingId": "apple_music:1130789945",
+        "provider": "apple_music",
+        "appleTrackId": "1130789945",
+        "releaseTitle": "Absolute Miami 2014: Progressive EDM",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview30/v4/5d/63/98/5d639815-6fe6-1c31-0440-6265f1a23c29/mzaf_3504298977767358130.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/pump-up-the-bass/1130789735",
+        "evidenceLabel": "Apple Music · Absolute Miami 2014: Progressive EDM",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1130789735",
+        "appleArtistId": "632529775",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/pump-up-the-bass/1130789735",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Older Grand"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:50.581Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview30/v4/5d/63/98/5d639815-6fe6-1c31-0440-6265f1a23c29/mzaf_3504298977767358130.plus.aac.p.m4a",
+          "sha256": "a620db771d6117c4624c108cbab8f130a32c628e758c4d590316ccb3f249f9b4",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b1d0fef33beafa7b245cb73629bb2bc19c67f8dc9282bf8f0823acf0cb6b58d5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.221232084021801,
+          "checkedAt": "2026-12-18T05:05:50.581Z",
+          "recordingId": "apple_music:1130789945",
+          "artist": "Older Grand",
+          "song": "Pump Up the Bass",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview30/v4/5d/63/98/5d639815-6fe6-1c31-0440-6265f1a23c29/mzaf_3504298977767358130.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2d2c6f567d8136091f9ef0d5a5ad1bbb92ffa0ebd039fa4498cd502c7cd30ba6",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7a21788d65da6fad829a6ff3d7335487d885e1cf59c99447d94b7e1d3fb75c81"
+      }
+    },
+    {
+      "row": {
+        "style": "progressive_edm",
+        "artist": "Roberto Bedross",
+        "song": "Somebody",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview18/v4/e4/94/6c/e4946c53-0720-0bdf-7e89-60eef9da7266/mzaf_6852238958930425274.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music30/v4/00/3b/93/003b9382-90bd-1445-43c8-341fd4579b65/cover.jpg/600x600bb.jpg",
+        "release_date": "2013-03-11",
+        "duration_sec": "511.288",
+        "artist_genre": "progressive edm",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/somebody/1130789735",
+        "source_url": "https://music.apple.com/us/album/somebody/1130789735?i=1130789946&uo=4",
+        "recording_id": "apple_music:1130789946",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "progressive_edm",
+        "artist": "Roberto Bedross",
+        "song": "Somebody",
+        "recordingUrl": "https://music.apple.com/us/album/somebody/1130789735?i=1130789946&uo=4",
+        "recordingId": "apple_music:1130789946",
+        "provider": "apple_music",
+        "appleTrackId": "1130789946",
+        "releaseTitle": "Absolute Miami 2014: Progressive EDM",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview18/v4/e4/94/6c/e4946c53-0720-0bdf-7e89-60eef9da7266/mzaf_6852238958930425274.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/somebody/1130789735",
+        "evidenceLabel": "Apple Music · Absolute Miami 2014: Progressive EDM",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1130789735",
+        "appleArtistId": "304099573",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/somebody/1130789735",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Roberto Bedross"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:49.026Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview18/v4/e4/94/6c/e4946c53-0720-0bdf-7e89-60eef9da7266/mzaf_6852238958930425274.plus.aac.p.m4a",
+          "sha256": "34c850225b2381dac5053422c021b9291354ff3d65f8f41ab44592e7c85a4a37",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b1d0fef33beafa7b245cb73629bb2bc19c67f8dc9282bf8f0823acf0cb6b58d5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.20861204598759,
+          "checkedAt": "2026-12-18T05:05:49.026Z",
+          "recordingId": "apple_music:1130789946",
+          "artist": "Roberto Bedross",
+          "song": "Somebody",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview18/v4/e4/94/6c/e4946c53-0720-0bdf-7e89-60eef9da7266/mzaf_6852238958930425274.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ffcbbf1e74638083b872e337d124b5487f42e5cb8e9b2d3c9de67dd7264bb0cd",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7a21788d65da6fad829a6ff3d7335487d885e1cf59c99447d94b7e1d3fb75c81"
+      }
+    },
+    {
+      "row": {
+        "style": "progressive_edm",
+        "artist": "DJ Device EDM",
+        "song": "Days",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/b6/f8/e0/b6f8e095-31fe-0b24-5fb3-363d798fe565/mzaf_14136466604288507965.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/60/ac/d3/60acd3ff-526a-aebd-5dcf-ed4ebee553e3/5904195462061.jpg/600x600bb.jpg",
+        "release_date": "2021-10-12",
+        "duration_sec": "265.463",
+        "artist_genre": "progressive edm",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/days/1591614138",
+        "source_url": "https://music.apple.com/us/album/days/1591614138?i=1591614141&uo=4",
+        "recording_id": "apple_music:1591614141",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "progressive_edm",
+        "artist": "DJ Device EDM",
+        "song": "Days",
+        "recordingUrl": "https://music.apple.com/us/album/days/1591614138?i=1591614141&uo=4",
+        "recordingId": "apple_music:1591614141",
+        "provider": "apple_music",
+        "appleTrackId": "1591614141",
+        "releaseTitle": "Mechanismo: Progressive EDM",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/b6/f8/e0/b6f8e095-31fe-0b24-5fb3-363d798fe565/mzaf_14136466604288507965.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/days/1591614138",
+        "evidenceLabel": "Apple Music · Mechanismo: Progressive EDM",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1591614138",
+        "appleArtistId": "1591614140",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/days/1591614138",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Device EDM"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:15:35.771Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/b6/f8/e0/b6f8e095-31fe-0b24-5fb3-363d798fe565/mzaf_14136466604288507965.plus.aac.p.m4a",
+          "sha256": "a1da15c9f5e0fd6969e4eca602673c3c92c8df7f011cd81ecc9e141c683a52ab",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5b0b7f6aa14cbb66c1fe3edfb2dae8bd0c8cb8ef7d5960c78125252e51d609ac",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1554429929998657,
+          "checkedAt": "2026-12-18T05:15:35.771Z",
+          "recordingId": "apple_music:1591614141",
+          "artist": "DJ Device EDM",
+          "song": "Days",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/b6/f8/e0/b6f8e095-31fe-0b24-5fb3-363d798fe565/mzaf_14136466604288507965.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "835f6a52567f0aa0e1f1a9cb16e486f72ac0723e71f5a1647f018a116b5e0c4f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "4e24a6261e65b656c3d7817431d4cc8130e10ded75f90eeb7a5a96f263983790"
+      }
+    },
+    {
+      "row": {
+        "style": "progressive_edm",
+        "artist": "MsulivanD",
+        "song": "My Neighbor Is A Dj",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/08/ec/a0/08eca0d1-3481-9aac-b11f-c82bdf22ee12/mzaf_17084699668129772506.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8c/c7/0b/8cc70bd2-4b80-7b92-85cd-a786b33d1bd2/artwork.jpg/600x600bb.jpg",
+        "release_date": "2026-09-02",
+        "duration_sec": "317.64",
+        "artist_genre": "progressive edm",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/my-neighbor-is-a-dj/6807999708",
+        "source_url": "https://music.apple.com/us/album/my-neighbor-is-a-dj/6807999708?i=6807999709&uo=4",
+        "recording_id": "apple_music:6807999709",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "progressive_edm",
+        "artist": "MsulivanD",
+        "song": "My Neighbor Is A Dj",
+        "recordingUrl": "https://music.apple.com/us/album/my-neighbor-is-a-dj/6807999708?i=6807999709&uo=4",
+        "recordingId": "apple_music:6807999709",
+        "provider": "apple_music",
+        "appleTrackId": "6807999709",
+        "releaseTitle": "Progressive EDM",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/08/ec/a0/08eca0d1-3481-9aac-b11f-c82bdf22ee12/mzaf_17084699668129772506.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/my-neighbor-is-a-dj/6807999708",
+        "evidenceLabel": "Apple Music · Progressive EDM",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6807999708",
+        "appleArtistId": "1788699915",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/my-neighbor-is-a-dj/6807999708",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "MsulivanD"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:15:30.431Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/08/ec/a0/08eca0d1-3481-9aac-b11f-c82bdf22ee12/mzaf_17084699668129772506.plus.aac.p.m4a",
+          "sha256": "d6b94f91e5ecbef3e0edd7ad35b6465986752ca44e59f50777881e46b0152316",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.001633,
+            "pcmBytes": 10584576
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "457ee9acd5f1cb266ca0d967bc7d82ce895933dde54ad8044f0cc0a8bf090a41",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2179999190259654,
+          "checkedAt": "2026-12-18T05:15:30.431Z",
+          "recordingId": "apple_music:6807999709",
+          "artist": "MsulivanD",
+          "song": "My Neighbor Is A Dj",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/08/ec/a0/08eca0d1-3481-9aac-b11f-c82bdf22ee12/mzaf_17084699668129772506.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7c191d2fdf4b129c34025fc7b33cdb8e1826fb836c80388a593cc5a0ce856c72",
+          "playbackRate": 3
+        },
+        "metadataSha256": "4e24a6261e65b656c3d7817431d4cc8130e10ded75f90eeb7a5a96f263983790"
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-17T20:07:45.077Z",
+  "checkedAt": "2026-12-18T05:15:35.771Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:1810666874",

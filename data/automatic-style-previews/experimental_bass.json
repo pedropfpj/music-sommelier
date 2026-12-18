@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "experimental_bass",
-  "checkedAt": "2026-12-18T03:30:03.507Z",
+  "checkedAt": "2026-12-18T05:19:47.542Z",
   "records": [
     {
       "row": {
@@ -3445,6 +3445,1587 @@
         "anchorRecordingId": "apple_music:6808294224",
         "anchorArtistName": "Blurrd Vzn",
         "anchorTrackName": "PALACE"
+      }
+    },
+    {
+      "row": {
+        "style": "experimental_bass",
+        "artist": "Eprom",
+        "song": "Center of the Sun",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/da/64/52/da64522d-0160-e7ea-6ba5-d81f6b18f3b8/mzaf_9069293804349740771.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/4b/ea/b8/4beab837-8b0d-be82-c6bf-ba4743fd69a2/mzm.koipktur.png/600x600bb.jpg",
+        "release_date": "2013-10-14",
+        "duration_sec": "200.1",
+        "artist_genre": "experimental bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/hurricane/1057599566?i=1057599575&uo=4",
+        "source_url": "https://music.apple.com/us/album/center-of-the-sun/1057599566?i=1057599573&uo=4",
+        "recording_id": "apple_music:1057599573",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "experimental_bass",
+        "artist": "Eprom",
+        "song": "Center of the Sun",
+        "recordingUrl": "https://music.apple.com/us/album/center-of-the-sun/1057599566?i=1057599573&uo=4",
+        "recordingId": "apple_music:1057599573",
+        "provider": "apple_music",
+        "appleTrackId": "1057599573",
+        "releaseTitle": "Halflife",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/da/64/52/da64522d-0160-e7ea-6ba5-d81f6b18f3b8/mzaf_9069293804349740771.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/hurricane/1057599566?i=1057599575&uo=4",
+        "evidenceLabel": "Halflife",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1057599566",
+        "appleArtistId": "269399600",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/center-of-the-sun/1057599566",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Eprom"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:16:57.454Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/da/64/52/da64522d-0160-e7ea-6ba5-d81f6b18f3b8/mzaf_9069293804349740771.plus.aac.p.m4a",
+          "sha256": "87cbf66b786f6e4e7e44c5d79d4475e21e4ab94d92860a3929486bfad58f50fb",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c24cfdd6babe918203a27a88e1433b0bc6ab850f0f03267c2b6ae894514342ed",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.138986953009409,
+          "checkedAt": "2026-12-18T05:16:57.454Z",
+          "recordingId": "apple_music:1057599573",
+          "artist": "Eprom",
+          "song": "Center of the Sun",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/da/64/52/da64522d-0160-e7ea-6ba5-d81f6b18f3b8/mzaf_9069293804349740771.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "154a1c8f7c3d9a91e9bf21ca9cab5f4e79d1b4bf5fd3484330fe045e7013fcdd",
+          "playbackRate": 3
+        },
+        "metadataSha256": "33743c6345d261e6225ceb82ea1976936a5372a6250117687260efa2c3608bd8",
+        "anchorRecordingId": "apple_music:1057599575",
+        "anchorArtistName": "Eprom",
+        "anchorTrackName": "Hurricane"
+      }
+    },
+    {
+      "row": {
+        "style": "experimental_bass",
+        "artist": "Eprom",
+        "song": "Beasts of Babylon",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f4/49/de/f449deac-b3d8-d549-fe3d-085258952f41/mzaf_16666562011238308719.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/4b/ea/b8/4beab837-8b0d-be82-c6bf-ba4743fd69a2/mzm.koipktur.png/600x600bb.jpg",
+        "release_date": "2013-10-14",
+        "duration_sec": "164.141",
+        "artist_genre": "experimental bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/hurricane/1057599566?i=1057599575&uo=4",
+        "source_url": "https://music.apple.com/us/album/beasts-of-babylon/1057599566?i=1057599574&uo=4",
+        "recording_id": "apple_music:1057599574",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "experimental_bass",
+        "artist": "Eprom",
+        "song": "Beasts of Babylon",
+        "recordingUrl": "https://music.apple.com/us/album/beasts-of-babylon/1057599566?i=1057599574&uo=4",
+        "recordingId": "apple_music:1057599574",
+        "provider": "apple_music",
+        "appleTrackId": "1057599574",
+        "releaseTitle": "Halflife",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f4/49/de/f449deac-b3d8-d549-fe3d-085258952f41/mzaf_16666562011238308719.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/hurricane/1057599566?i=1057599575&uo=4",
+        "evidenceLabel": "Halflife",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1057599566",
+        "appleArtistId": "269399600",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/beasts-of-babylon/1057599566",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Eprom"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:19:47.542Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f4/49/de/f449deac-b3d8-d549-fe3d-085258952f41/mzaf_16666562011238308719.plus.aac.p.m4a",
+          "sha256": "91a3341f628d5e13851881bd59faf85413b80906c2729556a09927a301add941",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c24cfdd6babe918203a27a88e1433b0bc6ab850f0f03267c2b6ae894514342ed",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1689903709739697,
+          "checkedAt": "2026-12-18T05:19:47.542Z",
+          "recordingId": "apple_music:1057599574",
+          "artist": "Eprom",
+          "song": "Beasts of Babylon",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f4/49/de/f449deac-b3d8-d549-fe3d-085258952f41/mzaf_16666562011238308719.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8a1996047fd838a17973d708c9abb9f1ff6262a092a84c14a22d1f5900bb721b",
+          "playbackRate": 3
+        },
+        "metadataSha256": "33743c6345d261e6225ceb82ea1976936a5372a6250117687260efa2c3608bd8",
+        "anchorRecordingId": "apple_music:1057599575",
+        "anchorArtistName": "Eprom",
+        "anchorTrackName": "Hurricane"
+      }
+    },
+    {
+      "row": {
+        "style": "experimental_bass",
+        "artist": "Eprom",
+        "song": "Floating Palace",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c0/0e/62/c00e62bc-d1e5-0789-e773-91d9b962d979/mzaf_8141930992118327863.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f3/f2/ea/f3f2ea77-a481-fdfb-a7c7-62b60c553297/5055300354686.png/600x600bb.jpg",
+        "release_date": "2012-07-02",
+        "duration_sec": "188.045",
+        "artist_genre": "experimental bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/metahuman/1059101289?i=1059101503&uo=4",
+        "source_url": "https://music.apple.com/us/album/floating-palace/1059101289?i=1059101506&uo=4",
+        "recording_id": "apple_music:1059101506",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "experimental_bass",
+        "artist": "Eprom",
+        "song": "Floating Palace",
+        "recordingUrl": "https://music.apple.com/us/album/floating-palace/1059101289?i=1059101506&uo=4",
+        "recordingId": "apple_music:1059101506",
+        "provider": "apple_music",
+        "appleTrackId": "1059101506",
+        "releaseTitle": "Metahuman",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c0/0e/62/c00e62bc-d1e5-0789-e773-91d9b962d979/mzaf_8141930992118327863.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/metahuman/1059101289?i=1059101503&uo=4",
+        "evidenceLabel": "Metahuman",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1059101289",
+        "appleArtistId": "269399600",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/floating-palace/1059101289",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Eprom"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:57:17.897Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c0/0e/62/c00e62bc-d1e5-0789-e773-91d9b962d979/mzaf_8141930992118327863.plus.aac.p.m4a",
+          "sha256": "8854570cb95343a27ab50282428bdd9e147c128926058fb7c5c6d453f3c06a38",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "cd340df9424231d328d7a2b066de2cbf228c6f817af91adbb4b774b734532545",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2061663430093783,
+          "checkedAt": "2026-12-18T04:57:17.897Z",
+          "recordingId": "apple_music:1059101506",
+          "artist": "Eprom",
+          "song": "Floating Palace",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c0/0e/62/c00e62bc-d1e5-0789-e773-91d9b962d979/mzaf_8141930992118327863.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d159dce85b3e478e72f945330c7cf78fcda8309aec3b0d8b77e77a18de26cfc0",
+          "playbackRate": 3
+        },
+        "metadataSha256": "33743c6345d261e6225ceb82ea1976936a5372a6250117687260efa2c3608bd8",
+        "anchorRecordingId": "apple_music:1059101503",
+        "anchorArtistName": "Eprom",
+        "anchorTrackName": "Metahuman"
+      }
+    },
+    {
+      "row": {
+        "style": "experimental_bass",
+        "artist": "Eprom",
+        "song": "The Golden Planet",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/77/e4/be/77e4be72-cd61-40a0-b7b6-ccd240d9b766/mzaf_785799173231466607.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f3/f2/ea/f3f2ea77-a481-fdfb-a7c7-62b60c553297/5055300354686.png/600x600bb.jpg",
+        "release_date": "2012-07-02",
+        "duration_sec": "204.996",
+        "artist_genre": "experimental bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/metahuman/1059101289?i=1059101503&uo=4",
+        "source_url": "https://music.apple.com/us/album/the-golden-planet/1059101289?i=1059101511&uo=4",
+        "recording_id": "apple_music:1059101511",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "experimental_bass",
+        "artist": "Eprom",
+        "song": "The Golden Planet",
+        "recordingUrl": "https://music.apple.com/us/album/the-golden-planet/1059101289?i=1059101511&uo=4",
+        "recordingId": "apple_music:1059101511",
+        "provider": "apple_music",
+        "appleTrackId": "1059101511",
+        "releaseTitle": "Metahuman",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/77/e4/be/77e4be72-cd61-40a0-b7b6-ccd240d9b766/mzaf_785799173231466607.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/metahuman/1059101289?i=1059101503&uo=4",
+        "evidenceLabel": "Metahuman",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1059101289",
+        "appleArtistId": "269399600",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/the-golden-planet/1059101289",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Eprom"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:02:03.211Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/77/e4/be/77e4be72-cd61-40a0-b7b6-ccd240d9b766/mzaf_785799173231466607.plus.aac.p.m4a",
+          "sha256": "27814a195f5009b3efcee44e9c89b075cf1a71a5dee48be95083ec01ecaca83a",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "cd340df9424231d328d7a2b066de2cbf228c6f817af91adbb4b774b734532545",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2185613479849025,
+          "checkedAt": "2026-12-18T05:02:03.211Z",
+          "recordingId": "apple_music:1059101511",
+          "artist": "Eprom",
+          "song": "The Golden Planet",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/77/e4/be/77e4be72-cd61-40a0-b7b6-ccd240d9b766/mzaf_785799173231466607.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d807f90f7832df4ecfccd6f700d3642d4c85430072c61d9db80024f1c169e381",
+          "playbackRate": 3
+        },
+        "metadataSha256": "33743c6345d261e6225ceb82ea1976936a5372a6250117687260efa2c3608bd8",
+        "anchorRecordingId": "apple_music:1059101503",
+        "anchorArtistName": "Eprom",
+        "anchorTrackName": "Metahuman"
+      }
+    },
+    {
+      "row": {
+        "style": "experimental_bass",
+        "artist": "Eprom",
+        "song": "Needle Thrasher",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f4/4f/0c/f44f0c8a-1e77-e786-662d-8417114fbdb9/mzaf_2767244554239776236.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f3/f2/ea/f3f2ea77-a481-fdfb-a7c7-62b60c553297/5055300354686.png/600x600bb.jpg",
+        "release_date": "2012-07-02",
+        "duration_sec": "157.251",
+        "artist_genre": "experimental bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/metahuman/1059101289?i=1059101503&uo=4",
+        "source_url": "https://music.apple.com/us/album/needle-thrasher/1059101289?i=1059101512&uo=4",
+        "recording_id": "apple_music:1059101512",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "experimental_bass",
+        "artist": "Eprom",
+        "song": "Needle Thrasher",
+        "recordingUrl": "https://music.apple.com/us/album/needle-thrasher/1059101289?i=1059101512&uo=4",
+        "recordingId": "apple_music:1059101512",
+        "provider": "apple_music",
+        "appleTrackId": "1059101512",
+        "releaseTitle": "Metahuman",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f4/4f/0c/f44f0c8a-1e77-e786-662d-8417114fbdb9/mzaf_2767244554239776236.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/metahuman/1059101289?i=1059101503&uo=4",
+        "evidenceLabel": "Metahuman",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1059101289",
+        "appleArtistId": "269399600",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/needle-thrasher/1059101289",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Eprom"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:06:09.602Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f4/4f/0c/f44f0c8a-1e77-e786-662d-8417114fbdb9/mzaf_2767244554239776236.plus.aac.p.m4a",
+          "sha256": "6022c890d908b42bdc8e958a3d8f28528c59eab77bccc0a13a35370a45907960",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "cd340df9424231d328d7a2b066de2cbf228c6f817af91adbb4b774b734532545",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.174495315028845,
+          "checkedAt": "2026-12-18T05:06:09.602Z",
+          "recordingId": "apple_music:1059101512",
+          "artist": "Eprom",
+          "song": "Needle Thrasher",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f4/4f/0c/f44f0c8a-1e77-e786-662d-8417114fbdb9/mzaf_2767244554239776236.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "78694b1d99c796dd305a2af32449a35e8b25973d72a7182e3077d8cdc9087e68",
+          "playbackRate": 3
+        },
+        "metadataSha256": "33743c6345d261e6225ceb82ea1976936a5372a6250117687260efa2c3608bd8",
+        "anchorRecordingId": "apple_music:1059101503",
+        "anchorArtistName": "Eprom",
+        "anchorTrackName": "Metahuman"
+      }
+    },
+    {
+      "row": {
+        "style": "experimental_bass",
+        "artist": "Eprom",
+        "song": "Raytracing",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/af/f4/2b/aff42b60-5abe-df3f-243a-69d009dc33e6/mzaf_9498326163775364837.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f3/f2/ea/f3f2ea77-a481-fdfb-a7c7-62b60c553297/5055300354686.png/600x600bb.jpg",
+        "release_date": "2012-07-02",
+        "duration_sec": "188.602",
+        "artist_genre": "experimental bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/metahuman/1059101289?i=1059101503&uo=4",
+        "source_url": "https://music.apple.com/us/album/raytracing/1059101289?i=1059101513&uo=4",
+        "recording_id": "apple_music:1059101513",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "experimental_bass",
+        "artist": "Eprom",
+        "song": "Raytracing",
+        "recordingUrl": "https://music.apple.com/us/album/raytracing/1059101289?i=1059101513&uo=4",
+        "recordingId": "apple_music:1059101513",
+        "provider": "apple_music",
+        "appleTrackId": "1059101513",
+        "releaseTitle": "Metahuman",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/af/f4/2b/aff42b60-5abe-df3f-243a-69d009dc33e6/mzaf_9498326163775364837.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/metahuman/1059101289?i=1059101503&uo=4",
+        "evidenceLabel": "Metahuman",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1059101289",
+        "appleArtistId": "269399600",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/raytracing/1059101289",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Eprom"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:10:07.383Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/af/f4/2b/aff42b60-5abe-df3f-243a-69d009dc33e6/mzaf_9498326163775364837.plus.aac.p.m4a",
+          "sha256": "700321b3c66416961e3e9f1f769412a37b0a4a0434a14f5797978bac297a90b8",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "cd340df9424231d328d7a2b066de2cbf228c6f817af91adbb4b774b734532545",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.16016277699421,
+          "checkedAt": "2026-12-18T05:10:07.383Z",
+          "recordingId": "apple_music:1059101513",
+          "artist": "Eprom",
+          "song": "Raytracing",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/af/f4/2b/aff42b60-5abe-df3f-243a-69d009dc33e6/mzaf_9498326163775364837.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "debbcaa1da09aadb332c508fa9fca6b36a7b94b564794c9d9fe92d51bb8b0253",
+          "playbackRate": 3
+        },
+        "metadataSha256": "33743c6345d261e6225ceb82ea1976936a5372a6250117687260efa2c3608bd8",
+        "anchorRecordingId": "apple_music:1059101503",
+        "anchorArtistName": "Eprom",
+        "anchorTrackName": "Metahuman"
+      }
+    },
+    {
+      "row": {
+        "style": "experimental_bass",
+        "artist": "Eprom",
+        "song": "Samurai",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/35/d0/09/35d009a1-f7ca-8930-946e-646a282a4a27/mzaf_7306341583043397649.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music30/v4/bd/7e/15/bd7e15fb-745e-889c-aa2c-6ec1150676e6/5054526552760_1.jpg/600x600bb.jpg",
+        "release_date": "2016-07-29",
+        "duration_sec": "182.996",
+        "artist_genre": "experimental bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/9-to-ya-dome/1133975190?i=1133975427&uo=4",
+        "source_url": "https://music.apple.com/us/album/samurai/1133975190?i=1133975422&uo=4",
+        "recording_id": "apple_music:1133975422",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "experimental_bass",
+        "artist": "Eprom",
+        "song": "Samurai",
+        "recordingUrl": "https://music.apple.com/us/album/samurai/1133975190?i=1133975422&uo=4",
+        "recordingId": "apple_music:1133975422",
+        "provider": "apple_music",
+        "appleTrackId": "1133975422",
+        "releaseTitle": "Samurai - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/35/d0/09/35d009a1-f7ca-8930-946e-646a282a4a27/mzaf_7306341583043397649.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/9-to-ya-dome/1133975190?i=1133975427&uo=4",
+        "evidenceLabel": "Samurai - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1133975190",
+        "appleArtistId": "269399600",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/samurai/1133975190",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Eprom"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:18:17.600Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/35/d0/09/35d009a1-f7ca-8930-946e-646a282a4a27/mzaf_7306341583043397649.plus.aac.p.m4a",
+          "sha256": "7993b74dcfb0fa95aff633e8bfe801a65acfe8567967b9ac14ff87d6cdadd344",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b62af47fa4a32bbfa0a71bcf370d40a3961c7e8b1bf8384ff8ac47363902783d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2628386680192745,
+          "checkedAt": "2026-12-18T05:18:17.600Z",
+          "recordingId": "apple_music:1133975422",
+          "artist": "Eprom",
+          "song": "Samurai",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/35/d0/09/35d009a1-f7ca-8930-946e-646a282a4a27/mzaf_7306341583043397649.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "376d8ccdd56649de1092f22b8300e3a727b9a79ce7940ee056f616c3f1dde5dd",
+          "playbackRate": 3
+        },
+        "metadataSha256": "33743c6345d261e6225ceb82ea1976936a5372a6250117687260efa2c3608bd8",
+        "anchorRecordingId": "apple_music:1133975427",
+        "anchorArtistName": "Eprom",
+        "anchorTrackName": "9 to Ya Dome"
+      }
+    },
+    {
+      "row": {
+        "style": "experimental_bass",
+        "artist": "Eprom",
+        "song": "Warrior (with G Jones)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c9/10/e3/c910e3ee-7b10-20ba-eb46-1faddd59f548/mzaf_11084261646163798113.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music30/v4/bd/7e/15/bd7e15fb-745e-889c-aa2c-6ec1150676e6/5054526552760_1.jpg/600x600bb.jpg",
+        "release_date": "2016-07-29",
+        "duration_sec": "202.935",
+        "artist_genre": "experimental bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/9-to-ya-dome/1133975190?i=1133975427&uo=4",
+        "source_url": "https://music.apple.com/us/album/warrior-with-g-jones/1133975190?i=1133975424&uo=4",
+        "recording_id": "apple_music:1133975424",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "experimental_bass",
+        "artist": "Eprom",
+        "song": "Warrior (with G Jones)",
+        "recordingUrl": "https://music.apple.com/us/album/warrior-with-g-jones/1133975190?i=1133975424&uo=4",
+        "recordingId": "apple_music:1133975424",
+        "provider": "apple_music",
+        "appleTrackId": "1133975424",
+        "releaseTitle": "Samurai - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c9/10/e3/c910e3ee-7b10-20ba-eb46-1faddd59f548/mzaf_11084261646163798113.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/9-to-ya-dome/1133975190?i=1133975427&uo=4",
+        "evidenceLabel": "Samurai - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1133975190",
+        "appleArtistId": "269399600",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/warrior-with-g-jones/1133975190",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Eprom"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:19:12.066Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c9/10/e3/c910e3ee-7b10-20ba-eb46-1faddd59f548/mzaf_11084261646163798113.plus.aac.p.m4a",
+          "sha256": "24af854ee23c6bd725f647b3bb19f75f0fb9e657e335041405dfa8a64fe733e4",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b62af47fa4a32bbfa0a71bcf370d40a3961c7e8b1bf8384ff8ac47363902783d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3689320610422344,
+          "checkedAt": "2026-12-18T05:19:12.066Z",
+          "recordingId": "apple_music:1133975424",
+          "artist": "Eprom",
+          "song": "Warrior (with G Jones)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c9/10/e3/c910e3ee-7b10-20ba-eb46-1faddd59f548/mzaf_11084261646163798113.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "23459933825c99424b4442ef3c6c2826e6eb9f49e1e827f7836b4954857f95ba",
+          "playbackRate": 3
+        },
+        "metadataSha256": "2e8913b1a494cf47675683c9df59fa55df5e3bb97e2ebbe5a0bb536eb89ae149",
+        "anchorRecordingId": "apple_music:1133975427",
+        "anchorArtistName": "Eprom",
+        "anchorTrackName": "9 to Ya Dome"
+      }
+    },
+    {
+      "row": {
+        "style": "experimental_bass",
+        "artist": "abu AMA",
+        "song": "9Asometer",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/d2/07/ad/d207ad72-c8ed-db9d-a5f8-bcc5929fdb37/mzaf_4207963829504954795.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/90/c5/88/90c5882b-fa30-824c-5759-4bb6e83aa786/44111.jpg/600x600bb.jpg",
+        "release_date": "2018-05-03",
+        "duration_sec": "363.886",
+        "artist_genre": "experimental bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/still-in-love/1377273154?i=1377273747&uo=4",
+        "source_url": "https://music.apple.com/us/album/9asometer/1377273154?i=1377273750&uo=4",
+        "recording_id": "apple_music:1377273750",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "experimental_bass",
+        "artist": "abu AMA",
+        "song": "9Asometer",
+        "recordingUrl": "https://music.apple.com/us/album/9asometer/1377273154?i=1377273750&uo=4",
+        "recordingId": "apple_music:1377273750",
+        "provider": "apple_music",
+        "appleTrackId": "1377273750",
+        "releaseTitle": "Sketches of the Lake - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/d2/07/ad/d207ad72-c8ed-db9d-a5f8-bcc5929fdb37/mzaf_4207963829504954795.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/still-in-love/1377273154?i=1377273747&uo=4",
+        "evidenceLabel": "Sketches of the Lake - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1377273154",
+        "appleArtistId": "1044272440",
+        "applePrimaryGenre": "Worldwide",
+        "metadataUrl": "https://music.apple.com/us/album/9asometer/1377273154",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "abu AMA"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:57:31.815Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/d2/07/ad/d207ad72-c8ed-db9d-a5f8-bcc5929fdb37/mzaf_4207963829504954795.plus.aac.p.m4a",
+          "sha256": "5a66f9dd5a6b2abff3f3c66d62ed9dca890085aef375df97cb29bb873c6656ba",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "588b96c509baaa34885204c441f860fd55489aadd3fb2c192f01001cef33199e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.238532593010172,
+          "checkedAt": "2026-12-18T04:57:31.815Z",
+          "recordingId": "apple_music:1377273750",
+          "artist": "abu AMA",
+          "song": "9Asometer",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/d2/07/ad/d207ad72-c8ed-db9d-a5f8-bcc5929fdb37/mzaf_4207963829504954795.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0a94bbffcfc0916243d8b218956fa31fe0bf3bc2faa5fe4a8fac2b913b01f855",
+          "playbackRate": 3
+        },
+        "metadataSha256": "dc31b792275c266754bf0338a3e49340bd35c321ef039f53c238b6feede49971",
+        "anchorRecordingId": "apple_music:1377273747",
+        "anchorArtistName": "abu AMA",
+        "anchorTrackName": "Still in Love"
+      }
+    },
+    {
+      "row": {
+        "style": "experimental_bass",
+        "artist": "Eprom",
+        "song": "Raw Data",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/3c/41/33/3c41339c-573a-9fcc-d070-127718c5aa85/mzaf_4384502484466464700.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/43/94/7f/43947f80-3fc3-1bb9-ed6c-eea355f09b65/cover.jpg/600x600bb.jpg",
+        "release_date": "2017-11-28",
+        "duration_sec": "221.385",
+        "artist_genre": "experimental bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/drone-warfare/1483485572?i=1483485574&uo=4",
+        "source_url": "https://music.apple.com/us/album/raw-data/1483485572?i=1483485575&uo=4",
+        "recording_id": "apple_music:1483485575",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "experimental_bass",
+        "artist": "Eprom",
+        "song": "Raw Data",
+        "recordingUrl": "https://music.apple.com/us/album/raw-data/1483485572?i=1483485575&uo=4",
+        "recordingId": "apple_music:1483485575",
+        "provider": "apple_music",
+        "appleTrackId": "1483485575",
+        "releaseTitle": "Drone Warfare - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/3c/41/33/3c41339c-573a-9fcc-d070-127718c5aa85/mzaf_4384502484466464700.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/drone-warfare/1483485572?i=1483485574&uo=4",
+        "evidenceLabel": "Drone Warfare - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1483485572",
+        "appleArtistId": "269399600",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/us/album/raw-data/1483485572",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Eprom"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:34.681Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/3c/41/33/3c41339c-573a-9fcc-d070-127718c5aa85/mzaf_4384502484466464700.plus.aac.p.m4a",
+          "sha256": "314dcf876ed8e92a730ac4b9f6ad26e5b5b1c77c832898b22064682dd40206a2",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "061bc52ad1fceaf72d15a547cc4238c990af74e574b060dbe91f15a84b7f81f1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2458350199967265,
+          "checkedAt": "2026-12-18T05:13:34.681Z",
+          "recordingId": "apple_music:1483485575",
+          "artist": "Eprom",
+          "song": "Raw Data",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/3c/41/33/3c41339c-573a-9fcc-d070-127718c5aa85/mzaf_4384502484466464700.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9abd5a35e5717063fa807f0f68367dc5359d3b7913804c2733e2f1ec85a0b37e",
+          "playbackRate": 3
+        },
+        "metadataSha256": "33743c6345d261e6225ceb82ea1976936a5372a6250117687260efa2c3608bd8",
+        "anchorRecordingId": "apple_music:1483485574",
+        "anchorArtistName": "Eprom",
+        "anchorTrackName": "Drone Warfare"
+      }
+    },
+    {
+      "row": {
+        "style": "experimental_bass",
+        "artist": "Eprom",
+        "song": "Full Mag",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b6/25/f0/b625f0fe-c0a5-a3e9-bd84-28d7c524aab5/mzaf_18180055568073541315.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/43/94/7f/43947f80-3fc3-1bb9-ed6c-eea355f09b65/cover.jpg/600x600bb.jpg",
+        "release_date": "2017-11-28",
+        "duration_sec": "163.205",
+        "artist_genre": "experimental bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/drone-warfare/1483485572?i=1483485574&uo=4",
+        "source_url": "https://music.apple.com/us/album/full-mag/1483485572?i=1483485576&uo=4",
+        "recording_id": "apple_music:1483485576",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "experimental_bass",
+        "artist": "Eprom",
+        "song": "Full Mag",
+        "recordingUrl": "https://music.apple.com/us/album/full-mag/1483485572?i=1483485576&uo=4",
+        "recordingId": "apple_music:1483485576",
+        "provider": "apple_music",
+        "appleTrackId": "1483485576",
+        "releaseTitle": "Drone Warfare - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b6/25/f0/b625f0fe-c0a5-a3e9-bd84-28d7c524aab5/mzaf_18180055568073541315.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/drone-warfare/1483485572?i=1483485574&uo=4",
+        "evidenceLabel": "Drone Warfare - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1483485572",
+        "appleArtistId": "269399600",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/us/album/full-mag/1483485572",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Eprom"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:15:20.726Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b6/25/f0/b625f0fe-c0a5-a3e9-bd84-28d7c524aab5/mzaf_18180055568073541315.plus.aac.p.m4a",
+          "sha256": "008760c4f533d7fabfa99252eaacc39f03119de4024d9c1e32559073c968f8c7",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "061bc52ad1fceaf72d15a547cc4238c990af74e574b060dbe91f15a84b7f81f1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1586020050319688,
+          "checkedAt": "2026-12-18T05:15:20.726Z",
+          "recordingId": "apple_music:1483485576",
+          "artist": "Eprom",
+          "song": "Full Mag",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b6/25/f0/b625f0fe-c0a5-a3e9-bd84-28d7c524aab5/mzaf_18180055568073541315.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8e9f88528f9066fe74a8dc219e8833ef0d163a5e147e5bf3e83c3bba78569060",
+          "playbackRate": 3
+        },
+        "metadataSha256": "33743c6345d261e6225ceb82ea1976936a5372a6250117687260efa2c3608bd8",
+        "anchorRecordingId": "apple_music:1483485574",
+        "anchorArtistName": "Eprom",
+        "anchorTrackName": "Drone Warfare"
+      }
+    },
+    {
+      "row": {
+        "style": "experimental_bass",
+        "artist": "G Jones",
+        "song": "Soundtrack to the Machine",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ae/01/ca/ae01ca9a-2af5-b1b2-d61b-e0072362ca9f/mzaf_16322089253203038532.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d4/fd/74/d4fd74f6-adc4-2b9e-3005-6aa694760238/192641202209_.jpg/600x600bb.jpg",
+        "release_date": "2018-10-26",
+        "duration_sec": "162.68",
+        "artist_genre": "experimental bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/arbiters-theme/1728721306?i=1728721639&uo=4",
+        "source_url": "https://music.apple.com/us/album/soundtrack-to-the-machine/1728721306?i=1728721641&uo=4",
+        "recording_id": "apple_music:1728721641",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "experimental_bass",
+        "artist": "G Jones",
+        "song": "Soundtrack to the Machine",
+        "recordingUrl": "https://music.apple.com/us/album/soundtrack-to-the-machine/1728721306?i=1728721641&uo=4",
+        "recordingId": "apple_music:1728721641",
+        "provider": "apple_music",
+        "appleTrackId": "1728721641",
+        "releaseTitle": "The Ineffable Truth",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ae/01/ca/ae01ca9a-2af5-b1b2-d61b-e0072362ca9f/mzaf_16322089253203038532.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/arbiters-theme/1728721306?i=1728721639&uo=4",
+        "evidenceLabel": "The Ineffable Truth",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1728721306",
+        "appleArtistId": "526152",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/soundtrack-to-the-machine/1728721306",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "G Jones"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:57:32.453Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ae/01/ca/ae01ca9a-2af5-b1b2-d61b-e0072362ca9f/mzaf_16322089253203038532.plus.aac.p.m4a",
+          "sha256": "01ea3061f93de23d404aa5e9117486129b64cdda5a8b4f4efaeb63f9fe47f888",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "fb2dc9ddc693193b51bb897cb7dd16fda0dc2fb40f943eed7895554fa29aa4fc",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3904721020159667,
+          "checkedAt": "2026-12-18T04:57:32.453Z",
+          "recordingId": "apple_music:1728721641",
+          "artist": "G Jones",
+          "song": "Soundtrack to the Machine",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ae/01/ca/ae01ca9a-2af5-b1b2-d61b-e0072362ca9f/mzaf_16322089253203038532.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d4f04130fa8fb17e23388f692c12a0e75a38299be105a4b9b8190185518c4934",
+          "playbackRate": 3
+        },
+        "metadataSha256": "2e8913b1a494cf47675683c9df59fa55df5e3bb97e2ebbe5a0bb536eb89ae149",
+        "anchorRecordingId": "apple_music:1728721639",
+        "anchorArtistName": "G Jones",
+        "anchorTrackName": "Arbiter's Theme"
+      }
+    },
+    {
+      "row": {
+        "style": "experimental_bass",
+        "artist": "G Jones",
+        "song": "Everything All at Once",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/af/34/06/af3406fe-e1c3-d3cc-4d1c-5f6e350151bb/mzaf_5199764558628038990.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d4/fd/74/d4fd74f6-adc4-2b9e-3005-6aa694760238/192641202209_.jpg/600x600bb.jpg",
+        "release_date": "2018-10-26",
+        "duration_sec": "268.16",
+        "artist_genre": "experimental bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/arbiters-theme/1728721306?i=1728721639&uo=4",
+        "source_url": "https://music.apple.com/us/album/everything-all-at-once/1728721306?i=1728721642&uo=4",
+        "recording_id": "apple_music:1728721642",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "experimental_bass",
+        "artist": "G Jones",
+        "song": "Everything All at Once",
+        "recordingUrl": "https://music.apple.com/us/album/everything-all-at-once/1728721306?i=1728721642&uo=4",
+        "recordingId": "apple_music:1728721642",
+        "provider": "apple_music",
+        "appleTrackId": "1728721642",
+        "releaseTitle": "The Ineffable Truth",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/af/34/06/af3406fe-e1c3-d3cc-4d1c-5f6e350151bb/mzaf_5199764558628038990.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/arbiters-theme/1728721306?i=1728721639&uo=4",
+        "evidenceLabel": "The Ineffable Truth",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1728721306",
+        "appleArtistId": "526152",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/everything-all-at-once/1728721306",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "G Jones"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:02:12.005Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/af/34/06/af3406fe-e1c3-d3cc-4d1c-5f6e350151bb/mzaf_5199764558628038990.plus.aac.p.m4a",
+          "sha256": "a9f2b522f4e9d4af4f35f0caa53cf654eb5905f46b110d76b0d290cc5bcdcf30",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "fb2dc9ddc693193b51bb897cb7dd16fda0dc2fb40f943eed7895554fa29aa4fc",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2272536959901568,
+          "checkedAt": "2026-12-18T05:02:12.005Z",
+          "recordingId": "apple_music:1728721642",
+          "artist": "G Jones",
+          "song": "Everything All at Once",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/af/34/06/af3406fe-e1c3-d3cc-4d1c-5f6e350151bb/mzaf_5199764558628038990.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "09550a86feb71e8a3fffb76747bd070fddc734dffc3c48ac0a9384d791aba98c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "2e8913b1a494cf47675683c9df59fa55df5e3bb97e2ebbe5a0bb536eb89ae149",
+        "anchorRecordingId": "apple_music:1728721639",
+        "anchorArtistName": "G Jones",
+        "anchorTrackName": "Arbiter's Theme"
+      }
+    },
+    {
+      "row": {
+        "style": "experimental_bass",
+        "artist": "G Jones",
+        "song": "Time",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/02/50/dc/0250dc68-fb44-5b01-49da-6d64c66d3f8b/mzaf_11650582956595157968.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d4/fd/74/d4fd74f6-adc4-2b9e-3005-6aa694760238/192641202209_.jpg/600x600bb.jpg",
+        "release_date": "2018-08-28",
+        "duration_sec": "369.28",
+        "artist_genre": "experimental bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/arbiters-theme/1728721306?i=1728721639&uo=4",
+        "source_url": "https://music.apple.com/us/album/time/1728721306?i=1728721645&uo=4",
+        "recording_id": "apple_music:1728721645",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "experimental_bass",
+        "artist": "G Jones",
+        "song": "Time",
+        "recordingUrl": "https://music.apple.com/us/album/time/1728721306?i=1728721645&uo=4",
+        "recordingId": "apple_music:1728721645",
+        "provider": "apple_music",
+        "appleTrackId": "1728721645",
+        "releaseTitle": "The Ineffable Truth",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/02/50/dc/0250dc68-fb44-5b01-49da-6d64c66d3f8b/mzaf_11650582956595157968.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/arbiters-theme/1728721306?i=1728721639&uo=4",
+        "evidenceLabel": "The Ineffable Truth",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1728721306",
+        "appleArtistId": "526152",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/time/1728721306",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "G Jones"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:06:20.511Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/02/50/dc/0250dc68-fb44-5b01-49da-6d64c66d3f8b/mzaf_11650582956595157968.plus.aac.p.m4a",
+          "sha256": "e354254f69cb6bd38ddcba023ec913a50d2413bdadbaa3f88deff2ebcbb16bcb",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "fb2dc9ddc693193b51bb897cb7dd16fda0dc2fb40f943eed7895554fa29aa4fc",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.352605336987929,
+          "checkedAt": "2026-12-18T05:06:20.511Z",
+          "recordingId": "apple_music:1728721645",
+          "artist": "G Jones",
+          "song": "Time",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/02/50/dc/0250dc68-fb44-5b01-49da-6d64c66d3f8b/mzaf_11650582956595157968.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "60158b432155962c569406c902cb2b91af543d71efc21c22a7bb5316fd805aab",
+          "playbackRate": 3
+        },
+        "metadataSha256": "2e8913b1a494cf47675683c9df59fa55df5e3bb97e2ebbe5a0bb536eb89ae149",
+        "anchorRecordingId": "apple_music:1728721639",
+        "anchorArtistName": "G Jones",
+        "anchorTrackName": "Arbiter's Theme"
+      }
+    },
+    {
+      "row": {
+        "style": "experimental_bass",
+        "artist": "G Jones",
+        "song": "Iridescent Leaves Floating Downstream",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/19/e0/7d/19e07d33-8278-412b-6df0-1aeb0020d87e/mzaf_17691991839915644173.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d4/fd/74/d4fd74f6-adc4-2b9e-3005-6aa694760238/192641202209_.jpg/600x600bb.jpg",
+        "release_date": "2018-10-26",
+        "duration_sec": "198.747",
+        "artist_genre": "experimental bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/arbiters-theme/1728721306?i=1728721639&uo=4",
+        "source_url": "https://music.apple.com/us/album/iridescent-leaves-floating-downstream/1728721306?i=1728721649&uo=4",
+        "recording_id": "apple_music:1728721649",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "experimental_bass",
+        "artist": "G Jones",
+        "song": "Iridescent Leaves Floating Downstream",
+        "recordingUrl": "https://music.apple.com/us/album/iridescent-leaves-floating-downstream/1728721306?i=1728721649&uo=4",
+        "recordingId": "apple_music:1728721649",
+        "provider": "apple_music",
+        "appleTrackId": "1728721649",
+        "releaseTitle": "The Ineffable Truth",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/19/e0/7d/19e07d33-8278-412b-6df0-1aeb0020d87e/mzaf_17691991839915644173.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/arbiters-theme/1728721306?i=1728721639&uo=4",
+        "evidenceLabel": "The Ineffable Truth",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1728721306",
+        "appleArtistId": "526152",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/iridescent-leaves-floating-downstream/1728721306",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "G Jones"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:10:39.410Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/19/e0/7d/19e07d33-8278-412b-6df0-1aeb0020d87e/mzaf_17691991839915644173.plus.aac.p.m4a",
+          "sha256": "6d4a85ea0f65f8f798c20f0672162d1ea6666561c59bd61524981646ddeeffc3",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "fb2dc9ddc693193b51bb897cb7dd16fda0dc2fb40f943eed7895554fa29aa4fc",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.539122301000286,
+          "checkedAt": "2026-12-18T05:10:39.410Z",
+          "recordingId": "apple_music:1728721649",
+          "artist": "G Jones",
+          "song": "Iridescent Leaves Floating Downstream",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/19/e0/7d/19e07d33-8278-412b-6df0-1aeb0020d87e/mzaf_17691991839915644173.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7e3a24158c6fbd1d6b7868fc5774ed913ef8ceffb7cc2080e6612ba1f090a76a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "2e8913b1a494cf47675683c9df59fa55df5e3bb97e2ebbe5a0bb536eb89ae149",
+        "anchorRecordingId": "apple_music:1728721639",
+        "anchorArtistName": "G Jones",
+        "anchorTrackName": "Arbiter's Theme"
+      }
+    },
+    {
+      "row": {
+        "style": "experimental_bass",
+        "artist": "Phrva",
+        "song": "More",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8b/bb/28/8bbb28cc-0aa7-9b36-724d-86cc78868c91/mzaf_4309730280183903486.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2b/e8/ca/2be8ca32-fcdd-4f77-3835-cc68cf344ec8/198622739153_cover.jpg/600x600bb.jpg",
+        "release_date": "2024-10-30",
+        "duration_sec": "210.857",
+        "artist_genre": "experimental bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/is-it-all/1770286232?i=1770286234&uo=4",
+        "source_url": "https://music.apple.com/us/album/more/1770286232?i=1770286236&uo=4",
+        "recording_id": "apple_music:1770286236",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "experimental_bass",
+        "artist": "Phrva",
+        "song": "More",
+        "recordingUrl": "https://music.apple.com/us/album/more/1770286232?i=1770286236&uo=4",
+        "recordingId": "apple_music:1770286236",
+        "provider": "apple_music",
+        "appleTrackId": "1770286236",
+        "releaseTitle": "Crave - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8b/bb/28/8bbb28cc-0aa7-9b36-724d-86cc78868c91/mzaf_4309730280183903486.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/is-it-all/1770286232?i=1770286234&uo=4",
+        "evidenceLabel": "Crave - Single",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1770286232",
+        "appleArtistId": "1742286359",
+        "applePrimaryGenre": "Dubstep",
+        "metadataUrl": "https://music.apple.com/us/album/more/1770286232",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Phrva"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:57:28.215Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8b/bb/28/8bbb28cc-0aa7-9b36-724d-86cc78868c91/mzaf_4309730280183903486.plus.aac.p.m4a",
+          "sha256": "4572f2774ca6c30964a3ed39a7aaefce7928c43a749c02fc0a1de5c4d4fdc841",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "74f33b23205fae88be30b68729d1ea4759176efb73364ca13adb3b0aff721b0c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2191217999808726,
+          "checkedAt": "2026-12-18T04:57:28.215Z",
+          "recordingId": "apple_music:1770286236",
+          "artist": "Phrva",
+          "song": "More",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8b/bb/28/8bbb28cc-0aa7-9b36-724d-86cc78868c91/mzaf_4309730280183903486.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1da65e1983e38e38c58fe32b0b664f4c4591bd19c502278f2ccb378fc28cdc9c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "0050164e850222c8bda3a3679d4291a90e9dc318502918877dcdcc3448480b19",
+        "anchorRecordingId": "apple_music:1770286234",
+        "anchorArtistName": "Phrva",
+        "anchorTrackName": "Is It All"
+      }
+    },
+    {
+      "row": {
+        "style": "experimental_bass",
+        "artist": "Ippei Nakamura",
+        "song": "Ukigumo",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0a/55/4d/0a554d77-8d83-f351-b234-6788c2ef7999/mzaf_5705038227885374403.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c9/72/03/c9720371-c2de-615f-2643-cf97b81162fb/cover.jpg/600x600bb.jpg",
+        "release_date": "2026-06-17",
+        "duration_sec": "328.708",
+        "artist_genre": "experimental bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/genya/6778106286?i=6778106440&uo=4",
+        "source_url": "https://music.apple.com/us/album/ukigumo/6778106286?i=6778106455&uo=4",
+        "recording_id": "apple_music:6778106455",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "experimental_bass",
+        "artist": "Ippei Nakamura",
+        "song": "Ukigumo",
+        "recordingUrl": "https://music.apple.com/us/album/ukigumo/6778106286?i=6778106455&uo=4",
+        "recordingId": "apple_music:6778106455",
+        "provider": "apple_music",
+        "appleTrackId": "6778106455",
+        "releaseTitle": "Hyou - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0a/55/4d/0a554d77-8d83-f351-b234-6788c2ef7999/mzaf_5705038227885374403.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/genya/6778106286?i=6778106440&uo=4",
+        "evidenceLabel": "Hyou - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6778106286",
+        "appleArtistId": "6778106439",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/us/album/ukigumo/6778106286",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ippei Nakamura"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:57:30.619Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0a/55/4d/0a554d77-8d83-f351-b234-6788c2ef7999/mzaf_5705038227885374403.plus.aac.p.m4a",
+          "sha256": "7831838ec4c9580632c499996949704a377e10f157b0dbc58583007bd77b7f14",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000726,
+            "pcmBytes": 10584256
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "82fd38f8582a447da6b66ad79a7f6d2d71b949e3707ee95bc5ece564ff6825ea",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2590952259895216,
+          "checkedAt": "2026-12-18T04:57:30.619Z",
+          "recordingId": "apple_music:6778106455",
+          "artist": "Ippei Nakamura",
+          "song": "Ukigumo",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0a/55/4d/0a554d77-8d83-f351-b234-6788c2ef7999/mzaf_5705038227885374403.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "699ceb85f4d76df127f0324d0e039b51a0956ff931b5ed15b05950ba93510e9b",
+          "playbackRate": 3
+        },
+        "metadataSha256": "33409c41ce0185e3255d71f5cecec54e8ebb00d6b27131a6a07ce9c40fa9eccc",
+        "anchorRecordingId": "apple_music:6778106440",
+        "anchorArtistName": "Ippei Nakamura",
+        "anchorTrackName": "Genya"
       }
     }
   ],

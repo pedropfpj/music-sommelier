@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "downtempo",
-  "checkedAt": "2026-12-18T03:31:52.191Z",
+  "checkedAt": "2026-12-18T05:19:35.074Z",
   "records": [
     {
       "row": {
@@ -1784,6 +1784,2767 @@
         "anchorRecordingId": "apple_music:1839122436",
         "anchorArtistName": "Caribou",
         "anchorTrackName": "Can't Do Without You (Extended Mix)"
+      }
+    },
+    {
+      "row": {
+        "style": "downtempo",
+        "artist": "Petit Biscuit",
+        "song": "Night Trouble",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/03/24/3c/03243c28-1461-b185-2bbe-1fca59e6e208/mzaf_5902668109679580148.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/10/3e/7a/103e7ad7-5e2a-e450-a27b-9f4b6aac7b31/cover.jpg/600x600bb.jpg",
+        "release_date": "2014-10-26",
+        "duration_sec": "391.257",
+        "artist_genre": "downtempo",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/downtempo-essentials/pl.a5bfd4d1246b4896965b1f8662bfa00a",
+        "source_url": "https://music.apple.com/us/album/night-trouble/1084456354?i=1084456995&uo=4",
+        "recording_id": "apple_music:1084456995",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "downtempo",
+        "artist": "Petit Biscuit",
+        "song": "Night Trouble",
+        "recordingUrl": "https://music.apple.com/us/album/night-trouble/1084456354?i=1084456995&uo=4",
+        "recordingId": "apple_music:1084456995",
+        "provider": "apple_music",
+        "appleTrackId": "1084456995",
+        "releaseTitle": "Night Trouble - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/03/24/3c/03243c28-1461-b185-2bbe-1fca59e6e208/mzaf_5902668109679580148.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/downtempo-essentials/pl.a5bfd4d1246b4896965b1f8662bfa00a",
+        "evidenceLabel": "Apple Music Electronic · Downtempo Essentials · Night Trouble",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1084456354",
+        "appleArtistId": "978442302",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/night-trouble/1084456354",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Petit Biscuit"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:30.915Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/03/24/3c/03243c28-1461-b185-2bbe-1fca59e6e208/mzaf_5902668109679580148.plus.aac.p.m4a",
+          "sha256": "e2d58bb8fac702d5ce4301e1071effbc8d54ec1c4fbdb71fa4ddcf0e6ab91d6f",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b16850c2e4be6ee93b95451e1950ebb4f9476157890aaa8870b021b5aa43ed83",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.358695674023579,
+          "checkedAt": "2026-12-18T04:59:30.915Z",
+          "recordingId": "apple_music:1084456995",
+          "artist": "Petit Biscuit",
+          "song": "Night Trouble",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/03/24/3c/03243c28-1461-b185-2bbe-1fca59e6e208/mzaf_5902668109679580148.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d3c83d395b394f90abe81306e2d7c553f1f460800401ceb4a28d127f33e91c6e",
+          "playbackRate": 3
+        },
+        "metadataSha256": "ef43c7b26e82cb9e1b6dd9a75908240ae1461eb70c2bc0976ffa76424834c90a",
+        "playlist": {
+          "name": "Downtempo Essentials",
+          "position": 22,
+          "url": "https://music.apple.com/us/song/night-trouble/1084456995",
+          "observedAt": "2026-12-18T04:28:04.383Z",
+          "sha256": "0747a0904b7a412f1308664b21eaf1a161b15337f532fe689e241d1cebf972b2"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "downtempo",
+        "artist": "Khruangbin",
+        "song": "Mr. White",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/df/f0/49/dff0499c-814b-03d9-c944-559a1e2a1456/mzaf_6437234044127042976.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/08/d9/24/08d924cf-3f00-268c-c772-58b7f96b5797/5060391090474_cover.jpg/600x600bb.jpg",
+        "release_date": "2015-11-06",
+        "duration_sec": "298.44",
+        "artist_genre": "downtempo",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/downtempo-essentials/pl.a5bfd4d1246b4896965b1f8662bfa00a",
+        "source_url": "https://music.apple.com/us/album/mr-white/1098176465?i=1098176469&uo=4",
+        "recording_id": "apple_music:1098176469",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "downtempo",
+        "artist": "Khruangbin",
+        "song": "Mr. White",
+        "recordingUrl": "https://music.apple.com/us/album/mr-white/1098176465?i=1098176469&uo=4",
+        "recordingId": "apple_music:1098176469",
+        "provider": "apple_music",
+        "appleTrackId": "1098176469",
+        "releaseTitle": "The Universe Smiles Upon You",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/df/f0/49/dff0499c-814b-03d9-c944-559a1e2a1456/mzaf_6437234044127042976.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/downtempo-essentials/pl.a5bfd4d1246b4896965b1f8662bfa00a",
+        "evidenceLabel": "Apple Music Electronic · Downtempo Essentials · Mr. White",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1098176465",
+        "appleArtistId": "478520598",
+        "applePrimaryGenre": "Alternative",
+        "metadataUrl": "https://music.apple.com/us/album/mr-white/1098176465",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Khruangbin"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:21.319Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/df/f0/49/dff0499c-814b-03d9-c944-559a1e2a1456/mzaf_6437234044127042976.plus.aac.p.m4a",
+          "sha256": "f1fd6f7f51790156049c70a462db2231a46b1238a38efbf1d727f9c5927cc441",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000726,
+            "pcmBytes": 10584256
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "92aabc325e86802359996dd1886a7a7963426ce8ad8df5367cad0c3f4a9b7787",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.263484659966995,
+          "checkedAt": "2026-12-18T04:59:21.319Z",
+          "recordingId": "apple_music:1098176469",
+          "artist": "Khruangbin",
+          "song": "Mr. White",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/df/f0/49/dff0499c-814b-03d9-c944-559a1e2a1456/mzaf_6437234044127042976.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5bda2ebbd0c0e949a318180abe26d458cdaa61b8b7bbfee27305e3a021b80bc0",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7371fe5afbbb6157ca58eb1c44dba07e8a8a4441aa49d5e770e2a8ec88d511be",
+        "playlist": {
+          "name": "Downtempo Essentials",
+          "position": 65,
+          "url": "https://music.apple.com/us/song/mr-white/1098176469",
+          "observedAt": "2026-12-18T04:28:04.383Z",
+          "sha256": "0747a0904b7a412f1308664b21eaf1a161b15337f532fe689e241d1cebf972b2"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "downtempo",
+        "artist": "Amon Tobin",
+        "song": "Stoney Street",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7c/d7/99/7cd799f9-0a3b-fe2c-65c8-6dd249a84790/mzaf_5847523731988398319.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/4a/15/eb/4a15eb87-31ba-9c1c-c01f-1fe15b00ac7e/5054429121377.png/600x600bb.jpg",
+        "release_date": "1997-05-19",
+        "duration_sec": "353.427",
+        "artist_genre": "downtempo",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/downtempo-essentials/pl.a5bfd4d1246b4896965b1f8662bfa00a",
+        "source_url": "https://music.apple.com/us/album/stoney-street/1282558028?i=1282558084&uo=4",
+        "recording_id": "apple_music:1282558084",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "downtempo",
+        "artist": "Amon Tobin",
+        "song": "Stoney Street",
+        "recordingUrl": "https://music.apple.com/us/album/stoney-street/1282558028?i=1282558084&uo=4",
+        "recordingId": "apple_music:1282558084",
+        "provider": "apple_music",
+        "appleTrackId": "1282558084",
+        "releaseTitle": "Bricolage",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7c/d7/99/7cd799f9-0a3b-fe2c-65c8-6dd249a84790/mzaf_5847523731988398319.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/downtempo-essentials/pl.a5bfd4d1246b4896965b1f8662bfa00a",
+        "evidenceLabel": "Apple Music Electronic · Downtempo Essentials · Stoney Street",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1282558028",
+        "appleArtistId": "416213737",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/stoney-street/1282558028",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Amon Tobin"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:19.138Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7c/d7/99/7cd799f9-0a3b-fe2c-65c8-6dd249a84790/mzaf_5847523731988398319.plus.aac.p.m4a",
+          "sha256": "5a1768f95c17ea378293f3876e7655e52654c41f28520dd270e2382e5a731c9a",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3f19481eb2a2b4abba44137c8e1ce2b91da57e77f313e3fde974e338b97ae99e",
+          "width": 600,
+          "height": 591,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.376772776006478,
+          "checkedAt": "2026-12-18T04:59:19.138Z",
+          "recordingId": "apple_music:1282558084",
+          "artist": "Amon Tobin",
+          "song": "Stoney Street",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7c/d7/99/7cd799f9-0a3b-fe2c-65c8-6dd249a84790/mzaf_5847523731988398319.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d7c67c1df4c1a9febacfb852a0a53ffc19fd84f6d930ff2fe706ecc42d8f55e1",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7371fe5afbbb6157ca58eb1c44dba07e8a8a4441aa49d5e770e2a8ec88d511be",
+        "playlist": {
+          "name": "Downtempo Essentials",
+          "position": 58,
+          "url": "https://music.apple.com/us/song/stoney-street/1282558084",
+          "observedAt": "2026-12-18T04:28:04.383Z",
+          "sha256": "0747a0904b7a412f1308664b21eaf1a161b15337f532fe689e241d1cebf972b2"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "downtempo",
+        "artist": "The Jazzual Suspects",
+        "song": "Leopold",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c7/c7/b0/c7c7b051-1dda-9e0c-6091-84b907b5b2a0/mzaf_5242831156097248033.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/5a/cc/40/5acc40e7-7a1f-bc85-d2c5-7ca1e2fcb1d1/192641109362_Cover.jpg/600x600bb.jpg",
+        "release_date": "2018-06-22",
+        "duration_sec": "263.523",
+        "artist_genre": "downtempo",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/downtempo-essentials/pl.a5bfd4d1246b4896965b1f8662bfa00a",
+        "source_url": "https://music.apple.com/us/album/leopold/1388726032?i=1388726033&uo=4",
+        "recording_id": "apple_music:1388726033",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "downtempo",
+        "artist": "The Jazzual Suspects",
+        "song": "Leopold",
+        "recordingUrl": "https://music.apple.com/us/album/leopold/1388726032?i=1388726033&uo=4",
+        "recordingId": "apple_music:1388726033",
+        "provider": "apple_music",
+        "appleTrackId": "1388726033",
+        "releaseTitle": "Leopold - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c7/c7/b0/c7c7b051-1dda-9e0c-6091-84b907b5b2a0/mzaf_5242831156097248033.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/downtempo-essentials/pl.a5bfd4d1246b4896965b1f8662bfa00a",
+        "evidenceLabel": "Apple Music Electronic · Downtempo Essentials · Leopold",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1388726032",
+        "appleArtistId": "280234491",
+        "applePrimaryGenre": "Downtempo",
+        "metadataUrl": "https://music.apple.com/us/album/leopold/1388726032",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "The Jazzual Suspects"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:26.094Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c7/c7/b0/c7c7b051-1dda-9e0c-6091-84b907b5b2a0/mzaf_5242831156097248033.plus.aac.p.m4a",
+          "sha256": "caf09da7341c3cdba928709a78600064af1fd3de8023dfe3d720a54fa4852092",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "cb3f88a06087a2f9044f4cdfd6285ff625c5fdd9988d3b9a6a3174eeee50e095",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.265435893002006,
+          "checkedAt": "2026-12-18T04:59:26.094Z",
+          "recordingId": "apple_music:1388726033",
+          "artist": "The Jazzual Suspects",
+          "song": "Leopold",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c7/c7/b0/c7c7b051-1dda-9e0c-6091-84b907b5b2a0/mzaf_5242831156097248033.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0fdaa5d26a6aecd17681a5baff75339d39803a19e7ee1a9ff98e2314d76480bf",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7371fe5afbbb6157ca58eb1c44dba07e8a8a4441aa49d5e770e2a8ec88d511be",
+        "playlist": {
+          "name": "Downtempo Essentials",
+          "position": 90,
+          "url": "https://music.apple.com/us/song/leopold/1388726033",
+          "observedAt": "2026-12-18T04:28:04.383Z",
+          "sha256": "0747a0904b7a412f1308664b21eaf1a161b15337f532fe689e241d1cebf972b2"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "downtempo",
+        "artist": "Peace Orchestra",
+        "song": "The Man, Pt. 1",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d0/2d/a1/d02da175-86ba-b550-369b-d3daec991bec/mzaf_3181228623804352642.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/d9/23/de/d923de79-8ff1-3130-b603-64c134a334de/800271005823_cover.jpg/600x600bb.jpg",
+        "release_date": "1999-08-16",
+        "duration_sec": "285.12",
+        "artist_genre": "downtempo",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/downtempo-essentials/pl.a5bfd4d1246b4896965b1f8662bfa00a",
+        "source_url": "https://music.apple.com/us/album/the-man-pt-1/1445991287?i=1445991288&uo=4",
+        "recording_id": "apple_music:1445991288",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "downtempo",
+        "artist": "Peace Orchestra",
+        "song": "The Man, Pt. 1",
+        "recordingUrl": "https://music.apple.com/us/album/the-man-pt-1/1445991287?i=1445991288&uo=4",
+        "recordingId": "apple_music:1445991288",
+        "provider": "apple_music",
+        "appleTrackId": "1445991288",
+        "releaseTitle": "Peace Orchestra",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d0/2d/a1/d02da175-86ba-b550-369b-d3daec991bec/mzaf_3181228623804352642.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/downtempo-essentials/pl.a5bfd4d1246b4896965b1f8662bfa00a",
+        "evidenceLabel": "Apple Music Electronic · Downtempo Essentials · The Man, Pt. 1",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1445991287",
+        "appleArtistId": "3540770",
+        "applePrimaryGenre": "Jazz",
+        "metadataUrl": "https://music.apple.com/us/album/the-man-pt-1/1445991287",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Peace Orchestra"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:24.251Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d0/2d/a1/d02da175-86ba-b550-369b-d3daec991bec/mzaf_3181228623804352642.plus.aac.p.m4a",
+          "sha256": "1ed830f29bf28f03c0ecbfacae155a42e490f1d3c4150c683673e67a75faa992",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2075a970dcdb900502cc77dbacf9e8f78f2e9e50672ef8bd0212e0b8cb0cbf36",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3580689560008503,
+          "checkedAt": "2026-12-18T04:59:24.251Z",
+          "recordingId": "apple_music:1445991288",
+          "artist": "Peace Orchestra",
+          "song": "The Man, Pt. 1",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d0/2d/a1/d02da175-86ba-b550-369b-d3daec991bec/mzaf_3181228623804352642.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "893318142818612b682ffa07a1bda5e670933aa1c0b984d5687030c66c03c309",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7371fe5afbbb6157ca58eb1c44dba07e8a8a4441aa49d5e770e2a8ec88d511be",
+        "playlist": {
+          "name": "Downtempo Essentials",
+          "position": 77,
+          "url": "https://music.apple.com/us/song/the-man-pt-1/1445991288",
+          "observedAt": "2026-12-18T04:28:04.383Z",
+          "sha256": "0747a0904b7a412f1308664b21eaf1a161b15337f532fe689e241d1cebf972b2"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "downtempo",
+        "artist": "The Dining Rooms",
+        "song": "Pure & Easy",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9c/2b/d7/9c2bd7a9-6a6f-6229-8525-3115a669b3b9/mzaf_2893897759333298041.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/7c/44/37/mzi.vcrpnqoq.jpg/600x600bb.jpg",
+        "release_date": "2001-05-10",
+        "duration_sec": "276.333",
+        "artist_genre": "downtempo",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/downtempo-essentials/pl.a5bfd4d1246b4896965b1f8662bfa00a",
+        "source_url": "https://music.apple.com/us/album/pure-easy/152646441?i=152646461&uo=4",
+        "recording_id": "apple_music:152646461",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "downtempo",
+        "artist": "The Dining Rooms",
+        "song": "Pure & Easy",
+        "recordingUrl": "https://music.apple.com/us/album/pure-easy/152646441?i=152646461&uo=4",
+        "recordingId": "apple_music:152646461",
+        "provider": "apple_music",
+        "appleTrackId": "152646461",
+        "releaseTitle": "Numero Deux",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9c/2b/d7/9c2bd7a9-6a6f-6229-8525-3115a669b3b9/mzaf_2893897759333298041.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/downtempo-essentials/pl.a5bfd4d1246b4896965b1f8662bfa00a",
+        "evidenceLabel": "Apple Music Electronic · Downtempo Essentials · Pure & Easy",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "152646441",
+        "appleArtistId": "5184741",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/pure-easy/152646441",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "The Dining Rooms"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:21.971Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9c/2b/d7/9c2bd7a9-6a6f-6229-8525-3115a669b3b9/mzaf_2893897759333298041.plus.aac.p.m4a",
+          "sha256": "ef7033b374a837b59fd950aa968d1b61d0337e752132a52c3fb18d5765ec0a7d",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.004989,
+            "pcmBytes": 10585760
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "21b91e545988904ff7e428c139d2d77d5bd3f24470f54b5de6a96c3888df71ab",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.149710927012642,
+          "checkedAt": "2026-12-18T04:59:21.971Z",
+          "recordingId": "apple_music:152646461",
+          "artist": "The Dining Rooms",
+          "song": "Pure & Easy",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9c/2b/d7/9c2bd7a9-6a6f-6229-8525-3115a669b3b9/mzaf_2893897759333298041.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8a1e40838363b5d85e8f73b280847f302ca7baacd74854a3625e42e497c5c798",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7371fe5afbbb6157ca58eb1c44dba07e8a8a4441aa49d5e770e2a8ec88d511be",
+        "playlist": {
+          "name": "Downtempo Essentials",
+          "position": 71,
+          "url": "https://music.apple.com/us/song/pure-easy/152646461",
+          "observedAt": "2026-12-18T04:28:04.383Z",
+          "sha256": "0747a0904b7a412f1308664b21eaf1a161b15337f532fe689e241d1cebf972b2"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "downtempo",
+        "artist": "Deejay Theory",
+        "song": "Dawn Patrol",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c7/3e/19/c73e19f8-5ad6-c965-ecd7-8f990c86b320/mzaf_12113873436424090907.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/2f/e9/28/2fe928ca-64a2-e18a-69d4-8c9182a03b39/artwork.jpg/600x600bb.jpg",
+        "release_date": "2024-02-23",
+        "duration_sec": "284.651",
+        "artist_genre": "downtempo",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/downtempo-essentials/pl.a5bfd4d1246b4896965b1f8662bfa00a",
+        "source_url": "https://music.apple.com/us/album/dawn-patrol/1728807436?i=1728807737&uo=4",
+        "recording_id": "apple_music:1728807737",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "downtempo",
+        "artist": "Deejay Theory",
+        "song": "Dawn Patrol",
+        "recordingUrl": "https://music.apple.com/us/album/dawn-patrol/1728807436?i=1728807737&uo=4",
+        "recordingId": "apple_music:1728807737",
+        "provider": "apple_music",
+        "appleTrackId": "1728807737",
+        "releaseTitle": "Dawn Patrol - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c7/3e/19/c73e19f8-5ad6-c965-ecd7-8f990c86b320/mzaf_12113873436424090907.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/downtempo-essentials/pl.a5bfd4d1246b4896965b1f8662bfa00a",
+        "evidenceLabel": "Apple Music Electronic · Downtempo Essentials · Dawn Patrol",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1728807436",
+        "appleArtistId": "596176227",
+        "applePrimaryGenre": "R&B/Soul",
+        "metadataUrl": "https://music.apple.com/us/album/dawn-patrol/1728807436",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Deejay Theory"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:25.340Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c7/3e/19/c73e19f8-5ad6-c965-ecd7-8f990c86b320/mzaf_12113873436424090907.plus.aac.p.m4a",
+          "sha256": "ff0fae3a2f1391013e89efa31cf07e2348d0c89fef34ae94cc880a6cdfaa1c5f",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.001995,
+            "pcmBytes": 10584704
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9d49364a2d782a84a8c3429ffe2c03ad3ba771be75b241cb9bfda3d2fa8ada5c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.300854297029237,
+          "checkedAt": "2026-12-18T04:59:25.340Z",
+          "recordingId": "apple_music:1728807737",
+          "artist": "Deejay Theory",
+          "song": "Dawn Patrol",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c7/3e/19/c73e19f8-5ad6-c965-ecd7-8f990c86b320/mzaf_12113873436424090907.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "286abe890b9cad5be640c25cec6554d6d81b00c224c35be3cde8f646a59fc648",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7371fe5afbbb6157ca58eb1c44dba07e8a8a4441aa49d5e770e2a8ec88d511be",
+        "playlist": {
+          "name": "Downtempo Essentials",
+          "position": 89,
+          "url": "https://music.apple.com/us/song/dawn-patrol/1728807737",
+          "observedAt": "2026-12-18T04:28:04.383Z",
+          "sha256": "0747a0904b7a412f1308664b21eaf1a161b15337f532fe689e241d1cebf972b2"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "downtempo",
+        "artist": "Mindchatter",
+        "song": "Glide",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/28/6f/be/286fbe0e-c95e-f7c5-19c1-95e28ebee8ec/mzaf_17319796473876213028.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/01/be/cf/01becf41-7eea-2e33-1c56-c10c481bf5d1/196779283741.png/600x600bb.jpg",
+        "release_date": "2022-04-08",
+        "duration_sec": "232.412",
+        "artist_genre": "downtempo",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/its-ok-its-not-ok/1766270763?i=1766270766&uo=4",
+        "source_url": "https://music.apple.com/us/album/glide/1766270763?i=1766270767&uo=4",
+        "recording_id": "apple_music:1766270767",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "downtempo",
+        "artist": "Mindchatter",
+        "song": "Glide",
+        "recordingUrl": "https://music.apple.com/us/album/glide/1766270763?i=1766270767&uo=4",
+        "recordingId": "apple_music:1766270767",
+        "provider": "apple_music",
+        "appleTrackId": "1766270767",
+        "releaseTitle": "Dream Soup",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/28/6f/be/286fbe0e-c95e-f7c5-19c1-95e28ebee8ec/mzaf_17319796473876213028.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/its-ok-its-not-ok/1766270763?i=1766270766&uo=4",
+        "evidenceLabel": "Dream Soup",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1766270763",
+        "appleArtistId": "1448296984",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/glide/1766270763",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Mindchatter"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:00:17.803Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/28/6f/be/286fbe0e-c95e-f7c5-19c1-95e28ebee8ec/mzaf_17319796473876213028.plus.aac.p.m4a",
+          "sha256": "50f3f6594f845a5f61159a84226885061904a0cbf75640104914d792b3588f90",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8512b99bd2af8a82f1c9184f793c80cdcc377fc35c3b20d628ec2d624008513f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3870459420125645,
+          "checkedAt": "2026-12-18T05:00:17.803Z",
+          "recordingId": "apple_music:1766270767",
+          "artist": "Mindchatter",
+          "song": "Glide",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/28/6f/be/286fbe0e-c95e-f7c5-19c1-95e28ebee8ec/mzaf_17319796473876213028.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9db3d67acc0be5af087212592a6cd491268dc58acaadae7f5f930c9336109eaf",
+          "playbackRate": 3
+        },
+        "metadataSha256": "59acf39c4b10f044a86c0fafa72448139482e74611601d0f0cba24763caec33a",
+        "anchorRecordingId": "apple_music:1766270766",
+        "anchorArtistName": "Mindchatter",
+        "anchorTrackName": "It's Ok (it's Not Ok)"
+      }
+    },
+    {
+      "row": {
+        "style": "downtempo",
+        "artist": "Mindchatter",
+        "song": "Inch off the Earth",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c9/0e/55/c90e55e2-4ac8-264f-e8a9-427b7f16058b/mzaf_8480230443743831181.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/01/be/cf/01becf41-7eea-2e33-1c56-c10c481bf5d1/196779283741.png/600x600bb.jpg",
+        "release_date": "2021-11-05",
+        "duration_sec": "171.181",
+        "artist_genre": "downtempo",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/its-ok-its-not-ok/1766270763?i=1766270766&uo=4",
+        "source_url": "https://music.apple.com/us/album/inch-off-the-earth/1766270763?i=1766270768&uo=4",
+        "recording_id": "apple_music:1766270768",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "downtempo",
+        "artist": "Mindchatter",
+        "song": "Inch off the Earth",
+        "recordingUrl": "https://music.apple.com/us/album/inch-off-the-earth/1766270763?i=1766270768&uo=4",
+        "recordingId": "apple_music:1766270768",
+        "provider": "apple_music",
+        "appleTrackId": "1766270768",
+        "releaseTitle": "Dream Soup",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c9/0e/55/c90e55e2-4ac8-264f-e8a9-427b7f16058b/mzaf_8480230443743831181.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/its-ok-its-not-ok/1766270763?i=1766270766&uo=4",
+        "evidenceLabel": "Dream Soup",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1766270763",
+        "appleArtistId": "1448296984",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/inch-off-the-earth/1766270763",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Mindchatter"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:04:15.103Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c9/0e/55/c90e55e2-4ac8-264f-e8a9-427b7f16058b/mzaf_8480230443743831181.plus.aac.p.m4a",
+          "sha256": "7f220f9fda459b2959396dbbc31c9ad5625c0d72f87308498a5f7fdc6c3ad35a",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8512b99bd2af8a82f1c9184f793c80cdcc377fc35c3b20d628ec2d624008513f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.337301141030036,
+          "checkedAt": "2026-12-18T05:04:15.103Z",
+          "recordingId": "apple_music:1766270768",
+          "artist": "Mindchatter",
+          "song": "Inch off the Earth",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c9/0e/55/c90e55e2-4ac8-264f-e8a9-427b7f16058b/mzaf_8480230443743831181.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "73b5b834654a9371156e41f1eafe3d6f0bf2051ae570bd09fb274eb27624d3bb",
+          "playbackRate": 3
+        },
+        "metadataSha256": "59acf39c4b10f044a86c0fafa72448139482e74611601d0f0cba24763caec33a",
+        "anchorRecordingId": "apple_music:1766270766",
+        "anchorArtistName": "Mindchatter",
+        "anchorTrackName": "It's Ok (it's Not Ok)"
+      }
+    },
+    {
+      "row": {
+        "style": "downtempo",
+        "artist": "Mindchatter",
+        "song": "Answer Me",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/25/49/eb/2549eb1d-9ae0-cddd-fbc5-a5807e044fd7/mzaf_13954280528199099003.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/01/be/cf/01becf41-7eea-2e33-1c56-c10c481bf5d1/196779283741.png/600x600bb.jpg",
+        "release_date": "2021-10-08",
+        "duration_sec": "194.939",
+        "artist_genre": "downtempo",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/its-ok-its-not-ok/1766270763?i=1766270766&uo=4",
+        "source_url": "https://music.apple.com/us/album/answer-me/1766270763?i=1766270769&uo=4",
+        "recording_id": "apple_music:1766270769",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "downtempo",
+        "artist": "Mindchatter",
+        "song": "Answer Me",
+        "recordingUrl": "https://music.apple.com/us/album/answer-me/1766270763?i=1766270769&uo=4",
+        "recordingId": "apple_music:1766270769",
+        "provider": "apple_music",
+        "appleTrackId": "1766270769",
+        "releaseTitle": "Dream Soup",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/25/49/eb/2549eb1d-9ae0-cddd-fbc5-a5807e044fd7/mzaf_13954280528199099003.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/its-ok-its-not-ok/1766270763?i=1766270766&uo=4",
+        "evidenceLabel": "Dream Soup",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1766270763",
+        "appleArtistId": "1448296984",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/answer-me/1766270763",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Mindchatter"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:14:25.525Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/25/49/eb/2549eb1d-9ae0-cddd-fbc5-a5807e044fd7/mzaf_13954280528199099003.plus.aac.p.m4a",
+          "sha256": "31dec4da3279e402c61e97e65d97ad7285e39331d3b2f9e0d39a6aa9d8c8c5de",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8512b99bd2af8a82f1c9184f793c80cdcc377fc35c3b20d628ec2d624008513f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1894160959786353,
+          "checkedAt": "2026-12-18T05:14:25.525Z",
+          "recordingId": "apple_music:1766270769",
+          "artist": "Mindchatter",
+          "song": "Answer Me",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/25/49/eb/2549eb1d-9ae0-cddd-fbc5-a5807e044fd7/mzaf_13954280528199099003.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "08702d34df5e57218a6bbe85637c923a3d2b41debf53ff5c32e09520f3370d75",
+          "playbackRate": 3
+        },
+        "metadataSha256": "59acf39c4b10f044a86c0fafa72448139482e74611601d0f0cba24763caec33a",
+        "anchorRecordingId": "apple_music:1766270766",
+        "anchorArtistName": "Mindchatter",
+        "anchorTrackName": "It's Ok (it's Not Ok)"
+      }
+    },
+    {
+      "row": {
+        "style": "downtempo",
+        "artist": "Mindchatter",
+        "song": "Here I Go Again",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4c/cd/43/4ccd4355-9bff-3cb1-0188-20ccba1d5326/mzaf_15922099223271093355.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/01/be/cf/01becf41-7eea-2e33-1c56-c10c481bf5d1/196779283741.png/600x600bb.jpg",
+        "release_date": "2021-07-23",
+        "duration_sec": "220.325",
+        "artist_genre": "downtempo",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/its-ok-its-not-ok/1766270763?i=1766270766&uo=4",
+        "source_url": "https://music.apple.com/us/album/here-i-go-again/1766270763?i=1766270770&uo=4",
+        "recording_id": "apple_music:1766270770",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "downtempo",
+        "artist": "Mindchatter",
+        "song": "Here I Go Again",
+        "recordingUrl": "https://music.apple.com/us/album/here-i-go-again/1766270763?i=1766270770&uo=4",
+        "recordingId": "apple_music:1766270770",
+        "provider": "apple_music",
+        "appleTrackId": "1766270770",
+        "releaseTitle": "Dream Soup",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4c/cd/43/4ccd4355-9bff-3cb1-0188-20ccba1d5326/mzaf_15922099223271093355.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/its-ok-its-not-ok/1766270763?i=1766270766&uo=4",
+        "evidenceLabel": "Dream Soup",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1766270763",
+        "appleArtistId": "1448296984",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/here-i-go-again/1766270763",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Mindchatter"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:16:04.802Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4c/cd/43/4ccd4355-9bff-3cb1-0188-20ccba1d5326/mzaf_15922099223271093355.plus.aac.p.m4a",
+          "sha256": "ad79af98a4030727c086a377aca9f6f9a5f9eb46991fa7eaf578b0bce57c856f",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8512b99bd2af8a82f1c9184f793c80cdcc377fc35c3b20d628ec2d624008513f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3037864999936892,
+          "checkedAt": "2026-12-18T05:16:04.802Z",
+          "recordingId": "apple_music:1766270770",
+          "artist": "Mindchatter",
+          "song": "Here I Go Again",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4c/cd/43/4ccd4355-9bff-3cb1-0188-20ccba1d5326/mzaf_15922099223271093355.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e3709955b7af0f5e428bc80eb5d78cbb87496793c128f6988715a19f3d85c47d",
+          "playbackRate": 3
+        },
+        "metadataSha256": "59acf39c4b10f044a86c0fafa72448139482e74611601d0f0cba24763caec33a",
+        "anchorRecordingId": "apple_music:1766270766",
+        "anchorArtistName": "Mindchatter",
+        "anchorTrackName": "It's Ok (it's Not Ok)"
+      }
+    },
+    {
+      "row": {
+        "style": "downtempo",
+        "artist": "Mindchatter",
+        "song": "Math",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e3/46/67/e346671f-d58e-7bdc-151d-30c702a41cec/mzaf_7787875621803717907.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/01/be/cf/01becf41-7eea-2e33-1c56-c10c481bf5d1/196779283741.png/600x600bb.jpg",
+        "release_date": "2022-03-25",
+        "duration_sec": "213.008",
+        "artist_genre": "downtempo",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/its-ok-its-not-ok/1766270763?i=1766270766&uo=4",
+        "source_url": "https://music.apple.com/us/album/math/1766270763?i=1766270771&uo=4",
+        "recording_id": "apple_music:1766270771",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "downtempo",
+        "artist": "Mindchatter",
+        "song": "Math",
+        "recordingUrl": "https://music.apple.com/us/album/math/1766270763?i=1766270771&uo=4",
+        "recordingId": "apple_music:1766270771",
+        "provider": "apple_music",
+        "appleTrackId": "1766270771",
+        "releaseTitle": "Dream Soup",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e3/46/67/e346671f-d58e-7bdc-151d-30c702a41cec/mzaf_7787875621803717907.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/its-ok-its-not-ok/1766270763?i=1766270766&uo=4",
+        "evidenceLabel": "Dream Soup",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1766270763",
+        "appleArtistId": "1448296984",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/math/1766270763",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Mindchatter"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:19:35.074Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e3/46/67/e346671f-d58e-7bdc-151d-30c702a41cec/mzaf_7787875621803717907.plus.aac.p.m4a",
+          "sha256": "e39c87c63a99452c21ff67f0652f410c642a04c4c00f19b362a0fa30e54171be",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8512b99bd2af8a82f1c9184f793c80cdcc377fc35c3b20d628ec2d624008513f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2911008970245357,
+          "checkedAt": "2026-12-18T05:19:35.074Z",
+          "recordingId": "apple_music:1766270771",
+          "artist": "Mindchatter",
+          "song": "Math",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e3/46/67/e346671f-d58e-7bdc-151d-30c702a41cec/mzaf_7787875621803717907.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "547d1585f25a77ae14e8838f4004cf8ca93568f7309761bb6fa09c43faeaeae9",
+          "playbackRate": 3
+        },
+        "metadataSha256": "59acf39c4b10f044a86c0fafa72448139482e74611601d0f0cba24763caec33a",
+        "anchorRecordingId": "apple_music:1766270766",
+        "anchorArtistName": "Mindchatter",
+        "anchorTrackName": "It's Ok (it's Not Ok)"
+      }
+    },
+    {
+      "row": {
+        "style": "downtempo",
+        "artist": "Mindchatter",
+        "song": "Choose a Side",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/db/81/44/db8144d1-f47a-291f-507c-145587cfc5de/mzaf_9330978030142892867.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/86/8c/32/868c3275-2989-e1f7-248a-6aa482597528/195597280734.png/600x600bb.jpg",
+        "release_date": "2020-10-21",
+        "duration_sec": "235.5",
+        "artist_genre": "downtempo",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/scared-to-go-home/1767145668?i=1767145821&uo=4",
+        "source_url": "https://music.apple.com/us/album/choose-a-side/1767145668?i=1767145820&uo=4",
+        "recording_id": "apple_music:1767145820",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "downtempo",
+        "artist": "Mindchatter",
+        "song": "Choose a Side",
+        "recordingUrl": "https://music.apple.com/us/album/choose-a-side/1767145668?i=1767145820&uo=4",
+        "recordingId": "apple_music:1767145820",
+        "provider": "apple_music",
+        "appleTrackId": "1767145820",
+        "releaseTitle": "Imaginary Audience",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/db/81/44/db8144d1-f47a-291f-507c-145587cfc5de/mzaf_9330978030142892867.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/scared-to-go-home/1767145668?i=1767145821&uo=4",
+        "evidenceLabel": "Imaginary Audience",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1767145668",
+        "appleArtistId": "1448296984",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/choose-a-side/1767145668",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Mindchatter"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:31:21.432Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/db/81/44/db8144d1-f47a-291f-507c-145587cfc5de/mzaf_9330978030142892867.plus.aac.p.m4a",
+          "sha256": "719f9a3273afb5f5478c1fa1a82e58f3bbfb022f3252f201975b20496adf3502",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ccd1f356aa83b8848aed090775fa848145dab87ac4c60c1bbded9fa3c1e63161",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2840322260044545,
+          "checkedAt": "2026-12-18T04:31:21.432Z",
+          "recordingId": "apple_music:1767145820",
+          "artist": "Mindchatter",
+          "song": "Choose a Side",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/db/81/44/db8144d1-f47a-291f-507c-145587cfc5de/mzaf_9330978030142892867.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ace878897d8b5cd6551b099b6bfa7b436a25efdca86bdce47413d2e3860c45b5",
+          "playbackRate": 3
+        },
+        "metadataSha256": "59acf39c4b10f044a86c0fafa72448139482e74611601d0f0cba24763caec33a",
+        "anchorRecordingId": "apple_music:1767145821",
+        "anchorArtistName": "Mindchatter",
+        "anchorTrackName": "Scared to Go Home"
+      }
+    },
+    {
+      "row": {
+        "style": "downtempo",
+        "artist": "Mindchatter",
+        "song": "Paradise",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/29/fe/74/29fe74de-a883-81f6-5677-2cf7d44fc04e/mzaf_15751720886468829304.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/86/8c/32/868c3275-2989-e1f7-248a-6aa482597528/195597280734.png/600x600bb.jpg",
+        "release_date": "2020-10-21",
+        "duration_sec": "211.944",
+        "artist_genre": "downtempo",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/scared-to-go-home/1767145668?i=1767145821&uo=4",
+        "source_url": "https://music.apple.com/us/album/paradise/1767145668?i=1767145822&uo=4",
+        "recording_id": "apple_music:1767145822",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "downtempo",
+        "artist": "Mindchatter",
+        "song": "Paradise",
+        "recordingUrl": "https://music.apple.com/us/album/paradise/1767145668?i=1767145822&uo=4",
+        "recordingId": "apple_music:1767145822",
+        "provider": "apple_music",
+        "appleTrackId": "1767145822",
+        "releaseTitle": "Imaginary Audience",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/29/fe/74/29fe74de-a883-81f6-5677-2cf7d44fc04e/mzaf_15751720886468829304.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/scared-to-go-home/1767145668?i=1767145821&uo=4",
+        "evidenceLabel": "Imaginary Audience",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1767145668",
+        "appleArtistId": "1448296984",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/paradise/1767145668",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Mindchatter"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:07:54.183Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/29/fe/74/29fe74de-a883-81f6-5677-2cf7d44fc04e/mzaf_15751720886468829304.plus.aac.p.m4a",
+          "sha256": "4b1b24b7c78b5e1cb7996d7008712887ee37f138948bfafb707c34886e84f7f1",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ccd1f356aa83b8848aed090775fa848145dab87ac4c60c1bbded9fa3c1e63161",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.338932735973922,
+          "checkedAt": "2026-12-18T05:07:54.183Z",
+          "recordingId": "apple_music:1767145822",
+          "artist": "Mindchatter",
+          "song": "Paradise",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/29/fe/74/29fe74de-a883-81f6-5677-2cf7d44fc04e/mzaf_15751720886468829304.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "bfddd3c87d227edc4a8271735d54f50afd9dcdf830d24c8b0a05d6c652e732bd",
+          "playbackRate": 3
+        },
+        "metadataSha256": "59acf39c4b10f044a86c0fafa72448139482e74611601d0f0cba24763caec33a",
+        "anchorRecordingId": "apple_music:1767145821",
+        "anchorArtistName": "Mindchatter",
+        "anchorTrackName": "Scared to Go Home"
+      }
+    },
+    {
+      "row": {
+        "style": "downtempo",
+        "artist": "Mindchatter",
+        "song": "Night Goggles",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5d/d9/c7/5dd9c7b6-21af-924e-a9c0-47fa9c4c04d0/mzaf_17176502055720624930.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/86/8c/32/868c3275-2989-e1f7-248a-6aa482597528/195597280734.png/600x600bb.jpg",
+        "release_date": "2020-07-08",
+        "duration_sec": "221.887",
+        "artist_genre": "downtempo",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/scared-to-go-home/1767145668?i=1767145821&uo=4",
+        "source_url": "https://music.apple.com/us/album/night-goggles/1767145668?i=1767145823&uo=4",
+        "recording_id": "apple_music:1767145823",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "downtempo",
+        "artist": "Mindchatter",
+        "song": "Night Goggles",
+        "recordingUrl": "https://music.apple.com/us/album/night-goggles/1767145668?i=1767145823&uo=4",
+        "recordingId": "apple_music:1767145823",
+        "provider": "apple_music",
+        "appleTrackId": "1767145823",
+        "releaseTitle": "Imaginary Audience",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5d/d9/c7/5dd9c7b6-21af-924e-a9c0-47fa9c4c04d0/mzaf_17176502055720624930.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/scared-to-go-home/1767145668?i=1767145821&uo=4",
+        "evidenceLabel": "Imaginary Audience",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1767145668",
+        "appleArtistId": "1448296984",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/night-goggles/1767145668",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Mindchatter"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:12:23.157Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5d/d9/c7/5dd9c7b6-21af-924e-a9c0-47fa9c4c04d0/mzaf_17176502055720624930.plus.aac.p.m4a",
+          "sha256": "b64096ae0b617c5aa908ca01381cefc935a88ed6b7a0b2c3b25a51112914174f",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ccd1f356aa83b8848aed090775fa848145dab87ac4c60c1bbded9fa3c1e63161",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.8019379770327397,
+          "checkedAt": "2026-12-18T05:12:23.157Z",
+          "recordingId": "apple_music:1767145823",
+          "artist": "Mindchatter",
+          "song": "Night Goggles",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5d/d9/c7/5dd9c7b6-21af-924e-a9c0-47fa9c4c04d0/mzaf_17176502055720624930.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a07be37b41e610fa160707388cb126c6204f227e52da7eb2a5f6c2dfe794ee61",
+          "playbackRate": 3
+        },
+        "metadataSha256": "59acf39c4b10f044a86c0fafa72448139482e74611601d0f0cba24763caec33a",
+        "anchorRecordingId": "apple_music:1767145821",
+        "anchorArtistName": "Mindchatter",
+        "anchorTrackName": "Scared to Go Home"
+      }
+    },
+    {
+      "row": {
+        "style": "downtempo",
+        "artist": "Mindchatter",
+        "song": "Who's Gonna Stop Us Now",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c7/56/ca/c756cac3-6501-b00e-709f-4d4c0a66072c/mzaf_11584138260043275842.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/86/8c/32/868c3275-2989-e1f7-248a-6aa482597528/195597280734.png/600x600bb.jpg",
+        "release_date": "2020-10-21",
+        "duration_sec": "160.332",
+        "artist_genre": "downtempo",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/scared-to-go-home/1767145668?i=1767145821&uo=4",
+        "source_url": "https://music.apple.com/us/album/whos-gonna-stop-us-now/1767145668?i=1767145824&uo=4",
+        "recording_id": "apple_music:1767145824",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "downtempo",
+        "artist": "Mindchatter",
+        "song": "Who's Gonna Stop Us Now",
+        "recordingUrl": "https://music.apple.com/us/album/whos-gonna-stop-us-now/1767145668?i=1767145824&uo=4",
+        "recordingId": "apple_music:1767145824",
+        "provider": "apple_music",
+        "appleTrackId": "1767145824",
+        "releaseTitle": "Imaginary Audience",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c7/56/ca/c756cac3-6501-b00e-709f-4d4c0a66072c/mzaf_11584138260043275842.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/scared-to-go-home/1767145668?i=1767145821&uo=4",
+        "evidenceLabel": "Imaginary Audience",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1767145668",
+        "appleArtistId": "1448296984",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/whos-gonna-stop-us-now/1767145668",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Mindchatter"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:17:31.607Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c7/56/ca/c756cac3-6501-b00e-709f-4d4c0a66072c/mzaf_11584138260043275842.plus.aac.p.m4a",
+          "sha256": "b385cdc0346fe5f74f417040a5f5223c5a578b0eb4685c2d284ec58cba3776eb",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ccd1f356aa83b8848aed090775fa848145dab87ac4c60c1bbded9fa3c1e63161",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.406269670036005,
+          "checkedAt": "2026-12-18T05:17:31.607Z",
+          "recordingId": "apple_music:1767145824",
+          "artist": "Mindchatter",
+          "song": "Who's Gonna Stop Us Now",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c7/56/ca/c756cac3-6501-b00e-709f-4d4c0a66072c/mzaf_11584138260043275842.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "28a81a4968dbb631d5713fe15f02c46b98fc0221cfa0216e6b0a23dae51f3be6",
+          "playbackRate": 3
+        },
+        "metadataSha256": "59acf39c4b10f044a86c0fafa72448139482e74611601d0f0cba24763caec33a",
+        "anchorRecordingId": "apple_music:1767145821",
+        "anchorArtistName": "Mindchatter",
+        "anchorTrackName": "Scared to Go Home"
+      }
+    },
+    {
+      "row": {
+        "style": "downtempo",
+        "artist": "Mindchatter",
+        "song": "It's Been You",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e4/b3/b5/e4b3b5e1-0baa-afd5-0bfe-00003e4b84b1/mzaf_9078427052426225314.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/86/8c/32/868c3275-2989-e1f7-248a-6aa482597528/195597280734.png/600x600bb.jpg",
+        "release_date": "2020-10-21",
+        "duration_sec": "193.956",
+        "artist_genre": "downtempo",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/scared-to-go-home/1767145668?i=1767145821&uo=4",
+        "source_url": "https://music.apple.com/us/album/its-been-you/1767145668?i=1767145825&uo=4",
+        "recording_id": "apple_music:1767145825",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "downtempo",
+        "artist": "Mindchatter",
+        "song": "It's Been You",
+        "recordingUrl": "https://music.apple.com/us/album/its-been-you/1767145668?i=1767145825&uo=4",
+        "recordingId": "apple_music:1767145825",
+        "provider": "apple_music",
+        "appleTrackId": "1767145825",
+        "releaseTitle": "Imaginary Audience",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e4/b3/b5/e4b3b5e1-0baa-afd5-0bfe-00003e4b84b1/mzaf_9078427052426225314.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/scared-to-go-home/1767145668?i=1767145821&uo=4",
+        "evidenceLabel": "Imaginary Audience",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1767145668",
+        "appleArtistId": "1448296984",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/its-been-you/1767145668",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Mindchatter"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:18:41.225Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e4/b3/b5/e4b3b5e1-0baa-afd5-0bfe-00003e4b84b1/mzaf_9078427052426225314.plus.aac.p.m4a",
+          "sha256": "3787875929986f77e9af725ba8b440bb16255e2bc441e04a4720b65cf917695a",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ccd1f356aa83b8848aed090775fa848145dab87ac4c60c1bbded9fa3c1e63161",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2276788809909243,
+          "checkedAt": "2026-12-18T05:18:41.225Z",
+          "recordingId": "apple_music:1767145825",
+          "artist": "Mindchatter",
+          "song": "It's Been You",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e4/b3/b5/e4b3b5e1-0baa-afd5-0bfe-00003e4b84b1/mzaf_9078427052426225314.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "22c2acfbefeed42f6c544bade11aa4edb0fa5a1fecc86d588389f4a52bacbe2c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "59acf39c4b10f044a86c0fafa72448139482e74611601d0f0cba24763caec33a",
+        "anchorRecordingId": "apple_music:1767145821",
+        "anchorArtistName": "Mindchatter",
+        "anchorTrackName": "Scared to Go Home"
+      }
+    },
+    {
+      "row": {
+        "style": "downtempo",
+        "artist": "Caribou",
+        "song": "Our Love",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a9/f5/dc/a9f5dcaf-8556-9764-2de7-7a8fde47092f/mzaf_8557163605741564107.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e7/0d/e2/e70de2bb-85bd-c6b8-3eee-2e2836778f4a/56931.jpg/600x600bb.jpg",
+        "release_date": "2014-10-03",
+        "duration_sec": "334.173",
+        "artist_genre": "downtempo",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/cant-do-without-you-extended-mix/1839122272?i=1839122436&uo=4",
+        "source_url": "https://music.apple.com/us/album/our-love/1839122272?i=1839122276&uo=4",
+        "recording_id": "apple_music:1839122276",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "downtempo",
+        "artist": "Caribou",
+        "song": "Our Love",
+        "recordingUrl": "https://music.apple.com/us/album/our-love/1839122272?i=1839122276&uo=4",
+        "recordingId": "apple_music:1839122276",
+        "provider": "apple_music",
+        "appleTrackId": "1839122276",
+        "releaseTitle": "Our Love (Expanded Edition)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a9/f5/dc/a9f5dcaf-8556-9764-2de7-7a8fde47092f/mzaf_8557163605741564107.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/cant-do-without-you-extended-mix/1839122272?i=1839122436&uo=4",
+        "evidenceLabel": "Our Love (Expanded Edition)",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1839122272",
+        "appleArtistId": "45464574",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/our-love/1839122272",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Caribou"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:31:15.506Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a9/f5/dc/a9f5dcaf-8556-9764-2de7-7a8fde47092f/mzaf_8557163605741564107.plus.aac.p.m4a",
+          "sha256": "1c4b969a290cf54465cf1aab781503925af752e3385244956b2554123e93a5bc",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7fc5f9b8fcf6bf246e65cbb1b5d4f228242fc748b3640012b4664896a605a6d1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2933420020042066,
+          "checkedAt": "2026-12-18T04:31:15.506Z",
+          "recordingId": "apple_music:1839122276",
+          "artist": "Caribou",
+          "song": "Our Love",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a9/f5/dc/a9f5dcaf-8556-9764-2de7-7a8fde47092f/mzaf_8557163605741564107.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "cc3f886fcf1d41e9e57d74d0fdf669a02bf77939bb4d9d8d6bcea52a2df56bb8",
+          "playbackRate": 3
+        },
+        "metadataSha256": "23701b8ec2be62fb189289521459ee99c7fc559d0f345a300f6fe304e2ea9e8b",
+        "anchorRecordingId": "apple_music:1839122436",
+        "anchorArtistName": "Caribou",
+        "anchorTrackName": "Can't Do Without You (Extended Mix)"
+      }
+    },
+    {
+      "row": {
+        "style": "downtempo",
+        "artist": "Caribou",
+        "song": "Mars",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2c/f4/14/2cf41484-6bf0-6427-1a7a-e77516c51e93/mzaf_9330174544654062224.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e7/0d/e2/e70de2bb-85bd-c6b8-3eee-2e2836778f4a/56931.jpg/600x600bb.jpg",
+        "release_date": "2014-10-03",
+        "duration_sec": "345.667",
+        "artist_genre": "downtempo",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/cant-do-without-you-extended-mix/1839122272?i=1839122436&uo=4",
+        "source_url": "https://music.apple.com/us/album/mars/1839122272?i=1839122432&uo=4",
+        "recording_id": "apple_music:1839122432",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "downtempo",
+        "artist": "Caribou",
+        "song": "Mars",
+        "recordingUrl": "https://music.apple.com/us/album/mars/1839122272?i=1839122432&uo=4",
+        "recordingId": "apple_music:1839122432",
+        "provider": "apple_music",
+        "appleTrackId": "1839122432",
+        "releaseTitle": "Our Love (Expanded Edition)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2c/f4/14/2cf41484-6bf0-6427-1a7a-e77516c51e93/mzaf_9330174544654062224.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/cant-do-without-you-extended-mix/1839122272?i=1839122436&uo=4",
+        "evidenceLabel": "Our Love (Expanded Edition)",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1839122272",
+        "appleArtistId": "45464574",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/mars/1839122272",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Caribou"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:00:14.428Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2c/f4/14/2cf41484-6bf0-6427-1a7a-e77516c51e93/mzaf_9330174544654062224.plus.aac.p.m4a",
+          "sha256": "07c49faf5132787dad8a4a4de919a3c6423b51572b105785112d7dc86148cc97",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7fc5f9b8fcf6bf246e65cbb1b5d4f228242fc748b3640012b4664896a605a6d1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3286784349945733,
+          "checkedAt": "2026-12-18T05:00:14.428Z",
+          "recordingId": "apple_music:1839122432",
+          "artist": "Caribou",
+          "song": "Mars",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2c/f4/14/2cf41484-6bf0-6427-1a7a-e77516c51e93/mzaf_9330174544654062224.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9848f1c7021b73fe94cf9e06e6d43d4a81da8a09edb31514d6800a223bbd4c7f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "23701b8ec2be62fb189289521459ee99c7fc559d0f345a300f6fe304e2ea9e8b",
+        "anchorRecordingId": "apple_music:1839122436",
+        "anchorArtistName": "Caribou",
+        "anchorTrackName": "Can't Do Without You (Extended Mix)"
+      }
+    },
+    {
+      "row": {
+        "style": "downtempo",
+        "artist": "Caribou",
+        "song": "Your Love Will Set You Free",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cb/a1/d3/cba1d36f-1758-3c42-8289-3c0c71b73259/mzaf_4689019740856837078.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e7/0d/e2/e70de2bb-85bd-c6b8-3eee-2e2836778f4a/56931.jpg/600x600bb.jpg",
+        "release_date": "2014-10-03",
+        "duration_sec": "347.44",
+        "artist_genre": "downtempo",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/cant-do-without-you-extended-mix/1839122272?i=1839122436&uo=4",
+        "source_url": "https://music.apple.com/us/album/your-love-will-set-you-free/1839122272?i=1839122434&uo=4",
+        "recording_id": "apple_music:1839122434",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "downtempo",
+        "artist": "Caribou",
+        "song": "Your Love Will Set You Free",
+        "recordingUrl": "https://music.apple.com/us/album/your-love-will-set-you-free/1839122272?i=1839122434&uo=4",
+        "recordingId": "apple_music:1839122434",
+        "provider": "apple_music",
+        "appleTrackId": "1839122434",
+        "releaseTitle": "Our Love (Expanded Edition)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cb/a1/d3/cba1d36f-1758-3c42-8289-3c0c71b73259/mzaf_4689019740856837078.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/cant-do-without-you-extended-mix/1839122272?i=1839122436&uo=4",
+        "evidenceLabel": "Our Love (Expanded Edition)",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1839122272",
+        "appleArtistId": "45464574",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/your-love-will-set-you-free/1839122272",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Caribou"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:04:12.770Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cb/a1/d3/cba1d36f-1758-3c42-8289-3c0c71b73259/mzaf_4689019740856837078.plus.aac.p.m4a",
+          "sha256": "d5fe1774b75d690df5b75693e376dfb89d8765f9117309388034343834e60daf",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7fc5f9b8fcf6bf246e65cbb1b5d4f228242fc748b3640012b4664896a605a6d1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 4.792014622999783,
+          "checkedAt": "2026-12-18T05:04:12.770Z",
+          "recordingId": "apple_music:1839122434",
+          "artist": "Caribou",
+          "song": "Your Love Will Set You Free",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cb/a1/d3/cba1d36f-1758-3c42-8289-3c0c71b73259/mzaf_4689019740856837078.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a31803d80f35782238de210f10ab9321bb802d6633be09d88957fafe5faff1f0",
+          "playbackRate": 3
+        },
+        "metadataSha256": "23701b8ec2be62fb189289521459ee99c7fc559d0f345a300f6fe304e2ea9e8b",
+        "anchorRecordingId": "apple_music:1839122436",
+        "anchorArtistName": "Caribou",
+        "anchorTrackName": "Can't Do Without You (Extended Mix)"
+      }
+    },
+    {
+      "row": {
+        "style": "downtempo",
+        "artist": "Sade",
+        "song": "By Your Side",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d6/48/fe/d648fe9a-fb4c-4bc1-9753-05f7839868ef/mzaf_7525194071011183346.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/85/d9/05/85d9053a-565b-723d-0823-c0c2a0dbff87/mzi.ifrkjjuc.jpg/600x600bb.jpg",
+        "release_date": "2000-10-03",
+        "duration_sec": "274.6",
+        "artist_genre": "downtempo",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/downtempo-essentials/pl.a5bfd4d1246b4896965b1f8662bfa00a",
+        "source_url": "https://music.apple.com/us/album/by-your-side/193532145?i=193532153&uo=4",
+        "recording_id": "apple_music:193532153",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "downtempo",
+        "artist": "Sade",
+        "song": "By Your Side",
+        "recordingUrl": "https://music.apple.com/us/album/by-your-side/193532145?i=193532153&uo=4",
+        "recordingId": "apple_music:193532153",
+        "provider": "apple_music",
+        "appleTrackId": "193532153",
+        "releaseTitle": "Lovers Rock",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d6/48/fe/d648fe9a-fb4c-4bc1-9753-05f7839868ef/mzaf_7525194071011183346.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/downtempo-essentials/pl.a5bfd4d1246b4896965b1f8662bfa00a",
+        "evidenceLabel": "Apple Music Electronic · Downtempo Essentials · By Your Side",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "193532145",
+        "appleArtistId": "475591",
+        "applePrimaryGenre": "R&B/Soul",
+        "metadataUrl": "https://music.apple.com/us/album/by-your-side/193532145",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sade"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:28.202Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d6/48/fe/d648fe9a-fb4c-4bc1-9753-05f7839868ef/mzaf_7525194071011183346.plus.aac.p.m4a",
+          "sha256": "bd1574046493d9c00d19196b926fb19e2bc75aabfe888d57b0e36b25ca749503",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.01898,
+            "pcmBytes": 10590696
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d2ae3099abf7aff3dfd29eeef750876c669b3e2a38cf4549033640117cc46c07",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1820486829835732,
+          "checkedAt": "2026-12-18T04:59:28.202Z",
+          "recordingId": "apple_music:193532153",
+          "artist": "Sade",
+          "song": "By Your Side",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d6/48/fe/d648fe9a-fb4c-4bc1-9753-05f7839868ef/mzaf_7525194071011183346.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "11c807c05773d1dc63450668e5ae2bd5721763a4edfceec32b8933a882d1820d",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7371fe5afbbb6157ca58eb1c44dba07e8a8a4441aa49d5e770e2a8ec88d511be",
+        "playlist": {
+          "name": "Downtempo Essentials",
+          "position": 97,
+          "url": "https://music.apple.com/us/song/by-your-side/193532153",
+          "observedAt": "2026-12-18T04:28:04.383Z",
+          "sha256": "0747a0904b7a412f1308664b21eaf1a161b15337f532fe689e241d1cebf972b2"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "downtempo",
+        "artist": "Supreme Beings of Leisure",
+        "song": "Never the Same",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9e/da/77/9eda77d6-9121-c5c2-5cfb-522aebc50c26/mzaf_5465259071607742834.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d3/51/fd/d351fd4b-6c1f-586b-d03a-e0210dbb1b8d/s03.bbvmthgg.jpg/600x600bb.jpg",
+        "release_date": "2000-02-22",
+        "duration_sec": "243.067",
+        "artist_genre": "downtempo",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/downtempo-essentials/pl.a5bfd4d1246b4896965b1f8662bfa00a",
+        "source_url": "https://music.apple.com/us/album/never-the-same/2602518?i=2602494&uo=4",
+        "recording_id": "apple_music:2602494",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "downtempo",
+        "artist": "Supreme Beings of Leisure",
+        "song": "Never the Same",
+        "recordingUrl": "https://music.apple.com/us/album/never-the-same/2602518?i=2602494&uo=4",
+        "recordingId": "apple_music:2602494",
+        "provider": "apple_music",
+        "appleTrackId": "2602494",
+        "releaseTitle": "Supreme Beings of Leisure",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9e/da/77/9eda77d6-9121-c5c2-5cfb-522aebc50c26/mzaf_5465259071607742834.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/downtempo-essentials/pl.a5bfd4d1246b4896965b1f8662bfa00a",
+        "evidenceLabel": "Apple Music Electronic · Downtempo Essentials · Never the Same",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "2602518",
+        "appleArtistId": "2581581",
+        "applePrimaryGenre": "Rock",
+        "metadataUrl": "https://music.apple.com/us/album/never-the-same/2602518",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Supreme Beings of Leisure"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:27.966Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9e/da/77/9eda77d6-9121-c5c2-5cfb-522aebc50c26/mzaf_5465259071607742834.plus.aac.p.m4a",
+          "sha256": "68d142eacacb8d77b26fb55d0324994317ba07e9228f5af55d8b658376e89a0b",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "18038472210c8e9cb28d130ec7884fc4bdc8a01e97fd11f86791711d5c498ace",
+          "width": 352,
+          "height": 350,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2381528850002095,
+          "checkedAt": "2026-12-18T04:59:27.966Z",
+          "recordingId": "apple_music:2602494",
+          "artist": "Supreme Beings of Leisure",
+          "song": "Never the Same",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9e/da/77/9eda77d6-9121-c5c2-5cfb-522aebc50c26/mzaf_5465259071607742834.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "424cbc00ad51ad9a4bd04cb7f04e00c2e09162c90abf61260bc828ea3c6fcca5",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7371fe5afbbb6157ca58eb1c44dba07e8a8a4441aa49d5e770e2a8ec88d511be",
+        "playlist": {
+          "name": "Downtempo Essentials",
+          "position": 98,
+          "url": "https://music.apple.com/us/song/never-the-same/2602494",
+          "observedAt": "2026-12-18T04:28:04.383Z",
+          "sha256": "0747a0904b7a412f1308664b21eaf1a161b15337f532fe689e241d1cebf972b2"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "downtempo",
+        "artist": "I:Cube",
+        "song": "Adore",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/83/4a/88/834a88fd-c335-afa7-abfa-bdcc04ee4001/mzaf_11590039891994744904.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e0/ab/e4/e0abe409-62c3-b1d6-547b-c569a10c3764/mzi.schnetol.jpg/600x600bb.jpg",
+        "release_date": "1999-01-01",
+        "duration_sec": "422.168",
+        "artist_genre": "downtempo",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/downtempo-essentials/pl.a5bfd4d1246b4896965b1f8662bfa00a",
+        "source_url": "https://music.apple.com/us/album/adore/320458501?i=320458514&uo=4",
+        "recording_id": "apple_music:320458514",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "downtempo",
+        "artist": "I:Cube",
+        "song": "Adore",
+        "recordingUrl": "https://music.apple.com/us/album/adore/320458501?i=320458514&uo=4",
+        "recordingId": "apple_music:320458514",
+        "provider": "apple_music",
+        "appleTrackId": "320458514",
+        "releaseTitle": "Adore",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/83/4a/88/834a88fd-c335-afa7-abfa-bdcc04ee4001/mzaf_11590039891994744904.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/downtempo-essentials/pl.a5bfd4d1246b4896965b1f8662bfa00a",
+        "evidenceLabel": "Apple Music Electronic · Downtempo Essentials · Adore",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "320458501",
+        "appleArtistId": "5611780",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/adore/320458501",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "I:Cube"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:27.214Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/83/4a/88/834a88fd-c335-afa7-abfa-bdcc04ee4001/mzaf_11590039891994744904.plus.aac.p.m4a",
+          "sha256": "d2c924d2bb5fab01df1623a4807ceca68605345f71bc161f19be18b694e2bdfa",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "41c6cc0d5ab84bb2730c34e9406ac573377e9db6420c8fc52386d0b6334304e0",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2778984619975646,
+          "checkedAt": "2026-12-18T04:59:27.214Z",
+          "recordingId": "apple_music:320458514",
+          "artist": "I:Cube",
+          "song": "Adore",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/83/4a/88/834a88fd-c335-afa7-abfa-bdcc04ee4001/mzaf_11590039891994744904.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "bd92567aa03dfffc4badb770937251a7f85ce7282b33265bdc12d1857d83255f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7371fe5afbbb6157ca58eb1c44dba07e8a8a4441aa49d5e770e2a8ec88d511be",
+        "playlist": {
+          "name": "Downtempo Essentials",
+          "position": 95,
+          "url": "https://music.apple.com/us/song/adore/320458514",
+          "observedAt": "2026-12-18T04:28:04.383Z",
+          "sha256": "0747a0904b7a412f1308664b21eaf1a161b15337f532fe689e241d1cebf972b2"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "downtempo",
+        "artist": "Kid Loco",
+        "song": "A Grand Love Theme",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4c/71/0e/4c710e23-14be-f5cb-4321-cbb1dc8a3116/mzaf_13542550789001557702.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/94/a9/5d/mzi.krslagrp.jpg/600x600bb.jpg",
+        "release_date": "1997-11-25",
+        "duration_sec": "242.719",
+        "artist_genre": "downtempo",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/downtempo-essentials/pl.a5bfd4d1246b4896965b1f8662bfa00a",
+        "source_url": "https://music.apple.com/us/album/a-grand-love-theme/331779756?i=331780355&uo=4",
+        "recording_id": "apple_music:331780355",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "downtempo",
+        "artist": "Kid Loco",
+        "song": "A Grand Love Theme",
+        "recordingUrl": "https://music.apple.com/us/album/a-grand-love-theme/331779756?i=331780355&uo=4",
+        "recordingId": "apple_music:331780355",
+        "provider": "apple_music",
+        "appleTrackId": "331780355",
+        "releaseTitle": "A Grand Love Story",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4c/71/0e/4c710e23-14be-f5cb-4321-cbb1dc8a3116/mzaf_13542550789001557702.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/downtempo-essentials/pl.a5bfd4d1246b4896965b1f8662bfa00a",
+        "evidenceLabel": "Apple Music Electronic · Downtempo Essentials · A Grand Love Theme",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "331779756",
+        "appleArtistId": "6751589",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/a-grand-love-theme/331779756",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kid Loco"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:24.387Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4c/71/0e/4c710e23-14be-f5cb-4321-cbb1dc8a3116/mzaf_13542550789001557702.plus.aac.p.m4a",
+          "sha256": "45e38b331d0813775aab2a21c3a26e452fbc095e45f6a205645f189266ae19a3",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6111cdf32b98675f3efd3ecec9a69617e0f05cd458cac1c7ea954bf83e8f587e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2501746020198565,
+          "checkedAt": "2026-12-18T04:59:24.387Z",
+          "recordingId": "apple_music:331780355",
+          "artist": "Kid Loco",
+          "song": "A Grand Love Theme",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4c/71/0e/4c710e23-14be-f5cb-4321-cbb1dc8a3116/mzaf_13542550789001557702.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "894a0ce840cd96ba0adb22468372e427760dfa0ec40c95b10f0a7dd0e450a755",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7371fe5afbbb6157ca58eb1c44dba07e8a8a4441aa49d5e770e2a8ec88d511be",
+        "playlist": {
+          "name": "Downtempo Essentials",
+          "position": 79,
+          "url": "https://music.apple.com/us/song/a-grand-love-theme/331780355",
+          "observedAt": "2026-12-18T04:28:04.383Z",
+          "sha256": "0747a0904b7a412f1308664b21eaf1a161b15337f532fe689e241d1cebf972b2"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "downtempo",
+        "artist": "Morcheeba",
+        "song": "The Sea",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ef/85/8d/ef858de3-8605-08b6-f66f-860d50000d62/mzaf_3365731730840329240.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/15/ba/9a/15ba9a39-66ae-5b3d-3283-203ae11e87f8/mzi.hfgovari.jpg/600x600bb.jpg",
+        "release_date": "1998-03-16",
+        "duration_sec": "348.053",
+        "artist_genre": "downtempo",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/downtempo-essentials/pl.a5bfd4d1246b4896965b1f8662bfa00a",
+        "source_url": "https://music.apple.com/us/album/the-sea/358317593?i=358317744&uo=4",
+        "recording_id": "apple_music:358317744",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "downtempo",
+        "artist": "Morcheeba",
+        "song": "The Sea",
+        "recordingUrl": "https://music.apple.com/us/album/the-sea/358317593?i=358317744&uo=4",
+        "recordingId": "apple_music:358317744",
+        "provider": "apple_music",
+        "appleTrackId": "358317744",
+        "releaseTitle": "Big Calm",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ef/85/8d/ef858de3-8605-08b6-f66f-860d50000d62/mzaf_3365731730840329240.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/downtempo-essentials/pl.a5bfd4d1246b4896965b1f8662bfa00a",
+        "evidenceLabel": "Apple Music Electronic · Downtempo Essentials · The Sea",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "358317593",
+        "appleArtistId": "161916",
+        "applePrimaryGenre": "Alternative",
+        "metadataUrl": "https://music.apple.com/us/album/the-sea/358317593",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Morcheeba"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:30.299Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ef/85/8d/ef858de3-8605-08b6-f66f-860d50000d62/mzaf_3365731730840329240.plus.aac.p.m4a",
+          "sha256": "63aedba47378f9f10cb859b4b15d9d966c66eb07bb32f591ab6951502b90dd05",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.003537,
+            "pcmBytes": 10585248
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5f3db78bf870b0b799101198966350411245d5c3d9217bbc82d0060aaba3d4e9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2785144609905323,
+          "checkedAt": "2026-12-18T04:59:30.299Z",
+          "recordingId": "apple_music:358317744",
+          "artist": "Morcheeba",
+          "song": "The Sea",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ef/85/8d/ef858de3-8605-08b6-f66f-860d50000d62/mzaf_3365731730840329240.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6c31bbf89a7e5005a7023c782802d89b9539c3a1b1535149433b7185fc282a80",
+          "playbackRate": 3
+        },
+        "metadataSha256": "ef43c7b26e82cb9e1b6dd9a75908240ae1461eb70c2bc0976ffa76424834c90a",
+        "playlist": {
+          "name": "Downtempo Essentials",
+          "position": 43,
+          "url": "https://music.apple.com/us/song/the-sea/358317744",
+          "observedAt": "2026-12-18T04:28:04.383Z",
+          "sha256": "0747a0904b7a412f1308664b21eaf1a161b15337f532fe689e241d1cebf972b2"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "downtempo",
+        "artist": "Rouge Rouge",
+        "song": "L'amour",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/bf/52/0a/bf520a59-ec4f-6b09-fcdb-8ebaf4e679cd/mzaf_6365148072952498622.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e9/61/7e/e9617eb7-ac13-4b56-113c-5db438f10858/mzi.rvaieijn.jpg/600x600bb.jpg",
+        "release_date": "2003-01-23",
+        "duration_sec": "273.333",
+        "artist_genre": "downtempo",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/downtempo-essentials/pl.a5bfd4d1246b4896965b1f8662bfa00a",
+        "source_url": "https://music.apple.com/us/album/lamour/455206051?i=455206066&uo=4",
+        "recording_id": "apple_music:455206066",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "downtempo",
+        "artist": "Rouge Rouge",
+        "song": "L'amour",
+        "recordingUrl": "https://music.apple.com/us/album/lamour/455206051?i=455206066&uo=4",
+        "recordingId": "apple_music:455206066",
+        "provider": "apple_music",
+        "appleTrackId": "455206066",
+        "releaseTitle": "Ce soir, après dîner",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/bf/52/0a/bf520a59-ec4f-6b09-fcdb-8ebaf4e679cd/mzaf_6365148072952498622.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/downtempo-essentials/pl.a5bfd4d1246b4896965b1f8662bfa00a",
+        "evidenceLabel": "Apple Music Electronic · Downtempo Essentials · L'amour",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "455206051",
+        "appleArtistId": "118271933",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/lamour/455206051",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Rouge Rouge"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:32.517Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/bf/52/0a/bf520a59-ec4f-6b09-fcdb-8ebaf4e679cd/mzaf_6365148072952498622.plus.aac.p.m4a",
+          "sha256": "c25c57d515510affb0d05075258e8999d751f03709cb0ab515fd4a7af4f572df",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "217c85b5c0df0f6bffebe7e9c62bd262a0c9a105d2c947c847786aae65c9699e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.270694865999824,
+          "checkedAt": "2026-12-18T04:59:32.517Z",
+          "recordingId": "apple_music:455206066",
+          "artist": "Rouge Rouge",
+          "song": "L'amour",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/bf/52/0a/bf520a59-ec4f-6b09-fcdb-8ebaf4e679cd/mzaf_6365148072952498622.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a9db50dc62671a8c98816c883832f0400c3c65d3b7c8e244401d3b7ba831e21f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7371fe5afbbb6157ca58eb1c44dba07e8a8a4441aa49d5e770e2a8ec88d511be",
+        "playlist": {
+          "name": "Downtempo Essentials",
+          "position": 100,
+          "url": "https://music.apple.com/us/song/lamour/455206066",
+          "observedAt": "2026-12-18T04:28:04.383Z",
+          "sha256": "0747a0904b7a412f1308664b21eaf1a161b15337f532fe689e241d1cebf972b2"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "downtempo",
+        "artist": "Tosca",
+        "song": "Rondo Acapricio",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d4/fa/60/d4fa601f-5a32-5e13-b177-eb0729de604a/mzaf_14759599850081941984.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/50/b4/25/50b425e4-3f38-a658-5a5e-67b653bd5863/s05.vdahaxja.jpg/600x600bb.jpg",
+        "release_date": "2005-05-17",
+        "duration_sec": "373.587",
+        "artist_genre": "downtempo",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/downtempo-essentials/pl.a5bfd4d1246b4896965b1f8662bfa00a",
+        "source_url": "https://music.apple.com/us/album/rondo-acapricio/63229099?i=63228488&uo=4",
+        "recording_id": "apple_music:63228488",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "downtempo",
+        "artist": "Tosca",
+        "song": "Rondo Acapricio",
+        "recordingUrl": "https://music.apple.com/us/album/rondo-acapricio/63229099?i=63228488&uo=4",
+        "recordingId": "apple_music:63228488",
+        "provider": "apple_music",
+        "appleTrackId": "63228488",
+        "releaseTitle": "J.A.C.",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d4/fa/60/d4fa601f-5a32-5e13-b177-eb0729de604a/mzaf_14759599850081941984.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/downtempo-essentials/pl.a5bfd4d1246b4896965b1f8662bfa00a",
+        "evidenceLabel": "Apple Music Electronic · Downtempo Essentials · Rondo Acapricio",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "63229099",
+        "appleArtistId": "3097712",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/rondo-acapricio/63229099",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Tosca"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:23.449Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d4/fa/60/d4fa601f-5a32-5e13-b177-eb0729de604a/mzaf_14759599850081941984.plus.aac.p.m4a",
+          "sha256": "5235dd24a0126e1c4e08bdf831365cebecc8c89d32f397798730d0f20a81a07e",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5ae71b91da4031b97a4bec061a7d2c0a5cf32fdd26881c394c48fc97b768f00a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2212617409897164,
+          "checkedAt": "2026-12-18T04:59:23.449Z",
+          "recordingId": "apple_music:63228488",
+          "artist": "Tosca",
+          "song": "Rondo Acapricio",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d4/fa/60/d4fa601f-5a32-5e13-b177-eb0729de604a/mzaf_14759599850081941984.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "772eb60b977e47eb828fe637ec12eafd75fe2bfacade968e75a2efce4d117655",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7371fe5afbbb6157ca58eb1c44dba07e8a8a4441aa49d5e770e2a8ec88d511be",
+        "playlist": {
+          "name": "Downtempo Essentials",
+          "position": 75,
+          "url": "https://music.apple.com/us/song/rondo-acapricio/63228488",
+          "observedAt": "2026-12-18T04:28:04.383Z",
+          "sha256": "0747a0904b7a412f1308664b21eaf1a161b15337f532fe689e241d1cebf972b2"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "downtempo",
+        "artist": "Tycho",
+        "song": "A Walk",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b2/26/20/b226204d-9a1a-c959-1d84-3406ddb129a3/mzaf_8528986369108689945.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/46/be/ed/46beed8a-5d0f-1077-cbeb-aace15e69f44/cover.jpg/600x600bb.jpg",
+        "release_date": "2011-10-04",
+        "duration_sec": "316.919",
+        "artist_genre": "downtempo",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/downtempo-essentials/pl.a5bfd4d1246b4896965b1f8662bfa00a",
+        "source_url": "https://music.apple.com/us/album/a-walk/679251532?i=679251628&uo=4",
+        "recording_id": "apple_music:679251628",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "downtempo",
+        "artist": "Tycho",
+        "song": "A Walk",
+        "recordingUrl": "https://music.apple.com/us/album/a-walk/679251532?i=679251628&uo=4",
+        "recordingId": "apple_music:679251628",
+        "provider": "apple_music",
+        "appleTrackId": "679251628",
+        "releaseTitle": "Dive",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b2/26/20/b226204d-9a1a-c959-1d84-3406ddb129a3/mzaf_8528986369108689945.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/downtempo-essentials/pl.a5bfd4d1246b4896965b1f8662bfa00a",
+        "evidenceLabel": "Apple Music Electronic · Downtempo Essentials · A Walk",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "679251532",
+        "appleArtistId": "119111355",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/a-walk/679251532",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Tycho"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:29.284Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b2/26/20/b226204d-9a1a-c959-1d84-3406ddb129a3/mzaf_8528986369108689945.plus.aac.p.m4a",
+          "sha256": "cdff38ce19bba0f26fd7646716c622ac161e6a14b9ef1402023ddd0661c72a2f",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5c005efd61091d5b46531e7d08658ae3eb5459b75d78d911d4d28ec14f09c6b4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3476340579829,
+          "checkedAt": "2026-12-18T04:59:29.284Z",
+          "recordingId": "apple_music:679251628",
+          "artist": "Tycho",
+          "song": "A Walk",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b2/26/20/b226204d-9a1a-c959-1d84-3406ddb129a3/mzaf_8528986369108689945.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7a6be22b83704f1e353e6078fdaf2d3fcb3a4bfd89b2f2f8c6d3d5d687411fc7",
+          "playbackRate": 3
+        },
+        "metadataSha256": "ef43c7b26e82cb9e1b6dd9a75908240ae1461eb70c2bc0976ffa76424834c90a",
+        "playlist": {
+          "name": "Downtempo Essentials",
+          "position": 13,
+          "url": "https://music.apple.com/us/song/a-walk/679251628",
+          "observedAt": "2026-12-18T04:28:04.383Z",
+          "sha256": "0747a0904b7a412f1308664b21eaf1a161b15337f532fe689e241d1cebf972b2"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "downtempo",
+        "artist": "Emancipator",
+        "song": "Lionheart",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c9/ca/f3/c9caf31d-62f8-bba2-44a8-ca02790a396e/mzaf_3337258542636943688.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/7d/11/0c/7d110c9d-6844-36be-75d9-126c792a10d1/859713069510_cover.tif/600x600bb.jpg",
+        "release_date": "2006-01-19",
+        "duration_sec": "292.827",
+        "artist_genre": "downtempo",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/downtempo-essentials/pl.a5bfd4d1246b4896965b1f8662bfa00a",
+        "source_url": "https://music.apple.com/us/album/lionheart/905056226?i=905056251&uo=4",
+        "recording_id": "apple_music:905056251",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "downtempo",
+        "artist": "Emancipator",
+        "song": "Lionheart",
+        "recordingUrl": "https://music.apple.com/us/album/lionheart/905056226?i=905056251&uo=4",
+        "recordingId": "apple_music:905056251",
+        "provider": "apple_music",
+        "appleTrackId": "905056251",
+        "releaseTitle": "Soon It Will Be Cold Enough",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c9/ca/f3/c9caf31d-62f8-bba2-44a8-ca02790a396e/mzaf_3337258542636943688.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/downtempo-essentials/pl.a5bfd4d1246b4896965b1f8662bfa00a",
+        "evidenceLabel": "Apple Music Electronic · Downtempo Essentials · Lionheart",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "905056226",
+        "appleArtistId": "209711341",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/lionheart/905056226",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Emancipator"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:20.434Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c9/ca/f3/c9caf31d-62f8-bba2-44a8-ca02790a396e/mzaf_3337258542636943688.plus.aac.p.m4a",
+          "sha256": "f55fbe48dae776f6be3a216be847c2ec6046abba74d099e3f7647df9fe48602e",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d8c8cdb7006c4e93e0a78c175b9d43297620b667f9c958f3560bc029d9c6a1da",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3537251060036835,
+          "checkedAt": "2026-12-18T04:59:20.434Z",
+          "recordingId": "apple_music:905056251",
+          "artist": "Emancipator",
+          "song": "Lionheart",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c9/ca/f3/c9caf31d-62f8-bba2-44a8-ca02790a396e/mzaf_3337258542636943688.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ded6253284b0f2e4e96198879cf2c2cac110859996d8cc000a64c389a0299aa7",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7371fe5afbbb6157ca58eb1c44dba07e8a8a4441aa49d5e770e2a8ec88d511be",
+        "playlist": {
+          "name": "Downtempo Essentials",
+          "position": 63,
+          "url": "https://music.apple.com/us/song/lionheart/905056251",
+          "observedAt": "2026-12-18T04:28:04.383Z",
+          "sha256": "0747a0904b7a412f1308664b21eaf1a161b15337f532fe689e241d1cebf972b2"
+        }
       }
     }
   ],

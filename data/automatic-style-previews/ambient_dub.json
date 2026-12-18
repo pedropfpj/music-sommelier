@@ -2099,12 +2099,1218 @@
         "anchorArtistName": "Pitch Black",
         "anchorTrackName": "Ape to Angel"
       }
+    },
+    {
+      "row": {
+        "style": "ambient_dub",
+        "artist": "Sounds from the Ground",
+        "song": "The Sheppard",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a2/24/da/a224da02-7256-4b39-ca61-3cb47aa64586/mzaf_13154880965368369266.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/67/c2/de/67c2dece-0656-5250-193e-dc0746bfacff/192641131653_Cover.jpg/600x600bb.jpg",
+        "release_date": "2002-10-07",
+        "duration_sec": "374.56",
+        "artist_genre": "ambient dub",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/lean-on-me/1405453049?i=1405453050&uo=4",
+        "source_url": "https://music.apple.com/us/album/the-sheppard/1405453049?i=1405453246&uo=4",
+        "recording_id": "apple_music:1405453246",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_dub",
+        "artist": "Sounds from the Ground",
+        "song": "The Sheppard",
+        "recordingUrl": "https://music.apple.com/us/album/the-sheppard/1405453049?i=1405453246&uo=4",
+        "recordingId": "apple_music:1405453246",
+        "provider": "apple_music",
+        "appleTrackId": "1405453246",
+        "releaseTitle": "Natural Selection",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a2/24/da/a224da02-7256-4b39-ca61-3cb47aa64586/mzaf_13154880965368369266.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/lean-on-me/1405453049?i=1405453050&uo=4",
+        "evidenceLabel": "Natural Selection",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1405453049",
+        "appleArtistId": "5315226",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/the-sheppard/1405453049",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sounds from the Ground"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:45.679Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a2/24/da/a224da02-7256-4b39-ca61-3cb47aa64586/mzaf_13154880965368369266.plus.aac.p.m4a",
+          "sha256": "20d2c4e2ae5b9745fc7d5a5db183b634499610178f25e99e8d0210ea09157254",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e22227d93ad96e01b7118294892d1e294944e4b466234b4c3184928882b15d41",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2504101359600703,
+          "checkedAt": "2026-12-18T04:59:45.679Z",
+          "recordingId": "apple_music:1405453246",
+          "artist": "Sounds from the Ground",
+          "song": "The Sheppard",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a2/24/da/a224da02-7256-4b39-ca61-3cb47aa64586/mzaf_13154880965368369266.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "06ec0fab0c753084e25680ab87b97573f4cdcc44d746ebc6a15fba4c9834702d",
+          "playbackRate": 3
+        },
+        "metadataSha256": "37c8d0141d1eb12b3ac8346d4d39c9cf9ee6ff15e52ca584f71e2b048dc58b65",
+        "anchorRecordingId": "apple_music:1405453050",
+        "anchorArtistName": "Sounds from the Ground",
+        "anchorTrackName": "Lean on Me"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_dub",
+        "artist": "Sounds from the Ground",
+        "song": "New Day",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/1b/6c/b6/1b6cb67c-12c1-478a-3d63-86f1ef746cff/mzaf_4875162643744506852.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/67/c2/de/67c2dece-0656-5250-193e-dc0746bfacff/192641131653_Cover.jpg/600x600bb.jpg",
+        "release_date": "2002-10-07",
+        "duration_sec": "310.213",
+        "artist_genre": "ambient dub",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/lean-on-me/1405453049?i=1405453050&uo=4",
+        "source_url": "https://music.apple.com/us/album/new-day/1405453049?i=1405453249&uo=4",
+        "recording_id": "apple_music:1405453249",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_dub",
+        "artist": "Sounds from the Ground",
+        "song": "New Day",
+        "recordingUrl": "https://music.apple.com/us/album/new-day/1405453049?i=1405453249&uo=4",
+        "recordingId": "apple_music:1405453249",
+        "provider": "apple_music",
+        "appleTrackId": "1405453249",
+        "releaseTitle": "Natural Selection",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/1b/6c/b6/1b6cb67c-12c1-478a-3d63-86f1ef746cff/mzaf_4875162643744506852.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/lean-on-me/1405453049?i=1405453050&uo=4",
+        "evidenceLabel": "Natural Selection",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1405453049",
+        "appleArtistId": "5315226",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/new-day/1405453049",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sounds from the Ground"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:03:30.559Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/1b/6c/b6/1b6cb67c-12c1-478a-3d63-86f1ef746cff/mzaf_4875162643744506852.plus.aac.p.m4a",
+          "sha256": "b855ce4dfbc849c1e715a58eece9a251da5f99f9cf7958172dc7d8e51f6db720",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e22227d93ad96e01b7118294892d1e294944e4b466234b4c3184928882b15d41",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2708623040093916,
+          "checkedAt": "2026-12-18T05:03:30.559Z",
+          "recordingId": "apple_music:1405453249",
+          "artist": "Sounds from the Ground",
+          "song": "New Day",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/1b/6c/b6/1b6cb67c-12c1-478a-3d63-86f1ef746cff/mzaf_4875162643744506852.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8da83c8068d107d01b42882020b60d40e1b7ab607d9e5a2f2355927712a2d424",
+          "playbackRate": 3
+        },
+        "metadataSha256": "37c8d0141d1eb12b3ac8346d4d39c9cf9ee6ff15e52ca584f71e2b048dc58b65",
+        "anchorRecordingId": "apple_music:1405453050",
+        "anchorArtistName": "Sounds from the Ground",
+        "anchorTrackName": "Lean on Me"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_dub",
+        "artist": "Sounds from the Ground",
+        "song": "Whispers",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/00/15/6c/00156c43-e807-86cc-49ef-034db57e7052/mzaf_11290907783072730939.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/67/c2/de/67c2dece-0656-5250-193e-dc0746bfacff/192641131653_Cover.jpg/600x600bb.jpg",
+        "release_date": "2002-10-07",
+        "duration_sec": "345.987",
+        "artist_genre": "ambient dub",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/lean-on-me/1405453049?i=1405453050&uo=4",
+        "source_url": "https://music.apple.com/us/album/whispers/1405453049?i=1405453250&uo=4",
+        "recording_id": "apple_music:1405453250",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_dub",
+        "artist": "Sounds from the Ground",
+        "song": "Whispers",
+        "recordingUrl": "https://music.apple.com/us/album/whispers/1405453049?i=1405453250&uo=4",
+        "recordingId": "apple_music:1405453250",
+        "provider": "apple_music",
+        "appleTrackId": "1405453250",
+        "releaseTitle": "Natural Selection",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/00/15/6c/00156c43-e807-86cc-49ef-034db57e7052/mzaf_11290907783072730939.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/lean-on-me/1405453049?i=1405453050&uo=4",
+        "evidenceLabel": "Natural Selection",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1405453049",
+        "appleArtistId": "5315226",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/whispers/1405453049",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sounds from the Ground"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:11:49.952Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/00/15/6c/00156c43-e807-86cc-49ef-034db57e7052/mzaf_11290907783072730939.plus.aac.p.m4a",
+          "sha256": "fd983526df3836e9889374c1768ee1c53a1ba0ebf8b14c26d0656b85ce18bdbf",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e22227d93ad96e01b7118294892d1e294944e4b466234b4c3184928882b15d41",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1119585750073004,
+          "checkedAt": "2026-12-18T05:11:49.952Z",
+          "recordingId": "apple_music:1405453250",
+          "artist": "Sounds from the Ground",
+          "song": "Whispers",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/00/15/6c/00156c43-e807-86cc-49ef-034db57e7052/mzaf_11290907783072730939.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "cabb71d72983c1c447ec9d9aca8009444edc34fc718d3e67e32d0a5f9955823a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "37c8d0141d1eb12b3ac8346d4d39c9cf9ee6ff15e52ca584f71e2b048dc58b65",
+        "anchorRecordingId": "apple_music:1405453050",
+        "anchorArtistName": "Sounds from the Ground",
+        "anchorTrackName": "Lean on Me"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_dub",
+        "artist": "Sounds from the Ground",
+        "song": "I Forgive Me",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/92/a0/11/92a011d3-49d2-37d3-2896-c9919cc0602b/mzaf_13315609864385512272.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/67/c2/de/67c2dece-0656-5250-193e-dc0746bfacff/192641131653_Cover.jpg/600x600bb.jpg",
+        "release_date": "2002-10-07",
+        "duration_sec": "433.96",
+        "artist_genre": "ambient dub",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/lean-on-me/1405453049?i=1405453050&uo=4",
+        "source_url": "https://music.apple.com/us/album/i-forgive-me/1405453049?i=1405453251&uo=4",
+        "recording_id": "apple_music:1405453251",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_dub",
+        "artist": "Sounds from the Ground",
+        "song": "I Forgive Me",
+        "recordingUrl": "https://music.apple.com/us/album/i-forgive-me/1405453049?i=1405453251&uo=4",
+        "recordingId": "apple_music:1405453251",
+        "provider": "apple_music",
+        "appleTrackId": "1405453251",
+        "releaseTitle": "Natural Selection",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/92/a0/11/92a011d3-49d2-37d3-2896-c9919cc0602b/mzaf_13315609864385512272.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/lean-on-me/1405453049?i=1405453050&uo=4",
+        "evidenceLabel": "Natural Selection",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1405453049",
+        "appleArtistId": "5315226",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/i-forgive-me/1405453049",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sounds from the Ground"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:14:07.135Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/92/a0/11/92a011d3-49d2-37d3-2896-c9919cc0602b/mzaf_13315609864385512272.plus.aac.p.m4a",
+          "sha256": "cfb0919731306cdbaa6559f447a01263031e6d9925482b43894a103e308ffd81",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e22227d93ad96e01b7118294892d1e294944e4b466234b4c3184928882b15d41",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3268769390009285,
+          "checkedAt": "2026-12-18T05:14:07.135Z",
+          "recordingId": "apple_music:1405453251",
+          "artist": "Sounds from the Ground",
+          "song": "I Forgive Me",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/92/a0/11/92a011d3-49d2-37d3-2896-c9919cc0602b/mzaf_13315609864385512272.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "39b12724ff0773903dffb9bc6bb6254c5521f69ee5ef1c2874f3e179790bcf5e",
+          "playbackRate": 3
+        },
+        "metadataSha256": "37c8d0141d1eb12b3ac8346d4d39c9cf9ee6ff15e52ca584f71e2b048dc58b65",
+        "anchorRecordingId": "apple_music:1405453050",
+        "anchorArtistName": "Sounds from the Ground",
+        "anchorTrackName": "Lean on Me"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_dub",
+        "artist": "Sounds from the Ground",
+        "song": "Wishing Tree",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a1/55/92/a155923a-390b-9c54-78d3-29ddafba4ac2/mzaf_7694010074881457453.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/67/c2/de/67c2dece-0656-5250-193e-dc0746bfacff/192641131653_Cover.jpg/600x600bb.jpg",
+        "release_date": "2002-10-07",
+        "duration_sec": "474.347",
+        "artist_genre": "ambient dub",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/lean-on-me/1405453049?i=1405453050&uo=4",
+        "source_url": "https://music.apple.com/us/album/wishing-tree/1405453049?i=1405453252&uo=4",
+        "recording_id": "apple_music:1405453252",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_dub",
+        "artist": "Sounds from the Ground",
+        "song": "Wishing Tree",
+        "recordingUrl": "https://music.apple.com/us/album/wishing-tree/1405453049?i=1405453252&uo=4",
+        "recordingId": "apple_music:1405453252",
+        "provider": "apple_music",
+        "appleTrackId": "1405453252",
+        "releaseTitle": "Natural Selection",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a1/55/92/a155923a-390b-9c54-78d3-29ddafba4ac2/mzaf_7694010074881457453.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/lean-on-me/1405453049?i=1405453050&uo=4",
+        "evidenceLabel": "Natural Selection",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1405453049",
+        "appleArtistId": "5315226",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/wishing-tree/1405453049",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sounds from the Ground"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:15:43.803Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a1/55/92/a155923a-390b-9c54-78d3-29ddafba4ac2/mzaf_7694010074881457453.plus.aac.p.m4a",
+          "sha256": "c0f37f1c7a102c966a60ace263e18d7b3e54e92f6a2d6920594647b7748ff298",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e22227d93ad96e01b7118294892d1e294944e4b466234b4c3184928882b15d41",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.279783419014412,
+          "checkedAt": "2026-12-18T05:15:43.803Z",
+          "recordingId": "apple_music:1405453252",
+          "artist": "Sounds from the Ground",
+          "song": "Wishing Tree",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a1/55/92/a155923a-390b-9c54-78d3-29ddafba4ac2/mzaf_7694010074881457453.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "838fc6b1421a234e91c059b3a167d14490c7ab1a26c5797017161368a29f26b7",
+          "playbackRate": 3
+        },
+        "metadataSha256": "37c8d0141d1eb12b3ac8346d4d39c9cf9ee6ff15e52ca584f71e2b048dc58b65",
+        "anchorRecordingId": "apple_music:1405453050",
+        "anchorArtistName": "Sounds from the Ground",
+        "anchorTrackName": "Lean on Me"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_dub",
+        "artist": "Sounds from the Ground",
+        "song": "Pictured",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/7c/9b/1a/7c9b1aec-ac96-3b9b-769d-c1cbd3f48b08/mzaf_128577661191046302.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/67/c2/de/67c2dece-0656-5250-193e-dc0746bfacff/192641131653_Cover.jpg/600x600bb.jpg",
+        "release_date": "2002-10-07",
+        "duration_sec": "165.16",
+        "artist_genre": "ambient dub",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/lean-on-me/1405453049?i=1405453050&uo=4",
+        "source_url": "https://music.apple.com/us/album/pictured/1405453049?i=1405453253&uo=4",
+        "recording_id": "apple_music:1405453253",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_dub",
+        "artist": "Sounds from the Ground",
+        "song": "Pictured",
+        "recordingUrl": "https://music.apple.com/us/album/pictured/1405453049?i=1405453253&uo=4",
+        "recordingId": "apple_music:1405453253",
+        "provider": "apple_music",
+        "appleTrackId": "1405453253",
+        "releaseTitle": "Natural Selection",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/7c/9b/1a/7c9b1aec-ac96-3b9b-769d-c1cbd3f48b08/mzaf_128577661191046302.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/lean-on-me/1405453049?i=1405453050&uo=4",
+        "evidenceLabel": "Natural Selection",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1405453049",
+        "appleArtistId": "5315226",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/pictured/1405453049",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sounds from the Ground"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:17:18.400Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/7c/9b/1a/7c9b1aec-ac96-3b9b-769d-c1cbd3f48b08/mzaf_128577661191046302.plus.aac.p.m4a",
+          "sha256": "5c4bea1b266496c6732d1737ba305c983ae9d11f0aba2ce3a30bba8727b6a1b7",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e22227d93ad96e01b7118294892d1e294944e4b466234b4c3184928882b15d41",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.286709811004909,
+          "checkedAt": "2026-12-18T05:17:18.400Z",
+          "recordingId": "apple_music:1405453253",
+          "artist": "Sounds from the Ground",
+          "song": "Pictured",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/7c/9b/1a/7c9b1aec-ac96-3b9b-769d-c1cbd3f48b08/mzaf_128577661191046302.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3656971dea57768b1fb7e0486d6d1ac7743da4432ae33fe6b350c57c2322f79b",
+          "playbackRate": 3
+        },
+        "metadataSha256": "37c8d0141d1eb12b3ac8346d4d39c9cf9ee6ff15e52ca584f71e2b048dc58b65",
+        "anchorRecordingId": "apple_music:1405453050",
+        "anchorArtistName": "Sounds from the Ground",
+        "anchorTrackName": "Lean on Me"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_dub",
+        "artist": "The Orb",
+        "song": "Back Side of the Moon",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e7/02/34/e70234ec-08da-aa5f-e382-f38a93e1b9ea/mzaf_11406364975534893525.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e6/d9/94/e6d994a2-585a-4940-ff6d-5b4d73b330b2/06UMGIM03957.rgb.jpg/600x600bb.jpg",
+        "release_date": "1991-04-02",
+        "duration_sec": "854.933",
+        "artist_genre": "ambient dub",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/little-fluffy-clouds/1452851519?i=1452851522&uo=4",
+        "source_url": "https://music.apple.com/us/album/back-side-of-the-moon/1452851519?i=1452851530&uo=4",
+        "recording_id": "apple_music:1452851530",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_dub",
+        "artist": "The Orb",
+        "song": "Back Side of the Moon",
+        "recordingUrl": "https://music.apple.com/us/album/back-side-of-the-moon/1452851519?i=1452851530&uo=4",
+        "recordingId": "apple_music:1452851530",
+        "provider": "apple_music",
+        "appleTrackId": "1452851530",
+        "releaseTitle": "The Orb's Adventures Beyond the Ultraworld",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e7/02/34/e70234ec-08da-aa5f-e382-f38a93e1b9ea/mzaf_11406364975534893525.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/little-fluffy-clouds/1452851519?i=1452851522&uo=4",
+        "evidenceLabel": "The Orb's Adventures Beyond the Ultraworld",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1452851519",
+        "appleArtistId": "77255",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/back-side-of-the-moon/1452851519",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "The Orb"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:28:23.213Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e7/02/34/e70234ec-08da-aa5f-e382-f38a93e1b9ea/mzaf_11406364975534893525.plus.aac.p.m4a",
+          "sha256": "e9949ed10755f42d3d3715d6ac3f3ba4de3462291b268387113b070fb49508ea",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c0713dacb9e816b6f35e67712a70442dd26ecdc91734980646f8fcb1d948b86d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.30064114465153,
+          "checkedAt": "2026-12-18T04:28:23.213Z",
+          "recordingId": "apple_music:1452851530",
+          "artist": "The Orb",
+          "song": "Back Side of the Moon",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e7/02/34/e70234ec-08da-aa5f-e382-f38a93e1b9ea/mzaf_11406364975534893525.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ff1e196f759ee82a6092f70b974c3c39a3e6c1ce10f9862d403dc63626b1ddee",
+          "playbackRate": 2
+        },
+        "metadataSha256": "cb2ea64600acd6e23ae55acbcd58ee53ba6371be8b52f133db96915aa5465853",
+        "anchorRecordingId": "apple_music:1452851522",
+        "anchorArtistName": "The Orb",
+        "anchorTrackName": "Little Fluffy Clouds"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_dub",
+        "artist": "The Orb",
+        "song": "Star 6 & 7 8 9",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/76/d7/cf/76d7cfd7-60b5-1f49-b12e-c72dad45e5a8/mzaf_7455269950169918003.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e6/d9/94/e6d994a2-585a-4940-ff6d-5b4d73b330b2/06UMGIM03957.rgb.jpg/600x600bb.jpg",
+        "release_date": "1991-04-02",
+        "duration_sec": "490.573",
+        "artist_genre": "ambient dub",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/little-fluffy-clouds/1452851519?i=1452851522&uo=4",
+        "source_url": "https://music.apple.com/de/album/star-6-7-8-9/1452851519?i=1452851545&uo=4",
+        "recording_id": "apple_music:1452851545",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_dub",
+        "artist": "The Orb",
+        "song": "Star 6 & 7 8 9",
+        "recordingUrl": "https://music.apple.com/de/album/star-6-7-8-9/1452851519?i=1452851545&uo=4",
+        "recordingId": "apple_music:1452851545",
+        "provider": "apple_music",
+        "appleTrackId": "1452851545",
+        "releaseTitle": "The Orb's Adventures Beyond the Ultraworld",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/76/d7/cf/76d7cfd7-60b5-1f49-b12e-c72dad45e5a8/mzaf_7455269950169918003.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/little-fluffy-clouds/1452851519?i=1452851522&uo=4",
+        "evidenceLabel": "The Orb's Adventures Beyond the Ultraworld",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1452851519",
+        "appleArtistId": "77255",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/de/album/star-6-7-8-9/1452851519",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "The Orb"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:46.018Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/76/d7/cf/76d7cfd7-60b5-1f49-b12e-c72dad45e5a8/mzaf_7455269950169918003.plus.aac.p.m4a",
+          "sha256": "ba88f089c7769c9cb1b9cdcf414265610b835d729a16c1cbdc43d4c1d96bfccf",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c0713dacb9e816b6f35e67712a70442dd26ecdc91734980646f8fcb1d948b86d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2658919890145484,
+          "checkedAt": "2026-12-18T04:59:46.018Z",
+          "recordingId": "apple_music:1452851545",
+          "artist": "The Orb",
+          "song": "Star 6 & 7 8 9",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/76/d7/cf/76d7cfd7-60b5-1f49-b12e-c72dad45e5a8/mzaf_7455269950169918003.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1379dad744de39c0bf0292b356b82810a8c7c54f0b79333ed61c5483897d25d1",
+          "playbackRate": 3
+        },
+        "metadataSha256": "e0c69e56b2fe6e405ec7baad228b7d5070303893c50e8fed3bf92db87b331962",
+        "anchorRecordingId": "apple_music:1452851522",
+        "anchorArtistName": "The Orb",
+        "anchorTrackName": "Little Fluffy Clouds"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_dub",
+        "artist": "Penguin Pirate",
+        "song": "Ambient dub",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/68/4e/f5/684ef5c5-ba2d-8b3b-7f3a-68a70b55d598/mzaf_18312307051207661927.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0b/50/6a/0b506a1a-3a75-cf65-978b-b09b0ffdfb20/artwork.jpg/600x600bb.jpg",
+        "release_date": "2024-11-04",
+        "duration_sec": "239.573",
+        "artist_genre": "ambient dub",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/ambient-dub/1778089053",
+        "source_url": "https://music.apple.com/us/album/ambient-dub/1778089053?i=1778089055&uo=4",
+        "recording_id": "apple_music:1778089055",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_dub",
+        "artist": "Penguin Pirate",
+        "song": "Ambient dub",
+        "recordingUrl": "https://music.apple.com/us/album/ambient-dub/1778089053?i=1778089055&uo=4",
+        "recordingId": "apple_music:1778089055",
+        "provider": "apple_music",
+        "appleTrackId": "1778089055",
+        "releaseTitle": "Ambient dub - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/68/4e/f5/684ef5c5-ba2d-8b3b-7f3a-68a70b55d598/mzaf_18312307051207661927.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/ambient-dub/1778089053",
+        "evidenceLabel": "Apple Music · Ambient dub - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1778089053",
+        "appleArtistId": "1749807354",
+        "applePrimaryGenre": "Dubstep",
+        "metadataUrl": "https://music.apple.com/us/album/ambient-dub/1778089053",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Penguin Pirate"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:00:12.482Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/68/4e/f5/684ef5c5-ba2d-8b3b-7f3a-68a70b55d598/mzaf_18312307051207661927.plus.aac.p.m4a",
+          "sha256": "1bfb787a8bab99d1ab38bf99d26a3c18af22a9f463c56be7020ecb6261a0282f",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "307bcc0816e7e412f96f98a8c5d7de6a5d1d5f3cd06e4167f0c5588b70cdbe7b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3627695339995194,
+          "checkedAt": "2026-12-18T05:00:12.482Z",
+          "recordingId": "apple_music:1778089055",
+          "artist": "Penguin Pirate",
+          "song": "Ambient dub",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/68/4e/f5/684ef5c5-ba2d-8b3b-7f3a-68a70b55d598/mzaf_18312307051207661927.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0f6e0dab85ec4d348556d7ad6b7ee9a655fbda8df201bf6a059027e32cf15d6b",
+          "playbackRate": 3
+        },
+        "metadataSha256": "cbb36ab5304c758ac22b04113304da014dc9fa1087fd3f9bfe19fc2ae73d78f3"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_dub",
+        "artist": "Sounds from the Ground",
+        "song": "Drugstore",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/58/a5/be/58a5be81-8d5c-5b47-fc64-93675d004c0f/mzaf_4412596763980343298.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/b1/9e/6e/mzi.qkcybhaz.jpg/600x600bb.jpg",
+        "release_date": "1999-11-08",
+        "duration_sec": "424.066",
+        "artist_genre": "ambient dub",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/bodega-bay/311851726?i=311851741&uo=4",
+        "source_url": "https://music.apple.com/us/album/drugstore/311851726?i=311851742&uo=4",
+        "recording_id": "apple_music:311851742",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_dub",
+        "artist": "Sounds from the Ground",
+        "song": "Drugstore",
+        "recordingUrl": "https://music.apple.com/us/album/drugstore/311851726?i=311851742&uo=4",
+        "recordingId": "apple_music:311851742",
+        "provider": "apple_music",
+        "appleTrackId": "311851742",
+        "releaseTitle": "Mosaic",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/58/a5/be/58a5be81-8d5c-5b47-fc64-93675d004c0f/mzaf_4412596763980343298.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/bodega-bay/311851726?i=311851741&uo=4",
+        "evidenceLabel": "Mosaic",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "311851726",
+        "appleArtistId": "5315226",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/drugstore/311851726",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sounds from the Ground"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:28:20.100Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/58/a5/be/58a5be81-8d5c-5b47-fc64-93675d004c0f/mzaf_4412596763980343298.plus.aac.p.m4a",
+          "sha256": "4224246914e1d18e0b78dba94b37f92fa11b05e7852b5260983567e573a14b2b",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "182c656bc5ebceeb046e096fe483582c67342db35097728f952142134907ae62",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2043153933280517,
+          "checkedAt": "2026-12-18T04:28:20.100Z",
+          "recordingId": "apple_music:311851742",
+          "artist": "Sounds from the Ground",
+          "song": "Drugstore",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/58/a5/be/58a5be81-8d5c-5b47-fc64-93675d004c0f/mzaf_4412596763980343298.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "dab17ca1e61b89df948ab705cc8a182e57592cf1e132482b7748f5740c781b39",
+          "playbackRate": 2
+        },
+        "metadataSha256": "37c8d0141d1eb12b3ac8346d4d39c9cf9ee6ff15e52ca584f71e2b048dc58b65",
+        "anchorRecordingId": "apple_music:311851741",
+        "anchorArtistName": "Sounds from the Ground",
+        "anchorTrackName": "bodega Bay"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_dub",
+        "artist": "Sounds from the Ground",
+        "song": "Marshmello",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e0/68/c6/e068c6da-77a0-1004-88b9-6a8dfe721806/mzaf_2075283699262134580.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/b1/9e/6e/mzi.qkcybhaz.jpg/600x600bb.jpg",
+        "release_date": "1999-11-08",
+        "duration_sec": "390.906",
+        "artist_genre": "ambient dub",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/bodega-bay/311851726?i=311851741&uo=4",
+        "source_url": "https://music.apple.com/us/album/marshmello/311851726?i=311851744&uo=4",
+        "recording_id": "apple_music:311851744",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_dub",
+        "artist": "Sounds from the Ground",
+        "song": "Marshmello",
+        "recordingUrl": "https://music.apple.com/us/album/marshmello/311851726?i=311851744&uo=4",
+        "recordingId": "apple_music:311851744",
+        "provider": "apple_music",
+        "appleTrackId": "311851744",
+        "releaseTitle": "Mosaic",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e0/68/c6/e068c6da-77a0-1004-88b9-6a8dfe721806/mzaf_2075283699262134580.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/bodega-bay/311851726?i=311851741&uo=4",
+        "evidenceLabel": "Mosaic",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "311851726",
+        "appleArtistId": "5315226",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/marshmello/311851726",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sounds from the Ground"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:07:25.877Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e0/68/c6/e068c6da-77a0-1004-88b9-6a8dfe721806/mzaf_2075283699262134580.plus.aac.p.m4a",
+          "sha256": "daaaab0aa1638a8f053b05cdb9f47fdcf8b14ef14a0701d9025d19845047567a",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "182c656bc5ebceeb046e096fe483582c67342db35097728f952142134907ae62",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.251026327982181,
+          "checkedAt": "2026-12-18T05:07:25.877Z",
+          "recordingId": "apple_music:311851744",
+          "artist": "Sounds from the Ground",
+          "song": "Marshmello",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e0/68/c6/e068c6da-77a0-1004-88b9-6a8dfe721806/mzaf_2075283699262134580.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "90c1d7931edee7456463ef782d32c47f2d1e812d5e285eae42f672017297e8e0",
+          "playbackRate": 3
+        },
+        "metadataSha256": "37c8d0141d1eb12b3ac8346d4d39c9cf9ee6ff15e52ca584f71e2b048dc58b65",
+        "anchorRecordingId": "apple_music:311851741",
+        "anchorArtistName": "Sounds from the Ground",
+        "anchorTrackName": "bodega Bay"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_dub",
+        "artist": "Sounds from the Ground",
+        "song": "Tale Before Time",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/78/f0/64/78f064bd-dd24-6aa9-d6d7-85704261c50b/mzaf_3859012891958166701.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/ae/2b/13/mzi.yvfssfur.jpg/600x600bb.jpg",
+        "release_date": "2010-03-08",
+        "duration_sec": "371.545",
+        "artist_genre": "ambient dub",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/corran/348348377?i=348348663&uo=4",
+        "source_url": "https://music.apple.com/us/album/tale-before-time/348348377?i=348348525&uo=4",
+        "recording_id": "apple_music:348348525",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_dub",
+        "artist": "Sounds from the Ground",
+        "song": "Tale Before Time",
+        "recordingUrl": "https://music.apple.com/us/album/tale-before-time/348348377?i=348348525&uo=4",
+        "recordingId": "apple_music:348348525",
+        "provider": "apple_music",
+        "appleTrackId": "348348525",
+        "releaseTitle": "Spectral EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/78/f0/64/78f064bd-dd24-6aa9-d6d7-85704261c50b/mzaf_3859012891958166701.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/corran/348348377?i=348348663&uo=4",
+        "evidenceLabel": "Spectral EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "348348377",
+        "appleArtistId": "5315226",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/tale-before-time/348348377",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sounds from the Ground"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:18:33.961Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/78/f0/64/78f064bd-dd24-6aa9-d6d7-85704261c50b/mzaf_3859012891958166701.plus.aac.p.m4a",
+          "sha256": "762550202b8b38551dfe4f8f6c1849d3c5c1e179136e1abf6e236553e5c355a0",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "faf410304310fbdb9544deddf1286a6e6db61a051b3f2f4ff1d753e198a3b085",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.198651837001643,
+          "checkedAt": "2026-12-18T05:18:33.961Z",
+          "recordingId": "apple_music:348348525",
+          "artist": "Sounds from the Ground",
+          "song": "Tale Before Time",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/78/f0/64/78f064bd-dd24-6aa9-d6d7-85704261c50b/mzaf_3859012891958166701.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f4a102976bb17727f905f5300b56cb1f3af50f8c4dbc59b8a2b0b5dcc253d78e",
+          "playbackRate": 3
+        },
+        "metadataSha256": "37c8d0141d1eb12b3ac8346d4d39c9cf9ee6ff15e52ca584f71e2b048dc58b65",
+        "anchorRecordingId": "apple_music:348348663",
+        "anchorArtistName": "Sounds from the Ground",
+        "anchorTrackName": "Corran"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_dub",
+        "artist": "Sounds from the Ground",
+        "song": "Gather",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/fd/b3/f5/fdb3f55e-258b-1077-4b9f-a5c9ae2ffacf/mzaf_5985302256929026052.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ad/47/6e/ad476e9b-e9a3-b9b3-40b3-2cd82827cd8e/s05.knkjpndy.jpg/600x600bb.jpg",
+        "release_date": "1995-01-01",
+        "duration_sec": "372.733",
+        "artist_genre": "ambient dub",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/drawn-to-the-woman/35758869?i=35758679&uo=4",
+        "source_url": "https://music.apple.com/us/album/gather/35758869?i=35758675&uo=4",
+        "recording_id": "apple_music:35758675",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_dub",
+        "artist": "Sounds from the Ground",
+        "song": "Gather",
+        "recordingUrl": "https://music.apple.com/us/album/gather/35758869?i=35758675&uo=4",
+        "recordingId": "apple_music:35758675",
+        "provider": "apple_music",
+        "appleTrackId": "35758675",
+        "releaseTitle": "Kin",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/fd/b3/f5/fdb3f55e-258b-1077-4b9f-a5c9ae2ffacf/mzaf_5985302256929026052.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/drawn-to-the-woman/35758869?i=35758679&uo=4",
+        "evidenceLabel": "Kin",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "35758869",
+        "appleArtistId": "5315226",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/gather/35758869",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sounds from the Ground"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:19:29.182Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/fd/b3/f5/fdb3f55e-258b-1077-4b9f-a5c9ae2ffacf/mzaf_5985302256929026052.plus.aac.p.m4a",
+          "sha256": "43c6ec0508a541c5603f471d2c526a00055f98084a89c8aea37f1f65c85e2e93",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "42441ce2ff953ee4729e3c0a85e95a24e0039cc58063014e75add94f6a6ca134",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.317180447029346,
+          "checkedAt": "2026-12-18T05:19:29.182Z",
+          "recordingId": "apple_music:35758675",
+          "artist": "Sounds from the Ground",
+          "song": "Gather",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/fd/b3/f5/fdb3f55e-258b-1077-4b9f-a5c9ae2ffacf/mzaf_5985302256929026052.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f5ff56fb1dc984a6ad5bc8966228da7acc1a10e581e87f87598715574ffab9c9",
+          "playbackRate": 3
+        },
+        "metadataSha256": "37c8d0141d1eb12b3ac8346d4d39c9cf9ee6ff15e52ca584f71e2b048dc58b65",
+        "anchorRecordingId": "apple_music:35758679",
+        "anchorArtistName": "Sounds from the Ground",
+        "anchorTrackName": "Drawn To The Woman"
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-18T03:25:58.198Z",
+  "checkedAt": "2026-12-18T05:19:29.182Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:1784299476",

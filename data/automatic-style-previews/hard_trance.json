@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "hard_trance",
-  "checkedAt": "2026-12-18T03:24:31.155Z",
+  "checkedAt": "2026-12-18T05:19:23.571Z",
   "records": [
     {
       "row": {
@@ -2201,6 +2201,3546 @@
         "anchorRecordingId": "apple_music:438738791",
         "anchorArtistName": "Kai Tracid",
         "anchorTrackName": "Too Many Times"
+      }
+    },
+    {
+      "row": {
+        "style": "hard_trance",
+        "artist": "Delegate",
+        "song": "Without Warning",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/7c/b5/ed/7cb5ed98-125f-1486-da32-fa7677a7337f/mzaf_1907865646447322692.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/e5/47/d5/e547d51e-7be3-7f46-b462-b53149eee272/cover_10110721.jpg/600x600bb.jpg",
+        "release_date": "2010-05-31",
+        "duration_sec": "468.0",
+        "artist_genre": "hard trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/without-warning/1155451241",
+        "source_url": "https://music.apple.com/us/album/without-warning/1155451241?i=1155453688&uo=4",
+        "recording_id": "apple_music:1155453688",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hard_trance",
+        "artist": "Delegate",
+        "song": "Without Warning",
+        "recordingUrl": "https://music.apple.com/us/album/without-warning/1155451241?i=1155453688&uo=4",
+        "recordingId": "apple_music:1155453688",
+        "provider": "apple_music",
+        "appleTrackId": "1155453688",
+        "releaseTitle": "Avantgarde Hardtrance, Vol. 2",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/7c/b5/ed/7cb5ed98-125f-1486-da32-fa7677a7337f/mzaf_1907865646447322692.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/without-warning/1155451241",
+        "evidenceLabel": "Apple Music · Avantgarde Hardtrance, Vol. 2",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1155451241",
+        "appleArtistId": "95224383",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/without-warning/1155451241",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Delegate"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:56.886Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/7c/b5/ed/7cb5ed98-125f-1486-da32-fa7677a7337f/mzaf_1907865646447322692.plus.aac.p.m4a",
+          "sha256": "c174faf0ece2b6f4e80d3ff209799e47accacdd2d326a2d6c38aec236cd5d28c",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "fa179834b84fbecf3278665a4e334725c403db8ad390b20a852424a45fa8b605",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.143892124976258,
+          "checkedAt": "2026-12-18T05:01:56.886Z",
+          "recordingId": "apple_music:1155453688",
+          "artist": "Delegate",
+          "song": "Without Warning",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/7c/b5/ed/7cb5ed98-125f-1486-da32-fa7677a7337f/mzaf_1907865646447322692.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7781cf577034baa0758986c35c218d0e34d32db274e20ebe67329b963a929267",
+          "playbackRate": 3
+        },
+        "metadataSha256": "33067c93628ebdeee23d0f05e8f212fe8a0c9f730d47ecd1403fd6969528b113"
+      }
+    },
+    {
+      "row": {
+        "style": "hard_trance",
+        "artist": "Mickee Kay & Spellweaver",
+        "song": "Verified",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/8d/e0/cb/8de0cbcd-b663-9543-b361-50eef4271060/mzaf_7536246419789931255.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/e5/47/d5/e547d51e-7be3-7f46-b462-b53149eee272/cover_10110721.jpg/600x600bb.jpg",
+        "release_date": "2009-03-03",
+        "duration_sec": "563.2",
+        "artist_genre": "hard trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/verified/1155451241",
+        "source_url": "https://music.apple.com/us/album/verified/1155451241?i=1155453730&uo=4",
+        "recording_id": "apple_music:1155453730",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hard_trance",
+        "artist": "Mickee Kay & Spellweaver",
+        "song": "Verified",
+        "recordingUrl": "https://music.apple.com/us/album/verified/1155451241?i=1155453730&uo=4",
+        "recordingId": "apple_music:1155453730",
+        "provider": "apple_music",
+        "appleTrackId": "1155453730",
+        "releaseTitle": "Avantgarde Hardtrance, Vol. 2",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/8d/e0/cb/8de0cbcd-b663-9543-b361-50eef4271060/mzaf_7536246419789931255.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/verified/1155451241",
+        "evidenceLabel": "Apple Music · Avantgarde Hardtrance, Vol. 2",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1155451241",
+        "appleArtistId": "310055332",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/verified/1155451241",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Mickee Kay & Spellweaver"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:02:29.460Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/8d/e0/cb/8de0cbcd-b663-9543-b361-50eef4271060/mzaf_7536246419789931255.plus.aac.p.m4a",
+          "sha256": "ce281c910f05f8133dd4576dcb0c78c51b50a5623c3a1a3225e84b4146a68be8",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "fa179834b84fbecf3278665a4e334725c403db8ad390b20a852424a45fa8b605",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3289207759875454,
+          "checkedAt": "2026-12-18T05:02:29.460Z",
+          "recordingId": "apple_music:1155453730",
+          "artist": "Mickee Kay & Spellweaver",
+          "song": "Verified",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/8d/e0/cb/8de0cbcd-b663-9543-b361-50eef4271060/mzaf_7536246419789931255.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "68052ff6409f8d829c1c9342e5b6c5fd916bc37158ee482adf52cc59f356b7da",
+          "playbackRate": 3
+        },
+        "metadataSha256": "33067c93628ebdeee23d0f05e8f212fe8a0c9f730d47ecd1403fd6969528b113"
+      }
+    },
+    {
+      "row": {
+        "style": "hard_trance",
+        "artist": "DJ 156 BPM",
+        "song": "Bring It Up!",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/b7/5e/bc/b75ebc60-71fd-afb6-22ea-0825b365adaf/mzaf_1625951714419998514.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/3e/30/a7/3e30a7ac-8c11-ce11-3e27-098325cb5ba9/cover.jpg/600x600bb.jpg",
+        "release_date": "2016-03-18",
+        "duration_sec": "315.496",
+        "artist_genre": "hard trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/bring-it-up/1218022750",
+        "source_url": "https://music.apple.com/us/album/bring-it-up/1218022750?i=1218023126&uo=4",
+        "recording_id": "apple_music:1218023126",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hard_trance",
+        "artist": "DJ 156 BPM",
+        "song": "Bring It Up!",
+        "recordingUrl": "https://music.apple.com/us/album/bring-it-up/1218022750?i=1218023126&uo=4",
+        "recordingId": "apple_music:1218023126",
+        "provider": "apple_music",
+        "appleTrackId": "1218023126",
+        "releaseTitle": "Hard Trance",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/b7/5e/bc/b75ebc60-71fd-afb6-22ea-0825b365adaf/mzaf_1625951714419998514.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/bring-it-up/1218022750",
+        "evidenceLabel": "Apple Music · Hard Trance",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1218022750",
+        "appleArtistId": "1001699049",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/bring-it-up/1218022750",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ 156 BPM"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:59.285Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/b7/5e/bc/b75ebc60-71fd-afb6-22ea-0825b365adaf/mzaf_1625951714419998514.plus.aac.p.m4a",
+          "sha256": "f4ee8c9bc7cbb7d9f22bb71d5797cc3140c93457753b283dcdfd63f5681ba9f9",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f14b384eb3d8ae43455a80932506f82d29ef53bcc7d01a1b304704caf1bca98b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.141017287982955,
+          "checkedAt": "2026-12-18T05:01:59.285Z",
+          "recordingId": "apple_music:1218023126",
+          "artist": "DJ 156 BPM",
+          "song": "Bring It Up!",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/b7/5e/bc/b75ebc60-71fd-afb6-22ea-0825b365adaf/mzaf_1625951714419998514.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2794380ce328a329ad69eb588e927783eea5313361778e0258257a6135f4b3ac",
+          "playbackRate": 3
+        },
+        "metadataSha256": "33067c93628ebdeee23d0f05e8f212fe8a0c9f730d47ecd1403fd6969528b113"
+      }
+    },
+    {
+      "row": {
+        "style": "hard_trance",
+        "artist": "CJ Alexis",
+        "song": "Beats",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/a6/09/21/a6092151-ece1-efd6-edeb-90e3966e6014/mzaf_3180042305110194062.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/49/06/f7/4906f7fe-9ec8-58d4-944f-de80b663a7a7/cover.jpg/600x600bb.jpg",
+        "release_date": "2013-11-07",
+        "duration_sec": "145.905",
+        "artist_genre": "hard trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/beats/1297403189",
+        "source_url": "https://music.apple.com/us/album/beats/1297403189?i=1297403191&uo=4",
+        "recording_id": "apple_music:1297403191",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hard_trance",
+        "artist": "CJ Alexis",
+        "song": "Beats",
+        "recordingUrl": "https://music.apple.com/us/album/beats/1297403189?i=1297403191&uo=4",
+        "recordingId": "apple_music:1297403191",
+        "provider": "apple_music",
+        "appleTrackId": "1297403191",
+        "releaseTitle": "Hard Trance",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/a6/09/21/a6092151-ece1-efd6-edeb-90e3966e6014/mzaf_3180042305110194062.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/beats/1297403189",
+        "evidenceLabel": "Apple Music · Hard Trance",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1297403189",
+        "appleArtistId": "680277028",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/beats/1297403189",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "CJ Alexis"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:58.559Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/a6/09/21/a6092151-ece1-efd6-edeb-90e3966e6014/mzaf_3180042305110194062.plus.aac.p.m4a",
+          "sha256": "eb413da3faca4442e47d8bc1b792be6c63a0fdaef476ef0ef6ead39242876142",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1497ce20bba15d03ac6b92093bc735f62fe3cb948d248939475af2f6718310e9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3086968270047823,
+          "checkedAt": "2026-12-18T05:01:58.559Z",
+          "recordingId": "apple_music:1297403191",
+          "artist": "CJ Alexis",
+          "song": "Beats",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/a6/09/21/a6092151-ece1-efd6-edeb-90e3966e6014/mzaf_3180042305110194062.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "44535583f492c550c896415b6a92e7bb1bec3d39204539eaf86c24fadc084cb1",
+          "playbackRate": 3
+        },
+        "metadataSha256": "33067c93628ebdeee23d0f05e8f212fe8a0c9f730d47ecd1403fd6969528b113"
+      }
+    },
+    {
+      "row": {
+        "style": "hard_trance",
+        "artist": "Sychovibes",
+        "song": "After the End",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/47/13/43/4713439b-7fc8-35b7-8513-863534185583/mzaf_4218473883886140848.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/28/39/7a/28397ab9-72c6-1c95-bfaf-2812dd9f91c3/193872010786_cover.jpg/600x600bb.jpg",
+        "release_date": "2014-12-09",
+        "duration_sec": "379.413",
+        "artist_genre": "hard trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/after-the-end/1445716000",
+        "source_url": "https://music.apple.com/us/album/after-the-end/1445716000?i=1445716181&uo=4",
+        "recording_id": "apple_music:1445716181",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hard_trance",
+        "artist": "Sychovibes",
+        "song": "After the End",
+        "recordingUrl": "https://music.apple.com/us/album/after-the-end/1445716000?i=1445716181&uo=4",
+        "recordingId": "apple_music:1445716181",
+        "provider": "apple_music",
+        "appleTrackId": "1445716181",
+        "releaseTitle": "Hard Trance 2019 - Top 40 Hits Electronic Hard Psy Goa Techno House EDM Dance",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/47/13/43/4713439b-7fc8-35b7-8513-863534185583/mzaf_4218473883886140848.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/after-the-end/1445716000",
+        "evidenceLabel": "Apple Music · Hard Trance 2019 - Top 40 Hits Electronic Hard Psy Goa Techno House EDM Dance",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1445716000",
+        "appleArtistId": "289315578",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/after-the-end/1445716000",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sychovibes"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:02:01.824Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/47/13/43/4713439b-7fc8-35b7-8513-863534185583/mzaf_4218473883886140848.plus.aac.p.m4a",
+          "sha256": "840700ae923fb568ffc684fe196763c62b839e29bc3566557bf0411476b211ec",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9466d50b431dddc61102dfb64cf80871841265d0397624ffe390854013d6c0ee",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3754136739867193,
+          "checkedAt": "2026-12-18T05:02:01.824Z",
+          "recordingId": "apple_music:1445716181",
+          "artist": "Sychovibes",
+          "song": "After the End",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/47/13/43/4713439b-7fc8-35b7-8513-863534185583/mzaf_4218473883886140848.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "eef4eecdc1da0d30c278cf78ad49134d2d20cecd2f2bb3081ab8c795765bf2ae",
+          "playbackRate": 3
+        },
+        "metadataSha256": "33067c93628ebdeee23d0f05e8f212fe8a0c9f730d47ecd1403fd6969528b113"
+      }
+    },
+    {
+      "row": {
+        "style": "hard_trance",
+        "artist": "DJ Fuchur",
+        "song": "Fly with Me",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/f3/d6/e0/f3d6e098-45bd-2808-7aa0-31c3bc6e94b6/mzaf_2765143257162551874.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/33/93/b5/3393b52f-87c5-e2cd-0571-8ce1a9f8ab13/cover_10110719.jpg/600x600bb.jpg",
+        "release_date": "2010-10-04",
+        "duration_sec": "363.293",
+        "artist_genre": "hard trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/fly-with-me/1655088310",
+        "source_url": "https://music.apple.com/us/album/fly-with-me/1655088310?i=1655088686&uo=4",
+        "recording_id": "apple_music:1655088686",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hard_trance",
+        "artist": "DJ Fuchur",
+        "song": "Fly with Me",
+        "recordingUrl": "https://music.apple.com/us/album/fly-with-me/1655088310?i=1655088686&uo=4",
+        "recordingId": "apple_music:1655088686",
+        "provider": "apple_music",
+        "appleTrackId": "1655088686",
+        "releaseTitle": "Avantgarde Hardtrance, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/f3/d6/e0/f3d6e098-45bd-2808-7aa0-31c3bc6e94b6/mzaf_2765143257162551874.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/fly-with-me/1655088310",
+        "evidenceLabel": "Apple Music · Avantgarde Hardtrance, Vol. 1",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1655088310",
+        "appleArtistId": "34000830",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/fly-with-me/1655088310",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Fuchur"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:54.968Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/f3/d6/e0/f3d6e098-45bd-2808-7aa0-31c3bc6e94b6/mzaf_2765143257162551874.plus.aac.p.m4a",
+          "sha256": "cdde6de58c35b3e442536b45a6272a888bf97b31c4bfd624310072d45b3538d5",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f6e774f282d688ba3ad7fddfef548df3c0c0abd2e9892a1d1c21fc51539e2c2d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.287652300983984,
+          "checkedAt": "2026-12-18T05:01:54.968Z",
+          "recordingId": "apple_music:1655088686",
+          "artist": "DJ Fuchur",
+          "song": "Fly with Me",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/f3/d6/e0/f3d6e098-45bd-2808-7aa0-31c3bc6e94b6/mzaf_2765143257162551874.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9f15d2813b877e12f07461d8e5dd0429e9d91795570d558dbd5754b6153e7ae4",
+          "playbackRate": 3
+        },
+        "metadataSha256": "33067c93628ebdeee23d0f05e8f212fe8a0c9f730d47ecd1403fd6969528b113"
+      }
+    },
+    {
+      "row": {
+        "style": "hard_trance",
+        "artist": "Air Diver",
+        "song": "Déjà-Vu",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/70/52/22/705222d9-c7eb-b7ba-0beb-3eacae4c5dc2/mzaf_6893945431144697370.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/33/93/b5/3393b52f-87c5-e2cd-0571-8ce1a9f8ab13/cover_10110719.jpg/600x600bb.jpg",
+        "release_date": "2012-11-30",
+        "duration_sec": "375.666",
+        "artist_genre": "hard trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/d%C3%A9j%C3%A0-vu/1655088310",
+        "source_url": "https://music.apple.com/us/album/d%C3%A9j%C3%A0-vu/1655088310?i=1655088698&uo=4",
+        "recording_id": "apple_music:1655088698",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hard_trance",
+        "artist": "Air Diver",
+        "song": "Déjà-Vu",
+        "recordingUrl": "https://music.apple.com/us/album/d%C3%A9j%C3%A0-vu/1655088310?i=1655088698&uo=4",
+        "recordingId": "apple_music:1655088698",
+        "provider": "apple_music",
+        "appleTrackId": "1655088698",
+        "releaseTitle": "Avantgarde Hardtrance, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/70/52/22/705222d9-c7eb-b7ba-0beb-3eacae4c5dc2/mzaf_6893945431144697370.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/d%C3%A9j%C3%A0-vu/1655088310",
+        "evidenceLabel": "Apple Music · Avantgarde Hardtrance, Vol. 1",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1655088310",
+        "appleArtistId": "319259834",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/d%C3%A9j%C3%A0-vu/1655088310",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Air Diver"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:56.619Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/70/52/22/705222d9-c7eb-b7ba-0beb-3eacae4c5dc2/mzaf_6893945431144697370.plus.aac.p.m4a",
+          "sha256": "04c195d95742da2b14057f4c65748a5dd68a4dc42fd7b55b3e40069ba7d2587c",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f6e774f282d688ba3ad7fddfef548df3c0c0abd2e9892a1d1c21fc51539e2c2d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.351340685976148,
+          "checkedAt": "2026-12-18T05:01:56.619Z",
+          "recordingId": "apple_music:1655088698",
+          "artist": "Air Diver",
+          "song": "Déjà-Vu",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/70/52/22/705222d9-c7eb-b7ba-0beb-3eacae4c5dc2/mzaf_6893945431144697370.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5cf69f3e44edd196efe3b1752ce84e8e46ed388ff9a950ced627c53c458c94e3",
+          "playbackRate": 3
+        },
+        "metadataSha256": "33067c93628ebdeee23d0f05e8f212fe8a0c9f730d47ecd1403fd6969528b113"
+      }
+    },
+    {
+      "row": {
+        "style": "hard_trance",
+        "artist": "DJ Jordan",
+        "song": "Hard Trance Experience",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/74/f9/79/74f97912-7958-9cad-055e-8d07b1648679/mzaf_11993395499290717430.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/37/d2/7c/37d27cb7-6e0e-2756-85dd-002d3c296fe2/4065328347783.png/600x600bb.jpg",
+        "release_date": "2024-02-16",
+        "duration_sec": "373.356",
+        "artist_genre": "hard trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/hard-trance-experience/1725935760",
+        "source_url": "https://music.apple.com/us/album/hard-trance-experience/1725935760?i=1725935761&uo=4",
+        "recording_id": "apple_music:1725935761",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hard_trance",
+        "artist": "DJ Jordan",
+        "song": "Hard Trance Experience",
+        "recordingUrl": "https://music.apple.com/us/album/hard-trance-experience/1725935760?i=1725935761&uo=4",
+        "recordingId": "apple_music:1725935761",
+        "provider": "apple_music",
+        "appleTrackId": "1725935761",
+        "releaseTitle": "Hard Trance Experience - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/74/f9/79/74f97912-7958-9cad-055e-8d07b1648679/mzaf_11993395499290717430.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/hard-trance-experience/1725935760",
+        "evidenceLabel": "Apple Music · Hard Trance Experience - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1725935760",
+        "appleArtistId": "151212211",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/hard-trance-experience/1725935760",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Jordan"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:02:02.948Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/74/f9/79/74f97912-7958-9cad-055e-8d07b1648679/mzaf_11993395499290717430.plus.aac.p.m4a",
+          "sha256": "7b973b2b475f6ec559a84ed642583a3c24d5077515e75c70e06b547e943c8979",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.016508,
+            "pcmBytes": 10589824
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4a860e7d81fb6550372f792d0519509e06f55cae67b6b8992801a4ca774dae59",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1613768409971574,
+          "checkedAt": "2026-12-18T05:02:02.948Z",
+          "recordingId": "apple_music:1725935761",
+          "artist": "DJ Jordan",
+          "song": "Hard Trance Experience",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/74/f9/79/74f97912-7958-9cad-055e-8d07b1648679/mzaf_11993395499290717430.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "27aa2519a5c7a578f524423522cc9f8fc924af73f61fa977945f3cab8c97fd38",
+          "playbackRate": 3
+        },
+        "metadataSha256": "33067c93628ebdeee23d0f05e8f212fe8a0c9f730d47ecd1403fd6969528b113"
+      }
+    },
+    {
+      "row": {
+        "style": "hard_trance",
+        "artist": "Noisefloor",
+        "song": "Liquid Intelligence",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/77/a8/60/77a86015-cd77-0734-d45b-dbcc118b18e7/mzaf_17266963080602532721.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/9e/51/d5/mzi.wmuramkh.jpg/600x600bb.jpg",
+        "release_date": "2001-01-30",
+        "duration_sec": "386.187",
+        "artist_genre": "hard trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/liquid-intelligence/260058376",
+        "source_url": "https://music.apple.com/us/album/liquid-intelligence/260058376?i=260059630&uo=4",
+        "recording_id": "apple_music:260059630",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hard_trance",
+        "artist": "Noisefloor",
+        "song": "Liquid Intelligence",
+        "recordingUrl": "https://music.apple.com/us/album/liquid-intelligence/260058376?i=260059630&uo=4",
+        "recordingId": "apple_music:260059630",
+        "provider": "apple_music",
+        "appleTrackId": "260059630",
+        "releaseTitle": "Hard Trance",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/77/a8/60/77a86015-cd77-0734-d45b-dbcc118b18e7/mzaf_17266963080602532721.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/liquid-intelligence/260058376",
+        "evidenceLabel": "Apple Music · Hard Trance",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "260058376",
+        "appleArtistId": "212149144",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/liquid-intelligence/260058376",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Noisefloor"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:02:00.063Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/77/a8/60/77a86015-cd77-0734-d45b-dbcc118b18e7/mzaf_17266963080602532721.plus.aac.p.m4a",
+          "sha256": "8016c4a3c4f6f5575d379e7b638c0b5e3d4c06284611f55801e8975d7979b67c",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "639e74f1484a35af6a33dd3aea322675817bb555e65885dd17ba5a5535ef71f2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2008023470219364,
+          "checkedAt": "2026-12-18T05:02:00.063Z",
+          "recordingId": "apple_music:260059630",
+          "artist": "Noisefloor",
+          "song": "Liquid Intelligence",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/77/a8/60/77a86015-cd77-0734-d45b-dbcc118b18e7/mzaf_17266963080602532721.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2085d20b374cb726168a0e90718fe8bddc6feca266d5d708c38034305f19bbe7",
+          "playbackRate": 3
+        },
+        "metadataSha256": "33067c93628ebdeee23d0f05e8f212fe8a0c9f730d47ecd1403fd6969528b113"
+      }
+    },
+    {
+      "row": {
+        "style": "hard_trance",
+        "artist": "Ben Bording",
+        "song": "Protocols",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b0/3f/14/b03f14fe-769b-a8b4-7361-cb47ce00c6f7/mzaf_911640741230749421.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/9e/51/d5/mzi.wmuramkh.jpg/600x600bb.jpg",
+        "release_date": "2007-07-30",
+        "duration_sec": "495.429",
+        "artist_genre": "hard trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/protocols/260058376",
+        "source_url": "https://music.apple.com/us/album/protocols/260058376?i=260059818&uo=4",
+        "recording_id": "apple_music:260059818",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hard_trance",
+        "artist": "Ben Bording",
+        "song": "Protocols",
+        "recordingUrl": "https://music.apple.com/us/album/protocols/260058376?i=260059818&uo=4",
+        "recordingId": "apple_music:260059818",
+        "provider": "apple_music",
+        "appleTrackId": "260059818",
+        "releaseTitle": "Hard Trance",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b0/3f/14/b03f14fe-769b-a8b4-7361-cb47ce00c6f7/mzaf_911640741230749421.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/protocols/260058376",
+        "evidenceLabel": "Apple Music · Hard Trance",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "260058376",
+        "appleArtistId": "207679240",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/protocols/260058376",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ben Bording"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:02:01.878Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b0/3f/14/b03f14fe-769b-a8b4-7361-cb47ce00c6f7/mzaf_911640741230749421.plus.aac.p.m4a",
+          "sha256": "63137d909cc755dabf2467cdba83013a5b253c2a29c13ed89d1db7a8b8a35af3",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "639e74f1484a35af6a33dd3aea322675817bb555e65885dd17ba5a5535ef71f2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.285225937975788,
+          "checkedAt": "2026-12-18T05:02:01.878Z",
+          "recordingId": "apple_music:260059818",
+          "artist": "Ben Bording",
+          "song": "Protocols",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b0/3f/14/b03f14fe-769b-a8b4-7361-cb47ce00c6f7/mzaf_911640741230749421.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d368c4324472bca75ec4adec73d2eba8acdc4a703410fc1f365d1987de24d699",
+          "playbackRate": 3
+        },
+        "metadataSha256": "33067c93628ebdeee23d0f05e8f212fe8a0c9f730d47ecd1403fd6969528b113"
+      }
+    },
+    {
+      "row": {
+        "style": "hard_trance",
+        "artist": "Bytes Brothers",
+        "song": "Discover the World",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/35/1d/3c/351d3cd6-596f-dc09-8aec-528cbe7da7ad/mzaf_3431852908824524781.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/13/5f/a2/mzi.xhpyqgjz.jpg/600x600bb.jpg",
+        "release_date": "2003-01-01",
+        "duration_sec": "495.187",
+        "artist_genre": "hard trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/discover-the-world/308010165",
+        "source_url": "https://music.apple.com/us/album/discover-the-world/308010165?i=308010202&uo=4",
+        "recording_id": "apple_music:308010202",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hard_trance",
+        "artist": "Bytes Brothers",
+        "song": "Discover the World",
+        "recordingUrl": "https://music.apple.com/us/album/discover-the-world/308010165?i=308010202&uo=4",
+        "recordingId": "apple_music:308010202",
+        "provider": "apple_music",
+        "appleTrackId": "308010202",
+        "releaseTitle": "Hardtrance Will Never Die",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/35/1d/3c/351d3cd6-596f-dc09-8aec-528cbe7da7ad/mzaf_3431852908824524781.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/discover-the-world/308010165",
+        "evidenceLabel": "Apple Music · Hardtrance Will Never Die",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "308010165",
+        "appleArtistId": "308010199",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/discover-the-world/308010165",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Bytes Brothers"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:02:04.933Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/35/1d/3c/351d3cd6-596f-dc09-8aec-528cbe7da7ad/mzaf_3431852908824524781.plus.aac.p.m4a",
+          "sha256": "f454956812d5fcb270db0206d307b27cc012da876a867e9b287f485041e8e232",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1639688ff13f2d806e16c4a8cbf841c331254b2429fc681412b33b754e082f02",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.170832203997382,
+          "checkedAt": "2026-12-18T05:02:04.933Z",
+          "recordingId": "apple_music:308010202",
+          "artist": "Bytes Brothers",
+          "song": "Discover the World",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/35/1d/3c/351d3cd6-596f-dc09-8aec-528cbe7da7ad/mzaf_3431852908824524781.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "67f0381f4b4202f908120e4854edf5235ba3aa0f6aefd4d27ccf10b11eb29b6d",
+          "playbackRate": 3
+        },
+        "metadataSha256": "33067c93628ebdeee23d0f05e8f212fe8a0c9f730d47ecd1403fd6969528b113"
+      }
+    },
+    {
+      "row": {
+        "style": "hard_trance",
+        "artist": "Melvin Z.",
+        "song": "Fire",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/96/46/3c/96463c47-880d-50ac-0648-b380c7555b7f/mzaf_2049166141524454962.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/13/5f/a2/mzi.xhpyqgjz.jpg/600x600bb.jpg",
+        "release_date": "2003-01-01",
+        "duration_sec": "390.147",
+        "artist_genre": "hard trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/fire/308010165",
+        "source_url": "https://music.apple.com/us/album/fire/308010165?i=308010216&uo=4",
+        "recording_id": "apple_music:308010216",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hard_trance",
+        "artist": "Melvin Z.",
+        "song": "Fire",
+        "recordingUrl": "https://music.apple.com/us/album/fire/308010165?i=308010216&uo=4",
+        "recordingId": "apple_music:308010216",
+        "provider": "apple_music",
+        "appleTrackId": "308010216",
+        "releaseTitle": "Hardtrance Will Never Die",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/96/46/3c/96463c47-880d-50ac-0648-b380c7555b7f/mzaf_2049166141524454962.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/fire/308010165",
+        "evidenceLabel": "Apple Music · Hardtrance Will Never Die",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "308010165",
+        "appleArtistId": "308010217",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/fire/308010165",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Melvin Z."
+          }
+        ],
+        "checkedAt": "2026-12-18T05:02:05.076Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/96/46/3c/96463c47-880d-50ac-0648-b380c7555b7f/mzaf_2049166141524454962.plus.aac.p.m4a",
+          "sha256": "1753a1e318b8cb402df0fcc9679a2aa07f200bc7bdd970d6f7da2988842277d1",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1639688ff13f2d806e16c4a8cbf841c331254b2429fc681412b33b754e082f02",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2147011470029336,
+          "checkedAt": "2026-12-18T05:02:05.076Z",
+          "recordingId": "apple_music:308010216",
+          "artist": "Melvin Z.",
+          "song": "Fire",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/96/46/3c/96463c47-880d-50ac-0648-b380c7555b7f/mzaf_2049166141524454962.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "482f8785b638cd7ad714e52d1470f41baccbb87ef5d9a821231b43cc6af2404e",
+          "playbackRate": 3
+        },
+        "metadataSha256": "33067c93628ebdeee23d0f05e8f212fe8a0c9f730d47ecd1403fd6969528b113"
+      }
+    },
+    {
+      "row": {
+        "style": "hard_trance",
+        "artist": "Pro-Active",
+        "song": "The Beat Goes On",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/f8/1b/04/f81b04c5-5053-b27d-14be-e91223786f74/mzaf_4697774521632386921.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/13/5f/a2/mzi.xhpyqgjz.jpg/600x600bb.jpg",
+        "release_date": "2003-01-01",
+        "duration_sec": "435.16",
+        "artist_genre": "hard trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/the-beat-goes-on/308010165",
+        "source_url": "https://music.apple.com/us/album/the-beat-goes-on/308010165?i=308010220&uo=4",
+        "recording_id": "apple_music:308010220",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hard_trance",
+        "artist": "Pro-Active",
+        "song": "The Beat Goes On",
+        "recordingUrl": "https://music.apple.com/us/album/the-beat-goes-on/308010165?i=308010220&uo=4",
+        "recordingId": "apple_music:308010220",
+        "provider": "apple_music",
+        "appleTrackId": "308010220",
+        "releaseTitle": "Hardtrance Will Never Die",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/f8/1b/04/f81b04c5-5053-b27d-14be-e91223786f74/mzaf_4697774521632386921.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/the-beat-goes-on/308010165",
+        "evidenceLabel": "Apple Music · Hardtrance Will Never Die",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "308010165",
+        "appleArtistId": "155796452",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/the-beat-goes-on/308010165",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Pro-Active"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:02:06.542Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/f8/1b/04/f81b04c5-5053-b27d-14be-e91223786f74/mzaf_4697774521632386921.plus.aac.p.m4a",
+          "sha256": "d5396effbf36ada56fb7dc7b8dc30bb33c39eba8e73666bd6efa9ae9588377b1",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1639688ff13f2d806e16c4a8cbf841c331254b2429fc681412b33b754e082f02",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3496262630111993,
+          "checkedAt": "2026-12-18T05:02:06.542Z",
+          "recordingId": "apple_music:308010220",
+          "artist": "Pro-Active",
+          "song": "The Beat Goes On",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/f8/1b/04/f81b04c5-5053-b27d-14be-e91223786f74/mzaf_4697774521632386921.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "00c101e4bd3b232be5efd0d2be876aa825cbfc823c56487f4d7e1d8491bc9077",
+          "playbackRate": 3
+        },
+        "metadataSha256": "33067c93628ebdeee23d0f05e8f212fe8a0c9f730d47ecd1403fd6969528b113"
+      }
+    },
+    {
+      "row": {
+        "style": "hard_trance",
+        "artist": "Phoenixx",
+        "song": "The Mongolian Rider",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/65/85/12/65851221-1e84-5174-4c55-25d200a693d5/mzaf_136097124858741850.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/63/94/7b/mzi.kxgigwih.tif/600x600bb.jpg",
+        "release_date": "2010-05-01",
+        "duration_sec": "472.829",
+        "artist_genre": "hard trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/the-mongolian-rider/374512761",
+        "source_url": "https://music.apple.com/us/album/the-mongolian-rider/374512761?i=374512863&uo=4",
+        "recording_id": "apple_music:374512863",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hard_trance",
+        "artist": "Phoenixx",
+        "song": "The Mongolian Rider",
+        "recordingUrl": "https://music.apple.com/us/album/the-mongolian-rider/374512761?i=374512863&uo=4",
+        "recordingId": "apple_music:374512863",
+        "provider": "apple_music",
+        "appleTrackId": "374512863",
+        "releaseTitle": "Influence 2.2: A Hard Trance Experience",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/65/85/12/65851221-1e84-5174-4c55-25d200a693d5/mzaf_136097124858741850.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/the-mongolian-rider/374512761",
+        "evidenceLabel": "Apple Music · Influence 2.2: A Hard Trance Experience",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "374512761",
+        "appleArtistId": "1399028141",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/the-mongolian-rider/374512761",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Phoenixx"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:32.836Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/65/85/12/65851221-1e84-5174-4c55-25d200a693d5/mzaf_136097124858741850.plus.aac.p.m4a",
+          "sha256": "8123d4842afebb4ae7ec3e803a11092a2177e6e4034c18c256ccb07178deb90a",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a3f892f2483dfda948bba90c4729bbae78cb64a2917f3b26943a6b1f6634c8b3",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2185394240046863,
+          "checkedAt": "2026-12-18T05:05:32.836Z",
+          "recordingId": "apple_music:374512863",
+          "artist": "Phoenixx",
+          "song": "The Mongolian Rider",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/65/85/12/65851221-1e84-5174-4c55-25d200a693d5/mzaf_136097124858741850.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a2ef0fc4330e2b757fb42cd923b0f1cfe78db418a8f310d4d385409952713dde",
+          "playbackRate": 3
+        },
+        "metadataSha256": "535f30113e5552578cba81fb8927b6fed6c906cc0d8e37c74664254f1116870c"
+      }
+    },
+    {
+      "row": {
+        "style": "hard_trance",
+        "artist": "Kai Tracid",
+        "song": "Express Your Hidden Passion",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/37/b2/2b/37b22b9a-c010-4d82-cc78-a2cb96034a83/mzaf_6672119531931168601.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/b5/7c/39/mzi.ulkbuvtg.jpg/600x600bb.jpg",
+        "release_date": "2005-02-28",
+        "duration_sec": "412.107",
+        "artist_genre": "hard trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/follow-me-freely/438686775?i=438686811&uo=4",
+        "source_url": "https://music.apple.com/us/album/express-your-hidden-passion/438686775?i=438686798&uo=4",
+        "recording_id": "apple_music:438686798",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hard_trance",
+        "artist": "Kai Tracid",
+        "song": "Express Your Hidden Passion",
+        "recordingUrl": "https://music.apple.com/us/album/express-your-hidden-passion/438686775?i=438686798&uo=4",
+        "recordingId": "apple_music:438686798",
+        "provider": "apple_music",
+        "appleTrackId": "438686798",
+        "releaseTitle": "Contemplate The Reason You Exist",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/37/b2/2b/37b22b9a-c010-4d82-cc78-a2cb96034a83/mzaf_6672119531931168601.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/follow-me-freely/438686775?i=438686811&uo=4",
+        "evidenceLabel": "Contemplate The Reason You Exist",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "438686775",
+        "appleArtistId": "17503195",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/express-your-hidden-passion/438686775",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kai Tracid"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:11:30.052Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/37/b2/2b/37b22b9a-c010-4d82-cc78-a2cb96034a83/mzaf_6672119531931168601.plus.aac.p.m4a",
+          "sha256": "279438c23565ae96433ec36e886f485a881ce772689830ce380633f6c4bb839b",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2b287f4e53cc1bbdaa8f9088af4851f668853e343128bd1834835d00553d092b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3752855930401475,
+          "checkedAt": "2026-12-18T05:11:30.052Z",
+          "recordingId": "apple_music:438686798",
+          "artist": "Kai Tracid",
+          "song": "Express Your Hidden Passion",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/37/b2/2b/37b22b9a-c010-4d82-cc78-a2cb96034a83/mzaf_6672119531931168601.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3b9a6990ae30b2b654bcf6091d192eeb59244f6b308b1d24653f2f956c5f7d38",
+          "playbackRate": 3
+        },
+        "metadataSha256": "92662a993cf893efd4a1cfaff6ff164187bec730b95e164641c9878a689dddf1",
+        "anchorRecordingId": "apple_music:438686811",
+        "anchorArtistName": "Kai Tracid",
+        "anchorTrackName": "Follow Me Freely"
+      }
+    },
+    {
+      "row": {
+        "style": "hard_trance",
+        "artist": "Kai Tracid",
+        "song": "Far Beyond Your Wildest Imagination",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ee/c6/24/eec62448-776d-e2ca-5d59-b1c28e8dc662/mzaf_6660279746170342732.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/b5/7c/39/mzi.ulkbuvtg.jpg/600x600bb.jpg",
+        "release_date": "2005-02-28",
+        "duration_sec": "337.85",
+        "artist_genre": "hard trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/follow-me-freely/438686775?i=438686811&uo=4",
+        "source_url": "https://music.apple.com/us/album/far-beyond-your-wildest-imagination/438686775?i=438686838&uo=4",
+        "recording_id": "apple_music:438686838",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hard_trance",
+        "artist": "Kai Tracid",
+        "song": "Far Beyond Your Wildest Imagination",
+        "recordingUrl": "https://music.apple.com/us/album/far-beyond-your-wildest-imagination/438686775?i=438686838&uo=4",
+        "recordingId": "apple_music:438686838",
+        "provider": "apple_music",
+        "appleTrackId": "438686838",
+        "releaseTitle": "Contemplate The Reason You Exist",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ee/c6/24/eec62448-776d-e2ca-5d59-b1c28e8dc662/mzaf_6660279746170342732.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/follow-me-freely/438686775?i=438686811&uo=4",
+        "evidenceLabel": "Contemplate The Reason You Exist",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "438686775",
+        "appleArtistId": "17503195",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/far-beyond-your-wildest-imagination/438686775",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kai Tracid"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:54.947Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ee/c6/24/eec62448-776d-e2ca-5d59-b1c28e8dc662/mzaf_6660279746170342732.plus.aac.p.m4a",
+          "sha256": "aa3b06ecaee8bf3a2b2a12a6092c6b6367eba290e82746b7d279c1f60d1cf8be",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2b287f4e53cc1bbdaa8f9088af4851f668853e343128bd1834835d00553d092b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.371081788000857,
+          "checkedAt": "2026-12-18T05:13:54.947Z",
+          "recordingId": "apple_music:438686838",
+          "artist": "Kai Tracid",
+          "song": "Far Beyond Your Wildest Imagination",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ee/c6/24/eec62448-776d-e2ca-5d59-b1c28e8dc662/mzaf_6660279746170342732.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b65b9db9562c0be5a3a6835d5e6c8de9c6c8fb7e9f67c0139ba9fdf0902d47b9",
+          "playbackRate": 3
+        },
+        "metadataSha256": "92662a993cf893efd4a1cfaff6ff164187bec730b95e164641c9878a689dddf1",
+        "anchorRecordingId": "apple_music:438686811",
+        "anchorArtistName": "Kai Tracid",
+        "anchorTrackName": "Follow Me Freely"
+      }
+    },
+    {
+      "row": {
+        "style": "hard_trance",
+        "artist": "Kai Tracid",
+        "song": "Pure Acid",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/79/66/ca/7966ca9c-6fd1-0139-cb56-b43ff209b3ab/mzaf_7605882460003656882.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/b5/7c/39/mzi.ulkbuvtg.jpg/600x600bb.jpg",
+        "release_date": "2001-01-28",
+        "duration_sec": "489.499",
+        "artist_genre": "hard trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/follow-me-freely/438686775?i=438686811&uo=4",
+        "source_url": "https://music.apple.com/us/album/pure-acid/438686775?i=438686936&uo=4",
+        "recording_id": "apple_music:438686936",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hard_trance",
+        "artist": "Kai Tracid",
+        "song": "Pure Acid",
+        "recordingUrl": "https://music.apple.com/us/album/pure-acid/438686775?i=438686936&uo=4",
+        "recordingId": "apple_music:438686936",
+        "provider": "apple_music",
+        "appleTrackId": "438686936",
+        "releaseTitle": "Contemplate The Reason You Exist",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/79/66/ca/7966ca9c-6fd1-0139-cb56-b43ff209b3ab/mzaf_7605882460003656882.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/follow-me-freely/438686775?i=438686811&uo=4",
+        "evidenceLabel": "Contemplate The Reason You Exist",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "438686775",
+        "appleArtistId": "17503195",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/pure-acid/438686775",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kai Tracid"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:15:33.461Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/79/66/ca/7966ca9c-6fd1-0139-cb56-b43ff209b3ab/mzaf_7605882460003656882.plus.aac.p.m4a",
+          "sha256": "77329253e700a5ce1f0cf6f77054189e447099e4ce5b619940f23d88daf0f700",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2b287f4e53cc1bbdaa8f9088af4851f668853e343128bd1834835d00553d092b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1527453810310244,
+          "checkedAt": "2026-12-18T05:15:33.461Z",
+          "recordingId": "apple_music:438686936",
+          "artist": "Kai Tracid",
+          "song": "Pure Acid",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/79/66/ca/7966ca9c-6fd1-0139-cb56-b43ff209b3ab/mzaf_7605882460003656882.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d005ef9a610a3bb5426b5d644a4c45f360274447bf5605eaadaf6d3c400cbea6",
+          "playbackRate": 3
+        },
+        "metadataSha256": "92662a993cf893efd4a1cfaff6ff164187bec730b95e164641c9878a689dddf1",
+        "anchorRecordingId": "apple_music:438686811",
+        "anchorArtistName": "Kai Tracid",
+        "anchorTrackName": "Follow Me Freely"
+      }
+    },
+    {
+      "row": {
+        "style": "hard_trance",
+        "artist": "Kai Tracid",
+        "song": "Running Through Your Veins",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b3/e9/fc/b3e9fc52-a759-a495-dfd5-c4230836e583/mzaf_4658570627705837055.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/b5/7c/39/mzi.ulkbuvtg.jpg/600x600bb.jpg",
+        "release_date": "2005-02-28",
+        "duration_sec": "321.033",
+        "artist_genre": "hard trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/follow-me-freely/438686775?i=438686811&uo=4",
+        "source_url": "https://music.apple.com/us/album/running-through-your-veins/438686775?i=438687028&uo=4",
+        "recording_id": "apple_music:438687028",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hard_trance",
+        "artist": "Kai Tracid",
+        "song": "Running Through Your Veins",
+        "recordingUrl": "https://music.apple.com/us/album/running-through-your-veins/438686775?i=438687028&uo=4",
+        "recordingId": "apple_music:438687028",
+        "provider": "apple_music",
+        "appleTrackId": "438687028",
+        "releaseTitle": "Contemplate The Reason You Exist",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b3/e9/fc/b3e9fc52-a759-a495-dfd5-c4230836e583/mzaf_4658570627705837055.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/follow-me-freely/438686775?i=438686811&uo=4",
+        "evidenceLabel": "Contemplate The Reason You Exist",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "438686775",
+        "appleArtistId": "17503195",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/running-through-your-veins/438686775",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kai Tracid"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:17:08.473Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b3/e9/fc/b3e9fc52-a759-a495-dfd5-c4230836e583/mzaf_4658570627705837055.plus.aac.p.m4a",
+          "sha256": "172b08b9db92da61243751dbc2a5ed34616dfb13b95223afeb206e941c2f8f23",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2b287f4e53cc1bbdaa8f9088af4851f668853e343128bd1834835d00553d092b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.245148333017219,
+          "checkedAt": "2026-12-18T05:17:08.473Z",
+          "recordingId": "apple_music:438687028",
+          "artist": "Kai Tracid",
+          "song": "Running Through Your Veins",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b3/e9/fc/b3e9fc52-a759-a495-dfd5-c4230836e583/mzaf_4658570627705837055.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "27755ce6f31cf3f8a33bd7ecac797056f725200da3c91d06a143056c22b6a0f5",
+          "playbackRate": 3
+        },
+        "metadataSha256": "92662a993cf893efd4a1cfaff6ff164187bec730b95e164641c9878a689dddf1",
+        "anchorRecordingId": "apple_music:438686811",
+        "anchorArtistName": "Kai Tracid",
+        "anchorTrackName": "Follow Me Freely"
+      }
+    },
+    {
+      "row": {
+        "style": "hard_trance",
+        "artist": "Kai Tracid",
+        "song": "Skywalker",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ca/15/3c/ca153c4d-7d4b-1445-e2db-366c03835a87/mzaf_11982199598648728468.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/74/80/ca/mzi.ojkvrlie.jpg/600x600bb.jpg",
+        "release_date": "2011-05-20",
+        "duration_sec": "434.271",
+        "artist_genre": "hard trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/liquid-skies/438700698?i=438700730&uo=4",
+        "source_url": "https://music.apple.com/us/album/skywalker/438700698?i=438700756&uo=4",
+        "recording_id": "apple_music:438700756",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hard_trance",
+        "artist": "Kai Tracid",
+        "song": "Skywalker",
+        "recordingUrl": "https://music.apple.com/us/album/skywalker/438700698?i=438700756&uo=4",
+        "recordingId": "apple_music:438700756",
+        "provider": "apple_music",
+        "appleTrackId": "438700756",
+        "releaseTitle": "Skywalker 1999",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ca/15/3c/ca153c4d-7d4b-1445-e2db-366c03835a87/mzaf_11982199598648728468.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/liquid-skies/438700698?i=438700730&uo=4",
+        "evidenceLabel": "Skywalker 1999",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "438700698",
+        "appleArtistId": "17503195",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/skywalker/438700698",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kai Tracid"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:18:27.084Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ca/15/3c/ca153c4d-7d4b-1445-e2db-366c03835a87/mzaf_11982199598648728468.plus.aac.p.m4a",
+          "sha256": "ada99cbb399c3ab1d10120eae229b401a056406fb53cfe51207b560d966072f2",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.001995,
+            "pcmBytes": 10584704
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5510db1b7b77058611cf454fb2168c9f9f4d2f152361403d6081d2e629638aef",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.297952154018036,
+          "checkedAt": "2026-12-18T05:18:27.084Z",
+          "recordingId": "apple_music:438700756",
+          "artist": "Kai Tracid",
+          "song": "Skywalker",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ca/15/3c/ca153c4d-7d4b-1445-e2db-366c03835a87/mzaf_11982199598648728468.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "48c8ed79bb32bede6e238e98bbde7e8022a0994c42dc22a179b3bf938d066a36",
+          "playbackRate": 3
+        },
+        "metadataSha256": "92662a993cf893efd4a1cfaff6ff164187bec730b95e164641c9878a689dddf1",
+        "anchorRecordingId": "apple_music:438700730",
+        "anchorArtistName": "Kai Tracid",
+        "anchorTrackName": "Liquid Skies"
+      }
+    },
+    {
+      "row": {
+        "style": "hard_trance",
+        "artist": "Kai Tracid",
+        "song": "Dawn Of Time",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1d/c9/c4/1dc9c4bc-b54e-5245-f417-715df635373d/mzaf_15536847782361014705.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/74/80/ca/mzi.ojkvrlie.jpg/600x600bb.jpg",
+        "release_date": "2011-05-20",
+        "duration_sec": "385.23",
+        "artist_genre": "hard trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/liquid-skies/438700698?i=438700730&uo=4",
+        "source_url": "https://music.apple.com/us/album/dawn-of-time/438700698?i=438700781&uo=4",
+        "recording_id": "apple_music:438700781",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hard_trance",
+        "artist": "Kai Tracid",
+        "song": "Dawn Of Time",
+        "recordingUrl": "https://music.apple.com/us/album/dawn-of-time/438700698?i=438700781&uo=4",
+        "recordingId": "apple_music:438700781",
+        "provider": "apple_music",
+        "appleTrackId": "438700781",
+        "releaseTitle": "Skywalker 1999",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1d/c9/c4/1dc9c4bc-b54e-5245-f417-715df635373d/mzaf_15536847782361014705.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/liquid-skies/438700698?i=438700730&uo=4",
+        "evidenceLabel": "Skywalker 1999",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "438700698",
+        "appleArtistId": "17503195",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/dawn-of-time/438700698",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kai Tracid"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:19:23.571Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1d/c9/c4/1dc9c4bc-b54e-5245-f417-715df635373d/mzaf_15536847782361014705.plus.aac.p.m4a",
+          "sha256": "942ce8dd966667d5df1681323270fd06d8e6be423d7b59a34c4be7f54dcbb0e3",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.013991,
+            "pcmBytes": 10588936
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5510db1b7b77058611cf454fb2168c9f9f4d2f152361403d6081d2e629638aef",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3532846700196957,
+          "checkedAt": "2026-12-18T05:19:23.571Z",
+          "recordingId": "apple_music:438700781",
+          "artist": "Kai Tracid",
+          "song": "Dawn Of Time",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1d/c9/c4/1dc9c4bc-b54e-5245-f417-715df635373d/mzaf_15536847782361014705.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "80c13d4e54e94b6af5e6add911feef5f57edc5d00816a1aa7dc1d467a5eabe3b",
+          "playbackRate": 3
+        },
+        "metadataSha256": "92662a993cf893efd4a1cfaff6ff164187bec730b95e164641c9878a689dddf1",
+        "anchorRecordingId": "apple_music:438700730",
+        "anchorArtistName": "Kai Tracid",
+        "anchorTrackName": "Liquid Skies"
+      }
+    },
+    {
+      "row": {
+        "style": "hard_trance",
+        "artist": "Kai Tracid",
+        "song": "Suicide",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9a/6d/bc/9a6dbcd5-c829-a08b-2dc6-2d6b7711568e/mzaf_8159164961629496276.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c9/f9/df/c9f9df6c-8248-2d10-d4a2-270743cb704e/mzi.cozesvdo.jpg/600x600bb.jpg",
+        "release_date": "2001-01-28",
+        "duration_sec": "431.81",
+        "artist_genre": "hard trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/too-many-times/438738762?i=438738791&uo=4",
+        "source_url": "https://music.apple.com/us/album/suicide/438738762?i=438738834&uo=4",
+        "recording_id": "apple_music:438738834",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hard_trance",
+        "artist": "Kai Tracid",
+        "song": "Suicide",
+        "recordingUrl": "https://music.apple.com/us/album/suicide/438738762?i=438738834&uo=4",
+        "recordingId": "apple_music:438738834",
+        "provider": "apple_music",
+        "appleTrackId": "438738834",
+        "releaseTitle": "Trance & Acid",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9a/6d/bc/9a6dbcd5-c829-a08b-2dc6-2d6b7711568e/mzaf_8159164961629496276.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/too-many-times/438738762?i=438738791&uo=4",
+        "evidenceLabel": "Trance & Acid",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "438738762",
+        "appleArtistId": "17503195",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/suicide/438738762",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kai Tracid"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:27:21.703Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9a/6d/bc/9a6dbcd5-c829-a08b-2dc6-2d6b7711568e/mzaf_8159164961629496276.plus.aac.p.m4a",
+          "sha256": "4b0fde086cc9527deab8b39be389d8618a47ed5c6a94c00737da29cd4e5558a1",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.004989,
+            "pcmBytes": 5296976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "229d475858e55e4f83a9e6c203210b644640fd40efe91dcd8da2bb3808a0b3b4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2960700913306,
+          "checkedAt": "2026-12-18T04:27:21.703Z",
+          "recordingId": "apple_music:438738834",
+          "artist": "Kai Tracid",
+          "song": "Suicide",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9a/6d/bc/9a6dbcd5-c829-a08b-2dc6-2d6b7711568e/mzaf_8159164961629496276.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "14394f62efdee0f72816c6f59ef2d3dce468de5b26387ef42d56829cc6632ee9",
+          "playbackRate": 2
+        },
+        "metadataSha256": "92662a993cf893efd4a1cfaff6ff164187bec730b95e164641c9878a689dddf1",
+        "anchorRecordingId": "apple_music:438738791",
+        "anchorArtistName": "Kai Tracid",
+        "anchorTrackName": "Too Many Times"
+      }
+    },
+    {
+      "row": {
+        "style": "hard_trance",
+        "artist": "Kai Tracid",
+        "song": "Peyote Song",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a3/a8/80/a3a880e7-2b5f-4ec0-c5f6-09ee55bacc9e/mzaf_16773104282186032529.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c9/f9/df/c9f9df6c-8248-2d10-d4a2-270743cb704e/mzi.cozesvdo.jpg/600x600bb.jpg",
+        "release_date": "2001-01-28",
+        "duration_sec": "223.614",
+        "artist_genre": "hard trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/too-many-times/438738762?i=438738791&uo=4",
+        "source_url": "https://music.apple.com/us/album/peyote-song/438738762?i=438738838&uo=4",
+        "recording_id": "apple_music:438738838",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hard_trance",
+        "artist": "Kai Tracid",
+        "song": "Peyote Song",
+        "recordingUrl": "https://music.apple.com/us/album/peyote-song/438738762?i=438738838&uo=4",
+        "recordingId": "apple_music:438738838",
+        "provider": "apple_music",
+        "appleTrackId": "438738838",
+        "releaseTitle": "Trance & Acid",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a3/a8/80/a3a880e7-2b5f-4ec0-c5f6-09ee55bacc9e/mzaf_16773104282186032529.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/too-many-times/438738762?i=438738791&uo=4",
+        "evidenceLabel": "Trance & Acid",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "438738762",
+        "appleArtistId": "17503195",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/peyote-song/438738762",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kai Tracid"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:23.031Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a3/a8/80/a3a880e7-2b5f-4ec0-c5f6-09ee55bacc9e/mzaf_16773104282186032529.plus.aac.p.m4a",
+          "sha256": "85c85172ac65ab15cc5ef885b183ef8f4cf746b97713939e933ca3251742d8d4",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.003991,
+            "pcmBytes": 10585408
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "229d475858e55e4f83a9e6c203210b644640fd40efe91dcd8da2bb3808a0b3b4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.202649461990359,
+          "checkedAt": "2026-12-18T04:59:23.031Z",
+          "recordingId": "apple_music:438738838",
+          "artist": "Kai Tracid",
+          "song": "Peyote Song",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a3/a8/80/a3a880e7-2b5f-4ec0-c5f6-09ee55bacc9e/mzaf_16773104282186032529.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "feecc979e7bec95518aa7c11a6496bf6489413919a072458bcc44abf0a828aad",
+          "playbackRate": 3
+        },
+        "metadataSha256": "92662a993cf893efd4a1cfaff6ff164187bec730b95e164641c9878a689dddf1",
+        "anchorRecordingId": "apple_music:438738791",
+        "anchorArtistName": "Kai Tracid",
+        "anchorTrackName": "Too Many Times"
+      }
+    },
+    {
+      "row": {
+        "style": "hard_trance",
+        "artist": "Kai Tracid",
+        "song": "Voyager",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0d/73/a6/0d73a63d-8af0-b6b8-b7d0-98778b8024e3/mzaf_3986506814364323349.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c9/f9/df/c9f9df6c-8248-2d10-d4a2-270743cb704e/mzi.cozesvdo.jpg/600x600bb.jpg",
+        "release_date": "2001-01-28",
+        "duration_sec": "434.567",
+        "artist_genre": "hard trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/too-many-times/438738762?i=438738791&uo=4",
+        "source_url": "https://music.apple.com/us/album/voyager/438738762?i=438738844&uo=4",
+        "recording_id": "apple_music:438738844",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hard_trance",
+        "artist": "Kai Tracid",
+        "song": "Voyager",
+        "recordingUrl": "https://music.apple.com/us/album/voyager/438738762?i=438738844&uo=4",
+        "recordingId": "apple_music:438738844",
+        "provider": "apple_music",
+        "appleTrackId": "438738844",
+        "releaseTitle": "Trance & Acid",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0d/73/a6/0d73a63d-8af0-b6b8-b7d0-98778b8024e3/mzaf_3986506814364323349.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/too-many-times/438738762?i=438738791&uo=4",
+        "evidenceLabel": "Trance & Acid",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "438738762",
+        "appleArtistId": "17503195",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/voyager/438738762",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kai Tracid"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:03:09.012Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0d/73/a6/0d73a63d-8af0-b6b8-b7d0-98778b8024e3/mzaf_3986506814364323349.plus.aac.p.m4a",
+          "sha256": "d00aca33829f82eb9ef5ac00cfe231c804e1d0bbdced9cf24ed37e731848a09f",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000726,
+            "pcmBytes": 10584256
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "229d475858e55e4f83a9e6c203210b644640fd40efe91dcd8da2bb3808a0b3b4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.169769261012272,
+          "checkedAt": "2026-12-18T05:03:09.012Z",
+          "recordingId": "apple_music:438738844",
+          "artist": "Kai Tracid",
+          "song": "Voyager",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0d/73/a6/0d73a63d-8af0-b6b8-b7d0-98778b8024e3/mzaf_3986506814364323349.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f09d100a4a2d31a1dbd6ac83368ceea64142bf40795e00fbb92ed3c5c7b3a4fa",
+          "playbackRate": 3
+        },
+        "metadataSha256": "92662a993cf893efd4a1cfaff6ff164187bec730b95e164641c9878a689dddf1",
+        "anchorRecordingId": "apple_music:438738791",
+        "anchorArtistName": "Kai Tracid",
+        "anchorTrackName": "Too Many Times"
+      }
+    },
+    {
+      "row": {
+        "style": "hard_trance",
+        "artist": "Kai Tracid",
+        "song": "The Worst Pain Of All",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9a/e5/aa/9ae5aa9b-002e-f806-f205-9467007a2ba6/mzaf_9472514772818482657.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c9/f9/df/c9f9df6c-8248-2d10-d4a2-270743cb704e/mzi.cozesvdo.jpg/600x600bb.jpg",
+        "release_date": "2001-01-28",
+        "duration_sec": "157.268",
+        "artist_genre": "hard trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/too-many-times/438738762?i=438738791&uo=4",
+        "source_url": "https://music.apple.com/us/album/the-worst-pain-of-all/438738762?i=438738888&uo=4",
+        "recording_id": "apple_music:438738888",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hard_trance",
+        "artist": "Kai Tracid",
+        "song": "The Worst Pain Of All",
+        "recordingUrl": "https://music.apple.com/us/album/the-worst-pain-of-all/438738762?i=438738888&uo=4",
+        "recordingId": "apple_music:438738888",
+        "provider": "apple_music",
+        "appleTrackId": "438738888",
+        "releaseTitle": "Trance & Acid",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9a/e5/aa/9ae5aa9b-002e-f806-f205-9467007a2ba6/mzaf_9472514772818482657.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/too-many-times/438738762?i=438738791&uo=4",
+        "evidenceLabel": "Trance & Acid",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "438738762",
+        "appleArtistId": "17503195",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/the-worst-pain-of-all/438738762",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kai Tracid"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:07:01.917Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9a/e5/aa/9ae5aa9b-002e-f806-f205-9467007a2ba6/mzaf_9472514772818482657.plus.aac.p.m4a",
+          "sha256": "528f33dfff473c362493be511e89d1209bedbfae7509a1ee49537135e025b343",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.006803,
+            "pcmBytes": 10586400
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "229d475858e55e4f83a9e6c203210b644640fd40efe91dcd8da2bb3808a0b3b4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.326862281014359,
+          "checkedAt": "2026-12-18T05:07:01.917Z",
+          "recordingId": "apple_music:438738888",
+          "artist": "Kai Tracid",
+          "song": "The Worst Pain Of All",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9a/e5/aa/9ae5aa9b-002e-f806-f205-9467007a2ba6/mzaf_9472514772818482657.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "35173dbef8b940bbd7193910a384515d50d2eb68e0f0fb68b065d0051b70b575",
+          "playbackRate": 3
+        },
+        "metadataSha256": "92662a993cf893efd4a1cfaff6ff164187bec730b95e164641c9878a689dddf1",
+        "anchorRecordingId": "apple_music:438738791",
+        "anchorArtistName": "Kai Tracid",
+        "anchorTrackName": "Too Many Times"
+      }
+    },
+    {
+      "row": {
+        "style": "hard_trance",
+        "artist": "Generika",
+        "song": "Second Nature",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/d8/57/f4/d857f468-53c4-20e5-2c19-b00f2546a63c/mzaf_2834726563279065990.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/y2005/m09/d02/h12/mzi.oddezoyt.jpg/600x600bb.jpg",
+        "release_date": "2005-01-10",
+        "duration_sec": "422.273",
+        "artist_genre": "hard trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/second-nature/79835221",
+        "source_url": "https://music.apple.com/us/album/second-nature/79835221?i=79832158&uo=4",
+        "recording_id": "apple_music:79832158",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hard_trance",
+        "artist": "Generika",
+        "song": "Second Nature",
+        "recordingUrl": "https://music.apple.com/us/album/second-nature/79835221?i=79832158&uo=4",
+        "recordingId": "apple_music:79832158",
+        "provider": "apple_music",
+        "appleTrackId": "79832158",
+        "releaseTitle": "Hard Trance Anthems",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/d8/57/f4/d857f468-53c4-20e5-2c19-b00f2546a63c/mzaf_2834726563279065990.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/second-nature/79835221",
+        "evidenceLabel": "Apple Music · Hard Trance Anthems",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "79835221",
+        "appleArtistId": "80679945",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/second-nature/79835221",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Generika"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:14.696Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/d8/57/f4/d857f468-53c4-20e5-2c19-b00f2546a63c/mzaf_2834726563279065990.plus.aac.p.m4a",
+          "sha256": "0afb9c6e67cc44a936decbbc6fe79d6a95995440527755ef0e860c09139be1a1",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4eaa9ccb472cf79f95fb9332a1f37a73ba6683f69ef9705f67eb7af57d7d4bf8",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.386294829031907,
+          "checkedAt": "2026-12-18T05:05:14.696Z",
+          "recordingId": "apple_music:79832158",
+          "artist": "Generika",
+          "song": "Second Nature",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/d8/57/f4/d857f468-53c4-20e5-2c19-b00f2546a63c/mzaf_2834726563279065990.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "88f7ed30999642ede225e75643d2b02e6e0cdf0d560aef1086c4a94e3e1ac578",
+          "playbackRate": 3
+        },
+        "metadataSha256": "535f30113e5552578cba81fb8927b6fed6c906cc0d8e37c74664254f1116870c"
+      }
+    },
+    {
+      "row": {
+        "style": "hard_trance",
+        "artist": "Krushgroove",
+        "song": "The Origin",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/93/a4/e1/93a4e12d-ecb7-45cb-f9f2-a1949057c134/mzaf_1206730507600995566.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/y2005/m09/d02/h12/mzi.oddezoyt.jpg/600x600bb.jpg",
+        "release_date": "2005-01-10",
+        "duration_sec": "375.667",
+        "artist_genre": "hard trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/the-origin/79835221",
+        "source_url": "https://music.apple.com/us/album/the-origin/79835221?i=79832238&uo=4",
+        "recording_id": "apple_music:79832238",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hard_trance",
+        "artist": "Krushgroove",
+        "song": "The Origin",
+        "recordingUrl": "https://music.apple.com/us/album/the-origin/79835221?i=79832238&uo=4",
+        "recordingId": "apple_music:79832238",
+        "provider": "apple_music",
+        "appleTrackId": "79832238",
+        "releaseTitle": "Hard Trance Anthems",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/93/a4/e1/93a4e12d-ecb7-45cb-f9f2-a1949057c134/mzaf_1206730507600995566.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/the-origin/79835221",
+        "evidenceLabel": "Apple Music · Hard Trance Anthems",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "79835221",
+        "appleArtistId": "80680389",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/the-origin/79835221",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Krushgroove"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:15.959Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/93/a4/e1/93a4e12d-ecb7-45cb-f9f2-a1949057c134/mzaf_1206730507600995566.plus.aac.p.m4a",
+          "sha256": "ffdda16e290c5344e3f0f2d4877e1b1ae6e98766a927b25dd9858ec62ac3959c",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4eaa9ccb472cf79f95fb9332a1f37a73ba6683f69ef9705f67eb7af57d7d4bf8",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2001233570116296,
+          "checkedAt": "2026-12-18T05:05:15.959Z",
+          "recordingId": "apple_music:79832238",
+          "artist": "Krushgroove",
+          "song": "The Origin",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/93/a4/e1/93a4e12d-ecb7-45cb-f9f2-a1949057c134/mzaf_1206730507600995566.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f6d520874211c13e6b052619d5ad3809225eb83232289bffc25100919cebb56a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "535f30113e5552578cba81fb8927b6fed6c906cc0d8e37c74664254f1116870c"
+      }
+    },
+    {
+      "row": {
+        "style": "hard_trance",
+        "artist": "Vertical Eliptical",
+        "song": "Penetration",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/3d/bd/b5/3dbdb5f7-875e-826e-241a-70e2eb7da7ec/mzaf_8524929010789259763.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/y2005/m09/d02/h12/mzi.oddezoyt.jpg/600x600bb.jpg",
+        "release_date": "2005-01-10",
+        "duration_sec": "465.867",
+        "artist_genre": "hard trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/penetration/79835221",
+        "source_url": "https://music.apple.com/us/album/penetration/79835221?i=79832416&uo=4",
+        "recording_id": "apple_music:79832416",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hard_trance",
+        "artist": "Vertical Eliptical",
+        "song": "Penetration",
+        "recordingUrl": "https://music.apple.com/us/album/penetration/79835221?i=79832416&uo=4",
+        "recordingId": "apple_music:79832416",
+        "provider": "apple_music",
+        "appleTrackId": "79832416",
+        "releaseTitle": "Hard Trance Anthems",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/3d/bd/b5/3dbdb5f7-875e-826e-241a-70e2eb7da7ec/mzaf_8524929010789259763.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/penetration/79835221",
+        "evidenceLabel": "Apple Music · Hard Trance Anthems",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "79835221",
+        "appleArtistId": "80680394",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/penetration/79835221",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Vertical Eliptical"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:18.283Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/3d/bd/b5/3dbdb5f7-875e-826e-241a-70e2eb7da7ec/mzaf_8524929010789259763.plus.aac.p.m4a",
+          "sha256": "f9f2c7b109c78b5283a4e306c481d22778f1a511a5edeaaa06d986d89ca979d8",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4eaa9ccb472cf79f95fb9332a1f37a73ba6683f69ef9705f67eb7af57d7d4bf8",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1950863450050107,
+          "checkedAt": "2026-12-18T05:05:18.283Z",
+          "recordingId": "apple_music:79832416",
+          "artist": "Vertical Eliptical",
+          "song": "Penetration",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/3d/bd/b5/3dbdb5f7-875e-826e-241a-70e2eb7da7ec/mzaf_8524929010789259763.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c7d5fd219fa228e4ab2ed95ec63d023d4e7d980e35777da7c8b9ccb9a199abff",
+          "playbackRate": 3
+        },
+        "metadataSha256": "535f30113e5552578cba81fb8927b6fed6c906cc0d8e37c74664254f1116870c"
+      }
+    },
+    {
+      "row": {
+        "style": "hard_trance",
+        "artist": "Andsuephi",
+        "song": "Deep and Down",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/23/56/ba/2356ba91-7eef-4d7d-47a8-c612f672bd91/mzaf_2066331289650465589.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/y2005/m09/d02/h12/mzi.oddezoyt.jpg/600x600bb.jpg",
+        "release_date": "2005-01-10",
+        "duration_sec": "457.0",
+        "artist_genre": "hard trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/deep-and-down/79835221",
+        "source_url": "https://music.apple.com/us/album/deep-and-down/79835221?i=79832776&uo=4",
+        "recording_id": "apple_music:79832776",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hard_trance",
+        "artist": "Andsuephi",
+        "song": "Deep and Down",
+        "recordingUrl": "https://music.apple.com/us/album/deep-and-down/79835221?i=79832776&uo=4",
+        "recordingId": "apple_music:79832776",
+        "provider": "apple_music",
+        "appleTrackId": "79832776",
+        "releaseTitle": "Hard Trance Anthems",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/23/56/ba/2356ba91-7eef-4d7d-47a8-c612f672bd91/mzaf_2066331289650465589.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/deep-and-down/79835221",
+        "evidenceLabel": "Apple Music · Hard Trance Anthems",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "79835221",
+        "appleArtistId": "80680350",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/deep-and-down/79835221",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Andsuephi"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:17.440Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/23/56/ba/2356ba91-7eef-4d7d-47a8-c612f672bd91/mzaf_2066331289650465589.plus.aac.p.m4a",
+          "sha256": "b5b4fa3734cc9b549d954a23e7e5217f6bb67fc9bd681d7dcfe8ca5714f8dcc5",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4eaa9ccb472cf79f95fb9332a1f37a73ba6683f69ef9705f67eb7af57d7d4bf8",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.245791130012828,
+          "checkedAt": "2026-12-18T05:05:17.440Z",
+          "recordingId": "apple_music:79832776",
+          "artist": "Andsuephi",
+          "song": "Deep and Down",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/23/56/ba/2356ba91-7eef-4d7d-47a8-c612f672bd91/mzaf_2066331289650465589.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0a832afb4992183e5b3fc6324d1bfafa1d799311c648057a8db7e5a1444c424e",
+          "playbackRate": 3
+        },
+        "metadataSha256": "535f30113e5552578cba81fb8927b6fed6c906cc0d8e37c74664254f1116870c"
+      }
+    },
+    {
+      "row": {
+        "style": "hard_trance",
+        "artist": "Touch Type",
+        "song": "Close",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/16/ab/0f/16ab0f31-ca04-e3f3-ab80-962725bc9aab/mzaf_2998907115434666649.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/y2005/m09/d02/h12/mzi.oddezoyt.jpg/600x600bb.jpg",
+        "release_date": "2005-01-10",
+        "duration_sec": "644.76",
+        "artist_genre": "hard trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/close/79835221",
+        "source_url": "https://music.apple.com/us/album/close/79835221?i=79832874&uo=4",
+        "recording_id": "apple_music:79832874",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hard_trance",
+        "artist": "Touch Type",
+        "song": "Close",
+        "recordingUrl": "https://music.apple.com/us/album/close/79835221?i=79832874&uo=4",
+        "recordingId": "apple_music:79832874",
+        "provider": "apple_music",
+        "appleTrackId": "79832874",
+        "releaseTitle": "Hard Trance Anthems",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/16/ab/0f/16ab0f31-ca04-e3f3-ab80-962725bc9aab/mzaf_2998907115434666649.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/close/79835221",
+        "evidenceLabel": "Apple Music · Hard Trance Anthems",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "79835221",
+        "appleArtistId": "80680573",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/close/79835221",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Touch Type"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:18.404Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/16/ab/0f/16ab0f31-ca04-e3f3-ab80-962725bc9aab/mzaf_2998907115434666649.plus.aac.p.m4a",
+          "sha256": "0c06b2ea5db29698e314173cd34a3a04adc3f5d7ccdbbe030c5b2d8286868de6",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4eaa9ccb472cf79f95fb9332a1f37a73ba6683f69ef9705f67eb7af57d7d4bf8",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3671297080112867,
+          "checkedAt": "2026-12-18T05:05:18.404Z",
+          "recordingId": "apple_music:79832874",
+          "artist": "Touch Type",
+          "song": "Close",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/16/ab/0f/16ab0f31-ca04-e3f3-ab80-962725bc9aab/mzaf_2998907115434666649.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "cfd3e1a61ad6ac0d181efca768021c649ffc04cd8c19dc1253a4bf7990d1861c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "535f30113e5552578cba81fb8927b6fed6c906cc0d8e37c74664254f1116870c"
+      }
+    },
+    {
+      "row": {
+        "style": "hard_trance",
+        "artist": "Transect",
+        "song": "Escape",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/db/19/6e/db196e70-39d5-e90f-363d-f6e4212a3e03/mzaf_7868510684556437964.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/y2005/m09/d02/h12/mzi.oddezoyt.jpg/600x600bb.jpg",
+        "release_date": "2005-01-10",
+        "duration_sec": "571.333",
+        "artist_genre": "hard trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/escape/79835221",
+        "source_url": "https://music.apple.com/us/album/escape/79835221?i=79833565&uo=4",
+        "recording_id": "apple_music:79833565",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hard_trance",
+        "artist": "Transect",
+        "song": "Escape",
+        "recordingUrl": "https://music.apple.com/us/album/escape/79835221?i=79833565&uo=4",
+        "recordingId": "apple_music:79833565",
+        "provider": "apple_music",
+        "appleTrackId": "79833565",
+        "releaseTitle": "Hard Trance Anthems",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/db/19/6e/db196e70-39d5-e90f-363d-f6e4212a3e03/mzaf_7868510684556437964.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/escape/79835221",
+        "evidenceLabel": "Apple Music · Hard Trance Anthems",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "79835221",
+        "appleArtistId": "80680507",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/escape/79835221",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Transect"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:21.233Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/db/19/6e/db196e70-39d5-e90f-363d-f6e4212a3e03/mzaf_7868510684556437964.plus.aac.p.m4a",
+          "sha256": "04e891d67076a979433ea87307dc6e7a498f67d4cb908dfe2b85ee0704a5f0c7",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4eaa9ccb472cf79f95fb9332a1f37a73ba6683f69ef9705f67eb7af57d7d4bf8",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1551421920105502,
+          "checkedAt": "2026-12-18T05:05:21.233Z",
+          "recordingId": "apple_music:79833565",
+          "artist": "Transect",
+          "song": "Escape",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/db/19/6e/db196e70-39d5-e90f-363d-f6e4212a3e03/mzaf_7868510684556437964.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b535255d27744d28d9ee5e2fb85587c8619564efb42fc5936753a3ca53a5e2eb",
+          "playbackRate": 3
+        },
+        "metadataSha256": "535f30113e5552578cba81fb8927b6fed6c906cc0d8e37c74664254f1116870c"
+      }
+    },
+    {
+      "row": {
+        "style": "hard_trance",
+        "artist": "Outbreak",
+        "song": "Global Compassion",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/3a/59/0d/3a590d51-e9b8-c539-5417-241ef7805507/mzaf_6771564130163080915.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/y2005/m09/d02/h12/mzi.oddezoyt.jpg/600x600bb.jpg",
+        "release_date": "2005-01-10",
+        "duration_sec": "379.632",
+        "artist_genre": "hard trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/global-compassion/79835221",
+        "source_url": "https://music.apple.com/us/album/global-compassion/79835221?i=79833670&uo=4",
+        "recording_id": "apple_music:79833670",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hard_trance",
+        "artist": "Outbreak",
+        "song": "Global Compassion",
+        "recordingUrl": "https://music.apple.com/us/album/global-compassion/79835221?i=79833670&uo=4",
+        "recordingId": "apple_music:79833670",
+        "provider": "apple_music",
+        "appleTrackId": "79833670",
+        "releaseTitle": "Hard Trance Anthems",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/3a/59/0d/3a590d51-e9b8-c539-5417-241ef7805507/mzaf_6771564130163080915.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/global-compassion/79835221",
+        "evidenceLabel": "Apple Music · Hard Trance Anthems",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "79835221",
+        "appleArtistId": "1423628819",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/global-compassion/79835221",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Outbreak"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:21.281Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/3a/59/0d/3a590d51-e9b8-c539-5417-241ef7805507/mzaf_6771564130163080915.plus.aac.p.m4a",
+          "sha256": "8e0f413fa8dbd67990c0ce843985d1defed11e30e7f732f10b1a5e4dd6916f5b",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4eaa9ccb472cf79f95fb9332a1f37a73ba6683f69ef9705f67eb7af57d7d4bf8",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2095067509791524,
+          "checkedAt": "2026-12-18T05:05:21.281Z",
+          "recordingId": "apple_music:79833670",
+          "artist": "Outbreak",
+          "song": "Global Compassion",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/3a/59/0d/3a590d51-e9b8-c539-5417-241ef7805507/mzaf_6771564130163080915.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b9bcd8a4b4df5e922a877695bc5d6113d80dcc931ed88ec868f5fbe7ec28a7d4",
+          "playbackRate": 3
+        },
+        "metadataSha256": "535f30113e5552578cba81fb8927b6fed6c906cc0d8e37c74664254f1116870c"
+      }
+    },
+    {
+      "row": {
+        "style": "hard_trance",
+        "artist": "Optic Axis",
+        "song": "Harmony",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/02/74/c6/0274c64b-b989-dd41-a040-0bb6e00be28b/mzaf_4642899634459873637.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/y2005/m09/d02/h12/mzi.oddezoyt.jpg/600x600bb.jpg",
+        "release_date": "2005-01-10",
+        "duration_sec": "494.347",
+        "artist_genre": "hard trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/harmony/79835221",
+        "source_url": "https://music.apple.com/us/album/harmony/79835221?i=79833939&uo=4",
+        "recording_id": "apple_music:79833939",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hard_trance",
+        "artist": "Optic Axis",
+        "song": "Harmony",
+        "recordingUrl": "https://music.apple.com/us/album/harmony/79835221?i=79833939&uo=4",
+        "recordingId": "apple_music:79833939",
+        "provider": "apple_music",
+        "appleTrackId": "79833939",
+        "releaseTitle": "Hard Trance Anthems",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/02/74/c6/0274c64b-b989-dd41-a040-0bb6e00be28b/mzaf_4642899634459873637.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/harmony/79835221",
+        "evidenceLabel": "Apple Music · Hard Trance Anthems",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "79835221",
+        "appleArtistId": "80681093",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/harmony/79835221",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Optic Axis"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:23.764Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/02/74/c6/0274c64b-b989-dd41-a040-0bb6e00be28b/mzaf_4642899634459873637.plus.aac.p.m4a",
+          "sha256": "e61ad63e4166578b7f8d5cdc3e74337a1d5bbb35c52596a6a4eb9236a06c7354",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4eaa9ccb472cf79f95fb9332a1f37a73ba6683f69ef9705f67eb7af57d7d4bf8",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.336137886976189,
+          "checkedAt": "2026-12-18T05:05:23.764Z",
+          "recordingId": "apple_music:79833939",
+          "artist": "Optic Axis",
+          "song": "Harmony",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/02/74/c6/0274c64b-b989-dd41-a040-0bb6e00be28b/mzaf_4642899634459873637.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "24658b1a32c461ee06888cfe8b1de2ee9d540dbdcb79b8087967dad9774bc146",
+          "playbackRate": 3
+        },
+        "metadataSha256": "535f30113e5552578cba81fb8927b6fed6c906cc0d8e37c74664254f1116870c"
+      }
+    },
+    {
+      "row": {
+        "style": "hard_trance",
+        "artist": "Solar Comer",
+        "song": "Tubeless",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/25/81/36/258136c0-1cb5-1330-3db2-c8382e0e7a38/mzaf_5241043792057955682.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/y2005/m09/d02/h12/mzi.oddezoyt.jpg/600x600bb.jpg",
+        "release_date": "2005-01-10",
+        "duration_sec": "487.053",
+        "artist_genre": "hard trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/tubeless/79835221",
+        "source_url": "https://music.apple.com/us/album/tubeless/79835221?i=79834015&uo=4",
+        "recording_id": "apple_music:79834015",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hard_trance",
+        "artist": "Solar Comer",
+        "song": "Tubeless",
+        "recordingUrl": "https://music.apple.com/us/album/tubeless/79835221?i=79834015&uo=4",
+        "recordingId": "apple_music:79834015",
+        "provider": "apple_music",
+        "appleTrackId": "79834015",
+        "releaseTitle": "Hard Trance Anthems",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/25/81/36/258136c0-1cb5-1330-3db2-c8382e0e7a38/mzaf_5241043792057955682.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/tubeless/79835221",
+        "evidenceLabel": "Apple Music · Hard Trance Anthems",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "79835221",
+        "appleArtistId": "80681254",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/tubeless/79835221",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Solar Comer"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:24.878Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/25/81/36/258136c0-1cb5-1330-3db2-c8382e0e7a38/mzaf_5241043792057955682.plus.aac.p.m4a",
+          "sha256": "fa7ec6d2ecb367838c4ec409431bb349d6da9f072dc96f2226541b048ef46c07",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4eaa9ccb472cf79f95fb9332a1f37a73ba6683f69ef9705f67eb7af57d7d4bf8",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.266342811969894,
+          "checkedAt": "2026-12-18T05:05:24.878Z",
+          "recordingId": "apple_music:79834015",
+          "artist": "Solar Comer",
+          "song": "Tubeless",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/25/81/36/258136c0-1cb5-1330-3db2-c8382e0e7a38/mzaf_5241043792057955682.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "864a7e411626159b744b13e1f8d51c137f28ce101ebddf9c00fe97d318f68c2b",
+          "playbackRate": 3
+        },
+        "metadataSha256": "535f30113e5552578cba81fb8927b6fed6c906cc0d8e37c74664254f1116870c"
+      }
+    },
+    {
+      "row": {
+        "style": "hard_trance",
+        "artist": "Vercosta",
+        "song": "Concentrator",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/04/13/d7/0413d756-c0b9-deeb-e924-cc07e89ed631/mzaf_13659565824305380965.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/y2005/m09/d02/h12/mzi.oddezoyt.jpg/600x600bb.jpg",
+        "release_date": "2005-01-10",
+        "duration_sec": "437.4",
+        "artist_genre": "hard trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/concentrator/79835221",
+        "source_url": "https://music.apple.com/us/album/concentrator/79835221?i=79834188&uo=4",
+        "recording_id": "apple_music:79834188",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hard_trance",
+        "artist": "Vercosta",
+        "song": "Concentrator",
+        "recordingUrl": "https://music.apple.com/us/album/concentrator/79835221?i=79834188&uo=4",
+        "recordingId": "apple_music:79834188",
+        "provider": "apple_music",
+        "appleTrackId": "79834188",
+        "releaseTitle": "Hard Trance Anthems",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/04/13/d7/0413d756-c0b9-deeb-e924-cc07e89ed631/mzaf_13659565824305380965.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/concentrator/79835221",
+        "evidenceLabel": "Apple Music · Hard Trance Anthems",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "79835221",
+        "appleArtistId": "80681033",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/concentrator/79835221",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Vercosta"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:25.187Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/04/13/d7/0413d756-c0b9-deeb-e924-cc07e89ed631/mzaf_13659565824305380965.plus.aac.p.m4a",
+          "sha256": "5a1e5e8bc4b4e85bdbd6327a44d3445ea04117489198fa285e3f38e8e80d038b",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4eaa9ccb472cf79f95fb9332a1f37a73ba6683f69ef9705f67eb7af57d7d4bf8",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.213659297996653,
+          "checkedAt": "2026-12-18T05:05:25.187Z",
+          "recordingId": "apple_music:79834188",
+          "artist": "Vercosta",
+          "song": "Concentrator",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/04/13/d7/0413d756-c0b9-deeb-e924-cc07e89ed631/mzaf_13659565824305380965.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "05a1d77a8d433a589805cf1a37c1d97a73fc1ad2fb9915e29319ec5fa51829b0",
+          "playbackRate": 3
+        },
+        "metadataSha256": "535f30113e5552578cba81fb8927b6fed6c906cc0d8e37c74664254f1116870c"
+      }
+    },
+    {
+      "row": {
+        "style": "hard_trance",
+        "artist": "Haber Process",
+        "song": "Blunted",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/51/f0/a0/51f0a0db-29a2-d400-4746-7d3cc2d44363/mzaf_6348504675252016034.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/y2005/m09/d02/h12/mzi.oddezoyt.jpg/600x600bb.jpg",
+        "release_date": "2005-01-10",
+        "duration_sec": "464.0",
+        "artist_genre": "hard trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/blunted/79835221",
+        "source_url": "https://music.apple.com/us/album/blunted/79835221?i=79834523&uo=4",
+        "recording_id": "apple_music:79834523",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hard_trance",
+        "artist": "Haber Process",
+        "song": "Blunted",
+        "recordingUrl": "https://music.apple.com/us/album/blunted/79835221?i=79834523&uo=4",
+        "recordingId": "apple_music:79834523",
+        "provider": "apple_music",
+        "appleTrackId": "79834523",
+        "releaseTitle": "Hard Trance Anthems",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/51/f0/a0/51f0a0db-29a2-d400-4746-7d3cc2d44363/mzaf_6348504675252016034.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/blunted/79835221",
+        "evidenceLabel": "Apple Music · Hard Trance Anthems",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "79835221",
+        "appleArtistId": "80681916",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/blunted/79835221",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Haber Process"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:28.382Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/51/f0/a0/51f0a0db-29a2-d400-4746-7d3cc2d44363/mzaf_6348504675252016034.plus.aac.p.m4a",
+          "sha256": "cab350211846167fb551695d507055a5bf84f380935f673a89d48363ed093b62",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4eaa9ccb472cf79f95fb9332a1f37a73ba6683f69ef9705f67eb7af57d7d4bf8",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.185471181010673,
+          "checkedAt": "2026-12-18T05:05:28.382Z",
+          "recordingId": "apple_music:79834523",
+          "artist": "Haber Process",
+          "song": "Blunted",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/51/f0/a0/51f0a0db-29a2-d400-4746-7d3cc2d44363/mzaf_6348504675252016034.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "97b093cfe356f5014f644d6b2641968c255cc702040cac337b17f17feccc6889",
+          "playbackRate": 3
+        },
+        "metadataSha256": "535f30113e5552578cba81fb8927b6fed6c906cc0d8e37c74664254f1116870c"
+      }
+    },
+    {
+      "row": {
+        "style": "hard_trance",
+        "artist": "Headspinner",
+        "song": "Mind In Motion",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/bb/ae/c4/bbaec4a4-cf88-0df7-d120-de631026c4dd/mzaf_1758289203151429952.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/y2005/m09/d02/h12/mzi.oddezoyt.jpg/600x600bb.jpg",
+        "release_date": "2005-01-10",
+        "duration_sec": "475.467",
+        "artist_genre": "hard trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/mind-in-motion/79835221",
+        "source_url": "https://music.apple.com/us/album/mind-in-motion/79835221?i=79834677&uo=4",
+        "recording_id": "apple_music:79834677",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hard_trance",
+        "artist": "Headspinner",
+        "song": "Mind In Motion",
+        "recordingUrl": "https://music.apple.com/us/album/mind-in-motion/79835221?i=79834677&uo=4",
+        "recordingId": "apple_music:79834677",
+        "provider": "apple_music",
+        "appleTrackId": "79834677",
+        "releaseTitle": "Hard Trance Anthems",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/bb/ae/c4/bbaec4a4-cf88-0df7-d120-de631026c4dd/mzaf_1758289203151429952.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/mind-in-motion/79835221",
+        "evidenceLabel": "Apple Music · Hard Trance Anthems",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "79835221",
+        "appleArtistId": "80681641",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/mind-in-motion/79835221",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Headspinner"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:28.715Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/bb/ae/c4/bbaec4a4-cf88-0df7-d120-de631026c4dd/mzaf_1758289203151429952.plus.aac.p.m4a",
+          "sha256": "196b805f76a3d0a15906e9382ccd1542512a931334cc11d1999be9ecd06da215",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4eaa9ccb472cf79f95fb9332a1f37a73ba6683f69ef9705f67eb7af57d7d4bf8",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.24092439797742,
+          "checkedAt": "2026-12-18T05:05:28.715Z",
+          "recordingId": "apple_music:79834677",
+          "artist": "Headspinner",
+          "song": "Mind In Motion",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/bb/ae/c4/bbaec4a4-cf88-0df7-d120-de631026c4dd/mzaf_1758289203151429952.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "83e23c6863c3117b21cb6f9fa9b9338fed063bc8b69344a8ead860088e363319",
+          "playbackRate": 3
+        },
+        "metadataSha256": "535f30113e5552578cba81fb8927b6fed6c906cc0d8e37c74664254f1116870c"
+      }
+    },
+    {
+      "row": {
+        "style": "hard_trance",
+        "artist": "DJ Lee Harrison & Neotenic",
+        "song": "On a Journey",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/89/e4/0d/89e40d71-123e-b18f-0030-1b4b0d8be72c/mzaf_7967708153752994926.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/y2005/m09/d02/h12/mzi.oddezoyt.jpg/600x600bb.jpg",
+        "release_date": "2005-01-10",
+        "duration_sec": "554.8",
+        "artist_genre": "hard trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/on-a-journey/79835221",
+        "source_url": "https://music.apple.com/us/album/on-a-journey/79835221?i=79834790&uo=4",
+        "recording_id": "apple_music:79834790",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hard_trance",
+        "artist": "DJ Lee Harrison & Neotenic",
+        "song": "On a Journey",
+        "recordingUrl": "https://music.apple.com/us/album/on-a-journey/79835221?i=79834790&uo=4",
+        "recordingId": "apple_music:79834790",
+        "provider": "apple_music",
+        "appleTrackId": "79834790",
+        "releaseTitle": "Hard Trance Anthems",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/89/e4/0d/89e40d71-123e-b18f-0030-1b4b0d8be72c/mzaf_7967708153752994926.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/on-a-journey/79835221",
+        "evidenceLabel": "Apple Music · Hard Trance Anthems",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "79835221",
+        "appleArtistId": "80679845",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/on-a-journey/79835221",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Lee Harrison & Neotenic"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:32.964Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/89/e4/0d/89e40d71-123e-b18f-0030-1b4b0d8be72c/mzaf_7967708153752994926.plus.aac.p.m4a",
+          "sha256": "5d8c99cd469949b1fec8f26b741d07ef0d700a6ab305791049b3f3be0ceaff6c",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4eaa9ccb472cf79f95fb9332a1f37a73ba6683f69ef9705f67eb7af57d7d4bf8",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.4051016420013784,
+          "checkedAt": "2026-12-18T05:05:32.964Z",
+          "recordingId": "apple_music:79834790",
+          "artist": "DJ Lee Harrison & Neotenic",
+          "song": "On a Journey",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/89/e4/0d/89e40d71-123e-b18f-0030-1b4b0d8be72c/mzaf_7967708153752994926.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "dae5d1e85f53a365781bce8be3c2216a08851d85447167b87c38c0752e39708e",
+          "playbackRate": 3
+        },
+        "metadataSha256": "535f30113e5552578cba81fb8927b6fed6c906cc0d8e37c74664254f1116870c"
+      }
+    },
+    {
+      "row": {
+        "style": "hard_trance",
+        "artist": "Water Phase",
+        "song": "The Test",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/d2/e8/86/d2e886f8-6dbc-8649-08ce-f273e147c025/mzaf_7794801317293885159.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/y2005/m09/d02/h12/mzi.oddezoyt.jpg/600x600bb.jpg",
+        "release_date": "2005-01-10",
+        "duration_sec": "523.0",
+        "artist_genre": "hard trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/the-test/79835221",
+        "source_url": "https://music.apple.com/us/album/the-test/79835221?i=79834878&uo=4",
+        "recording_id": "apple_music:79834878",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hard_trance",
+        "artist": "Water Phase",
+        "song": "The Test",
+        "recordingUrl": "https://music.apple.com/us/album/the-test/79835221?i=79834878&uo=4",
+        "recordingId": "apple_music:79834878",
+        "provider": "apple_music",
+        "appleTrackId": "79834878",
+        "releaseTitle": "Hard Trance Anthems",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/d2/e8/86/d2e886f8-6dbc-8649-08ce-f273e147c025/mzaf_7794801317293885159.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/the-test/79835221",
+        "evidenceLabel": "Apple Music · Hard Trance Anthems",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "79835221",
+        "appleArtistId": "80682408",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/the-test/79835221",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Water Phase"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:28.712Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/d2/e8/86/d2e886f8-6dbc-8649-08ce-f273e147c025/mzaf_7794801317293885159.plus.aac.p.m4a",
+          "sha256": "a2689609d9551de4c5c7688b58f045d33a2bd3aeddba0fa05a98450bf9f5e163",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4eaa9ccb472cf79f95fb9332a1f37a73ba6683f69ef9705f67eb7af57d7d4bf8",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.325859792006134,
+          "checkedAt": "2026-12-18T05:05:28.712Z",
+          "recordingId": "apple_music:79834878",
+          "artist": "Water Phase",
+          "song": "The Test",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/d2/e8/86/d2e886f8-6dbc-8649-08ce-f273e147c025/mzaf_7794801317293885159.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ce592ec38b5a0d26c6e85bb400ae5b36fcbce0c073334c38e5c36b8d452a759a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "535f30113e5552578cba81fb8927b6fed6c906cc0d8e37c74664254f1116870c"
+      }
+    },
+    {
+      "row": {
+        "style": "hard_trance",
+        "artist": "M-477",
+        "song": "Tranquill",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/56/2e/9c/562e9c4a-bcf6-589c-822f-69d1705ef7a7/mzaf_657236195390801318.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/y2005/m09/d02/h12/mzi.oddezoyt.jpg/600x600bb.jpg",
+        "release_date": "2005-01-10",
+        "duration_sec": "516.333",
+        "artist_genre": "hard trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/tranquill/79835221",
+        "source_url": "https://music.apple.com/us/album/tranquill/79835221?i=79835152&uo=4",
+        "recording_id": "apple_music:79835152",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hard_trance",
+        "artist": "M-477",
+        "song": "Tranquill",
+        "recordingUrl": "https://music.apple.com/us/album/tranquill/79835221?i=79835152&uo=4",
+        "recordingId": "apple_music:79835152",
+        "provider": "apple_music",
+        "appleTrackId": "79835152",
+        "releaseTitle": "Hard Trance Anthems",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/56/2e/9c/562e9c4a-bcf6-589c-822f-69d1705ef7a7/mzaf_657236195390801318.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/tranquill/79835221",
+        "evidenceLabel": "Apple Music · Hard Trance Anthems",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "79835221",
+        "appleArtistId": "80681894",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/tranquill/79835221",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "M-477"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:31.492Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/56/2e/9c/562e9c4a-bcf6-589c-822f-69d1705ef7a7/mzaf_657236195390801318.plus.aac.p.m4a",
+          "sha256": "c161103d4096ec57b23f5f0cb6d216cc4d9d08779ed5ecc35b3b212d57e1408c",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4eaa9ccb472cf79f95fb9332a1f37a73ba6683f69ef9705f67eb7af57d7d4bf8",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1481802489615958,
+          "checkedAt": "2026-12-18T05:05:31.492Z",
+          "recordingId": "apple_music:79835152",
+          "artist": "M-477",
+          "song": "Tranquill",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/56/2e/9c/562e9c4a-bcf6-589c-822f-69d1705ef7a7/mzaf_657236195390801318.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6c0c28128cb3060dc2f5e07c12055a60fdb36495c4731ef8d6aa0c543f5b1ad6",
+          "playbackRate": 3
+        },
+        "metadataSha256": "535f30113e5552578cba81fb8927b6fed6c906cc0d8e37c74664254f1116870c"
       }
     }
   ],

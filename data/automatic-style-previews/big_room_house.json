@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "big_room_house",
-  "checkedAt": "2026-12-18T03:25:00.811Z",
+  "checkedAt": "2026-12-18T05:04:47.372Z",
   "records": [
     {
       "row": {
@@ -830,6 +830,1536 @@
           "observedAt": "2026-12-18T03:19:05.192Z",
           "sha256": "dc64730eff1608924744dd2bb7ab0d64a525c3cf8b21e201e456cb3a4302eac9"
         }
+      }
+    },
+    {
+      "row": {
+        "style": "big_room_house",
+        "artist": "AkroSonix",
+        "song": "Jump",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview30/v4/89/8a/2b/898a2b62-0302-19cf-1bf8-37a978e293c3/mzaf_257048437933209390.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music69/v4/9c/b4/c0/9cb4c01f-4db4-391b-97b0-8d819b50f2af/cover.jpg/600x600bb.jpg",
+        "release_date": "2016-04-25",
+        "duration_sec": "331.99",
+        "artist_genre": "big room house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/jump/1097882561",
+        "source_url": "https://music.apple.com/us/album/jump/1097882561?i=1097883391&uo=4",
+        "recording_id": "apple_music:1097883391",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "big_room_house",
+        "artist": "AkroSonix",
+        "song": "Jump",
+        "recordingUrl": "https://music.apple.com/us/album/jump/1097882561?i=1097883391&uo=4",
+        "recordingId": "apple_music:1097883391",
+        "provider": "apple_music",
+        "appleTrackId": "1097883391",
+        "releaseTitle": "Big Room House, Vol. 8",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview30/v4/89/8a/2b/898a2b62-0302-19cf-1bf8-37a978e293c3/mzaf_257048437933209390.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/jump/1097882561",
+        "evidenceLabel": "Apple Music · Big Room House, Vol. 8",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1097882561",
+        "appleArtistId": "986879221",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/jump/1097882561",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "AkroSonix"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:04:37.251Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview30/v4/89/8a/2b/898a2b62-0302-19cf-1bf8-37a978e293c3/mzaf_257048437933209390.plus.aac.p.m4a",
+          "sha256": "dde7608d5ba2c65ec1ee41f07f1e88a5f7d29bf1b31b06095069ffbd674b7742",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "35154b19d7e7033e830d4fa439af6c31c9224a42a893ca0fa487c731492b43f4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.4080865529950968,
+          "checkedAt": "2026-12-18T05:04:37.251Z",
+          "recordingId": "apple_music:1097883391",
+          "artist": "AkroSonix",
+          "song": "Jump",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview30/v4/89/8a/2b/898a2b62-0302-19cf-1bf8-37a978e293c3/mzaf_257048437933209390.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4421baffdf164608052f717645fbb4ff23bfb50a4fba5ff9c4a561ad1a2061ea",
+          "playbackRate": 3
+        },
+        "metadataSha256": "8afb0ba9ef9ad84ed2db2f9748f605568eaba2e6729f42a6ded67379c4a61620"
+      }
+    },
+    {
+      "row": {
+        "style": "big_room_house",
+        "artist": "Aleksey Sweet",
+        "song": "Drop",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/57/b5/13/57b5139d-257d-6cd5-c93e-cede28de2a0a/mzaf_14500211036738574207.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music69/v4/9c/b4/c0/9cb4c01f-4db4-391b-97b0-8d819b50f2af/cover.jpg/600x600bb.jpg",
+        "release_date": "2016-04-03",
+        "duration_sec": "264.409",
+        "artist_genre": "big room house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/drop/1097882561",
+        "source_url": "https://music.apple.com/us/album/drop/1097882561?i=1097883396&uo=4",
+        "recording_id": "apple_music:1097883396",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "big_room_house",
+        "artist": "Aleksey Sweet",
+        "song": "Drop",
+        "recordingUrl": "https://music.apple.com/us/album/drop/1097882561?i=1097883396&uo=4",
+        "recordingId": "apple_music:1097883396",
+        "provider": "apple_music",
+        "appleTrackId": "1097883396",
+        "releaseTitle": "Big Room House, Vol. 8",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/57/b5/13/57b5139d-257d-6cd5-c93e-cede28de2a0a/mzaf_14500211036738574207.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/drop/1097882561",
+        "evidenceLabel": "Apple Music · Big Room House, Vol. 8",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1097882561",
+        "appleArtistId": "1088893300",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/drop/1097882561",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Aleksey Sweet"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:04:37.274Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/57/b5/13/57b5139d-257d-6cd5-c93e-cede28de2a0a/mzaf_14500211036738574207.plus.aac.p.m4a",
+          "sha256": "45ef9ec23e6fff99d5b2516a9e467d9004e37a7dadc8bdbeac7c97b4aadaf2e8",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "35154b19d7e7033e830d4fa439af6c31c9224a42a893ca0fa487c731492b43f4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.381605079984554,
+          "checkedAt": "2026-12-18T05:04:37.274Z",
+          "recordingId": "apple_music:1097883396",
+          "artist": "Aleksey Sweet",
+          "song": "Drop",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/57/b5/13/57b5139d-257d-6cd5-c93e-cede28de2a0a/mzaf_14500211036738574207.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "637675f4199c462adea46ea24bd4eef092b17125cf3ef22f0f34889a90acc3dc",
+          "playbackRate": 3
+        },
+        "metadataSha256": "8afb0ba9ef9ad84ed2db2f9748f605568eaba2e6729f42a6ded67379c4a61620"
+      }
+    },
+    {
+      "row": {
+        "style": "big_room_house",
+        "artist": "BMX",
+        "song": "Evil Santa",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview18/v4/e8/30/00/e83000dd-90be-d91a-d2d9-8917dff37c7c/mzaf_6937220125487518904.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music69/v4/9c/b4/c0/9cb4c01f-4db4-391b-97b0-8d819b50f2af/cover.jpg/600x600bb.jpg",
+        "release_date": "2016-03-09",
+        "duration_sec": "255.02",
+        "artist_genre": "big room house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/evil-santa/1097882561",
+        "source_url": "https://music.apple.com/us/album/evil-santa/1097882561?i=1097883397&uo=4",
+        "recording_id": "apple_music:1097883397",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "big_room_house",
+        "artist": "BMX",
+        "song": "Evil Santa",
+        "recordingUrl": "https://music.apple.com/us/album/evil-santa/1097882561?i=1097883397&uo=4",
+        "recordingId": "apple_music:1097883397",
+        "provider": "apple_music",
+        "appleTrackId": "1097883397",
+        "releaseTitle": "Big Room House, Vol. 8",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview18/v4/e8/30/00/e83000dd-90be-d91a-d2d9-8917dff37c7c/mzaf_6937220125487518904.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/evil-santa/1097882561",
+        "evidenceLabel": "Apple Music · Big Room House, Vol. 8",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1097882561",
+        "appleArtistId": "363282828",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/evil-santa/1097882561",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "BMX"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:04:43.993Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview18/v4/e8/30/00/e83000dd-90be-d91a-d2d9-8917dff37c7c/mzaf_6937220125487518904.plus.aac.p.m4a",
+          "sha256": "c3a22674dea53f0d999e3a8fbece0397c48bf9a0ee0b09d0345c163b2edd0bf3",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "35154b19d7e7033e830d4fa439af6c31c9224a42a893ca0fa487c731492b43f4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1148883530156164,
+          "checkedAt": "2026-12-18T05:04:43.993Z",
+          "recordingId": "apple_music:1097883397",
+          "artist": "BMX",
+          "song": "Evil Santa",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview18/v4/e8/30/00/e83000dd-90be-d91a-d2d9-8917dff37c7c/mzaf_6937220125487518904.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "469533382477d810628dbed0ba0f3d7928ac5e9824e07d950e4f3af8a9ca4a09",
+          "playbackRate": 3
+        },
+        "metadataSha256": "8afb0ba9ef9ad84ed2db2f9748f605568eaba2e6729f42a6ded67379c4a61620"
+      }
+    },
+    {
+      "row": {
+        "style": "big_room_house",
+        "artist": "DJ Dray",
+        "song": "Time to Love",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview20/v4/c5/52/6e/c5526edc-c716-5fae-b342-aaf1e444d797/mzaf_3453386208609346487.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music69/v4/9c/b4/c0/9cb4c01f-4db4-391b-97b0-8d819b50f2af/cover.jpg/600x600bb.jpg",
+        "release_date": "2016-04-12",
+        "duration_sec": "478.124",
+        "artist_genre": "big room house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/time-to-love/1097882561",
+        "source_url": "https://music.apple.com/us/album/time-to-love/1097882561?i=1097883398&uo=4",
+        "recording_id": "apple_music:1097883398",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "big_room_house",
+        "artist": "DJ Dray",
+        "song": "Time to Love",
+        "recordingUrl": "https://music.apple.com/us/album/time-to-love/1097882561?i=1097883398&uo=4",
+        "recordingId": "apple_music:1097883398",
+        "provider": "apple_music",
+        "appleTrackId": "1097883398",
+        "releaseTitle": "Big Room House, Vol. 8",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview20/v4/c5/52/6e/c5526edc-c716-5fae-b342-aaf1e444d797/mzaf_3453386208609346487.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/time-to-love/1097882561",
+        "evidenceLabel": "Apple Music · Big Room House, Vol. 8",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1097882561",
+        "appleArtistId": "1093512767",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/time-to-love/1097882561",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Dray"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:04:45.150Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview20/v4/c5/52/6e/c5526edc-c716-5fae-b342-aaf1e444d797/mzaf_3453386208609346487.plus.aac.p.m4a",
+          "sha256": "d1602ab1ebb69824bb4569fe74a92f5010894003d9639574d9d9ef5da0540b73",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "35154b19d7e7033e830d4fa439af6c31c9224a42a893ca0fa487c731492b43f4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2583835259612868,
+          "checkedAt": "2026-12-18T05:04:45.150Z",
+          "recordingId": "apple_music:1097883398",
+          "artist": "DJ Dray",
+          "song": "Time to Love",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview20/v4/c5/52/6e/c5526edc-c716-5fae-b342-aaf1e444d797/mzaf_3453386208609346487.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "709eed1a45dbff3b837fedd05c5ae3eeda4bc3622f49dffca57f05aede58b3ce",
+          "playbackRate": 3
+        },
+        "metadataSha256": "8afb0ba9ef9ad84ed2db2f9748f605568eaba2e6729f42a6ded67379c4a61620"
+      }
+    },
+    {
+      "row": {
+        "style": "big_room_house",
+        "artist": "Evgeny Wolf",
+        "song": "Thirst",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview60/v4/ce/1d/a2/ce1da24d-4ade-4168-3218-8df6924056fa/mzaf_5960847285819384633.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music69/v4/9c/b4/c0/9cb4c01f-4db4-391b-97b0-8d819b50f2af/cover.jpg/600x600bb.jpg",
+        "release_date": "2016-04-20",
+        "duration_sec": "273.265",
+        "artist_genre": "big room house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/thirst/1097882561",
+        "source_url": "https://music.apple.com/us/album/thirst/1097882561?i=1097883399&uo=4",
+        "recording_id": "apple_music:1097883399",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "big_room_house",
+        "artist": "Evgeny Wolf",
+        "song": "Thirst",
+        "recordingUrl": "https://music.apple.com/us/album/thirst/1097882561?i=1097883399&uo=4",
+        "recordingId": "apple_music:1097883399",
+        "provider": "apple_music",
+        "appleTrackId": "1097883399",
+        "releaseTitle": "Big Room House, Vol. 8",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview60/v4/ce/1d/a2/ce1da24d-4ade-4168-3218-8df6924056fa/mzaf_5960847285819384633.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/thirst/1097882561",
+        "evidenceLabel": "Apple Music · Big Room House, Vol. 8",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1097882561",
+        "appleArtistId": "1043674089",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/thirst/1097882561",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Evgeny Wolf"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:04:40.484Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview60/v4/ce/1d/a2/ce1da24d-4ade-4168-3218-8df6924056fa/mzaf_5960847285819384633.plus.aac.p.m4a",
+          "sha256": "5b30e6b5661a7510a8ac377899c3434b53f0aa978467e4937b2237f113828f44",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "35154b19d7e7033e830d4fa439af6c31c9224a42a893ca0fa487c731492b43f4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2604361489916776,
+          "checkedAt": "2026-12-18T05:04:40.484Z",
+          "recordingId": "apple_music:1097883399",
+          "artist": "Evgeny Wolf",
+          "song": "Thirst",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview60/v4/ce/1d/a2/ce1da24d-4ade-4168-3218-8df6924056fa/mzaf_5960847285819384633.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "bb7df1488e1ea9e5314210cd145d12f33c165728f6509bda239754ae19c6bdb4",
+          "playbackRate": 3
+        },
+        "metadataSha256": "8afb0ba9ef9ad84ed2db2f9748f605568eaba2e6729f42a6ded67379c4a61620"
+      }
+    },
+    {
+      "row": {
+        "style": "big_room_house",
+        "artist": "Jade Power",
+        "song": "Rampage",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview18/v4/29/bb/50/29bb50ba-1714-f766-3de5-823e061aa868/mzaf_707142967735625616.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music69/v4/9c/b4/c0/9cb4c01f-4db4-391b-97b0-8d819b50f2af/cover.jpg/600x600bb.jpg",
+        "release_date": "2016-03-13",
+        "duration_sec": "223.478",
+        "artist_genre": "big room house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/rampage/1097882561",
+        "source_url": "https://music.apple.com/us/album/rampage/1097882561?i=1097883400&uo=4",
+        "recording_id": "apple_music:1097883400",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "big_room_house",
+        "artist": "Jade Power",
+        "song": "Rampage",
+        "recordingUrl": "https://music.apple.com/us/album/rampage/1097882561?i=1097883400&uo=4",
+        "recordingId": "apple_music:1097883400",
+        "provider": "apple_music",
+        "appleTrackId": "1097883400",
+        "releaseTitle": "Big Room House, Vol. 8",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview18/v4/29/bb/50/29bb50ba-1714-f766-3de5-823e061aa868/mzaf_707142967735625616.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/rampage/1097882561",
+        "evidenceLabel": "Apple Music · Big Room House, Vol. 8",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1097882561",
+        "appleArtistId": "1080731291",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/rampage/1097882561",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Jade Power"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:04:40.809Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview18/v4/29/bb/50/29bb50ba-1714-f766-3de5-823e061aa868/mzaf_707142967735625616.plus.aac.p.m4a",
+          "sha256": "2d63d8cecabacc4d62998e3ba317e922b7d58fd3d9696f5ee12c80bb2333c867",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "35154b19d7e7033e830d4fa439af6c31c9224a42a893ca0fa487c731492b43f4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.252542749019839,
+          "checkedAt": "2026-12-18T05:04:40.809Z",
+          "recordingId": "apple_music:1097883400",
+          "artist": "Jade Power",
+          "song": "Rampage",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview18/v4/29/bb/50/29bb50ba-1714-f766-3de5-823e061aa868/mzaf_707142967735625616.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "cbe0be2c9edebfb6480d090a4c492ac66527a9957c84ed72e0b8bbf6e25bfdb9",
+          "playbackRate": 3
+        },
+        "metadataSha256": "8afb0ba9ef9ad84ed2db2f9748f605568eaba2e6729f42a6ded67379c4a61620"
+      }
+    },
+    {
+      "row": {
+        "style": "big_room_house",
+        "artist": "Pablo Parson",
+        "song": "7 Try",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview30/v4/54/c2/f7/54c2f783-817c-17dc-9e8b-4342d24e58d9/mzaf_4588418128397639.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music69/v4/9c/b4/c0/9cb4c01f-4db4-391b-97b0-8d819b50f2af/cover.jpg/600x600bb.jpg",
+        "release_date": "2016-02-28",
+        "duration_sec": "350.503",
+        "artist_genre": "big room house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/7-try/1097882561",
+        "source_url": "https://music.apple.com/us/album/7-try/1097882561?i=1097883493&uo=4",
+        "recording_id": "apple_music:1097883493",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "big_room_house",
+        "artist": "Pablo Parson",
+        "song": "7 Try",
+        "recordingUrl": "https://music.apple.com/us/album/7-try/1097882561?i=1097883493&uo=4",
+        "recordingId": "apple_music:1097883493",
+        "provider": "apple_music",
+        "appleTrackId": "1097883493",
+        "releaseTitle": "Big Room House, Vol. 8",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview30/v4/54/c2/f7/54c2f783-817c-17dc-9e8b-4342d24e58d9/mzaf_4588418128397639.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/7-try/1097882561",
+        "evidenceLabel": "Apple Music · Big Room House, Vol. 8",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1097882561",
+        "appleArtistId": "1039744365",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/7-try/1097882561",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Pablo Parson"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:04:37.552Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview30/v4/54/c2/f7/54c2f783-817c-17dc-9e8b-4342d24e58d9/mzaf_4588418128397639.plus.aac.p.m4a",
+          "sha256": "d8405a8380599cb3ea994751c3e6fb246846be71ecb46b876bfa6f829dcae23c",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "35154b19d7e7033e830d4fa439af6c31c9224a42a893ca0fa487c731492b43f4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.137105583000095,
+          "checkedAt": "2026-12-18T05:04:37.552Z",
+          "recordingId": "apple_music:1097883493",
+          "artist": "Pablo Parson",
+          "song": "7 Try",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview30/v4/54/c2/f7/54c2f783-817c-17dc-9e8b-4342d24e58d9/mzaf_4588418128397639.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8a2fe8127b978d7ddc95efd55d637d7fb443206aa19121b1dc0a4a58598396fe",
+          "playbackRate": 3
+        },
+        "metadataSha256": "8afb0ba9ef9ad84ed2db2f9748f605568eaba2e6729f42a6ded67379c4a61620"
+      }
+    },
+    {
+      "row": {
+        "style": "big_room_house",
+        "artist": "Sound Diller & Dirty Pariaxe",
+        "song": "Oh My Beat",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview18/v4/13/f1/95/13f19545-a4dc-3d27-d733-8fc86f58d8c6/mzaf_5721348887206128096.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music69/v4/9c/b4/c0/9cb4c01f-4db4-391b-97b0-8d819b50f2af/cover.jpg/600x600bb.jpg",
+        "release_date": "2016-03-07",
+        "duration_sec": "322.344",
+        "artist_genre": "big room house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/oh-my-beat/1097882561",
+        "source_url": "https://music.apple.com/us/album/oh-my-beat/1097882561?i=1097883495&uo=4",
+        "recording_id": "apple_music:1097883495",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "big_room_house",
+        "artist": "Sound Diller & Dirty Pariaxe",
+        "song": "Oh My Beat",
+        "recordingUrl": "https://music.apple.com/us/album/oh-my-beat/1097882561?i=1097883495&uo=4",
+        "recordingId": "apple_music:1097883495",
+        "provider": "apple_music",
+        "appleTrackId": "1097883495",
+        "releaseTitle": "Big Room House, Vol. 8",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview18/v4/13/f1/95/13f19545-a4dc-3d27-d733-8fc86f58d8c6/mzaf_5721348887206128096.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/oh-my-beat/1097882561",
+        "evidenceLabel": "Apple Music · Big Room House, Vol. 8",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1097882561",
+        "appleArtistId": "1055027171",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/oh-my-beat/1097882561",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sound Diller & Dirty Pariaxe"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:04:47.372Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview18/v4/13/f1/95/13f19545-a4dc-3d27-d733-8fc86f58d8c6/mzaf_5721348887206128096.plus.aac.p.m4a",
+          "sha256": "db4961ad8a46d009d1696c6a3e21e8552a8deed47eda2cbbbd375358a99b0f68",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "35154b19d7e7033e830d4fa439af6c31c9224a42a893ca0fa487c731492b43f4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.305288278983335,
+          "checkedAt": "2026-12-18T05:04:47.372Z",
+          "recordingId": "apple_music:1097883495",
+          "artist": "Sound Diller & Dirty Pariaxe",
+          "song": "Oh My Beat",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview18/v4/13/f1/95/13f19545-a4dc-3d27-d733-8fc86f58d8c6/mzaf_5721348887206128096.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "665898952643342cba3f7c6516b40c8f3ccc179176e328e7543ced266461a786",
+          "playbackRate": 3
+        },
+        "metadataSha256": "8afb0ba9ef9ad84ed2db2f9748f605568eaba2e6729f42a6ded67379c4a61620"
+      }
+    },
+    {
+      "row": {
+        "style": "big_room_house",
+        "artist": "VoovFes",
+        "song": "Exalted",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview18/v4/59/21/2e/59212e46-44b3-8c74-000f-f77e6b1b54c5/mzaf_7740837822116153743.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music69/v4/9c/b4/c0/9cb4c01f-4db4-391b-97b0-8d819b50f2af/cover.jpg/600x600bb.jpg",
+        "release_date": "2016-04-22",
+        "duration_sec": "274.741",
+        "artist_genre": "big room house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/exalted/1097882561",
+        "source_url": "https://music.apple.com/us/album/exalted/1097882561?i=1097883522&uo=4",
+        "recording_id": "apple_music:1097883522",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "big_room_house",
+        "artist": "VoovFes",
+        "song": "Exalted",
+        "recordingUrl": "https://music.apple.com/us/album/exalted/1097882561?i=1097883522&uo=4",
+        "recordingId": "apple_music:1097883522",
+        "provider": "apple_music",
+        "appleTrackId": "1097883522",
+        "releaseTitle": "Big Room House, Vol. 8",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview18/v4/59/21/2e/59212e46-44b3-8c74-000f-f77e6b1b54c5/mzaf_7740837822116153743.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/exalted/1097882561",
+        "evidenceLabel": "Apple Music · Big Room House, Vol. 8",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1097882561",
+        "appleArtistId": "1089073758",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/exalted/1097882561",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "VoovFes"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:04:44.109Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview18/v4/59/21/2e/59212e46-44b3-8c74-000f-f77e6b1b54c5/mzaf_7740837822116153743.plus.aac.p.m4a",
+          "sha256": "9a0b7a8a2754f3fe4b15ebd25e7020e9852af9674d24cba93dcdd2611cf71d66",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "35154b19d7e7033e830d4fa439af6c31c9224a42a893ca0fa487c731492b43f4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.228102715019716,
+          "checkedAt": "2026-12-18T05:04:44.109Z",
+          "recordingId": "apple_music:1097883522",
+          "artist": "VoovFes",
+          "song": "Exalted",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview18/v4/59/21/2e/59212e46-44b3-8c74-000f-f77e6b1b54c5/mzaf_7740837822116153743.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "36e79378bd42da455eabf80a1a43218777bd0b3bf38f5c604074ea9e5d12cc19",
+          "playbackRate": 3
+        },
+        "metadataSha256": "8afb0ba9ef9ad84ed2db2f9748f605568eaba2e6729f42a6ded67379c4a61620"
+      }
+    },
+    {
+      "row": {
+        "style": "big_room_house",
+        "artist": "A2",
+        "song": "What's Up Miami",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/cf/4a/e0/cf4ae063-af40-36e5-f335-2f5485286f6a/mzaf_7615546459461067055.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/6c/e8/6e/6ce86e9c-871d-efee-b9c3-3af236110984/cover.jpg/600x600bb.jpg",
+        "release_date": "2014-09-26",
+        "duration_sec": "247.573",
+        "artist_genre": "big room house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/whats-up-miami/1202300562",
+        "source_url": "https://music.apple.com/us/album/whats-up-miami/1202300562?i=1202303698&uo=4",
+        "recording_id": "apple_music:1202303698",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "big_room_house",
+        "artist": "A2",
+        "song": "What's Up Miami",
+        "recordingUrl": "https://music.apple.com/us/album/whats-up-miami/1202300562?i=1202303698&uo=4",
+        "recordingId": "apple_music:1202303698",
+        "provider": "apple_music",
+        "appleTrackId": "1202303698",
+        "releaseTitle": "Big Room House",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/cf/4a/e0/cf4ae063-af40-36e5-f335-2f5485286f6a/mzaf_7615546459461067055.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/whats-up-miami/1202300562",
+        "evidenceLabel": "Apple Music · Big Room House",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1202300562",
+        "appleArtistId": "213880426",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/whats-up-miami/1202300562",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "A2"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:04:29.396Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/cf/4a/e0/cf4ae063-af40-36e5-f335-2f5485286f6a/mzaf_7615546459461067055.plus.aac.p.m4a",
+          "sha256": "2c5794fa17c03b6d7d1966e1f85d9e4d1c7c1aeb457027cb19550563cc0f99a5",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b26f0ada72837597bffea272590db1bb7ca12ec6a4fd382f77b96c65e32c8eb2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 6.468582433001257,
+          "checkedAt": "2026-12-18T05:04:29.396Z",
+          "recordingId": "apple_music:1202303698",
+          "artist": "A2",
+          "song": "What's Up Miami",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/cf/4a/e0/cf4ae063-af40-36e5-f335-2f5485286f6a/mzaf_7615546459461067055.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "64f4440ee87dad78e332b4ab24f3c5ce092282dbf941c25986adfe834a3541f2",
+          "playbackRate": 3
+        },
+        "metadataSha256": "1ed3ae47fc6addecfc25ea99b4349f3f3fe6a50c47268d9e02180e2305e71e8c"
+      }
+    },
+    {
+      "row": {
+        "style": "big_room_house",
+        "artist": "Arikakito",
+        "song": "Midnight",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/2b/c0/42/2bc042c0-7c4e-cab7-2bfc-69bd81f4dbc2/mzaf_7997427841465382061.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/6c/e8/6e/6ce86e9c-871d-efee-b9c3-3af236110984/cover.jpg/600x600bb.jpg",
+        "release_date": "2014-03-22",
+        "duration_sec": "338.564",
+        "artist_genre": "big room house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/midnight/1202300562",
+        "source_url": "https://music.apple.com/us/album/midnight/1202300562?i=1202303701&uo=4",
+        "recording_id": "apple_music:1202303701",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "big_room_house",
+        "artist": "Arikakito",
+        "song": "Midnight",
+        "recordingUrl": "https://music.apple.com/us/album/midnight/1202300562?i=1202303701&uo=4",
+        "recordingId": "apple_music:1202303701",
+        "provider": "apple_music",
+        "appleTrackId": "1202303701",
+        "releaseTitle": "Big Room House",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/2b/c0/42/2bc042c0-7c4e-cab7-2bfc-69bd81f4dbc2/mzaf_7997427841465382061.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/midnight/1202300562",
+        "evidenceLabel": "Apple Music · Big Room House",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1202300562",
+        "appleArtistId": "776657349",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/midnight/1202300562",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Arikakito"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:04:24.212Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/2b/c0/42/2bc042c0-7c4e-cab7-2bfc-69bd81f4dbc2/mzaf_7997427841465382061.plus.aac.p.m4a",
+          "sha256": "93af72f79fd5262cdbde090ee961ae103563d0857858b95f1b4a6f1dd562efad",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b26f0ada72837597bffea272590db1bb7ca12ec6a4fd382f77b96c65e32c8eb2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1049208890216904,
+          "checkedAt": "2026-12-18T05:04:24.212Z",
+          "recordingId": "apple_music:1202303701",
+          "artist": "Arikakito",
+          "song": "Midnight",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/2b/c0/42/2bc042c0-7c4e-cab7-2bfc-69bd81f4dbc2/mzaf_7997427841465382061.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d941b80bcbd04f216ad5e337397b8702d6eff8392206c440ceb35c6ad8d40f0c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "1ed3ae47fc6addecfc25ea99b4349f3f3fe6a50c47268d9e02180e2305e71e8c"
+      }
+    },
+    {
+      "row": {
+        "style": "big_room_house",
+        "artist": "Discogrowers Project",
+        "song": "She Wants Some R!",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b9/f3/b0/b9f3b084-1061-f9ff-4351-ce1bc3a7944e/mzaf_5217614813943343854.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/6c/e8/6e/6ce86e9c-871d-efee-b9c3-3af236110984/cover.jpg/600x600bb.jpg",
+        "release_date": "2014-08-07",
+        "duration_sec": "328.585",
+        "artist_genre": "big room house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/she-wants-some-r/1202300562",
+        "source_url": "https://music.apple.com/us/album/she-wants-some-r/1202300562?i=1202303706&uo=4",
+        "recording_id": "apple_music:1202303706",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "big_room_house",
+        "artist": "Discogrowers Project",
+        "song": "She Wants Some R!",
+        "recordingUrl": "https://music.apple.com/us/album/she-wants-some-r/1202300562?i=1202303706&uo=4",
+        "recordingId": "apple_music:1202303706",
+        "provider": "apple_music",
+        "appleTrackId": "1202303706",
+        "releaseTitle": "Big Room House",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b9/f3/b0/b9f3b084-1061-f9ff-4351-ce1bc3a7944e/mzaf_5217614813943343854.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/she-wants-some-r/1202300562",
+        "evidenceLabel": "Apple Music · Big Room House",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1202300562",
+        "appleArtistId": "581574191",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/she-wants-some-r/1202300562",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Discogrowers Project"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:04:33.318Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b9/f3/b0/b9f3b084-1061-f9ff-4351-ce1bc3a7944e/mzaf_5217614813943343854.plus.aac.p.m4a",
+          "sha256": "35919582c557829764d94439c68d385155f3ac9b85d7469e3cc8411e18d1a117",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b26f0ada72837597bffea272590db1bb7ca12ec6a4fd382f77b96c65e32c8eb2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.4071699810075744,
+          "checkedAt": "2026-12-18T05:04:33.318Z",
+          "recordingId": "apple_music:1202303706",
+          "artist": "Discogrowers Project",
+          "song": "She Wants Some R!",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b9/f3/b0/b9f3b084-1061-f9ff-4351-ce1bc3a7944e/mzaf_5217614813943343854.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a2351fa8d911c4f69a61bde202f93053e755d0cd7b1d0efd0ef43cc05fd1fd94",
+          "playbackRate": 3
+        },
+        "metadataSha256": "1ed3ae47fc6addecfc25ea99b4349f3f3fe6a50c47268d9e02180e2305e71e8c"
+      }
+    },
+    {
+      "row": {
+        "style": "big_room_house",
+        "artist": "DoubleShock",
+        "song": "King Arthur",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/20/43/01/20430146-1f27-e31c-4648-79d47ded8247/mzaf_2236125616408489575.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/6c/e8/6e/6ce86e9c-871d-efee-b9c3-3af236110984/cover.jpg/600x600bb.jpg",
+        "release_date": "2016-02-27",
+        "duration_sec": "241.21",
+        "artist_genre": "big room house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/king-arthur/1202300562",
+        "source_url": "https://music.apple.com/us/album/king-arthur/1202300562?i=1202303707&uo=4",
+        "recording_id": "apple_music:1202303707",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "big_room_house",
+        "artist": "DoubleShock",
+        "song": "King Arthur",
+        "recordingUrl": "https://music.apple.com/us/album/king-arthur/1202300562?i=1202303707&uo=4",
+        "recordingId": "apple_music:1202303707",
+        "provider": "apple_music",
+        "appleTrackId": "1202303707",
+        "releaseTitle": "Big Room House",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/20/43/01/20430146-1f27-e31c-4648-79d47ded8247/mzaf_2236125616408489575.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/king-arthur/1202300562",
+        "evidenceLabel": "Apple Music · Big Room House",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1202300562",
+        "appleArtistId": "1080382486",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/king-arthur/1202300562",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DoubleShock"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:04:25.993Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/20/43/01/20430146-1f27-e31c-4648-79d47ded8247/mzaf_2236125616408489575.plus.aac.p.m4a",
+          "sha256": "1b31d124dd9c8d6d5e35bd8719c09b9e9e2db95c0ce3c3ace554f2f8d1245b39",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b26f0ada72837597bffea272590db1bb7ca12ec6a4fd382f77b96c65e32c8eb2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.436871349971632,
+          "checkedAt": "2026-12-18T05:04:25.993Z",
+          "recordingId": "apple_music:1202303707",
+          "artist": "DoubleShock",
+          "song": "King Arthur",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/20/43/01/20430146-1f27-e31c-4648-79d47ded8247/mzaf_2236125616408489575.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "786111a547a65b5371249f2d99a884017e04bd1ffc1b312a7dbb29bb9c2f5ddf",
+          "playbackRate": 3
+        },
+        "metadataSha256": "1ed3ae47fc6addecfc25ea99b4349f3f3fe6a50c47268d9e02180e2305e71e8c"
+      }
+    },
+    {
+      "row": {
+        "style": "big_room_house",
+        "artist": "FixFeel & Saven Vold",
+        "song": "Evry Bady",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/53/48/50/53485094-5b1f-1f3d-219f-478a50618c86/mzaf_8685390675293881541.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/6c/e8/6e/6ce86e9c-871d-efee-b9c3-3af236110984/cover.jpg/600x600bb.jpg",
+        "release_date": "2014-05-26",
+        "duration_sec": "296.265",
+        "artist_genre": "big room house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/evry-bady/1202300562",
+        "source_url": "https://music.apple.com/us/album/evry-bady/1202300562?i=1202303709&uo=4",
+        "recording_id": "apple_music:1202303709",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "big_room_house",
+        "artist": "FixFeel & Saven Vold",
+        "song": "Evry Bady",
+        "recordingUrl": "https://music.apple.com/us/album/evry-bady/1202300562?i=1202303709&uo=4",
+        "recordingId": "apple_music:1202303709",
+        "provider": "apple_music",
+        "appleTrackId": "1202303709",
+        "releaseTitle": "Big Room House",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/53/48/50/53485094-5b1f-1f3d-219f-478a50618c86/mzaf_8685390675293881541.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/evry-bady/1202300562",
+        "evidenceLabel": "Apple Music · Big Room House",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1202300562",
+        "appleArtistId": "429038818",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/evry-bady/1202300562",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "FixFeel & Saven Vold"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:04:47.208Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/53/48/50/53485094-5b1f-1f3d-219f-478a50618c86/mzaf_8685390675293881541.plus.aac.p.m4a",
+          "sha256": "67da9fbfaa3a83753637f0abffcf75fe5b6e41139d60c9fd4b70076adfc37bff",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b26f0ada72837597bffea272590db1bb7ca12ec6a4fd382f77b96c65e32c8eb2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.352646866981807,
+          "checkedAt": "2026-12-18T05:04:47.208Z",
+          "recordingId": "apple_music:1202303709",
+          "artist": "FixFeel & Saven Vold",
+          "song": "Evry Bady",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/53/48/50/53485094-5b1f-1f3d-219f-478a50618c86/mzaf_8685390675293881541.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "812a7f1ca45b47d56bb3193e7489b8029bacc1cefc50fc8bad47b9490767a04c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "1ed3ae47fc6addecfc25ea99b4349f3f3fe6a50c47268d9e02180e2305e71e8c"
+      }
+    },
+    {
+      "row": {
+        "style": "big_room_house",
+        "artist": "FullRandom",
+        "song": "Arachnoid",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4d/c6/c6/4dc6c6c4-f2d2-1bb2-706d-32a2aa9af5a9/mzaf_13567171185020589624.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/6c/e8/6e/6ce86e9c-871d-efee-b9c3-3af236110984/cover.jpg/600x600bb.jpg",
+        "release_date": "2016-04-06",
+        "duration_sec": "240.947",
+        "artist_genre": "big room house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/arachnoid/1202300562",
+        "source_url": "https://music.apple.com/us/album/arachnoid/1202300562?i=1202303710&uo=4",
+        "recording_id": "apple_music:1202303710",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "big_room_house",
+        "artist": "FullRandom",
+        "song": "Arachnoid",
+        "recordingUrl": "https://music.apple.com/us/album/arachnoid/1202300562?i=1202303710&uo=4",
+        "recordingId": "apple_music:1202303710",
+        "provider": "apple_music",
+        "appleTrackId": "1202303710",
+        "releaseTitle": "Big Room House",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4d/c6/c6/4dc6c6c4-f2d2-1bb2-706d-32a2aa9af5a9/mzaf_13567171185020589624.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/arachnoid/1202300562",
+        "evidenceLabel": "Apple Music · Big Room House",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1202300562",
+        "appleArtistId": "1065305804",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/arachnoid/1202300562",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "FullRandom"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:04:24.527Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4d/c6/c6/4dc6c6c4-f2d2-1bb2-706d-32a2aa9af5a9/mzaf_13567171185020589624.plus.aac.p.m4a",
+          "sha256": "6fbace51d6821e83fa032426de2428bded34cd06ac1d4fd08dcb89994cfb2b8e",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b26f0ada72837597bffea272590db1bb7ca12ec6a4fd382f77b96c65e32c8eb2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2749853319610764,
+          "checkedAt": "2026-12-18T05:04:24.527Z",
+          "recordingId": "apple_music:1202303710",
+          "artist": "FullRandom",
+          "song": "Arachnoid",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4d/c6/c6/4dc6c6c4-f2d2-1bb2-706d-32a2aa9af5a9/mzaf_13567171185020589624.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1fa472fcb804e6a7630123dd9f6c9816c7fa8e52d802cd46e79c9d9c229c91c1",
+          "playbackRate": 3
+        },
+        "metadataSha256": "1ed3ae47fc6addecfc25ea99b4349f3f3fe6a50c47268d9e02180e2305e71e8c"
+      }
+    },
+    {
+      "row": {
+        "style": "big_room_house",
+        "artist": "Jaguzovv",
+        "song": "Check This Out",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/be/a1/d5/bea1d5c4-91c2-f488-cfed-0c721ca7c4e7/mzaf_15363566249729890552.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/6c/e8/6e/6ce86e9c-871d-efee-b9c3-3af236110984/cover.jpg/600x600bb.jpg",
+        "release_date": "2014-04-19",
+        "duration_sec": "335.243",
+        "artist_genre": "big room house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/check-this-out/1202300562",
+        "source_url": "https://music.apple.com/us/album/check-this-out/1202300562?i=1202303772&uo=4",
+        "recording_id": "apple_music:1202303772",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "big_room_house",
+        "artist": "Jaguzovv",
+        "song": "Check This Out",
+        "recordingUrl": "https://music.apple.com/us/album/check-this-out/1202300562?i=1202303772&uo=4",
+        "recordingId": "apple_music:1202303772",
+        "provider": "apple_music",
+        "appleTrackId": "1202303772",
+        "releaseTitle": "Big Room House",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/be/a1/d5/bea1d5c4-91c2-f488-cfed-0c721ca7c4e7/mzaf_15363566249729890552.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/check-this-out/1202300562",
+        "evidenceLabel": "Apple Music · Big Room House",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1202300562",
+        "appleArtistId": "844372895",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/check-this-out/1202300562",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Jaguzovv"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:04:29.458Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/be/a1/d5/bea1d5c4-91c2-f488-cfed-0c721ca7c4e7/mzaf_15363566249729890552.plus.aac.p.m4a",
+          "sha256": "92cbde0c8bcfd618cb94e416007534ad4dd4346964139577f7ce94eac4612143",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b26f0ada72837597bffea272590db1bb7ca12ec6a4fd382f77b96c65e32c8eb2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 6.501472933002986,
+          "checkedAt": "2026-12-18T05:04:29.458Z",
+          "recordingId": "apple_music:1202303772",
+          "artist": "Jaguzovv",
+          "song": "Check This Out",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/be/a1/d5/bea1d5c4-91c2-f488-cfed-0c721ca7c4e7/mzaf_15363566249729890552.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e39a047591b9804e1315fb459f62f9e0b5af39a311ea66a2a0b0a3b1f7c86db2",
+          "playbackRate": 3
+        },
+        "metadataSha256": "1ed3ae47fc6addecfc25ea99b4349f3f3fe6a50c47268d9e02180e2305e71e8c"
+      }
+    },
+    {
+      "row": {
+        "style": "big_room_house",
+        "artist": "the Dlinn",
+        "song": "Fire",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ab/16/55/ab165511-5c07-90cf-dc06-4b89958f515b/mzaf_13205925815669986798.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/6c/e8/6e/6ce86e9c-871d-efee-b9c3-3af236110984/cover.jpg/600x600bb.jpg",
+        "release_date": "2015-11-10",
+        "duration_sec": "328.591",
+        "artist_genre": "big room house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/fire/1202300562",
+        "source_url": "https://music.apple.com/us/album/fire/1202300562?i=1202303776&uo=4",
+        "recording_id": "apple_music:1202303776",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "big_room_house",
+        "artist": "the Dlinn",
+        "song": "Fire",
+        "recordingUrl": "https://music.apple.com/us/album/fire/1202300562?i=1202303776&uo=4",
+        "recordingId": "apple_music:1202303776",
+        "provider": "apple_music",
+        "appleTrackId": "1202303776",
+        "releaseTitle": "Big Room House",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ab/16/55/ab165511-5c07-90cf-dc06-4b89958f515b/mzaf_13205925815669986798.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/fire/1202300562",
+        "evidenceLabel": "Apple Music · Big Room House",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1202300562",
+        "appleArtistId": "430943758",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/fire/1202300562",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "the Dlinn"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:04:22.610Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ab/16/55/ab165511-5c07-90cf-dc06-4b89958f515b/mzaf_13205925815669986798.plus.aac.p.m4a",
+          "sha256": "e8732be80fb0d18675d2120397373cbe65254f06eb4ba9a55ab7f7ff4dc2c69b",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b26f0ada72837597bffea272590db1bb7ca12ec6a4fd382f77b96c65e32c8eb2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3170402450016745,
+          "checkedAt": "2026-12-18T05:04:22.610Z",
+          "recordingId": "apple_music:1202303776",
+          "artist": "the Dlinn",
+          "song": "Fire",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ab/16/55/ab165511-5c07-90cf-dc06-4b89958f515b/mzaf_13205925815669986798.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9236bb3e292b3585368683b8d57261444510ff17c1caa7caf0805d8eca2b42d2",
+          "playbackRate": 3
+        },
+        "metadataSha256": "1ed3ae47fc6addecfc25ea99b4349f3f3fe6a50c47268d9e02180e2305e71e8c"
       }
     }
   ],

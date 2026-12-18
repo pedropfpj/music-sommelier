@@ -1087,12 +1087,1497 @@
         "anchorArtistName": "Dillinja",
         "anchorTrackName": "Nasty Ways (feat. Lorreia Loushy)"
       }
+    },
+    {
+      "row": {
+        "style": "hardstep",
+        "artist": "Dillinja",
+        "song": "Thugged out Bitch",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/49/fd/c3/49fdc3b3-c0a5-19cb-c35b-3b5d4ba9ad72/mzaf_6429908916652092522.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/0d/60/e5/0d60e55c-fce6-ba32-1479-f8de37a6488a/5055199502441_cover.jpg/600x600bb.jpg",
+        "release_date": "2002-07-04",
+        "duration_sec": "319.453",
+        "artist_genre": "hardstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/it-aint-too-loud/1284003555?i=1284004563&uo=4",
+        "source_url": "https://music.apple.com/gb/album/thugged-out-bitch/1284003555?i=1284004017&uo=4",
+        "recording_id": "apple_music:1284004017",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardstep",
+        "artist": "Dillinja",
+        "song": "Thugged out Bitch",
+        "recordingUrl": "https://music.apple.com/gb/album/thugged-out-bitch/1284003555?i=1284004017&uo=4",
+        "recordingId": "apple_music:1284004017",
+        "provider": "apple_music",
+        "appleTrackId": "1284004017",
+        "releaseTitle": "Big Bad Bass, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/49/fd/c3/49fdc3b3-c0a5-19cb-c35b-3b5d4ba9ad72/mzaf_6429908916652092522.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/it-aint-too-loud/1284003555?i=1284004563&uo=4",
+        "evidenceLabel": "Big Bad Bass, Vol. 1",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1284003555",
+        "appleArtistId": "4514127",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/thugged-out-bitch/1284003555",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dillinja"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:19:23.336Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/49/fd/c3/49fdc3b3-c0a5-19cb-c35b-3b5d4ba9ad72/mzaf_6429908916652092522.plus.aac.p.m4a",
+          "sha256": "241e3798ee2a9edd8a2e222c32e727c159024777a49c3e6bc996015f0dc77707",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000907,
+            "pcmBytes": 10584320
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9e26381f483c32a01f73b112cc4dbec56cc391f1b94284f2a72952b8a2d70d77",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.161490091971413,
+          "checkedAt": "2026-12-18T05:19:23.336Z",
+          "recordingId": "apple_music:1284004017",
+          "artist": "Dillinja",
+          "song": "Thugged out Bitch",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/49/fd/c3/49fdc3b3-c0a5-19cb-c35b-3b5d4ba9ad72/mzaf_6429908916652092522.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "75bee92853beff7820f20f26fa53f7dffc151e6e21bfe74c6a9e2b90f282edb5",
+          "playbackRate": 3
+        },
+        "metadataSha256": "4055176b48610247f06ce6cff9b543bd8d88f095c00a1683445db7a20fd96670",
+        "anchorRecordingId": "apple_music:1284004563",
+        "anchorArtistName": "Dillinja",
+        "anchorTrackName": "It Ain't Too Loud"
+      }
+    },
+    {
+      "row": {
+        "style": "hardstep",
+        "artist": "Dillinja",
+        "song": "Never",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/39/0a/a8/390aa8bb-f3b1-75ea-d813-1fbbb546a431/mzaf_4985722900868205833.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4c/6b/b2/4c6bb290-e1a2-5c7f-45f3-687e420137f0/190295706098.jpg/600x600bb.jpg",
+        "release_date": "2001-02-05",
+        "duration_sec": "249.107",
+        "artist_genre": "hardstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/nasty-ways-feat-lorreia-loushy/1321522747?i=1321523053&uo=4",
+        "source_url": "https://music.apple.com/gb/album/never/1321522747?i=1321523060&uo=4",
+        "recording_id": "apple_music:1321523060",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardstep",
+        "artist": "Dillinja",
+        "song": "Never",
+        "recordingUrl": "https://music.apple.com/gb/album/never/1321522747?i=1321523060&uo=4",
+        "recordingId": "apple_music:1321523060",
+        "provider": "apple_music",
+        "appleTrackId": "1321523060",
+        "releaseTitle": "My Sound (1993-2004)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/39/0a/a8/390aa8bb-f3b1-75ea-d813-1fbbb546a431/mzaf_4985722900868205833.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/nasty-ways-feat-lorreia-loushy/1321522747?i=1321523053&uo=4",
+        "evidenceLabel": "My Sound (1993-2004)",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1321522747",
+        "appleArtistId": "4514127",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/never/1321522747",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dillinja"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:27:31.737Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/39/0a/a8/390aa8bb-f3b1-75ea-d813-1fbbb546a431/mzaf_4985722900868205833.plus.aac.p.m4a",
+          "sha256": "9d9d013bd611b7d1934be5d8aa1cf13e5482d598e9871e960a7744ac7d504ec3",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.001995,
+            "pcmBytes": 5296448
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2b82440d7d2a5ac6108787f1dfb89841199533ae1809d87b16f726769261c8ca",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.114365565343139,
+          "checkedAt": "2026-12-18T04:27:31.737Z",
+          "recordingId": "apple_music:1321523060",
+          "artist": "Dillinja",
+          "song": "Never",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/39/0a/a8/390aa8bb-f3b1-75ea-d813-1fbbb546a431/mzaf_4985722900868205833.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "462433d17e4c66dad861d57d9bc9fa5cea0267f87f2bbf75ed0678396d4ab229",
+          "playbackRate": 2
+        },
+        "metadataSha256": "4055176b48610247f06ce6cff9b543bd8d88f095c00a1683445db7a20fd96670",
+        "anchorRecordingId": "apple_music:1321523053",
+        "anchorArtistName": "Dillinja",
+        "anchorTrackName": "Nasty Ways (feat. Lorreia Loushy)"
+      }
+    },
+    {
+      "row": {
+        "style": "hardstep",
+        "artist": "Dillinja",
+        "song": "All Aboard",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/34/92/ee/3492eee9-9051-af33-8420-27bd3e03706c/mzaf_3324057905352929202.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4c/6b/b2/4c6bb290-e1a2-5c7f-45f3-687e420137f0/190295706098.jpg/600x600bb.jpg",
+        "release_date": "2001-02-05",
+        "duration_sec": "382.267",
+        "artist_genre": "hardstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/nasty-ways-feat-lorreia-loushy/1321522747?i=1321523053&uo=4",
+        "source_url": "https://music.apple.com/gb/album/all-aboard/1321522747?i=1321523061&uo=4",
+        "recording_id": "apple_music:1321523061",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardstep",
+        "artist": "Dillinja",
+        "song": "All Aboard",
+        "recordingUrl": "https://music.apple.com/gb/album/all-aboard/1321522747?i=1321523061&uo=4",
+        "recordingId": "apple_music:1321523061",
+        "provider": "apple_music",
+        "appleTrackId": "1321523061",
+        "releaseTitle": "My Sound (1993-2004)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/34/92/ee/3492eee9-9051-af33-8420-27bd3e03706c/mzaf_3324057905352929202.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/nasty-ways-feat-lorreia-loushy/1321522747?i=1321523053&uo=4",
+        "evidenceLabel": "My Sound (1993-2004)",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1321522747",
+        "appleArtistId": "4514127",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/all-aboard/1321522747",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dillinja"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:25.599Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/34/92/ee/3492eee9-9051-af33-8420-27bd3e03706c/mzaf_3324057905352929202.plus.aac.p.m4a",
+          "sha256": "de9a6ec6d2213bd81818f1da784b52d592d872dc8d0f0f851a5480f19fa98cd3",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.011791,
+            "pcmBytes": 10588160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2b82440d7d2a5ac6108787f1dfb89841199533ae1809d87b16f726769261c8ca",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.212393760002858,
+          "checkedAt": "2026-12-18T04:59:25.599Z",
+          "recordingId": "apple_music:1321523061",
+          "artist": "Dillinja",
+          "song": "All Aboard",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/34/92/ee/3492eee9-9051-af33-8420-27bd3e03706c/mzaf_3324057905352929202.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a31b3c746fb355b7f12ac0c02a9aa3d0dec3b67c98276358c9f497d00b922a4f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "4055176b48610247f06ce6cff9b543bd8d88f095c00a1683445db7a20fd96670",
+        "anchorRecordingId": "apple_music:1321523053",
+        "anchorArtistName": "Dillinja",
+        "anchorTrackName": "Nasty Ways (feat. Lorreia Loushy)"
+      }
+    },
+    {
+      "row": {
+        "style": "hardstep",
+        "artist": "Dillinja",
+        "song": "I Wanna Know",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cc/51/a3/cc51a3ff-870c-adf6-6096-71e1ae098309/mzaf_17820418599480514097.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4c/6b/b2/4c6bb290-e1a2-5c7f-45f3-687e420137f0/190295706098.jpg/600x600bb.jpg",
+        "release_date": "2001-02-05",
+        "duration_sec": "365.4",
+        "artist_genre": "hardstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/nasty-ways-feat-lorreia-loushy/1321522747?i=1321523053&uo=4",
+        "source_url": "https://music.apple.com/gb/album/i-wanna-know/1321522747?i=1321523062&uo=4",
+        "recording_id": "apple_music:1321523062",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardstep",
+        "artist": "Dillinja",
+        "song": "I Wanna Know",
+        "recordingUrl": "https://music.apple.com/gb/album/i-wanna-know/1321522747?i=1321523062&uo=4",
+        "recordingId": "apple_music:1321523062",
+        "provider": "apple_music",
+        "appleTrackId": "1321523062",
+        "releaseTitle": "My Sound (1993-2004)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cc/51/a3/cc51a3ff-870c-adf6-6096-71e1ae098309/mzaf_17820418599480514097.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/nasty-ways-feat-lorreia-loushy/1321522747?i=1321523053&uo=4",
+        "evidenceLabel": "My Sound (1993-2004)",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1321522747",
+        "appleArtistId": "4514127",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/i-wanna-know/1321522747",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dillinja"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:03:09.315Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cc/51/a3/cc51a3ff-870c-adf6-6096-71e1ae098309/mzaf_17820418599480514097.plus.aac.p.m4a",
+          "sha256": "4c6f101b659cebc5bb753f1a7d1f6afcfb15d2a98784100bdc965ff6f4199780",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.006531,
+            "pcmBytes": 10586304
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2b82440d7d2a5ac6108787f1dfb89841199533ae1809d87b16f726769261c8ca",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3257123100340698,
+          "checkedAt": "2026-12-18T05:03:09.315Z",
+          "recordingId": "apple_music:1321523062",
+          "artist": "Dillinja",
+          "song": "I Wanna Know",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cc/51/a3/cc51a3ff-870c-adf6-6096-71e1ae098309/mzaf_17820418599480514097.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5c6fb654554342b2fea980c6d3929522712bfb2eb71cd2eebd760725f54bfa42",
+          "playbackRate": 3
+        },
+        "metadataSha256": "4055176b48610247f06ce6cff9b543bd8d88f095c00a1683445db7a20fd96670",
+        "anchorRecordingId": "apple_music:1321523053",
+        "anchorArtistName": "Dillinja",
+        "anchorTrackName": "Nasty Ways (feat. Lorreia Loushy)"
+      }
+    },
+    {
+      "row": {
+        "style": "hardstep",
+        "artist": "Dillinja",
+        "song": "Go Dillinja",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/66/28/00/66280067-eb43-5e33-0b35-ad19dbc52824/mzaf_13523479674604160484.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4c/6b/b2/4c6bb290-e1a2-5c7f-45f3-687e420137f0/190295706098.jpg/600x600bb.jpg",
+        "release_date": "2001-02-05",
+        "duration_sec": "304.067",
+        "artist_genre": "hardstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/nasty-ways-feat-lorreia-loushy/1321522747?i=1321523053&uo=4",
+        "source_url": "https://music.apple.com/gb/album/go-dillinja/1321522747?i=1321523063&uo=4",
+        "recording_id": "apple_music:1321523063",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardstep",
+        "artist": "Dillinja",
+        "song": "Go Dillinja",
+        "recordingUrl": "https://music.apple.com/gb/album/go-dillinja/1321522747?i=1321523063&uo=4",
+        "recordingId": "apple_music:1321523063",
+        "provider": "apple_music",
+        "appleTrackId": "1321523063",
+        "releaseTitle": "My Sound (1993-2004)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/66/28/00/66280067-eb43-5e33-0b35-ad19dbc52824/mzaf_13523479674604160484.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/nasty-ways-feat-lorreia-loushy/1321522747?i=1321523053&uo=4",
+        "evidenceLabel": "My Sound (1993-2004)",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1321522747",
+        "appleArtistId": "4514127",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/go-dillinja/1321522747",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dillinja"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:07:03.687Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/66/28/00/66280067-eb43-5e33-0b35-ad19dbc52824/mzaf_13523479674604160484.plus.aac.p.m4a",
+          "sha256": "743adeb0ab93608c66bace33f97e62a827e5f66e7ccf88dd78cd37bfce12bb1f",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.01898,
+            "pcmBytes": 10590696
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2b82440d7d2a5ac6108787f1dfb89841199533ae1809d87b16f726769261c8ca",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2573311959749707,
+          "checkedAt": "2026-12-18T05:07:03.687Z",
+          "recordingId": "apple_music:1321523063",
+          "artist": "Dillinja",
+          "song": "Go Dillinja",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/66/28/00/66280067-eb43-5e33-0b35-ad19dbc52824/mzaf_13523479674604160484.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "869e3092e729c1ea73d66bf73734f8ce35c1e7b535fd2b429ab515a44709b9c8",
+          "playbackRate": 3
+        },
+        "metadataSha256": "4055176b48610247f06ce6cff9b543bd8d88f095c00a1683445db7a20fd96670",
+        "anchorRecordingId": "apple_music:1321523053",
+        "anchorArtistName": "Dillinja",
+        "anchorTrackName": "Nasty Ways (feat. Lorreia Loushy)"
+      }
+    },
+    {
+      "row": {
+        "style": "hardstep",
+        "artist": "Dillinja",
+        "song": "What's the Deal!",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3a/23/56/3a23568d-dd02-188d-478d-5d00b4aef845/mzaf_1692589443287019075.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4c/6b/b2/4c6bb290-e1a2-5c7f-45f3-687e420137f0/190295706098.jpg/600x600bb.jpg",
+        "release_date": "2001-02-05",
+        "duration_sec": "379.827",
+        "artist_genre": "hardstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/nasty-ways-feat-lorreia-loushy/1321522747?i=1321523053&uo=4",
+        "source_url": "https://music.apple.com/gb/album/whats-the-deal/1321522747?i=1321523064&uo=4",
+        "recording_id": "apple_music:1321523064",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardstep",
+        "artist": "Dillinja",
+        "song": "What's the Deal!",
+        "recordingUrl": "https://music.apple.com/gb/album/whats-the-deal/1321522747?i=1321523064&uo=4",
+        "recordingId": "apple_music:1321523064",
+        "provider": "apple_music",
+        "appleTrackId": "1321523064",
+        "releaseTitle": "My Sound (1993-2004)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3a/23/56/3a23568d-dd02-188d-478d-5d00b4aef845/mzaf_1692589443287019075.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/nasty-ways-feat-lorreia-loushy/1321522747?i=1321523053&uo=4",
+        "evidenceLabel": "My Sound (1993-2004)",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1321522747",
+        "appleArtistId": "4514127",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/whats-the-deal/1321522747",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dillinja"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:11:32.147Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3a/23/56/3a23568d-dd02-188d-478d-5d00b4aef845/mzaf_1692589443287019075.plus.aac.p.m4a",
+          "sha256": "32a3de6121fb8ea7d5d2e63d2eda41359d9a11a4fc25750a2753268c4d5e7787",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.007438,
+            "pcmBytes": 10586624
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2b82440d7d2a5ac6108787f1dfb89841199533ae1809d87b16f726769261c8ca",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3536159539882577,
+          "checkedAt": "2026-12-18T05:11:32.147Z",
+          "recordingId": "apple_music:1321523064",
+          "artist": "Dillinja",
+          "song": "What's the Deal!",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3a/23/56/3a23568d-dd02-188d-478d-5d00b4aef845/mzaf_1692589443287019075.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c0732df960bec88c14e9b421024953a6b5ebc9218e293276878a3525c63129c2",
+          "playbackRate": 3
+        },
+        "metadataSha256": "4055176b48610247f06ce6cff9b543bd8d88f095c00a1683445db7a20fd96670",
+        "anchorRecordingId": "apple_music:1321523053",
+        "anchorArtistName": "Dillinja",
+        "anchorTrackName": "Nasty Ways (feat. Lorreia Loushy)"
+      }
+    },
+    {
+      "row": {
+        "style": "hardstep",
+        "artist": "Dillinja",
+        "song": "Why?",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c9/fd/ab/c9fdabe7-7812-77b8-c322-d2e0e8d757a6/mzaf_6807627802405559815.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4c/6b/b2/4c6bb290-e1a2-5c7f-45f3-687e420137f0/190295706098.jpg/600x600bb.jpg",
+        "release_date": "2001-02-05",
+        "duration_sec": "383.667",
+        "artist_genre": "hardstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/nasty-ways-feat-lorreia-loushy/1321522747?i=1321523053&uo=4",
+        "source_url": "https://music.apple.com/gb/album/why/1321522747?i=1321523065&uo=4",
+        "recording_id": "apple_music:1321523065",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardstep",
+        "artist": "Dillinja",
+        "song": "Why?",
+        "recordingUrl": "https://music.apple.com/gb/album/why/1321522747?i=1321523065&uo=4",
+        "recordingId": "apple_music:1321523065",
+        "provider": "apple_music",
+        "appleTrackId": "1321523065",
+        "releaseTitle": "My Sound (1993-2004)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c9/fd/ab/c9fdabe7-7812-77b8-c322-d2e0e8d757a6/mzaf_6807627802405559815.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/nasty-ways-feat-lorreia-loushy/1321522747?i=1321523053&uo=4",
+        "evidenceLabel": "My Sound (1993-2004)",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1321522747",
+        "appleArtistId": "4514127",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/why/1321522747",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dillinja"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:57.333Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c9/fd/ab/c9fdabe7-7812-77b8-c322-d2e0e8d757a6/mzaf_6807627802405559815.plus.aac.p.m4a",
+          "sha256": "0ce2dc60c547d57e084bb1cd1a2a2f1959c79257c8c5d97f7b066050b5f6afe4",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.018685,
+            "pcmBytes": 10590592
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2b82440d7d2a5ac6108787f1dfb89841199533ae1809d87b16f726769261c8ca",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.316772766005412,
+          "checkedAt": "2026-12-18T05:13:57.333Z",
+          "recordingId": "apple_music:1321523065",
+          "artist": "Dillinja",
+          "song": "Why?",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c9/fd/ab/c9fdabe7-7812-77b8-c322-d2e0e8d757a6/mzaf_6807627802405559815.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e0e7d246a506d47220b0f6c1f4050fed89b00cec6b0e5fae19fa66a5e3a9aeac",
+          "playbackRate": 3
+        },
+        "metadataSha256": "4055176b48610247f06ce6cff9b543bd8d88f095c00a1683445db7a20fd96670",
+        "anchorRecordingId": "apple_music:1321523053",
+        "anchorArtistName": "Dillinja",
+        "anchorTrackName": "Nasty Ways (feat. Lorreia Loushy)"
+      }
+    },
+    {
+      "row": {
+        "style": "hardstep",
+        "artist": "Dillinja",
+        "song": "Together",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/80/35/cc/8035cc6a-dbce-f3c7-2246-9afbbcce897e/mzaf_10904299583293821367.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4c/6b/b2/4c6bb290-e1a2-5c7f-45f3-687e420137f0/190295706098.jpg/600x600bb.jpg",
+        "release_date": "2001-02-05",
+        "duration_sec": "238.8",
+        "artist_genre": "hardstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/nasty-ways-feat-lorreia-loushy/1321522747?i=1321523053&uo=4",
+        "source_url": "https://music.apple.com/gb/album/together/1321522747?i=1321523066&uo=4",
+        "recording_id": "apple_music:1321523066",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardstep",
+        "artist": "Dillinja",
+        "song": "Together",
+        "recordingUrl": "https://music.apple.com/gb/album/together/1321522747?i=1321523066&uo=4",
+        "recordingId": "apple_music:1321523066",
+        "provider": "apple_music",
+        "appleTrackId": "1321523066",
+        "releaseTitle": "My Sound (1993-2004)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/80/35/cc/8035cc6a-dbce-f3c7-2246-9afbbcce897e/mzaf_10904299583293821367.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/nasty-ways-feat-lorreia-loushy/1321522747?i=1321523053&uo=4",
+        "evidenceLabel": "My Sound (1993-2004)",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1321522747",
+        "appleArtistId": "4514127",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/together/1321522747",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dillinja"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:15:34.479Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/80/35/cc/8035cc6a-dbce-f3c7-2246-9afbbcce897e/mzaf_10904299583293821367.plus.aac.p.m4a",
+          "sha256": "483db058fb892dd6931c02c2a6cf81ef231ec9e564946b717707ff0547d9215a",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.02068,
+            "pcmBytes": 10591296
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2b82440d7d2a5ac6108787f1dfb89841199533ae1809d87b16f726769261c8ca",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.37587530501139,
+          "checkedAt": "2026-12-18T05:15:34.479Z",
+          "recordingId": "apple_music:1321523066",
+          "artist": "Dillinja",
+          "song": "Together",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/80/35/cc/8035cc6a-dbce-f3c7-2246-9afbbcce897e/mzaf_10904299583293821367.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6121efbe9273277b4b61b2037428b02fd57e4c5ccb1055c7e52df63ed3110467",
+          "playbackRate": 3
+        },
+        "metadataSha256": "4055176b48610247f06ce6cff9b543bd8d88f095c00a1683445db7a20fd96670",
+        "anchorRecordingId": "apple_music:1321523053",
+        "anchorArtistName": "Dillinja",
+        "anchorTrackName": "Nasty Ways (feat. Lorreia Loushy)"
+      }
+    },
+    {
+      "row": {
+        "style": "hardstep",
+        "artist": "Dillinja",
+        "song": "Blaze It Down",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ef/59/32/ef59321e-74e0-3448-7bb9-a3f5bcdbe30d/mzaf_8930297357018051687.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4c/6b/b2/4c6bb290-e1a2-5c7f-45f3-687e420137f0/190295706098.jpg/600x600bb.jpg",
+        "release_date": "2001-02-05",
+        "duration_sec": "321.2",
+        "artist_genre": "hardstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/nasty-ways-feat-lorreia-loushy/1321522747?i=1321523053&uo=4",
+        "source_url": "https://music.apple.com/gb/album/blaze-it-down/1321522747?i=1321523067&uo=4",
+        "recording_id": "apple_music:1321523067",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardstep",
+        "artist": "Dillinja",
+        "song": "Blaze It Down",
+        "recordingUrl": "https://music.apple.com/gb/album/blaze-it-down/1321522747?i=1321523067&uo=4",
+        "recordingId": "apple_music:1321523067",
+        "provider": "apple_music",
+        "appleTrackId": "1321523067",
+        "releaseTitle": "My Sound (1993-2004)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ef/59/32/ef59321e-74e0-3448-7bb9-a3f5bcdbe30d/mzaf_8930297357018051687.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/nasty-ways-feat-lorreia-loushy/1321522747?i=1321523053&uo=4",
+        "evidenceLabel": "My Sound (1993-2004)",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1321522747",
+        "appleArtistId": "4514127",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/blaze-it-down/1321522747",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dillinja"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:17:10.927Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ef/59/32/ef59321e-74e0-3448-7bb9-a3f5bcdbe30d/mzaf_8930297357018051687.plus.aac.p.m4a",
+          "sha256": "28fb20c32e65c1983bff9c5db29d7353f668acdb271fde1539d33e7732568144",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.002993,
+            "pcmBytes": 10585056
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2b82440d7d2a5ac6108787f1dfb89841199533ae1809d87b16f726769261c8ca",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.309347197977409,
+          "checkedAt": "2026-12-18T05:17:10.927Z",
+          "recordingId": "apple_music:1321523067",
+          "artist": "Dillinja",
+          "song": "Blaze It Down",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ef/59/32/ef59321e-74e0-3448-7bb9-a3f5bcdbe30d/mzaf_8930297357018051687.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4fe8c1e44c257f7320b3d67d4a660246ccf2c6bb96ab8ae4a466bb970da13816",
+          "playbackRate": 3
+        },
+        "metadataSha256": "4055176b48610247f06ce6cff9b543bd8d88f095c00a1683445db7a20fd96670",
+        "anchorRecordingId": "apple_music:1321523053",
+        "anchorArtistName": "Dillinja",
+        "anchorTrackName": "Nasty Ways (feat. Lorreia Loushy)"
+      }
+    },
+    {
+      "row": {
+        "style": "hardstep",
+        "artist": "Dillinja",
+        "song": "Cybotron",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/82/88/a1/8288a1fe-0344-4e71-79d3-336987270e2d/mzaf_2027876284996791550.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4c/6b/b2/4c6bb290-e1a2-5c7f-45f3-687e420137f0/190295706098.jpg/600x600bb.jpg",
+        "release_date": "2001-02-05",
+        "duration_sec": "475.573",
+        "artist_genre": "hardstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/nasty-ways-feat-lorreia-loushy/1321522747?i=1321523053&uo=4",
+        "source_url": "https://music.apple.com/gb/album/cybotron/1321522747?i=1321523068&uo=4",
+        "recording_id": "apple_music:1321523068",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardstep",
+        "artist": "Dillinja",
+        "song": "Cybotron",
+        "recordingUrl": "https://music.apple.com/gb/album/cybotron/1321522747?i=1321523068&uo=4",
+        "recordingId": "apple_music:1321523068",
+        "provider": "apple_music",
+        "appleTrackId": "1321523068",
+        "releaseTitle": "My Sound (1993-2004)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/82/88/a1/8288a1fe-0344-4e71-79d3-336987270e2d/mzaf_2027876284996791550.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/nasty-ways-feat-lorreia-loushy/1321522747?i=1321523053&uo=4",
+        "evidenceLabel": "My Sound (1993-2004)",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1321522747",
+        "appleArtistId": "4514127",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/cybotron/1321522747",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dillinja"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:18:25.793Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/82/88/a1/8288a1fe-0344-4e71-79d3-336987270e2d/mzaf_2027876284996791550.plus.aac.p.m4a",
+          "sha256": "24b2c816abaaeded7cea649222ea87cc6b9e09866bb0f874f0f426c81b2bf82a",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.014966,
+            "pcmBytes": 10589280
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2b82440d7d2a5ac6108787f1dfb89841199533ae1809d87b16f726769261c8ca",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.27645835599794,
+          "checkedAt": "2026-12-18T05:18:25.793Z",
+          "recordingId": "apple_music:1321523068",
+          "artist": "Dillinja",
+          "song": "Cybotron",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/82/88/a1/8288a1fe-0344-4e71-79d3-336987270e2d/mzaf_2027876284996791550.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ca53d475c0b59143d3139ec7ded33848fc209f33693ed439ebf5823e2b462c8d",
+          "playbackRate": 3
+        },
+        "metadataSha256": "4055176b48610247f06ce6cff9b543bd8d88f095c00a1683445db7a20fd96670",
+        "anchorRecordingId": "apple_music:1321523053",
+        "anchorArtistName": "Dillinja",
+        "anchorTrackName": "Nasty Ways (feat. Lorreia Loushy)"
+      }
+    },
+    {
+      "row": {
+        "style": "hardstep",
+        "artist": "BK",
+        "song": "HardStep",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/11/f4/9e/11f49e09-c080-fd71-48b6-8f896cb0e434/mzaf_17838203454892872266.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/74/a7/59/74a759d8-49d7-e2fc-f23a-6517051fcc55/cover.jpg/600x600bb.jpg",
+        "release_date": "2011-02-06",
+        "duration_sec": "348.0",
+        "artist_genre": "hardstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/hardstep/542276896",
+        "source_url": "https://music.apple.com/us/album/hardstep/542276896?i=542276897&uo=4",
+        "recording_id": "apple_music:542276897",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardstep",
+        "artist": "BK",
+        "song": "HardStep",
+        "recordingUrl": "https://music.apple.com/us/album/hardstep/542276896?i=542276897&uo=4",
+        "recordingId": "apple_music:542276897",
+        "provider": "apple_music",
+        "appleTrackId": "542276897",
+        "releaseTitle": "HardStep - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/11/f4/9e/11f49e09-c080-fd71-48b6-8f896cb0e434/mzaf_17838203454892872266.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/hardstep/542276896",
+        "evidenceLabel": "Apple Music · HardStep - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "542276896",
+        "appleArtistId": "1450906234",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/hardstep/542276896",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "BK"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:11:09.283Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/11/f4/9e/11f49e09-c080-fd71-48b6-8f896cb0e434/mzaf_17838203454892872266.plus.aac.p.m4a",
+          "sha256": "a701cfd0754644452cab050c18c11e0b469ebbdfd75b207d0e4d1b872f375bbd",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e1bb318f760bb9985a86f7af1686421ee806dbe480ab55d44a9834afab927a17",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.221630187005085,
+          "checkedAt": "2026-12-18T05:11:09.283Z",
+          "recordingId": "apple_music:542276897",
+          "artist": "BK",
+          "song": "HardStep",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/11/f4/9e/11f49e09-c080-fd71-48b6-8f896cb0e434/mzaf_17838203454892872266.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "010f6ab7c9c823f9edd36a46c6cfb910597561ce227ce1261499cae1bd74a1ea",
+          "playbackRate": 3
+        },
+        "metadataSha256": "dad8d2c589ed27184f2c49b3c8b881c26a24a1b86e021e52830390acb5d26e1f"
+      }
+    },
+    {
+      "row": {
+        "style": "hardstep",
+        "artist": "Technical Itch",
+        "song": "Ickaban's Dream",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/53/8b/a2/538ba228-a97a-ff26-ea6d-94ae63627dc0/mzaf_3899656180761491669.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/c7/d0/b0/c7d0b0a7-1d95-9cf1-126a-7b6fa25f04c7/888608193993.jpg/600x600bb.jpg",
+        "release_date": "2014-02-03",
+        "duration_sec": "474.419",
+        "artist_genre": "hardstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/cloak-n-dagger/794478488?i=794478671&uo=4",
+        "source_url": "https://music.apple.com/de/album/ickabans-dream/794478488?i=794478617&uo=4",
+        "recording_id": "apple_music:794478617",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardstep",
+        "artist": "Technical Itch",
+        "song": "Ickaban's Dream",
+        "recordingUrl": "https://music.apple.com/de/album/ickabans-dream/794478488?i=794478617&uo=4",
+        "recordingId": "apple_music:794478617",
+        "provider": "apple_music",
+        "appleTrackId": "794478617",
+        "releaseTitle": "Progression Threat Three",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/53/8b/a2/538ba228-a97a-ff26-ea6d-94ae63627dc0/mzaf_3899656180761491669.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/cloak-n-dagger/794478488?i=794478671&uo=4",
+        "evidenceLabel": "Progression Threat Three",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "794478488",
+        "appleArtistId": "81709360",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/de/album/ickabans-dream/794478488",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Technical Itch"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:07:11.300Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/53/8b/a2/538ba228-a97a-ff26-ea6d-94ae63627dc0/mzaf_3899656180761491669.plus.aac.p.m4a",
+          "sha256": "653f15233ee9e97255709f3cb50e80a0e7b10c28149151f0e15a08496132ecfe",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "445c110a5cadbe057df19dbfd30197367054759e5c78dd4aebc0c4267debc8df",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3043551739693178,
+          "checkedAt": "2026-12-18T05:07:11.300Z",
+          "recordingId": "apple_music:794478617",
+          "artist": "Technical Itch",
+          "song": "Ickaban's Dream",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/53/8b/a2/538ba228-a97a-ff26-ea6d-94ae63627dc0/mzaf_3899656180761491669.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8ea05cc755491ece82329f59182d6ec06e794615caa09b641ae178181309e565",
+          "playbackRate": 3
+        },
+        "metadataSha256": "813a6606b1ffffe4dbfdec1f434418d52ea1c0602644f6b63a2f8016515b0f27",
+        "anchorRecordingId": "apple_music:794478671",
+        "anchorArtistName": "Technical Itch",
+        "anchorTrackName": "Cloak n Dagger"
+      }
+    },
+    {
+      "row": {
+        "style": "hardstep",
+        "artist": "Technical Itch",
+        "song": "Daughters of the Night",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/01/7e/ef/017eef57-7dc9-2ba9-6bc1-ee37dc8b650e/mzaf_6710172425205793302.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/c7/d0/b0/c7d0b0a7-1d95-9cf1-126a-7b6fa25f04c7/888608193993.jpg/600x600bb.jpg",
+        "release_date": "2014-02-03",
+        "duration_sec": "375.172",
+        "artist_genre": "hardstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/cloak-n-dagger/794478488?i=794478671&uo=4",
+        "source_url": "https://music.apple.com/de/album/daughters-of-the-night/794478488?i=794478654&uo=4",
+        "recording_id": "apple_music:794478654",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardstep",
+        "artist": "Technical Itch",
+        "song": "Daughters of the Night",
+        "recordingUrl": "https://music.apple.com/de/album/daughters-of-the-night/794478488?i=794478654&uo=4",
+        "recordingId": "apple_music:794478654",
+        "provider": "apple_music",
+        "appleTrackId": "794478654",
+        "releaseTitle": "Progression Threat Three",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/01/7e/ef/017eef57-7dc9-2ba9-6bc1-ee37dc8b650e/mzaf_6710172425205793302.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/cloak-n-dagger/794478488?i=794478671&uo=4",
+        "evidenceLabel": "Progression Threat Three",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "794478488",
+        "appleArtistId": "81709360",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/de/album/daughters-of-the-night/794478488",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Technical Itch"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:14:00.667Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/01/7e/ef/017eef57-7dc9-2ba9-6bc1-ee37dc8b650e/mzaf_6710172425205793302.plus.aac.p.m4a",
+          "sha256": "f5c72626e5649015fc30e05562ac358119612ce833e62169374fdd0d3b5ee28c",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "445c110a5cadbe057df19dbfd30197367054759e5c78dd4aebc0c4267debc8df",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1243496580110723,
+          "checkedAt": "2026-12-18T05:14:00.667Z",
+          "recordingId": "apple_music:794478654",
+          "artist": "Technical Itch",
+          "song": "Daughters of the Night",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/01/7e/ef/017eef57-7dc9-2ba9-6bc1-ee37dc8b650e/mzaf_6710172425205793302.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6fd96f531ac927ea46fd4e94d3d6e88e571cb49520690bf4be18e8423b67f5b6",
+          "playbackRate": 3
+        },
+        "metadataSha256": "813a6606b1ffffe4dbfdec1f434418d52ea1c0602644f6b63a2f8016515b0f27",
+        "anchorRecordingId": "apple_music:794478671",
+        "anchorArtistName": "Technical Itch",
+        "anchorTrackName": "Cloak n Dagger"
+      }
+    },
+    {
+      "row": {
+        "style": "hardstep",
+        "artist": "Technical Itch",
+        "song": "Earth Burner",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/6f/e7/eb/6fe7eb74-e1d7-a5f7-3680-60b717025b12/mzaf_9387516231827612124.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/c7/d0/b0/c7d0b0a7-1d95-9cf1-126a-7b6fa25f04c7/888608193993.jpg/600x600bb.jpg",
+        "release_date": "2014-02-03",
+        "duration_sec": "467.368",
+        "artist_genre": "hardstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/cloak-n-dagger/794478488?i=794478671&uo=4",
+        "source_url": "https://music.apple.com/gb/album/earth-burner/794478488?i=794478664&uo=4",
+        "recording_id": "apple_music:794478664",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardstep",
+        "artist": "Technical Itch",
+        "song": "Earth Burner",
+        "recordingUrl": "https://music.apple.com/gb/album/earth-burner/794478488?i=794478664&uo=4",
+        "recordingId": "apple_music:794478664",
+        "provider": "apple_music",
+        "appleTrackId": "794478664",
+        "releaseTitle": "Progression Threat Three",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/6f/e7/eb/6fe7eb74-e1d7-a5f7-3680-60b717025b12/mzaf_9387516231827612124.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/cloak-n-dagger/794478488?i=794478671&uo=4",
+        "evidenceLabel": "Progression Threat Three",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "794478488",
+        "appleArtistId": "81709360",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/earth-burner/794478488",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Technical Itch"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:17:13.245Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/6f/e7/eb/6fe7eb74-e1d7-a5f7-3680-60b717025b12/mzaf_9387516231827612124.plus.aac.p.m4a",
+          "sha256": "092e66e2de0780d189902b54f16097641c6530fba322017bed7c1f660f475eb9",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "445c110a5cadbe057df19dbfd30197367054759e5c78dd4aebc0c4267debc8df",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.407355631985025,
+          "checkedAt": "2026-12-18T05:17:13.245Z",
+          "recordingId": "apple_music:794478664",
+          "artist": "Technical Itch",
+          "song": "Earth Burner",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/6f/e7/eb/6fe7eb74-e1d7-a5f7-3680-60b717025b12/mzaf_9387516231827612124.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1282f208dfb25a86bc0b2c6aa850327a40f14b070e8e2ff0cbd4cab2221a1650",
+          "playbackRate": 3
+        },
+        "metadataSha256": "b06ad3877a52ce5585117caa9f2e03ffa12a44dda81721d99871edffd9de9e41",
+        "anchorRecordingId": "apple_music:794478671",
+        "anchorArtistName": "Technical Itch",
+        "anchorTrackName": "Cloak n Dagger"
+      }
+    },
+    {
+      "row": {
+        "style": "hardstep",
+        "artist": "Technical Itch",
+        "song": "Lessons",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ad/32/66/ad3266a8-77ab-33ae-d89e-e1c82c8836f7/mzaf_16619325754854614351.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/c7/d0/b0/c7d0b0a7-1d95-9cf1-126a-7b6fa25f04c7/888608193993.jpg/600x600bb.jpg",
+        "release_date": "2014-02-03",
+        "duration_sec": "411.034",
+        "artist_genre": "hardstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/cloak-n-dagger/794478488?i=794478671&uo=4",
+        "source_url": "https://music.apple.com/gb/album/lessons/794478488?i=794478665&uo=4",
+        "recording_id": "apple_music:794478665",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardstep",
+        "artist": "Technical Itch",
+        "song": "Lessons",
+        "recordingUrl": "https://music.apple.com/gb/album/lessons/794478488?i=794478665&uo=4",
+        "recordingId": "apple_music:794478665",
+        "provider": "apple_music",
+        "appleTrackId": "794478665",
+        "releaseTitle": "Progression Threat Three",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ad/32/66/ad3266a8-77ab-33ae-d89e-e1c82c8836f7/mzaf_16619325754854614351.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/cloak-n-dagger/794478488?i=794478671&uo=4",
+        "evidenceLabel": "Progression Threat Three",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "794478488",
+        "appleArtistId": "81709360",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/lessons/794478488",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Technical Itch"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:18:28.673Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ad/32/66/ad3266a8-77ab-33ae-d89e-e1c82c8836f7/mzaf_16619325754854614351.plus.aac.p.m4a",
+          "sha256": "fb7e9e978f144bf6be6cf75e5cb88a695b8f2f990aaa53734799128ac5b7881e",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "445c110a5cadbe057df19dbfd30197367054759e5c78dd4aebc0c4267debc8df",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2157720030029084,
+          "checkedAt": "2026-12-18T05:18:28.673Z",
+          "recordingId": "apple_music:794478665",
+          "artist": "Technical Itch",
+          "song": "Lessons",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ad/32/66/ad3266a8-77ab-33ae-d89e-e1c82c8836f7/mzaf_16619325754854614351.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3cf7d14888e36e265766ebe96d89f609ba968e9b81a4f498ff55617b770e53f5",
+          "playbackRate": 3
+        },
+        "metadataSha256": "b06ad3877a52ce5585117caa9f2e03ffa12a44dda81721d99871edffd9de9e41",
+        "anchorRecordingId": "apple_music:794478671",
+        "anchorArtistName": "Technical Itch",
+        "anchorTrackName": "Cloak n Dagger"
+      }
+    },
+    {
+      "row": {
+        "style": "hardstep",
+        "artist": "Technical Itch",
+        "song": "Deck One",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e2/fe/ea/e2feeace-99a5-5e3e-31d3-2b57d5eba660/mzaf_16276564031778842603.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/c7/d0/b0/c7d0b0a7-1d95-9cf1-126a-7b6fa25f04c7/888608193993.jpg/600x600bb.jpg",
+        "release_date": "2014-02-03",
+        "duration_sec": "397.241",
+        "artist_genre": "hardstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/cloak-n-dagger/794478488?i=794478671&uo=4",
+        "source_url": "https://music.apple.com/gb/album/deck-one/794478488?i=794478670&uo=4",
+        "recording_id": "apple_music:794478670",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardstep",
+        "artist": "Technical Itch",
+        "song": "Deck One",
+        "recordingUrl": "https://music.apple.com/gb/album/deck-one/794478488?i=794478670&uo=4",
+        "recordingId": "apple_music:794478670",
+        "provider": "apple_music",
+        "appleTrackId": "794478670",
+        "releaseTitle": "Progression Threat Three",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e2/fe/ea/e2feeace-99a5-5e3e-31d3-2b57d5eba660/mzaf_16276564031778842603.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/cloak-n-dagger/794478488?i=794478671&uo=4",
+        "evidenceLabel": "Progression Threat Three",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "794478488",
+        "appleArtistId": "81709360",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/deck-one/794478488",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Technical Itch"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:19:25.327Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e2/fe/ea/e2feeace-99a5-5e3e-31d3-2b57d5eba660/mzaf_16276564031778842603.plus.aac.p.m4a",
+          "sha256": "83505408c564d52791dbc19d62b889919bc26007a6f2bc99d2b8a0f5950d5341",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "445c110a5cadbe057df19dbfd30197367054759e5c78dd4aebc0c4267debc8df",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2401598049856886,
+          "checkedAt": "2026-12-18T05:19:25.327Z",
+          "recordingId": "apple_music:794478670",
+          "artist": "Technical Itch",
+          "song": "Deck One",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e2/fe/ea/e2feeace-99a5-5e3e-31d3-2b57d5eba660/mzaf_16276564031778842603.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "98ebe073180c7348652ad570b07aab15ce36d526c1c88ffb2afc888cba6482ef",
+          "playbackRate": 3
+        },
+        "metadataSha256": "b06ad3877a52ce5585117caa9f2e03ffa12a44dda81721d99871edffd9de9e41",
+        "anchorRecordingId": "apple_music:794478671",
+        "anchorArtistName": "Technical Itch",
+        "anchorTrackName": "Cloak n Dagger"
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-18T03:21:10.065Z",
+  "checkedAt": "2026-12-18T05:19:25.327Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:374500461",

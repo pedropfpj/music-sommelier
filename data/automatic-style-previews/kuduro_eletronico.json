@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "kuduro_eletronico",
-  "checkedAt": "2026-12-18T03:27:56.751Z",
+  "checkedAt": "2026-12-18T05:19:40.747Z",
   "records": [
     {
       "row": {
@@ -2163,6 +2163,3216 @@
         "anchorRecordingId": "apple_music:1774285581",
         "anchorArtistName": "Titica",
         "anchorTrackName": "Giro de Bicicleta"
+      }
+    },
+    {
+      "row": {
+        "style": "kuduro_eletronico",
+        "artist": "Pai Profeta",
+        "song": "Bom Almoço",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/07/b5/46/07b546df-3ea4-0c31-f3db-79963efdea6a/mzaf_2278249533017343203.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c4/ae/20/c4ae2074-7b6e-b56b-f75a-1620bd704e6a/191773119980.jpg/600x600bb.jpg",
+        "release_date": "2017-05-04",
+        "duration_sec": "241.344",
+        "artist_genre": "kuduro eletronico",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/kuduro-essentials/pl.ecef0a922ca740b399d18632cccd1562",
+        "source_url": "https://music.apple.com/us/album/bom-almo%C3%A7o/1233325279?i=1233325287&uo=4",
+        "recording_id": "apple_music:1233325287",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "kuduro_eletronico",
+        "artist": "Pai Profeta",
+        "song": "Bom Almoço",
+        "recordingUrl": "https://music.apple.com/us/album/bom-almo%C3%A7o/1233325279?i=1233325287&uo=4",
+        "recordingId": "apple_music:1233325287",
+        "provider": "apple_music",
+        "appleTrackId": "1233325287",
+        "releaseTitle": "Bom Almoço - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/07/b5/46/07b546df-3ea4-0c31-f3db-79963efdea6a/mzaf_2278249533017343203.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/kuduro-essentials/pl.ecef0a922ca740b399d18632cccd1562",
+        "evidenceLabel": "Apple Music · Kuduro Essentials · Bom Almoço",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1233325279",
+        "appleArtistId": "1056517586",
+        "applePrimaryGenre": "Afro-Beat",
+        "metadataUrl": "https://music.apple.com/us/album/bom-almo%C3%A7o/1233325279",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Pai Profeta"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:00:03.008Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/07/b5/46/07b546df-3ea4-0c31-f3db-79963efdea6a/mzaf_2278249533017343203.plus.aac.p.m4a",
+          "sha256": "f0049505b027bfd2721d8b9273f5f14bea1606f40e108d4c2f819ef32460b843",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9fca08c6fad8fff537e3829a9bebc7350f0b4dbd688fb652cddb8f9f243271a3",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3286953030182476,
+          "checkedAt": "2026-12-18T05:00:03.008Z",
+          "recordingId": "apple_music:1233325287",
+          "artist": "Pai Profeta",
+          "song": "Bom Almoço",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/07/b5/46/07b546df-3ea4-0c31-f3db-79963efdea6a/mzaf_2278249533017343203.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e05513172c07797b8cc4a1a371499fb766a6db14aba21dcf2483bdedd560cd38",
+          "playbackRate": 3
+        },
+        "metadataSha256": "517ae6c0a8d30f6e46826c0e5958492ca21aa6ef32b00c97f1428e6345452ab1",
+        "playlist": {
+          "name": "Kuduro Essentials",
+          "position": 28,
+          "url": "https://music.apple.com/us/song/bom-almo%C3%A7o/1233325287",
+          "observedAt": "2026-12-18T04:28:17.414Z",
+          "sha256": "a31fd913b4da6c07ce73a555105410d3e86f7e66e78ba5e88d1dc05d97308305"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "kuduro_eletronico",
+        "artist": "Scro Que Cuia",
+        "song": "Vou Partir Cama",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/d5/f1/52/d5f15257-71b8-d888-fd32-657da3828ad0/mzaf_12646922710713497684.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music127/v4/84/45/98/8445980e-9765-949b-25f9-9079ab44c132/cover.jpg/600x600bb.jpg",
+        "release_date": "2017-06-02",
+        "duration_sec": "305.371",
+        "artist_genre": "kuduro eletronico",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/kuduro-essentials/pl.ecef0a922ca740b399d18632cccd1562",
+        "source_url": "https://music.apple.com/us/album/vou-partir-cama/1243645656?i=1243646507&uo=4",
+        "recording_id": "apple_music:1243646507",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "kuduro_eletronico",
+        "artist": "Scro Que Cuia",
+        "song": "Vou Partir Cama",
+        "recordingUrl": "https://music.apple.com/us/album/vou-partir-cama/1243645656?i=1243646507&uo=4",
+        "recordingId": "apple_music:1243646507",
+        "provider": "apple_music",
+        "appleTrackId": "1243646507",
+        "releaseTitle": "Vou Partir Cama - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/d5/f1/52/d5f15257-71b8-d888-fd32-657da3828ad0/mzaf_12646922710713497684.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/kuduro-essentials/pl.ecef0a922ca740b399d18632cccd1562",
+        "evidenceLabel": "Apple Music · Kuduro Essentials · Vou Partir Cama",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1243645656",
+        "appleArtistId": "1243646503",
+        "applePrimaryGenre": "Worldwide",
+        "metadataUrl": "https://music.apple.com/us/album/vou-partir-cama/1243645656",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Scro Que Cuia"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:56.962Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/d5/f1/52/d5f15257-71b8-d888-fd32-657da3828ad0/mzaf_12646922710713497684.plus.aac.p.m4a",
+          "sha256": "4cb4140c0a09cfd33d196ae7363f43177339026c31d1d74da9a28f4d65e502c9",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b4fcb343b632e639e486ecde411fabcc90fe330383866f057aba560c424a3f9a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1543509360178756,
+          "checkedAt": "2026-12-18T04:59:56.962Z",
+          "recordingId": "apple_music:1243646507",
+          "artist": "Scro Que Cuia",
+          "song": "Vou Partir Cama",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/d5/f1/52/d5f15257-71b8-d888-fd32-657da3828ad0/mzaf_12646922710713497684.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8d976e48a1a367c3f7bd9524ca3633aab05f9b60df757d8d7ceac47ab7425bb7",
+          "playbackRate": 3
+        },
+        "metadataSha256": "517ae6c0a8d30f6e46826c0e5958492ca21aa6ef32b00c97f1428e6345452ab1",
+        "playlist": {
+          "name": "Kuduro Essentials",
+          "position": 9,
+          "url": "https://music.apple.com/us/song/vou-partir-cama/1243646507",
+          "observedAt": "2026-12-18T04:28:17.414Z",
+          "sha256": "a31fd913b4da6c07ce73a555105410d3e86f7e66e78ba5e88d1dc05d97308305"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "kuduro_eletronico",
+        "artist": "Os Kalunga Mata",
+        "song": "Abrir de Leão",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/62/c5/3a/62c53a96-a525-9247-ba7c-670e199a87ea/mzaf_16432866020468046700.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/74/db/bb/74dbbb95-7296-ac57-57e0-97bb52f79edd/192562175200.jpg/600x600bb.jpg",
+        "release_date": "2018-02-01",
+        "duration_sec": "298.866",
+        "artist_genre": "kuduro eletronico",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/kuduro-essentials/pl.ecef0a922ca740b399d18632cccd1562",
+        "source_url": "https://music.apple.com/us/album/abrir-de-le%C3%A3o/1343633189?i=1343633321&uo=4",
+        "recording_id": "apple_music:1343633321",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "kuduro_eletronico",
+        "artist": "Os Kalunga Mata",
+        "song": "Abrir de Leão",
+        "recordingUrl": "https://music.apple.com/us/album/abrir-de-le%C3%A3o/1343633189?i=1343633321&uo=4",
+        "recordingId": "apple_music:1343633321",
+        "provider": "apple_music",
+        "appleTrackId": "1343633321",
+        "releaseTitle": "Abrir de Leão - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/62/c5/3a/62c53a96-a525-9247-ba7c-670e199a87ea/mzaf_16432866020468046700.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/kuduro-essentials/pl.ecef0a922ca740b399d18632cccd1562",
+        "evidenceLabel": "Apple Music · Kuduro Essentials · Abrir de Leão",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1343633189",
+        "appleArtistId": "1343633318",
+        "applePrimaryGenre": "Afro-Beat",
+        "metadataUrl": "https://music.apple.com/us/album/abrir-de-le%C3%A3o/1343633189",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Os Kalunga Mata"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:00:04.485Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/62/c5/3a/62c53a96-a525-9247-ba7c-670e199a87ea/mzaf_16432866020468046700.plus.aac.p.m4a",
+          "sha256": "09866bb7670f3dc6d6fa7062054dacafd5c4ec5e29378521a620cf96bf3b684c",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "24083d8fd30cfb7d9f740452fe023fad483056b955ed3f00d7a0744745febdbe",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2208918410273064,
+          "checkedAt": "2026-12-18T05:00:04.485Z",
+          "recordingId": "apple_music:1343633321",
+          "artist": "Os Kalunga Mata",
+          "song": "Abrir de Leão",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/62/c5/3a/62c53a96-a525-9247-ba7c-670e199a87ea/mzaf_16432866020468046700.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d10474bc68a4217a68b143e3f1308ab1ef6d5f591b29155b695510c8c09d6921",
+          "playbackRate": 3
+        },
+        "metadataSha256": "517ae6c0a8d30f6e46826c0e5958492ca21aa6ef32b00c97f1428e6345452ab1",
+        "playlist": {
+          "name": "Kuduro Essentials",
+          "position": 30,
+          "url": "https://music.apple.com/us/song/abrir-de-le%C3%A3o/1343633321",
+          "observedAt": "2026-12-18T04:28:17.414Z",
+          "sha256": "a31fd913b4da6c07ce73a555105410d3e86f7e66e78ba5e88d1dc05d97308305"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "kuduro_eletronico",
+        "artist": "Da Beleza",
+        "song": "Vaz Me Engolir",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e0/31/23/e03123f9-c8bb-f318-2b17-171a5b356c05/mzaf_1843608416688828450.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/40/06/e0/4006e054-d5f9-a226-88da-391b312af81e/192562251638.jpg/600x600bb.jpg",
+        "release_date": "2018-02-28",
+        "duration_sec": "207.96",
+        "artist_genre": "kuduro eletronico",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/kuduro-essentials/pl.ecef0a922ca740b399d18632cccd1562",
+        "source_url": "https://music.apple.com/us/album/vaz-me-engolir/1354538557?i=1354538755&uo=4",
+        "recording_id": "apple_music:1354538755",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "kuduro_eletronico",
+        "artist": "Da Beleza",
+        "song": "Vaz Me Engolir",
+        "recordingUrl": "https://music.apple.com/us/album/vaz-me-engolir/1354538557?i=1354538755&uo=4",
+        "recordingId": "apple_music:1354538755",
+        "provider": "apple_music",
+        "appleTrackId": "1354538755",
+        "releaseTitle": "Vaz Me Engolir - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e0/31/23/e03123f9-c8bb-f318-2b17-171a5b356c05/mzaf_1843608416688828450.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/kuduro-essentials/pl.ecef0a922ca740b399d18632cccd1562",
+        "evidenceLabel": "Apple Music · Kuduro Essentials · Vaz Me Engolir",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1354538557",
+        "appleArtistId": "1354538752",
+        "applePrimaryGenre": "Afro-Beat",
+        "metadataUrl": "https://music.apple.com/us/album/vaz-me-engolir/1354538557",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Da Beleza"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:59.363Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e0/31/23/e03123f9-c8bb-f318-2b17-171a5b356c05/mzaf_1843608416688828450.plus.aac.p.m4a",
+          "sha256": "18a2c01ae4c90c73d4dde131d2f8945f5786db66ef584d26d75ee325969d660b",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "25a6552eca0b97247e8f58b753cc152b3c79f18abaae1f6fb65e689166a71d3c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2054040389797716,
+          "checkedAt": "2026-12-18T04:59:59.363Z",
+          "recordingId": "apple_music:1354538755",
+          "artist": "Da Beleza",
+          "song": "Vaz Me Engolir",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e0/31/23/e03123f9-c8bb-f318-2b17-171a5b356c05/mzaf_1843608416688828450.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3d443dfa41c68538eca0a8e1af5afb2aff4e9bb4de99d49f951c79eac5732e8a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "517ae6c0a8d30f6e46826c0e5958492ca21aa6ef32b00c97f1428e6345452ab1",
+        "playlist": {
+          "name": "Kuduro Essentials",
+          "position": 13,
+          "url": "https://music.apple.com/us/song/vaz-me-engolir/1354538755",
+          "observedAt": "2026-12-18T04:28:17.414Z",
+          "sha256": "a31fd913b4da6c07ce73a555105410d3e86f7e66e78ba5e88d1dc05d97308305"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "kuduro_eletronico",
+        "artist": "Os Pilukas",
+        "song": "Baixó",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/60/c5/f1/60c5f191-b575-97e8-27dc-de81f4998d77/mzaf_14484777079154219433.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e0/13/ad/e013ad9a-afdf-9371-1092-ba5c4c386b6e/5600437401521.png/600x600bb.jpg",
+        "release_date": "2012-03-06",
+        "duration_sec": "217.706",
+        "artist_genre": "kuduro eletronico",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/kuduro-essentials/pl.ecef0a922ca740b399d18632cccd1562",
+        "source_url": "https://music.apple.com/us/album/baixo/1373178625?i=1373178632&uo=4",
+        "recording_id": "apple_music:1373178632",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "kuduro_eletronico",
+        "artist": "Os Pilukas",
+        "song": "Baixó",
+        "recordingUrl": "https://music.apple.com/us/album/baixo/1373178625?i=1373178632&uo=4",
+        "recordingId": "apple_music:1373178632",
+        "provider": "apple_music",
+        "appleTrackId": "1373178632",
+        "releaseTitle": "Baixó - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/60/c5/f1/60c5f191-b575-97e8-27dc-de81f4998d77/mzaf_14484777079154219433.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/kuduro-essentials/pl.ecef0a922ca740b399d18632cccd1562",
+        "evidenceLabel": "Apple Music · Kuduro Essentials · Baixó",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1373178625",
+        "appleArtistId": "639835396",
+        "applePrimaryGenre": "Afro-Beat",
+        "metadataUrl": "https://music.apple.com/us/album/baixo/1373178625",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Os Pilukas"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:00:00.885Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/60/c5/f1/60c5f191-b575-97e8-27dc-de81f4998d77/mzaf_14484777079154219433.plus.aac.p.m4a",
+          "sha256": "9520f6f57adde11270584fa21ebd8749ce453346a03194ea1882dc79c9703889",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ea4cc57944c1b44fb6b38ab108cd5773715f61d8bbe396c17c13b9541e5c306b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1815771999752696,
+          "checkedAt": "2026-12-18T05:00:00.885Z",
+          "recordingId": "apple_music:1373178632",
+          "artist": "Os Pilukas",
+          "song": "Baixó",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/60/c5/f1/60c5f191-b575-97e8-27dc-de81f4998d77/mzaf_14484777079154219433.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8a71c0e0a36118ca8c0ed876bf20b8254b52d55e8c14f9865267cd7b81dcc1e7",
+          "playbackRate": 3
+        },
+        "metadataSha256": "517ae6c0a8d30f6e46826c0e5958492ca21aa6ef32b00c97f1428e6345452ab1",
+        "playlist": {
+          "name": "Kuduro Essentials",
+          "position": 19,
+          "url": "https://music.apple.com/us/song/baixo/1373178632",
+          "observedAt": "2026-12-18T04:28:17.414Z",
+          "sha256": "a31fd913b4da6c07ce73a555105410d3e86f7e66e78ba5e88d1dc05d97308305"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "kuduro_eletronico",
+        "artist": "Afroduo",
+        "song": "Gorila",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/66/55/ed/6655ed61-f83d-c81f-8cb6-3be0c6faf683/mzaf_9892368024842798153.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/5a/a5/e1/5aa5e11b-f749-30a2-e1d0-885de372dcca/192562495612.jpg/600x600bb.jpg",
+        "release_date": "2018-05-03",
+        "duration_sec": "245.893",
+        "artist_genre": "kuduro eletronico",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/kuduro-essentials/pl.ecef0a922ca740b399d18632cccd1562",
+        "source_url": "https://music.apple.com/us/album/gorila/1378135192?i=1378135198&uo=4",
+        "recording_id": "apple_music:1378135198",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "kuduro_eletronico",
+        "artist": "Afroduo",
+        "song": "Gorila",
+        "recordingUrl": "https://music.apple.com/us/album/gorila/1378135192?i=1378135198&uo=4",
+        "recordingId": "apple_music:1378135198",
+        "provider": "apple_music",
+        "appleTrackId": "1378135198",
+        "releaseTitle": "Gorila - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/66/55/ed/6655ed61-f83d-c81f-8cb6-3be0c6faf683/mzaf_9892368024842798153.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/kuduro-essentials/pl.ecef0a922ca740b399d18632cccd1562",
+        "evidenceLabel": "Apple Music · Kuduro Essentials · Gorila",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1378135192",
+        "appleArtistId": "1378135195",
+        "applePrimaryGenre": "Afro-Beat",
+        "metadataUrl": "https://music.apple.com/us/album/gorila/1378135192",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Afroduo"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:00:07.385Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/66/55/ed/6655ed61-f83d-c81f-8cb6-3be0c6faf683/mzaf_9892368024842798153.plus.aac.p.m4a",
+          "sha256": "219f59b71bd16db3e31bf42a0425b41f2025ac91f76feded76ac663a180cf09c",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1dccb5acdef280461105c3fdd48f8c9f7360bd0a8f78a6d0fab0709f7e3d22c7",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3356206790214027,
+          "checkedAt": "2026-12-18T05:00:07.385Z",
+          "recordingId": "apple_music:1378135198",
+          "artist": "Afroduo",
+          "song": "Gorila",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/66/55/ed/6655ed61-f83d-c81f-8cb6-3be0c6faf683/mzaf_9892368024842798153.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6c09d56b8b9397ee285b51d220ab760b170b74ba93d5c8d1fd7e7604f074f4e2",
+          "playbackRate": 3
+        },
+        "metadataSha256": "1b1a2b009420d37eaa4a70f8764eacac89a22661a4c72a4eaa9d3a4bdbde5a4b",
+        "playlist": {
+          "name": "Kuduro Essentials",
+          "position": 54,
+          "url": "https://music.apple.com/us/song/gorila/1378135198",
+          "observedAt": "2026-12-18T04:28:17.414Z",
+          "sha256": "a31fd913b4da6c07ce73a555105410d3e86f7e66e78ba5e88d1dc05d97308305"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "kuduro_eletronico",
+        "artist": "Bruno M.",
+        "song": "Victoria (Kuduro)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/27/26/65/272665fb-ac34-1314-e5c5-1169fd3230a4/mzaf_4600290606714545256.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/07/c2/d7/07c2d71f-6df9-6671-58c3-9fccbd8a04d8/8429006238088.jpg/600x600bb.jpg",
+        "release_date": "2018-06-09",
+        "duration_sec": "238.733",
+        "artist_genre": "kuduro eletronico",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/kuduro-essentials/pl.ecef0a922ca740b399d18632cccd1562",
+        "source_url": "https://music.apple.com/us/album/victoria-kuduro/1400362611?i=1400362614&uo=4",
+        "recording_id": "apple_music:1400362614",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "kuduro_eletronico",
+        "artist": "Bruno M.",
+        "song": "Victoria (Kuduro)",
+        "recordingUrl": "https://music.apple.com/us/album/victoria-kuduro/1400362611?i=1400362614&uo=4",
+        "recordingId": "apple_music:1400362614",
+        "provider": "apple_music",
+        "appleTrackId": "1400362614",
+        "releaseTitle": "Victoria (Kuduro) - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/27/26/65/272665fb-ac34-1314-e5c5-1169fd3230a4/mzaf_4600290606714545256.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/kuduro-essentials/pl.ecef0a922ca740b399d18632cccd1562",
+        "evidenceLabel": "Apple Music · Kuduro Essentials · Victoria (Kuduro)",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1400362611",
+        "appleArtistId": "1183832676",
+        "applePrimaryGenre": "African",
+        "metadataUrl": "https://music.apple.com/us/album/victoria-kuduro/1400362611",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Bruno M."
+          }
+        ],
+        "checkedAt": "2026-12-18T05:00:03.412Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/27/26/65/272665fb-ac34-1314-e5c5-1169fd3230a4/mzaf_4600290606714545256.plus.aac.p.m4a",
+          "sha256": "ff9fa50192d0e993f655aab539c25ca113e6716726c237cb270c44265125c9f6",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7e81fb4104fd5c23c4cc52e649083cac1c28ab89adfa264c34635debbd446bd7",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3287829879608446,
+          "checkedAt": "2026-12-18T05:00:03.412Z",
+          "recordingId": "apple_music:1400362614",
+          "artist": "Bruno M.",
+          "song": "Victoria (Kuduro)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/27/26/65/272665fb-ac34-1314-e5c5-1169fd3230a4/mzaf_4600290606714545256.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "58daabf776d1397082e796d24d9010343693a94c1930e44e395e57a1242b8080",
+          "playbackRate": 3
+        },
+        "metadataSha256": "517ae6c0a8d30f6e46826c0e5958492ca21aa6ef32b00c97f1428e6345452ab1",
+        "playlist": {
+          "name": "Kuduro Essentials",
+          "position": 33,
+          "url": "https://music.apple.com/us/song/victoria-kuduro/1400362614",
+          "observedAt": "2026-12-18T04:28:17.414Z",
+          "sha256": "a31fd913b4da6c07ce73a555105410d3e86f7e66e78ba5e88d1dc05d97308305"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "kuduro_eletronico",
+        "artist": "Pink 2 Toques",
+        "song": "Puxa a Calça",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/dc/75/e8/dc75e844-1805-18dd-5ef0-c9b935867255/mzaf_17390307982080125377.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/63/4e/6b/634e6b93-5e4c-af53-9590-da8509025f82/193483829234.jpg/600x600bb.jpg",
+        "release_date": "2019-05-07",
+        "duration_sec": "204.747",
+        "artist_genre": "kuduro eletronico",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/kuduro-essentials/pl.ecef0a922ca740b399d18632cccd1562",
+        "source_url": "https://music.apple.com/us/album/puxa-a-cal%C3%A7a/1464286148?i=1464286151&uo=4",
+        "recording_id": "apple_music:1464286151",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "kuduro_eletronico",
+        "artist": "Pink 2 Toques",
+        "song": "Puxa a Calça",
+        "recordingUrl": "https://music.apple.com/us/album/puxa-a-cal%C3%A7a/1464286148?i=1464286151&uo=4",
+        "recordingId": "apple_music:1464286151",
+        "provider": "apple_music",
+        "appleTrackId": "1464286151",
+        "releaseTitle": "Puxa a Calça - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/dc/75/e8/dc75e844-1805-18dd-5ef0-c9b935867255/mzaf_17390307982080125377.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/kuduro-essentials/pl.ecef0a922ca740b399d18632cccd1562",
+        "evidenceLabel": "Apple Music · Kuduro Essentials · Puxa a Calça",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1464286148",
+        "appleArtistId": "1068182625",
+        "applePrimaryGenre": "Afro-Beat",
+        "metadataUrl": "https://music.apple.com/us/album/puxa-a-cal%C3%A7a/1464286148",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Pink 2 Toques"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:00:01.410Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/dc/75/e8/dc75e844-1805-18dd-5ef0-c9b935867255/mzaf_17390307982080125377.plus.aac.p.m4a",
+          "sha256": "fa0a95d557345581e4e5bac0145829abe88e0849754e30e66222a0f890dab999",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "52415429293338dad087a2fd52b27830ae5b15d1bc306a2733661eb33fa5571d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.218437316998237,
+          "checkedAt": "2026-12-18T05:00:01.410Z",
+          "recordingId": "apple_music:1464286151",
+          "artist": "Pink 2 Toques",
+          "song": "Puxa a Calça",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/dc/75/e8/dc75e844-1805-18dd-5ef0-c9b935867255/mzaf_17390307982080125377.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "201a51cded561338c7dd554970f109438e4414aeddc8d49a8f9833151d67ba59",
+          "playbackRate": 3
+        },
+        "metadataSha256": "517ae6c0a8d30f6e46826c0e5958492ca21aa6ef32b00c97f1428e6345452ab1",
+        "playlist": {
+          "name": "Kuduro Essentials",
+          "position": 20,
+          "url": "https://music.apple.com/us/song/puxa-a-cal%C3%A7a/1464286151",
+          "observedAt": "2026-12-18T04:28:17.414Z",
+          "sha256": "a31fd913b4da6c07ce73a555105410d3e86f7e66e78ba5e88d1dc05d97308305"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "kuduro_eletronico",
+        "artist": "Puto Prata",
+        "song": "Pico",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ee/09/73/ee097362-4381-5ecf-852a-3bb040e77de0/mzaf_2366207884753003015.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/34/76/65/347665d3-86f4-8402-bfad-c1f0bebf14c3/194491276362.jpg/600x600bb.jpg",
+        "release_date": "2019-08-28",
+        "duration_sec": "243.827",
+        "artist_genre": "kuduro eletronico",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/kuduro-essentials/pl.ecef0a922ca740b399d18632cccd1562",
+        "source_url": "https://music.apple.com/us/album/pico/1478563089?i=1478563094&uo=4",
+        "recording_id": "apple_music:1478563094",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "kuduro_eletronico",
+        "artist": "Puto Prata",
+        "song": "Pico",
+        "recordingUrl": "https://music.apple.com/us/album/pico/1478563089?i=1478563094&uo=4",
+        "recordingId": "apple_music:1478563094",
+        "provider": "apple_music",
+        "appleTrackId": "1478563094",
+        "releaseTitle": "Pico - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ee/09/73/ee097362-4381-5ecf-852a-3bb040e77de0/mzaf_2366207884753003015.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/kuduro-essentials/pl.ecef0a922ca740b399d18632cccd1562",
+        "evidenceLabel": "Apple Music · Kuduro Essentials · Pico",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1478563089",
+        "appleArtistId": "293241988",
+        "applePrimaryGenre": "Afro-Beat",
+        "metadataUrl": "https://music.apple.com/us/album/pico/1478563089",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Puto Prata"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:59.921Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ee/09/73/ee097362-4381-5ecf-852a-3bb040e77de0/mzaf_2366207884753003015.plus.aac.p.m4a",
+          "sha256": "8bcf81f6681923c92762f77b9e5557af80f90265c413d13d1cb1656c5eb88c58",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "dc9ff43af8e59f142addd5dce1d4cf9315f92311c62aae3659c3e2c241789993",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3723191010075744,
+          "checkedAt": "2026-12-18T04:59:59.921Z",
+          "recordingId": "apple_music:1478563094",
+          "artist": "Puto Prata",
+          "song": "Pico",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ee/09/73/ee097362-4381-5ecf-852a-3bb040e77de0/mzaf_2366207884753003015.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0a9ce929f58cda5078fd3807eb4f7d6f640bd641609a2c3dd71dff1ecd039b92",
+          "playbackRate": 3
+        },
+        "metadataSha256": "517ae6c0a8d30f6e46826c0e5958492ca21aa6ef32b00c97f1428e6345452ab1",
+        "playlist": {
+          "name": "Kuduro Essentials",
+          "position": 14,
+          "url": "https://music.apple.com/us/song/pico/1478563094",
+          "observedAt": "2026-12-18T04:28:17.414Z",
+          "sha256": "a31fd913b4da6c07ce73a555105410d3e86f7e66e78ba5e88d1dc05d97308305"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "kuduro_eletronico",
+        "artist": "Maya Zuda",
+        "song": "Cadjegue",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/cd/05/6a/cd056a3b-28b6-2ed9-70a7-78a28855e904/mzaf_948541907118172710.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/0f/7c/84/0f7c84e2-38cb-fda0-9bb7-9ea83bbe80a7/0.jpg/600x600bb.jpg",
+        "release_date": "2019-11-20",
+        "duration_sec": "225.007",
+        "artist_genre": "kuduro eletronico",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/kuduro-essentials/pl.ecef0a922ca740b399d18632cccd1562",
+        "source_url": "https://music.apple.com/us/album/cadjegue/1490021507?i=1490021508&uo=4",
+        "recording_id": "apple_music:1490021508",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "kuduro_eletronico",
+        "artist": "Maya Zuda",
+        "song": "Cadjegue",
+        "recordingUrl": "https://music.apple.com/us/album/cadjegue/1490021507?i=1490021508&uo=4",
+        "recordingId": "apple_music:1490021508",
+        "provider": "apple_music",
+        "appleTrackId": "1490021508",
+        "releaseTitle": "Cadjegue - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/cd/05/6a/cd056a3b-28b6-2ed9-70a7-78a28855e904/mzaf_948541907118172710.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/kuduro-essentials/pl.ecef0a922ca740b399d18632cccd1562",
+        "evidenceLabel": "Apple Music · Kuduro Essentials · Cadjegue",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1490021507",
+        "appleArtistId": "1489071298",
+        "applePrimaryGenre": "Pop",
+        "metadataUrl": "https://music.apple.com/us/album/cadjegue/1490021507",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Maya Zuda"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:00:07.728Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/cd/05/6a/cd056a3b-28b6-2ed9-70a7-78a28855e904/mzaf_948541907118172710.plus.aac.p.m4a",
+          "sha256": "bfa7c1d7b1a76c1bfb5501efd24ebf8e7cf79917b1001f19abc1137b954f5317",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2f81feb3b7b98830df998268d1c996fe481b1bff39ff09e1383b1dd83f28c649",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.198182242984036,
+          "checkedAt": "2026-12-18T05:00:07.728Z",
+          "recordingId": "apple_music:1490021508",
+          "artist": "Maya Zuda",
+          "song": "Cadjegue",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/cd/05/6a/cd056a3b-28b6-2ed9-70a7-78a28855e904/mzaf_948541907118172710.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "913877b0b5e65a14b5aab9c21773dc19be80e11de9b5b1def0e5f0827ca83f22",
+          "playbackRate": 3
+        },
+        "metadataSha256": "1b1a2b009420d37eaa4a70f8764eacac89a22661a4c72a4eaa9d3a4bdbde5a4b",
+        "playlist": {
+          "name": "Kuduro Essentials",
+          "position": 50,
+          "url": "https://music.apple.com/us/song/cadjegue/1490021508",
+          "observedAt": "2026-12-18T04:28:17.414Z",
+          "sha256": "a31fd913b4da6c07ce73a555105410d3e86f7e66e78ba5e88d1dc05d97308305"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "kuduro_eletronico",
+        "artist": "Moikanos",
+        "song": "Ninguém Foge",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/5f/5d/d6/5f5dd631-50ba-c9c9-f6cb-420fa41408c7/mzaf_17487511085788002296.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/be/c5/d5/bec5d515-d2d2-2a7b-b855-40da4402a64c/8445162873307.jpg/600x600bb.jpg",
+        "release_date": "2016-12-15",
+        "duration_sec": "254.584",
+        "artist_genre": "kuduro eletronico",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/kuduro-essentials/pl.ecef0a922ca740b399d18632cccd1562",
+        "source_url": "https://music.apple.com/us/album/ningu%C3%A9m-foge/1679787967?i=1679788230&uo=4",
+        "recording_id": "apple_music:1679788230",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "kuduro_eletronico",
+        "artist": "Moikanos",
+        "song": "Ninguém Foge",
+        "recordingUrl": "https://music.apple.com/us/album/ningu%C3%A9m-foge/1679787967?i=1679788230&uo=4",
+        "recordingId": "apple_music:1679788230",
+        "provider": "apple_music",
+        "appleTrackId": "1679788230",
+        "releaseTitle": "Ninguém Foge - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/5f/5d/d6/5f5dd631-50ba-c9c9-f6cb-420fa41408c7/mzaf_17487511085788002296.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/kuduro-essentials/pl.ecef0a922ca740b399d18632cccd1562",
+        "evidenceLabel": "Apple Music · Kuduro Essentials · Ninguém Foge",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1679787967",
+        "appleArtistId": "1573144956",
+        "applePrimaryGenre": "Afro-Beat",
+        "metadataUrl": "https://music.apple.com/us/album/ningu%C3%A9m-foge/1679787967",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Moikanos"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:57.870Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/5f/5d/d6/5f5dd631-50ba-c9c9-f6cb-420fa41408c7/mzaf_17487511085788002296.plus.aac.p.m4a",
+          "sha256": "779cc537ea766ce41a0846d6a7ad2d7840e0644adc48c92b79390e39ea9b3ad2",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "311a5e94d6214e7e9f8dd03ece36fb056941f9642edd223f27e1ce3bb170aa5d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.331871387031098,
+          "checkedAt": "2026-12-18T04:59:57.870Z",
+          "recordingId": "apple_music:1679788230",
+          "artist": "Moikanos",
+          "song": "Ninguém Foge",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/5f/5d/d6/5f5dd631-50ba-c9c9-f6cb-420fa41408c7/mzaf_17487511085788002296.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c952e2202229e2600af011e1883fe4e04fbc397ddcf36fb956d28226a11e05c9",
+          "playbackRate": 3
+        },
+        "metadataSha256": "517ae6c0a8d30f6e46826c0e5958492ca21aa6ef32b00c97f1428e6345452ab1",
+        "playlist": {
+          "name": "Kuduro Essentials",
+          "position": 12,
+          "url": "https://music.apple.com/us/song/ningu%C3%A9m-foge/1679788230",
+          "observedAt": "2026-12-18T04:28:17.414Z",
+          "sha256": "a31fd913b4da6c07ce73a555105410d3e86f7e66e78ba5e88d1dc05d97308305"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "kuduro_eletronico",
+        "artist": "DJ Znobia",
+        "song": "Esfregado",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/77/ff/4d/77ff4d7c-6a44-2600-c182-149a6e9c2d98/mzaf_11088717096518439835.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/82/9c/c3/829cc3e4-7652-bad1-df6a-932e0dccb8e5/40253.jpg/600x600bb.jpg",
+        "release_date": "2023-09-22",
+        "duration_sec": "217.0",
+        "artist_genre": "kuduro eletronico",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/cuba-em-angola/1696342488?i=1696342504&uo=4",
+        "source_url": "https://music.apple.com/us/album/esfregado/1696342488?i=1696342511&uo=4",
+        "recording_id": "apple_music:1696342511",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "kuduro_eletronico",
+        "artist": "DJ Znobia",
+        "song": "Esfregado",
+        "recordingUrl": "https://music.apple.com/us/album/esfregado/1696342488?i=1696342511&uo=4",
+        "recordingId": "apple_music:1696342511",
+        "provider": "apple_music",
+        "appleTrackId": "1696342511",
+        "releaseTitle": "Inventor Vol 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/77/ff/4d/77ff4d7c-6a44-2600-c182-149a6e9c2d98/mzaf_11088717096518439835.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/cuba-em-angola/1696342488?i=1696342504&uo=4",
+        "evidenceLabel": "Inventor Vol 1",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1696342488",
+        "appleArtistId": "293241974",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/esfregado/1696342488",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Znobia"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:08:47.225Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/77/ff/4d/77ff4d7c-6a44-2600-c182-149a6e9c2d98/mzaf_11088717096518439835.plus.aac.p.m4a",
+          "sha256": "eb252f457b708d6296d238e8a872164095262a3508b96d955b5d826680e009fe",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.003537,
+            "pcmBytes": 10585248
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5178ad25ec8289a597ea27ad056a9b2359f29cd761e9961a97d47a2cdc280870",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.5732510240348976,
+          "checkedAt": "2026-12-18T05:08:47.225Z",
+          "recordingId": "apple_music:1696342511",
+          "artist": "DJ Znobia",
+          "song": "Esfregado",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/77/ff/4d/77ff4d7c-6a44-2600-c182-149a6e9c2d98/mzaf_11088717096518439835.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "cfe7fe235bb91d905d21e6f6654928d0f8bfc1c6f153cded8fc5c425c7175562",
+          "playbackRate": 3
+        },
+        "metadataSha256": "61f83fd006de8f45d6875f15d9c082e7bbf0bd77fdfde9e57f8147c3c63d4c32",
+        "anchorRecordingId": "apple_music:1696342504",
+        "anchorArtistName": "DJ Znobia",
+        "anchorTrackName": "Cuba em Angola"
+      }
+    },
+    {
+      "row": {
+        "style": "kuduro_eletronico",
+        "artist": "DJ Znobia",
+        "song": "Pausa",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/e7/65/e4/e765e4d2-5c13-e781-e295-3f66a3042cf9/mzaf_7240073514118300579.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/82/9c/c3/829cc3e4-7652-bad1-df6a-932e0dccb8e5/40253.jpg/600x600bb.jpg",
+        "release_date": "2023-09-22",
+        "duration_sec": "206.0",
+        "artist_genre": "kuduro eletronico",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/cuba-em-angola/1696342488?i=1696342504&uo=4",
+        "source_url": "https://music.apple.com/us/album/pausa/1696342488?i=1696342891&uo=4",
+        "recording_id": "apple_music:1696342891",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "kuduro_eletronico",
+        "artist": "DJ Znobia",
+        "song": "Pausa",
+        "recordingUrl": "https://music.apple.com/us/album/pausa/1696342488?i=1696342891&uo=4",
+        "recordingId": "apple_music:1696342891",
+        "provider": "apple_music",
+        "appleTrackId": "1696342891",
+        "releaseTitle": "Inventor Vol 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/e7/65/e4/e765e4d2-5c13-e781-e295-3f66a3042cf9/mzaf_7240073514118300579.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/cuba-em-angola/1696342488?i=1696342504&uo=4",
+        "evidenceLabel": "Inventor Vol 1",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1696342488",
+        "appleArtistId": "293241974",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/pausa/1696342488",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Znobia"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:16:25.821Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/e7/65/e4/e765e4d2-5c13-e781-e295-3f66a3042cf9/mzaf_7240073514118300579.plus.aac.p.m4a",
+          "sha256": "8cf9c70c19f4dba4de9c953da848fe1ba2f63350599104ad05e11723c5fe7d3c",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.003537,
+            "pcmBytes": 10585248
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5178ad25ec8289a597ea27ad056a9b2359f29cd761e9961a97d47a2cdc280870",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.314033216026971,
+          "checkedAt": "2026-12-18T05:16:25.821Z",
+          "recordingId": "apple_music:1696342891",
+          "artist": "DJ Znobia",
+          "song": "Pausa",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/e7/65/e4/e765e4d2-5c13-e781-e295-3f66a3042cf9/mzaf_7240073514118300579.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f8a9b312ddcee748ec39ef401d42544cda699d787b06cd4157114ff67c9a0be5",
+          "playbackRate": 3
+        },
+        "metadataSha256": "61f83fd006de8f45d6875f15d9c082e7bbf0bd77fdfde9e57f8147c3c63d4c32",
+        "anchorRecordingId": "apple_music:1696342504",
+        "anchorArtistName": "DJ Znobia",
+        "anchorTrackName": "Cuba em Angola"
+      }
+    },
+    {
+      "row": {
+        "style": "kuduro_eletronico",
+        "artist": "DJ Znobia",
+        "song": "Tom e Jerry",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/fd/1c/39/fd1c393d-8057-2ec5-6295-93e8f6e1787c/mzaf_3705887842765609729.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/82/9c/c3/829cc3e4-7652-bad1-df6a-932e0dccb8e5/40253.jpg/600x600bb.jpg",
+        "release_date": "2023-09-22",
+        "duration_sec": "230.0",
+        "artist_genre": "kuduro eletronico",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/cuba-em-angola/1696342488?i=1696342504&uo=4",
+        "source_url": "https://music.apple.com/us/album/tom-e-jerry/1696342488?i=1696342897&uo=4",
+        "recording_id": "apple_music:1696342897",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "kuduro_eletronico",
+        "artist": "DJ Znobia",
+        "song": "Tom e Jerry",
+        "recordingUrl": "https://music.apple.com/us/album/tom-e-jerry/1696342488?i=1696342897&uo=4",
+        "recordingId": "apple_music:1696342897",
+        "provider": "apple_music",
+        "appleTrackId": "1696342897",
+        "releaseTitle": "Inventor Vol 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/fd/1c/39/fd1c393d-8057-2ec5-6295-93e8f6e1787c/mzaf_3705887842765609729.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/cuba-em-angola/1696342488?i=1696342504&uo=4",
+        "evidenceLabel": "Inventor Vol 1",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1696342488",
+        "appleArtistId": "293241974",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/tom-e-jerry/1696342488",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Znobia"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:18:52.796Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/fd/1c/39/fd1c393d-8057-2ec5-6295-93e8f6e1787c/mzaf_3705887842765609729.plus.aac.p.m4a",
+          "sha256": "f36a07d7698feaa345817a8ca10e95b4e81f8eceab4b3fac6809a16ba79684b1",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.003537,
+            "pcmBytes": 10585248
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5178ad25ec8289a597ea27ad056a9b2359f29cd761e9961a97d47a2cdc280870",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3909554560190904,
+          "checkedAt": "2026-12-18T05:18:52.796Z",
+          "recordingId": "apple_music:1696342897",
+          "artist": "DJ Znobia",
+          "song": "Tom e Jerry",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/fd/1c/39/fd1c393d-8057-2ec5-6295-93e8f6e1787c/mzaf_3705887842765609729.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "153c1b2ebb87e5fa8c9a309d3c181290adc80119da6329227e08bcf85e2db367",
+          "playbackRate": 3
+        },
+        "metadataSha256": "61f83fd006de8f45d6875f15d9c082e7bbf0bd77fdfde9e57f8147c3c63d4c32",
+        "anchorRecordingId": "apple_music:1696342504",
+        "anchorArtistName": "DJ Znobia",
+        "anchorTrackName": "Cuba em Angola"
+      }
+    },
+    {
+      "row": {
+        "style": "kuduro_eletronico",
+        "artist": "DJ Znobia",
+        "song": "Sombras",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1c/6f/a5/1c6fa554-0d8f-fd5b-8586-d90c73a3f762/mzaf_2904444458302273232.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ec/39/e0/ec39e025-0c17-6668-c025-8e006fc65c45/46677.jpg/600x600bb.jpg",
+        "release_date": "2024-10-11",
+        "duration_sec": "220.0",
+        "artist_genre": "kuduro eletronico",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/sofre/1751576101?i=1751576105&uo=4",
+        "source_url": "https://music.apple.com/us/album/sombras/1751576101?i=1751576111&uo=4",
+        "recording_id": "apple_music:1751576111",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "kuduro_eletronico",
+        "artist": "DJ Znobia",
+        "song": "Sombras",
+        "recordingUrl": "https://music.apple.com/us/album/sombras/1751576101?i=1751576111&uo=4",
+        "recordingId": "apple_music:1751576111",
+        "provider": "apple_music",
+        "appleTrackId": "1751576111",
+        "releaseTitle": "Inventor VOL 2",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1c/6f/a5/1c6fa554-0d8f-fd5b-8586-d90c73a3f762/mzaf_2904444458302273232.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/sofre/1751576101?i=1751576105&uo=4",
+        "evidenceLabel": "Inventor VOL 2",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1751576101",
+        "appleArtistId": "293241974",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/sombras/1751576101",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Znobia"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:33:56.392Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1c/6f/a5/1c6fa554-0d8f-fd5b-8586-d90c73a3f762/mzaf_2904444458302273232.plus.aac.p.m4a",
+          "sha256": "1c6eb4d1c313b3e0cda4b96035b16d09c7381220104521e04c1774bca86412b0",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a17df96e6892dd8d41c8d0f4a00bf28f43f976054e9cb95789047d92f902a181",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.4224569680022903,
+          "checkedAt": "2026-12-18T04:33:56.392Z",
+          "recordingId": "apple_music:1751576111",
+          "artist": "DJ Znobia",
+          "song": "Sombras",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1c/6f/a5/1c6fa554-0d8f-fd5b-8586-d90c73a3f762/mzaf_2904444458302273232.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7c6ffb30b45cc5e770122d3d5438e123a51ee932968649df6fa61ea716b826c5",
+          "playbackRate": 3
+        },
+        "metadataSha256": "61f83fd006de8f45d6875f15d9c082e7bbf0bd77fdfde9e57f8147c3c63d4c32",
+        "anchorRecordingId": "apple_music:1751576105",
+        "anchorArtistName": "DJ Znobia",
+        "anchorTrackName": "Sofre"
+      }
+    },
+    {
+      "row": {
+        "style": "kuduro_eletronico",
+        "artist": "DJ Znobia",
+        "song": "Danca Da Mֶa Ju",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e9/83/13/e98313ec-e7b5-688c-2d30-bb157ec27c7c/mzaf_2562445381213646358.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ec/39/e0/ec39e025-0c17-6668-c025-8e006fc65c45/46677.jpg/600x600bb.jpg",
+        "release_date": "2024-10-11",
+        "duration_sec": "263.0",
+        "artist_genre": "kuduro eletronico",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/sofre/1751576101?i=1751576105&uo=4",
+        "source_url": "https://music.apple.com/us/album/danca-da-m-a-ju/1751576101?i=1751576117&uo=4",
+        "recording_id": "apple_music:1751576117",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "kuduro_eletronico",
+        "artist": "DJ Znobia",
+        "song": "Danca Da Mֶa Ju",
+        "recordingUrl": "https://music.apple.com/us/album/danca-da-m-a-ju/1751576101?i=1751576117&uo=4",
+        "recordingId": "apple_music:1751576117",
+        "provider": "apple_music",
+        "appleTrackId": "1751576117",
+        "releaseTitle": "Inventor VOL 2",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e9/83/13/e98313ec-e7b5-688c-2d30-bb157ec27c7c/mzaf_2562445381213646358.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/sofre/1751576101?i=1751576105&uo=4",
+        "evidenceLabel": "Inventor VOL 2",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1751576101",
+        "appleArtistId": "293241974",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/danca-da-m-a-ju/1751576101",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Znobia"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:06.539Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e9/83/13/e98313ec-e7b5-688c-2d30-bb157ec27c7c/mzaf_2562445381213646358.plus.aac.p.m4a",
+          "sha256": "76c5e31a5819c40eab6ca694c3432889b6007772f0e791627f549ffbe40bbc11",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a17df96e6892dd8d41c8d0f4a00bf28f43f976054e9cb95789047d92f902a181",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1982008960315236,
+          "checkedAt": "2026-12-18T05:01:06.539Z",
+          "recordingId": "apple_music:1751576117",
+          "artist": "DJ Znobia",
+          "song": "Danca Da Mֶa Ju",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e9/83/13/e98313ec-e7b5-688c-2d30-bb157ec27c7c/mzaf_2562445381213646358.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8c4de4c87fc5151e0945cbafa9d43a52e4f33fffe499173081adaecdd527e643",
+          "playbackRate": 3
+        },
+        "metadataSha256": "61f83fd006de8f45d6875f15d9c082e7bbf0bd77fdfde9e57f8147c3c63d4c32",
+        "anchorRecordingId": "apple_music:1751576105",
+        "anchorArtistName": "DJ Znobia",
+        "anchorTrackName": "Sofre"
+      }
+    },
+    {
+      "row": {
+        "style": "kuduro_eletronico",
+        "artist": "DJ Znobia",
+        "song": "Choro do Corno",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/88/53/23/8853234d-5709-1591-0340-a17ac317307b/mzaf_4881001333433873179.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ec/39/e0/ec39e025-0c17-6668-c025-8e006fc65c45/46677.jpg/600x600bb.jpg",
+        "release_date": "2024-10-11",
+        "duration_sec": "210.0",
+        "artist_genre": "kuduro eletronico",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/sofre/1751576101?i=1751576105&uo=4",
+        "source_url": "https://music.apple.com/us/album/choro-do-corno/1751576101?i=1751576366&uo=4",
+        "recording_id": "apple_music:1751576366",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "kuduro_eletronico",
+        "artist": "DJ Znobia",
+        "song": "Choro do Corno",
+        "recordingUrl": "https://music.apple.com/us/album/choro-do-corno/1751576101?i=1751576366&uo=4",
+        "recordingId": "apple_music:1751576366",
+        "provider": "apple_music",
+        "appleTrackId": "1751576366",
+        "releaseTitle": "Inventor VOL 2",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/88/53/23/8853234d-5709-1591-0340-a17ac317307b/mzaf_4881001333433873179.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/sofre/1751576101?i=1751576105&uo=4",
+        "evidenceLabel": "Inventor VOL 2",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1751576101",
+        "appleArtistId": "293241974",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/choro-do-corno/1751576101",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Znobia"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:07.054Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/88/53/23/8853234d-5709-1591-0340-a17ac317307b/mzaf_4881001333433873179.plus.aac.p.m4a",
+          "sha256": "1ad40879c9a500071bb1701d8e54d4d4bac968d3bedd12a527fb363d673ee7af",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a17df96e6892dd8d41c8d0f4a00bf28f43f976054e9cb95789047d92f902a181",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1130342670284428,
+          "checkedAt": "2026-12-18T05:05:07.054Z",
+          "recordingId": "apple_music:1751576366",
+          "artist": "DJ Znobia",
+          "song": "Choro do Corno",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/88/53/23/8853234d-5709-1591-0340-a17ac317307b/mzaf_4881001333433873179.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2510e705aef6003ed7716652f0b59b0d21ae83de4005df3653acb16d8fb03c24",
+          "playbackRate": 3
+        },
+        "metadataSha256": "61f83fd006de8f45d6875f15d9c082e7bbf0bd77fdfde9e57f8147c3c63d4c32",
+        "anchorRecordingId": "apple_music:1751576105",
+        "anchorArtistName": "DJ Znobia",
+        "anchorTrackName": "Sofre"
+      }
+    },
+    {
+      "row": {
+        "style": "kuduro_eletronico",
+        "artist": "DJ Znobia",
+        "song": "Assim Ja Nu Ta Da",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b5/39/86/b5398652-5682-072c-ae2d-f1be72aa2e0e/mzaf_9841880603537777405.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ec/39/e0/ec39e025-0c17-6668-c025-8e006fc65c45/46677.jpg/600x600bb.jpg",
+        "release_date": "2024-10-11",
+        "duration_sec": "216.0",
+        "artist_genre": "kuduro eletronico",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/sofre/1751576101?i=1751576105&uo=4",
+        "source_url": "https://music.apple.com/us/album/assim-ja-nu-ta-da/1751576101?i=1751576370&uo=4",
+        "recording_id": "apple_music:1751576370",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "kuduro_eletronico",
+        "artist": "DJ Znobia",
+        "song": "Assim Ja Nu Ta Da",
+        "recordingUrl": "https://music.apple.com/us/album/assim-ja-nu-ta-da/1751576101?i=1751576370&uo=4",
+        "recordingId": "apple_music:1751576370",
+        "provider": "apple_music",
+        "appleTrackId": "1751576370",
+        "releaseTitle": "Inventor VOL 2",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b5/39/86/b5398652-5682-072c-ae2d-f1be72aa2e0e/mzaf_9841880603537777405.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/sofre/1751576101?i=1751576105&uo=4",
+        "evidenceLabel": "Inventor VOL 2",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1751576101",
+        "appleArtistId": "293241974",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/assim-ja-nu-ta-da/1751576101",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Znobia"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:12:59.764Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b5/39/86/b5398652-5682-072c-ae2d-f1be72aa2e0e/mzaf_9841880603537777405.plus.aac.p.m4a",
+          "sha256": "12e7b2374b38a54cdd5c9016ea952bfb77c3d348e8950cf0c59bb70a54cc0872",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a17df96e6892dd8d41c8d0f4a00bf28f43f976054e9cb95789047d92f902a181",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1828879899974427,
+          "checkedAt": "2026-12-18T05:12:59.764Z",
+          "recordingId": "apple_music:1751576370",
+          "artist": "DJ Znobia",
+          "song": "Assim Ja Nu Ta Da",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b5/39/86/b5398652-5682-072c-ae2d-f1be72aa2e0e/mzaf_9841880603537777405.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7c1c87995f9853ef372c93f938d2fc96d9f7e47815a0852174b1bffd328c6f50",
+          "playbackRate": 3
+        },
+        "metadataSha256": "61f83fd006de8f45d6875f15d9c082e7bbf0bd77fdfde9e57f8147c3c63d4c32",
+        "anchorRecordingId": "apple_music:1751576105",
+        "anchorArtistName": "DJ Znobia",
+        "anchorTrackName": "Sofre"
+      }
+    },
+    {
+      "row": {
+        "style": "kuduro_eletronico",
+        "artist": "DJ Znobia",
+        "song": "Monandengue",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ba/29/46/ba2946cc-b02b-430e-b723-841489669995/mzaf_1371235370359047596.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ec/39/e0/ec39e025-0c17-6668-c025-8e006fc65c45/46677.jpg/600x600bb.jpg",
+        "release_date": "2024-10-11",
+        "duration_sec": "209.0",
+        "artist_genre": "kuduro eletronico",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/sofre/1751576101?i=1751576105&uo=4",
+        "source_url": "https://music.apple.com/us/album/monandengue/1751576101?i=1751576380&uo=4",
+        "recording_id": "apple_music:1751576380",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "kuduro_eletronico",
+        "artist": "DJ Znobia",
+        "song": "Monandengue",
+        "recordingUrl": "https://music.apple.com/us/album/monandengue/1751576101?i=1751576380&uo=4",
+        "recordingId": "apple_music:1751576380",
+        "provider": "apple_music",
+        "appleTrackId": "1751576380",
+        "releaseTitle": "Inventor VOL 2",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ba/29/46/ba2946cc-b02b-430e-b723-841489669995/mzaf_1371235370359047596.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/sofre/1751576101?i=1751576105&uo=4",
+        "evidenceLabel": "Inventor VOL 2",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1751576101",
+        "appleArtistId": "293241974",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/monandengue/1751576101",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Znobia"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:14:51.394Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ba/29/46/ba2946cc-b02b-430e-b723-841489669995/mzaf_1371235370359047596.plus.aac.p.m4a",
+          "sha256": "742eb99c68449128c06dadcf80bba46673457b6480f8450dfadde3a621973de5",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a17df96e6892dd8d41c8d0f4a00bf28f43f976054e9cb95789047d92f902a181",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.238346785985179,
+          "checkedAt": "2026-12-18T05:14:51.394Z",
+          "recordingId": "apple_music:1751576380",
+          "artist": "DJ Znobia",
+          "song": "Monandengue",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ba/29/46/ba2946cc-b02b-430e-b723-841489669995/mzaf_1371235370359047596.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e878fd28eae6d5f8ecdcb1f85b990edab4ea563db31cf77223f66e05b0f12bcf",
+          "playbackRate": 3
+        },
+        "metadataSha256": "61f83fd006de8f45d6875f15d9c082e7bbf0bd77fdfde9e57f8147c3c63d4c32",
+        "anchorRecordingId": "apple_music:1751576105",
+        "anchorArtistName": "DJ Znobia",
+        "anchorTrackName": "Sofre"
+      }
+    },
+    {
+      "row": {
+        "style": "kuduro_eletronico",
+        "artist": "DJ Znobia",
+        "song": "Beat Cursor",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/04/4c/4a/044c4acd-093b-a0a4-2377-b55dd243e964/mzaf_6360515857847834646.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ec/39/e0/ec39e025-0c17-6668-c025-8e006fc65c45/46677.jpg/600x600bb.jpg",
+        "release_date": "2024-10-11",
+        "duration_sec": "197.0",
+        "artist_genre": "kuduro eletronico",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/sofre/1751576101?i=1751576105&uo=4",
+        "source_url": "https://music.apple.com/us/album/beat-cursor/1751576101?i=1751576381&uo=4",
+        "recording_id": "apple_music:1751576381",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "kuduro_eletronico",
+        "artist": "DJ Znobia",
+        "song": "Beat Cursor",
+        "recordingUrl": "https://music.apple.com/us/album/beat-cursor/1751576101?i=1751576381&uo=4",
+        "recordingId": "apple_music:1751576381",
+        "provider": "apple_music",
+        "appleTrackId": "1751576381",
+        "releaseTitle": "Inventor VOL 2",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/04/4c/4a/044c4acd-093b-a0a4-2377-b55dd243e964/mzaf_6360515857847834646.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/sofre/1751576101?i=1751576105&uo=4",
+        "evidenceLabel": "Inventor VOL 2",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1751576101",
+        "appleArtistId": "293241974",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/beat-cursor/1751576101",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Znobia"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:17:55.774Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/04/4c/4a/044c4acd-093b-a0a4-2377-b55dd243e964/mzaf_6360515857847834646.plus.aac.p.m4a",
+          "sha256": "3967589f65eee2783484ae7a5747b007649ebbf9590e9e1f684287b9db4890a6",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a17df96e6892dd8d41c8d0f4a00bf28f43f976054e9cb95789047d92f902a181",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3861998480011746,
+          "checkedAt": "2026-12-18T05:17:55.774Z",
+          "recordingId": "apple_music:1751576381",
+          "artist": "DJ Znobia",
+          "song": "Beat Cursor",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/04/4c/4a/044c4acd-093b-a0a4-2377-b55dd243e964/mzaf_6360515857847834646.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "846a14eaafb2d40021957ee771cc250d7a303ecb3f2bb8fda6f44f2e91a2a799",
+          "playbackRate": 3
+        },
+        "metadataSha256": "61f83fd006de8f45d6875f15d9c082e7bbf0bd77fdfde9e57f8147c3c63d4c32",
+        "anchorRecordingId": "apple_music:1751576105",
+        "anchorArtistName": "DJ Znobia",
+        "anchorTrackName": "Sofre"
+      }
+    },
+    {
+      "row": {
+        "style": "kuduro_eletronico",
+        "artist": "DJ Znobia",
+        "song": "Fortes Lembrancas",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a1/cc/6c/a1cc6ca2-6933-7297-b1ad-1a9316839815/mzaf_7983117289766927786.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ec/39/e0/ec39e025-0c17-6668-c025-8e006fc65c45/46677.jpg/600x600bb.jpg",
+        "release_date": "2024-10-11",
+        "duration_sec": "212.0",
+        "artist_genre": "kuduro eletronico",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/sofre/1751576101?i=1751576105&uo=4",
+        "source_url": "https://music.apple.com/us/album/fortes-lembrancas/1751576101?i=1751576384&uo=4",
+        "recording_id": "apple_music:1751576384",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "kuduro_eletronico",
+        "artist": "DJ Znobia",
+        "song": "Fortes Lembrancas",
+        "recordingUrl": "https://music.apple.com/us/album/fortes-lembrancas/1751576101?i=1751576384&uo=4",
+        "recordingId": "apple_music:1751576384",
+        "provider": "apple_music",
+        "appleTrackId": "1751576384",
+        "releaseTitle": "Inventor VOL 2",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a1/cc/6c/a1cc6ca2-6933-7297-b1ad-1a9316839815/mzaf_7983117289766927786.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/sofre/1751576101?i=1751576105&uo=4",
+        "evidenceLabel": "Inventor VOL 2",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1751576101",
+        "appleArtistId": "293241974",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/fortes-lembrancas/1751576101",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Znobia"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:19:40.747Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a1/cc/6c/a1cc6ca2-6933-7297-b1ad-1a9316839815/mzaf_7983117289766927786.plus.aac.p.m4a",
+          "sha256": "a3f7bff4f4f8782ae3c6fdaa8d27cd39b450d96b6b44cfb2e2520d0c9164ed2e",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a17df96e6892dd8d41c8d0f4a00bf28f43f976054e9cb95789047d92f902a181",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.290833817986178,
+          "checkedAt": "2026-12-18T05:19:40.747Z",
+          "recordingId": "apple_music:1751576384",
+          "artist": "DJ Znobia",
+          "song": "Fortes Lembrancas",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a1/cc/6c/a1cc6ca2-6933-7297-b1ad-1a9316839815/mzaf_7983117289766927786.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "48822a4453f1abc8bdfb74b5ac2f998d12336b2591cbc946f631dc0864575d28",
+          "playbackRate": 3
+        },
+        "metadataSha256": "61f83fd006de8f45d6875f15d9c082e7bbf0bd77fdfde9e57f8147c3c63d4c32",
+        "anchorRecordingId": "apple_music:1751576105",
+        "anchorArtistName": "DJ Znobia",
+        "anchorTrackName": "Sofre"
+      }
+    },
+    {
+      "row": {
+        "style": "kuduro_eletronico",
+        "artist": "Titica",
+        "song": "Sida Não",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4f/eb/f9/4febf96f-1efc-1274-c2bb-9e8993c6bb9d/mzaf_9564240626741086551.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/91/e2/96/91e29698-39d6-d179-964d-828ed1b93fa1/8447053225028.jpg/600x600bb.jpg",
+        "release_date": "2011-10-15",
+        "duration_sec": "185.827",
+        "artist_genre": "kuduro eletronico",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/olha-o-boneco-feat-ary/1774241059?i=1774241513&uo=4",
+        "source_url": "https://music.apple.com/us/album/sida-n%C3%A3o/1774241059?i=1774241245&uo=4",
+        "recording_id": "apple_music:1774241245",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "kuduro_eletronico",
+        "artist": "Titica",
+        "song": "Sida Não",
+        "recordingUrl": "https://music.apple.com/us/album/sida-n%C3%A3o/1774241059?i=1774241245&uo=4",
+        "recordingId": "apple_music:1774241245",
+        "provider": "apple_music",
+        "appleTrackId": "1774241245",
+        "releaseTitle": "Chão",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4f/eb/f9/4febf96f-1efc-1274-c2bb-9e8993c6bb9d/mzaf_9564240626741086551.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/olha-o-boneco-feat-ary/1774241059?i=1774241513&uo=4",
+        "evidenceLabel": "Chão",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1774241059",
+        "appleArtistId": "515957363",
+        "applePrimaryGenre": "Afro-Beat",
+        "metadataUrl": "https://music.apple.com/us/album/sida-n%C3%A3o/1774241059",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Titica"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:35:04.103Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4f/eb/f9/4febf96f-1efc-1274-c2bb-9e8993c6bb9d/mzaf_9564240626741086551.plus.aac.p.m4a",
+          "sha256": "591f581e1230d4526e28d46263e53f9dd8bbcd9eea88453670180529a252366f",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "896b747533c9d3fc405ddd1f687b517b296d4b9d61cbbdae9d9a62ac820740c1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.589377416994373,
+          "checkedAt": "2026-12-18T04:35:04.103Z",
+          "recordingId": "apple_music:1774241245",
+          "artist": "Titica",
+          "song": "Sida Não",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4f/eb/f9/4febf96f-1efc-1274-c2bb-9e8993c6bb9d/mzaf_9564240626741086551.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "011e7bc69866ea5d3a87159eee75d95f317b5a41c1c697291d909a49067b28e6",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7605fec3d7f51811906ae472686809affa6e32b3b2b1c94a9e63d78227577009",
+        "anchorRecordingId": "apple_music:1774241513",
+        "anchorArtistName": "Titica",
+        "anchorTrackName": "Olha o Boneco"
+      }
+    },
+    {
+      "row": {
+        "style": "kuduro_eletronico",
+        "artist": "Titica",
+        "song": "Agri Titica",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f4/09/9a/f4099ade-3d24-864f-3bc7-7f527ebc60e6/mzaf_15356192683967392556.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/91/e2/96/91e29698-39d6-d179-964d-828ed1b93fa1/8447053225028.jpg/600x600bb.jpg",
+        "release_date": "2011-10-15",
+        "duration_sec": "212.36",
+        "artist_genre": "kuduro eletronico",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/olha-o-boneco-feat-ary/1774241059?i=1774241513&uo=4",
+        "source_url": "https://music.apple.com/us/album/agri-titica/1774241059?i=1774241258&uo=4",
+        "recording_id": "apple_music:1774241258",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "kuduro_eletronico",
+        "artist": "Titica",
+        "song": "Agri Titica",
+        "recordingUrl": "https://music.apple.com/us/album/agri-titica/1774241059?i=1774241258&uo=4",
+        "recordingId": "apple_music:1774241258",
+        "provider": "apple_music",
+        "appleTrackId": "1774241258",
+        "releaseTitle": "Chão",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f4/09/9a/f4099ade-3d24-864f-3bc7-7f527ebc60e6/mzaf_15356192683967392556.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/olha-o-boneco-feat-ary/1774241059?i=1774241513&uo=4",
+        "evidenceLabel": "Chão",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1774241059",
+        "appleArtistId": "515957363",
+        "applePrimaryGenre": "Afro-Beat",
+        "metadataUrl": "https://music.apple.com/us/album/agri-titica/1774241059",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Titica"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:18.252Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f4/09/9a/f4099ade-3d24-864f-3bc7-7f527ebc60e6/mzaf_15356192683967392556.plus.aac.p.m4a",
+          "sha256": "f95092b538705eb61bc72709e2f11018bd41af0651e365d9dc822d37a08331be",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "896b747533c9d3fc405ddd1f687b517b296d4b9d61cbbdae9d9a62ac820740c1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.118517555975391,
+          "checkedAt": "2026-12-18T05:05:18.252Z",
+          "recordingId": "apple_music:1774241258",
+          "artist": "Titica",
+          "song": "Agri Titica",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f4/09/9a/f4099ade-3d24-864f-3bc7-7f527ebc60e6/mzaf_15356192683967392556.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "438b7b615040e663c1f73e537f798ff2e713192678a2f3aefb6c43dfcd3aec9d",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7605fec3d7f51811906ae472686809affa6e32b3b2b1c94a9e63d78227577009",
+        "anchorRecordingId": "apple_music:1774241513",
+        "anchorArtistName": "Titica",
+        "anchorTrackName": "Olha o Boneco"
+      }
+    },
+    {
+      "row": {
+        "style": "kuduro_eletronico",
+        "artist": "Titica",
+        "song": "Essa é a TKNY",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ce/38/d1/ce38d194-b3d9-de88-cf7e-f38145fde7dd/mzaf_11636357761704291789.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/91/e2/96/91e29698-39d6-d179-964d-828ed1b93fa1/8447053225028.jpg/600x600bb.jpg",
+        "release_date": "2011-10-15",
+        "duration_sec": "240.12",
+        "artist_genre": "kuduro eletronico",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/olha-o-boneco-feat-ary/1774241059?i=1774241513&uo=4",
+        "source_url": "https://music.apple.com/us/album/essa-%C3%A9-a-tkny/1774241059?i=1774241516&uo=4",
+        "recording_id": "apple_music:1774241516",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "kuduro_eletronico",
+        "artist": "Titica",
+        "song": "Essa é a TKNY",
+        "recordingUrl": "https://music.apple.com/us/album/essa-%C3%A9-a-tkny/1774241059?i=1774241516&uo=4",
+        "recordingId": "apple_music:1774241516",
+        "provider": "apple_music",
+        "appleTrackId": "1774241516",
+        "releaseTitle": "Chão",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ce/38/d1/ce38d194-b3d9-de88-cf7e-f38145fde7dd/mzaf_11636357761704291789.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/olha-o-boneco-feat-ary/1774241059?i=1774241513&uo=4",
+        "evidenceLabel": "Chão",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1774241059",
+        "appleArtistId": "515957363",
+        "applePrimaryGenre": "Afro-Beat",
+        "metadataUrl": "https://music.apple.com/us/album/essa-%C3%A9-a-tkny/1774241059",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Titica"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:09.440Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ce/38/d1/ce38d194-b3d9-de88-cf7e-f38145fde7dd/mzaf_11636357761704291789.plus.aac.p.m4a",
+          "sha256": "23782499b08cda077ac9f32457bc1fa2631de1f2e3ddbf270d05ba88db8dbb44",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "896b747533c9d3fc405ddd1f687b517b296d4b9d61cbbdae9d9a62ac820740c1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.276201765964351,
+          "checkedAt": "2026-12-18T05:13:09.440Z",
+          "recordingId": "apple_music:1774241516",
+          "artist": "Titica",
+          "song": "Essa é a TKNY",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ce/38/d1/ce38d194-b3d9-de88-cf7e-f38145fde7dd/mzaf_11636357761704291789.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "22c27fb335b25c41baa45e545a113172b119d64c83f5bca6d4ba3d0a4a8f09e2",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7605fec3d7f51811906ae472686809affa6e32b3b2b1c94a9e63d78227577009",
+        "anchorRecordingId": "apple_music:1774241513",
+        "anchorArtistName": "Titica",
+        "anchorTrackName": "Olha o Boneco"
+      }
+    },
+    {
+      "row": {
+        "style": "kuduro_eletronico",
+        "artist": "Titica",
+        "song": "Pra Quê Julgar",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/23/cf/d9/23cfd9b9-1825-36c9-1e3f-3ed17eec7b4c/mzaf_10528058337455653887.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f3/35/87/f335874a-6e76-4efb-a944-7868212c0d1c/8447053229385.jpg/600x600bb.jpg",
+        "release_date": "2018-02-15",
+        "duration_sec": "194.29",
+        "artist_genre": "kuduro eletronico",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/giro-de-bicicleta-feat-laton-cordeiro/1774284971?i=1774285581&uo=4",
+        "source_url": "https://music.apple.com/us/album/pra-qu%C3%AA-julgar/1774284971?i=1774285303&uo=4",
+        "recording_id": "apple_music:1774285303",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "kuduro_eletronico",
+        "artist": "Titica",
+        "song": "Pra Quê Julgar",
+        "recordingUrl": "https://music.apple.com/us/album/pra-qu%C3%AA-julgar/1774284971?i=1774285303&uo=4",
+        "recordingId": "apple_music:1774285303",
+        "provider": "apple_music",
+        "appleTrackId": "1774285303",
+        "releaseTitle": "Pra quê julgar",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/23/cf/d9/23cfd9b9-1825-36c9-1e3f-3ed17eec7b4c/mzaf_10528058337455653887.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/giro-de-bicicleta-feat-laton-cordeiro/1774284971?i=1774285581&uo=4",
+        "evidenceLabel": "Pra quê julgar",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1774284971",
+        "appleArtistId": "515957363",
+        "applePrimaryGenre": "Afro-Beat",
+        "metadataUrl": "https://music.apple.com/us/album/pra-qu%C3%AA-julgar/1774284971",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Titica"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:17.242Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/23/cf/d9/23cfd9b9-1825-36c9-1e3f-3ed17eec7b4c/mzaf_10528058337455653887.plus.aac.p.m4a",
+          "sha256": "f4e0f9254ba1704a20ec8306f8ece6ebeda7b71f6ce39bf13927a032c1711a8e",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a842f3282940c54a5b4b42d53c8aeac11e8d20b9ca55b5a51c901bb0995a5f50",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2960177319937993,
+          "checkedAt": "2026-12-18T05:01:17.242Z",
+          "recordingId": "apple_music:1774285303",
+          "artist": "Titica",
+          "song": "Pra Quê Julgar",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/23/cf/d9/23cfd9b9-1825-36c9-1e3f-3ed17eec7b4c/mzaf_10528058337455653887.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e4bb360269cc8990655941744fbd49f34037fd870a1a2ff4377e95304c4a50aa",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7605fec3d7f51811906ae472686809affa6e32b3b2b1c94a9e63d78227577009",
+        "anchorRecordingId": "apple_music:1774285581",
+        "anchorArtistName": "Titica",
+        "anchorTrackName": "Giro de Bicicleta"
+      }
+    },
+    {
+      "row": {
+        "style": "kuduro_eletronico",
+        "artist": "Titica",
+        "song": "Nasci Pra Te Amar",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/80/ce/2a/80ce2a22-1461-8dcb-0020-7595997bab26/mzaf_13247704031409377457.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f3/35/87/f335874a-6e76-4efb-a944-7868212c0d1c/8447053229385.jpg/600x600bb.jpg",
+        "release_date": "2018-03-23",
+        "duration_sec": "202.508",
+        "artist_genre": "kuduro eletronico",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/giro-de-bicicleta-feat-laton-cordeiro/1774284971?i=1774285581&uo=4",
+        "source_url": "https://music.apple.com/us/album/nasci-pra-te-amar/1774284971?i=1774285457&uo=4",
+        "recording_id": "apple_music:1774285457",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "kuduro_eletronico",
+        "artist": "Titica",
+        "song": "Nasci Pra Te Amar",
+        "recordingUrl": "https://music.apple.com/us/album/nasci-pra-te-amar/1774284971?i=1774285457&uo=4",
+        "recordingId": "apple_music:1774285457",
+        "provider": "apple_music",
+        "appleTrackId": "1774285457",
+        "releaseTitle": "Pra quê julgar",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/80/ce/2a/80ce2a22-1461-8dcb-0020-7595997bab26/mzaf_13247704031409377457.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/giro-de-bicicleta-feat-laton-cordeiro/1774284971?i=1774285581&uo=4",
+        "evidenceLabel": "Pra quê julgar",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1774284971",
+        "appleArtistId": "515957363",
+        "applePrimaryGenre": "Afro-Beat",
+        "metadataUrl": "https://music.apple.com/us/album/nasci-pra-te-amar/1774284971",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Titica"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:09:08.278Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/80/ce/2a/80ce2a22-1461-8dcb-0020-7595997bab26/mzaf_13247704031409377457.plus.aac.p.m4a",
+          "sha256": "0eb8c8318c887c42e0e3620edbea9e607319de10aeac0bb65507ce08d55b5989",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a842f3282940c54a5b4b42d53c8aeac11e8d20b9ca55b5a51c901bb0995a5f50",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3865189939611704,
+          "checkedAt": "2026-12-18T05:09:08.278Z",
+          "recordingId": "apple_music:1774285457",
+          "artist": "Titica",
+          "song": "Nasci Pra Te Amar",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/80/ce/2a/80ce2a22-1461-8dcb-0020-7595997bab26/mzaf_13247704031409377457.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3866379355456099f4f2539a4b4700a87ac7a5dc908af70f9d2e8621e3caf3af",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7605fec3d7f51811906ae472686809affa6e32b3b2b1c94a9e63d78227577009",
+        "anchorRecordingId": "apple_music:1774285581",
+        "anchorArtistName": "Titica",
+        "anchorTrackName": "Giro de Bicicleta"
+      }
+    },
+    {
+      "row": {
+        "style": "kuduro_eletronico",
+        "artist": "Titica",
+        "song": "Bate na Madeira",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/72/b5/fb/72b5fba2-b540-5db9-09ca-5fdf0e09e14f/mzaf_11256490062715571584.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f3/35/87/f335874a-6e76-4efb-a944-7868212c0d1c/8447053229385.jpg/600x600bb.jpg",
+        "release_date": "2018-03-23",
+        "duration_sec": "183.905",
+        "artist_genre": "kuduro eletronico",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/giro-de-bicicleta-feat-laton-cordeiro/1774284971?i=1774285581&uo=4",
+        "source_url": "https://music.apple.com/us/album/bate-na-madeira/1774284971?i=1774285741&uo=4",
+        "recording_id": "apple_music:1774285741",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "kuduro_eletronico",
+        "artist": "Titica",
+        "song": "Bate na Madeira",
+        "recordingUrl": "https://music.apple.com/us/album/bate-na-madeira/1774284971?i=1774285741&uo=4",
+        "recordingId": "apple_music:1774285741",
+        "provider": "apple_music",
+        "appleTrackId": "1774285741",
+        "releaseTitle": "Pra quê julgar",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/72/b5/fb/72b5fba2-b540-5db9-09ca-5fdf0e09e14f/mzaf_11256490062715571584.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/giro-de-bicicleta-feat-laton-cordeiro/1774284971?i=1774285581&uo=4",
+        "evidenceLabel": "Pra quê julgar",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1774284971",
+        "appleArtistId": "515957363",
+        "applePrimaryGenre": "Afro-Beat",
+        "metadataUrl": "https://music.apple.com/us/album/bate-na-madeira/1774284971",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Titica"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:15:02.801Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/72/b5/fb/72b5fba2-b540-5db9-09ca-5fdf0e09e14f/mzaf_11256490062715571584.plus.aac.p.m4a",
+          "sha256": "50ab73ff018bbfde59cbb31d600c490f696485083b52383ac48fbbc14bb1f5e3",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a842f3282940c54a5b4b42d53c8aeac11e8d20b9ca55b5a51c901bb0995a5f50",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.294823194984462,
+          "checkedAt": "2026-12-18T05:15:02.801Z",
+          "recordingId": "apple_music:1774285741",
+          "artist": "Titica",
+          "song": "Bate na Madeira",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/72/b5/fb/72b5fba2-b540-5db9-09ca-5fdf0e09e14f/mzaf_11256490062715571584.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b3977f43d1e78d39967379c323894777ffabbd107f7f6c6e297eaa5c7628bdb8",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7605fec3d7f51811906ae472686809affa6e32b3b2b1c94a9e63d78227577009",
+        "anchorRecordingId": "apple_music:1774285581",
+        "anchorArtistName": "Titica",
+        "anchorTrackName": "Giro de Bicicleta"
+      }
+    },
+    {
+      "row": {
+        "style": "kuduro_eletronico",
+        "artist": "Titica",
+        "song": "Me Beija Só na Boca",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/78/de/3b/78de3bde-b307-ea61-ff42-63eba0d3ced1/mzaf_5508024837642394057.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f3/35/87/f335874a-6e76-4efb-a944-7868212c0d1c/8447053229385.jpg/600x600bb.jpg",
+        "release_date": "2018-03-23",
+        "duration_sec": "280.009",
+        "artist_genre": "kuduro eletronico",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/giro-de-bicicleta-feat-laton-cordeiro/1774284971?i=1774285581&uo=4",
+        "source_url": "https://music.apple.com/us/album/me-beija-s%C3%B3-na-boca/1774284971?i=1774285754&uo=4",
+        "recording_id": "apple_music:1774285754",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "kuduro_eletronico",
+        "artist": "Titica",
+        "song": "Me Beija Só na Boca",
+        "recordingUrl": "https://music.apple.com/us/album/me-beija-s%C3%B3-na-boca/1774284971?i=1774285754&uo=4",
+        "recordingId": "apple_music:1774285754",
+        "provider": "apple_music",
+        "appleTrackId": "1774285754",
+        "releaseTitle": "Pra quê julgar",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/78/de/3b/78de3bde-b307-ea61-ff42-63eba0d3ced1/mzaf_5508024837642394057.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/giro-de-bicicleta-feat-laton-cordeiro/1774284971?i=1774285581&uo=4",
+        "evidenceLabel": "Pra quê julgar",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1774284971",
+        "appleArtistId": "515957363",
+        "applePrimaryGenre": "Afro-Beat",
+        "metadataUrl": "https://music.apple.com/us/album/me-beija-s%C3%B3-na-boca/1774284971",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Titica"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:16:36.340Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/78/de/3b/78de3bde-b307-ea61-ff42-63eba0d3ced1/mzaf_5508024837642394057.plus.aac.p.m4a",
+          "sha256": "752bd65f5cd0685e9fed20d8271411b903578fa5207bd775eab55f4b6a38fb9a",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a842f3282940c54a5b4b42d53c8aeac11e8d20b9ca55b5a51c901bb0995a5f50",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.136684060000801,
+          "checkedAt": "2026-12-18T05:16:36.340Z",
+          "recordingId": "apple_music:1774285754",
+          "artist": "Titica",
+          "song": "Me Beija Só na Boca",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/78/de/3b/78de3bde-b307-ea61-ff42-63eba0d3ced1/mzaf_5508024837642394057.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e333a11013b4dd3e3f94466a013876c6951ea7167cb441f4feaeac7b3d7001b4",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7605fec3d7f51811906ae472686809affa6e32b3b2b1c94a9e63d78227577009",
+        "anchorRecordingId": "apple_music:1774285581",
+        "anchorArtistName": "Titica",
+        "anchorTrackName": "Giro de Bicicleta"
+      }
+    },
+    {
+      "row": {
+        "style": "kuduro_eletronico",
+        "artist": "Titica",
+        "song": "Sobra Raiva",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/04/b9/99/04b99916-2ee9-34f7-46bf-28ac7cfe8870/mzaf_14039239730356431353.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f3/35/87/f335874a-6e76-4efb-a944-7868212c0d1c/8447053229385.jpg/600x600bb.jpg",
+        "release_date": "2017-09-29",
+        "duration_sec": "206.084",
+        "artist_genre": "kuduro eletronico",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/giro-de-bicicleta-feat-laton-cordeiro/1774284971?i=1774285581&uo=4",
+        "source_url": "https://music.apple.com/us/album/sobra-raiva/1774284971?i=1774285910&uo=4",
+        "recording_id": "apple_music:1774285910",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "kuduro_eletronico",
+        "artist": "Titica",
+        "song": "Sobra Raiva",
+        "recordingUrl": "https://music.apple.com/us/album/sobra-raiva/1774284971?i=1774285910&uo=4",
+        "recordingId": "apple_music:1774285910",
+        "provider": "apple_music",
+        "appleTrackId": "1774285910",
+        "releaseTitle": "Pra quê julgar",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/04/b9/99/04b99916-2ee9-34f7-46bf-28ac7cfe8870/mzaf_14039239730356431353.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/giro-de-bicicleta-feat-laton-cordeiro/1774284971?i=1774285581&uo=4",
+        "evidenceLabel": "Pra quê julgar",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1774284971",
+        "appleArtistId": "515957363",
+        "applePrimaryGenre": "Afro-Beat",
+        "metadataUrl": "https://music.apple.com/us/album/sobra-raiva/1774284971",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Titica"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:18:05.162Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/04/b9/99/04b99916-2ee9-34f7-46bf-28ac7cfe8870/mzaf_14039239730356431353.plus.aac.p.m4a",
+          "sha256": "7962da6d14edb970ace63ff1d67fd2dc59dddd0827e270580b6f602dfd0ca3b1",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a842f3282940c54a5b4b42d53c8aeac11e8d20b9ca55b5a51c901bb0995a5f50",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3357444469992075,
+          "checkedAt": "2026-12-18T05:18:05.162Z",
+          "recordingId": "apple_music:1774285910",
+          "artist": "Titica",
+          "song": "Sobra Raiva",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/04/b9/99/04b99916-2ee9-34f7-46bf-28ac7cfe8870/mzaf_14039239730356431353.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c3207923d9c4f214820898cb5e9e6ca0336369b851f723ac00cc9442f1cf7d2a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7605fec3d7f51811906ae472686809affa6e32b3b2b1c94a9e63d78227577009",
+        "anchorRecordingId": "apple_music:1774285581",
+        "anchorArtistName": "Titica",
+        "anchorTrackName": "Giro de Bicicleta"
+      }
+    },
+    {
+      "row": {
+        "style": "kuduro_eletronico",
+        "artist": "Buraka Som Sistema",
+        "song": "Kurum",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/86/cb/30/86cb303c-ed84-b0e7-957f-fd757b8537ec/mzaf_13778929339772950016.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d8/85/54/d8855452-e24c-37e4-7d45-6182b8d7f0f5/cover.jpg/600x600bb.jpg",
+        "release_date": "2008-09-01",
+        "duration_sec": "344.773",
+        "artist_genre": "kuduro eletronico",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/kalemba-wegue-wegue-feat-pongolove/1793165009?i=1793165019&uo=4",
+        "source_url": "https://music.apple.com/gb/album/kurum/1793165009?i=1793165022&uo=4",
+        "recording_id": "apple_music:1793165022",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "kuduro_eletronico",
+        "artist": "Buraka Som Sistema",
+        "song": "Kurum",
+        "recordingUrl": "https://music.apple.com/gb/album/kurum/1793165009?i=1793165022&uo=4",
+        "recordingId": "apple_music:1793165022",
+        "provider": "apple_music",
+        "appleTrackId": "1793165022",
+        "releaseTitle": "Black Diamond",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/86/cb/30/86cb303c-ed84-b0e7-957f-fd757b8537ec/mzaf_13778929339772950016.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/kalemba-wegue-wegue-feat-pongolove/1793165009?i=1793165019&uo=4",
+        "evidenceLabel": "Black Diamond",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1793165009",
+        "appleArtistId": "195511742",
+        "applePrimaryGenre": "Afro House",
+        "metadataUrl": "https://music.apple.com/gb/album/kurum/1793165009",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Buraka Som Sistema"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:35:16.396Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/86/cb/30/86cb303c-ed84-b0e7-957f-fd757b8537ec/mzaf_13778929339772950016.plus.aac.p.m4a",
+          "sha256": "eda6260cd48301903de63ec10e2ca1c6098041e7681aba4e130c96a729db9863",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000907,
+            "pcmBytes": 5296256
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "212327b7ca15454af078950130306c80b0af353ef928b9994af7b04c7098d9ee",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.4901874810025704,
+          "checkedAt": "2026-12-18T04:35:16.396Z",
+          "recordingId": "apple_music:1793165022",
+          "artist": "Buraka Som Sistema",
+          "song": "Kurum",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/86/cb/30/86cb303c-ed84-b0e7-957f-fd757b8537ec/mzaf_13778929339772950016.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d77df8f7cefe3e5df86c3b253488365b469b4ded5479547910b297bd52bbff53",
+          "playbackRate": 3
+        },
+        "metadataSha256": "17aa386476c17a3403ea3834e3a799b3b3cc379f665e72e10d775798c27c4a32",
+        "anchorRecordingId": "apple_music:1793165019",
+        "anchorArtistName": "Buraka Som Sistema",
+        "anchorTrackName": "Kalemba (Wegue Wegue)"
+      }
+    },
+    {
+      "row": {
+        "style": "kuduro_eletronico",
+        "artist": "Buraka Som Sistema",
+        "song": "IC19",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3e/5f/d3/3e5fd3de-3a79-9008-30cb-9d36f872326d/mzaf_2284843304130195121.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d8/85/54/d8855452-e24c-37e4-7d45-6182b8d7f0f5/cover.jpg/600x600bb.jpg",
+        "release_date": "2008-09-01",
+        "duration_sec": "262.68",
+        "artist_genre": "kuduro eletronico",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/kalemba-wegue-wegue-feat-pongolove/1793165009?i=1793165019&uo=4",
+        "source_url": "https://music.apple.com/gb/album/ic19/1793165009?i=1793165025&uo=4",
+        "recording_id": "apple_music:1793165025",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "kuduro_eletronico",
+        "artist": "Buraka Som Sistema",
+        "song": "IC19",
+        "recordingUrl": "https://music.apple.com/gb/album/ic19/1793165009?i=1793165025&uo=4",
+        "recordingId": "apple_music:1793165025",
+        "provider": "apple_music",
+        "appleTrackId": "1793165025",
+        "releaseTitle": "Black Diamond",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3e/5f/d3/3e5fd3de-3a79-9008-30cb-9d36f872326d/mzaf_2284843304130195121.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/kalemba-wegue-wegue-feat-pongolove/1793165009?i=1793165019&uo=4",
+        "evidenceLabel": "Black Diamond",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1793165009",
+        "appleArtistId": "195511742",
+        "applePrimaryGenre": "Afro House",
+        "metadataUrl": "https://music.apple.com/gb/album/ic19/1793165009",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Buraka Som Sistema"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:20.610Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3e/5f/d3/3e5fd3de-3a79-9008-30cb-9d36f872326d/mzaf_2284843304130195121.plus.aac.p.m4a",
+          "sha256": "473f529ff65df44b74496be8abc1b81da5cbf4dad8a5c97734c0228d06a76e74",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000907,
+            "pcmBytes": 10584320
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "212327b7ca15454af078950130306c80b0af353ef928b9994af7b04c7098d9ee",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1390943060359033,
+          "checkedAt": "2026-12-18T05:01:20.610Z",
+          "recordingId": "apple_music:1793165025",
+          "artist": "Buraka Som Sistema",
+          "song": "IC19",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3e/5f/d3/3e5fd3de-3a79-9008-30cb-9d36f872326d/mzaf_2284843304130195121.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a2974c21c000506258bdd0b99566610a7400116fa1e6c83e1edc210548251f23",
+          "playbackRate": 3
+        },
+        "metadataSha256": "17aa386476c17a3403ea3834e3a799b3b3cc379f665e72e10d775798c27c4a32",
+        "anchorRecordingId": "apple_music:1793165019",
+        "anchorArtistName": "Buraka Som Sistema",
+        "anchorTrackName": "Kalemba (Wegue Wegue)"
+      }
+    },
+    {
+      "row": {
+        "style": "kuduro_eletronico",
+        "artist": "Buraka Som Sistema",
+        "song": "General",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/18/6b/ce/186bced1-c515-942b-191d-72aee8da2291/mzaf_12228829037721194230.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d8/85/54/d8855452-e24c-37e4-7d45-6182b8d7f0f5/cover.jpg/600x600bb.jpg",
+        "release_date": "2008-09-01",
+        "duration_sec": "244.44",
+        "artist_genre": "kuduro eletronico",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/kalemba-wegue-wegue-feat-pongolove/1793165009?i=1793165019&uo=4",
+        "source_url": "https://music.apple.com/gb/album/general/1793165009?i=1793165539&uo=4",
+        "recording_id": "apple_music:1793165539",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "kuduro_eletronico",
+        "artist": "Buraka Som Sistema",
+        "song": "General",
+        "recordingUrl": "https://music.apple.com/gb/album/general/1793165009?i=1793165539&uo=4",
+        "recordingId": "apple_music:1793165539",
+        "provider": "apple_music",
+        "appleTrackId": "1793165539",
+        "releaseTitle": "Black Diamond",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/18/6b/ce/186bced1-c515-942b-191d-72aee8da2291/mzaf_12228829037721194230.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/kalemba-wegue-wegue-feat-pongolove/1793165009?i=1793165019&uo=4",
+        "evidenceLabel": "Black Diamond",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1793165009",
+        "appleArtistId": "195511742",
+        "applePrimaryGenre": "Afro House",
+        "metadataUrl": "https://music.apple.com/gb/album/general/1793165009",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Buraka Som Sistema"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:23.809Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/18/6b/ce/186bced1-c515-942b-191d-72aee8da2291/mzaf_12228829037721194230.plus.aac.p.m4a",
+          "sha256": "63247f8ae6444bea021f2c5949d247f1c6a85f9d662fd1fcebfd8c4502bf234c",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000907,
+            "pcmBytes": 10584320
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "212327b7ca15454af078950130306c80b0af353ef928b9994af7b04c7098d9ee",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3563935909951312,
+          "checkedAt": "2026-12-18T05:05:23.809Z",
+          "recordingId": "apple_music:1793165539",
+          "artist": "Buraka Som Sistema",
+          "song": "General",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/18/6b/ce/186bced1-c515-942b-191d-72aee8da2291/mzaf_12228829037721194230.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6121498f7a750493cb83b466f4916652e00a67f7b9ce41da0771e1e95fa9fb05",
+          "playbackRate": 3
+        },
+        "metadataSha256": "17aa386476c17a3403ea3834e3a799b3b3cc379f665e72e10d775798c27c4a32",
+        "anchorRecordingId": "apple_music:1793165019",
+        "anchorArtistName": "Buraka Som Sistema",
+        "anchorTrackName": "Kalemba (Wegue Wegue)"
+      }
+    },
+    {
+      "row": {
+        "style": "kuduro_eletronico",
+        "artist": "Buraka Som Sistema",
+        "song": "New Africas, Pt. 2",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/05/33/f8/0533f8df-97ef-11a2-bdd9-354292ad6808/mzaf_10078869489871144199.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d8/85/54/d8855452-e24c-37e4-7d45-6182b8d7f0f5/cover.jpg/600x600bb.jpg",
+        "release_date": "2008-09-01",
+        "duration_sec": "235.707",
+        "artist_genre": "kuduro eletronico",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/kalemba-wegue-wegue-feat-pongolove/1793165009?i=1793165019&uo=4",
+        "source_url": "https://music.apple.com/gb/album/new-africas-pt-2/1793165009?i=1793165553&uo=4",
+        "recording_id": "apple_music:1793165553",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "kuduro_eletronico",
+        "artist": "Buraka Som Sistema",
+        "song": "New Africas, Pt. 2",
+        "recordingUrl": "https://music.apple.com/gb/album/new-africas-pt-2/1793165009?i=1793165553&uo=4",
+        "recordingId": "apple_music:1793165553",
+        "provider": "apple_music",
+        "appleTrackId": "1793165553",
+        "releaseTitle": "Black Diamond",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/05/33/f8/0533f8df-97ef-11a2-bdd9-354292ad6808/mzaf_10078869489871144199.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/kalemba-wegue-wegue-feat-pongolove/1793165009?i=1793165019&uo=4",
+        "evidenceLabel": "Black Diamond",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1793165009",
+        "appleArtistId": "195511742",
+        "applePrimaryGenre": "Afro House",
+        "metadataUrl": "https://music.apple.com/gb/album/new-africas-pt-2/1793165009",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Buraka Som Sistema"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:09:12.228Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/05/33/f8/0533f8df-97ef-11a2-bdd9-354292ad6808/mzaf_10078869489871144199.plus.aac.p.m4a",
+          "sha256": "6cf65c2c8725826ec6103b776ecf91e1444cefd84bfc0c4fe29777c04d149250",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000907,
+            "pcmBytes": 10584320
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "212327b7ca15454af078950130306c80b0af353ef928b9994af7b04c7098d9ee",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2390989359614872,
+          "checkedAt": "2026-12-18T05:09:12.228Z",
+          "recordingId": "apple_music:1793165553",
+          "artist": "Buraka Som Sistema",
+          "song": "New Africas, Pt. 2",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/05/33/f8/0533f8df-97ef-11a2-bdd9-354292ad6808/mzaf_10078869489871144199.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a639e63ef11fa1f17773f2849cc76fbeaaf0478f093a7099de46322299c112fe",
+          "playbackRate": 3
+        },
+        "metadataSha256": "17aa386476c17a3403ea3834e3a799b3b3cc379f665e72e10d775798c27c4a32",
+        "anchorRecordingId": "apple_music:1793165019",
+        "anchorArtistName": "Buraka Som Sistema",
+        "anchorTrackName": "Kalemba (Wegue Wegue)"
+      }
+    },
+    {
+      "row": {
+        "style": "kuduro_eletronico",
+        "artist": "Os Detroia",
+        "song": "Bela (Não Faz Isso)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/dc/e2/1d/dce21d91-4749-c604-0a09-9580a043f9a0/mzaf_974456931471563197.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/8d/67/8b/8d678b26-1c4b-e7d8-5f7a-98a7b9d9171e/888608515924.jpg/600x600bb.jpg",
+        "release_date": "2014-02-13",
+        "duration_sec": "202.76",
+        "artist_genre": "kuduro eletronico",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/kuduro-essentials/pl.ecef0a922ca740b399d18632cccd1562",
+        "source_url": "https://music.apple.com/us/album/bela-n%C3%A3o-faz-isso/816396505?i=816396582&uo=4",
+        "recording_id": "apple_music:816396582",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "kuduro_eletronico",
+        "artist": "Os Detroia",
+        "song": "Bela (Não Faz Isso)",
+        "recordingUrl": "https://music.apple.com/us/album/bela-n%C3%A3o-faz-isso/816396505?i=816396582&uo=4",
+        "recordingId": "apple_music:816396582",
+        "provider": "apple_music",
+        "appleTrackId": "816396582",
+        "releaseTitle": "Bela (Não Faz Isso) - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/dc/e2/1d/dce21d91-4749-c604-0a09-9580a043f9a0/mzaf_974456931471563197.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/kuduro-essentials/pl.ecef0a922ca740b399d18632cccd1562",
+        "evidenceLabel": "Apple Music · Kuduro Essentials · Bela (Não Faz Isso)",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "816396505",
+        "appleArtistId": "816396577",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/bela-n%C3%A3o-faz-isso/816396505",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Os Detroia"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:00:05.803Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/dc/e2/1d/dce21d91-4749-c604-0a09-9580a043f9a0/mzaf_974456931471563197.plus.aac.p.m4a",
+          "sha256": "a5030814206dd1649248e297563f58c09fe1d9cf2116a023506b267f26202dc3",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "802a35492ea44ed981cd175f18793e63a08d2880799d28100ddf8d2f963dd787",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.342094285011421,
+          "checkedAt": "2026-12-18T05:00:05.803Z",
+          "recordingId": "apple_music:816396582",
+          "artist": "Os Detroia",
+          "song": "Bela (Não Faz Isso)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/dc/e2/1d/dce21d91-4749-c604-0a09-9580a043f9a0/mzaf_974456931471563197.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c0cf639861983230e79ed421c0967540b91cad16ba822fbbf00001932d21885d",
+          "playbackRate": 3
+        },
+        "metadataSha256": "517ae6c0a8d30f6e46826c0e5958492ca21aa6ef32b00c97f1428e6345452ab1",
+        "playlist": {
+          "name": "Kuduro Essentials",
+          "position": 42,
+          "url": "https://music.apple.com/us/song/bela-n%C3%A3o-faz-isso/816396582",
+          "observedAt": "2026-12-18T04:28:17.414Z",
+          "sha256": "a31fd913b4da6c07ce73a555105410d3e86f7e66e78ba5e88d1dc05d97308305"
+        }
       }
     }
   ],

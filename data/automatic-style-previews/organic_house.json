@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "organic_house",
-  "checkedAt": "2026-12-18T03:29:46.143Z",
+  "checkedAt": "2026-12-18T05:14:26.092Z",
   "records": [
     {
       "row": {
@@ -2155,6 +2155,1098 @@
         "anchorRecordingId": "apple_music:6788099744",
         "anchorArtistName": "Viken Arman",
         "anchorTrackName": "On A Blue Road"
+      }
+    },
+    {
+      "row": {
+        "style": "organic_house",
+        "artist": "Volen Sentir",
+        "song": "Kai",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/4b/73/68/4b73681f-bbcd-6cdc-c079-551cf3113335/mzaf_1027693684329492253.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/59/d7/07/59d707bb-1579-6346-c0fa-8f1cc3d4eeb5/859731419687_cover.jpg/600x600bb.jpg",
+        "release_date": "2019-03-07",
+        "duration_sec": "454.215",
+        "artist_genre": "organic house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/fatoumata/1457382874?i=1457382876&uo=4",
+        "source_url": "https://music.apple.com/us/album/kai/1457382874?i=1457382879&uo=4",
+        "recording_id": "apple_music:1457382879",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "organic_house",
+        "artist": "Volen Sentir",
+        "song": "Kai",
+        "recordingUrl": "https://music.apple.com/us/album/kai/1457382874?i=1457382879&uo=4",
+        "recordingId": "apple_music:1457382879",
+        "provider": "apple_music",
+        "appleTrackId": "1457382879",
+        "releaseTitle": "Manasarovar - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/4b/73/68/4b73681f-bbcd-6cdc-c079-551cf3113335/mzaf_1027693684329492253.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/fatoumata/1457382874?i=1457382876&uo=4",
+        "evidenceLabel": "Manasarovar - Single",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1457382874",
+        "appleArtistId": "1286774632",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/kai/1457382874",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Volen Sentir"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:35:00.311Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/4b/73/68/4b73681f-bbcd-6cdc-c079-551cf3113335/mzaf_1027693684329492253.plus.aac.p.m4a",
+          "sha256": "3e441b7e9506b6e8c2a08e6e51dec18416d0abf981366e2e5e39e3cf5ede2e7f",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "56d2361daef37ecdc78c7912b2b71a83dbc2fa926ab5fd6d87bd9126acdd6e62",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.331943808003135,
+          "checkedAt": "2026-12-18T04:35:00.311Z",
+          "recordingId": "apple_music:1457382879",
+          "artist": "Volen Sentir",
+          "song": "Kai",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/4b/73/68/4b73681f-bbcd-6cdc-c079-551cf3113335/mzaf_1027693684329492253.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8467cdf2e3e1b1a0cf59e77407692105e4eb2a97064f16465f48c4c4ee614e90",
+          "playbackRate": 3
+        },
+        "metadataSha256": "c0c57c93fcca97bcf84f9522c356b12fe17e14ba7cc8784ef24cff2c5605964f",
+        "anchorRecordingId": "apple_music:1457382876",
+        "anchorArtistName": "Volen Sentir",
+        "anchorTrackName": "Fatoumata"
+      }
+    },
+    {
+      "row": {
+        "style": "organic_house",
+        "artist": "Nhii",
+        "song": "Cloud Chant",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/de/b2/1b/deb21b0f-2911-872b-5a7b-df3fc8a3f762/mzaf_2088471254625292507.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/50/f7/9a/50f79a50-cdc9-82fa-4acb-31554b1ab4af/4251625934256_3000.jpg/600x600bb.jpg",
+        "release_date": "2020-01-10",
+        "duration_sec": "500.823",
+        "artist_genre": "organic house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/meyha/1492700424?i=1492700930&uo=4",
+        "source_url": "https://music.apple.com/gb/album/cloud-chant/1492700424?i=1492701040&uo=4",
+        "recording_id": "apple_music:1492701040",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "organic_house",
+        "artist": "Nhii",
+        "song": "Cloud Chant",
+        "recordingUrl": "https://music.apple.com/gb/album/cloud-chant/1492700424?i=1492701040&uo=4",
+        "recordingId": "apple_music:1492701040",
+        "provider": "apple_music",
+        "appleTrackId": "1492701040",
+        "releaseTitle": "Salt of the Earth - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/de/b2/1b/deb21b0f-2911-872b-5a7b-df3fc8a3f762/mzaf_2088471254625292507.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/meyha/1492700424?i=1492700930&uo=4",
+        "evidenceLabel": "Salt of the Earth - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1492700424",
+        "appleArtistId": "1436659666",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/gb/album/cloud-chant/1492700424",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Nhii"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:34:53.605Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/de/b2/1b/deb21b0f-2911-872b-5a7b-df3fc8a3f762/mzaf_2088471254625292507.plus.aac.p.m4a",
+          "sha256": "c884df80e2ba938fc27c50dab1e0519358f181a2a09ef6bab073a6aaee8e2219",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ab3b265c9440f43a0ec8d2bf57ea9a2d38a8cad0aba90e63c84e5387b50d9b4c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3503926690107613,
+          "checkedAt": "2026-12-18T04:34:53.605Z",
+          "recordingId": "apple_music:1492701040",
+          "artist": "Nhii",
+          "song": "Cloud Chant",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/de/b2/1b/deb21b0f-2911-872b-5a7b-df3fc8a3f762/mzaf_2088471254625292507.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7e4274d2caddfa19f8bad7772e6f86f34c0f95c66c4a9069c0b8f16d252a1ebc",
+          "playbackRate": 3
+        },
+        "metadataSha256": "9e896f64751478fa09a537c277c9c7f07e9cc000575d7a3ecc3a5350b0aa524b",
+        "anchorRecordingId": "apple_music:1492700930",
+        "anchorArtistName": "Nhii",
+        "anchorTrackName": "Meyha"
+      }
+    },
+    {
+      "row": {
+        "style": "organic_house",
+        "artist": "Nhii",
+        "song": "The Phlegm of Being and Time",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/5c/22/43/5c224388-8c9f-582e-c462-3d2e6387f040/mzaf_1262205496691517430.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/50/f7/9a/50f79a50-cdc9-82fa-4acb-31554b1ab4af/4251625934256_3000.jpg/600x600bb.jpg",
+        "release_date": "2020-01-10",
+        "duration_sec": "425.751",
+        "artist_genre": "organic house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/meyha/1492700424?i=1492700930&uo=4",
+        "source_url": "https://music.apple.com/gb/album/the-phlegm-of-being-and-time/1492700424?i=1492701052&uo=4",
+        "recording_id": "apple_music:1492701052",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "organic_house",
+        "artist": "Nhii",
+        "song": "The Phlegm of Being and Time",
+        "recordingUrl": "https://music.apple.com/gb/album/the-phlegm-of-being-and-time/1492700424?i=1492701052&uo=4",
+        "recordingId": "apple_music:1492701052",
+        "provider": "apple_music",
+        "appleTrackId": "1492701052",
+        "releaseTitle": "Salt of the Earth - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/5c/22/43/5c224388-8c9f-582e-c462-3d2e6387f040/mzaf_1262205496691517430.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/meyha/1492700424?i=1492700930&uo=4",
+        "evidenceLabel": "Salt of the Earth - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1492700424",
+        "appleArtistId": "1436659666",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/gb/album/the-phlegm-of-being-and-time/1492700424",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Nhii"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:17.946Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/5c/22/43/5c224388-8c9f-582e-c462-3d2e6387f040/mzaf_1262205496691517430.plus.aac.p.m4a",
+          "sha256": "a4ec9e7d3f99c99f4300e65125f26c9874da31e4e8b5c3a2c25e2a1896e01462",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ab3b265c9440f43a0ec8d2bf57ea9a2d38a8cad0aba90e63c84e5387b50d9b4c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.360725890989677,
+          "checkedAt": "2026-12-18T05:01:17.946Z",
+          "recordingId": "apple_music:1492701052",
+          "artist": "Nhii",
+          "song": "The Phlegm of Being and Time",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/5c/22/43/5c224388-8c9f-582e-c462-3d2e6387f040/mzaf_1262205496691517430.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ec25240c8c3b42a1dcfc8c6bb4bd306ba3110a01c6e0e65ab601ebd489d92896",
+          "playbackRate": 3
+        },
+        "metadataSha256": "9e896f64751478fa09a537c277c9c7f07e9cc000575d7a3ecc3a5350b0aa524b",
+        "anchorRecordingId": "apple_music:1492700930",
+        "anchorArtistName": "Nhii",
+        "anchorTrackName": "Meyha"
+      }
+    },
+    {
+      "row": {
+        "style": "organic_house",
+        "artist": "ARC",
+        "song": "Organic House",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/96/de/8b/96de8b45-4512-66ae-733d-17326a04df2d/mzaf_14189069858166121817.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/65/1a/42/651a42bf-96bf-8b3a-8a20-a58fd39532c9/859776139953_cover.jpg/600x600bb.jpg",
+        "release_date": "2020-12-09",
+        "duration_sec": "724.368",
+        "artist_genre": "organic house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/organic-house/1543436128",
+        "source_url": "https://music.apple.com/us/album/organic-house/1543436128?i=1543436129&uo=4",
+        "recording_id": "apple_music:1543436129",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "organic_house",
+        "artist": "ARC",
+        "song": "Organic House",
+        "recordingUrl": "https://music.apple.com/us/album/organic-house/1543436128?i=1543436129&uo=4",
+        "recordingId": "apple_music:1543436129",
+        "provider": "apple_music",
+        "appleTrackId": "1543436129",
+        "releaseTitle": "Organic House - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/96/de/8b/96de8b45-4512-66ae-733d-17326a04df2d/mzaf_14189069858166121817.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/organic-house/1543436128",
+        "evidenceLabel": "Apple Music · Organic House - EP",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1543436128",
+        "appleArtistId": "1458446231",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/organic-house/1543436128",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "ARC"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:14:19.624Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/96/de/8b/96de8b45-4512-66ae-733d-17326a04df2d/mzaf_14189069858166121817.plus.aac.p.m4a",
+          "sha256": "e30c64d376f5bf1dde97bf9b50b64aa0e7c57f497ecdf13db09e7511fccd6c41",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c23784324c0fb1dd1820119a80a1ad532da83acc7b3ad438ac09ae0507beb281",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3678303599985444,
+          "checkedAt": "2026-12-18T05:14:19.624Z",
+          "recordingId": "apple_music:1543436129",
+          "artist": "ARC",
+          "song": "Organic House",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/96/de/8b/96de8b45-4512-66ae-733d-17326a04df2d/mzaf_14189069858166121817.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "fae176bf27d0f26c96a06c69b25f14cfdef87b0c185991d1b31b63b39edcc522",
+          "playbackRate": 3
+        },
+        "metadataSha256": "6d0820efb3ebb0371e6a8a51f31efb8c3faf926693d4ed0edb8718a78c733dfe"
+      }
+    },
+    {
+      "row": {
+        "style": "organic_house",
+        "artist": "The Oddness",
+        "song": "Red Dust",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/33/a1/a6/33a1a61e-7b88-406e-23df-98c29b909392/mzaf_2537828729456730592.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/47/df/40/47df4027-1d74-4c35-0211-2e0ab454cc0a/cover.jpg/600x600bb.jpg",
+        "release_date": "2019-10-04",
+        "duration_sec": "432.941",
+        "artist_genre": "organic house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/red-dust/1553776502",
+        "source_url": "https://music.apple.com/us/album/red-dust/1553776502?i=1553776960&uo=4",
+        "recording_id": "apple_music:1553776960",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "organic_house",
+        "artist": "The Oddness",
+        "song": "Red Dust",
+        "recordingUrl": "https://music.apple.com/us/album/red-dust/1553776502?i=1553776960&uo=4",
+        "recordingId": "apple_music:1553776960",
+        "provider": "apple_music",
+        "appleTrackId": "1553776960",
+        "releaseTitle": "Organic House - Shiva",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/33/a1/a6/33a1a61e-7b88-406e-23df-98c29b909392/mzaf_2537828729456730592.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/red-dust/1553776502",
+        "evidenceLabel": "Apple Music · Organic House - Shiva",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1553776502",
+        "appleArtistId": "1336624091",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/red-dust/1553776502",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "The Oddness"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:14:24.932Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/33/a1/a6/33a1a61e-7b88-406e-23df-98c29b909392/mzaf_2537828729456730592.plus.aac.p.m4a",
+          "sha256": "bcf77083db032fa669f39ff360a181cddcf1bf4516787da7be3f0dc391446aa7",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4e1a679a4c99f28fefcabbbfd2b9703ebe9bdd23063d7b597bdbacb2d422fd2d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.332583442996866,
+          "checkedAt": "2026-12-18T05:14:24.932Z",
+          "recordingId": "apple_music:1553776960",
+          "artist": "The Oddness",
+          "song": "Red Dust",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/33/a1/a6/33a1a61e-7b88-406e-23df-98c29b909392/mzaf_2537828729456730592.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1fb75401262c4092daa68b9aca55d42b0ec2f4789b0604b20180c597bfe98e35",
+          "playbackRate": 3
+        },
+        "metadataSha256": "6d0820efb3ebb0371e6a8a51f31efb8c3faf926693d4ed0edb8718a78c733dfe"
+      }
+    },
+    {
+      "row": {
+        "style": "organic_house",
+        "artist": "Sadhu Sensi",
+        "song": "Arcturus Transmission",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/83/f0/f2/83f0f2eb-1e0f-5845-c972-04b864a87248/mzaf_2072715172458254607.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/47/df/40/47df4027-1d74-4c35-0211-2e0ab454cc0a/cover.jpg/600x600bb.jpg",
+        "release_date": "2019-10-21",
+        "duration_sec": "435.559",
+        "artist_genre": "organic house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/arcturus-transmission/1553776502",
+        "source_url": "https://music.apple.com/us/album/arcturus-transmission/1553776502?i=1553776967&uo=4",
+        "recording_id": "apple_music:1553776967",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "organic_house",
+        "artist": "Sadhu Sensi",
+        "song": "Arcturus Transmission",
+        "recordingUrl": "https://music.apple.com/us/album/arcturus-transmission/1553776502?i=1553776967&uo=4",
+        "recordingId": "apple_music:1553776967",
+        "provider": "apple_music",
+        "appleTrackId": "1553776967",
+        "releaseTitle": "Organic House - Shiva",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/83/f0/f2/83f0f2eb-1e0f-5845-c972-04b864a87248/mzaf_2072715172458254607.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/arcturus-transmission/1553776502",
+        "evidenceLabel": "Apple Music · Organic House - Shiva",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1553776502",
+        "appleArtistId": "661682239",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/arcturus-transmission/1553776502",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sadhu Sensi"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:14:26.092Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/83/f0/f2/83f0f2eb-1e0f-5845-c972-04b864a87248/mzaf_2072715172458254607.plus.aac.p.m4a",
+          "sha256": "d85f598d2496ce24159e8430e5b0c7a3c783f66a63257ec23aee1c11a05dd078",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4e1a679a4c99f28fefcabbbfd2b9703ebe9bdd23063d7b597bdbacb2d422fd2d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3241013330133673,
+          "checkedAt": "2026-12-18T05:14:26.092Z",
+          "recordingId": "apple_music:1553776967",
+          "artist": "Sadhu Sensi",
+          "song": "Arcturus Transmission",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/83/f0/f2/83f0f2eb-1e0f-5845-c972-04b864a87248/mzaf_2072715172458254607.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6fe8e73beb2e4e81614047167fc6c189c4cad19be4c99e770784e4fad8f3d8de",
+          "playbackRate": 3
+        },
+        "metadataSha256": "6d0820efb3ebb0371e6a8a51f31efb8c3faf926693d4ed0edb8718a78c733dfe"
+      }
+    },
+    {
+      "row": {
+        "style": "organic_house",
+        "artist": "Ludwig One Beatcoin",
+        "song": "Feel the Hood",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/01/36/80/0136801c-1d62-5524-66c6-938a7cd500ae/mzaf_16180631731709954657.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/d6/0f/b4/d60fb4da-e241-b992-95eb-5dad67b780d5/192650638754_cover.jpg/600x600bb.jpg",
+        "release_date": "2021-05-03",
+        "duration_sec": "152.0",
+        "artist_genre": "organic house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/feel-the-hood/1562221777",
+        "source_url": "https://music.apple.com/us/album/feel-the-hood/1562221777?i=1562221779&uo=4",
+        "recording_id": "apple_music:1562221779",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "organic_house",
+        "artist": "Ludwig One Beatcoin",
+        "song": "Feel the Hood",
+        "recordingUrl": "https://music.apple.com/us/album/feel-the-hood/1562221777?i=1562221779&uo=4",
+        "recordingId": "apple_music:1562221779",
+        "provider": "apple_music",
+        "appleTrackId": "1562221779",
+        "releaseTitle": "Organic House",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/01/36/80/0136801c-1d62-5524-66c6-938a7cd500ae/mzaf_16180631731709954657.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/feel-the-hood/1562221777",
+        "evidenceLabel": "Apple Music · Organic House",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1562221777",
+        "appleArtistId": "1562221778",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/feel-the-hood/1562221777",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ludwig One Beatcoin"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:14:04.955Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/01/36/80/0136801c-1d62-5524-66c6-938a7cd500ae/mzaf_16180631731709954657.plus.aac.p.m4a",
+          "sha256": "9974bca5a56992d1d48204a021398848970fc329d273071ae76d213f151fec9d",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c1b5170de6643f1e79810d16ac4957f69a0da1b385ba6c4bafeb1da5f112e29f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.158135630026432,
+          "checkedAt": "2026-12-18T05:14:04.955Z",
+          "recordingId": "apple_music:1562221779",
+          "artist": "Ludwig One Beatcoin",
+          "song": "Feel the Hood",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/01/36/80/0136801c-1d62-5524-66c6-938a7cd500ae/mzaf_16180631731709954657.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a6f08cc7fc9bf73f76fb58f5d41253a082af08d9639b8c1e303844b98697913f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "6d0820efb3ebb0371e6a8a51f31efb8c3faf926693d4ed0edb8718a78c733dfe"
+      }
+    },
+    {
+      "row": {
+        "style": "organic_house",
+        "artist": "Beije",
+        "song": "Back to Yesterday",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/e1/d5/48/e1d548d5-182a-543e-4103-326c38d4f5d6/mzaf_1414071987888205549.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/5a/83/b7/5a83b739-cc09-7fd6-6efd-2e5e8f393bab/00_Cover_Art.jpg/600x600bb.jpg",
+        "release_date": "2022-07-26",
+        "duration_sec": "452.0",
+        "artist_genre": "organic house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/back-to-yesterday/1630212228",
+        "source_url": "https://music.apple.com/us/album/back-to-yesterday/1630212228?i=1630212233&uo=4",
+        "recording_id": "apple_music:1630212233",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "organic_house",
+        "artist": "Beije",
+        "song": "Back to Yesterday",
+        "recordingUrl": "https://music.apple.com/us/album/back-to-yesterday/1630212228?i=1630212233&uo=4",
+        "recordingId": "apple_music:1630212233",
+        "provider": "apple_music",
+        "appleTrackId": "1630212233",
+        "releaseTitle": "Organic House #01",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/e1/d5/48/e1d548d5-182a-543e-4103-326c38d4f5d6/mzaf_1414071987888205549.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/back-to-yesterday/1630212228",
+        "evidenceLabel": "Apple Music · Organic House #01",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1630212228",
+        "appleArtistId": "1447487089",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/back-to-yesterday/1630212228",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Beije"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:14:15.579Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/e1/d5/48/e1d548d5-182a-543e-4103-326c38d4f5d6/mzaf_1414071987888205549.plus.aac.p.m4a",
+          "sha256": "08be7d95c3f09406b32daa9faaf814e28a9dfee19eace9d0f24da2f1e0d2bc5d",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9add4b301a704f38cf34cb7e0b711f11e8bef14a825b0f695c3940a5392c7eaa",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.277356699978575,
+          "checkedAt": "2026-12-18T05:14:15.579Z",
+          "recordingId": "apple_music:1630212233",
+          "artist": "Beije",
+          "song": "Back to Yesterday",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/e1/d5/48/e1d548d5-182a-543e-4103-326c38d4f5d6/mzaf_1414071987888205549.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d92c253439349cfe9872571a9e7f5786dc053300a6c99ec3c26d5b3de8312607",
+          "playbackRate": 3
+        },
+        "metadataSha256": "6d0820efb3ebb0371e6a8a51f31efb8c3faf926693d4ed0edb8718a78c733dfe"
+      }
+    },
+    {
+      "row": {
+        "style": "organic_house",
+        "artist": "Pea K Five",
+        "song": "Shining Star",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5d/b5/70/5db57081-b51b-1306-da07-710c5284a9a0/mzaf_16828298067203559838.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d6/52/57/d652576d-2144-3e69-e894-cae798f51e6a/cover.jpg/600x600bb.jpg",
+        "release_date": "2022-04-19",
+        "duration_sec": "417.025",
+        "artist_genre": "organic house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/shining-star/1769860674",
+        "source_url": "https://music.apple.com/us/album/shining-star/1769860674?i=1769860675&uo=4",
+        "recording_id": "apple_music:1769860675",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "organic_house",
+        "artist": "Pea K Five",
+        "song": "Shining Star",
+        "recordingUrl": "https://music.apple.com/us/album/shining-star/1769860674?i=1769860675&uo=4",
+        "recordingId": "apple_music:1769860675",
+        "provider": "apple_music",
+        "appleTrackId": "1769860675",
+        "releaseTitle": "Organic House",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5d/b5/70/5db57081-b51b-1306-da07-710c5284a9a0/mzaf_16828298067203559838.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/shining-star/1769860674",
+        "evidenceLabel": "Apple Music · Organic House",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1769860674",
+        "appleArtistId": "1549723713",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/shining-star/1769860674",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Pea K Five"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:14:06.058Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5d/b5/70/5db57081-b51b-1306-da07-710c5284a9a0/mzaf_16828298067203559838.plus.aac.p.m4a",
+          "sha256": "ccd1379dc9e6b42db9465e89ae5919d63e4d135a31b56e9b0770388e977e75a2",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.002721,
+            "pcmBytes": 10584960
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7713690eebdab6b669233bfe976e92426690a5eec948874030f6db1c813ff0df",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.400328038992055,
+          "checkedAt": "2026-12-18T05:14:06.058Z",
+          "recordingId": "apple_music:1769860675",
+          "artist": "Pea K Five",
+          "song": "Shining Star",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5d/b5/70/5db57081-b51b-1306-da07-710c5284a9a0/mzaf_16828298067203559838.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "98295060cfd980ff96c6581e10ebaf0bf572e33f71f96fb591f372c33cd842f6",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7d87da9add529eea3db7d2fe83f5773ff4797390825d0b4bee139015cd493f24"
+      }
+    },
+    {
+      "row": {
+        "style": "organic_house",
+        "artist": "Qbist MC",
+        "song": "Sweet Behaviour",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6e/c1/ca/6ec1ca11-6708-3a72-7dc7-0cc11a70062d/mzaf_170664241957832224.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d6/52/57/d652576d-2144-3e69-e894-cae798f51e6a/cover.jpg/600x600bb.jpg",
+        "release_date": "2022-10-28",
+        "duration_sec": "374.422",
+        "artist_genre": "organic house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/sweet-behaviour/1769860674",
+        "source_url": "https://music.apple.com/us/album/sweet-behaviour/1769860674?i=1769860676&uo=4",
+        "recording_id": "apple_music:1769860676",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "organic_house",
+        "artist": "Qbist MC",
+        "song": "Sweet Behaviour",
+        "recordingUrl": "https://music.apple.com/us/album/sweet-behaviour/1769860674?i=1769860676&uo=4",
+        "recordingId": "apple_music:1769860676",
+        "provider": "apple_music",
+        "appleTrackId": "1769860676",
+        "releaseTitle": "Organic House",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6e/c1/ca/6ec1ca11-6708-3a72-7dc7-0cc11a70062d/mzaf_170664241957832224.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/sweet-behaviour/1769860674",
+        "evidenceLabel": "Apple Music · Organic House",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1769860674",
+        "appleArtistId": "1538677602",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/sweet-behaviour/1769860674",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Qbist MC"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:14:06.815Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6e/c1/ca/6ec1ca11-6708-3a72-7dc7-0cc11a70062d/mzaf_170664241957832224.plus.aac.p.m4a",
+          "sha256": "1dc60db2202e27a97f89c37693f739100312308417b7ecee1c1d812687835286",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.013424,
+            "pcmBytes": 10588736
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7713690eebdab6b669233bfe976e92426690a5eec948874030f6db1c813ff0df",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.364748552991375,
+          "checkedAt": "2026-12-18T05:14:06.815Z",
+          "recordingId": "apple_music:1769860676",
+          "artist": "Qbist MC",
+          "song": "Sweet Behaviour",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6e/c1/ca/6ec1ca11-6708-3a72-7dc7-0cc11a70062d/mzaf_170664241957832224.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "af13331400e8781dd6188343af9b54893aa8023da9cc98af1d5dc6fa4b70bb25",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7d87da9add529eea3db7d2fe83f5773ff4797390825d0b4bee139015cd493f24"
+      }
+    },
+    {
+      "row": {
+        "style": "organic_house",
+        "artist": "Viken Arman",
+        "song": "Feels the Winter",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/92/68/d0/9268d090-f428-633b-48bb-25eb85859cdc/mzaf_12597905512254093472.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0f/f1/30/0ff13054-1983-90b3-e60c-f4a2383a7f44/cover.jpg/600x600bb.jpg",
+        "release_date": "2016-11-04",
+        "duration_sec": "473.793",
+        "artist_genre": "organic house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/on-a-blue-road/6788099741?i=6788099744&uo=4",
+        "source_url": "https://music.apple.com/gb/album/feels-the-winter/6788099741?i=6788099743&uo=4",
+        "recording_id": "apple_music:6788099743",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "organic_house",
+        "artist": "Viken Arman",
+        "song": "Feels the Winter",
+        "recordingUrl": "https://music.apple.com/gb/album/feels-the-winter/6788099741?i=6788099743&uo=4",
+        "recordingId": "apple_music:6788099743",
+        "provider": "apple_music",
+        "appleTrackId": "6788099743",
+        "releaseTitle": "On a Blue Road - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/92/68/d0/9268d090-f428-633b-48bb-25eb85859cdc/mzaf_12597905512254093472.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/on-a-blue-road/6788099741?i=6788099744&uo=4",
+        "evidenceLabel": "On a Blue Road - Single",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6788099741",
+        "appleArtistId": "621645905",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/gb/album/feels-the-winter/6788099741",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Viken Arman"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:34:37.145Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/92/68/d0/9268d090-f428-633b-48bb-25eb85859cdc/mzaf_12597905512254093472.plus.aac.p.m4a",
+          "sha256": "3872e92313dbb44107750245295d945a7f8e586b9ec77838ad71fe7c87ed63b8",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.005986,
+            "pcmBytes": 5297152
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "20e12bb6bf54093b54dd8432d6a2bf5ad02e73ef869cd2f1ee4660c27073c7e6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2623732379910986,
+          "checkedAt": "2026-12-18T04:34:37.145Z",
+          "recordingId": "apple_music:6788099743",
+          "artist": "Viken Arman",
+          "song": "Feels the Winter",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/92/68/d0/9268d090-f428-633b-48bb-25eb85859cdc/mzaf_12597905512254093472.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "77ef2650e0892746e051dee02d8a35fbce19b8793e61467e82d8f842a0e6ea56",
+          "playbackRate": 3
+        },
+        "metadataSha256": "c9964e761398997aba129aea8eab2160a9d2d6a30fd6029b829fad8aa3fb900b",
+        "anchorRecordingId": "apple_music:6788099744",
+        "anchorArtistName": "Viken Arman",
+        "anchorTrackName": "On A Blue Road"
+      }
+    },
+    {
+      "row": {
+        "style": "organic_house",
+        "artist": "Martin Schön",
+        "song": "Nature Inspired",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f2/09/5b/f2095b6f-7591-450e-e786-6c705a3f883e/mzaf_12330747211028703117.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/eb/57/a3/eb57a379-5604-67cf-d6e8-1b5be9d14e3b/4065328928463.png/600x600bb.jpg",
+        "release_date": "2026-09-04",
+        "duration_sec": "400.198",
+        "artist_genre": "organic house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/nature-inspired/6793076609",
+        "source_url": "https://music.apple.com/us/album/nature-inspired/6793076609?i=6793076610&uo=4",
+        "recording_id": "apple_music:6793076610",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "organic_house",
+        "artist": "Martin Schön",
+        "song": "Nature Inspired",
+        "recordingUrl": "https://music.apple.com/us/album/nature-inspired/6793076609?i=6793076610&uo=4",
+        "recordingId": "apple_music:6793076610",
+        "provider": "apple_music",
+        "appleTrackId": "6793076610",
+        "releaseTitle": "Organic House - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f2/09/5b/f2095b6f-7591-450e-e786-6c705a3f883e/mzaf_12330747211028703117.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/nature-inspired/6793076609",
+        "evidenceLabel": "Apple Music · Organic House - EP",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6793076609",
+        "appleArtistId": "1867217949",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/nature-inspired/6793076609",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Martin Schön"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:14:23.184Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f2/09/5b/f2095b6f-7591-450e-e786-6c705a3f883e/mzaf_12330747211028703117.plus.aac.p.m4a",
+          "sha256": "32891a35e126730954578e9a7001f2943db23218e9fa754328e745d097aa5736",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c298bbfd1efa59018cf798412dfeba4fab8090d415d1bbe564478819a4e534e5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.188214747966972,
+          "checkedAt": "2026-12-18T05:14:23.184Z",
+          "recordingId": "apple_music:6793076610",
+          "artist": "Martin Schön",
+          "song": "Nature Inspired",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f2/09/5b/f2095b6f-7591-450e-e786-6c705a3f883e/mzaf_12330747211028703117.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "14a808718a31c805d51341685eea178e347d144e8cf6c1ca071b400d0ad5b1ec",
+          "playbackRate": 3
+        },
+        "metadataSha256": "6d0820efb3ebb0371e6a8a51f31efb8c3faf926693d4ed0edb8718a78c733dfe"
       }
     }
   ],

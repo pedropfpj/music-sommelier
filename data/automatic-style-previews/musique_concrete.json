@@ -1275,12 +1275,198 @@
         "anchorArtistName": "Pierre Schaeffer",
         "anchorTrackName": "Trois directions: Étude aux chemins de fer"
       }
+    },
+    {
+      "row": {
+        "style": "musique_concrete",
+        "artist": "Pierre Schaeffer",
+        "song": "Classique - Symphonie pour un homme seul: Prosopopée 1",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/45/14/bc/4514bc6c-cd4a-f79e-5a21-690a826250f1/mzaf_16903366023123177203.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/35/e1/31/35e1315a-5908-639a-1ec2-84f107d366f5/5013929319639.jpg/600x600bb.jpg",
+        "release_date": "2000-01-01",
+        "duration_sec": "177.52",
+        "artist_genre": "musique concrete",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/trois-directions-%C3%A9tude-aux-chemins-de-fer/1601285599?i=1601285902&uo=4",
+        "source_url": "https://music.apple.com/us/album/classique-symphonie-pour-un-homme-seul-prosopop%C3%A9e-1/1601285599?i=1601285915&uo=4",
+        "recording_id": "apple_music:1601285915",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "musique_concrete",
+        "artist": "Pierre Schaeffer",
+        "song": "Classique - Symphonie pour un homme seul: Prosopopée 1",
+        "recordingUrl": "https://music.apple.com/us/album/classique-symphonie-pour-un-homme-seul-prosopop%C3%A9e-1/1601285599?i=1601285915&uo=4",
+        "recordingId": "apple_music:1601285915",
+        "provider": "apple_music",
+        "appleTrackId": "1601285915",
+        "releaseTitle": "Panorama de Musique Concréte",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/45/14/bc/4514bc6c-cd4a-f79e-5a21-690a826250f1/mzaf_16903366023123177203.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/trois-directions-%C3%A9tude-aux-chemins-de-fer/1601285599?i=1601285902&uo=4",
+        "evidenceLabel": "Panorama de Musique Concréte",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1601285599",
+        "appleArtistId": "1102835825",
+        "applePrimaryGenre": "Worldwide",
+        "metadataUrl": "https://music.apple.com/us/album/classique-symphonie-pour-un-homme-seul-prosopop%C3%A9e-1/1601285599",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Pierre Schaeffer"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:27:59.045Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/45/14/bc/4514bc6c-cd4a-f79e-5a21-690a826250f1/mzaf_16903366023123177203.plus.aac.p.m4a",
+          "sha256": "91c6cb539244203e5810ed7fc39f148f2b3299276d17e0478253f35dd8aeaf7b",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a4aede8683662420bccbaace40b5176d53c5a81aefbb3ea26553ceaa5e8a8e7c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2223018299883566,
+          "checkedAt": "2026-12-18T04:27:59.045Z",
+          "recordingId": "apple_music:1601285915",
+          "artist": "Pierre Schaeffer",
+          "song": "Classique - Symphonie pour un homme seul: Prosopopée 1",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/45/14/bc/4514bc6c-cd4a-f79e-5a21-690a826250f1/mzaf_16903366023123177203.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "66a7bcf36642a7a1169927826ddfdbd20c9a97ca79174ef28ba00fd2bcc7a6b7",
+          "playbackRate": 2
+        },
+        "metadataSha256": "3e5dedebf732d0b09179baf148096890c130a931c8b3965818e373a116afe92f",
+        "anchorRecordingId": "apple_music:1601285902",
+        "anchorArtistName": "Pierre Schaeffer",
+        "anchorTrackName": "Trois directions: Étude aux chemins de fer"
+      }
+    },
+    {
+      "row": {
+        "style": "musique_concrete",
+        "artist": "Pierre Schaeffer",
+        "song": "Genre Piece: l'Oiseau rai",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/e3/5d/24/e35d24bc-14cf-3a2b-3adb-8668c1aec9d0/mzaf_5842719576863253626.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/35/e1/31/35e1315a-5908-639a-1ec2-84f107d366f5/5013929319639.jpg/600x600bb.jpg",
+        "release_date": "2010-10-04",
+        "duration_sec": "192.053",
+        "artist_genre": "musique concrete",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/trois-directions-%C3%A9tude-aux-chemins-de-fer/1601285599?i=1601285902&uo=4",
+        "source_url": "https://music.apple.com/us/album/genre-piece-loiseau-rai/1601285599?i=1601286857&uo=4",
+        "recording_id": "apple_music:1601286857",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "musique_concrete",
+        "artist": "Pierre Schaeffer",
+        "song": "Genre Piece: l'Oiseau rai",
+        "recordingUrl": "https://music.apple.com/us/album/genre-piece-loiseau-rai/1601285599?i=1601286857&uo=4",
+        "recordingId": "apple_music:1601286857",
+        "provider": "apple_music",
+        "appleTrackId": "1601286857",
+        "releaseTitle": "Panorama de Musique Concréte",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/e3/5d/24/e35d24bc-14cf-3a2b-3adb-8668c1aec9d0/mzaf_5842719576863253626.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/trois-directions-%C3%A9tude-aux-chemins-de-fer/1601285599?i=1601285902&uo=4",
+        "evidenceLabel": "Panorama de Musique Concréte",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1601285599",
+        "appleArtistId": "1102835825",
+        "applePrimaryGenre": "Worldwide",
+        "metadataUrl": "https://music.apple.com/us/album/genre-piece-loiseau-rai/1601285599",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Pierre Schaeffer"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:34.679Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/e3/5d/24/e35d24bc-14cf-3a2b-3adb-8668c1aec9d0/mzaf_5842719576863253626.plus.aac.p.m4a",
+          "sha256": "2dc9eb994ac220b1e7f550efd07c7b1b724146c4ddf90e3d6f8fcf2a70a4d59f",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a4aede8683662420bccbaace40b5176d53c5a81aefbb3ea26553ceaa5e8a8e7c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3306048599991813,
+          "checkedAt": "2026-12-18T04:59:34.679Z",
+          "recordingId": "apple_music:1601286857",
+          "artist": "Pierre Schaeffer",
+          "song": "Genre Piece: l'Oiseau rai",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/e3/5d/24/e35d24bc-14cf-3a2b-3adb-8668c1aec9d0/mzaf_5842719576863253626.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "cdc8c960182e834dfd0998a77947c1d960ebdbbc263947d7fc00e4cd09764985",
+          "playbackRate": 3
+        },
+        "metadataSha256": "3e5dedebf732d0b09179baf148096890c130a931c8b3965818e373a116afe92f",
+        "anchorRecordingId": "apple_music:1601285902",
+        "anchorArtistName": "Pierre Schaeffer",
+        "anchorTrackName": "Trois directions: Étude aux chemins de fer"
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-18T03:23:51.982Z",
+  "checkedAt": "2026-12-18T04:59:34.679Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:622642586",

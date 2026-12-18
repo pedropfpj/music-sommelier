@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "post_dubstep",
-  "checkedAt": "2026-12-18T03:30:40.813Z",
+  "checkedAt": "2026-12-18T05:15:44.313Z",
   "records": [
     {
       "row": {
@@ -1791,6 +1791,1656 @@
           "muted": true,
           "extraPlayCalls": 0,
           "receiptSha256": "dd2e3ddf43bcd0a9d46b47c9c9b352f959c2e253a542170c1921891b8b4bb66d"
+        },
+        "metadataSha256": "cfd6893a069652f981daa0e39fab529caa860063ffef3fe37931d87bd2c02005",
+        "anchorRecordingId": "apple_music:910606575",
+        "anchorArtistName": "Djrum",
+        "anchorTrackName": "Arcana (Do I Need You)"
+      }
+    },
+    {
+      "row": {
+        "style": "post_dubstep",
+        "artist": "Kode9",
+        "song": "Neon Red Sign",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/fd/c6/4b/fdc64b11-8565-3a75-435f-f8f678506d88/mzaf_13713214290370436579.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/67/1a/6f/671a6fa4-efc2-30b9-ed75-63133fbe032a/5055300328434.png/600x600bb.jpg",
+        "release_date": "2011-04-18",
+        "duration_sec": "197.386",
+        "artist_genre": "post dubstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/black-smoke/1056906952?i=1056906953&uo=4",
+        "source_url": "https://music.apple.com/gb/album/neon-red-sign/1056906952?i=1056906957&uo=4",
+        "recording_id": "apple_music:1056906957",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "post_dubstep",
+        "artist": "Kode9",
+        "song": "Neon Red Sign",
+        "recordingUrl": "https://music.apple.com/gb/album/neon-red-sign/1056906952?i=1056906957&uo=4",
+        "recordingId": "apple_music:1056906957",
+        "provider": "apple_music",
+        "appleTrackId": "1056906957",
+        "releaseTitle": "Black Sun",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/fd/c6/4b/fdc64b11-8565-3a75-435f-f8f678506d88/mzaf_13713214290370436579.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/black-smoke/1056906952?i=1056906953&uo=4",
+        "evidenceLabel": "Black Sun",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1056906952",
+        "appleArtistId": "219581817",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/neon-red-sign/1056906952",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kode9"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:28:20.078Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/fd/c6/4b/fdc64b11-8565-3a75-435f-f8f678506d88/mzaf_13713214290370436579.plus.aac.p.m4a",
+          "sha256": "db8d0f5d3c6ad9954e0499defff9c99252b9a1d912c24d0f141b3ee3343a4a09",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0241c72bbe303006a78c8cb24e36d239afcb6b90bec089dff191415c706b2a02",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.248033344001017,
+          "checkedAt": "2026-12-18T04:28:20.078Z",
+          "recordingId": "apple_music:1056906957",
+          "artist": "Kode9",
+          "song": "Neon Red Sign",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/fd/c6/4b/fdc64b11-8565-3a75-435f-f8f678506d88/mzaf_13713214290370436579.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e54ba4850de799595c39853771c1d079fff86b828e44d6d12b32f139720695bf",
+          "playbackRate": 2
+        },
+        "metadataSha256": "6f6a9db3499a1b011d918f61f0d3ef92be5675146fb8adf3d592a0072146514c",
+        "anchorRecordingId": "apple_music:1056906953",
+        "anchorArtistName": "Kode9",
+        "anchorTrackName": "Black Smoke"
+      }
+    },
+    {
+      "row": {
+        "style": "post_dubstep",
+        "artist": "Kode9",
+        "song": "The Cure",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/3f/d4/47/3fd4478b-8250-8d80-ed0c-53edb3006363/mzaf_6368284611697468234.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/67/1a/6f/671a6fa4-efc2-30b9-ed75-63133fbe032a/5055300328434.png/600x600bb.jpg",
+        "release_date": "2011-04-18",
+        "duration_sec": "226.28",
+        "artist_genre": "post dubstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/black-smoke/1056906952?i=1056906953&uo=4",
+        "source_url": "https://music.apple.com/gb/album/the-cure/1056906952?i=1056906958&uo=4",
+        "recording_id": "apple_music:1056906958",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "post_dubstep",
+        "artist": "Kode9",
+        "song": "The Cure",
+        "recordingUrl": "https://music.apple.com/gb/album/the-cure/1056906952?i=1056906958&uo=4",
+        "recordingId": "apple_music:1056906958",
+        "provider": "apple_music",
+        "appleTrackId": "1056906958",
+        "releaseTitle": "Black Sun",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/3f/d4/47/3fd4478b-8250-8d80-ed0c-53edb3006363/mzaf_6368284611697468234.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/black-smoke/1056906952?i=1056906953&uo=4",
+        "evidenceLabel": "Black Sun",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1056906952",
+        "appleArtistId": "219581817",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/the-cure/1056906952",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kode9"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:44.007Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/3f/d4/47/3fd4478b-8250-8d80-ed0c-53edb3006363/mzaf_6368284611697468234.plus.aac.p.m4a",
+          "sha256": "d8815db80f103b4b256ca2ba598d5e9e284334e876a4f2f3032063d856779602",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0241c72bbe303006a78c8cb24e36d239afcb6b90bec089dff191415c706b2a02",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3856862059757606,
+          "checkedAt": "2026-12-18T04:59:44.007Z",
+          "recordingId": "apple_music:1056906958",
+          "artist": "Kode9",
+          "song": "The Cure",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/3f/d4/47/3fd4478b-8250-8d80-ed0c-53edb3006363/mzaf_6368284611697468234.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "dedf8efa394c9081c9e209be88adfc41c6f0366a6c3e5c397cb8e8deda92bd29",
+          "playbackRate": 3
+        },
+        "metadataSha256": "6f6a9db3499a1b011d918f61f0d3ef92be5675146fb8adf3d592a0072146514c",
+        "anchorRecordingId": "apple_music:1056906953",
+        "anchorArtistName": "Kode9",
+        "anchorTrackName": "Black Smoke"
+      }
+    },
+    {
+      "row": {
+        "style": "post_dubstep",
+        "artist": "Kode9",
+        "song": "Hole In the Sky",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/3c/8e/43/3c8e4392-a743-435f-10fe-82e238dfa7d5/mzaf_3428862698495832900.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/67/1a/6f/671a6fa4-efc2-30b9-ed75-63133fbe032a/5055300328434.png/600x600bb.jpg",
+        "release_date": "2007-01-01",
+        "duration_sec": "140.958",
+        "artist_genre": "post dubstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/black-smoke/1056906952?i=1056906953&uo=4",
+        "source_url": "https://music.apple.com/gb/album/hole-in-the-sky/1056906952?i=1056906960&uo=4",
+        "recording_id": "apple_music:1056906960",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "post_dubstep",
+        "artist": "Kode9",
+        "song": "Hole In the Sky",
+        "recordingUrl": "https://music.apple.com/gb/album/hole-in-the-sky/1056906952?i=1056906960&uo=4",
+        "recordingId": "apple_music:1056906960",
+        "provider": "apple_music",
+        "appleTrackId": "1056906960",
+        "releaseTitle": "Black Sun",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/3c/8e/43/3c8e4392-a743-435f-10fe-82e238dfa7d5/mzaf_3428862698495832900.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/black-smoke/1056906952?i=1056906953&uo=4",
+        "evidenceLabel": "Black Sun",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1056906952",
+        "appleArtistId": "219581817",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/hole-in-the-sky/1056906952",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kode9"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:03:30.634Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/3c/8e/43/3c8e4392-a743-435f-10fe-82e238dfa7d5/mzaf_3428862698495832900.plus.aac.p.m4a",
+          "sha256": "0c526a3ef502799f68c75dc9c29f9ba3a6cd5270db2bfb2d2664396f02e553f0",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0241c72bbe303006a78c8cb24e36d239afcb6b90bec089dff191415c706b2a02",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3146325720248355,
+          "checkedAt": "2026-12-18T05:03:30.634Z",
+          "recordingId": "apple_music:1056906960",
+          "artist": "Kode9",
+          "song": "Hole In the Sky",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/3c/8e/43/3c8e4392-a743-435f-10fe-82e238dfa7d5/mzaf_3428862698495832900.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2958b8894564486e5908ec2555da5fc44d03479d55098c717c4749352205a6a7",
+          "playbackRate": 3
+        },
+        "metadataSha256": "6f6a9db3499a1b011d918f61f0d3ef92be5675146fb8adf3d592a0072146514c",
+        "anchorRecordingId": "apple_music:1056906953",
+        "anchorArtistName": "Kode9",
+        "anchorTrackName": "Black Smoke"
+      }
+    },
+    {
+      "row": {
+        "style": "post_dubstep",
+        "artist": "Kode9",
+        "song": "Otherman",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e7/70/7b/e7707bfe-0fc9-4bd2-3bcc-2f43bf8396e9/mzaf_1991052160217157033.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/67/1a/6f/671a6fa4-efc2-30b9-ed75-63133fbe032a/5055300328434.png/600x600bb.jpg",
+        "release_date": "2011-04-04",
+        "duration_sec": "264.266",
+        "artist_genre": "post dubstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/black-smoke/1056906952?i=1056906953&uo=4",
+        "source_url": "https://music.apple.com/gb/album/otherman/1056906952?i=1056906961&uo=4",
+        "recording_id": "apple_music:1056906961",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "post_dubstep",
+        "artist": "Kode9",
+        "song": "Otherman",
+        "recordingUrl": "https://music.apple.com/gb/album/otherman/1056906952?i=1056906961&uo=4",
+        "recordingId": "apple_music:1056906961",
+        "provider": "apple_music",
+        "appleTrackId": "1056906961",
+        "releaseTitle": "Black Sun",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e7/70/7b/e7707bfe-0fc9-4bd2-3bcc-2f43bf8396e9/mzaf_1991052160217157033.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/black-smoke/1056906952?i=1056906953&uo=4",
+        "evidenceLabel": "Black Sun",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1056906952",
+        "appleArtistId": "219581817",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/otherman/1056906952",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kode9"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:07:25.797Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e7/70/7b/e7707bfe-0fc9-4bd2-3bcc-2f43bf8396e9/mzaf_1991052160217157033.plus.aac.p.m4a",
+          "sha256": "9eea109e9efe666e628ef97fbf9697c2744db8df058db81a7950347d971a37f0",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0241c72bbe303006a78c8cb24e36d239afcb6b90bec089dff191415c706b2a02",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2092262619710787,
+          "checkedAt": "2026-12-18T05:07:25.797Z",
+          "recordingId": "apple_music:1056906961",
+          "artist": "Kode9",
+          "song": "Otherman",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e7/70/7b/e7707bfe-0fc9-4bd2-3bcc-2f43bf8396e9/mzaf_1991052160217157033.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "720e22816bb554f767e9bd5d58f527cb68c66c6c4b5e61b83eaaf25efc26b78a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "6f6a9db3499a1b011d918f61f0d3ef92be5675146fb8adf3d592a0072146514c",
+        "anchorRecordingId": "apple_music:1056906953",
+        "anchorArtistName": "Kode9",
+        "anchorTrackName": "Black Smoke"
+      }
+    },
+    {
+      "row": {
+        "style": "post_dubstep",
+        "artist": "Kode9",
+        "song": "Green Sun",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/6e/1a/ef/6e1aef96-0315-f1a6-6ab7-c16559f3bfe0/mzaf_3991600082495217066.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/67/1a/6f/671a6fa4-efc2-30b9-ed75-63133fbe032a/5055300328434.png/600x600bb.jpg",
+        "release_date": "2011-04-18",
+        "duration_sec": "273.613",
+        "artist_genre": "post dubstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/black-smoke/1056906952?i=1056906953&uo=4",
+        "source_url": "https://music.apple.com/gb/album/green-sun/1056906952?i=1056906962&uo=4",
+        "recording_id": "apple_music:1056906962",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "post_dubstep",
+        "artist": "Kode9",
+        "song": "Green Sun",
+        "recordingUrl": "https://music.apple.com/gb/album/green-sun/1056906952?i=1056906962&uo=4",
+        "recordingId": "apple_music:1056906962",
+        "provider": "apple_music",
+        "appleTrackId": "1056906962",
+        "releaseTitle": "Black Sun",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/6e/1a/ef/6e1aef96-0315-f1a6-6ab7-c16559f3bfe0/mzaf_3991600082495217066.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/black-smoke/1056906952?i=1056906953&uo=4",
+        "evidenceLabel": "Black Sun",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1056906952",
+        "appleArtistId": "219581817",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/green-sun/1056906952",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kode9"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:11:49.911Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/6e/1a/ef/6e1aef96-0315-f1a6-6ab7-c16559f3bfe0/mzaf_3991600082495217066.plus.aac.p.m4a",
+          "sha256": "aaa0f8c501c02dce71fb068784c67a6159a504d8378f2b5363853453d4fc4305",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0241c72bbe303006a78c8cb24e36d239afcb6b90bec089dff191415c706b2a02",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2411706140217267,
+          "checkedAt": "2026-12-18T05:11:49.911Z",
+          "recordingId": "apple_music:1056906962",
+          "artist": "Kode9",
+          "song": "Green Sun",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/6e/1a/ef/6e1aef96-0315-f1a6-6ab7-c16559f3bfe0/mzaf_3991600082495217066.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f757650894f1c2901a8a2ab44843b337cf659ac2861bdd1838fc04a23b6bec43",
+          "playbackRate": 3
+        },
+        "metadataSha256": "6f6a9db3499a1b011d918f61f0d3ef92be5675146fb8adf3d592a0072146514c",
+        "anchorRecordingId": "apple_music:1056906953",
+        "anchorArtistName": "Kode9",
+        "anchorTrackName": "Black Smoke"
+      }
+    },
+    {
+      "row": {
+        "style": "post_dubstep",
+        "artist": "Kode9",
+        "song": "Bullet Against the Bone",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/83/22/05/832205a5-a768-859b-d361-88c5c48d75c4/mzaf_8611082748978920593.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/67/1a/6f/671a6fa4-efc2-30b9-ed75-63133fbe032a/5055300328434.png/600x600bb.jpg",
+        "release_date": "2011-04-18",
+        "duration_sec": "228.88",
+        "artist_genre": "post dubstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/black-smoke/1056906952?i=1056906953&uo=4",
+        "source_url": "https://music.apple.com/gb/album/bullet-against-the-bone/1056906952?i=1056906963&uo=4",
+        "recording_id": "apple_music:1056906963",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "post_dubstep",
+        "artist": "Kode9",
+        "song": "Bullet Against the Bone",
+        "recordingUrl": "https://music.apple.com/gb/album/bullet-against-the-bone/1056906952?i=1056906963&uo=4",
+        "recordingId": "apple_music:1056906963",
+        "provider": "apple_music",
+        "appleTrackId": "1056906963",
+        "releaseTitle": "Black Sun",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/83/22/05/832205a5-a768-859b-d361-88c5c48d75c4/mzaf_8611082748978920593.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/black-smoke/1056906952?i=1056906953&uo=4",
+        "evidenceLabel": "Black Sun",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1056906952",
+        "appleArtistId": "219581817",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/bullet-against-the-bone/1056906952",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kode9"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:14:05.260Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/83/22/05/832205a5-a768-859b-d361-88c5c48d75c4/mzaf_8611082748978920593.plus.aac.p.m4a",
+          "sha256": "9bf268bfcf36431930a70b6ac2f339410c51118a067e8175d705e9042a784a2e",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0241c72bbe303006a78c8cb24e36d239afcb6b90bec089dff191415c706b2a02",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.314912228002812,
+          "checkedAt": "2026-12-18T05:14:05.260Z",
+          "recordingId": "apple_music:1056906963",
+          "artist": "Kode9",
+          "song": "Bullet Against the Bone",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/83/22/05/832205a5-a768-859b-d361-88c5c48d75c4/mzaf_8611082748978920593.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "02bdce17189dcd3db2a1714660ce02e359171884c8bbc344f5c182baf4d13106",
+          "playbackRate": 3
+        },
+        "metadataSha256": "6f6a9db3499a1b011d918f61f0d3ef92be5675146fb8adf3d592a0072146514c",
+        "anchorRecordingId": "apple_music:1056906953",
+        "anchorArtistName": "Kode9",
+        "anchorTrackName": "Black Smoke"
+      }
+    },
+    {
+      "row": {
+        "style": "post_dubstep",
+        "artist": "Kode9",
+        "song": "Kryon",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/75/a7/1d/75a71d6f-b795-8c9c-18ff-dfb19848b625/mzaf_10661477832678635973.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/67/1a/6f/671a6fa4-efc2-30b9-ed75-63133fbe032a/5055300328434.png/600x600bb.jpg",
+        "release_date": "2011-01-01",
+        "duration_sec": "186.12",
+        "artist_genre": "post dubstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/black-smoke/1056906952?i=1056906953&uo=4",
+        "source_url": "https://music.apple.com/gb/album/kryon/1056906952?i=1056906964&uo=4",
+        "recording_id": "apple_music:1056906964",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "post_dubstep",
+        "artist": "Kode9",
+        "song": "Kryon",
+        "recordingUrl": "https://music.apple.com/gb/album/kryon/1056906952?i=1056906964&uo=4",
+        "recordingId": "apple_music:1056906964",
+        "provider": "apple_music",
+        "appleTrackId": "1056906964",
+        "releaseTitle": "Black Sun",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/75/a7/1d/75a71d6f-b795-8c9c-18ff-dfb19848b625/mzaf_10661477832678635973.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/black-smoke/1056906952?i=1056906953&uo=4",
+        "evidenceLabel": "Black Sun",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1056906952",
+        "appleArtistId": "219581817",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/kryon/1056906952",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kode9"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:15:44.313Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/75/a7/1d/75a71d6f-b795-8c9c-18ff-dfb19848b625/mzaf_10661477832678635973.plus.aac.p.m4a",
+          "sha256": "1f7158cf410417362df4eba385f3437ae57745dadc16f5fedbf049afa3038df9",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0241c72bbe303006a78c8cb24e36d239afcb6b90bec089dff191415c706b2a02",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.268534294983617,
+          "checkedAt": "2026-12-18T05:15:44.313Z",
+          "recordingId": "apple_music:1056906964",
+          "artist": "Kode9",
+          "song": "Kryon",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/75/a7/1d/75a71d6f-b795-8c9c-18ff-dfb19848b625/mzaf_10661477832678635973.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3118db94c3cf700842835ed12ffe46ae9e53da71a8176d3c86c19af30d2a9403",
+          "playbackRate": 3
+        },
+        "metadataSha256": "6f6a9db3499a1b011d918f61f0d3ef92be5675146fb8adf3d592a0072146514c",
+        "anchorRecordingId": "apple_music:1056906953",
+        "anchorArtistName": "Kode9",
+        "anchorTrackName": "Black Smoke"
+      }
+    },
+    {
+      "row": {
+        "style": "post_dubstep",
+        "artist": "Harry T Croxford",
+        "song": "Infinite Lives",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/3d/c4/72/3dc47269-9a45-b674-afcd-02c53a7db24a/mzaf_7503388087036809772.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music127/v4/4e/ac/ea/4eacea20-949f-29c5-c279-1f2d8080298e/191018258948.jpg/600x600bb.jpg",
+        "release_date": "2012-03-22",
+        "duration_sec": "162.183",
+        "artist_genre": "post dubstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/infinite-lives/1225760398",
+        "source_url": "https://music.apple.com/us/album/infinite-lives/1225760398?i=1225760826&uo=4",
+        "recording_id": "apple_music:1225760826",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "post_dubstep",
+        "artist": "Harry T Croxford",
+        "song": "Infinite Lives",
+        "recordingUrl": "https://music.apple.com/us/album/infinite-lives/1225760398?i=1225760826&uo=4",
+        "recordingId": "apple_music:1225760826",
+        "provider": "apple_music",
+        "appleTrackId": "1225760826",
+        "releaseTitle": "Post Dubstep",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/3d/c4/72/3dc47269-9a45-b674-afcd-02c53a7db24a/mzaf_7503388087036809772.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/infinite-lives/1225760398",
+        "evidenceLabel": "Apple Music · Post Dubstep",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1225760398",
+        "appleArtistId": "1144419655",
+        "applePrimaryGenre": "Dubstep",
+        "metadataUrl": "https://music.apple.com/us/album/infinite-lives/1225760398",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Harry T Croxford"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:11:17.082Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/3d/c4/72/3dc47269-9a45-b674-afcd-02c53a7db24a/mzaf_7503388087036809772.plus.aac.p.m4a",
+          "sha256": "865e7050a686e76e7810f230baa5252acec81be60332eb935a03995ca6aac0e1",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a02b719134598dcd70d21b36a2b27f2bd17960f82623cf458569167d70d16e33",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.334346515986073,
+          "checkedAt": "2026-12-18T05:11:17.082Z",
+          "recordingId": "apple_music:1225760826",
+          "artist": "Harry T Croxford",
+          "song": "Infinite Lives",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/3d/c4/72/3dc47269-9a45-b674-afcd-02c53a7db24a/mzaf_7503388087036809772.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ead57cb80194d7e588289ac89d69613478a859cc1dab6272c302c9dd109c7f7f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f7d93952407ae4db593eb97f7afb2811b8c209726f28d3ead4eeb6766445f8f6"
+      }
+    },
+    {
+      "row": {
+        "style": "post_dubstep",
+        "artist": "Josh Powell",
+        "song": "Disappear",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/04/d9/c0/04d9c0bc-a191-45d3-7a4b-adce4e99bad6/mzaf_6712885470217547064.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music127/v4/4e/ac/ea/4eacea20-949f-29c5-c279-1f2d8080298e/191018258948.jpg/600x600bb.jpg",
+        "release_date": "2012-03-22",
+        "duration_sec": "190.158",
+        "artist_genre": "post dubstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/disappear/1225760398",
+        "source_url": "https://music.apple.com/us/album/disappear/1225760398?i=1225761013&uo=4",
+        "recording_id": "apple_music:1225761013",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "post_dubstep",
+        "artist": "Josh Powell",
+        "song": "Disappear",
+        "recordingUrl": "https://music.apple.com/us/album/disappear/1225760398?i=1225761013&uo=4",
+        "recordingId": "apple_music:1225761013",
+        "provider": "apple_music",
+        "appleTrackId": "1225761013",
+        "releaseTitle": "Post Dubstep",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/04/d9/c0/04d9c0bc-a191-45d3-7a4b-adce4e99bad6/mzaf_6712885470217547064.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/disappear/1225760398",
+        "evidenceLabel": "Apple Music · Post Dubstep",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1225760398",
+        "appleArtistId": "251043812",
+        "applePrimaryGenre": "Dubstep",
+        "metadataUrl": "https://music.apple.com/us/album/disappear/1225760398",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Josh Powell"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:11:17.229Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/04/d9/c0/04d9c0bc-a191-45d3-7a4b-adce4e99bad6/mzaf_6712885470217547064.plus.aac.p.m4a",
+          "sha256": "80bf30076154e4fbe81c0a8e1db095b4b386459db030a672955e4a08f11820a0",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a02b719134598dcd70d21b36a2b27f2bd17960f82623cf458569167d70d16e33",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3836172730270113,
+          "checkedAt": "2026-12-18T05:11:17.229Z",
+          "recordingId": "apple_music:1225761013",
+          "artist": "Josh Powell",
+          "song": "Disappear",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/04/d9/c0/04d9c0bc-a191-45d3-7a4b-adce4e99bad6/mzaf_6712885470217547064.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "eca57ffba2ecb4e380269e24d15e62b0f0f42138c646ff78ce029a41a3234109",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f7d93952407ae4db593eb97f7afb2811b8c209726f28d3ead4eeb6766445f8f6"
+      }
+    },
+    {
+      "row": {
+        "style": "post_dubstep",
+        "artist": "Jonathan Dix",
+        "song": "Sentience",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview91/v4/0b/f1/cb/0bf1cb5b-8a42-b97f-e08f-352b65421717/mzaf_7435914341217803070.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music127/v4/4e/ac/ea/4eacea20-949f-29c5-c279-1f2d8080298e/191018258948.jpg/600x600bb.jpg",
+        "release_date": "2012-03-22",
+        "duration_sec": "148.642",
+        "artist_genre": "post dubstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/sentience/1225760398",
+        "source_url": "https://music.apple.com/us/album/sentience/1225760398?i=1225761014&uo=4",
+        "recording_id": "apple_music:1225761014",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "post_dubstep",
+        "artist": "Jonathan Dix",
+        "song": "Sentience",
+        "recordingUrl": "https://music.apple.com/us/album/sentience/1225760398?i=1225761014&uo=4",
+        "recordingId": "apple_music:1225761014",
+        "provider": "apple_music",
+        "appleTrackId": "1225761014",
+        "releaseTitle": "Post Dubstep",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview91/v4/0b/f1/cb/0bf1cb5b-8a42-b97f-e08f-352b65421717/mzaf_7435914341217803070.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/sentience/1225760398",
+        "evidenceLabel": "Apple Music · Post Dubstep",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1225760398",
+        "appleArtistId": "463497407",
+        "applePrimaryGenre": "Dubstep",
+        "metadataUrl": "https://music.apple.com/us/album/sentience/1225760398",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Jonathan Dix"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:11:21.330Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview91/v4/0b/f1/cb/0bf1cb5b-8a42-b97f-e08f-352b65421717/mzaf_7435914341217803070.plus.aac.p.m4a",
+          "sha256": "ed740fa692b0a7428ea9e22b1c913485a701b3419d94b83e4a5694217f32de42",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a02b719134598dcd70d21b36a2b27f2bd17960f82623cf458569167d70d16e33",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.4939341620063153,
+          "checkedAt": "2026-12-18T05:11:21.330Z",
+          "recordingId": "apple_music:1225761014",
+          "artist": "Jonathan Dix",
+          "song": "Sentience",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview91/v4/0b/f1/cb/0bf1cb5b-8a42-b97f-e08f-352b65421717/mzaf_7435914341217803070.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "11cacf4d776887caa877b18197de22cd758d47d594cdc5680a7ef40bf766585f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f7d93952407ae4db593eb97f7afb2811b8c209726f28d3ead4eeb6766445f8f6"
+      }
+    },
+    {
+      "row": {
+        "style": "post_dubstep",
+        "artist": "Sacha Collisson",
+        "song": "In Dust",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/78/33/fd/7833fd5f-4fc3-e8fc-65a5-97d83170481b/mzaf_2824037225352801130.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music127/v4/4e/ac/ea/4eacea20-949f-29c5-c279-1f2d8080298e/191018258948.jpg/600x600bb.jpg",
+        "release_date": "2012-03-22",
+        "duration_sec": "149.885",
+        "artist_genre": "post dubstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/in-dust/1225760398",
+        "source_url": "https://music.apple.com/us/album/in-dust/1225760398?i=1225761458&uo=4",
+        "recording_id": "apple_music:1225761458",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "post_dubstep",
+        "artist": "Sacha Collisson",
+        "song": "In Dust",
+        "recordingUrl": "https://music.apple.com/us/album/in-dust/1225760398?i=1225761458&uo=4",
+        "recordingId": "apple_music:1225761458",
+        "provider": "apple_music",
+        "appleTrackId": "1225761458",
+        "releaseTitle": "Post Dubstep",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/78/33/fd/7833fd5f-4fc3-e8fc-65a5-97d83170481b/mzaf_2824037225352801130.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/in-dust/1225760398",
+        "evidenceLabel": "Apple Music · Post Dubstep",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1225760398",
+        "appleArtistId": "134284876",
+        "applePrimaryGenre": "Dubstep",
+        "metadataUrl": "https://music.apple.com/us/album/in-dust/1225760398",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sacha Collisson"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:11:21.376Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/78/33/fd/7833fd5f-4fc3-e8fc-65a5-97d83170481b/mzaf_2824037225352801130.plus.aac.p.m4a",
+          "sha256": "a840819fb92b0f05b2ce9faf7a6a5bbf5ecd88fb7241e17d44898f2d25aed842",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a02b719134598dcd70d21b36a2b27f2bd17960f82623cf458569167d70d16e33",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.944401434986191,
+          "checkedAt": "2026-12-18T05:11:21.376Z",
+          "recordingId": "apple_music:1225761458",
+          "artist": "Sacha Collisson",
+          "song": "In Dust",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/78/33/fd/7833fd5f-4fc3-e8fc-65a5-97d83170481b/mzaf_2824037225352801130.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "82cb9daa0bb36e4d87552f9239e589b3d86e5d492e3ed3bb475fc26de43bc252",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f7d93952407ae4db593eb97f7afb2811b8c209726f28d3ead4eeb6766445f8f6"
+      }
+    },
+    {
+      "row": {
+        "style": "post_dubstep",
+        "artist": "Thomas Hill",
+        "song": "Sunspot",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview82/v4/f5/32/87/f5328731-3d4a-b14a-c6e4-8b7af5f1b1ec/mzaf_9135862284185718823.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music127/v4/4e/ac/ea/4eacea20-949f-29c5-c279-1f2d8080298e/191018258948.jpg/600x600bb.jpg",
+        "release_date": "2012-03-22",
+        "duration_sec": "199.51",
+        "artist_genre": "post dubstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/sunspot/1225760398",
+        "source_url": "https://music.apple.com/us/album/sunspot/1225760398?i=1225761628&uo=4",
+        "recording_id": "apple_music:1225761628",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "post_dubstep",
+        "artist": "Thomas Hill",
+        "song": "Sunspot",
+        "recordingUrl": "https://music.apple.com/us/album/sunspot/1225760398?i=1225761628&uo=4",
+        "recordingId": "apple_music:1225761628",
+        "provider": "apple_music",
+        "appleTrackId": "1225761628",
+        "releaseTitle": "Post Dubstep",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview82/v4/f5/32/87/f5328731-3d4a-b14a-c6e4-8b7af5f1b1ec/mzaf_9135862284185718823.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/sunspot/1225760398",
+        "evidenceLabel": "Apple Music · Post Dubstep",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1225760398",
+        "appleArtistId": "211118115",
+        "applePrimaryGenre": "Dubstep",
+        "metadataUrl": "https://music.apple.com/us/album/sunspot/1225760398",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Thomas Hill"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:11:23.199Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview82/v4/f5/32/87/f5328731-3d4a-b14a-c6e4-8b7af5f1b1ec/mzaf_9135862284185718823.plus.aac.p.m4a",
+          "sha256": "d5e1c92c188b7e1fb1e25abc6811e811bffff27837753c3ef713e5d851af56dd",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a02b719134598dcd70d21b36a2b27f2bd17960f82623cf458569167d70d16e33",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3491167460111377,
+          "checkedAt": "2026-12-18T05:11:23.199Z",
+          "recordingId": "apple_music:1225761628",
+          "artist": "Thomas Hill",
+          "song": "Sunspot",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview82/v4/f5/32/87/f5328731-3d4a-b14a-c6e4-8b7af5f1b1ec/mzaf_9135862284185718823.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e663503d46246b4fb35140d64cc1f8d6072e614a6a454c1a4ee0a6ea02887b28",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f7d93952407ae4db593eb97f7afb2811b8c209726f28d3ead4eeb6766445f8f6"
+      }
+    },
+    {
+      "row": {
+        "style": "post_dubstep",
+        "artist": "Simon Begg",
+        "song": "Impulsive Response",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/05/cd/16/05cd16b7-9901-284e-6ce8-d4b0e608d258/mzaf_6097466314280717998.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music127/v4/4e/ac/ea/4eacea20-949f-29c5-c279-1f2d8080298e/191018258948.jpg/600x600bb.jpg",
+        "release_date": "2012-03-22",
+        "duration_sec": "203.198",
+        "artist_genre": "post dubstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/impulsive-response/1225760398",
+        "source_url": "https://music.apple.com/us/album/impulsive-response/1225760398?i=1225761633&uo=4",
+        "recording_id": "apple_music:1225761633",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "post_dubstep",
+        "artist": "Simon Begg",
+        "song": "Impulsive Response",
+        "recordingUrl": "https://music.apple.com/us/album/impulsive-response/1225760398?i=1225761633&uo=4",
+        "recordingId": "apple_music:1225761633",
+        "provider": "apple_music",
+        "appleTrackId": "1225761633",
+        "releaseTitle": "Post Dubstep",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/05/cd/16/05cd16b7-9901-284e-6ce8-d4b0e608d258/mzaf_6097466314280717998.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/impulsive-response/1225760398",
+        "evidenceLabel": "Apple Music · Post Dubstep",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1225760398",
+        "appleArtistId": "284859180",
+        "applePrimaryGenre": "Dubstep",
+        "metadataUrl": "https://music.apple.com/us/album/impulsive-response/1225760398",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Simon Begg"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:11:25.020Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/05/cd/16/05cd16b7-9901-284e-6ce8-d4b0e608d258/mzaf_6097466314280717998.plus.aac.p.m4a",
+          "sha256": "42ef258efd295169f2144a59be8887316212f162ce97b7490576f0fc53e4dd3f",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a02b719134598dcd70d21b36a2b27f2bd17960f82623cf458569167d70d16e33",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3294957920030326,
+          "checkedAt": "2026-12-18T05:11:25.020Z",
+          "recordingId": "apple_music:1225761633",
+          "artist": "Simon Begg",
+          "song": "Impulsive Response",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/05/cd/16/05cd16b7-9901-284e-6ce8-d4b0e608d258/mzaf_6097466314280717998.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "44f8d2439831984fdc3c6be43d6c9817797cade75e294eed30e4b8fe90340836",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f7d93952407ae4db593eb97f7afb2811b8c209726f28d3ead4eeb6766445f8f6"
+      }
+    },
+    {
+      "row": {
+        "style": "post_dubstep",
+        "artist": "Christopher Lewis",
+        "song": "The Warm Up",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/8e/1c/56/8e1c56aa-8c93-576a-fc8b-78a0b8947ebc/mzaf_4703342628220873623.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music127/v4/4e/ac/ea/4eacea20-949f-29c5-c279-1f2d8080298e/191018258948.jpg/600x600bb.jpg",
+        "release_date": "2012-03-22",
+        "duration_sec": "134.325",
+        "artist_genre": "post dubstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/the-warm-up/1225760398",
+        "source_url": "https://music.apple.com/us/album/the-warm-up/1225760398?i=1225761635&uo=4",
+        "recording_id": "apple_music:1225761635",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "post_dubstep",
+        "artist": "Christopher Lewis",
+        "song": "The Warm Up",
+        "recordingUrl": "https://music.apple.com/us/album/the-warm-up/1225760398?i=1225761635&uo=4",
+        "recordingId": "apple_music:1225761635",
+        "provider": "apple_music",
+        "appleTrackId": "1225761635",
+        "releaseTitle": "Post Dubstep",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/8e/1c/56/8e1c56aa-8c93-576a-fc8b-78a0b8947ebc/mzaf_4703342628220873623.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/the-warm-up/1225760398",
+        "evidenceLabel": "Apple Music · Post Dubstep",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1225760398",
+        "appleArtistId": "5306485",
+        "applePrimaryGenre": "Dubstep",
+        "metadataUrl": "https://music.apple.com/us/album/the-warm-up/1225760398",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Christopher Lewis"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:11:25.076Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/8e/1c/56/8e1c56aa-8c93-576a-fc8b-78a0b8947ebc/mzaf_4703342628220873623.plus.aac.p.m4a",
+          "sha256": "eac8be5ac2e0150798c39084cce8b494ce4346d5e99e9729849e8c21802868c8",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a02b719134598dcd70d21b36a2b27f2bd17960f82623cf458569167d70d16e33",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2023234090231525,
+          "checkedAt": "2026-12-18T05:11:25.076Z",
+          "recordingId": "apple_music:1225761635",
+          "artist": "Christopher Lewis",
+          "song": "The Warm Up",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/8e/1c/56/8e1c56aa-8c93-576a-fc8b-78a0b8947ebc/mzaf_4703342628220873623.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "62ffd7924418c9e2d8af88711bc145f04295a0852384716643cc2e3cf3d7f130",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f7d93952407ae4db593eb97f7afb2811b8c209726f28d3ead4eeb6766445f8f6"
+      }
+    },
+    {
+      "row": {
+        "style": "post_dubstep",
+        "artist": "John Rushton",
+        "song": "Modular",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview111/v4/05/1e/db/051edbee-4cbc-88f7-618d-dd5df82d83be/mzaf_1548213618716448248.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music127/v4/4e/ac/ea/4eacea20-949f-29c5-c279-1f2d8080298e/191018258948.jpg/600x600bb.jpg",
+        "release_date": "2012-03-22",
+        "duration_sec": "143.14",
+        "artist_genre": "post dubstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/modular/1225760398",
+        "source_url": "https://music.apple.com/us/album/modular/1225760398?i=1225762022&uo=4",
+        "recording_id": "apple_music:1225762022",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "post_dubstep",
+        "artist": "John Rushton",
+        "song": "Modular",
+        "recordingUrl": "https://music.apple.com/us/album/modular/1225760398?i=1225762022&uo=4",
+        "recordingId": "apple_music:1225762022",
+        "provider": "apple_music",
+        "appleTrackId": "1225762022",
+        "releaseTitle": "Post Dubstep",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview111/v4/05/1e/db/051edbee-4cbc-88f7-618d-dd5df82d83be/mzaf_1548213618716448248.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/modular/1225760398",
+        "evidenceLabel": "Apple Music · Post Dubstep",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1225760398",
+        "appleArtistId": "594344263",
+        "applePrimaryGenre": "Dubstep",
+        "metadataUrl": "https://music.apple.com/us/album/modular/1225760398",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "John Rushton"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:11:27.295Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview111/v4/05/1e/db/051edbee-4cbc-88f7-618d-dd5df82d83be/mzaf_1548213618716448248.plus.aac.p.m4a",
+          "sha256": "112d41273e93e63911d3f12e38234dcf7ac8d53c8b5f635ee3009088c2817435",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a02b719134598dcd70d21b36a2b27f2bd17960f82623cf458569167d70d16e33",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1294037439981746,
+          "checkedAt": "2026-12-18T05:11:27.295Z",
+          "recordingId": "apple_music:1225762022",
+          "artist": "John Rushton",
+          "song": "Modular",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview111/v4/05/1e/db/051edbee-4cbc-88f7-618d-dd5df82d83be/mzaf_1548213618716448248.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "54ff9d77397d02b663f7fcc8c59703b62697c3fe9d486ef8a5f9315a7947d2c4",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f7d93952407ae4db593eb97f7afb2811b8c209726f28d3ead4eeb6766445f8f6"
+      }
+    },
+    {
+      "row": {
+        "style": "post_dubstep",
+        "artist": "Sepalcure",
+        "song": "Rumours",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/88/98/a4/8898a4a0-17cf-07c3-7557-ffcea7639996/mzaf_12194642209607599121.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/62/9d/5b/629d5bae-af13-ec4d-0465-96e4bb3ae6cb/5055317236760_Cover.jpg/600x600bb.jpg",
+        "release_date": "2013-04-22",
+        "duration_sec": "331.283",
+        "artist_genre": "post dubstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/make-you/763032886?i=763032890&uo=4",
+        "source_url": "https://music.apple.com/us/album/rumours/763032886?i=763032894&uo=4",
+        "recording_id": "apple_music:763032894",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "post_dubstep",
+        "artist": "Sepalcure",
+        "song": "Rumours",
+        "recordingUrl": "https://music.apple.com/us/album/rumours/763032886?i=763032894&uo=4",
+        "recordingId": "apple_music:763032894",
+        "provider": "apple_music",
+        "appleTrackId": "763032894",
+        "releaseTitle": "Make You - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/88/98/a4/8898a4a0-17cf-07c3-7557-ffcea7639996/mzaf_12194642209607599121.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/make-you/763032886?i=763032890&uo=4",
+        "evidenceLabel": "Make You - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "763032886",
+        "appleArtistId": "374827065",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/rumours/763032886",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sepalcure"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:28:20.070Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/88/98/a4/8898a4a0-17cf-07c3-7557-ffcea7639996/mzaf_12194642209607599121.plus.aac.p.m4a",
+          "sha256": "73db0db28bde5b27f76b09962c2cf2ce6140a99be8dc09e5c8959b9a4105fe1e",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8215f825c2885e8046947974c843ab687fe56f5fb0248573103ea490642aecd4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2187467240003036,
+          "checkedAt": "2026-12-18T04:28:20.070Z",
+          "recordingId": "apple_music:763032894",
+          "artist": "Sepalcure",
+          "song": "Rumours",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/88/98/a4/8898a4a0-17cf-07c3-7557-ffcea7639996/mzaf_12194642209607599121.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6ac6c9c6ba45b7b64b38020a14f0f4919f1addbf5cae1179ed16934de7108c2c",
+          "playbackRate": 2
+        },
+        "metadataSha256": "dd464bcf83556d6d6f91ba23006f55c599ece7e00ad565e142c125d9e5ca463c",
+        "anchorRecordingId": "apple_music:763032890",
+        "anchorArtistName": "Sepalcure",
+        "anchorTrackName": "Make You"
+      }
+    },
+    {
+      "row": {
+        "style": "post_dubstep",
+        "artist": "Djrum",
+        "song": "Honey",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c5/47/8f/c5478f6a-59e7-6269-f653-7e58176992b2/mzaf_2166036317428891222.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/22/25/ca/2225cae6-18c5-1d7e-5b54-8a531bbebd40/cover.jpg/600x600bb.jpg",
+        "release_date": "2013-04-22",
+        "duration_sec": "298.028",
+        "artist_genre": "post dubstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/arcana-do-i-need-you/910606486?i=910606575&uo=4",
+        "source_url": "https://music.apple.com/us/album/honey/910606486?i=910606578&uo=4",
+        "recording_id": "apple_music:910606578",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "post_dubstep",
+        "artist": "Djrum",
+        "song": "Honey",
+        "recordingUrl": "https://music.apple.com/us/album/honey/910606486?i=910606578&uo=4",
+        "recordingId": "apple_music:910606578",
+        "provider": "apple_music",
+        "appleTrackId": "910606578",
+        "releaseTitle": "Seven Lies",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c5/47/8f/c5478f6a-59e7-6269-f653-7e58176992b2/mzaf_2166036317428891222.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/arcana-do-i-need-you/910606486?i=910606575&uo=4",
+        "evidenceLabel": "Seven Lies",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "910606486",
+        "appleArtistId": "457834696",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/honey/910606486",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Djrum"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:28:20.066Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c5/47/8f/c5478f6a-59e7-6269-f653-7e58176992b2/mzaf_2166036317428891222.plus.aac.p.m4a",
+          "sha256": "66b8c38f34c63de722a794cd6bde766d4af63fe04c7c9eafd92c7be74d13be5f",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000907,
+            "pcmBytes": 5296256
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ac768795d583184f9fb4769038e023d7656899d5456bade75ea36ee990b1e263",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.188381462664716,
+          "checkedAt": "2026-12-18T04:28:20.066Z",
+          "recordingId": "apple_music:910606578",
+          "artist": "Djrum",
+          "song": "Honey",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c5/47/8f/c5478f6a-59e7-6269-f653-7e58176992b2/mzaf_2166036317428891222.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e41da7608ade158b061ac62a5a2b2c8126d94d0d53525a024830b48809c6179e",
+          "playbackRate": 2
+        },
+        "metadataSha256": "cfd6893a069652f981daa0e39fab529caa860063ffef3fe37931d87bd2c02005",
+        "anchorRecordingId": "apple_music:910606575",
+        "anchorArtistName": "Djrum",
+        "anchorTrackName": "Arcana (Do I Need You)"
+      }
+    },
+    {
+      "row": {
+        "style": "post_dubstep",
+        "artist": "Djrum",
+        "song": "Thank You",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0c/56/f0/0c56f000-a4a3-71a1-9dd7-c218bf67ac7b/mzaf_14077211197397708591.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/22/25/ca/2225cae6-18c5-1d7e-5b54-8a531bbebd40/cover.jpg/600x600bb.jpg",
+        "release_date": "2013-04-22",
+        "duration_sec": "410.182",
+        "artist_genre": "post dubstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/arcana-do-i-need-you/910606486?i=910606575&uo=4",
+        "source_url": "https://music.apple.com/us/album/thank-you/910606486?i=910606585&uo=4",
+        "recording_id": "apple_music:910606585",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "post_dubstep",
+        "artist": "Djrum",
+        "song": "Thank You",
+        "recordingUrl": "https://music.apple.com/us/album/thank-you/910606486?i=910606585&uo=4",
+        "recordingId": "apple_music:910606585",
+        "provider": "apple_music",
+        "appleTrackId": "910606585",
+        "releaseTitle": "Seven Lies",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0c/56/f0/0c56f000-a4a3-71a1-9dd7-c218bf67ac7b/mzaf_14077211197397708591.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/arcana-do-i-need-you/910606486?i=910606575&uo=4",
+        "evidenceLabel": "Seven Lies",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "910606486",
+        "appleArtistId": "457834696",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/thank-you/910606486",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Djrum"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:44.819Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0c/56/f0/0c56f000-a4a3-71a1-9dd7-c218bf67ac7b/mzaf_14077211197397708591.plus.aac.p.m4a",
+          "sha256": "511d6884a17c1f5ae8158c7d87c0ae9f6b352816b865a287179e90c556bbc095",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000907,
+            "pcmBytes": 10584320
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ac768795d583184f9fb4769038e023d7656899d5456bade75ea36ee990b1e263",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2757251870268145,
+          "checkedAt": "2026-12-18T04:59:44.819Z",
+          "recordingId": "apple_music:910606585",
+          "artist": "Djrum",
+          "song": "Thank You",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0c/56/f0/0c56f000-a4a3-71a1-9dd7-c218bf67ac7b/mzaf_14077211197397708591.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5b48ef5d447f8a24fd4a7ed4042627a888e8e52385dc85878d0f96ac25b8241b",
+          "playbackRate": 3
         },
         "metadataSha256": "cfd6893a069652f981daa0e39fab529caa860063ffef3fe37931d87bd2c02005",
         "anchorRecordingId": "apple_music:910606575",

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "uk_hardcore",
-  "checkedAt": "2026-12-18T03:26:33.827Z",
+  "checkedAt": "2026-12-18T05:14:52.547Z",
   "records": [
     {
       "row": {
@@ -1964,6 +1964,745 @@
         "anchorRecordingId": "apple_music:1844787566",
         "anchorArtistName": "Meram1n",
         "anchorTrackName": "Time to Change"
+      }
+    },
+    {
+      "row": {
+        "style": "uk_hardcore",
+        "artist": "Styles & Breeze",
+        "song": "Slide Away",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6d/c8/4e/6dc84e6f-99f4-ff5e-d4bf-ec45e18cbefd/mzaf_4047964423036585099.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f4/88/c1/f488c1a2-d15b-2ac1-d155-a87bb1c31fd8/05037128089018.rgb.jpg/600x600bb.jpg",
+        "release_date": "2008-06-16",
+        "duration_sec": "269.533",
+        "artist_genre": "uk hardcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/playlist/clubland-hardcore/pl.bf32203090b1413ea57de33fa2b375f6",
+        "source_url": "https://music.apple.com/us/album/slide-away/1426682480?i=1426683044&uo=4",
+        "recording_id": "apple_music:1426683044",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "uk_hardcore",
+        "artist": "Styles & Breeze",
+        "song": "Slide Away",
+        "recordingUrl": "https://music.apple.com/us/album/slide-away/1426682480?i=1426683044&uo=4",
+        "recordingId": "apple_music:1426683044",
+        "provider": "apple_music",
+        "appleTrackId": "1426683044",
+        "releaseTitle": "Skydivin'",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6d/c8/4e/6dc84e6f-99f4-ff5e-d4bf-ec45e18cbefd/mzaf_4047964423036585099.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/playlist/clubland-hardcore/pl.bf32203090b1413ea57de33fa2b375f6",
+        "evidenceLabel": "Clubland · Clubland Hardcore · Slide Away",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1426682480",
+        "appleArtistId": "68549499",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/slide-away/1426682480",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Styles & Breeze"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:19.194Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6d/c8/4e/6dc84e6f-99f4-ff5e-d4bf-ec45e18cbefd/mzaf_4047964423036585099.plus.aac.p.m4a",
+          "sha256": "e24dc54bbc630f24bc8c72aa335db6046eb0b413e34fd48c8d36dd596bc92f85",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "afe0f956e16488e6df52e19de876fea8d3ab2355b64992932a1266a8f8e9cd7b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2962425350017193,
+          "checkedAt": "2026-12-18T05:01:19.194Z",
+          "recordingId": "apple_music:1426683044",
+          "artist": "Styles & Breeze",
+          "song": "Slide Away",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6d/c8/4e/6dc84e6f-99f4-ff5e-d4bf-ec45e18cbefd/mzaf_4047964423036585099.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "155a55da59404737e094fbd3020542e9b9208c55f5f3ded3e05d62b52c62061b",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7d1043210de5611a4767eab6998547656f28583b691adab9fcb2adda3b366d32",
+        "playlist": {
+          "name": "Clubland Hardcore",
+          "position": 24,
+          "url": "https://music.apple.com/gb/song/slide-away/1426683044",
+          "observedAt": "2026-12-18T04:30:39.298Z",
+          "sha256": "0fa5658f60e217fafabe61da6728c1db7ce3d7fc31f30b0cfd48e36fe68b8579"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "uk_hardcore",
+        "artist": "DJ Omnimaga",
+        "song": "Trance of Time",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/ae/b9/0f/aeb90ffe-8aea-432b-80e0-045247d85f8e/mzaf_39545005667702275.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/22/e2/bc/22e2bc3b-ae63-cab0-e24f-8254b36e7ae6/209d737c-f221-4833-a790-30d8a81f03a4.jpg/600x600bb.jpg",
+        "release_date": "2012-11-07",
+        "duration_sec": "197.381",
+        "artist_genre": "uk hardcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/in-uk-hardcore-we-trust/1451523142?i=1451523145&uo=4",
+        "source_url": "https://music.apple.com/us/album/trance-of-time/1451523142?i=1451523240&uo=4",
+        "recording_id": "apple_music:1451523240",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "uk_hardcore",
+        "artist": "DJ Omnimaga",
+        "song": "Trance of Time",
+        "recordingUrl": "https://music.apple.com/us/album/trance-of-time/1451523142?i=1451523240&uo=4",
+        "recordingId": "apple_music:1451523240",
+        "provider": "apple_music",
+        "appleTrackId": "1451523240",
+        "releaseTitle": "In UK Hardcore and Dance we Trust",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/ae/b9/0f/aeb90ffe-8aea-432b-80e0-045247d85f8e/mzaf_39545005667702275.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/in-uk-hardcore-we-trust/1451523142?i=1451523145&uo=4",
+        "evidenceLabel": "In UK Hardcore and Dance we Trust",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1451523142",
+        "appleArtistId": "494255161",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/trance-of-time/1451523142",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Omnimaga"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:56:30.804Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/ae/b9/0f/aeb90ffe-8aea-432b-80e0-045247d85f8e/mzaf_39545005667702275.plus.aac.p.m4a",
+          "sha256": "e7c654887e3683a385b9a2f3f2e2e9206fdd66f33b6cf4ca7cfccc0f15c59230",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "15af12efbbbf1efaec70a6f6a5a0960af62c062bc80b21a0ca6f088abcf85447",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.268423181991934,
+          "checkedAt": "2026-12-18T04:56:30.804Z",
+          "recordingId": "apple_music:1451523240",
+          "artist": "DJ Omnimaga",
+          "song": "Trance of Time",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/ae/b9/0f/aeb90ffe-8aea-432b-80e0-045247d85f8e/mzaf_39545005667702275.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "971a9a165b3a1d90cbd44b22330f82425c7b36b7dc65602793d1be1aa9981937",
+          "playbackRate": 3
+        },
+        "metadataSha256": "b749bd0d800ec37934827e98591cbec8dff7855167195a3cde89267e5a1644a8",
+        "anchorRecordingId": "apple_music:1451523145",
+        "anchorArtistName": "DJ Omnimaga",
+        "anchorTrackName": "In UK Hardcore we Trust"
+      }
+    },
+    {
+      "row": {
+        "style": "uk_hardcore",
+        "artist": "DJ Omnimaga",
+        "song": "Magic Hardcore",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/a6/15/ab/a615ab56-18ce-276a-edd5-bbd024c67d0f/mzaf_7379886356674286621.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/22/e2/bc/22e2bc3b-ae63-cab0-e24f-8254b36e7ae6/209d737c-f221-4833-a790-30d8a81f03a4.jpg/600x600bb.jpg",
+        "release_date": "2012-04-23",
+        "duration_sec": "327.715",
+        "artist_genre": "uk hardcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/in-uk-hardcore-we-trust/1451523142?i=1451523145&uo=4",
+        "source_url": "https://music.apple.com/us/album/magic-hardcore/1451523142?i=1451523241&uo=4",
+        "recording_id": "apple_music:1451523241",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "uk_hardcore",
+        "artist": "DJ Omnimaga",
+        "song": "Magic Hardcore",
+        "recordingUrl": "https://music.apple.com/us/album/magic-hardcore/1451523142?i=1451523241&uo=4",
+        "recordingId": "apple_music:1451523241",
+        "provider": "apple_music",
+        "appleTrackId": "1451523241",
+        "releaseTitle": "In UK Hardcore and Dance we Trust",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/a6/15/ab/a615ab56-18ce-276a-edd5-bbd024c67d0f/mzaf_7379886356674286621.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/in-uk-hardcore-we-trust/1451523142?i=1451523145&uo=4",
+        "evidenceLabel": "In UK Hardcore and Dance we Trust",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1451523142",
+        "appleArtistId": "494255161",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/magic-hardcore/1451523142",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Omnimaga"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:41.103Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/a6/15/ab/a615ab56-18ce-276a-edd5-bbd024c67d0f/mzaf_7379886356674286621.plus.aac.p.m4a",
+          "sha256": "be1a6584222f4d91ebf0e1172e8d14cff458073596fea5f556f589dfee9b8c18",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "15af12efbbbf1efaec70a6f6a5a0960af62c062bc80b21a0ca6f088abcf85447",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3456434809992914,
+          "checkedAt": "2026-12-18T05:01:41.103Z",
+          "recordingId": "apple_music:1451523241",
+          "artist": "DJ Omnimaga",
+          "song": "Magic Hardcore",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/a6/15/ab/a615ab56-18ce-276a-edd5-bbd024c67d0f/mzaf_7379886356674286621.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "91c9f534d159f00273bd2961dfb403cb52e349c9b1d5e6f5da75a308d63a1e84",
+          "playbackRate": 3
+        },
+        "metadataSha256": "b749bd0d800ec37934827e98591cbec8dff7855167195a3cde89267e5a1644a8",
+        "anchorRecordingId": "apple_music:1451523145",
+        "anchorArtistName": "DJ Omnimaga",
+        "anchorTrackName": "In UK Hardcore we Trust"
+      }
+    },
+    {
+      "row": {
+        "style": "uk_hardcore",
+        "artist": "DJ Omnimaga",
+        "song": "The Most Relaxing Song Ever",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/23/9f/6b/239f6b12-e770-16da-a51f-6c1d9e3ef124/mzaf_5071603691156033504.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/22/e2/bc/22e2bc3b-ae63-cab0-e24f-8254b36e7ae6/209d737c-f221-4833-a790-30d8a81f03a4.jpg/600x600bb.jpg",
+        "release_date": "2019-02-04",
+        "duration_sec": "277.211",
+        "artist_genre": "uk hardcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/in-uk-hardcore-we-trust/1451523142?i=1451523145&uo=4",
+        "source_url": "https://music.apple.com/us/album/the-most-relaxing-song-ever/1451523142?i=1451523248&uo=4",
+        "recording_id": "apple_music:1451523248",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "uk_hardcore",
+        "artist": "DJ Omnimaga",
+        "song": "The Most Relaxing Song Ever",
+        "recordingUrl": "https://music.apple.com/us/album/the-most-relaxing-song-ever/1451523142?i=1451523248&uo=4",
+        "recordingId": "apple_music:1451523248",
+        "provider": "apple_music",
+        "appleTrackId": "1451523248",
+        "releaseTitle": "In UK Hardcore and Dance we Trust",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/23/9f/6b/239f6b12-e770-16da-a51f-6c1d9e3ef124/mzaf_5071603691156033504.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/in-uk-hardcore-we-trust/1451523142?i=1451523145&uo=4",
+        "evidenceLabel": "In UK Hardcore and Dance we Trust",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1451523142",
+        "appleArtistId": "494255161",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/the-most-relaxing-song-ever/1451523142",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Omnimaga"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:47.205Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/23/9f/6b/239f6b12-e770-16da-a51f-6c1d9e3ef124/mzaf_5071603691156033504.plus.aac.p.m4a",
+          "sha256": "fb62d23fa062c7bb73980900ecb909508ff3e53963f450fa0671d6e8b2d3933e",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "15af12efbbbf1efaec70a6f6a5a0960af62c062bc80b21a0ca6f088abcf85447",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.337682451985764,
+          "checkedAt": "2026-12-18T05:05:47.205Z",
+          "recordingId": "apple_music:1451523248",
+          "artist": "DJ Omnimaga",
+          "song": "The Most Relaxing Song Ever",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/23/9f/6b/239f6b12-e770-16da-a51f-6c1d9e3ef124/mzaf_5071603691156033504.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6bad614a3e30bb93c310836b1505ef4f7e6db1109a6d08e067502c45a183c733",
+          "playbackRate": 3
+        },
+        "metadataSha256": "b749bd0d800ec37934827e98591cbec8dff7855167195a3cde89267e5a1644a8",
+        "anchorRecordingId": "apple_music:1451523145",
+        "anchorArtistName": "DJ Omnimaga",
+        "anchorTrackName": "In UK Hardcore we Trust"
+      }
+    },
+    {
+      "row": {
+        "style": "uk_hardcore",
+        "artist": "DJ Omnimaga",
+        "song": "The Last Hurrah of Omnidance",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/ed/f6/d1/edf6d1c3-cf7a-145f-8adb-531c7ddc4813/mzaf_1008393535434119800.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/22/e2/bc/22e2bc3b-ae63-cab0-e24f-8254b36e7ae6/209d737c-f221-4833-a790-30d8a81f03a4.jpg/600x600bb.jpg",
+        "release_date": "2012-11-07",
+        "duration_sec": "166.568",
+        "artist_genre": "uk hardcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/in-uk-hardcore-we-trust/1451523142?i=1451523145&uo=4",
+        "source_url": "https://music.apple.com/us/album/the-last-hurrah-of-omnidance/1451523142?i=1451523250&uo=4",
+        "recording_id": "apple_music:1451523250",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "uk_hardcore",
+        "artist": "DJ Omnimaga",
+        "song": "The Last Hurrah of Omnidance",
+        "recordingUrl": "https://music.apple.com/us/album/the-last-hurrah-of-omnidance/1451523142?i=1451523250&uo=4",
+        "recordingId": "apple_music:1451523250",
+        "provider": "apple_music",
+        "appleTrackId": "1451523250",
+        "releaseTitle": "In UK Hardcore and Dance we Trust",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/ed/f6/d1/edf6d1c3-cf7a-145f-8adb-531c7ddc4813/mzaf_1008393535434119800.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/in-uk-hardcore-we-trust/1451523142?i=1451523145&uo=4",
+        "evidenceLabel": "In UK Hardcore and Dance we Trust",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1451523142",
+        "appleArtistId": "494255161",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/the-last-hurrah-of-omnidance/1451523142",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Omnimaga"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:09:32.574Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/ed/f6/d1/edf6d1c3-cf7a-145f-8adb-531c7ddc4813/mzaf_1008393535434119800.plus.aac.p.m4a",
+          "sha256": "9ba55ffdc4f696a727aba47b3e76557ec1114caf2f3a19a43c2d9a56f6f4595c",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "15af12efbbbf1efaec70a6f6a5a0960af62c062bc80b21a0ca6f088abcf85447",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3828848570353585,
+          "checkedAt": "2026-12-18T05:09:32.574Z",
+          "recordingId": "apple_music:1451523250",
+          "artist": "DJ Omnimaga",
+          "song": "The Last Hurrah of Omnidance",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/ed/f6/d1/edf6d1c3-cf7a-145f-8adb-531c7ddc4813/mzaf_1008393535434119800.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3fb67255b350e27a0d36bd36b0aa203b6c78673d5679029192d601699a382c7c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "b749bd0d800ec37934827e98591cbec8dff7855167195a3cde89267e5a1644a8",
+        "anchorRecordingId": "apple_music:1451523145",
+        "anchorArtistName": "DJ Omnimaga",
+        "anchorTrackName": "In UK Hardcore we Trust"
+      }
+    },
+    {
+      "row": {
+        "style": "uk_hardcore",
+        "artist": "Axe Gabba Murda Mob",
+        "song": "Zero Empathy",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a7/1e/7f/a71e7fbc-68d2-0093-d588-ebe6a11eb5ff/mzaf_3002145349186283940.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d2/0b/a1/d20ba1e5-e957-6859-b94d-386769b65aef/8721056918164.png/600x600bb.jpg",
+        "release_date": "2024-04-05",
+        "duration_sec": "318.439",
+        "artist_genre": "uk hardcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/zero-empathy/1740094419",
+        "source_url": "https://music.apple.com/us/album/zero-empathy/1740094419?i=1740094425&uo=4",
+        "recording_id": "apple_music:1740094425",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "uk_hardcore",
+        "artist": "Axe Gabba Murda Mob",
+        "song": "Zero Empathy",
+        "recordingUrl": "https://music.apple.com/us/album/zero-empathy/1740094419?i=1740094425&uo=4",
+        "recordingId": "apple_music:1740094425",
+        "provider": "apple_music",
+        "appleTrackId": "1740094425",
+        "releaseTitle": "Worst of Uk Hardcore Vol.3",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a7/1e/7f/a71e7fbc-68d2-0093-d588-ebe6a11eb5ff/mzaf_3002145349186283940.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/zero-empathy/1740094419",
+        "evidenceLabel": "Apple Music · Worst of Uk Hardcore Vol.3",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1740094419",
+        "appleArtistId": "1540183305",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/zero-empathy/1740094419",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Axe Gabba Murda Mob"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:14:50.717Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a7/1e/7f/a71e7fbc-68d2-0093-d588-ebe6a11eb5ff/mzaf_3002145349186283940.plus.aac.p.m4a",
+          "sha256": "96903333fc159d66bf6f85ea2fa410ececcf06e4c3883234c4dfd4e36f9fda79",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "acf0d1cfd995711b3e82e34c9773c51f54fecf81c06c1440746e0ef7f80ce83b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2243685450004165,
+          "checkedAt": "2026-12-18T05:14:50.717Z",
+          "recordingId": "apple_music:1740094425",
+          "artist": "Axe Gabba Murda Mob",
+          "song": "Zero Empathy",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a7/1e/7f/a71e7fbc-68d2-0093-d588-ebe6a11eb5ff/mzaf_3002145349186283940.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ef8d59ae4378bbcde977092d8e45b6c99b35ad8655d98205943ba224d23affa2",
+          "playbackRate": 3
+        },
+        "metadataSha256": "70610b7436f61ce227c67358767565b0ebc6f30873bf7780260aee2c3c50a120"
+      }
+    },
+    {
+      "row": {
+        "style": "uk_hardcore",
+        "artist": "The DJ Producer",
+        "song": "Can't F**k with Me",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9d/ce/cb/9dcecb29-0e1a-4803-476f-89d41318a8e9/mzaf_5655407188783847444.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d2/0b/a1/d20ba1e5-e957-6859-b94d-386769b65aef/8721056918164.png/600x600bb.jpg",
+        "release_date": "2020-07-31",
+        "duration_sec": "338.286",
+        "artist_genre": "uk hardcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/cant-f-k-with-me/1740094419",
+        "source_url": "https://music.apple.com/us/album/cant-f-k-with-me/1740094419?i=1740094730&uo=4",
+        "recording_id": "apple_music:1740094730",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "uk_hardcore",
+        "artist": "The DJ Producer",
+        "song": "Can't F**k with Me",
+        "recordingUrl": "https://music.apple.com/us/album/cant-f-k-with-me/1740094419?i=1740094730&uo=4",
+        "recordingId": "apple_music:1740094730",
+        "provider": "apple_music",
+        "appleTrackId": "1740094730",
+        "releaseTitle": "Worst of Uk Hardcore Vol.3",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9d/ce/cb/9dcecb29-0e1a-4803-476f-89d41318a8e9/mzaf_5655407188783847444.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/cant-f-k-with-me/1740094419",
+        "evidenceLabel": "Apple Music · Worst of Uk Hardcore Vol.3",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1740094419",
+        "appleArtistId": "73659025",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/cant-f-k-with-me/1740094419",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "The DJ Producer"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:14:51.580Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9d/ce/cb/9dcecb29-0e1a-4803-476f-89d41318a8e9/mzaf_5655407188783847444.plus.aac.p.m4a",
+          "sha256": "a21d4c2497f1cb4ae7c0f70cb8133f7ac1fa9215a3079d5f56c455fc1f6294f1",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.018866,
+            "pcmBytes": 10590656
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "acf0d1cfd995711b3e82e34c9773c51f54fecf81c06c1440746e0ef7f80ce83b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.257922552016068,
+          "checkedAt": "2026-12-18T05:14:51.580Z",
+          "recordingId": "apple_music:1740094730",
+          "artist": "The DJ Producer",
+          "song": "Can't F**k with Me",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9d/ce/cb/9dcecb29-0e1a-4803-476f-89d41318a8e9/mzaf_5655407188783847444.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "03b974e614b5cf45f4a6d59dec29850dce9d6c46948635177499922297591ead",
+          "playbackRate": 3
+        },
+        "metadataSha256": "70610b7436f61ce227c67358767565b0ebc6f30873bf7780260aee2c3c50a120"
+      }
+    },
+    {
+      "row": {
+        "style": "uk_hardcore",
+        "artist": "Bryan Fury",
+        "song": "Lethal Drilla",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fa/3b/8b/fa3b8b4b-3729-77b3-fa25-65c44619b7d4/mzaf_13990850655694386989.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d2/0b/a1/d20ba1e5-e957-6859-b94d-386769b65aef/8721056918164.png/600x600bb.jpg",
+        "release_date": "2019-05-10",
+        "duration_sec": "246.857",
+        "artist_genre": "uk hardcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/lethal-drilla/1740094419",
+        "source_url": "https://music.apple.com/us/album/lethal-drilla/1740094419?i=1740094731&uo=4",
+        "recording_id": "apple_music:1740094731",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "uk_hardcore",
+        "artist": "Bryan Fury",
+        "song": "Lethal Drilla",
+        "recordingUrl": "https://music.apple.com/us/album/lethal-drilla/1740094419?i=1740094731&uo=4",
+        "recordingId": "apple_music:1740094731",
+        "provider": "apple_music",
+        "appleTrackId": "1740094731",
+        "releaseTitle": "Worst of Uk Hardcore Vol.3",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fa/3b/8b/fa3b8b4b-3729-77b3-fa25-65c44619b7d4/mzaf_13990850655694386989.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/lethal-drilla/1740094419",
+        "evidenceLabel": "Apple Music · Worst of Uk Hardcore Vol.3",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1740094419",
+        "appleArtistId": "204020589",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/lethal-drilla/1740094419",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Bryan Fury"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:14:52.547Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fa/3b/8b/fa3b8b4b-3729-77b3-fa25-65c44619b7d4/mzaf_13990850655694386989.plus.aac.p.m4a",
+          "sha256": "1d7587ed838ee5daf2d853550bf7170a436494501463a296bc4fa98b2f53a857",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "acf0d1cfd995711b3e82e34c9773c51f54fecf81c06c1440746e0ef7f80ce83b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.345122069006349,
+          "checkedAt": "2026-12-18T05:14:52.547Z",
+          "recordingId": "apple_music:1740094731",
+          "artist": "Bryan Fury",
+          "song": "Lethal Drilla",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fa/3b/8b/fa3b8b4b-3729-77b3-fa25-65c44619b7d4/mzaf_13990850655694386989.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d703977ae8d2ede5730562232b6cabb9d9ea8398a3ed19f336137c0455dfef0c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "70610b7436f61ce227c67358767565b0ebc6f30873bf7780260aee2c3c50a120"
       }
     }
   ],

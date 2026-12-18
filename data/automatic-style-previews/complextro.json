@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "complextro",
-  "checkedAt": "2026-12-18T03:24:36.877Z",
+  "checkedAt": "2026-12-18T05:15:00.227Z",
   "records": [
     {
       "row": {
@@ -1463,6 +1463,2853 @@
         "anchorRecordingId": "apple_music:6817138383",
         "anchorArtistName": "clwdy",
         "anchorTrackName": "dreamer"
+      }
+    },
+    {
+      "row": {
+        "style": "complextro",
+        "artist": "Mord Fustang",
+        "song": "I Will Always Miss You",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/3e/6f/cc/3e6fcc73-eacd-144d-cda4-32f9192a9a53/mzaf_5675267887059746166.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/70/8b/aa/708baa16-4481-fd87-b3c9-4cfc2376059c/artwork.jpg/600x600bb.jpg",
+        "release_date": "2018-10-05",
+        "duration_sec": "299.0",
+        "artist_genre": "complextro",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/diamonds/1434632720?i=1434632724&uo=4",
+        "source_url": "https://music.apple.com/us/album/i-will-always-miss-you/1434632720?i=1434632723&uo=4",
+        "recording_id": "apple_music:1434632723",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "complextro",
+        "artist": "Mord Fustang",
+        "song": "I Will Always Miss You",
+        "recordingUrl": "https://music.apple.com/us/album/i-will-always-miss-you/1434632720?i=1434632723&uo=4",
+        "recordingId": "apple_music:1434632723",
+        "provider": "apple_music",
+        "appleTrackId": "1434632723",
+        "releaseTitle": "Diamonds",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/3e/6f/cc/3e6fcc73-eacd-144d-cda4-32f9192a9a53/mzaf_5675267887059746166.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/diamonds/1434632720?i=1434632724&uo=4",
+        "evidenceLabel": "Diamonds",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1434632720",
+        "appleArtistId": "426559393",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/i-will-always-miss-you/1434632720",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Mord Fustang"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:27:31.744Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/3e/6f/cc/3e6fcc73-eacd-144d-cda4-32f9192a9a53/mzaf_5675267887059746166.plus.aac.p.m4a",
+          "sha256": "b74ebaeda31021a09e7b945e739514850464e7bc4d0ff0066fde603f41898060",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "493ca06483b34e93c23b86a9c9a4b1cf164869df3c14b3185390dd017c89f0b6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1866589906892973,
+          "checkedAt": "2026-12-18T04:27:31.744Z",
+          "recordingId": "apple_music:1434632723",
+          "artist": "Mord Fustang",
+          "song": "I Will Always Miss You",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/3e/6f/cc/3e6fcc73-eacd-144d-cda4-32f9192a9a53/mzaf_5675267887059746166.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "475ffba51be0406667fc772c5f26aa5d7fcf95d9e77ef40a5b144066b14c6edf",
+          "playbackRate": 2
+        },
+        "metadataSha256": "2a7444498096f7712723bdd690d806cbd721abcf6133c91d21734b4f674702f9",
+        "anchorRecordingId": "apple_music:1434632724",
+        "anchorArtistName": "Mord Fustang",
+        "anchorTrackName": "Diamonds"
+      }
+    },
+    {
+      "row": {
+        "style": "complextro",
+        "artist": "Mord Fustang",
+        "song": "Mirai",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e2/b4/68/e2b46839-cdc5-32e4-d037-fc94b22e4d50/mzaf_9458366958676616222.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/70/8b/aa/708baa16-4481-fd87-b3c9-4cfc2376059c/artwork.jpg/600x600bb.jpg",
+        "release_date": "2016-03-25",
+        "duration_sec": "197.387",
+        "artist_genre": "complextro",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/diamonds/1434632720?i=1434632724&uo=4",
+        "source_url": "https://music.apple.com/us/album/mirai/1434632720?i=1434632725&uo=4",
+        "recording_id": "apple_music:1434632725",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "complextro",
+        "artist": "Mord Fustang",
+        "song": "Mirai",
+        "recordingUrl": "https://music.apple.com/us/album/mirai/1434632720?i=1434632725&uo=4",
+        "recordingId": "apple_music:1434632725",
+        "provider": "apple_music",
+        "appleTrackId": "1434632725",
+        "releaseTitle": "Diamonds",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e2/b4/68/e2b46839-cdc5-32e4-d037-fc94b22e4d50/mzaf_9458366958676616222.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/diamonds/1434632720?i=1434632724&uo=4",
+        "evidenceLabel": "Diamonds",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1434632720",
+        "appleArtistId": "426559393",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/mirai/1434632720",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Mord Fustang"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:28.417Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e2/b4/68/e2b46839-cdc5-32e4-d037-fc94b22e4d50/mzaf_9458366958676616222.plus.aac.p.m4a",
+          "sha256": "df4482be2875bd87d1496d8693aa434d76ad60ac95da865497704c40b5438ab4",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "493ca06483b34e93c23b86a9c9a4b1cf164869df3c14b3185390dd017c89f0b6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2152916350081715,
+          "checkedAt": "2026-12-18T04:59:28.417Z",
+          "recordingId": "apple_music:1434632725",
+          "artist": "Mord Fustang",
+          "song": "Mirai",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e2/b4/68/e2b46839-cdc5-32e4-d037-fc94b22e4d50/mzaf_9458366958676616222.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "efab293aea67926a6877aaca7d009154b960e9a9f3459eb5be514ebe0b362735",
+          "playbackRate": 3
+        },
+        "metadataSha256": "2a7444498096f7712723bdd690d806cbd721abcf6133c91d21734b4f674702f9",
+        "anchorRecordingId": "apple_music:1434632724",
+        "anchorArtistName": "Mord Fustang",
+        "anchorTrackName": "Diamonds"
+      }
+    },
+    {
+      "row": {
+        "style": "complextro",
+        "artist": "Mord Fustang",
+        "song": "Empty Room",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/5c/8e/d6/5c8ed6f4-3a24-44f6-571a-655b6d226b6e/mzaf_13221500415654791647.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/70/8b/aa/708baa16-4481-fd87-b3c9-4cfc2376059c/artwork.jpg/600x600bb.jpg",
+        "release_date": "2018-06-11",
+        "duration_sec": "193.125",
+        "artist_genre": "complextro",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/diamonds/1434632720?i=1434632724&uo=4",
+        "source_url": "https://music.apple.com/us/album/empty-room/1434632720?i=1434632728&uo=4",
+        "recording_id": "apple_music:1434632728",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "complextro",
+        "artist": "Mord Fustang",
+        "song": "Empty Room",
+        "recordingUrl": "https://music.apple.com/us/album/empty-room/1434632720?i=1434632728&uo=4",
+        "recordingId": "apple_music:1434632728",
+        "provider": "apple_music",
+        "appleTrackId": "1434632728",
+        "releaseTitle": "Diamonds",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/5c/8e/d6/5c8ed6f4-3a24-44f6-571a-655b6d226b6e/mzaf_13221500415654791647.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/diamonds/1434632720?i=1434632724&uo=4",
+        "evidenceLabel": "Diamonds",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1434632720",
+        "appleArtistId": "426559393",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/empty-room/1434632720",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Mord Fustang"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:03:15.160Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/5c/8e/d6/5c8ed6f4-3a24-44f6-571a-655b6d226b6e/mzaf_13221500415654791647.plus.aac.p.m4a",
+          "sha256": "23d47a940cf9b4e88759794d605edb4d5bdc105b2f1be5ac223a60709bdeeb19",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "493ca06483b34e93c23b86a9c9a4b1cf164869df3c14b3185390dd017c89f0b6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.245422701993221,
+          "checkedAt": "2026-12-18T05:03:15.160Z",
+          "recordingId": "apple_music:1434632728",
+          "artist": "Mord Fustang",
+          "song": "Empty Room",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/5c/8e/d6/5c8ed6f4-3a24-44f6-571a-655b6d226b6e/mzaf_13221500415654791647.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e5e3cc10752a04d220bb5f918fbfdf8032a20bad8fd1de3928d6727b1d93db11",
+          "playbackRate": 3
+        },
+        "metadataSha256": "2a7444498096f7712723bdd690d806cbd721abcf6133c91d21734b4f674702f9",
+        "anchorRecordingId": "apple_music:1434632724",
+        "anchorArtistName": "Mord Fustang",
+        "anchorTrackName": "Diamonds"
+      }
+    },
+    {
+      "row": {
+        "style": "complextro",
+        "artist": "Mord Fustang",
+        "song": "Wait 4 Me",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/bf/3a/c9/bf3ac93c-7cc4-a51d-659a-b352b1f07020/mzaf_6540480242947319484.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/70/8b/aa/708baa16-4481-fd87-b3c9-4cfc2376059c/artwork.jpg/600x600bb.jpg",
+        "release_date": "2016-03-25",
+        "duration_sec": "275.625",
+        "artist_genre": "complextro",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/diamonds/1434632720?i=1434632724&uo=4",
+        "source_url": "https://music.apple.com/gb/album/wait-4-me/1434632720?i=1434632729&uo=4",
+        "recording_id": "apple_music:1434632729",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "complextro",
+        "artist": "Mord Fustang",
+        "song": "Wait 4 Me",
+        "recordingUrl": "https://music.apple.com/gb/album/wait-4-me/1434632720?i=1434632729&uo=4",
+        "recordingId": "apple_music:1434632729",
+        "provider": "apple_music",
+        "appleTrackId": "1434632729",
+        "releaseTitle": "Diamonds",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/bf/3a/c9/bf3ac93c-7cc4-a51d-659a-b352b1f07020/mzaf_6540480242947319484.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/diamonds/1434632720?i=1434632724&uo=4",
+        "evidenceLabel": "Diamonds",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1434632720",
+        "appleArtistId": "426559393",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/wait-4-me/1434632720",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Mord Fustang"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:07:07.992Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/bf/3a/c9/bf3ac93c-7cc4-a51d-659a-b352b1f07020/mzaf_6540480242947319484.plus.aac.p.m4a",
+          "sha256": "41f30388e3952b04b33b43f03099566c646b3ef423bacc815de5cff9f5349355",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "493ca06483b34e93c23b86a9c9a4b1cf164869df3c14b3185390dd017c89f0b6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.368959618011326,
+          "checkedAt": "2026-12-18T05:07:07.992Z",
+          "recordingId": "apple_music:1434632729",
+          "artist": "Mord Fustang",
+          "song": "Wait 4 Me",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/bf/3a/c9/bf3ac93c-7cc4-a51d-659a-b352b1f07020/mzaf_6540480242947319484.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "991b20cc52459e0653160d1b07e066ed90e690fd61c7551d67ca578e724e62f5",
+          "playbackRate": 3
+        },
+        "metadataSha256": "135bc265016309060076a28c915c961c5330f3012eab55caed30ad12e5ccb356",
+        "anchorRecordingId": "apple_music:1434632724",
+        "anchorArtistName": "Mord Fustang",
+        "anchorTrackName": "Diamonds"
+      }
+    },
+    {
+      "row": {
+        "style": "complextro",
+        "artist": "Brolife",
+        "song": "Meteor",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/6b/a0/dd/6ba0dd1d-fd21-f087-6df3-fb26e5bf1438/mzaf_1912395737238929754.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/e9/63/b3/e963b35e-9e6c-11c6-4b03-ebb9af661657/193872005348_cover.jpg/600x600bb.jpg",
+        "release_date": "2013-12-23",
+        "duration_sec": "249.39",
+        "artist_genre": "complextro",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/meteor/1445512863",
+        "source_url": "https://music.apple.com/us/album/meteor/1445512863?i=1445512864&uo=4",
+        "recording_id": "apple_music:1445512864",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "complextro",
+        "artist": "Brolife",
+        "song": "Meteor",
+        "recordingUrl": "https://music.apple.com/us/album/meteor/1445512863?i=1445512864&uo=4",
+        "recordingId": "apple_music:1445512864",
+        "provider": "apple_music",
+        "appleTrackId": "1445512864",
+        "releaseTitle": "Complextro Drops, Vol. 2, New Year Edition",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/6b/a0/dd/6ba0dd1d-fd21-f087-6df3-fb26e5bf1438/mzaf_1912395737238929754.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/meteor/1445512863",
+        "evidenceLabel": "Apple Music · Complextro Drops, Vol. 2, New Year Edition",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1445512863",
+        "appleArtistId": "688831007",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/meteor/1445512863",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Brolife"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:03:35.371Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/6b/a0/dd/6ba0dd1d-fd21-f087-6df3-fb26e5bf1438/mzaf_1912395737238929754.plus.aac.p.m4a",
+          "sha256": "7d501772e256791a576b359ba09c28a7b9478199e79c5982280d0cf513b50f42",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0adf2baab16975f9af6f1611453c1f3ff885a19e1df8a857347d9f0f98ede4f2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3095173560050517,
+          "checkedAt": "2026-12-18T05:03:35.371Z",
+          "recordingId": "apple_music:1445512864",
+          "artist": "Brolife",
+          "song": "Meteor",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/6b/a0/dd/6ba0dd1d-fd21-f087-6df3-fb26e5bf1438/mzaf_1912395737238929754.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "814a0f7f1229de8310472d65e721405fa262d6f9fc2fe135a1a1c3c820d8c298",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7a21788d65da6fad829a6ff3d7335487d885e1cf59c99447d94b7e1d3fb75c81"
+      }
+    },
+    {
+      "row": {
+        "style": "complextro",
+        "artist": "Frontline",
+        "song": "The Future",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/9e/66/23/9e662339-9fd5-11f5-b41c-f34101069b1c/mzaf_6316207205165033102.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/e9/63/b3/e963b35e-9e6c-11c6-4b03-ebb9af661657/193872005348_cover.jpg/600x600bb.jpg",
+        "release_date": "2013-07-22",
+        "duration_sec": "306.821",
+        "artist_genre": "complextro",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/the-future/1445512863",
+        "source_url": "https://music.apple.com/us/album/the-future/1445512863?i=1445512870&uo=4",
+        "recording_id": "apple_music:1445512870",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "complextro",
+        "artist": "Frontline",
+        "song": "The Future",
+        "recordingUrl": "https://music.apple.com/us/album/the-future/1445512863?i=1445512870&uo=4",
+        "recordingId": "apple_music:1445512870",
+        "provider": "apple_music",
+        "appleTrackId": "1445512870",
+        "releaseTitle": "Complextro Drops, Vol. 2, New Year Edition",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/9e/66/23/9e662339-9fd5-11f5-b41c-f34101069b1c/mzaf_6316207205165033102.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/the-future/1445512863",
+        "evidenceLabel": "Apple Music · Complextro Drops, Vol. 2, New Year Edition",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1445512863",
+        "appleArtistId": "31243016",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/the-future/1445512863",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Frontline"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:03:37.494Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/9e/66/23/9e662339-9fd5-11f5-b41c-f34101069b1c/mzaf_6316207205165033102.plus.aac.p.m4a",
+          "sha256": "cee4f59b96df59e779fced4bf745381e1691ba49f35570c2b96a90f79bbcf5c6",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0adf2baab16975f9af6f1611453c1f3ff885a19e1df8a857347d9f0f98ede4f2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.380109731990422,
+          "checkedAt": "2026-12-18T05:03:37.494Z",
+          "recordingId": "apple_music:1445512870",
+          "artist": "Frontline",
+          "song": "The Future",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/9e/66/23/9e662339-9fd5-11f5-b41c-f34101069b1c/mzaf_6316207205165033102.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "309fca0fbe0c1b7d31502558406f2882ff692be6c49deb1a101cb741cd20e7e8",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7a21788d65da6fad829a6ff3d7335487d885e1cf59c99447d94b7e1d3fb75c81"
+      }
+    },
+    {
+      "row": {
+        "style": "complextro",
+        "artist": "Patos",
+        "song": "Y.M.T.I.S",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/18/b2/d9/18b2d9a0-5a94-415c-3de7-9c6ef1001891/mzaf_2833254408408482401.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/e9/63/b3/e963b35e-9e6c-11c6-4b03-ebb9af661657/193872005348_cover.jpg/600x600bb.jpg",
+        "release_date": "2014-02-17",
+        "duration_sec": "277.515",
+        "artist_genre": "complextro",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/y-m-t-i-s/1445512863",
+        "source_url": "https://music.apple.com/us/album/y-m-t-i-s/1445512863?i=1445513052&uo=4",
+        "recording_id": "apple_music:1445513052",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "complextro",
+        "artist": "Patos",
+        "song": "Y.M.T.I.S",
+        "recordingUrl": "https://music.apple.com/us/album/y-m-t-i-s/1445512863?i=1445513052&uo=4",
+        "recordingId": "apple_music:1445513052",
+        "provider": "apple_music",
+        "appleTrackId": "1445513052",
+        "releaseTitle": "Complextro Drops, Vol. 2, New Year Edition",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/18/b2/d9/18b2d9a0-5a94-415c-3de7-9c6ef1001891/mzaf_2833254408408482401.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/y-m-t-i-s/1445512863",
+        "evidenceLabel": "Apple Music · Complextro Drops, Vol. 2, New Year Edition",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1445512863",
+        "appleArtistId": "510737766",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/y-m-t-i-s/1445512863",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Patos"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:03:35.443Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/18/b2/d9/18b2d9a0-5a94-415c-3de7-9c6ef1001891/mzaf_2833254408408482401.plus.aac.p.m4a",
+          "sha256": "ed220660724690693d9bb64d0630481eaedf9873ee4c5085325314637d82d305",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0adf2baab16975f9af6f1611453c1f3ff885a19e1df8a857347d9f0f98ede4f2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3826353670057716,
+          "checkedAt": "2026-12-18T05:03:35.443Z",
+          "recordingId": "apple_music:1445513052",
+          "artist": "Patos",
+          "song": "Y.M.T.I.S",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/18/b2/d9/18b2d9a0-5a94-415c-3de7-9c6ef1001891/mzaf_2833254408408482401.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "21fee6940b88d1ca4cec3b9552cca5f4231077e92e384b76060913ef9843b425",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7a21788d65da6fad829a6ff3d7335487d885e1cf59c99447d94b7e1d3fb75c81"
+      }
+    },
+    {
+      "row": {
+        "style": "complextro",
+        "artist": "SL Complex",
+        "song": "Night Complex",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/1e/b4/4f/1eb44f2e-e3ab-a5c1-0b2e-048e93454069/mzaf_7971986970997001657.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/e9/63/b3/e963b35e-9e6c-11c6-4b03-ebb9af661657/193872005348_cover.jpg/600x600bb.jpg",
+        "release_date": "2013-09-23",
+        "duration_sec": "299.106",
+        "artist_genre": "complextro",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/night-complex/1445512863",
+        "source_url": "https://music.apple.com/us/album/night-complex/1445512863?i=1445513053&uo=4",
+        "recording_id": "apple_music:1445513053",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "complextro",
+        "artist": "SL Complex",
+        "song": "Night Complex",
+        "recordingUrl": "https://music.apple.com/us/album/night-complex/1445512863?i=1445513053&uo=4",
+        "recordingId": "apple_music:1445513053",
+        "provider": "apple_music",
+        "appleTrackId": "1445513053",
+        "releaseTitle": "Complextro Drops, Vol. 2, New Year Edition",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/1e/b4/4f/1eb44f2e-e3ab-a5c1-0b2e-048e93454069/mzaf_7971986970997001657.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/night-complex/1445512863",
+        "evidenceLabel": "Apple Music · Complextro Drops, Vol. 2, New Year Edition",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1445512863",
+        "appleArtistId": "676762709",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/night-complex/1445512863",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "SL Complex"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:03:38.557Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/1e/b4/4f/1eb44f2e-e3ab-a5c1-0b2e-048e93454069/mzaf_7971986970997001657.plus.aac.p.m4a",
+          "sha256": "23f094f4d703c9389bf1f29f02983bb91251d4ab544428ffbacfaf689f748d3f",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0adf2baab16975f9af6f1611453c1f3ff885a19e1df8a857347d9f0f98ede4f2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1956274889794614,
+          "checkedAt": "2026-12-18T05:03:38.557Z",
+          "recordingId": "apple_music:1445513053",
+          "artist": "SL Complex",
+          "song": "Night Complex",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/1e/b4/4f/1eb44f2e-e3ab-a5c1-0b2e-048e93454069/mzaf_7971986970997001657.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a69d796187b5cef557c6d63f76ddc891ff58c0b9e67f1437a0e9b406e26045ed",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7a21788d65da6fad829a6ff3d7335487d885e1cf59c99447d94b7e1d3fb75c81"
+      }
+    },
+    {
+      "row": {
+        "style": "complextro",
+        "artist": "Wolfgang Gartner",
+        "song": "The Way It Was",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d4/7d/2a/d47d2a06-b52f-e8f7-d41e-cce7bc006b2a/mzaf_11780069749362893350.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/5f/05/41/5f05414e-ec4e-8622-6de1-e5c0074c15e4/0617465300257.jpg/600x600bb.jpg",
+        "release_date": "2011-01-01",
+        "duration_sec": "345.672",
+        "artist_genre": "complextro",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/br/album/illmerica/1713785601?i=1713786291&uo=4",
+        "source_url": "https://music.apple.com/de/album/the-way-it-was/1713785601?i=1713786088&uo=4",
+        "recording_id": "apple_music:1713786088",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "complextro",
+        "artist": "Wolfgang Gartner",
+        "song": "The Way It Was",
+        "recordingUrl": "https://music.apple.com/de/album/the-way-it-was/1713785601?i=1713786088&uo=4",
+        "recordingId": "apple_music:1713786088",
+        "provider": "apple_music",
+        "appleTrackId": "1713786088",
+        "releaseTitle": "Weekend In America",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d4/7d/2a/d47d2a06-b52f-e8f7-d41e-cce7bc006b2a/mzaf_11780069749362893350.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/br/album/illmerica/1713785601?i=1713786291&uo=4",
+        "evidenceLabel": "Weekend In America",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1713785601",
+        "appleArtistId": "269315952",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/de/album/the-way-it-was/1713785601",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Wolfgang Gartner"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:27:59.053Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d4/7d/2a/d47d2a06-b52f-e8f7-d41e-cce7bc006b2a/mzaf_11780069749362893350.plus.aac.p.m4a",
+          "sha256": "bb8ca83ad2f04e33365aa7969642f18e2a00a69273ef5b89aff3a3ba3c733ce2",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.01898,
+            "pcmBytes": 5299444
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "de33d6f2e7f27db82f6048e5718282a46af297641cdc80136c47022f79ce73bc",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1998582713245294,
+          "checkedAt": "2026-12-18T04:27:59.053Z",
+          "recordingId": "apple_music:1713786088",
+          "artist": "Wolfgang Gartner",
+          "song": "The Way It Was",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d4/7d/2a/d47d2a06-b52f-e8f7-d41e-cce7bc006b2a/mzaf_11780069749362893350.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c79a2ac87a8529974047f7b383ad7d2dcccbb5474632f699e67dcfd75addea8d",
+          "playbackRate": 2
+        },
+        "metadataSha256": "76cdd56c9d6594b5c37a87e2216083c129aef0331126c3400cd80ea7f2d6f6af",
+        "anchorRecordingId": "apple_music:1713786291",
+        "anchorArtistName": "Wolfgang Gartner",
+        "anchorTrackName": "Illmerica"
+      }
+    },
+    {
+      "row": {
+        "style": "complextro",
+        "artist": "Wolfgang Gartner",
+        "song": "Shrunken Heads",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7e/be/37/7ebe37f7-6f84-0dae-7975-9d2d783f1fc9/mzaf_2990505774302104079.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/5f/05/41/5f05414e-ec4e-8622-6de1-e5c0074c15e4/0617465300257.jpg/600x600bb.jpg",
+        "release_date": "2011-01-01",
+        "duration_sec": "246.528",
+        "artist_genre": "complextro",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/br/album/illmerica/1713785601?i=1713786291&uo=4",
+        "source_url": "https://music.apple.com/de/album/shrunken-heads/1713785601?i=1713786098&uo=4",
+        "recording_id": "apple_music:1713786098",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "complextro",
+        "artist": "Wolfgang Gartner",
+        "song": "Shrunken Heads",
+        "recordingUrl": "https://music.apple.com/de/album/shrunken-heads/1713785601?i=1713786098&uo=4",
+        "recordingId": "apple_music:1713786098",
+        "provider": "apple_music",
+        "appleTrackId": "1713786098",
+        "releaseTitle": "Weekend In America",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7e/be/37/7ebe37f7-6f84-0dae-7975-9d2d783f1fc9/mzaf_2990505774302104079.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/br/album/illmerica/1713785601?i=1713786291&uo=4",
+        "evidenceLabel": "Weekend In America",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1713785601",
+        "appleArtistId": "269315952",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/de/album/shrunken-heads/1713785601",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Wolfgang Gartner"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:32.512Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7e/be/37/7ebe37f7-6f84-0dae-7975-9d2d783f1fc9/mzaf_2990505774302104079.plus.aac.p.m4a",
+          "sha256": "0b94dda885076c3fe0143e01d26c1fef7d8f46f1b20514a0b1baa0378d100711",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.01898,
+            "pcmBytes": 10590696
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "de33d6f2e7f27db82f6048e5718282a46af297641cdc80136c47022f79ce73bc",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.20044261702373,
+          "checkedAt": "2026-12-18T04:59:32.512Z",
+          "recordingId": "apple_music:1713786098",
+          "artist": "Wolfgang Gartner",
+          "song": "Shrunken Heads",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7e/be/37/7ebe37f7-6f84-0dae-7975-9d2d783f1fc9/mzaf_2990505774302104079.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "fb7b0c6fdda9a4271aa01f83493e3dcadfa864c4acbc121fbf5cda01a9ae6945",
+          "playbackRate": 3
+        },
+        "metadataSha256": "76cdd56c9d6594b5c37a87e2216083c129aef0331126c3400cd80ea7f2d6f6af",
+        "anchorRecordingId": "apple_music:1713786291",
+        "anchorArtistName": "Wolfgang Gartner",
+        "anchorTrackName": "Illmerica"
+      }
+    },
+    {
+      "row": {
+        "style": "complextro",
+        "artist": "Wolfgang Gartner",
+        "song": "The Champ",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/70/0c/8d/700c8d08-fdd6-cdd3-d4f5-b047db5ab0c3/mzaf_10620733123603663205.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/5f/05/41/5f05414e-ec4e-8622-6de1-e5c0074c15e4/0617465300257.jpg/600x600bb.jpg",
+        "release_date": "2011-01-01",
+        "duration_sec": "258.805",
+        "artist_genre": "complextro",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/br/album/illmerica/1713785601?i=1713786291&uo=4",
+        "source_url": "https://music.apple.com/us/album/the-champ/1713785601?i=1713786297&uo=4",
+        "recording_id": "apple_music:1713786297",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "complextro",
+        "artist": "Wolfgang Gartner",
+        "song": "The Champ",
+        "recordingUrl": "https://music.apple.com/us/album/the-champ/1713785601?i=1713786297&uo=4",
+        "recordingId": "apple_music:1713786297",
+        "provider": "apple_music",
+        "appleTrackId": "1713786297",
+        "releaseTitle": "Weekend In America",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/70/0c/8d/700c8d08-fdd6-cdd3-d4f5-b047db5ab0c3/mzaf_10620733123603663205.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/br/album/illmerica/1713785601?i=1713786291&uo=4",
+        "evidenceLabel": "Weekend In America",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1713785601",
+        "appleArtistId": "269315952",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/the-champ/1713785601",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Wolfgang Gartner"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:03:18.877Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/70/0c/8d/700c8d08-fdd6-cdd3-d4f5-b047db5ab0c3/mzaf_10620733123603663205.plus.aac.p.m4a",
+          "sha256": "8e71e315cbc10ebfbefbaf2413a56e43105a436bfb1127b44d5281c3187dcf0e",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.01898,
+            "pcmBytes": 10590696
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "de33d6f2e7f27db82f6048e5718282a46af297641cdc80136c47022f79ce73bc",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.370422450003797,
+          "checkedAt": "2026-12-18T05:03:18.877Z",
+          "recordingId": "apple_music:1713786297",
+          "artist": "Wolfgang Gartner",
+          "song": "The Champ",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/70/0c/8d/700c8d08-fdd6-cdd3-d4f5-b047db5ab0c3/mzaf_10620733123603663205.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7d2dd4bd3569354c12c0c26cf105a1cba9bd909cae046682d4a59d0bd2db80a4",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d25d25606c113d32251abdb0665f640d697c6f9b25179bead775424311037845",
+        "anchorRecordingId": "apple_music:1713786291",
+        "anchorArtistName": "Wolfgang Gartner",
+        "anchorTrackName": "Illmerica"
+      }
+    },
+    {
+      "row": {
+        "style": "complextro",
+        "artist": "Wolfgang Gartner",
+        "song": "Welcome Back",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/70/a4/ab/70a4abaf-64dd-8222-e2cb-ba833745e31d/mzaf_10773703365982586336.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/5f/05/41/5f05414e-ec4e-8622-6de1-e5c0074c15e4/0617465300257.jpg/600x600bb.jpg",
+        "release_date": "2011-10-10",
+        "duration_sec": "279.302",
+        "artist_genre": "complextro",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/br/album/illmerica/1713785601?i=1713786291&uo=4",
+        "source_url": "https://music.apple.com/de/album/welcome-back/1713785601?i=1713786300&uo=4",
+        "recording_id": "apple_music:1713786300",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "complextro",
+        "artist": "Wolfgang Gartner",
+        "song": "Welcome Back",
+        "recordingUrl": "https://music.apple.com/de/album/welcome-back/1713785601?i=1713786300&uo=4",
+        "recordingId": "apple_music:1713786300",
+        "provider": "apple_music",
+        "appleTrackId": "1713786300",
+        "releaseTitle": "Weekend In America",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/70/a4/ab/70a4abaf-64dd-8222-e2cb-ba833745e31d/mzaf_10773703365982586336.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/br/album/illmerica/1713785601?i=1713786291&uo=4",
+        "evidenceLabel": "Weekend In America",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1713785601",
+        "appleArtistId": "269315952",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/de/album/welcome-back/1713785601",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Wolfgang Gartner"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:07:11.409Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/70/a4/ab/70a4abaf-64dd-8222-e2cb-ba833745e31d/mzaf_10773703365982586336.plus.aac.p.m4a",
+          "sha256": "586a6d6f31c0e5c9faed6bbf49be7bcd70d69e0373dbd23f182c9c41b31ac4d4",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.01898,
+            "pcmBytes": 10590696
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "de33d6f2e7f27db82f6048e5718282a46af297641cdc80136c47022f79ce73bc",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.372694665035483,
+          "checkedAt": "2026-12-18T05:07:11.409Z",
+          "recordingId": "apple_music:1713786300",
+          "artist": "Wolfgang Gartner",
+          "song": "Welcome Back",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/70/a4/ab/70a4abaf-64dd-8222-e2cb-ba833745e31d/mzaf_10773703365982586336.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "29ac09ee4ee30b1bf465be27023740f7e543c3236414a0c2602b17246bae034f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "76cdd56c9d6594b5c37a87e2216083c129aef0331126c3400cd80ea7f2d6f6af",
+        "anchorRecordingId": "apple_music:1713786291",
+        "anchorArtistName": "Wolfgang Gartner",
+        "anchorTrackName": "Illmerica"
+      }
+    },
+    {
+      "row": {
+        "style": "complextro",
+        "artist": "Glitch Cat",
+        "song": "year of complextro",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/26/78/ce/2678ce68-cf14-1a7d-96a3-7aded73c3278/mzaf_3381834390553430612.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a9/2e/d6/a92ed63e-5b1d-0981-f581-05eedcd3253a/199800746802.jpg/600x600bb.jpg",
+        "release_date": "2025-09-25",
+        "duration_sec": "170.625",
+        "artist_genre": "complextro",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/phantom-lock/1845400841?i=1845400842&uo=4",
+        "source_url": "https://music.apple.com/us/album/year-of-complextro/1845400841?i=1845400845&uo=4",
+        "recording_id": "apple_music:1845400845",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "complextro",
+        "artist": "Glitch Cat",
+        "song": "year of complextro",
+        "recordingUrl": "https://music.apple.com/us/album/year-of-complextro/1845400841?i=1845400845&uo=4",
+        "recordingId": "apple_music:1845400845",
+        "provider": "apple_music",
+        "appleTrackId": "1845400845",
+        "releaseTitle": "No Rights Reserved",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/26/78/ce/2678ce68-cf14-1a7d-96a3-7aded73c3278/mzaf_3381834390553430612.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/phantom-lock/1845400841?i=1845400842&uo=4",
+        "evidenceLabel": "No Rights Reserved",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1845400841",
+        "appleArtistId": "1726138843",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/year-of-complextro/1845400841",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Glitch Cat"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:27:36.127Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/26/78/ce/2678ce68-cf14-1a7d-96a3-7aded73c3278/mzaf_3381834390553430612.plus.aac.p.m4a",
+          "sha256": "715afcc8c49b07427ab0d1c02b68fab62b9208f1c9367a29f1a5370d5d6fecf8",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "89049abc07b7133ec803da8d9ea68460e69d46a3eebf2c39a13f77d67bec418d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1396624219949785,
+          "checkedAt": "2026-12-18T04:27:36.127Z",
+          "recordingId": "apple_music:1845400845",
+          "artist": "Glitch Cat",
+          "song": "year of complextro",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/26/78/ce/2678ce68-cf14-1a7d-96a3-7aded73c3278/mzaf_3381834390553430612.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ec6d22a04aac8082fb405f99cd81b5ebc9a784b94804db0585d48506d8446ad5",
+          "playbackRate": 2
+        },
+        "metadataSha256": "ae9a6ae433cb32c27c309d0168e33d8511c45a213ee789b1d4cb48928e02d813",
+        "anchorRecordingId": "apple_music:1845400842",
+        "anchorArtistName": "Glitch Cat",
+        "anchorTrackName": "PHANTOM-LOCK"
+      }
+    },
+    {
+      "row": {
+        "style": "complextro",
+        "artist": "Glitch Cat",
+        "song": "forDays",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9e/97/5b/9e975b76-2730-cd6a-08f4-e2e48a58d61c/mzaf_16711999315439196345.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a9/2e/d6/a92ed63e-5b1d-0981-f581-05eedcd3253a/199800746802.jpg/600x600bb.jpg",
+        "release_date": "2025-10-12",
+        "duration_sec": "171.304",
+        "artist_genre": "complextro",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/phantom-lock/1845400841?i=1845400842&uo=4",
+        "source_url": "https://music.apple.com/us/album/fordays/1845400841?i=1845400849&uo=4",
+        "recording_id": "apple_music:1845400849",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "complextro",
+        "artist": "Glitch Cat",
+        "song": "forDays",
+        "recordingUrl": "https://music.apple.com/us/album/fordays/1845400841?i=1845400849&uo=4",
+        "recordingId": "apple_music:1845400849",
+        "provider": "apple_music",
+        "appleTrackId": "1845400849",
+        "releaseTitle": "No Rights Reserved",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9e/97/5b/9e975b76-2730-cd6a-08f4-e2e48a58d61c/mzaf_16711999315439196345.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/phantom-lock/1845400841?i=1845400842&uo=4",
+        "evidenceLabel": "No Rights Reserved",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1845400841",
+        "appleArtistId": "1726138843",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/fordays/1845400841",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Glitch Cat"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:27.604Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9e/97/5b/9e975b76-2730-cd6a-08f4-e2e48a58d61c/mzaf_16711999315439196345.plus.aac.p.m4a",
+          "sha256": "3410ded968dba5376bf53295a00798ec43fab81efd4030666b25f56e3c821c11",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "89049abc07b7133ec803da8d9ea68460e69d46a3eebf2c39a13f77d67bec418d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.352658778990726,
+          "checkedAt": "2026-12-18T04:59:27.604Z",
+          "recordingId": "apple_music:1845400849",
+          "artist": "Glitch Cat",
+          "song": "forDays",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9e/97/5b/9e975b76-2730-cd6a-08f4-e2e48a58d61c/mzaf_16711999315439196345.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7baba0dc914f96a32ec30433677d5e5af001e788a35a0118b2420ba8608bb6f5",
+          "playbackRate": 3
+        },
+        "metadataSha256": "ae9a6ae433cb32c27c309d0168e33d8511c45a213ee789b1d4cb48928e02d813",
+        "anchorRecordingId": "apple_music:1845400842",
+        "anchorArtistName": "Glitch Cat",
+        "anchorTrackName": "PHANTOM-LOCK"
+      }
+    },
+    {
+      "row": {
+        "style": "complextro",
+        "artist": "Glitch Cat",
+        "song": "yeah i wanna (DANCE) !!",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/33/be/3a/33be3a92-467d-f52c-a5fe-1c12c16f428d/mzaf_7977316886114461089.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a9/2e/d6/a92ed63e-5b1d-0981-f581-05eedcd3253a/199800746802.jpg/600x600bb.jpg",
+        "release_date": "2025-10-12",
+        "duration_sec": "195.0",
+        "artist_genre": "complextro",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/phantom-lock/1845400841?i=1845400842&uo=4",
+        "source_url": "https://music.apple.com/us/album/yeah-i-wanna-dance/1845400841?i=1845400852&uo=4",
+        "recording_id": "apple_music:1845400852",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "complextro",
+        "artist": "Glitch Cat",
+        "song": "yeah i wanna (DANCE) !!",
+        "recordingUrl": "https://music.apple.com/us/album/yeah-i-wanna-dance/1845400841?i=1845400852&uo=4",
+        "recordingId": "apple_music:1845400852",
+        "provider": "apple_music",
+        "appleTrackId": "1845400852",
+        "releaseTitle": "No Rights Reserved",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/33/be/3a/33be3a92-467d-f52c-a5fe-1c12c16f428d/mzaf_7977316886114461089.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/phantom-lock/1845400841?i=1845400842&uo=4",
+        "evidenceLabel": "No Rights Reserved",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1845400841",
+        "appleArtistId": "1726138843",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/yeah-i-wanna-dance/1845400841",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Glitch Cat"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:03:16.064Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/33/be/3a/33be3a92-467d-f52c-a5fe-1c12c16f428d/mzaf_7977316886114461089.plus.aac.p.m4a",
+          "sha256": "000dc6ec7e6e6cde374374e1044279f12a391ba32758fb9127ab6ba8784f5649",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "89049abc07b7133ec803da8d9ea68460e69d46a3eebf2c39a13f77d67bec418d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.266565076972162,
+          "checkedAt": "2026-12-18T05:03:16.064Z",
+          "recordingId": "apple_music:1845400852",
+          "artist": "Glitch Cat",
+          "song": "yeah i wanna (DANCE) !!",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/33/be/3a/33be3a92-467d-f52c-a5fe-1c12c16f428d/mzaf_7977316886114461089.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "024a20fedfe2670081ab90318ff35c1378b057a5e377afc4fd855de2ad8f7652",
+          "playbackRate": 3
+        },
+        "metadataSha256": "ae9a6ae433cb32c27c309d0168e33d8511c45a213ee789b1d4cb48928e02d813",
+        "anchorRecordingId": "apple_music:1845400842",
+        "anchorArtistName": "Glitch Cat",
+        "anchorTrackName": "PHANTOM-LOCK"
+      }
+    },
+    {
+      "row": {
+        "style": "complextro",
+        "artist": "Glitch Cat",
+        "song": "so parasocial",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9c/58/57/9c5857d8-0546-e7dd-e863-700abf087b5b/mzaf_1292092570844412743.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a9/2e/d6/a92ed63e-5b1d-0981-f581-05eedcd3253a/199800746802.jpg/600x600bb.jpg",
+        "release_date": "2025-09-01",
+        "duration_sec": "172.5",
+        "artist_genre": "complextro",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/phantom-lock/1845400841?i=1845400842&uo=4",
+        "source_url": "https://music.apple.com/us/album/so-parasocial/1845400841?i=1845400853&uo=4",
+        "recording_id": "apple_music:1845400853",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "complextro",
+        "artist": "Glitch Cat",
+        "song": "so parasocial",
+        "recordingUrl": "https://music.apple.com/us/album/so-parasocial/1845400841?i=1845400853&uo=4",
+        "recordingId": "apple_music:1845400853",
+        "provider": "apple_music",
+        "appleTrackId": "1845400853",
+        "releaseTitle": "No Rights Reserved",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9c/58/57/9c5857d8-0546-e7dd-e863-700abf087b5b/mzaf_1292092570844412743.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/phantom-lock/1845400841?i=1845400842&uo=4",
+        "evidenceLabel": "No Rights Reserved",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1845400841",
+        "appleArtistId": "1726138843",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/so-parasocial/1845400841",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Glitch Cat"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:07:07.882Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9c/58/57/9c5857d8-0546-e7dd-e863-700abf087b5b/mzaf_1292092570844412743.plus.aac.p.m4a",
+          "sha256": "2acaa5bf194079be1a4eb91fa5f35ec3a659f7705c9a13be9c59ed5e0e16a4e4",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "89049abc07b7133ec803da8d9ea68460e69d46a3eebf2c39a13f77d67bec418d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.182878910999768,
+          "checkedAt": "2026-12-18T05:07:07.882Z",
+          "recordingId": "apple_music:1845400853",
+          "artist": "Glitch Cat",
+          "song": "so parasocial",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9c/58/57/9c5857d8-0546-e7dd-e863-700abf087b5b/mzaf_1292092570844412743.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "cefdd8d28abef785c2eb2e5b0f33a7faf918de1766c05e52e6c5e1e8ccb2200e",
+          "playbackRate": 3
+        },
+        "metadataSha256": "ae9a6ae433cb32c27c309d0168e33d8511c45a213ee789b1d4cb48928e02d813",
+        "anchorRecordingId": "apple_music:1845400842",
+        "anchorArtistName": "Glitch Cat",
+        "anchorTrackName": "PHANTOM-LOCK"
+      }
+    },
+    {
+      "row": {
+        "style": "complextro",
+        "artist": "Glitch Cat",
+        "song": "afterhere",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c8/a2/d9/c8a2d935-2431-a15d-4a1d-362f622b509c/mzaf_6538745793703856488.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a9/2e/d6/a92ed63e-5b1d-0981-f581-05eedcd3253a/199800746802.jpg/600x600bb.jpg",
+        "release_date": "2025-10-12",
+        "duration_sec": "236.522",
+        "artist_genre": "complextro",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/phantom-lock/1845400841?i=1845400842&uo=4",
+        "source_url": "https://music.apple.com/us/album/afterhere/1845400841?i=1845401155&uo=4",
+        "recording_id": "apple_music:1845401155",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "complextro",
+        "artist": "Glitch Cat",
+        "song": "afterhere",
+        "recordingUrl": "https://music.apple.com/us/album/afterhere/1845400841?i=1845401155&uo=4",
+        "recordingId": "apple_music:1845401155",
+        "provider": "apple_music",
+        "appleTrackId": "1845401155",
+        "releaseTitle": "No Rights Reserved",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c8/a2/d9/c8a2d935-2431-a15d-4a1d-362f622b509c/mzaf_6538745793703856488.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/phantom-lock/1845400841?i=1845400842&uo=4",
+        "evidenceLabel": "No Rights Reserved",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1845400841",
+        "appleArtistId": "1726138843",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/afterhere/1845400841",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Glitch Cat"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:11:34.867Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c8/a2/d9/c8a2d935-2431-a15d-4a1d-362f622b509c/mzaf_6538745793703856488.plus.aac.p.m4a",
+          "sha256": "cda0d47f4e36067cb2438f3aa85ec2064094a1dedb1851b6e4aaa29356f8558e",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "89049abc07b7133ec803da8d9ea68460e69d46a3eebf2c39a13f77d67bec418d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.32308928299935,
+          "checkedAt": "2026-12-18T05:11:34.867Z",
+          "recordingId": "apple_music:1845401155",
+          "artist": "Glitch Cat",
+          "song": "afterhere",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c8/a2/d9/c8a2d935-2431-a15d-4a1d-362f622b509c/mzaf_6538745793703856488.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e1ee01d047a62e1237af6f0a10431e580c4502413d9832bf6874e4f081209d76",
+          "playbackRate": 3
+        },
+        "metadataSha256": "ae9a6ae433cb32c27c309d0168e33d8511c45a213ee789b1d4cb48928e02d813",
+        "anchorRecordingId": "apple_music:1845400842",
+        "anchorArtistName": "Glitch Cat",
+        "anchorTrackName": "PHANTOM-LOCK"
+      }
+    },
+    {
+      "row": {
+        "style": "complextro",
+        "artist": "Heatbeat",
+        "song": "Extra Bacon (Original Mix)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/65/b7/ad/65b7adcf-7258-b7d8-d313-d02f6db9312a/mzaf_5092147668566686558.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/88/9c/c5/889cc5fb-0f4a-f11b-c931-85ef250b0235/8718522012457.jpg/600x600bb.jpg",
+        "release_date": "2012-07-09",
+        "duration_sec": "395.077",
+        "artist_genre": "complextro",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/extra-bacon-original-mix/564394634",
+        "source_url": "https://music.apple.com/us/album/extra-bacon-original-mix/564394634?i=564394637&uo=4",
+        "recording_id": "apple_music:564394637",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "complextro",
+        "artist": "Heatbeat",
+        "song": "Extra Bacon (Original Mix)",
+        "recordingUrl": "https://music.apple.com/us/album/extra-bacon-original-mix/564394634?i=564394637&uo=4",
+        "recordingId": "apple_music:564394637",
+        "provider": "apple_music",
+        "appleTrackId": "564394637",
+        "releaseTitle": "Complextro 2012.01",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/65/b7/ad/65b7adcf-7258-b7d8-d313-d02f6db9312a/mzaf_5092147668566686558.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/extra-bacon-original-mix/564394634",
+        "evidenceLabel": "Apple Music · Complextro 2012.01",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "564394634",
+        "appleArtistId": "219343693",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/extra-bacon-original-mix/564394634",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Heatbeat"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:15:00.227Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/65/b7/ad/65b7adcf-7258-b7d8-d313-d02f6db9312a/mzaf_5092147668566686558.plus.aac.p.m4a",
+          "sha256": "8b67c08dac0aba9a43b9e2579e281b958f297dd2fe4cb1c6b84a97df836ac6d5",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2f4a4873b04ec2610cede41c413ea789e8b1a99d807a7b97c64f0d75d60ab89d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2037344089995177,
+          "checkedAt": "2026-12-18T05:15:00.227Z",
+          "recordingId": "apple_music:564394637",
+          "artist": "Heatbeat",
+          "song": "Extra Bacon (Original Mix)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/65/b7/ad/65b7adcf-7258-b7d8-d313-d02f6db9312a/mzaf_5092147668566686558.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "498a8fbbb880453621347eb686eded3904fa8550a665079ea2adab572840ebfc",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7a21788d65da6fad829a6ff3d7335487d885e1cf59c99447d94b7e1d3fb75c81"
+      }
+    },
+    {
+      "row": {
+        "style": "complextro",
+        "artist": "Leqha",
+        "song": "Starbound",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/88/ab/55/88ab5548-82cf-4411-64c1-d60cfc97af0e/mzaf_2338765504778722764.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/1b/22/4f/1b224f94-3853-ec64-6d21-3c972ca53300/cover.jpg/600x600bb.jpg",
+        "release_date": "2013-06-16",
+        "duration_sec": "335.554",
+        "artist_genre": "complextro",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/starbound/649650858",
+        "source_url": "https://music.apple.com/us/album/starbound/649650858?i=649650861&uo=4",
+        "recording_id": "apple_music:649650861",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "complextro",
+        "artist": "Leqha",
+        "song": "Starbound",
+        "recordingUrl": "https://music.apple.com/us/album/starbound/649650858?i=649650861&uo=4",
+        "recordingId": "apple_music:649650861",
+        "provider": "apple_music",
+        "appleTrackId": "649650861",
+        "releaseTitle": "Hard Massive Complextro - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/88/ab/55/88ab5548-82cf-4411-64c1-d60cfc97af0e/mzaf_2338765504778722764.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/starbound/649650858",
+        "evidenceLabel": "Apple Music · Hard Massive Complextro - EP",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "649650858",
+        "appleArtistId": "640471737",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/starbound/649650858",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Leqha"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:03:25.872Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/88/ab/55/88ab5548-82cf-4411-64c1-d60cfc97af0e/mzaf_2338765504778722764.plus.aac.p.m4a",
+          "sha256": "114956291cbc949654401a16a293840f3ffd69a05891a83a5c455ad72ae868bd",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0a5245b446f263b4c4ed6dc41cc7145082cdac135cea49b008c034411024732a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.365488818024933,
+          "checkedAt": "2026-12-18T05:03:25.872Z",
+          "recordingId": "apple_music:649650861",
+          "artist": "Leqha",
+          "song": "Starbound",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/88/ab/55/88ab5548-82cf-4411-64c1-d60cfc97af0e/mzaf_2338765504778722764.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a944fed4f6b1d323e123ed96258b83dc79e9136d51a6f66286cb465d61b4cc54",
+          "playbackRate": 3
+        },
+        "metadataSha256": "40f64f60756c11cde0e94f38f9dc1e55423164d108c7a8e40b1845efc7245d1b"
+      }
+    },
+    {
+      "row": {
+        "style": "complextro",
+        "artist": "Jes Larkin`s",
+        "song": "Nobody",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/43/46/9a/43469a47-c5c5-ab36-22c8-d5a096bbbb30/mzaf_1813031620238265784.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/1b/22/4f/1b224f94-3853-ec64-6d21-3c972ca53300/cover.jpg/600x600bb.jpg",
+        "release_date": "2013-06-16",
+        "duration_sec": "225.014",
+        "artist_genre": "complextro",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/nobody/649650858",
+        "source_url": "https://music.apple.com/us/album/nobody/649650858?i=649650868&uo=4",
+        "recording_id": "apple_music:649650868",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "complextro",
+        "artist": "Jes Larkin`s",
+        "song": "Nobody",
+        "recordingUrl": "https://music.apple.com/us/album/nobody/649650858?i=649650868&uo=4",
+        "recordingId": "apple_music:649650868",
+        "provider": "apple_music",
+        "appleTrackId": "649650868",
+        "releaseTitle": "Hard Massive Complextro - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/43/46/9a/43469a47-c5c5-ab36-22c8-d5a096bbbb30/mzaf_1813031620238265784.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/nobody/649650858",
+        "evidenceLabel": "Apple Music · Hard Massive Complextro - EP",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "649650858",
+        "appleArtistId": "649650869",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/nobody/649650858",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Jes Larkin`s"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:03:25.811Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/43/46/9a/43469a47-c5c5-ab36-22c8-d5a096bbbb30/mzaf_1813031620238265784.plus.aac.p.m4a",
+          "sha256": "daddba3400c0b80980c6e1a1701597fd8ee61d2b6ef6c9d2aa1c765d2e2867f7",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0a5245b446f263b4c4ed6dc41cc7145082cdac135cea49b008c034411024732a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.6088740930239274,
+          "checkedAt": "2026-12-18T05:03:25.811Z",
+          "recordingId": "apple_music:649650868",
+          "artist": "Jes Larkin`s",
+          "song": "Nobody",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/43/46/9a/43469a47-c5c5-ab36-22c8-d5a096bbbb30/mzaf_1813031620238265784.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5bacd810ac310ee9a36ad5e395ecd3c17da33c2742177d7c8425ddbbf9fd7bed",
+          "playbackRate": 3
+        },
+        "metadataSha256": "40f64f60756c11cde0e94f38f9dc1e55423164d108c7a8e40b1845efc7245d1b"
+      }
+    },
+    {
+      "row": {
+        "style": "complextro",
+        "artist": "clwdy",
+        "song": "solace",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e2/f5/3c/e2f53c94-9948-e927-a3b5-40eac2f2d50f/mzaf_8488424604295411236.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ec/3d/5c/ec3d5c2b-eee2-acae-b155-4d3124949d1e/612891269437.jpg/600x600bb.jpg",
+        "release_date": "2026-04-10",
+        "duration_sec": "266.468",
+        "artist_genre": "complextro",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/dreamer/6817138382?i=6817138383&uo=4",
+        "source_url": "https://music.apple.com/us/album/solace/6817138382?i=6817138399&uo=4",
+        "recording_id": "apple_music:6817138399",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "complextro",
+        "artist": "clwdy",
+        "song": "solace",
+        "recordingUrl": "https://music.apple.com/us/album/solace/6817138382?i=6817138399&uo=4",
+        "recordingId": "apple_music:6817138399",
+        "provider": "apple_music",
+        "appleTrackId": "6817138399",
+        "releaseTitle": "wake",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e2/f5/3c/e2f53c94-9948-e927-a3b5-40eac2f2d50f/mzaf_8488424604295411236.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/dreamer/6817138382?i=6817138383&uo=4",
+        "evidenceLabel": "wake",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6817138382",
+        "appleArtistId": "1607531817",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/solace/6817138382",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "clwdy"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:27:44.125Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e2/f5/3c/e2f53c94-9948-e927-a3b5-40eac2f2d50f/mzaf_8488424604295411236.plus.aac.p.m4a",
+          "sha256": "86276c593faa02aaa2acd54c06baef470a81cdd1768dd43aa4f235fe4fc06992",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "814f1beeac2444d6595eb8b83ddaacfc1bf32f3e6f8240d442f5debed1450884",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.266303600676341,
+          "checkedAt": "2026-12-18T04:27:44.125Z",
+          "recordingId": "apple_music:6817138399",
+          "artist": "clwdy",
+          "song": "solace",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e2/f5/3c/e2f53c94-9948-e927-a3b5-40eac2f2d50f/mzaf_8488424604295411236.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6a40cbb6cb8dbc0e783de694714c9da8b68e92ee03a5a295582eaeacae924417",
+          "playbackRate": 2
+        },
+        "metadataSha256": "3ceae6614200229e64ff402be3a8918e7abe02702ae71ac182a736026f76e755",
+        "anchorRecordingId": "apple_music:6817138383",
+        "anchorArtistName": "clwdy",
+        "anchorTrackName": "dreamer"
+      }
+    },
+    {
+      "row": {
+        "style": "complextro",
+        "artist": "clwdy",
+        "song": "hold on",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ab/13/f2/ab13f266-7430-c3ff-f86c-be566a44dfee/mzaf_18329696273616576138.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ec/3d/5c/ec3d5c2b-eee2-acae-b155-4d3124949d1e/612891269437.jpg/600x600bb.jpg",
+        "release_date": "2026-10-30",
+        "duration_sec": "199.855",
+        "artist_genre": "complextro",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/dreamer/6817138382?i=6817138383&uo=4",
+        "source_url": "https://music.apple.com/us/album/hold-on/6817138382?i=6817138861&uo=4",
+        "recording_id": "apple_music:6817138861",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "complextro",
+        "artist": "clwdy",
+        "song": "hold on",
+        "recordingUrl": "https://music.apple.com/us/album/hold-on/6817138382?i=6817138861&uo=4",
+        "recordingId": "apple_music:6817138861",
+        "provider": "apple_music",
+        "appleTrackId": "6817138861",
+        "releaseTitle": "wake",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ab/13/f2/ab13f266-7430-c3ff-f86c-be566a44dfee/mzaf_18329696273616576138.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/dreamer/6817138382?i=6817138383&uo=4",
+        "evidenceLabel": "wake",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6817138382",
+        "appleArtistId": "1607531817",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/hold-on/6817138382",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "clwdy"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:32.113Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ab/13/f2/ab13f266-7430-c3ff-f86c-be566a44dfee/mzaf_18329696273616576138.plus.aac.p.m4a",
+          "sha256": "c7ad7df8dea7faef02194a31917efc18c65ab7e0a7439225b4d7dcc55a0fce88",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "814f1beeac2444d6595eb8b83ddaacfc1bf32f3e6f8240d442f5debed1450884",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2326740880219176,
+          "checkedAt": "2026-12-18T04:59:32.113Z",
+          "recordingId": "apple_music:6817138861",
+          "artist": "clwdy",
+          "song": "hold on",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ab/13/f2/ab13f266-7430-c3ff-f86c-be566a44dfee/mzaf_18329696273616576138.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "140a232f35afa5635ddfc6d85c19f0b065bd0a9c81f2420a60ef8fe174bc8516",
+          "playbackRate": 3
+        },
+        "metadataSha256": "3ceae6614200229e64ff402be3a8918e7abe02702ae71ac182a736026f76e755",
+        "anchorRecordingId": "apple_music:6817138383",
+        "anchorArtistName": "clwdy",
+        "anchorTrackName": "dreamer"
+      }
+    },
+    {
+      "row": {
+        "style": "complextro",
+        "artist": "clwdy",
+        "song": "dance with me",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/89/d5/02/89d502e1-0442-5674-3438-bbd8b0fb9f51/mzaf_5191436176646378727.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ec/3d/5c/ec3d5c2b-eee2-acae-b155-4d3124949d1e/612891269437.jpg/600x600bb.jpg",
+        "release_date": "2026-10-30",
+        "duration_sec": "307.775",
+        "artist_genre": "complextro",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/dreamer/6817138382?i=6817138383&uo=4",
+        "source_url": "https://music.apple.com/us/album/dance-with-me/6817138382?i=6817138867&uo=4",
+        "recording_id": "apple_music:6817138867",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "complextro",
+        "artist": "clwdy",
+        "song": "dance with me",
+        "recordingUrl": "https://music.apple.com/us/album/dance-with-me/6817138382?i=6817138867&uo=4",
+        "recordingId": "apple_music:6817138867",
+        "provider": "apple_music",
+        "appleTrackId": "6817138867",
+        "releaseTitle": "wake",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/89/d5/02/89d502e1-0442-5674-3438-bbd8b0fb9f51/mzaf_5191436176646378727.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/dreamer/6817138382?i=6817138383&uo=4",
+        "evidenceLabel": "wake",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6817138382",
+        "appleArtistId": "1607531817",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/dance-with-me/6817138382",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "clwdy"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:03:14.635Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/89/d5/02/89d502e1-0442-5674-3438-bbd8b0fb9f51/mzaf_5191436176646378727.plus.aac.p.m4a",
+          "sha256": "0cca32452b23b1cc6d689959e949acb1589b2addab3ba81003d9a77070538aaa",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "814f1beeac2444d6595eb8b83ddaacfc1bf32f3e6f8240d442f5debed1450884",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.278975995999336,
+          "checkedAt": "2026-12-18T05:03:14.635Z",
+          "recordingId": "apple_music:6817138867",
+          "artist": "clwdy",
+          "song": "dance with me",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/89/d5/02/89d502e1-0442-5674-3438-bbd8b0fb9f51/mzaf_5191436176646378727.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "74748ac4558688cf61c2832a221187ce3b1bf539b6079172034144daad78b8e9",
+          "playbackRate": 3
+        },
+        "metadataSha256": "3ceae6614200229e64ff402be3a8918e7abe02702ae71ac182a736026f76e755",
+        "anchorRecordingId": "apple_music:6817138383",
+        "anchorArtistName": "clwdy",
+        "anchorTrackName": "dreamer"
+      }
+    },
+    {
+      "row": {
+        "style": "complextro",
+        "artist": "clwdy",
+        "song": "twisted!",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ad/7a/87/ad7a87d6-6814-4a28-a604-628dd82c6fb6/mzaf_4057480276664901188.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ec/3d/5c/ec3d5c2b-eee2-acae-b155-4d3124949d1e/612891269437.jpg/600x600bb.jpg",
+        "release_date": "2026-10-30",
+        "duration_sec": "191.618",
+        "artist_genre": "complextro",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/dreamer/6817138382?i=6817138383&uo=4",
+        "source_url": "https://music.apple.com/us/album/twisted/6817138382?i=6817139111&uo=4",
+        "recording_id": "apple_music:6817139111",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "complextro",
+        "artist": "clwdy",
+        "song": "twisted!",
+        "recordingUrl": "https://music.apple.com/us/album/twisted/6817138382?i=6817139111&uo=4",
+        "recordingId": "apple_music:6817139111",
+        "provider": "apple_music",
+        "appleTrackId": "6817139111",
+        "releaseTitle": "wake",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ad/7a/87/ad7a87d6-6814-4a28-a604-628dd82c6fb6/mzaf_4057480276664901188.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/dreamer/6817138382?i=6817138383&uo=4",
+        "evidenceLabel": "wake",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6817138382",
+        "appleArtistId": "1607531817",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/twisted/6817138382",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "clwdy"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:07:10.873Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ad/7a/87/ad7a87d6-6814-4a28-a604-628dd82c6fb6/mzaf_4057480276664901188.plus.aac.p.m4a",
+          "sha256": "47df20fe82ad17ef1ba073305a3188ef27f50136a3eb11b4092b708c0d019f60",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "814f1beeac2444d6595eb8b83ddaacfc1bf32f3e6f8240d442f5debed1450884",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2962969710004835,
+          "checkedAt": "2026-12-18T05:07:10.873Z",
+          "recordingId": "apple_music:6817139111",
+          "artist": "clwdy",
+          "song": "twisted!",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ad/7a/87/ad7a87d6-6814-4a28-a604-628dd82c6fb6/mzaf_4057480276664901188.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5099cc827e1cedb4110d46895014d7dba08a6ef183ce30c23c6a9ca630e25b83",
+          "playbackRate": 3
+        },
+        "metadataSha256": "3ceae6614200229e64ff402be3a8918e7abe02702ae71ac182a736026f76e755",
+        "anchorRecordingId": "apple_music:6817138383",
+        "anchorArtistName": "clwdy",
+        "anchorTrackName": "dreamer"
+      }
+    },
+    {
+      "row": {
+        "style": "complextro",
+        "artist": "clwdy",
+        "song": "fragments of who i never was",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/33/b9/fa/33b9fa4f-5b77-8abd-a6fe-b62a0b30df02/mzaf_904883855743360330.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ec/3d/5c/ec3d5c2b-eee2-acae-b155-4d3124949d1e/612891269437.jpg/600x600bb.jpg",
+        "release_date": "2025-09-12",
+        "duration_sec": "361.534",
+        "artist_genre": "complextro",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/dreamer/6817138382?i=6817138383&uo=4",
+        "source_url": "https://music.apple.com/us/album/fragments-of-who-i-never-was/6817138382?i=6817139404&uo=4",
+        "recording_id": "apple_music:6817139404",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "complextro",
+        "artist": "clwdy",
+        "song": "fragments of who i never was",
+        "recordingUrl": "https://music.apple.com/us/album/fragments-of-who-i-never-was/6817138382?i=6817139404&uo=4",
+        "recordingId": "apple_music:6817139404",
+        "provider": "apple_music",
+        "appleTrackId": "6817139404",
+        "releaseTitle": "wake",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/33/b9/fa/33b9fa4f-5b77-8abd-a6fe-b62a0b30df02/mzaf_904883855743360330.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/dreamer/6817138382?i=6817138383&uo=4",
+        "evidenceLabel": "wake",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6817138382",
+        "appleArtistId": "1607531817",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/fragments-of-who-i-never-was/6817138382",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "clwdy"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:11:35.563Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/33/b9/fa/33b9fa4f-5b77-8abd-a6fe-b62a0b30df02/mzaf_904883855743360330.plus.aac.p.m4a",
+          "sha256": "9d9ad40a76c82e9f750a5fdd2eec0cc1bdda6805002cdfb198eb386bcd1e6238",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "814f1beeac2444d6595eb8b83ddaacfc1bf32f3e6f8240d442f5debed1450884",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.253630357990672,
+          "checkedAt": "2026-12-18T05:11:35.563Z",
+          "recordingId": "apple_music:6817139404",
+          "artist": "clwdy",
+          "song": "fragments of who i never was",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/33/b9/fa/33b9fa4f-5b77-8abd-a6fe-b62a0b30df02/mzaf_904883855743360330.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "fee4cdb9954e95f47051ef469b80598262223c68891f8ab809f5260da732dd5e",
+          "playbackRate": 3
+        },
+        "metadataSha256": "3ceae6614200229e64ff402be3a8918e7abe02702ae71ac182a736026f76e755",
+        "anchorRecordingId": "apple_music:6817138383",
+        "anchorArtistName": "clwdy",
+        "anchorTrackName": "dreamer"
+      }
+    },
+    {
+      "row": {
+        "style": "complextro",
+        "artist": "clwdy",
+        "song": "wake",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3f/fd/32/3ffd3267-7620-662f-c886-4b4101de106a/mzaf_14706620081057713527.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ec/3d/5c/ec3d5c2b-eee2-acae-b155-4d3124949d1e/612891269437.jpg/600x600bb.jpg",
+        "release_date": "2026-10-30",
+        "duration_sec": "257.903",
+        "artist_genre": "complextro",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/dreamer/6817138382?i=6817138383&uo=4",
+        "source_url": "https://music.apple.com/us/album/wake/6817138382?i=6817139604&uo=4",
+        "recording_id": "apple_music:6817139604",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "complextro",
+        "artist": "clwdy",
+        "song": "wake",
+        "recordingUrl": "https://music.apple.com/us/album/wake/6817138382?i=6817139604&uo=4",
+        "recordingId": "apple_music:6817139604",
+        "provider": "apple_music",
+        "appleTrackId": "6817139604",
+        "releaseTitle": "wake",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3f/fd/32/3ffd3267-7620-662f-c886-4b4101de106a/mzaf_14706620081057713527.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/dreamer/6817138382?i=6817138383&uo=4",
+        "evidenceLabel": "wake",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6817138382",
+        "appleArtistId": "1607531817",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/wake/6817138382",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "clwdy"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:14:00.171Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3f/fd/32/3ffd3267-7620-662f-c886-4b4101de106a/mzaf_14706620081057713527.plus.aac.p.m4a",
+          "sha256": "3b4baac2e847572d0407b5411a6362d78d2bdc368caf76cef1238ba229c0c84f",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "814f1beeac2444d6595eb8b83ddaacfc1bf32f3e6f8240d442f5debed1450884",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.170413438991728,
+          "checkedAt": "2026-12-18T05:14:00.171Z",
+          "recordingId": "apple_music:6817139604",
+          "artist": "clwdy",
+          "song": "wake",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3f/fd/32/3ffd3267-7620-662f-c886-4b4101de106a/mzaf_14706620081057713527.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "138fd74579edfd9a2c33f5639450e9ff046267b1bfc0d5ecb20bf56e93f96a54",
+          "playbackRate": 3
+        },
+        "metadataSha256": "3ceae6614200229e64ff402be3a8918e7abe02702ae71ac182a736026f76e755",
+        "anchorRecordingId": "apple_music:6817138383",
+        "anchorArtistName": "clwdy",
+        "anchorTrackName": "dreamer"
+      }
+    },
+    {
+      "row": {
+        "style": "complextro",
+        "artist": "E.T.",
+        "song": "Halloween Rage",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/11/03/9e/11039e1c-fb09-0b7d-ef22-8bf6457bfd8c/mzaf_3834147424629404473.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/9a/3e/9e/9a3e9e9b-b12d-86b9-25f2-98bbd01a23d8/cover.jpg/600x600bb.jpg",
+        "release_date": "2013-12-15",
+        "duration_sec": "210.077",
+        "artist_genre": "complextro",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/halloween-rage/750223258",
+        "source_url": "https://music.apple.com/us/album/halloween-rage/750223258?i=750223277&uo=4",
+        "recording_id": "apple_music:750223277",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "complextro",
+        "artist": "E.T.",
+        "song": "Halloween Rage",
+        "recordingUrl": "https://music.apple.com/us/album/halloween-rage/750223258?i=750223277&uo=4",
+        "recordingId": "apple_music:750223277",
+        "provider": "apple_music",
+        "appleTrackId": "750223277",
+        "releaseTitle": "Hard Massive Complextro Vol.3 - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/11/03/9e/11039e1c-fb09-0b7d-ef22-8bf6457bfd8c/mzaf_3834147424629404473.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/halloween-rage/750223258",
+        "evidenceLabel": "Apple Music · Hard Massive Complextro Vol.3 - EP",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "750223258",
+        "appleArtistId": "750223278",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/halloween-rage/750223258",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "E.T."
+          }
+        ],
+        "checkedAt": "2026-12-18T05:03:32.344Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/11/03/9e/11039e1c-fb09-0b7d-ef22-8bf6457bfd8c/mzaf_3834147424629404473.plus.aac.p.m4a",
+          "sha256": "0d81eb3a4f7a05517c3fbe0ce6ef2582f2b1b850e89ddf098454649ea6da87cd",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "249c83520d6984d227951bff2aeed7bfa0050fde5753f1a5a442f7dbe84440eb",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2344087810381756,
+          "checkedAt": "2026-12-18T05:03:32.344Z",
+          "recordingId": "apple_music:750223277",
+          "artist": "E.T.",
+          "song": "Halloween Rage",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/11/03/9e/11039e1c-fb09-0b7d-ef22-8bf6457bfd8c/mzaf_3834147424629404473.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6a5379db394c5022aec586b2c32e29db495cf67c1ef5a3cc8d7f2b68c46080cd",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7a21788d65da6fad829a6ff3d7335487d885e1cf59c99447d94b7e1d3fb75c81"
+      }
+    },
+    {
+      "row": {
+        "style": "complextro",
+        "artist": "Jungo Dale",
+        "song": "UltraGUN",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/67/71/d4/6771d400-243d-aff0-3735-18eac697b76a/mzaf_7145678864998080086.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/9a/3e/9e/9a3e9e9b-b12d-86b9-25f2-98bbd01a23d8/cover.jpg/600x600bb.jpg",
+        "release_date": "2013-12-15",
+        "duration_sec": "303.667",
+        "artist_genre": "complextro",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/ultragun/750223258",
+        "source_url": "https://music.apple.com/us/album/ultragun/750223258?i=750223286&uo=4",
+        "recording_id": "apple_music:750223286",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "complextro",
+        "artist": "Jungo Dale",
+        "song": "UltraGUN",
+        "recordingUrl": "https://music.apple.com/us/album/ultragun/750223258?i=750223286&uo=4",
+        "recordingId": "apple_music:750223286",
+        "provider": "apple_music",
+        "appleTrackId": "750223286",
+        "releaseTitle": "Hard Massive Complextro Vol.3 - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/67/71/d4/6771d400-243d-aff0-3735-18eac697b76a/mzaf_7145678864998080086.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/ultragun/750223258",
+        "evidenceLabel": "Apple Music · Hard Massive Complextro Vol.3 - EP",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "750223258",
+        "appleArtistId": "750223287",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/ultragun/750223258",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Jungo Dale"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:03:30.599Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/67/71/d4/6771d400-243d-aff0-3735-18eac697b76a/mzaf_7145678864998080086.plus.aac.p.m4a",
+          "sha256": "3e29ed2bb864934eda77da3c4d703c640e400c1a397f45058d10926e43614f6f",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "249c83520d6984d227951bff2aeed7bfa0050fde5753f1a5a442f7dbe84440eb",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2519269950101504,
+          "checkedAt": "2026-12-18T05:03:30.599Z",
+          "recordingId": "apple_music:750223286",
+          "artist": "Jungo Dale",
+          "song": "UltraGUN",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/67/71/d4/6771d400-243d-aff0-3735-18eac697b76a/mzaf_7145678864998080086.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3f94dd78da24bdeef568eec6ae119e1cb81480d437894742d5fbf25e4c6f5a7f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7a21788d65da6fad829a6ff3d7335487d885e1cf59c99447d94b7e1d3fb75c81"
+      }
+    },
+    {
+      "row": {
+        "style": "complextro",
+        "artist": "Dj Sceet",
+        "song": "OneShot",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/d9/a4/1a/d9a41ac4-484f-1bd9-9ebc-9eca089a7530/mzaf_3934801775282938247.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/9a/3e/9e/9a3e9e9b-b12d-86b9-25f2-98bbd01a23d8/cover.jpg/600x600bb.jpg",
+        "release_date": "2013-12-15",
+        "duration_sec": "221.623",
+        "artist_genre": "complextro",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/oneshot/750223258",
+        "source_url": "https://music.apple.com/us/album/oneshot/750223258?i=750223290&uo=4",
+        "recording_id": "apple_music:750223290",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "complextro",
+        "artist": "Dj Sceet",
+        "song": "OneShot",
+        "recordingUrl": "https://music.apple.com/us/album/oneshot/750223258?i=750223290&uo=4",
+        "recordingId": "apple_music:750223290",
+        "provider": "apple_music",
+        "appleTrackId": "750223290",
+        "releaseTitle": "Hard Massive Complextro Vol.3 - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/d9/a4/1a/d9a41ac4-484f-1bd9-9ebc-9eca089a7530/mzaf_3934801775282938247.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/oneshot/750223258",
+        "evidenceLabel": "Apple Music · Hard Massive Complextro Vol.3 - EP",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "750223258",
+        "appleArtistId": "750223291",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/oneshot/750223258",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dj Sceet"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:03:30.533Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/d9/a4/1a/d9a41ac4-484f-1bd9-9ebc-9eca089a7530/mzaf_3934801775282938247.plus.aac.p.m4a",
+          "sha256": "61f1b61cee3baff080cb3c88c696fde60d747bb5ceb6b10156617e6afe74e682",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "249c83520d6984d227951bff2aeed7bfa0050fde5753f1a5a442f7dbe84440eb",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.5034551249976027,
+          "checkedAt": "2026-12-18T05:03:30.533Z",
+          "recordingId": "apple_music:750223290",
+          "artist": "Dj Sceet",
+          "song": "OneShot",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/d9/a4/1a/d9a41ac4-484f-1bd9-9ebc-9eca089a7530/mzaf_3934801775282938247.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0e563378ad68ca5b69d10bff5627fe210a31de5ea915373e9765af5900b36669",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7a21788d65da6fad829a6ff3d7335487d885e1cf59c99447d94b7e1d3fb75c81"
+      }
+    },
+    {
+      "row": {
+        "style": "complextro",
+        "artist": "Archyvolt",
+        "song": "Kaway",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/98/04/22/980422ca-09c6-aa41-0036-12032207d7ca/mzaf_2857606550399796336.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/9a/3e/9e/9a3e9e9b-b12d-86b9-25f2-98bbd01a23d8/cover.jpg/600x600bb.jpg",
+        "release_date": "2013-12-15",
+        "duration_sec": "279.282",
+        "artist_genre": "complextro",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/kaway/750223258",
+        "source_url": "https://music.apple.com/us/album/kaway/750223258?i=750223294&uo=4",
+        "recording_id": "apple_music:750223294",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "complextro",
+        "artist": "Archyvolt",
+        "song": "Kaway",
+        "recordingUrl": "https://music.apple.com/us/album/kaway/750223258?i=750223294&uo=4",
+        "recordingId": "apple_music:750223294",
+        "provider": "apple_music",
+        "appleTrackId": "750223294",
+        "releaseTitle": "Hard Massive Complextro Vol.3 - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/98/04/22/980422ca-09c6-aa41-0036-12032207d7ca/mzaf_2857606550399796336.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/kaway/750223258",
+        "evidenceLabel": "Apple Music · Hard Massive Complextro Vol.3 - EP",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "750223258",
+        "appleArtistId": "649650873",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/kaway/750223258",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Archyvolt"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:03:25.735Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/98/04/22/980422ca-09c6-aa41-0036-12032207d7ca/mzaf_2857606550399796336.plus.aac.p.m4a",
+          "sha256": "492701f7125221d7d6ef91adff648611833d7f4e599d87670a54ebc886c3bda0",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "249c83520d6984d227951bff2aeed7bfa0050fde5753f1a5a442f7dbe84440eb",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.256236401008757,
+          "checkedAt": "2026-12-18T05:03:25.735Z",
+          "recordingId": "apple_music:750223294",
+          "artist": "Archyvolt",
+          "song": "Kaway",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/98/04/22/980422ca-09c6-aa41-0036-12032207d7ca/mzaf_2857606550399796336.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4a9721ba6d1de3174fae0d439e24b71f5eb924b536bb9a24898d4609d4ee5984",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7a21788d65da6fad829a6ff3d7335487d885e1cf59c99447d94b7e1d3fb75c81"
+      }
+    },
+    {
+      "row": {
+        "style": "complextro",
+        "artist": "DJ NaTan ShmiT",
+        "song": "Breath of Moscow",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/7c/b9/12/7cb912fa-c2f2-88c9-4d6f-f648864ddf81/mzaf_8282607081073039720.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/9a/3e/9e/9a3e9e9b-b12d-86b9-25f2-98bbd01a23d8/cover.jpg/600x600bb.jpg",
+        "release_date": "2013-12-15",
+        "duration_sec": "266.25",
+        "artist_genre": "complextro",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/breath-of-moscow/750223258",
+        "source_url": "https://music.apple.com/us/album/breath-of-moscow/750223258?i=750223295&uo=4",
+        "recording_id": "apple_music:750223295",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "complextro",
+        "artist": "DJ NaTan ShmiT",
+        "song": "Breath of Moscow",
+        "recordingUrl": "https://music.apple.com/us/album/breath-of-moscow/750223258?i=750223295&uo=4",
+        "recordingId": "apple_music:750223295",
+        "provider": "apple_music",
+        "appleTrackId": "750223295",
+        "releaseTitle": "Hard Massive Complextro Vol.3 - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/7c/b9/12/7cb912fa-c2f2-88c9-4d6f-f648864ddf81/mzaf_8282607081073039720.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/breath-of-moscow/750223258",
+        "evidenceLabel": "Apple Music · Hard Massive Complextro Vol.3 - EP",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "750223258",
+        "appleArtistId": "689323992",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/breath-of-moscow/750223258",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ NaTan ShmiT"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:03:34.627Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/7c/b9/12/7cb912fa-c2f2-88c9-4d6f-f648864ddf81/mzaf_8282607081073039720.plus.aac.p.m4a",
+          "sha256": "7ed21147f18c3899e250477fa9f73bbad38f557e70f242aa4a4afda45f0a0bb9",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "249c83520d6984d227951bff2aeed7bfa0050fde5753f1a5a442f7dbe84440eb",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2217118829921603,
+          "checkedAt": "2026-12-18T05:03:34.627Z",
+          "recordingId": "apple_music:750223295",
+          "artist": "DJ NaTan ShmiT",
+          "song": "Breath of Moscow",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/7c/b9/12/7cb912fa-c2f2-88c9-4d6f-f648864ddf81/mzaf_8282607081073039720.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c6afcce85474791cd4dbbba5037c769b3dce5cbc30baea0747b5a3072ba5f75f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7a21788d65da6fad829a6ff3d7335487d885e1cf59c99447d94b7e1d3fb75c81"
       }
     }
   ],

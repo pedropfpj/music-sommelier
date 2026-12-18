@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "progressive_psy",
-  "checkedAt": "2026-12-18T03:22:05.821Z",
+  "checkedAt": "2026-12-18T04:58:59.421Z",
   "records": [
     {
       "row": {
@@ -2258,6 +2258,1122 @@
         "anchorRecordingId": "apple_music:380126625",
         "anchorArtistName": "Motion Drive",
         "anchorTrackName": "The journey"
+      }
+    },
+    {
+      "row": {
+        "style": "progressive_psy",
+        "artist": "Fabio Fusco",
+        "song": "Be with You",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ec/ed/6d/eced6d13-6414-4f5f-00d7-97e9561ec076/mzaf_7718993331915492878.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/2c/7f/3e/2c7f3ece-9698-3648-1b0b-0e2f87ccd578/196922039980_Cover.jpg/600x600bb.jpg",
+        "release_date": "2017-11-24",
+        "duration_sec": "504.7",
+        "artist_genre": "progressive psy",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/i-see-the-future/1622376692?i=1622376992&uo=4",
+        "source_url": "https://music.apple.com/gb/album/be-with-you/1622376692?i=1622376966&uo=4",
+        "recording_id": "apple_music:1622376966",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "progressive_psy",
+        "artist": "Fabio Fusco",
+        "song": "Be with You",
+        "recordingUrl": "https://music.apple.com/gb/album/be-with-you/1622376692?i=1622376966&uo=4",
+        "recordingId": "apple_music:1622376966",
+        "provider": "apple_music",
+        "appleTrackId": "1622376966",
+        "releaseTitle": "Therapy",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ec/ed/6d/eced6d13-6414-4f5f-00d7-97e9561ec076/mzaf_7718993331915492878.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/i-see-the-future/1622376692?i=1622376992&uo=4",
+        "evidenceLabel": "Therapy",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1622376692",
+        "appleArtistId": "323260520",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/be-with-you/1622376692",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Fabio Fusco"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:56.199Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ec/ed/6d/eced6d13-6414-4f5f-00d7-97e9561ec076/mzaf_7718993331915492878.plus.aac.p.m4a",
+          "sha256": "5e075fc0eb5333a1ca331e231d1297d7165220657da7c68c6d5b4c762de7f669",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1a5d24b1011ae873263898c932b80c3360efb6f69e5a9c8a4ef5753b1f463a9c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.325981835021649,
+          "checkedAt": "2026-12-18T04:58:56.199Z",
+          "recordingId": "apple_music:1622376966",
+          "artist": "Fabio Fusco",
+          "song": "Be with You",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ec/ed/6d/eced6d13-6414-4f5f-00d7-97e9561ec076/mzaf_7718993331915492878.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "00ba56757c8ecf18e2e3bd16f2552960604d662faa2b32284c07718b11e9c1c1",
+          "playbackRate": 3
+        },
+        "metadataSha256": "faab3641796810f2fbcb6f3501fd6152d387dc90c50f19759d929899635b6587",
+        "anchorRecordingId": "apple_music:1622376992",
+        "anchorArtistName": "Fabio Fusco",
+        "anchorTrackName": "I See the Future"
+      }
+    },
+    {
+      "row": {
+        "style": "progressive_psy",
+        "artist": "Ritmo",
+        "song": "Simplest C",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cb/44/9c/cb449cae-8701-2832-2431-481e04c173e1/mzaf_13990147909210546173.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/80/84/53/80845340-f52c-e8c9-14fe-50e285cdfdd3/5063181341046_cover.jpg/600x600bb.jpg",
+        "release_date": "2023-06-09",
+        "duration_sec": "459.625",
+        "artist_genre": "progressive psy",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/the-soul/1687284657?i=1687284659&uo=4",
+        "source_url": "https://music.apple.com/gb/album/simplest-c/1687284657?i=1687284658&uo=4",
+        "recording_id": "apple_music:1687284658",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "progressive_psy",
+        "artist": "Ritmo",
+        "song": "Simplest C",
+        "recordingUrl": "https://music.apple.com/gb/album/simplest-c/1687284657?i=1687284658&uo=4",
+        "recordingId": "apple_music:1687284658",
+        "provider": "apple_music",
+        "appleTrackId": "1687284658",
+        "releaseTitle": "Roots",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cb/44/9c/cb449cae-8701-2832-2431-481e04c173e1/mzaf_13990147909210546173.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/the-soul/1687284657?i=1687284659&uo=4",
+        "evidenceLabel": "Roots",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1687284657",
+        "appleArtistId": "202735558",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/simplest-c/1687284657",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ritmo"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:55.980Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cb/44/9c/cb449cae-8701-2832-2431-481e04c173e1/mzaf_13990147909210546173.plus.aac.p.m4a",
+          "sha256": "8439d68fe5ca511fcd70c368ad8790012274dc0d148ed61b4585a860d73b8688",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "28ca2b2110327784b5bd3425a818bbfc5de43271235eedada742013c33d0ce40",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1695203740047346,
+          "checkedAt": "2026-12-18T04:58:55.980Z",
+          "recordingId": "apple_music:1687284658",
+          "artist": "Ritmo",
+          "song": "Simplest C",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cb/44/9c/cb449cae-8701-2832-2431-481e04c173e1/mzaf_13990147909210546173.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "911e704c8c5f5f742cc2eaf4545be4a84fe9674f082a96a9c7da74fe17ca777e",
+          "playbackRate": 3
+        },
+        "metadataSha256": "e8580d81cf1553b56c830e38ba166d4f656bd2d738accb56d0637215109e02bf",
+        "anchorRecordingId": "apple_music:1687284659",
+        "anchorArtistName": "Ritmo",
+        "anchorTrackName": "The Soul"
+      }
+    },
+    {
+      "row": {
+        "style": "progressive_psy",
+        "artist": "Sideform",
+        "song": "Digital Fortress",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/b4/7f/4a/b47f4ab2-dc6b-a315-9490-78a5bb53fd38/mzaf_2840383496586345648.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/ce/88/6f/ce886f4d-c65c-84ae-c78a-19b0b149c62c/889326500971_cover.jpg/600x600bb.jpg",
+        "release_date": "2015-11-30",
+        "duration_sec": "434.751",
+        "artist_genre": "progressive psy",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/orbital-spin/1729323593?i=1729323597&uo=4",
+        "source_url": "https://music.apple.com/gb/album/digital-fortress/1729323593?i=1729323594&uo=4",
+        "recording_id": "apple_music:1729323594",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "progressive_psy",
+        "artist": "Sideform",
+        "song": "Digital Fortress",
+        "recordingUrl": "https://music.apple.com/gb/album/digital-fortress/1729323593?i=1729323594&uo=4",
+        "recordingId": "apple_music:1729323594",
+        "provider": "apple_music",
+        "appleTrackId": "1729323594",
+        "releaseTitle": "Momentum",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/b4/7f/4a/b47f4ab2-dc6b-a315-9490-78a5bb53fd38/mzaf_2840383496586345648.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/orbital-spin/1729323593?i=1729323597&uo=4",
+        "evidenceLabel": "Momentum",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1729323593",
+        "appleArtistId": "325977224",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/digital-fortress/1729323593",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sideform"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:56.311Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/b4/7f/4a/b47f4ab2-dc6b-a315-9490-78a5bb53fd38/mzaf_2840383496586345648.plus.aac.p.m4a",
+          "sha256": "06a7b79000dd7f7b4f2368318cfb9f6a9becb9ebe25e2b48037575618a360101",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a2e20d8c1ce1c0a6cad3edd5a22ba8734a77dcf7241874a9c4630e68f875dcd8",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.408186688004338,
+          "checkedAt": "2026-12-18T04:58:56.311Z",
+          "recordingId": "apple_music:1729323594",
+          "artist": "Sideform",
+          "song": "Digital Fortress",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/b4/7f/4a/b47f4ab2-dc6b-a315-9490-78a5bb53fd38/mzaf_2840383496586345648.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c9cc49fa6158e2f1da56a32b96e35d5a5724746cbdf20d3a52ec27108850d06e",
+          "playbackRate": 3
+        },
+        "metadataSha256": "e8580d81cf1553b56c830e38ba166d4f656bd2d738accb56d0637215109e02bf",
+        "anchorRecordingId": "apple_music:1729323597",
+        "anchorArtistName": "Sideform",
+        "anchorTrackName": "Orbital Spin"
+      }
+    },
+    {
+      "row": {
+        "style": "progressive_psy",
+        "artist": "Animato",
+        "song": "Harmonize",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/87/b8/f0/87b8f0d0-b276-899b-83b1-f5ecdbd03627/mzaf_6964066485687337390.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b3/23/1a/b3231a54-0a05-63e3-11de-e8ec0861f581/192641394508_cover.jpg/600x600bb.jpg",
+        "release_date": "2017-03-13",
+        "duration_sec": "504.348",
+        "artist_genre": "progressive psy",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/tuvan/1789546360?i=1789546366&uo=4",
+        "source_url": "https://music.apple.com/gb/album/harmonize/1789546360?i=1789546361&uo=4",
+        "recording_id": "apple_music:1789546361",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "progressive_psy",
+        "artist": "Animato",
+        "song": "Harmonize",
+        "recordingUrl": "https://music.apple.com/gb/album/harmonize/1789546360?i=1789546361&uo=4",
+        "recordingId": "apple_music:1789546361",
+        "provider": "apple_music",
+        "appleTrackId": "1789546361",
+        "releaseTitle": "Harmonize",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/87/b8/f0/87b8f0d0-b276-899b-83b1-f5ecdbd03627/mzaf_6964066485687337390.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/tuvan/1789546360?i=1789546366&uo=4",
+        "evidenceLabel": "Harmonize",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1789546360",
+        "appleArtistId": "266791407",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/harmonize/1789546360",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Animato"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:59.421Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/87/b8/f0/87b8f0d0-b276-899b-83b1-f5ecdbd03627/mzaf_6964066485687337390.plus.aac.p.m4a",
+          "sha256": "7e79a927a071735cedfe93ef4db34d60f6dbf758c32f5463073fe731285c901f",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "10c015b84992dfc1ebf18b8f05876643f2cc2fbec82d72f8baeaf4676895a945",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2894383810135777,
+          "checkedAt": "2026-12-18T04:58:59.421Z",
+          "recordingId": "apple_music:1789546361",
+          "artist": "Animato",
+          "song": "Harmonize",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/87/b8/f0/87b8f0d0-b276-899b-83b1-f5ecdbd03627/mzaf_6964066485687337390.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2102ef8204f213e7a17f946f7342d9d616917996bc91c8cdebdec3559c0392a5",
+          "playbackRate": 3
+        },
+        "metadataSha256": "495fdfba9387c7835bfd76ed025135b1ac0b8262e3d21f0c80bc13a6e5e3d758",
+        "anchorRecordingId": "apple_music:1789546366",
+        "anchorArtistName": "Animato",
+        "anchorTrackName": "Tuvan"
+      }
+    },
+    {
+      "row": {
+        "style": "progressive_psy",
+        "artist": "Vibrasphere",
+        "song": "Morning Breeze",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e9/b2/de/e9b2de7a-b9e8-97b2-eb1c-817bcb70c4b0/mzaf_8457771777526572313.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e1/f5/96/e1f5961d-5b83-bc81-1fad-211de4e8f665/mzi.svqdqxbv.jpg/600x600bb.jpg",
+        "release_date": "2006-04-11",
+        "duration_sec": "514.32",
+        "artist_genre": "progressive psy",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/seven-days-to-daylight/180824249?i=180827667&uo=4",
+        "source_url": "https://music.apple.com/gb/album/morning-breeze/180824249?i=180828555&uo=4",
+        "recording_id": "apple_music:180828555",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "progressive_psy",
+        "artist": "Vibrasphere",
+        "song": "Morning Breeze",
+        "recordingUrl": "https://music.apple.com/gb/album/morning-breeze/180824249?i=180828555&uo=4",
+        "recordingId": "apple_music:180828555",
+        "provider": "apple_music",
+        "appleTrackId": "180828555",
+        "releaseTitle": "Archipelago",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e9/b2/de/e9b2de7a-b9e8-97b2-eb1c-817bcb70c4b0/mzaf_8457771777526572313.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/seven-days-to-daylight/180824249?i=180827667&uo=4",
+        "evidenceLabel": "Archipelago",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "180824249",
+        "appleArtistId": "7301023",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/morning-breeze/180824249",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Vibrasphere"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:50.031Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e9/b2/de/e9b2de7a-b9e8-97b2-eb1c-817bcb70c4b0/mzaf_8457771777526572313.plus.aac.p.m4a",
+          "sha256": "596505aa65c141fe36951c0bae47042c2c09d5200e0f1642dee1feccd68482cb",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3e91e3bece51302d955e5a39ec38db7357eb5ec5f1474259f3b5af8d2d0e55fc",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2624060590172435,
+          "checkedAt": "2026-12-18T04:58:50.031Z",
+          "recordingId": "apple_music:180828555",
+          "artist": "Vibrasphere",
+          "song": "Morning Breeze",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e9/b2/de/e9b2de7a-b9e8-97b2-eb1c-817bcb70c4b0/mzaf_8457771777526572313.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "48effb1b5b2639bd8e7b6654192a91069655282b33d902d0b3abccdd29aa8607",
+          "playbackRate": 3
+        },
+        "metadataSha256": "495fdfba9387c7835bfd76ed025135b1ac0b8262e3d21f0c80bc13a6e5e3d758",
+        "anchorRecordingId": "apple_music:180827667",
+        "anchorArtistName": "Vibrasphere",
+        "anchorTrackName": "Seven Days to Daylight"
+      }
+    },
+    {
+      "row": {
+        "style": "progressive_psy",
+        "artist": "Hi Profile",
+        "song": "Believe",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c9/62/6c/c9626cd1-936a-d8fa-5d2d-59f43393c7f3/mzaf_15934928197878938193.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/11/91/35/119135ba-d5bc-c2e3-4f4c-d813fea2bb63/0.jpg/600x600bb.jpg",
+        "release_date": "2022-08-10",
+        "duration_sec": "487.463",
+        "artist_genre": "progressive psy",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/machines-in-heaven/1819333390?i=1819333400&uo=4",
+        "source_url": "https://music.apple.com/us/album/believe/1819333390?i=1819333393&uo=4",
+        "recording_id": "apple_music:1819333393",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "progressive_psy",
+        "artist": "Hi Profile",
+        "song": "Believe",
+        "recordingUrl": "https://music.apple.com/us/album/believe/1819333390?i=1819333393&uo=4",
+        "recordingId": "apple_music:1819333393",
+        "provider": "apple_music",
+        "appleTrackId": "1819333393",
+        "releaseTitle": "Origins",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c9/62/6c/c9626cd1-936a-d8fa-5d2d-59f43393c7f3/mzaf_15934928197878938193.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/machines-in-heaven/1819333390?i=1819333400&uo=4",
+        "evidenceLabel": "Origins",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1819333390",
+        "appleArtistId": "326276739",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/believe/1819333390",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Hi Profile"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:51.242Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c9/62/6c/c9626cd1-936a-d8fa-5d2d-59f43393c7f3/mzaf_15934928197878938193.plus.aac.p.m4a",
+          "sha256": "ab33b62b07b843b23053e2db9eebbf8f532672e1658eed6470e18d5201823a8d",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3b945eb0dae8813780cfe971bf2af4aface3e2323344be6880473c2b9e41424d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.7285808610271407,
+          "checkedAt": "2026-12-18T04:58:51.242Z",
+          "recordingId": "apple_music:1819333393",
+          "artist": "Hi Profile",
+          "song": "Believe",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c9/62/6c/c9626cd1-936a-d8fa-5d2d-59f43393c7f3/mzaf_15934928197878938193.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "58cc600ca664ec8738205052ed13c524588e233a3bd4900b15a13c6acfd28d26",
+          "playbackRate": 3
+        },
+        "metadataSha256": "ad5ef3683e0d22abb8106b2473f2906be23c80401658612113519ac8afc61fa0",
+        "anchorRecordingId": "apple_music:1819333400",
+        "anchorArtistName": "Hi Profile",
+        "anchorTrackName": "Machines in Heaven"
+      }
+    },
+    {
+      "row": {
+        "style": "progressive_psy",
+        "artist": "Day Din",
+        "song": "Boys & Toys",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/69/1f/0d/691f0daf-1076-b98b-7a80-8be35d398909/mzaf_5049734671592777301.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/42/fe/bb/42febb15-3113-c2bd-0ca0-f858cd123813/artwork.jpg/600x600bb.jpg",
+        "release_date": "2025-09-05",
+        "duration_sec": "343.478",
+        "artist_genre": "progressive psy",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/its-all-true/1827589357?i=1827589358&uo=4",
+        "source_url": "https://music.apple.com/gb/album/boys-toys/1827589357?i=1827589360&uo=4",
+        "recording_id": "apple_music:1827589360",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "progressive_psy",
+        "artist": "Day Din",
+        "song": "Boys & Toys",
+        "recordingUrl": "https://music.apple.com/gb/album/boys-toys/1827589357?i=1827589360&uo=4",
+        "recordingId": "apple_music:1827589360",
+        "provider": "apple_music",
+        "appleTrackId": "1827589360",
+        "releaseTitle": "The Unfinished",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/69/1f/0d/691f0daf-1076-b98b-7a80-8be35d398909/mzaf_5049734671592777301.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/its-all-true/1827589357?i=1827589358&uo=4",
+        "evidenceLabel": "The Unfinished",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1827589357",
+        "appleArtistId": "252371175",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/boys-toys/1827589357",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Day Din"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:49.942Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/69/1f/0d/691f0daf-1076-b98b-7a80-8be35d398909/mzaf_5049734671592777301.plus.aac.p.m4a",
+          "sha256": "38aaae5823d0e8fb47cc6d49087f7d405274ab03cffff84fe442283772e0bb54",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.0078,
+            "pcmBytes": 10586752
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9a3265c393564696e2e725d9d6fc78c32cf69bb57761664fdd0c1be47c7226b1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2634555910184813,
+          "checkedAt": "2026-12-18T04:58:49.942Z",
+          "recordingId": "apple_music:1827589360",
+          "artist": "Day Din",
+          "song": "Boys & Toys",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/69/1f/0d/691f0daf-1076-b98b-7a80-8be35d398909/mzaf_5049734671592777301.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "023d8106ff24c8fdc771e110ebcc4dbbc413af5c466f84cf386679258e986aff",
+          "playbackRate": 3
+        },
+        "metadataSha256": "faab3641796810f2fbcb6f3501fd6152d387dc90c50f19759d929899635b6587",
+        "anchorRecordingId": "apple_music:1827589358",
+        "anchorArtistName": "Day Din",
+        "anchorTrackName": "It's All True"
+      }
+    },
+    {
+      "row": {
+        "style": "progressive_psy",
+        "artist": "Perfect Stranger",
+        "song": "Monolith",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/28/ae/b5/28aeb58a-a69d-91c1-cf8d-b90ea4350cc9/mzaf_10609411391774014206.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bc/aa/3c/bcaa3ca8-51ed-70f4-9a37-ad51200e0bae/cover.jpg/600x600bb.jpg",
+        "release_date": "2012-09-25",
+        "duration_sec": "695.739",
+        "artist_genre": "progressive psy",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/br/album/easy/1840457254?i=1840457259&uo=4",
+        "source_url": "https://music.apple.com/br/album/monolith/1840457254?i=1840457255&uo=4",
+        "recording_id": "apple_music:1840457255",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "progressive_psy",
+        "artist": "Perfect Stranger",
+        "song": "Monolith",
+        "recordingUrl": "https://music.apple.com/br/album/monolith/1840457254?i=1840457255&uo=4",
+        "recordingId": "apple_music:1840457255",
+        "provider": "apple_music",
+        "appleTrackId": "1840457255",
+        "releaseTitle": "Masters of Psytrance, Vol. 13",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/28/ae/b5/28aeb58a-a69d-91c1-cf8d-b90ea4350cc9/mzaf_10609411391774014206.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/br/album/easy/1840457254?i=1840457259&uo=4",
+        "evidenceLabel": "Masters of Psytrance, Vol. 13",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1840457254",
+        "appleArtistId": "73027919",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/br/album/monolith/1840457254",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Perfect Stranger"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:58.114Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/28/ae/b5/28aeb58a-a69d-91c1-cf8d-b90ea4350cc9/mzaf_10609411391774014206.plus.aac.p.m4a",
+          "sha256": "a23c31cd5da50c01d87f39b5bf87f6063e70aa48fc383c42b1bd7a7299a206a9",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000907,
+            "pcmBytes": 10584320
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a5addb57d7861f08339638a39e1dbe4d406e4133a8151249549489d8d9bdbf43",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2084452929990994,
+          "checkedAt": "2026-12-18T04:58:58.114Z",
+          "recordingId": "apple_music:1840457255",
+          "artist": "Perfect Stranger",
+          "song": "Monolith",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/28/ae/b5/28aeb58a-a69d-91c1-cf8d-b90ea4350cc9/mzaf_10609411391774014206.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "08c748c687a6c48a464b2a454897d23c0a7b3fc3317e29ddc27d9e2593279ffa",
+          "playbackRate": 3
+        },
+        "metadataSha256": "ec494718e839b5c1576cceaf0eaea56f4cf87b4b5a0bf7b8bdeefc0114543634",
+        "anchorRecordingId": "apple_music:1840457259",
+        "anchorArtistName": "Perfect Stranger",
+        "anchorTrackName": "Easy"
+      }
+    },
+    {
+      "row": {
+        "style": "progressive_psy",
+        "artist": "Motion Drive",
+        "song": "Facts of Life",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/07/c3/53/07c35320-8994-cb5c-d772-d925cfbce30e/mzaf_6347041789946938995.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/98/60/25/mzi.wiysjhuh.jpg/600x600bb.jpg",
+        "release_date": "2010-08-10",
+        "duration_sec": "457.246",
+        "artist_genre": "progressive psy",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/the-journey/380126557?i=380126625&uo=4",
+        "source_url": "https://music.apple.com/us/album/facts-of-life/380126557?i=380126593&uo=4",
+        "recording_id": "apple_music:380126593",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "progressive_psy",
+        "artist": "Motion Drive",
+        "song": "Facts of Life",
+        "recordingUrl": "https://music.apple.com/us/album/facts-of-life/380126557?i=380126593&uo=4",
+        "recordingId": "apple_music:380126593",
+        "provider": "apple_music",
+        "appleTrackId": "380126593",
+        "releaseTitle": "In the Dirt",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/07/c3/53/07c35320-8994-cb5c-d772-d925cfbce30e/mzaf_6347041789946938995.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/the-journey/380126557?i=380126625&uo=4",
+        "evidenceLabel": "In the Dirt",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "380126557",
+        "appleArtistId": "256835458",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/facts-of-life/380126557",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Motion Drive"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:50.945Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/07/c3/53/07c35320-8994-cb5c-d772-d925cfbce30e/mzaf_6347041789946938995.plus.aac.p.m4a",
+          "sha256": "4a38e4110fda74fc4dd1802452453da8bf0ac4707bd7c17a3f5f301929c508f5",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6b12dd2a06a4ad106c46540dcedf01f385568ed9f0f5b6a29e600bf85b1e23c0",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.197550332019388,
+          "checkedAt": "2026-12-18T04:58:50.945Z",
+          "recordingId": "apple_music:380126593",
+          "artist": "Motion Drive",
+          "song": "Facts of Life",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/07/c3/53/07c35320-8994-cb5c-d772-d925cfbce30e/mzaf_6347041789946938995.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c3149b65489223e1ebe3a23e9ff2f3b45ddf2437d61bbe3f670d88f085d8e561",
+          "playbackRate": 3
+        },
+        "metadataSha256": "01ca881f9bc6ea9d0b4b8a6dbc6ab8313c69877e76a75c1f36d920e85828cc5d",
+        "anchorRecordingId": "apple_music:380126625",
+        "anchorArtistName": "Motion Drive",
+        "anchorTrackName": "The journey"
+      }
+    },
+    {
+      "row": {
+        "style": "progressive_psy",
+        "artist": "Vertex",
+        "song": "Ocean",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/4b/80/8f/4b808fc7-c28c-88a3-82f0-8ac11b60c115/mzaf_15218589884838685196.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/77/87/57/mzi.wgqlinkz.jpg/600x600bb.jpg",
+        "release_date": "2010-10-12",
+        "duration_sec": "497.351",
+        "artist_genre": "progressive psy",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/poseidon/393846641?i=393846782&uo=4",
+        "source_url": "https://music.apple.com/gb/album/ocean/393846641?i=393846651&uo=4",
+        "recording_id": "apple_music:393846651",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "progressive_psy",
+        "artist": "Vertex",
+        "song": "Ocean",
+        "recordingUrl": "https://music.apple.com/gb/album/ocean/393846641?i=393846651&uo=4",
+        "recordingId": "apple_music:393846651",
+        "provider": "apple_music",
+        "appleTrackId": "393846651",
+        "releaseTitle": "Ocean",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/4b/80/8f/4b808fc7-c28c-88a3-82f0-8ac11b60c115/mzaf_15218589884838685196.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/poseidon/393846641?i=393846782&uo=4",
+        "evidenceLabel": "Ocean",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "393846641",
+        "appleArtistId": "292902000",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/ocean/393846641",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Vertex"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:56.079Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/4b/80/8f/4b808fc7-c28c-88a3-82f0-8ac11b60c115/mzaf_15218589884838685196.plus.aac.p.m4a",
+          "sha256": "49649d5b2bcc28a6bf96365e408ad3cf948e7acd708ca298030aa0817976af88",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0471125607f5f6d0902fafba5271d1c9b6079fc8df542f09f79e7319cf38e178",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2438852510114646,
+          "checkedAt": "2026-12-18T04:58:56.079Z",
+          "recordingId": "apple_music:393846651",
+          "artist": "Vertex",
+          "song": "Ocean",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/4b/80/8f/4b808fc7-c28c-88a3-82f0-8ac11b60c115/mzaf_15218589884838685196.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "80fda88459e13d085ef741b3626695e234978ec9d13125cc3f627be19aeaf128",
+          "playbackRate": 3
+        },
+        "metadataSha256": "65d7ff7e8d436428c14d8aceda374f6d1661d0707a26081e70de1fd93a4db6a6",
+        "anchorRecordingId": "apple_music:393846782",
+        "anchorArtistName": "Vertex",
+        "anchorTrackName": "Poseidon"
+      }
+    },
+    {
+      "row": {
+        "style": "progressive_psy",
+        "artist": "Audiomatic",
+        "song": "Asprovalta Calling",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/72/42/67/72426720-f944-f1cf-6ab2-2e031135c195/mzaf_9545116878264084747.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/78/be/cf/78becf0c-7d2f-db42-0604-11c19dc9fdc1/4250250404264_Cover.jpg/600x600bb.jpg",
+        "release_date": "2011-05-03",
+        "duration_sec": "389.333",
+        "artist_genre": "progressive psy",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/windows-of-our-soul/424884109?i=424884139&uo=4",
+        "source_url": "https://music.apple.com/gb/album/asprovalta-calling/424884109?i=424884132&uo=4",
+        "recording_id": "apple_music:424884132",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "progressive_psy",
+        "artist": "Audiomatic",
+        "song": "Asprovalta Calling",
+        "recordingUrl": "https://music.apple.com/gb/album/asprovalta-calling/424884109?i=424884132&uo=4",
+        "recordingId": "apple_music:424884132",
+        "provider": "apple_music",
+        "appleTrackId": "424884132",
+        "releaseTitle": "Weekend Society",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/72/42/67/72426720-f944-f1cf-6ab2-2e031135c195/mzaf_9545116878264084747.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/windows-of-our-soul/424884109?i=424884139&uo=4",
+        "evidenceLabel": "Weekend Society",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "424884109",
+        "appleArtistId": "25981375",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/asprovalta-calling/424884109",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Audiomatic"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:59.337Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/72/42/67/72426720-f944-f1cf-6ab2-2e031135c195/mzaf_9545116878264084747.plus.aac.p.m4a",
+          "sha256": "bd78f62bdd757d4a81cfdbbdf74fd273521c3ee06296985aec2ca78f877a7be4",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5d3267b2fe100ced0482e9cf1005725456a4f5d20337b6a1a9f10f4a94801c37",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.245065058009646,
+          "checkedAt": "2026-12-18T04:58:59.337Z",
+          "recordingId": "apple_music:424884132",
+          "artist": "Audiomatic",
+          "song": "Asprovalta Calling",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/72/42/67/72426720-f944-f1cf-6ab2-2e031135c195/mzaf_9545116878264084747.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "084b480459952a6329a3182a77371cbd3b1da0c72256877b28662ebd89b88979",
+          "playbackRate": 3
+        },
+        "metadataSha256": "ac51f7f478baed0f25d834805e31ac34482cd7442f2ed71feabb33cb7a1b0a5c",
+        "anchorRecordingId": "apple_music:424884139",
+        "anchorArtistName": "Audiomatic",
+        "anchorTrackName": "Windows Of Our Soul"
+      }
+    },
+    {
+      "row": {
+        "style": "progressive_psy",
+        "artist": "Protonica",
+        "song": "Motion Control",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b9/d1/bc/b9d1bcbc-9659-0776-762d-252834febd7a/mzaf_17237551450819821463.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/14/62/a5/1462a526-9538-5df4-3fe6-5102b2d81eb6/Cover.jpg/600x600bb.jpg",
+        "release_date": "2012-09-14",
+        "duration_sec": "485.685",
+        "artist_genre": "progressive psy",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/greece/547663150?i=547663172&uo=4",
+        "source_url": "https://music.apple.com/us/album/motion-control/547663150?i=547663180&uo=4",
+        "recording_id": "apple_music:547663180",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "progressive_psy",
+        "artist": "Protonica",
+        "song": "Motion Control",
+        "recordingUrl": "https://music.apple.com/us/album/motion-control/547663150?i=547663180&uo=4",
+        "recordingId": "apple_music:547663180",
+        "provider": "apple_music",
+        "appleTrackId": "547663180",
+        "releaseTitle": "Form Follows Function",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b9/d1/bc/b9d1bcbc-9659-0776-762d-252834febd7a/mzaf_17237551450819821463.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/greece/547663150?i=547663172&uo=4",
+        "evidenceLabel": "Form Follows Function",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "547663150",
+        "appleArtistId": "253801418",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/motion-control/547663150",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Protonica"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:54.333Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b9/d1/bc/b9d1bcbc-9659-0776-762d-252834febd7a/mzaf_17237551450819821463.plus.aac.p.m4a",
+          "sha256": "f240ab30479221767ade334af0dd54b925ed6ada5a40a8b2e2a76cb5e62eab1e",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.02,
+            "pcmBytes": 10591056
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f473caa71706f5903429b5c57856e2df9c8ec8838d55a99a22f9af40d2a86c86",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 8.745297660997817,
+          "checkedAt": "2026-12-18T04:58:54.333Z",
+          "recordingId": "apple_music:547663180",
+          "artist": "Protonica",
+          "song": "Motion Control",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b9/d1/bc/b9d1bcbc-9659-0776-762d-252834febd7a/mzaf_17237551450819821463.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "bc6a26fb87bc9264dc1131401669c08269a53a5b1cbffb947db4510fea1ec24f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "df16fe18fb4fc98822dceb4f0d4bf68c2d6c6d6e267673c611f3c15c1d2db14e",
+        "anchorRecordingId": "apple_music:547663172",
+        "anchorArtistName": "Protonica",
+        "anchorTrackName": "Greece"
       }
     }
   ],

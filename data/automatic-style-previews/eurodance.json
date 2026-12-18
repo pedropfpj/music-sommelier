@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "eurodance",
-  "checkedAt": "2026-12-18T03:31:05.143Z",
+  "checkedAt": "2026-12-18T05:19:50.358Z",
   "records": [
     {
       "row": {
@@ -2617,6 +2617,1518 @@
           "receiptSha256": "9cb9937c92733036a6f210618e108083d8fe59ec7f484568f1a15de09a8c2116"
         },
         "metadataSha256": "f8d5f6ae675cb242c1244532e37b37e2ff7551b4410f7b4253aff89b47998895"
+      }
+    },
+    {
+      "row": {
+        "style": "eurodance",
+        "artist": "Snap!",
+        "song": "Witness the Strength",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d4/e0/e0/d4e0e0fe-d7c7-9569-aefd-8dd5acfbb7fc/mzaf_11588766617749974376.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ea/24/5b/ea245b86-6946-e391-e82d-195ad99089a2/4250344455554.jpg/600x600bb.jpg",
+        "release_date": "1990-01-01",
+        "duration_sec": "297.121",
+        "artist_genre": "eurodance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/ooops-up/1437337373?i=1437337383&uo=4",
+        "source_url": "https://music.apple.com/us/album/witness-the-strength/1437337373?i=1437337387&uo=4",
+        "recording_id": "apple_music:1437337387",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "eurodance",
+        "artist": "Snap!",
+        "song": "Witness the Strength",
+        "recordingUrl": "https://music.apple.com/us/album/witness-the-strength/1437337373?i=1437337387&uo=4",
+        "recordingId": "apple_music:1437337387",
+        "provider": "apple_music",
+        "appleTrackId": "1437337387",
+        "releaseTitle": "World Power",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d4/e0/e0/d4e0e0fe-d7c7-9569-aefd-8dd5acfbb7fc/mzaf_11588766617749974376.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/ooops-up/1437337373?i=1437337383&uo=4",
+        "evidenceLabel": "World Power",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1437337373",
+        "appleArtistId": "41892336",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/witness-the-strength/1437337373",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Snap!"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:57:40.852Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d4/e0/e0/d4e0e0fe-d7c7-9569-aefd-8dd5acfbb7fc/mzaf_11588766617749974376.plus.aac.p.m4a",
+          "sha256": "b3f87875f97a11e028a5cca1c17c7443cd645aff3e54815669c03c961284d5b1",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "765638b220a18b86a6417980ebd24c24e201d1d436aae1fdd53c27d09c4f5f7d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3423882490313335,
+          "checkedAt": "2026-12-18T04:57:40.852Z",
+          "recordingId": "apple_music:1437337387",
+          "artist": "Snap!",
+          "song": "Witness the Strength",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d4/e0/e0/d4e0e0fe-d7c7-9569-aefd-8dd5acfbb7fc/mzaf_11588766617749974376.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ca1941a5f017848e1f332f8ae353e5df0f272b2ba29ffc82116f163e6f7a5a62",
+          "playbackRate": 3
+        },
+        "metadataSha256": "c261a728a723aaff7ffe7fadf4143d61ee80f0ab2ff1b3f95654cc532652f943",
+        "anchorRecordingId": "apple_music:1437337383",
+        "anchorArtistName": "Snap!",
+        "anchorTrackName": "Ooops Up"
+      }
+    },
+    {
+      "row": {
+        "style": "eurodance",
+        "artist": "Snap!",
+        "song": "Blasé Blasé",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ab/a2/01/aba2011d-df25-0dae-9437-30d3ac1eed2a/mzaf_9953796776130825959.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ea/24/5b/ea245b86-6946-e391-e82d-195ad99089a2/4250344455554.jpg/600x600bb.jpg",
+        "release_date": "1990-01-01",
+        "duration_sec": "270.906",
+        "artist_genre": "eurodance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/ooops-up/1437337373?i=1437337383&uo=4",
+        "source_url": "https://music.apple.com/gb/album/blas%C3%A9-blas%C3%A9/1437337373?i=1437337389&uo=4",
+        "recording_id": "apple_music:1437337389",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "eurodance",
+        "artist": "Snap!",
+        "song": "Blasé Blasé",
+        "recordingUrl": "https://music.apple.com/gb/album/blas%C3%A9-blas%C3%A9/1437337373?i=1437337389&uo=4",
+        "recordingId": "apple_music:1437337389",
+        "provider": "apple_music",
+        "appleTrackId": "1437337389",
+        "releaseTitle": "World Power",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ab/a2/01/aba2011d-df25-0dae-9437-30d3ac1eed2a/mzaf_9953796776130825959.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/ooops-up/1437337373?i=1437337383&uo=4",
+        "evidenceLabel": "World Power",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1437337373",
+        "appleArtistId": "41892336",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/blas%C3%A9-blas%C3%A9/1437337373",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Snap!"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:02:16.616Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ab/a2/01/aba2011d-df25-0dae-9437-30d3ac1eed2a/mzaf_9953796776130825959.plus.aac.p.m4a",
+          "sha256": "63194d9f3fb6a01f3dcc007563003b40a90dff9ad155472ea9500913012befc6",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "765638b220a18b86a6417980ebd24c24e201d1d436aae1fdd53c27d09c4f5f7d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.239908848004733,
+          "checkedAt": "2026-12-18T05:02:16.616Z",
+          "recordingId": "apple_music:1437337389",
+          "artist": "Snap!",
+          "song": "Blasé Blasé",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ab/a2/01/aba2011d-df25-0dae-9437-30d3ac1eed2a/mzaf_9953796776130825959.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f2e9289cc0257f3fe4c520ce0181f204d17a73b130f62af75168a006740eadfe",
+          "playbackRate": 3
+        },
+        "metadataSha256": "b06ad3877a52ce5585117caa9f2e03ffa12a44dda81721d99871edffd9de9e41",
+        "anchorRecordingId": "apple_music:1437337383",
+        "anchorArtistName": "Snap!",
+        "anchorTrackName": "Ooops Up"
+      }
+    },
+    {
+      "row": {
+        "style": "eurodance",
+        "artist": "Snap!",
+        "song": "Only Human",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5a/aa/43/5aaa4335-5979-0f37-7cf0-8e226e41ae3e/mzaf_9834717011006350019.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ea/24/5b/ea245b86-6946-e391-e82d-195ad99089a2/4250344455554.jpg/600x600bb.jpg",
+        "release_date": "1990-01-01",
+        "duration_sec": "191.215",
+        "artist_genre": "eurodance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/ooops-up/1437337373?i=1437337383&uo=4",
+        "source_url": "https://music.apple.com/us/album/only-human/1437337373?i=1437337390&uo=4",
+        "recording_id": "apple_music:1437337390",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "eurodance",
+        "artist": "Snap!",
+        "song": "Only Human",
+        "recordingUrl": "https://music.apple.com/us/album/only-human/1437337373?i=1437337390&uo=4",
+        "recordingId": "apple_music:1437337390",
+        "provider": "apple_music",
+        "appleTrackId": "1437337390",
+        "releaseTitle": "World Power",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5a/aa/43/5aaa4335-5979-0f37-7cf0-8e226e41ae3e/mzaf_9834717011006350019.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/ooops-up/1437337373?i=1437337383&uo=4",
+        "evidenceLabel": "World Power",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1437337373",
+        "appleArtistId": "41892336",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/only-human/1437337373",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Snap!"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:06:20.699Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5a/aa/43/5aaa4335-5979-0f37-7cf0-8e226e41ae3e/mzaf_9834717011006350019.plus.aac.p.m4a",
+          "sha256": "25c6cca6e2c0c02ab7e1b03a8c3cbdf4ef126eee4a7a0553c3fcc3a3f63e8a81",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "765638b220a18b86a6417980ebd24c24e201d1d436aae1fdd53c27d09c4f5f7d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2450215409841525,
+          "checkedAt": "2026-12-18T05:06:20.699Z",
+          "recordingId": "apple_music:1437337390",
+          "artist": "Snap!",
+          "song": "Only Human",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5a/aa/43/5aaa4335-5979-0f37-7cf0-8e226e41ae3e/mzaf_9834717011006350019.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7cfc68a6e360dc0d34508bdc5ec0a03f6f4d3a782ca3d74d580cc4623756d5c4",
+          "playbackRate": 3
+        },
+        "metadataSha256": "c261a728a723aaff7ffe7fadf4143d61ee80f0ab2ff1b3f95654cc532652f943",
+        "anchorRecordingId": "apple_music:1437337383",
+        "anchorArtistName": "Snap!",
+        "anchorTrackName": "Ooops Up"
+      }
+    },
+    {
+      "row": {
+        "style": "eurodance",
+        "artist": "Snap!",
+        "song": "Madman's Return",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c8/4a/16/c84a16af-55ce-4a55-5926-8d6717827549/mzaf_12180827460122097556.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b8/65/41/b865413a-d80a-96af-f042-a82e4aa36ac1/4050538293401.jpg/600x600bb.jpg",
+        "release_date": "1992-03-24",
+        "duration_sec": "275.944",
+        "artist_genre": "eurodance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/rhythm-is-a-dancer/1437352741?i=1437353056&uo=4",
+        "source_url": "https://music.apple.com/gb/album/madmans-return/1437352741?i=1437353051&uo=4",
+        "recording_id": "apple_music:1437353051",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "eurodance",
+        "artist": "Snap!",
+        "song": "Madman's Return",
+        "recordingUrl": "https://music.apple.com/gb/album/madmans-return/1437352741?i=1437353051&uo=4",
+        "recordingId": "apple_music:1437353051",
+        "provider": "apple_music",
+        "appleTrackId": "1437353051",
+        "releaseTitle": "The Madman's Return",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c8/4a/16/c84a16af-55ce-4a55-5926-8d6717827549/mzaf_12180827460122097556.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/rhythm-is-a-dancer/1437352741?i=1437353056&uo=4",
+        "evidenceLabel": "The Madman's Return",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1437352741",
+        "appleArtistId": "41892336",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/madmans-return/1437352741",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Snap!"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:10:45.943Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c8/4a/16/c84a16af-55ce-4a55-5926-8d6717827549/mzaf_12180827460122097556.plus.aac.p.m4a",
+          "sha256": "092e3d35baba191f0ec7790147384d1034d59da6c69ecb163e7278a0487fef4c",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "353f4aae9f16eb2e100290a41f1d5c27da0352082b37d46a0fe1f4769a056845",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2334786179670565,
+          "checkedAt": "2026-12-18T05:10:45.943Z",
+          "recordingId": "apple_music:1437353051",
+          "artist": "Snap!",
+          "song": "Madman's Return",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c8/4a/16/c84a16af-55ce-4a55-5926-8d6717827549/mzaf_12180827460122097556.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5a90189e56f26a819fcb88e6d848ed32e38cbbdbfdc028fe90fc65e3a0265413",
+          "playbackRate": 3
+        },
+        "metadataSha256": "b06ad3877a52ce5585117caa9f2e03ffa12a44dda81721d99871edffd9de9e41",
+        "anchorRecordingId": "apple_music:1437353056",
+        "anchorArtistName": "Snap!",
+        "anchorTrackName": "Rhythm Is a Dancer"
+      }
+    },
+    {
+      "row": {
+        "style": "eurodance",
+        "artist": "Snap!",
+        "song": "Believe in It",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/63/25/d1/6325d133-a8bb-1414-5701-a525a707d425/mzaf_4395747573327047234.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b8/65/41/b865413a-d80a-96af-f042-a82e4aa36ac1/4050538293401.jpg/600x600bb.jpg",
+        "release_date": "1992-03-24",
+        "duration_sec": "308.336",
+        "artist_genre": "eurodance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/rhythm-is-a-dancer/1437352741?i=1437353056&uo=4",
+        "source_url": "https://music.apple.com/gb/album/believe-in-it/1437352741?i=1437353053&uo=4",
+        "recording_id": "apple_music:1437353053",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "eurodance",
+        "artist": "Snap!",
+        "song": "Believe in It",
+        "recordingUrl": "https://music.apple.com/gb/album/believe-in-it/1437352741?i=1437353053&uo=4",
+        "recordingId": "apple_music:1437353053",
+        "provider": "apple_music",
+        "appleTrackId": "1437353053",
+        "releaseTitle": "The Madman's Return",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/63/25/d1/6325d133-a8bb-1414-5701-a525a707d425/mzaf_4395747573327047234.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/rhythm-is-a-dancer/1437352741?i=1437353056&uo=4",
+        "evidenceLabel": "The Madman's Return",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1437352741",
+        "appleArtistId": "41892336",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/believe-in-it/1437352741",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Snap!"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:37.965Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/63/25/d1/6325d133-a8bb-1414-5701-a525a707d425/mzaf_4395747573327047234.plus.aac.p.m4a",
+          "sha256": "abb8da3b7efd3ffeb27e3eae684efa73a3566cc1ffb2dfea4afeaf01385939e1",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "353f4aae9f16eb2e100290a41f1d5c27da0352082b37d46a0fe1f4769a056845",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.351087842994957,
+          "checkedAt": "2026-12-18T05:13:37.965Z",
+          "recordingId": "apple_music:1437353053",
+          "artist": "Snap!",
+          "song": "Believe in It",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/63/25/d1/6325d133-a8bb-1414-5701-a525a707d425/mzaf_4395747573327047234.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "853d2376a100994fedd9491f92ec3ae49d8cd12b74a9131e28925c1a32e5b980",
+          "playbackRate": 3
+        },
+        "metadataSha256": "b06ad3877a52ce5585117caa9f2e03ffa12a44dda81721d99871edffd9de9e41",
+        "anchorRecordingId": "apple_music:1437353056",
+        "anchorArtistName": "Snap!",
+        "anchorTrackName": "Rhythm Is a Dancer"
+      }
+    },
+    {
+      "row": {
+        "style": "eurodance",
+        "artist": "Snap!",
+        "song": "Who Stole It?",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e0/19/e4/e019e468-489b-4044-5897-fe6c6bc73086/mzaf_6212918805971250127.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b8/65/41/b865413a-d80a-96af-f042-a82e4aa36ac1/4050538293401.jpg/600x600bb.jpg",
+        "release_date": "1992-03-24",
+        "duration_sec": "310.008",
+        "artist_genre": "eurodance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/rhythm-is-a-dancer/1437352741?i=1437353056&uo=4",
+        "source_url": "https://music.apple.com/gb/album/who-stole-it/1437352741?i=1437353054&uo=4",
+        "recording_id": "apple_music:1437353054",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "eurodance",
+        "artist": "Snap!",
+        "song": "Who Stole It?",
+        "recordingUrl": "https://music.apple.com/gb/album/who-stole-it/1437352741?i=1437353054&uo=4",
+        "recordingId": "apple_music:1437353054",
+        "provider": "apple_music",
+        "appleTrackId": "1437353054",
+        "releaseTitle": "The Madman's Return",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e0/19/e4/e019e468-489b-4044-5897-fe6c6bc73086/mzaf_6212918805971250127.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/rhythm-is-a-dancer/1437352741?i=1437353056&uo=4",
+        "evidenceLabel": "The Madman's Return",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1437352741",
+        "appleArtistId": "41892336",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/who-stole-it/1437352741",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Snap!"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:15:21.852Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e0/19/e4/e019e468-489b-4044-5897-fe6c6bc73086/mzaf_6212918805971250127.plus.aac.p.m4a",
+          "sha256": "db5ccaae3f5bb58f7f2f621f615c6a292a54642fc7c0029a5873b2b63acf50cc",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "353f4aae9f16eb2e100290a41f1d5c27da0352082b37d46a0fe1f4769a056845",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.210334914961135,
+          "checkedAt": "2026-12-18T05:15:21.852Z",
+          "recordingId": "apple_music:1437353054",
+          "artist": "Snap!",
+          "song": "Who Stole It?",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e0/19/e4/e019e468-489b-4044-5897-fe6c6bc73086/mzaf_6212918805971250127.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "867611768fd3320f8f5daf7563fffdaca4a543449706b1154ede2c3679919000",
+          "playbackRate": 3
+        },
+        "metadataSha256": "b06ad3877a52ce5585117caa9f2e03ffa12a44dda81721d99871edffd9de9e41",
+        "anchorRecordingId": "apple_music:1437353056",
+        "anchorArtistName": "Snap!",
+        "anchorTrackName": "Rhythm Is a Dancer"
+      }
+    },
+    {
+      "row": {
+        "style": "eurodance",
+        "artist": "Snap!",
+        "song": "Don't Be Shy",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e5/29/21/e529214f-bf2b-8979-6ff6-229aaf918a58/mzaf_11357801134933678748.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b8/65/41/b865413a-d80a-96af-f042-a82e4aa36ac1/4050538293401.jpg/600x600bb.jpg",
+        "release_date": "1992-03-24",
+        "duration_sec": "278.29",
+        "artist_genre": "eurodance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/rhythm-is-a-dancer/1437352741?i=1437353056&uo=4",
+        "source_url": "https://music.apple.com/gb/album/dont-be-shy/1437352741?i=1437353055&uo=4",
+        "recording_id": "apple_music:1437353055",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "eurodance",
+        "artist": "Snap!",
+        "song": "Don't Be Shy",
+        "recordingUrl": "https://music.apple.com/gb/album/dont-be-shy/1437352741?i=1437353055&uo=4",
+        "recordingId": "apple_music:1437353055",
+        "provider": "apple_music",
+        "appleTrackId": "1437353055",
+        "releaseTitle": "The Madman's Return",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e5/29/21/e529214f-bf2b-8979-6ff6-229aaf918a58/mzaf_11357801134933678748.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/rhythm-is-a-dancer/1437352741?i=1437353056&uo=4",
+        "evidenceLabel": "The Madman's Return",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1437352741",
+        "appleArtistId": "41892336",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/dont-be-shy/1437352741",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Snap!"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:16:57.360Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e5/29/21/e529214f-bf2b-8979-6ff6-229aaf918a58/mzaf_11357801134933678748.plus.aac.p.m4a",
+          "sha256": "e37a5408cc2990002015212f1063e6e552878f2767d012240f592636704e52b7",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "353f4aae9f16eb2e100290a41f1d5c27da0352082b37d46a0fe1f4769a056845",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2922486950017276,
+          "checkedAt": "2026-12-18T05:16:57.360Z",
+          "recordingId": "apple_music:1437353055",
+          "artist": "Snap!",
+          "song": "Don't Be Shy",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e5/29/21/e529214f-bf2b-8979-6ff6-229aaf918a58/mzaf_11357801134933678748.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "cced2a6b71bbd650c1a0af00a0b74b5fb2d564742ba4b950bdf2513ab68c6325",
+          "playbackRate": 3
+        },
+        "metadataSha256": "b06ad3877a52ce5585117caa9f2e03ffa12a44dda81721d99871edffd9de9e41",
+        "anchorRecordingId": "apple_music:1437353056",
+        "anchorArtistName": "Snap!",
+        "anchorTrackName": "Rhythm Is a Dancer"
+      }
+    },
+    {
+      "row": {
+        "style": "eurodance",
+        "artist": "Snap!",
+        "song": "Money",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/10/2c/fc/102cfc9d-1772-7bd3-a137-ccf6fbb0f198/mzaf_14600738237692042408.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b8/65/41/b865413a-d80a-96af-f042-a82e4aa36ac1/4050538293401.jpg/600x600bb.jpg",
+        "release_date": "1992-03-24",
+        "duration_sec": "312.214",
+        "artist_genre": "eurodance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/rhythm-is-a-dancer/1437352741?i=1437353056&uo=4",
+        "source_url": "https://music.apple.com/gb/album/money/1437352741?i=1437353057&uo=4",
+        "recording_id": "apple_music:1437353057",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "eurodance",
+        "artist": "Snap!",
+        "song": "Money",
+        "recordingUrl": "https://music.apple.com/gb/album/money/1437352741?i=1437353057&uo=4",
+        "recordingId": "apple_music:1437353057",
+        "provider": "apple_music",
+        "appleTrackId": "1437353057",
+        "releaseTitle": "The Madman's Return",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/10/2c/fc/102cfc9d-1772-7bd3-a137-ccf6fbb0f198/mzaf_14600738237692042408.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/rhythm-is-a-dancer/1437352741?i=1437353056&uo=4",
+        "evidenceLabel": "The Madman's Return",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1437352741",
+        "appleArtistId": "41892336",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/money/1437352741",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Snap!"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:18:19.387Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/10/2c/fc/102cfc9d-1772-7bd3-a137-ccf6fbb0f198/mzaf_14600738237692042408.plus.aac.p.m4a",
+          "sha256": "b3ae2b298807e67e2812f7342339ad5f471629662da3a96613653bb8c5d390e0",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "353f4aae9f16eb2e100290a41f1d5c27da0352082b37d46a0fe1f4769a056845",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2288019160035586,
+          "checkedAt": "2026-12-18T05:18:19.387Z",
+          "recordingId": "apple_music:1437353057",
+          "artist": "Snap!",
+          "song": "Money",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/10/2c/fc/102cfc9d-1772-7bd3-a137-ccf6fbb0f198/mzaf_14600738237692042408.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "45c87660228e10929292e4a04ca0ec908f1063c058e7ba35767de589f806ea1e",
+          "playbackRate": 3
+        },
+        "metadataSha256": "b06ad3877a52ce5585117caa9f2e03ffa12a44dda81721d99871edffd9de9e41",
+        "anchorRecordingId": "apple_music:1437353056",
+        "anchorArtistName": "Snap!",
+        "anchorTrackName": "Rhythm Is a Dancer"
+      }
+    },
+    {
+      "row": {
+        "style": "eurodance",
+        "artist": "Snap!",
+        "song": "Ex-Terminator",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bc/81/63/bc816359-eb31-52d9-704f-7fa4a2c05485/mzaf_5890349350997429684.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b8/65/41/b865413a-d80a-96af-f042-a82e4aa36ac1/4050538293401.jpg/600x600bb.jpg",
+        "release_date": "1992-03-24",
+        "duration_sec": "324.939",
+        "artist_genre": "eurodance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/rhythm-is-a-dancer/1437352741?i=1437353056&uo=4",
+        "source_url": "https://music.apple.com/gb/album/ex-terminator/1437352741?i=1437353061&uo=4",
+        "recording_id": "apple_music:1437353061",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "eurodance",
+        "artist": "Snap!",
+        "song": "Ex-Terminator",
+        "recordingUrl": "https://music.apple.com/gb/album/ex-terminator/1437352741?i=1437353061&uo=4",
+        "recordingId": "apple_music:1437353061",
+        "provider": "apple_music",
+        "appleTrackId": "1437353061",
+        "releaseTitle": "The Madman's Return",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bc/81/63/bc816359-eb31-52d9-704f-7fa4a2c05485/mzaf_5890349350997429684.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/rhythm-is-a-dancer/1437352741?i=1437353056&uo=4",
+        "evidenceLabel": "The Madman's Return",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1437352741",
+        "appleArtistId": "41892336",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/ex-terminator/1437352741",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Snap!"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:19:14.982Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bc/81/63/bc816359-eb31-52d9-704f-7fa4a2c05485/mzaf_5890349350997429684.plus.aac.p.m4a",
+          "sha256": "780c2ded1bbb6d92680e8f4628f2546ff0c87503dbf1b4db65b84cfca73c3c45",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "353f4aae9f16eb2e100290a41f1d5c27da0352082b37d46a0fe1f4769a056845",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.186500450987128,
+          "checkedAt": "2026-12-18T05:19:14.982Z",
+          "recordingId": "apple_music:1437353061",
+          "artist": "Snap!",
+          "song": "Ex-Terminator",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bc/81/63/bc816359-eb31-52d9-704f-7fa4a2c05485/mzaf_5890349350997429684.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a64139cf1cf8d06c42e683f899c07e5bef11a65a63c20fcb192fc03128238f8b",
+          "playbackRate": 3
+        },
+        "metadataSha256": "b06ad3877a52ce5585117caa9f2e03ffa12a44dda81721d99871edffd9de9e41",
+        "anchorRecordingId": "apple_music:1437353056",
+        "anchorArtistName": "Snap!",
+        "anchorTrackName": "Rhythm Is a Dancer"
+      }
+    },
+    {
+      "row": {
+        "style": "eurodance",
+        "artist": "Snap!",
+        "song": "Keep It Up",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/66/0b/ff/660bff1f-3148-1886-8ea9-8627977e85fd/mzaf_7785623631416832283.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b8/65/41/b865413a-d80a-96af-f042-a82e4aa36ac1/4050538293401.jpg/600x600bb.jpg",
+        "release_date": "1992-03-24",
+        "duration_sec": "245.108",
+        "artist_genre": "eurodance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/rhythm-is-a-dancer/1437352741?i=1437353056&uo=4",
+        "source_url": "https://music.apple.com/gb/album/keep-it-up/1437352741?i=1437353062&uo=4",
+        "recording_id": "apple_music:1437353062",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "eurodance",
+        "artist": "Snap!",
+        "song": "Keep It Up",
+        "recordingUrl": "https://music.apple.com/gb/album/keep-it-up/1437352741?i=1437353062&uo=4",
+        "recordingId": "apple_music:1437353062",
+        "provider": "apple_music",
+        "appleTrackId": "1437353062",
+        "releaseTitle": "The Madman's Return",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/66/0b/ff/660bff1f-3148-1886-8ea9-8627977e85fd/mzaf_7785623631416832283.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/rhythm-is-a-dancer/1437352741?i=1437353056&uo=4",
+        "evidenceLabel": "The Madman's Return",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1437352741",
+        "appleArtistId": "41892336",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/keep-it-up/1437352741",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Snap!"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:19:50.358Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/66/0b/ff/660bff1f-3148-1886-8ea9-8627977e85fd/mzaf_7785623631416832283.plus.aac.p.m4a",
+          "sha256": "d313d7c986db69f08f526386a4e666936c70d5bcc0a64afa14af547466853fd4",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "353f4aae9f16eb2e100290a41f1d5c27da0352082b37d46a0fe1f4769a056845",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3195474679673924,
+          "checkedAt": "2026-12-18T05:19:50.358Z",
+          "recordingId": "apple_music:1437353062",
+          "artist": "Snap!",
+          "song": "Keep It Up",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/66/0b/ff/660bff1f-3148-1886-8ea9-8627977e85fd/mzaf_7785623631416832283.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "fa253500fb6320d3d1bb9fa38af2ead53cc0a58ffc112152a3ba05b46b0d6cdf",
+          "playbackRate": 3
+        },
+        "metadataSha256": "b06ad3877a52ce5585117caa9f2e03ffa12a44dda81721d99871edffd9de9e41",
+        "anchorRecordingId": "apple_music:1437353056",
+        "anchorArtistName": "Snap!",
+        "anchorTrackName": "Rhythm Is a Dancer"
+      }
+    },
+    {
+      "row": {
+        "style": "eurodance",
+        "artist": "E-Type",
+        "song": "Set the World On Fire (7\" Version)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f5/79/40/f57940e7-f931-c001-a76d-804ba2e4142d/mzaf_7287591886412307249.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/6e/e8/06/6ee806bd-94be-60a9-f31a-4b61fdfdd91a/00731452393029.rgb.jpg/600x600bb.jpg",
+        "release_date": "1994-10-31",
+        "duration_sec": "224.507",
+        "artist_genre": "eurodance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/eurodance-essentials/pl.ef846f2f0b4c4ea9a09dd5d849dca2b7",
+        "source_url": "https://music.apple.com/us/album/set-the-world-on-fire-7-version/1442359117?i=1442359441&uo=4",
+        "recording_id": "apple_music:1442359441",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "eurodance",
+        "artist": "E-Type",
+        "song": "Set the World On Fire (7\" Version)",
+        "recordingUrl": "https://music.apple.com/us/album/set-the-world-on-fire-7-version/1442359117?i=1442359441&uo=4",
+        "recordingId": "apple_music:1442359441",
+        "provider": "apple_music",
+        "appleTrackId": "1442359441",
+        "releaseTitle": "Made In Sweden",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f5/79/40/f57940e7-f931-c001-a76d-804ba2e4142d/mzaf_7287591886412307249.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/eurodance-essentials/pl.ef846f2f0b4c4ea9a09dd5d849dca2b7",
+        "evidenceLabel": "Apple Music Dance · Eurodance Essentials · Set the World On Fire (7\" Version)",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1442359117",
+        "appleArtistId": "13497907",
+        "applePrimaryGenre": "Pop",
+        "metadataUrl": "https://music.apple.com/us/album/set-the-world-on-fire-7-version/1442359117",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "E-Type"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:56:03.159Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f5/79/40/f57940e7-f931-c001-a76d-804ba2e4142d/mzaf_7287591886412307249.plus.aac.p.m4a",
+          "sha256": "fa8a5212930f0e972c8b5624fedef4314b6a4d81a4c507ad40a15993130b812f",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7b5480401410ac71a60dd3ee360d824189108aec33888538317a906a68d96a01",
+          "width": 600,
+          "height": 595,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1808467330220713,
+          "checkedAt": "2026-12-18T04:56:03.159Z",
+          "recordingId": "apple_music:1442359441",
+          "artist": "E-Type",
+          "song": "Set the World On Fire (7\" Version)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f5/79/40/f57940e7-f931-c001-a76d-804ba2e4142d/mzaf_7287591886412307249.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e1aa110e9843a54300b944ec40bf5baf963e47605ffa41a071a02c7807ed2ee1",
+          "playbackRate": 3
+        },
+        "metadataSha256": "dd0cd00319c20a0844c2f31e67e301e7c543af45543917bd2eade1d7157f390d",
+        "playlist": {
+          "name": "Eurodance Essentials",
+          "position": 47,
+          "url": "https://music.apple.com/us/song/set-the-world-on-fire-7-version/1442359441",
+          "observedAt": "2026-12-18T04:28:21.616Z",
+          "sha256": "5c4c4a556a36065230255d0fc8c6c541650a6244447b2ea3618d958640eab5a3"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "eurodance",
+        "artist": "Aqua",
+        "song": "Doctor Jones (Original Version)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/45/31/9f/45319ffe-a27b-1d29-e8dd-2721c040a221/mzaf_5139961743906689927.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/66/8a/9d/668a9da8-4ff0-4023-5563-aa4ed85a2e36/17UM1IM02583.rgb.jpg/600x600bb.jpg",
+        "release_date": "1997-03-26",
+        "duration_sec": "204.6",
+        "artist_genre": "eurodance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/eurodance-essentials/pl.ef846f2f0b4c4ea9a09dd5d849dca2b7",
+        "source_url": "https://music.apple.com/us/album/doctor-jones-original-version/1442861515?i=1442861721&uo=4",
+        "recording_id": "apple_music:1442861721",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "eurodance",
+        "artist": "Aqua",
+        "song": "Doctor Jones (Original Version)",
+        "recordingUrl": "https://music.apple.com/us/album/doctor-jones-original-version/1442861515?i=1442861721&uo=4",
+        "recordingId": "apple_music:1442861721",
+        "provider": "apple_music",
+        "appleTrackId": "1442861721",
+        "releaseTitle": "Doctor Jones",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/45/31/9f/45319ffe-a27b-1d29-e8dd-2721c040a221/mzaf_5139961743906689927.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/eurodance-essentials/pl.ef846f2f0b4c4ea9a09dd5d849dca2b7",
+        "evidenceLabel": "Apple Music Dance · Eurodance Essentials · Doctor Jones (Original Version)",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1442861515",
+        "appleArtistId": "62978",
+        "applePrimaryGenre": "Pop",
+        "metadataUrl": "https://music.apple.com/us/album/doctor-jones-original-version/1442861515",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Aqua"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:56:14.563Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/45/31/9f/45319ffe-a27b-1d29-e8dd-2721c040a221/mzaf_5139961743906689927.plus.aac.p.m4a",
+          "sha256": "59ab66298b39f14ad0e38e94e15146f6eb32db51a4f0c2010a5649eb250666b4",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.001995,
+            "pcmBytes": 10584704
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2507a087e12179e1e17e709acee04e60a35e51f2321955d076ba3f869fab61ea",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3038864720301704,
+          "checkedAt": "2026-12-18T04:56:14.563Z",
+          "recordingId": "apple_music:1442861721",
+          "artist": "Aqua",
+          "song": "Doctor Jones (Original Version)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/45/31/9f/45319ffe-a27b-1d29-e8dd-2721c040a221/mzaf_5139961743906689927.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "44bfe2905b963d08b491dbc6225105fe8ff6a2f73bdaf63a4bdbe846d3498ba4",
+          "playbackRate": 3
+        },
+        "metadataSha256": "dd0cd00319c20a0844c2f31e67e301e7c543af45543917bd2eade1d7157f390d",
+        "playlist": {
+          "name": "Eurodance Essentials",
+          "position": 66,
+          "url": "https://music.apple.com/us/song/doctor-jones-original-version/1442861721",
+          "observedAt": "2026-12-18T04:28:21.616Z",
+          "sha256": "5c4c4a556a36065230255d0fc8c6c541650a6244447b2ea3618d958640eab5a3"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "eurodance",
+        "artist": "Alexia",
+        "song": "Uh La La La",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/eb/26/f1/eb26f134-318d-b553-0e97-f83f297fdc2d/mzaf_15922313843679988952.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/58/a4/27/58a427a6-51ef-7fc8-c321-cf6740770e00/8033196532453.jpg/600x600bb.jpg",
+        "release_date": "1997-04-28",
+        "duration_sec": "225.64",
+        "artist_genre": "eurodance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/eurodance-essentials/pl.ef846f2f0b4c4ea9a09dd5d849dca2b7",
+        "source_url": "https://music.apple.com/us/album/uh-la-la-la/1821310644?i=1821310645&uo=4",
+        "recording_id": "apple_music:1821310645",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "eurodance",
+        "artist": "Alexia",
+        "song": "Uh La La La",
+        "recordingUrl": "https://music.apple.com/us/album/uh-la-la-la/1821310644?i=1821310645&uo=4",
+        "recordingId": "apple_music:1821310645",
+        "provider": "apple_music",
+        "appleTrackId": "1821310645",
+        "releaseTitle": "Fan Club",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/eb/26/f1/eb26f134-318d-b553-0e97-f83f297fdc2d/mzaf_15922313843679988952.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/eurodance-essentials/pl.ef846f2f0b4c4ea9a09dd5d849dca2b7",
+        "evidenceLabel": "Apple Music Dance · Eurodance Essentials · Uh La La La",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1821310644",
+        "appleArtistId": "983676740",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/uh-la-la-la/1821310644",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Alexia"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:56:08.127Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/eb/26/f1/eb26f134-318d-b553-0e97-f83f297fdc2d/mzaf_15922313843679988952.plus.aac.p.m4a",
+          "sha256": "d91de8ea74337dad9c4c514ea233654c99bfdb8fb7e68b07745f755e84e526d0",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.003537,
+            "pcmBytes": 10585248
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "aa9e9a17bee3499be91f34e2441c35a15d97bb2a2f789938d1d74c89c4bdc886",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.248466526005777,
+          "checkedAt": "2026-12-18T04:56:08.127Z",
+          "recordingId": "apple_music:1821310645",
+          "artist": "Alexia",
+          "song": "Uh La La La",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/eb/26/f1/eb26f134-318d-b553-0e97-f83f297fdc2d/mzaf_15922313843679988952.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c0117f7761df7d7655541e892d20cd9e378382031af35ab0f51018a25ba5a3cd",
+          "playbackRate": 3
+        },
+        "metadataSha256": "83c816b097d2e2d92d384e621b4f6f03f634ca7eb5582032f65e7577f488c221",
+        "playlist": {
+          "name": "Eurodance Essentials",
+          "position": 68,
+          "url": "https://music.apple.com/us/song/uh-la-la-la/1821310645",
+          "observedAt": "2026-12-18T04:28:21.616Z",
+          "sha256": "5c4c4a556a36065230255d0fc8c6c541650a6244447b2ea3618d958640eab5a3"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "eurodance",
+        "artist": "Urban Cookie Collective",
+        "song": "The Key, The Secret",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/da/57/b5/da57b55c-1421-cd5d-4529-2dc79c499d87/mzaf_7624880620763207029.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/d1/83/31/d1833175-9b25-f904-f74d-9a31f5cc8c4b/dj.lqggwauw.jpg/600x600bb.jpg",
+        "release_date": "1993-01-01",
+        "duration_sec": "222.667",
+        "artist_genre": "eurodance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/eurodance-essentials/pl.ef846f2f0b4c4ea9a09dd5d849dca2b7",
+        "source_url": "https://music.apple.com/us/album/the-key-the-secret/293371816?i=293371833&uo=4",
+        "recording_id": "apple_music:293371833",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "eurodance",
+        "artist": "Urban Cookie Collective",
+        "song": "The Key, The Secret",
+        "recordingUrl": "https://music.apple.com/us/album/the-key-the-secret/293371816?i=293371833&uo=4",
+        "recordingId": "apple_music:293371833",
+        "provider": "apple_music",
+        "appleTrackId": "293371833",
+        "releaseTitle": "The Very Best of Urban Cookie Collective",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/da/57/b5/da57b55c-1421-cd5d-4529-2dc79c499d87/mzaf_7624880620763207029.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/eurodance-essentials/pl.ef846f2f0b4c4ea9a09dd5d849dca2b7",
+        "evidenceLabel": "Apple Music Dance · Eurodance Essentials · The Key, The Secret",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "293371816",
+        "appleArtistId": "42205299",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/the-key-the-secret/293371816",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Urban Cookie Collective"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:56:06.034Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/da/57/b5/da57b55c-1421-cd5d-4529-2dc79c499d87/mzaf_7624880620763207029.plus.aac.p.m4a",
+          "sha256": "77b838e93b7361f05c83fba6c620759befd06f4f1d113ac80e48d272bfafe97b",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4e4878bb95895e1d1753f394dd3c08bd7a6b790a016e5cde156f77e62d0328e4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3682842849800307,
+          "checkedAt": "2026-12-18T04:56:06.034Z",
+          "recordingId": "apple_music:293371833",
+          "artist": "Urban Cookie Collective",
+          "song": "The Key, The Secret",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/da/57/b5/da57b55c-1421-cd5d-4529-2dc79c499d87/mzaf_7624880620763207029.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9f145132e0f13ebcedca8e431f3abe8737f0189c1b7d88f57e7609eca80726a7",
+          "playbackRate": 3
+        },
+        "metadataSha256": "dd0cd00319c20a0844c2f31e67e301e7c543af45543917bd2eade1d7157f390d",
+        "playlist": {
+          "name": "Eurodance Essentials",
+          "position": 51,
+          "url": "https://music.apple.com/us/song/the-key-the-secret/293371833",
+          "observedAt": "2026-12-18T04:28:21.616Z",
+          "sha256": "5c4c4a556a36065230255d0fc8c6c541650a6244447b2ea3618d958640eab5a3"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "eurodance",
+        "artist": "Black Box",
+        "song": "Ride On Time",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1a/84/c8/1a84c897-536d-f41c-304a-1f9cc361a457/mzaf_5904390044340400846.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/21/ad/3c/21ad3c4d-901a-734e-9177-62fa561bbfc8/887158543180_Cover.jpg/600x600bb.jpg",
+        "release_date": "1989-06-19",
+        "duration_sec": "272.147",
+        "artist_genre": "eurodance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/eurodance-essentials/pl.ef846f2f0b4c4ea9a09dd5d849dca2b7",
+        "source_url": "https://music.apple.com/us/album/ride-on-time/690357437?i=690357445&uo=4",
+        "recording_id": "apple_music:690357445",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "eurodance",
+        "artist": "Black Box",
+        "song": "Ride On Time",
+        "recordingUrl": "https://music.apple.com/us/album/ride-on-time/690357437?i=690357445&uo=4",
+        "recordingId": "apple_music:690357445",
+        "provider": "apple_music",
+        "appleTrackId": "690357445",
+        "releaseTitle": "Dreamland",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1a/84/c8/1a84c897-536d-f41c-304a-1f9cc361a457/mzaf_5904390044340400846.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/eurodance-essentials/pl.ef846f2f0b4c4ea9a09dd5d849dca2b7",
+        "evidenceLabel": "Apple Music Dance · Eurodance Essentials · Ride On Time",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "690357437",
+        "appleArtistId": "1162325386",
+        "applePrimaryGenre": "Pop",
+        "metadataUrl": "https://music.apple.com/us/album/ride-on-time/690357437",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Black Box"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:56:12.807Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1a/84/c8/1a84c897-536d-f41c-304a-1f9cc361a457/mzaf_5904390044340400846.plus.aac.p.m4a",
+          "sha256": "0620290bd4b38c3d139d7c7bc2acd4366720a890e1bc1de590e532a179356aa7",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4e85804b1c58956373d392f45df59543d49006e1f839ecf19e1dfee23ba82ea7",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.235511822979277,
+          "checkedAt": "2026-12-18T04:56:12.807Z",
+          "recordingId": "apple_music:690357445",
+          "artist": "Black Box",
+          "song": "Ride On Time",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1a/84/c8/1a84c897-536d-f41c-304a-1f9cc361a457/mzaf_5904390044340400846.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e50c0a23d09ce07f6784cd01a90a3a30fa719766296f7ab175c3a449bf39d5e9",
+          "playbackRate": 3
+        },
+        "metadataSha256": "dd0cd00319c20a0844c2f31e67e301e7c543af45543917bd2eade1d7157f390d",
+        "playlist": {
+          "name": "Eurodance Essentials",
+          "position": 40,
+          "url": "https://music.apple.com/us/song/ride-on-time/690357445",
+          "observedAt": "2026-12-18T04:28:21.616Z",
+          "sha256": "5c4c4a556a36065230255d0fc8c6c541650a6244447b2ea3618d958640eab5a3"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "eurodance",
+        "artist": "Basic Element",
+        "song": "Touch",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c1/8e/f3/c18ef3a0-90aa-46a6-29cc-c9d8fd73f205/mzaf_8374156394440895818.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/48/5f/30/485f30e9-2714-46cb-2818-e8074c6bce6e/0724382968450_1500x1500_300dpi.jpg/600x600bb.jpg",
+        "release_date": "1994-01-01",
+        "duration_sec": "217.933",
+        "artist_genre": "eurodance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/eurodance-essentials/pl.ef846f2f0b4c4ea9a09dd5d849dca2b7",
+        "source_url": "https://music.apple.com/us/album/touch/692569254?i=692569260&uo=4",
+        "recording_id": "apple_music:692569260",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "eurodance",
+        "artist": "Basic Element",
+        "song": "Touch",
+        "recordingUrl": "https://music.apple.com/us/album/touch/692569254?i=692569260&uo=4",
+        "recordingId": "apple_music:692569260",
+        "provider": "apple_music",
+        "appleTrackId": "692569260",
+        "releaseTitle": "Basic Injection",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c1/8e/f3/c18ef3a0-90aa-46a6-29cc-c9d8fd73f205/mzaf_8374156394440895818.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/eurodance-essentials/pl.ef846f2f0b4c4ea9a09dd5d849dca2b7",
+        "evidenceLabel": "Apple Music Dance · Eurodance Essentials · Touch",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "692569254",
+        "appleArtistId": "200969041",
+        "applePrimaryGenre": "Pop",
+        "metadataUrl": "https://music.apple.com/us/album/touch/692569254",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Basic Element"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:56:06.595Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c1/8e/f3/c18ef3a0-90aa-46a6-29cc-c9d8fd73f205/mzaf_8374156394440895818.plus.aac.p.m4a",
+          "sha256": "07bb572c3bc2627dc28db50ed53d92b8555da0ec77f4984d572a990257726d42",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ab4a5eb86bfd7665500f362889e3bc0324fffdd7188ae32df9c363f21d9d2fd3",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.257888494002645,
+          "checkedAt": "2026-12-18T04:56:06.595Z",
+          "recordingId": "apple_music:692569260",
+          "artist": "Basic Element",
+          "song": "Touch",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c1/8e/f3/c18ef3a0-90aa-46a6-29cc-c9d8fd73f205/mzaf_8374156394440895818.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a8f18df538f45dc585682b292cae2024c23ee886c96648e03034a53a071bfe1a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "dd0cd00319c20a0844c2f31e67e301e7c543af45543917bd2eade1d7157f390d",
+        "playlist": {
+          "name": "Eurodance Essentials",
+          "position": 64,
+          "url": "https://music.apple.com/us/song/touch/692569260",
+          "observedAt": "2026-12-18T04:28:21.616Z",
+          "sha256": "5c4c4a556a36065230255d0fc8c6c541650a6244447b2ea3618d958640eab5a3"
+        }
       }
     }
   ],

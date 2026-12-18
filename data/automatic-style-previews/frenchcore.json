@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "frenchcore",
-  "checkedAt": "2026-12-18T03:30:27.274Z",
+  "checkedAt": "2026-12-18T05:05:14.778Z",
   "records": [
     {
       "row": {
@@ -2250,6 +2250,1932 @@
           "muted": true,
           "extraPlayCalls": 0,
           "receiptSha256": "e7a29930c5ae716678f597b87613d6d625ef1aeec2cf126be890df078d08bc97"
+        },
+        "metadataSha256": "c7a621135a8909dd3bd212df2584f8c4e33d1ebc7551e4450e2064970943deb9",
+        "anchorRecordingId": "apple_music:972795856",
+        "anchorArtistName": "The Braindrillerz",
+        "anchorTrackName": "Forsaken Me"
+      }
+    },
+    {
+      "row": {
+        "style": "frenchcore",
+        "artist": "The Belgian Stallion",
+        "song": "L'Amour Toujours",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/eb/81/5a/eb815af6-1d27-dcd3-9dbd-cf306672c6c5/mzaf_28202830312414560.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/b2/91/31/b29131c2-fa94-0de8-b0df-a4ca31013585/090204524648.jpg/600x600bb.jpg",
+        "release_date": "2018-03-29",
+        "duration_sec": "312.747",
+        "artist_genre": "frenchcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/lamour-toujours/1363175683",
+        "source_url": "https://music.apple.com/us/album/lamour-toujours/1363175683?i=1363175685&uo=4",
+        "recording_id": "apple_music:1363175685",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "frenchcore",
+        "artist": "The Belgian Stallion",
+        "song": "L'Amour Toujours",
+        "recordingUrl": "https://music.apple.com/us/album/lamour-toujours/1363175683?i=1363175685&uo=4",
+        "recordingId": "apple_music:1363175685",
+        "provider": "apple_music",
+        "appleTrackId": "1363175685",
+        "releaseTitle": "Frenchcore For Beginners & Pros",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/eb/81/5a/eb815af6-1d27-dcd3-9dbd-cf306672c6c5/mzaf_28202830312414560.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/lamour-toujours/1363175683",
+        "evidenceLabel": "Apple Music · Frenchcore For Beginners & Pros",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1363175683",
+        "appleArtistId": "627883157",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/lamour-toujours/1363175683",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "The Belgian Stallion"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:04.107Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/eb/81/5a/eb815af6-1d27-dcd3-9dbd-cf306672c6c5/mzaf_28202830312414560.plus.aac.p.m4a",
+          "sha256": "92333217adea1c83344bf8c276da5df9b262b73d2d2fb0f2b9c9c9cb7d8590d5",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bf00805d8d5524d9b7e49627d1aa98d4d19aa5e4c612481081970bcd97cee9df",
+          "width": 600,
+          "height": 595,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.194135847026671,
+          "checkedAt": "2026-12-18T05:05:04.107Z",
+          "recordingId": "apple_music:1363175685",
+          "artist": "The Belgian Stallion",
+          "song": "L'Amour Toujours",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/eb/81/5a/eb815af6-1d27-dcd3-9dbd-cf306672c6c5/mzaf_28202830312414560.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "854ddf7e0af820bac44574f81e1264023aabc3facd7b5747ea335afc25ab5279",
+          "playbackRate": 3
+        },
+        "metadataSha256": "ed3edd9d3f6f2c77e2b652093d4547e87f8fc3f89b7aed66f4e676311a42f12d"
+      }
+    },
+    {
+      "row": {
+        "style": "frenchcore",
+        "artist": "Laur",
+        "song": "Automaton",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/99/8b/9a/998b9a6b-8d9e-50d5-f4ce-024ae3c854fc/mzaf_11505562758269671496.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/37/98/ca/3798ca50-3dbd-40ee-de01-ff781c86d9e7/FKWEX003_FRENCHCORE_STICKOUT.jpg/600x600bb.jpg",
+        "release_date": "2018-09-05",
+        "duration_sec": "247.587",
+        "artist_genre": "frenchcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/automaton/1433578281",
+        "source_url": "https://music.apple.com/us/album/automaton/1433578281?i=1433578283&uo=4",
+        "recording_id": "apple_music:1433578283",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "frenchcore",
+        "artist": "Laur",
+        "song": "Automaton",
+        "recordingUrl": "https://music.apple.com/us/album/automaton/1433578281?i=1433578283&uo=4",
+        "recordingId": "apple_music:1433578283",
+        "provider": "apple_music",
+        "appleTrackId": "1433578283",
+        "releaseTitle": "Frenchcore Stickout",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/99/8b/9a/998b9a6b-8d9e-50d5-f4ce-024ae3c854fc/mzaf_11505562758269671496.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/automaton/1433578281",
+        "evidenceLabel": "Apple Music · Frenchcore Stickout",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1433578281",
+        "appleArtistId": "1476214461",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/automaton/1433578281",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Laur"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:06.799Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/99/8b/9a/998b9a6b-8d9e-50d5-f4ce-024ae3c854fc/mzaf_11505562758269671496.plus.aac.p.m4a",
+          "sha256": "980bf1a34cc3cbb841a79b3f4c939cc868bb83f0a52560efbcda76b7a4274e40",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "139c86aa7ef776642b994b53e7f609b4e04fb1260a0cd68dfe0e2525bd2ac73a",
+          "width": 600,
+          "height": 593,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1002927530176643,
+          "checkedAt": "2026-12-18T05:05:06.799Z",
+          "recordingId": "apple_music:1433578283",
+          "artist": "Laur",
+          "song": "Automaton",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/99/8b/9a/998b9a6b-8d9e-50d5-f4ce-024ae3c854fc/mzaf_11505562758269671496.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "accb0adf3cc3ae89f3882aa6d3f30e50b31ec71279a9b311cf4fe3bf9feaaf3c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "ed3edd9d3f6f2c77e2b652093d4547e87f8fc3f89b7aed66f4e676311a42f12d"
+      }
+    },
+    {
+      "row": {
+        "style": "frenchcore",
+        "artist": "Dustvoxx",
+        "song": "All In My Head",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/66/02/bd/6602bd39-bf71-fe87-3eb9-304a2e635d91/mzaf_3401774311861738703.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/37/98/ca/3798ca50-3dbd-40ee-de01-ff781c86d9e7/FKWEX003_FRENCHCORE_STICKOUT.jpg/600x600bb.jpg",
+        "release_date": "2018-09-05",
+        "duration_sec": "363.92",
+        "artist_genre": "frenchcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/all-in-my-head/1433578281",
+        "source_url": "https://music.apple.com/us/album/all-in-my-head/1433578281?i=1433578285&uo=4",
+        "recording_id": "apple_music:1433578285",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "frenchcore",
+        "artist": "Dustvoxx",
+        "song": "All In My Head",
+        "recordingUrl": "https://music.apple.com/us/album/all-in-my-head/1433578281?i=1433578285&uo=4",
+        "recordingId": "apple_music:1433578285",
+        "provider": "apple_music",
+        "appleTrackId": "1433578285",
+        "releaseTitle": "Frenchcore Stickout",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/66/02/bd/6602bd39-bf71-fe87-3eb9-304a2e635d91/mzaf_3401774311861738703.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/all-in-my-head/1433578281",
+        "evidenceLabel": "Apple Music · Frenchcore Stickout",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1433578281",
+        "appleArtistId": "1149284928",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/all-in-my-head/1433578281",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dustvoxx"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:07.098Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/66/02/bd/6602bd39-bf71-fe87-3eb9-304a2e635d91/mzaf_3401774311861738703.plus.aac.p.m4a",
+          "sha256": "c37662fb60f93ccc49c7262bad08f1759a9e1b309e65b0844dfa558eb73cb0cf",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "139c86aa7ef776642b994b53e7f609b4e04fb1260a0cd68dfe0e2525bd2ac73a",
+          "width": 600,
+          "height": 593,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.219459262015581,
+          "checkedAt": "2026-12-18T05:05:07.098Z",
+          "recordingId": "apple_music:1433578285",
+          "artist": "Dustvoxx",
+          "song": "All In My Head",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/66/02/bd/6602bd39-bf71-fe87-3eb9-304a2e635d91/mzaf_3401774311861738703.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d854c978c38c88bda402aeed4f31672b7fafbd9ae6e1f4da927428271cf37155",
+          "playbackRate": 3
+        },
+        "metadataSha256": "ed3edd9d3f6f2c77e2b652093d4547e87f8fc3f89b7aed66f4e676311a42f12d"
+      }
+    },
+    {
+      "row": {
+        "style": "frenchcore",
+        "artist": "Gram",
+        "song": "Laufey",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/4b/9a/ba/4b9aba14-d727-ea82-3616-ff809eed1f56/mzaf_2376720191253867243.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/37/98/ca/3798ca50-3dbd-40ee-de01-ff781c86d9e7/FKWEX003_FRENCHCORE_STICKOUT.jpg/600x600bb.jpg",
+        "release_date": "2018-09-05",
+        "duration_sec": "294.76",
+        "artist_genre": "frenchcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/laufey/1433578281",
+        "source_url": "https://music.apple.com/us/album/laufey/1433578281?i=1433578286&uo=4",
+        "recording_id": "apple_music:1433578286",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "frenchcore",
+        "artist": "Gram",
+        "song": "Laufey",
+        "recordingUrl": "https://music.apple.com/us/album/laufey/1433578281?i=1433578286&uo=4",
+        "recordingId": "apple_music:1433578286",
+        "provider": "apple_music",
+        "appleTrackId": "1433578286",
+        "releaseTitle": "Frenchcore Stickout",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/4b/9a/ba/4b9aba14-d727-ea82-3616-ff809eed1f56/mzaf_2376720191253867243.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/laufey/1433578281",
+        "evidenceLabel": "Apple Music · Frenchcore Stickout",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1433578281",
+        "appleArtistId": "1353234599",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/laufey/1433578281",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Gram"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:08.069Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/4b/9a/ba/4b9aba14-d727-ea82-3616-ff809eed1f56/mzaf_2376720191253867243.plus.aac.p.m4a",
+          "sha256": "33d8252639f1e5ec673faec820443008bc45640b4d1f2e56e1dc4b8c4fa092bd",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "139c86aa7ef776642b994b53e7f609b4e04fb1260a0cd68dfe0e2525bd2ac73a",
+          "width": 600,
+          "height": 593,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.260690485010784,
+          "checkedAt": "2026-12-18T05:05:08.069Z",
+          "recordingId": "apple_music:1433578286",
+          "artist": "Gram",
+          "song": "Laufey",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/4b/9a/ba/4b9aba14-d727-ea82-3616-ff809eed1f56/mzaf_2376720191253867243.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7387b0aeb15d7f69a3fde7412117e0ce05c1eea9b31417a2bd47668a14699ea3",
+          "playbackRate": 3
+        },
+        "metadataSha256": "ed3edd9d3f6f2c77e2b652093d4547e87f8fc3f89b7aed66f4e676311a42f12d"
+      }
+    },
+    {
+      "row": {
+        "style": "frenchcore",
+        "artist": "B45H",
+        "song": "Jake",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/62/ae/da/62aedace-d6f5-4445-623e-9a357e99524c/mzaf_866541994851427704.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/37/98/ca/3798ca50-3dbd-40ee-de01-ff781c86d9e7/FKWEX003_FRENCHCORE_STICKOUT.jpg/600x600bb.jpg",
+        "release_date": "2018-09-05",
+        "duration_sec": "333.16",
+        "artist_genre": "frenchcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/jake/1433578281",
+        "source_url": "https://music.apple.com/us/album/jake/1433578281?i=1433578291&uo=4",
+        "recording_id": "apple_music:1433578291",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "frenchcore",
+        "artist": "B45H",
+        "song": "Jake",
+        "recordingUrl": "https://music.apple.com/us/album/jake/1433578281?i=1433578291&uo=4",
+        "recordingId": "apple_music:1433578291",
+        "provider": "apple_music",
+        "appleTrackId": "1433578291",
+        "releaseTitle": "Frenchcore Stickout",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/62/ae/da/62aedace-d6f5-4445-623e-9a357e99524c/mzaf_866541994851427704.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/jake/1433578281",
+        "evidenceLabel": "Apple Music · Frenchcore Stickout",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1433578281",
+        "appleArtistId": "577679226",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/jake/1433578281",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "B45H"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:08.658Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/62/ae/da/62aedace-d6f5-4445-623e-9a357e99524c/mzaf_866541994851427704.plus.aac.p.m4a",
+          "sha256": "0c8096473deb49dcb86c093d6f83d2a12923746d55d2e6458076d65ebde30760",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "139c86aa7ef776642b994b53e7f609b4e04fb1260a0cd68dfe0e2525bd2ac73a",
+          "width": 600,
+          "height": 593,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.279701301983414,
+          "checkedAt": "2026-12-18T05:05:08.658Z",
+          "recordingId": "apple_music:1433578291",
+          "artist": "B45H",
+          "song": "Jake",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/62/ae/da/62aedace-d6f5-4445-623e-9a357e99524c/mzaf_866541994851427704.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d8ed0c8383788b213b9b22fe56c7b023978c1df170e94ab226bd310610504328",
+          "playbackRate": 3
+        },
+        "metadataSha256": "ed3edd9d3f6f2c77e2b652093d4547e87f8fc3f89b7aed66f4e676311a42f12d"
+      }
+    },
+    {
+      "row": {
+        "style": "frenchcore",
+        "artist": "DJ Myosuke",
+        "song": "STEPPERZ",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/1a/1e/84/1a1e84bb-905e-42d9-b2b7-1d4d7e1bd046/mzaf_1044424835049965237.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/37/98/ca/3798ca50-3dbd-40ee-de01-ff781c86d9e7/FKWEX003_FRENCHCORE_STICKOUT.jpg/600x600bb.jpg",
+        "release_date": "2018-09-05",
+        "duration_sec": "251.827",
+        "artist_genre": "frenchcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/stepperz/1433578281",
+        "source_url": "https://music.apple.com/us/album/stepperz/1433578281?i=1433578292&uo=4",
+        "recording_id": "apple_music:1433578292",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "frenchcore",
+        "artist": "DJ Myosuke",
+        "song": "STEPPERZ",
+        "recordingUrl": "https://music.apple.com/us/album/stepperz/1433578281?i=1433578292&uo=4",
+        "recordingId": "apple_music:1433578292",
+        "provider": "apple_music",
+        "appleTrackId": "1433578292",
+        "releaseTitle": "Frenchcore Stickout",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/1a/1e/84/1a1e84bb-905e-42d9-b2b7-1d4d7e1bd046/mzaf_1044424835049965237.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/stepperz/1433578281",
+        "evidenceLabel": "Apple Music · Frenchcore Stickout",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1433578281",
+        "appleArtistId": "484773851",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/stepperz/1433578281",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Myosuke"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:10.181Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/1a/1e/84/1a1e84bb-905e-42d9-b2b7-1d4d7e1bd046/mzaf_1044424835049965237.plus.aac.p.m4a",
+          "sha256": "87acc60c4b3843227ecf0808d5545a5c34859c55bf5120fc7026537db6279054",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "139c86aa7ef776642b994b53e7f609b4e04fb1260a0cd68dfe0e2525bd2ac73a",
+          "width": 600,
+          "height": 593,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2091877329855936,
+          "checkedAt": "2026-12-18T05:05:10.181Z",
+          "recordingId": "apple_music:1433578292",
+          "artist": "DJ Myosuke",
+          "song": "STEPPERZ",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/1a/1e/84/1a1e84bb-905e-42d9-b2b7-1d4d7e1bd046/mzaf_1044424835049965237.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ac7a3272aba018614309c6de113aa60acda37f7cac12d1dde5b2312a32347574",
+          "playbackRate": 3
+        },
+        "metadataSha256": "ed3edd9d3f6f2c77e2b652093d4547e87f8fc3f89b7aed66f4e676311a42f12d"
+      }
+    },
+    {
+      "row": {
+        "style": "frenchcore",
+        "artist": "Moro",
+        "song": "Ixtab",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/ab/a7/7c/aba77c18-5016-52f2-5f28-1478f428ad1a/mzaf_1563583320505938882.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/37/98/ca/3798ca50-3dbd-40ee-de01-ff781c86d9e7/FKWEX003_FRENCHCORE_STICKOUT.jpg/600x600bb.jpg",
+        "release_date": "2018-09-05",
+        "duration_sec": "334.44",
+        "artist_genre": "frenchcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/ixtab/1433578281",
+        "source_url": "https://music.apple.com/us/album/ixtab/1433578281?i=1433578293&uo=4",
+        "recording_id": "apple_music:1433578293",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "frenchcore",
+        "artist": "Moro",
+        "song": "Ixtab",
+        "recordingUrl": "https://music.apple.com/us/album/ixtab/1433578281?i=1433578293&uo=4",
+        "recordingId": "apple_music:1433578293",
+        "provider": "apple_music",
+        "appleTrackId": "1433578293",
+        "releaseTitle": "Frenchcore Stickout",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/ab/a7/7c/aba77c18-5016-52f2-5f28-1478f428ad1a/mzaf_1563583320505938882.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/ixtab/1433578281",
+        "evidenceLabel": "Apple Music · Frenchcore Stickout",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1433578281",
+        "appleArtistId": "1894822150",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/ixtab/1433578281",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Moro"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:10.886Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/ab/a7/7c/aba77c18-5016-52f2-5f28-1478f428ad1a/mzaf_1563583320505938882.plus.aac.p.m4a",
+          "sha256": "0e91023d167be6fa946ca1af97e647f5b887ee9143b28c95aa1aadd70f1fef94",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "139c86aa7ef776642b994b53e7f609b4e04fb1260a0cd68dfe0e2525bd2ac73a",
+          "width": 600,
+          "height": 593,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2873151439756514,
+          "checkedAt": "2026-12-18T05:05:10.886Z",
+          "recordingId": "apple_music:1433578293",
+          "artist": "Moro",
+          "song": "Ixtab",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/ab/a7/7c/aba77c18-5016-52f2-5f28-1478f428ad1a/mzaf_1563583320505938882.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ae151000786a6f59ecc8de5677a54f8659b52d82d4bb2afa617e76b7d943fab8",
+          "playbackRate": 3
+        },
+        "metadataSha256": "ed3edd9d3f6f2c77e2b652093d4547e87f8fc3f89b7aed66f4e676311a42f12d"
+      }
+    },
+    {
+      "row": {
+        "style": "frenchcore",
+        "artist": "DJ Noriken",
+        "song": "Happy Hauntedcore",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/fa/9c/1a/fa9c1aa7-a606-df91-47ac-6c8ae2e074bc/mzaf_1636902903624964115.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/37/98/ca/3798ca50-3dbd-40ee-de01-ff781c86d9e7/FKWEX003_FRENCHCORE_STICKOUT.jpg/600x600bb.jpg",
+        "release_date": "2018-09-05",
+        "duration_sec": "333.56",
+        "artist_genre": "frenchcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/happy-hauntedcore/1433578281",
+        "source_url": "https://music.apple.com/us/album/happy-hauntedcore/1433578281?i=1433578294&uo=4",
+        "recording_id": "apple_music:1433578294",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "frenchcore",
+        "artist": "DJ Noriken",
+        "song": "Happy Hauntedcore",
+        "recordingUrl": "https://music.apple.com/us/album/happy-hauntedcore/1433578281?i=1433578294&uo=4",
+        "recordingId": "apple_music:1433578294",
+        "provider": "apple_music",
+        "appleTrackId": "1433578294",
+        "releaseTitle": "Frenchcore Stickout",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/fa/9c/1a/fa9c1aa7-a606-df91-47ac-6c8ae2e074bc/mzaf_1636902903624964115.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/happy-hauntedcore/1433578281",
+        "evidenceLabel": "Apple Music · Frenchcore Stickout",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1433578281",
+        "appleArtistId": "484365136",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/happy-hauntedcore/1433578281",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Noriken"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:10.580Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/fa/9c/1a/fa9c1aa7-a606-df91-47ac-6c8ae2e074bc/mzaf_1636902903624964115.plus.aac.p.m4a",
+          "sha256": "330c510db0938f035311489359533369caedc501b617f08d19b8a9b59c36b6c0",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "139c86aa7ef776642b994b53e7f609b4e04fb1260a0cd68dfe0e2525bd2ac73a",
+          "width": 600,
+          "height": 593,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.142425760013754,
+          "checkedAt": "2026-12-18T05:05:10.580Z",
+          "recordingId": "apple_music:1433578294",
+          "artist": "DJ Noriken",
+          "song": "Happy Hauntedcore",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/fa/9c/1a/fa9c1aa7-a606-df91-47ac-6c8ae2e074bc/mzaf_1636902903624964115.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "77642cf2b32c13eccc7b5c0111db55b078af0315848be66ea9aa98146e9285e3",
+          "playbackRate": 3
+        },
+        "metadataSha256": "ed3edd9d3f6f2c77e2b652093d4547e87f8fc3f89b7aed66f4e676311a42f12d"
+      }
+    },
+    {
+      "row": {
+        "style": "frenchcore",
+        "artist": "The Speed Freak",
+        "song": "Speed Bitch",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/5c/25/e5/5c25e5d8-039a-fbb4-6bac-14d2fda78ad1/mzaf_10499322312703565904.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/ea/12/3d/ea123d7b-e26e-c24f-d84b-c5c6e1cf7f14/0718750075024_cover.jpg/600x600bb.jpg",
+        "release_date": "2018-11-15",
+        "duration_sec": "249.867",
+        "artist_genre": "frenchcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/body-hammer/1444735533?i=1444735540&uo=4",
+        "source_url": "https://music.apple.com/gb/album/speed-bitch/1444735533?i=1444735535&uo=4",
+        "recording_id": "apple_music:1444735535",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "frenchcore",
+        "artist": "The Speed Freak",
+        "song": "Speed Bitch",
+        "recordingUrl": "https://music.apple.com/gb/album/speed-bitch/1444735533?i=1444735535&uo=4",
+        "recordingId": "apple_music:1444735535",
+        "provider": "apple_music",
+        "appleTrackId": "1444735535",
+        "releaseTitle": "Destruction by Speed",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/5c/25/e5/5c25e5d8-039a-fbb4-6bac-14d2fda78ad1/mzaf_10499322312703565904.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/body-hammer/1444735533?i=1444735540&uo=4",
+        "evidenceLabel": "Destruction by Speed",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1444735533",
+        "appleArtistId": "151794286",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/gb/album/speed-bitch/1444735533",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "The Speed Freak"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:02:20.457Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/5c/25/e5/5c25e5d8-039a-fbb4-6bac-14d2fda78ad1/mzaf_10499322312703565904.plus.aac.p.m4a",
+          "sha256": "477c67a8d810820133362ad032042b63e818bbbcf4a0269fa1c53415d79b964b",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7891a4da00a07af977cd7392a94b832e3a14df1e9eb78c24ce8cbf6650f17274",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.391317764022389,
+          "checkedAt": "2026-12-18T05:02:20.457Z",
+          "recordingId": "apple_music:1444735535",
+          "artist": "The Speed Freak",
+          "song": "Speed Bitch",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/5c/25/e5/5c25e5d8-039a-fbb4-6bac-14d2fda78ad1/mzaf_10499322312703565904.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6297e7bb1818e699da5cdbb9b4e8b91a7de27e0e90b7a27e14991a7c7d857495",
+          "playbackRate": 3
+        },
+        "metadataSha256": "793099adb328cbcc91a8a5eb6c186e49de149e5622cd436588a21583b094b0f5",
+        "anchorRecordingId": "apple_music:1444735540",
+        "anchorArtistName": "The Speed Freak",
+        "anchorTrackName": "Body Hammer"
+      }
+    },
+    {
+      "row": {
+        "style": "frenchcore",
+        "artist": "Dr. Peacock",
+        "song": "Trip to Sweden",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c1/ec/f0/c1ecf067-5845-e305-9702-502968023ae6/mzaf_1772467888949590966.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/59/b8/d4/59b8d47c-e75f-3841-4611-0407047717a8/cover.jpg/600x600bb.jpg",
+        "release_date": "2016-12-09",
+        "duration_sec": "291.789",
+        "artist_genre": "frenchcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/de/album/trip-to-ireland/1484807186?i=1484807194&uo=4",
+        "source_url": "https://music.apple.com/br/album/trip-to-sweden/1484807186?i=1484807188&uo=4",
+        "recording_id": "apple_music:1484807188",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "frenchcore",
+        "artist": "Dr. Peacock",
+        "song": "Trip to Sweden",
+        "recordingUrl": "https://music.apple.com/br/album/trip-to-sweden/1484807186?i=1484807188&uo=4",
+        "recordingId": "apple_music:1484807188",
+        "provider": "apple_music",
+        "appleTrackId": "1484807188",
+        "releaseTitle": "Trip Around the World",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c1/ec/f0/c1ecf067-5845-e305-9702-502968023ae6/mzaf_1772467888949590966.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/de/album/trip-to-ireland/1484807186?i=1484807194&uo=4",
+        "evidenceLabel": "Trip Around the World",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1484807186",
+        "appleArtistId": "464767839",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/br/album/trip-to-sweden/1484807186",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dr. Peacock"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:57:55.782Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c1/ec/f0/c1ecf067-5845-e305-9702-502968023ae6/mzaf_1772467888949590966.plus.aac.p.m4a",
+          "sha256": "a87e1c8b9da1fb0f8474cda044f0dd285bd043041e12cd75b83029162c86f4eb",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.006984,
+            "pcmBytes": 10586464
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8877754ad3403efb8f2e7dfcfc26fb627c4021a5239fe3842ea23d67e7b1b156",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.336982920982288,
+          "checkedAt": "2026-12-18T04:57:55.782Z",
+          "recordingId": "apple_music:1484807188",
+          "artist": "Dr. Peacock",
+          "song": "Trip to Sweden",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c1/ec/f0/c1ecf067-5845-e305-9702-502968023ae6/mzaf_1772467888949590966.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "79e90651254af4c0da924e4fca12b41cb4bd2f96597dfcafd24a2c188da0799e",
+          "playbackRate": 3
+        },
+        "metadataSha256": "aded9b0f71fea03e84022e965dfbec5dc34d94755eecdf3f2698fcfe7eb46c7e",
+        "anchorRecordingId": "apple_music:1484807194",
+        "anchorArtistName": "Dr. Peacock",
+        "anchorTrackName": "Trip to Ireland"
+      }
+    },
+    {
+      "row": {
+        "style": "frenchcore",
+        "artist": "Hungry Beats",
+        "song": "Trumpoty",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/f8/e1/44/f8e144db-d371-79db-1bee-7543ad9a6ed9/mzaf_926651251059710720.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f5/cf/88/f5cf88de-c685-d7e9-e9d4-8442ffe5a392/8714835161417.png/600x600bb.jpg",
+        "release_date": "2019-07-02",
+        "duration_sec": "267.429",
+        "artist_genre": "frenchcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/trumpoty/1485711241",
+        "source_url": "https://music.apple.com/us/album/trumpoty/1485711241?i=1485711466&uo=4",
+        "recording_id": "apple_music:1485711466",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "frenchcore",
+        "artist": "Hungry Beats",
+        "song": "Trumpoty",
+        "recordingUrl": "https://music.apple.com/us/album/trumpoty/1485711241?i=1485711466&uo=4",
+        "recordingId": "apple_music:1485711466",
+        "provider": "apple_music",
+        "appleTrackId": "1485711466",
+        "releaseTitle": "Frenchcore S'il Vous Plaît Records 017 - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/f8/e1/44/f8e144db-d371-79db-1bee-7543ad9a6ed9/mzaf_926651251059710720.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/trumpoty/1485711241",
+        "evidenceLabel": "Apple Music · Frenchcore S'il Vous Plaît Records 017 - EP",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1485711241",
+        "appleArtistId": "464432478",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/us/album/trumpoty/1485711241",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Hungry Beats"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:14.778Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/f8/e1/44/f8e144db-d371-79db-1bee-7543ad9a6ed9/mzaf_926651251059710720.plus.aac.p.m4a",
+          "sha256": "de0157481e24f40b4a4aeaadb965facc1545622ae439563f9b63e58dbe45f941",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "40266dbac493f5f26ed70beaf1d195bdd937111d07a61e207e223b15252a2229",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2004283880276723,
+          "checkedAt": "2026-12-18T05:05:14.778Z",
+          "recordingId": "apple_music:1485711466",
+          "artist": "Hungry Beats",
+          "song": "Trumpoty",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/f8/e1/44/f8e144db-d371-79db-1bee-7543ad9a6ed9/mzaf_926651251059710720.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "eb3e73353ae66b01d8c1faea4a6e0d8faf09780ff2ce7a2677fcab26f51b9aaa",
+          "playbackRate": 3
+        },
+        "metadataSha256": "ed3edd9d3f6f2c77e2b652093d4547e87f8fc3f89b7aed66f4e676311a42f12d"
+      }
+    },
+    {
+      "row": {
+        "style": "frenchcore",
+        "artist": "JKLL",
+        "song": "I Don't Care",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bc/7a/c3/bc7ac3a7-57f1-d166-1dff-7adde65a4bfd/mzaf_16023178947462357184.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/b3/9c/e7/b39ce7d6-15a1-750b-c105-0533795ea987/3665741001555.png/600x600bb.jpg",
+        "release_date": "2019-11-28",
+        "duration_sec": "244.8",
+        "artist_genre": "frenchcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/surprise-motherfucker/1489317615?i=1489317627&uo=4",
+        "source_url": "https://music.apple.com/gb/album/i-dont-care/1489317615?i=1489317620&uo=4",
+        "recording_id": "apple_music:1489317620",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "frenchcore",
+        "artist": "JKLL",
+        "song": "I Don't Care",
+        "recordingUrl": "https://music.apple.com/gb/album/i-dont-care/1489317615?i=1489317620&uo=4",
+        "recordingId": "apple_music:1489317620",
+        "provider": "apple_music",
+        "appleTrackId": "1489317620",
+        "releaseTitle": "Bastard Life",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bc/7a/c3/bc7ac3a7-57f1-d166-1dff-7adde65a4bfd/mzaf_16023178947462357184.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/surprise-motherfucker/1489317615?i=1489317627&uo=4",
+        "evidenceLabel": "Bastard Life",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1489317615",
+        "appleArtistId": "1463175758",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/i-dont-care/1489317615",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "JKLL"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:00.792Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bc/7a/c3/bc7ac3a7-57f1-d166-1dff-7adde65a4bfd/mzaf_16023178947462357184.plus.aac.p.m4a",
+          "sha256": "02a9fdbd9d6df8cad954c0bac67191e91898b663318f7640893d04e4e9f162f2",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ed27ac66a1177cd918a34d186c95972a826bf03b93bfd6bceb036e8c2f7354f1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2564385700162375,
+          "checkedAt": "2026-12-18T04:58:00.792Z",
+          "recordingId": "apple_music:1489317620",
+          "artist": "JKLL",
+          "song": "I Don't Care",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bc/7a/c3/bc7ac3a7-57f1-d166-1dff-7adde65a4bfd/mzaf_16023178947462357184.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f6eeb64890c8fd85f0f2d197a0f18b61bc33244743fd1b6570e912f41078ac70",
+          "playbackRate": 3
+        },
+        "metadataSha256": "57808881e34d4bda034005163a2a534745397999005446318e58f1bd8e43f63d",
+        "anchorRecordingId": "apple_music:1489317627",
+        "anchorArtistName": "JKLL",
+        "anchorTrackName": "Surprise Motherfucker"
+      }
+    },
+    {
+      "row": {
+        "style": "frenchcore",
+        "artist": "Psiko",
+        "song": "Drunk Mode",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/0f/95/b8/0f95b834-3f59-3eea-b632-7b215e4ecf38/mzaf_8640487417763036919.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/0a/73/8a/0a738a6e-0047-da3d-e7bd-a64178c8d36b/cover.jpg/600x600bb.jpg",
+        "release_date": "2022-02-08",
+        "duration_sec": "240.0",
+        "artist_genre": "frenchcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/in-memoris-feat-bkrs/1606248219?i=1606248222&uo=4",
+        "source_url": "https://music.apple.com/gb/album/drunk-mode/1606248219?i=1606248230&uo=4",
+        "recording_id": "apple_music:1606248230",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "frenchcore",
+        "artist": "Psiko",
+        "song": "Drunk Mode",
+        "recordingUrl": "https://music.apple.com/gb/album/drunk-mode/1606248219?i=1606248230&uo=4",
+        "recordingId": "apple_music:1606248230",
+        "provider": "apple_music",
+        "appleTrackId": "1606248230",
+        "releaseTitle": "Drinks, Guns & Memories - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/0f/95/b8/0f95b834-3f59-3eea-b632-7b215e4ecf38/mzaf_8640487417763036919.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/in-memoris-feat-bkrs/1606248219?i=1606248222&uo=4",
+        "evidenceLabel": "Drinks, Guns & Memories - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1606248219",
+        "appleArtistId": "308165391",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/gb/album/drunk-mode/1606248219",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Psiko"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:57:55.954Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/0f/95/b8/0f95b834-3f59-3eea-b632-7b215e4ecf38/mzaf_8640487417763036919.plus.aac.p.m4a",
+          "sha256": "7e88bfcaddecc4bdf5d68c5dd22682944c8ddd4b18d6ebb94fcdeb8e62639993",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b94458520b866d97cb7a0e9eea404927e083466cfc87d705a3223bf3b6f15788",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.257937139990286,
+          "checkedAt": "2026-12-18T04:57:55.954Z",
+          "recordingId": "apple_music:1606248230",
+          "artist": "Psiko",
+          "song": "Drunk Mode",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/0f/95/b8/0f95b834-3f59-3eea-b632-7b215e4ecf38/mzaf_8640487417763036919.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5b63d0bc7bd0344c7cb4ccb0385186e1db8fbe87afa20893505fdd946f613be5",
+          "playbackRate": 3
+        },
+        "metadataSha256": "a5fda4f3dfa379142ff35093207787087bfa62ca42ab01aa121e4fca852836fe",
+        "anchorRecordingId": "apple_music:1606248222",
+        "anchorArtistName": "Psiko",
+        "anchorTrackName": "In Memoris"
+      }
+    },
+    {
+      "row": {
+        "style": "frenchcore",
+        "artist": "Psiko",
+        "song": "Die in a Gunfight",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/ae/f4/3d/aef43d7b-bbb7-8e74-677f-9f07f5355e24/mzaf_1727991913530676600.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/0a/73/8a/0a738a6e-0047-da3d-e7bd-a64178c8d36b/cover.jpg/600x600bb.jpg",
+        "release_date": "2022-02-08",
+        "duration_sec": "252.72",
+        "artist_genre": "frenchcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/in-memoris-feat-bkrs/1606248219?i=1606248222&uo=4",
+        "source_url": "https://music.apple.com/gb/album/die-in-a-gunfight/1606248219?i=1606248373&uo=4",
+        "recording_id": "apple_music:1606248373",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "frenchcore",
+        "artist": "Psiko",
+        "song": "Die in a Gunfight",
+        "recordingUrl": "https://music.apple.com/gb/album/die-in-a-gunfight/1606248219?i=1606248373&uo=4",
+        "recordingId": "apple_music:1606248373",
+        "provider": "apple_music",
+        "appleTrackId": "1606248373",
+        "releaseTitle": "Drinks, Guns & Memories - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/ae/f4/3d/aef43d7b-bbb7-8e74-677f-9f07f5355e24/mzaf_1727991913530676600.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/in-memoris-feat-bkrs/1606248219?i=1606248222&uo=4",
+        "evidenceLabel": "Drinks, Guns & Memories - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1606248219",
+        "appleArtistId": "308165391",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/gb/album/die-in-a-gunfight/1606248219",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Psiko"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:02:21.593Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/ae/f4/3d/aef43d7b-bbb7-8e74-677f-9f07f5355e24/mzaf_1727991913530676600.plus.aac.p.m4a",
+          "sha256": "6cdfedd25464aceb790f7280f91e6b2fbb5e1dc864a071a8b06cf0582955b671",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b94458520b866d97cb7a0e9eea404927e083466cfc87d705a3223bf3b6f15788",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3184299140262614,
+          "checkedAt": "2026-12-18T05:02:21.593Z",
+          "recordingId": "apple_music:1606248373",
+          "artist": "Psiko",
+          "song": "Die in a Gunfight",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/ae/f4/3d/aef43d7b-bbb7-8e74-677f-9f07f5355e24/mzaf_1727991913530676600.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "66b3180c03f6a2c128b912a2bdccba9ea9c2e1bfde83cb3dd6d08d4ae5ed4d8a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "a5fda4f3dfa379142ff35093207787087bfa62ca42ab01aa121e4fca852836fe",
+        "anchorRecordingId": "apple_music:1606248222",
+        "anchorArtistName": "Psiko",
+        "anchorTrackName": "In Memoris"
+      }
+    },
+    {
+      "row": {
+        "style": "frenchcore",
+        "artist": "Adrenokrome",
+        "song": "You Can't Control Me",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/21/dd/da/21ddda4f-2c87-744f-54aa-d9927fafb7fb/mzaf_7283382370511399195.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/19/e6/fd/19e6fd08-4158-3f4e-6094-dba5054f3d70/3661585989936_cover.jpg/600x600bb.jpg",
+        "release_date": "2011-05-11",
+        "duration_sec": "317.333",
+        "artist_genre": "frenchcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/teen-spirit/1725302468?i=1725302474&uo=4",
+        "source_url": "https://music.apple.com/gb/album/you-cant-control-me/1725302468?i=1725302472&uo=4",
+        "recording_id": "apple_music:1725302472",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "frenchcore",
+        "artist": "Adrenokrome",
+        "song": "You Can't Control Me",
+        "recordingUrl": "https://music.apple.com/gb/album/you-cant-control-me/1725302468?i=1725302472&uo=4",
+        "recordingId": "apple_music:1725302472",
+        "provider": "apple_music",
+        "appleTrackId": "1725302472",
+        "releaseTitle": "Homicidal Gang 04 - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/21/dd/da/21ddda4f-2c87-744f-54aa-d9927fafb7fb/mzaf_7283382370511399195.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/teen-spirit/1725302468?i=1725302474&uo=4",
+        "evidenceLabel": "Homicidal Gang 04 - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1725302468",
+        "appleArtistId": "415089150",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/gb/album/you-cant-control-me/1725302468",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Adrenokrome"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:02:19.292Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/21/dd/da/21ddda4f-2c87-744f-54aa-d9927fafb7fb/mzaf_7283382370511399195.plus.aac.p.m4a",
+          "sha256": "f67596574a9a1d551913fa265e17038e950ccf024c55ebc5e855f59d71356f58",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.014875,
+            "pcmBytes": 10589248
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f4f0aec229022493dc2e5d77775d3ea888879488f16007869394cbaa37d39cd7",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.305707724990696,
+          "checkedAt": "2026-12-18T05:02:19.292Z",
+          "recordingId": "apple_music:1725302472",
+          "artist": "Adrenokrome",
+          "song": "You Can't Control Me",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/21/dd/da/21ddda4f-2c87-744f-54aa-d9927fafb7fb/mzaf_7283382370511399195.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a1d4ccb15255ac5b220ee66edc30ac7697aabf5279f2eb17abd5c0a4d6d33ab5",
+          "playbackRate": 3
+        },
+        "metadataSha256": "a5fda4f3dfa379142ff35093207787087bfa62ca42ab01aa121e4fca852836fe",
+        "anchorRecordingId": "apple_music:1725302474",
+        "anchorArtistName": "Adrenokrome",
+        "anchorTrackName": "Teen Spirit"
+      }
+    },
+    {
+      "row": {
+        "style": "frenchcore",
+        "artist": "Adrenokrome",
+        "song": "Cornoiid",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5a/7f/80/5a7f80ee-9e7c-d7cd-23a5-b621331bea34/mzaf_3244244416749967149.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/73/bc/34/73bc345e-c1dc-a98f-417e-ed5cf3987580/3661585957881_cover.jpg/600x600bb.jpg",
+        "release_date": "2011-04-07",
+        "duration_sec": "297.134",
+        "artist_genre": "frenchcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/they-dont-care-about-adrenokrome-remix/1753027507?i=1753027510&uo=4",
+        "source_url": "https://music.apple.com/us/album/cornoiid/1753027507?i=1753027509&uo=4",
+        "recording_id": "apple_music:1753027509",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "frenchcore",
+        "artist": "Adrenokrome",
+        "song": "Cornoiid",
+        "recordingUrl": "https://music.apple.com/us/album/cornoiid/1753027507?i=1753027509&uo=4",
+        "recordingId": "apple_music:1753027509",
+        "provider": "apple_music",
+        "appleTrackId": "1753027509",
+        "releaseTitle": "Emperia 03 - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5a/7f/80/5a7f80ee-9e7c-d7cd-23a5-b621331bea34/mzaf_3244244416749967149.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/they-dont-care-about-adrenokrome-remix/1753027507?i=1753027510&uo=4",
+        "evidenceLabel": "Emperia 03 - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1753027507",
+        "appleArtistId": "415089150",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/us/album/cornoiid/1753027507",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Adrenokrome"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:57:49.132Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5a/7f/80/5a7f80ee-9e7c-d7cd-23a5-b621331bea34/mzaf_3244244416749967149.plus.aac.p.m4a",
+          "sha256": "85cb336f1797715c6d9851128cacd3f9e5a114c61e18264c3fdb21c1a4db029b",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.003991,
+            "pcmBytes": 10585408
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4da89304b03385ba62636da3cee1992268fdb17b6a7d2ff9b4b9e00241f03add",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2739206600085615,
+          "checkedAt": "2026-12-18T04:57:49.132Z",
+          "recordingId": "apple_music:1753027509",
+          "artist": "Adrenokrome",
+          "song": "Cornoiid",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5a/7f/80/5a7f80ee-9e7c-d7cd-23a5-b621331bea34/mzaf_3244244416749967149.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b2f0b74c51c01faf70518450a2b6e7452d04e84d75ffde959f9a44ccd0a973c6",
+          "playbackRate": 3
+        },
+        "metadataSha256": "5759a2f8600196fa4f49a9c4a288a56ea3a3c443a2464cdebe2e69a403d818e9",
+        "anchorRecordingId": "apple_music:1753027510",
+        "anchorArtistName": "Adrenokrome",
+        "anchorTrackName": "They Don't Care About"
+      }
+    },
+    {
+      "row": {
+        "style": "frenchcore",
+        "artist": "Alryk",
+        "song": "She's Very Bright",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9c/c2/6c/9cc26c4e-a561-44cf-5a05-ecc49fdb096c/mzaf_11422619335135098582.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bb/1e/ab/bb1eaba7-a53f-966d-b3c7-d5d7777ad964/3700735806942.png/600x600bb.jpg",
+        "release_date": "2015-07-03",
+        "duration_sec": "313.263",
+        "artist_genre": "frenchcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/alright/1768438718?i=1768438724&uo=4",
+        "source_url": "https://music.apple.com/us/album/shes-very-bright/1768438718?i=1768438720&uo=4",
+        "recording_id": "apple_music:1768438720",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "frenchcore",
+        "artist": "Alryk",
+        "song": "She's Very Bright",
+        "recordingUrl": "https://music.apple.com/us/album/shes-very-bright/1768438718?i=1768438720&uo=4",
+        "recordingId": "apple_music:1768438720",
+        "provider": "apple_music",
+        "appleTrackId": "1768438720",
+        "releaseTitle": "Nightmare",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9c/c2/6c/9cc26c4e-a561-44cf-5a05-ecc49fdb096c/mzaf_11422619335135098582.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/alright/1768438718?i=1768438724&uo=4",
+        "evidenceLabel": "Nightmare",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1768438718",
+        "appleArtistId": "464820993",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/shes-very-bright/1768438718",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Alryk"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:57:55.942Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9c/c2/6c/9cc26c4e-a561-44cf-5a05-ecc49fdb096c/mzaf_11422619335135098582.plus.aac.p.m4a",
+          "sha256": "73e222fc5b67ca2680ce91075b85fd554a4d625839a89d48d1641c80ffe91f00",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.022585,
+            "pcmBytes": 10591968
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9e3e6f4ea42da67e16832e739b7123569877e0f79f0032987f430b07adae5458",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.457452081031256,
+          "checkedAt": "2026-12-18T04:57:55.942Z",
+          "recordingId": "apple_music:1768438720",
+          "artist": "Alryk",
+          "song": "She's Very Bright",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9c/c2/6c/9cc26c4e-a561-44cf-5a05-ecc49fdb096c/mzaf_11422619335135098582.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "55466df0558a61d983ee085d4a19e46eba43bb3db95d975836b6bd3259012142",
+          "playbackRate": 3
+        },
+        "metadataSha256": "1fe047a097564f2e69d517bb587027e3ec98fda5bb332eb6c6d8902fce871c1e",
+        "anchorRecordingId": "apple_music:1768438724",
+        "anchorArtistName": "Alryk",
+        "anchorTrackName": "Alright"
+      }
+    },
+    {
+      "row": {
+        "style": "frenchcore",
+        "artist": "The Speed Freak",
+        "song": "Devastator",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/7a/8a/a1/7a8aa185-a5fd-d8ee-38d5-fedeec5842bf/mzaf_14595041893632962581.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/82/f9/5e/mzi.yhlptnmn.jpg/600x600bb.jpg",
+        "release_date": "2006-05-16",
+        "duration_sec": "378.787",
+        "artist_genre": "frenchcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/days-of-anger/307750456?i=307750459&uo=4",
+        "source_url": "https://music.apple.com/gb/album/devastator/307750456?i=307750458&uo=4",
+        "recording_id": "apple_music:307750458",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "frenchcore",
+        "artist": "The Speed Freak",
+        "song": "Devastator",
+        "recordingUrl": "https://music.apple.com/gb/album/devastator/307750456?i=307750458&uo=4",
+        "recordingId": "apple_music:307750458",
+        "provider": "apple_music",
+        "appleTrackId": "307750458",
+        "releaseTitle": "Disinformation Overload",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/7a/8a/a1/7a8aa185-a5fd-d8ee-38d5-fedeec5842bf/mzaf_14595041893632962581.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/days-of-anger/307750456?i=307750459&uo=4",
+        "evidenceLabel": "Disinformation Overload",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "307750456",
+        "appleArtistId": "151794286",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/devastator/307750456",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "The Speed Freak"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:57:55.945Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/7a/8a/a1/7a8aa185-a5fd-d8ee-38d5-fedeec5842bf/mzaf_14595041893632962581.plus.aac.p.m4a",
+          "sha256": "bc5ef5deb4706aec9cb158af0b86b2b870b6a1014d7103926ac27ddad6da48f7",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8a1e91b596e294df536f4689be3aa411321bf884aa2e3d6c45b487c2837d485c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.204837635005617,
+          "checkedAt": "2026-12-18T04:57:55.945Z",
+          "recordingId": "apple_music:307750458",
+          "artist": "The Speed Freak",
+          "song": "Devastator",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/7a/8a/a1/7a8aa185-a5fd-d8ee-38d5-fedeec5842bf/mzaf_14595041893632962581.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6ba5c2ff27fc108f1d52b3454f64e4d99b13c0d086c4964df7a7b72c68d6b3e5",
+          "playbackRate": 3
+        },
+        "metadataSha256": "793099adb328cbcc91a8a5eb6c186e49de149e5622cd436588a21583b094b0f5",
+        "anchorRecordingId": "apple_music:307750459",
+        "anchorArtistName": "The Speed Freak",
+        "anchorTrackName": "Days of anger"
+      }
+    },
+    {
+      "row": {
+        "style": "frenchcore",
+        "artist": "The Sickest Squad",
+        "song": "In 68",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/de/a7/a0/dea7a017-8447-02a1-7ac3-6704d897d395/mzaf_4586352977985855470.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/70/aa/e7/mzi.cfqagwph.jpg/600x600bb.jpg",
+        "release_date": "2009-06-17",
+        "duration_sec": "297.567",
+        "artist_genre": "frenchcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/digital-cocaine/344824093?i=344824531&uo=4",
+        "source_url": "https://music.apple.com/gb/album/in-68/344824093?i=344824568&uo=4",
+        "recording_id": "apple_music:344824568",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "frenchcore",
+        "artist": "The Sickest Squad",
+        "song": "In 68",
+        "recordingUrl": "https://music.apple.com/gb/album/in-68/344824093?i=344824568&uo=4",
+        "recordingId": "apple_music:344824568",
+        "provider": "apple_music",
+        "appleTrackId": "344824568",
+        "releaseTitle": "Digital Cocaine Ep",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/de/a7/a0/dea7a017-8447-02a1-7ac3-6704d897d395/mzaf_4586352977985855470.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/digital-cocaine/344824093?i=344824531&uo=4",
+        "evidenceLabel": "Digital Cocaine Ep",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "344824093",
+        "appleArtistId": "204022245",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/in-68/344824093",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "The Sickest Squad"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:02:19.559Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/de/a7/a0/dea7a017-8447-02a1-7ac3-6704d897d395/mzaf_4586352977985855470.plus.aac.p.m4a",
+          "sha256": "9b470c3b24bfbcd94dd68e2d39500c8bf648ab71318f7eb78b0e79beefa00007",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1e34f02f4b1e10230f463b01e0f243f6c8d6b911e2270ec84456986664d782aa",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.358504776995554,
+          "checkedAt": "2026-12-18T05:02:19.559Z",
+          "recordingId": "apple_music:344824568",
+          "artist": "The Sickest Squad",
+          "song": "In 68",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/de/a7/a0/dea7a017-8447-02a1-7ac3-6704d897d395/mzaf_4586352977985855470.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "62f1d9498591dc2670231be11883a03f61ab5a0eb18a65755021d53c637cd95b",
+          "playbackRate": 3
+        },
+        "metadataSha256": "a5fda4f3dfa379142ff35093207787087bfa62ca42ab01aa121e4fca852836fe",
+        "anchorRecordingId": "apple_music:344824531",
+        "anchorArtistName": "The Sickest Squad",
+        "anchorTrackName": "Digital Cocaine"
+      }
+    },
+    {
+      "row": {
+        "style": "frenchcore",
+        "artist": "The Sickest Squad",
+        "song": "New Shit",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/06/58/4f/06584fd0-23ea-f957-cca5-d267853a8c3b/mzaf_9319706755614581958.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/cf/73/31/cf73313d-2c4b-2e0f-3a7c-f200595cb30e/cover.jpg/600x600bb.jpg",
+        "release_date": "2012-04-21",
+        "duration_sec": "311.999",
+        "artist_genre": "frenchcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/offsick/516153045?i=516153301&uo=4",
+        "source_url": "https://music.apple.com/gb/album/new-shit/516153045?i=516153113&uo=4",
+        "recording_id": "apple_music:516153113",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "frenchcore",
+        "artist": "The Sickest Squad",
+        "song": "New Shit",
+        "recordingUrl": "https://music.apple.com/gb/album/new-shit/516153045?i=516153113&uo=4",
+        "recordingId": "apple_music:516153113",
+        "provider": "apple_music",
+        "appleTrackId": "516153113",
+        "releaseTitle": "Opera prima",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/06/58/4f/06584fd0-23ea-f957-cca5-d267853a8c3b/mzaf_9319706755614581958.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/offsick/516153045?i=516153301&uo=4",
+        "evidenceLabel": "Opera prima",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "516153045",
+        "appleArtistId": "204022245",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/new-shit/516153045",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "The Sickest Squad"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:57:49.130Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/06/58/4f/06584fd0-23ea-f957-cca5-d267853a8c3b/mzaf_9319706755614581958.plus.aac.p.m4a",
+          "sha256": "bf67161a546a8605632dfb97749a71899a5c91e0e56e854ed656b0c04adac97a",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ab66b7cc6117405d540e72126b39a4668264fb269447ed42e82ad9eca9697b2d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.5285558289676673,
+          "checkedAt": "2026-12-18T04:57:49.130Z",
+          "recordingId": "apple_music:516153113",
+          "artist": "The Sickest Squad",
+          "song": "New Shit",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/06/58/4f/06584fd0-23ea-f957-cca5-d267853a8c3b/mzaf_9319706755614581958.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2d9aae65c4d76d686946df171a9d98a40c868fcf6c92d470cfeba2c2509c2cf5",
+          "playbackRate": 3
+        },
+        "metadataSha256": "a5fda4f3dfa379142ff35093207787087bfa62ca42ab01aa121e4fca852836fe",
+        "anchorRecordingId": "apple_music:516153301",
+        "anchorArtistName": "The Sickest Squad",
+        "anchorTrackName": "Offsick"
+      }
+    },
+    {
+      "row": {
+        "style": "frenchcore",
+        "artist": "The Braindrillerz",
+        "song": "Screaming Demons",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/03/d4/62/03d4627d-d5b7-512d-84f9-f7d6e21a487f/mzaf_2242839547499559196.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music5/v4/92/37/b0/9237b094-3fff-4ccb-9d80-646d189c9eb2/cover.jpg/600x600bb.jpg",
+        "release_date": "2015-02-25",
+        "duration_sec": "349.538",
+        "artist_genre": "frenchcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/forsaken-me/972795848?i=972795856&uo=4",
+        "source_url": "https://music.apple.com/us/album/screaming-demons/972795848?i=972795858&uo=4",
+        "recording_id": "apple_music:972795858",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "frenchcore",
+        "artist": "The Braindrillerz",
+        "song": "Screaming Demons",
+        "recordingUrl": "https://music.apple.com/us/album/screaming-demons/972795848?i=972795858&uo=4",
+        "recordingId": "apple_music:972795858",
+        "provider": "apple_music",
+        "appleTrackId": "972795858",
+        "releaseTitle": "The Train - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/03/d4/62/03d4627d-d5b7-512d-84f9-f7d6e21a487f/mzaf_2242839547499559196.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/forsaken-me/972795848?i=972795856&uo=4",
+        "evidenceLabel": "The Train - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "972795848",
+        "appleArtistId": "427828481",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/us/album/screaming-demons/972795848",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "The Braindrillerz"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:01.004Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/03/d4/62/03d4627d-d5b7-512d-84f9-f7d6e21a487f/mzaf_2242839547499559196.plus.aac.p.m4a",
+          "sha256": "ce3616d5ba4977e6201baa9522e6e18e067bd9c539039ed1b231ce21b8cc18fa",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "58faf8f80583771b2b72bec9901fd5b030f552e5f307432572592d9b8f08ba4c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3816784139734155,
+          "checkedAt": "2026-12-18T04:58:01.004Z",
+          "recordingId": "apple_music:972795858",
+          "artist": "The Braindrillerz",
+          "song": "Screaming Demons",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/03/d4/62/03d4627d-d5b7-512d-84f9-f7d6e21a487f/mzaf_2242839547499559196.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a99f7449ea8a669c3470f982bce8b6c5327649a3e31bf81d25ba45356d3615c3",
+          "playbackRate": 3
         },
         "metadataSha256": "c7a621135a8909dd3bd212df2584f8c4e33d1ebc7551e4450e2064970943deb9",
         "anchorRecordingId": "apple_music:972795856",

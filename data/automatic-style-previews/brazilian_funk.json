@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "brazilian_funk",
-  "checkedAt": "2026-12-17T20:08:22.618Z",
+  "checkedAt": "2026-12-18T04:59:18.494Z",
   "records": [
     {
       "row": {
@@ -1890,6 +1890,976 @@
           "muted": true,
           "extraPlayCalls": 0,
           "receiptSha256": "6ca397b0da148e4ccb5ea79b07bffc779c996fa6e4b03e92bca99e5994151856"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "brazilian_funk",
+        "artist": "MC Bin Laden",
+        "song": "Tá Tranquilo, Tá Favorável",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b0/44/ea/b044ea54-ef04-6dcb-38ee-451b26ba9f96/mzaf_7158709861794223382.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music69/v4/f1/2f/1b/f12f1bb5-e4d2-2013-ea6b-913038ac0c01/0.jpg/600x600bb.jpg",
+        "release_date": "2016-01-12",
+        "duration_sec": "251.217",
+        "artist_genre": "brazilian funk",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/baile-funk-essentials/pl.417cac675faa4b65a37c5db538b2af35",
+        "source_url": "https://music.apple.com/us/album/t%C3%A1-tranquilo-t%C3%A1-favor%C3%A1vel/1074417605?i=1074417737&uo=4",
+        "recording_id": "apple_music:1074417737",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "brazilian_funk",
+        "artist": "MC Bin Laden",
+        "song": "Tá Tranquilo, Tá Favorável",
+        "recordingUrl": "https://music.apple.com/us/album/t%C3%A1-tranquilo-t%C3%A1-favor%C3%A1vel/1074417605?i=1074417737&uo=4",
+        "recordingId": "apple_music:1074417737",
+        "provider": "apple_music",
+        "appleTrackId": "1074417737",
+        "releaseTitle": "Tá Tranquilo, Tá Favorável - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b0/44/ea/b044ea54-ef04-6dcb-38ee-451b26ba9f96/mzaf_7158709861794223382.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/baile-funk-essentials/pl.417cac675faa4b65a37c5db538b2af35",
+        "evidenceLabel": "Baile Funk · Baile Funk Essentials · Tá Tranquilo, Tá Favorável",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1074417605",
+        "appleArtistId": "933034341",
+        "applePrimaryGenre": "Baile Funk",
+        "metadataUrl": "https://music.apple.com/us/album/t%C3%A1-tranquilo-t%C3%A1-favor%C3%A1vel/1074417605",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "MC Bin Laden"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:11.763Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b0/44/ea/b044ea54-ef04-6dcb-38ee-451b26ba9f96/mzaf_7158709861794223382.plus.aac.p.m4a",
+          "sha256": "296d9c623b2fdbd161026dae161cf2d2d6ac94c8ddf2cd7123d2eca94a9a14ce",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7ce3566bf722980bac2c0546dc2c98d085746c3487569352d90179a8e8c0a748",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1525183009962596,
+          "checkedAt": "2026-12-18T04:59:11.763Z",
+          "recordingId": "apple_music:1074417737",
+          "artist": "MC Bin Laden",
+          "song": "Tá Tranquilo, Tá Favorável",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b0/44/ea/b044ea54-ef04-6dcb-38ee-451b26ba9f96/mzaf_7158709861794223382.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6dceee45968c532c93776ae672521bfe7d3b04397d8f0ea8126d0f5c0f4411dc",
+          "playbackRate": 3
+        },
+        "metadataSha256": "b8b2d5586a4ff1ea02a83a8116a4ff51c0aab2de8f728b255473a3018d7f7b58",
+        "playlist": {
+          "name": "Baile Funk Essentials",
+          "position": 46,
+          "url": "https://music.apple.com/us/song/t%C3%A1-tranquilo-t%C3%A1-favor%C3%A1vel/1074417737",
+          "observedAt": "2026-12-18T04:27:53.390Z",
+          "sha256": "56aba506da4caad007ec6be5545e4768cab558a63d9ebfd053946efd7e815b0b"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "brazilian_funk",
+        "artist": "Bonde das Maravilhas",
+        "song": "Movimento das Maravilhas (Quadradinho da Borboleta)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e4/c5/8c/e4c58c09-b075-4fd4-40d8-8a7af53104f1/mzaf_6518955486505990479.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/e8/8c/dd/e88cdd43-1559-1a89-44c7-ac9b76e894e8/cover.jpg/600x600bb.jpg",
+        "release_date": "2013-01-01",
+        "duration_sec": "151.107",
+        "artist_genre": "brazilian funk",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/baile-funk-essentials/pl.417cac675faa4b65a37c5db538b2af35",
+        "source_url": "https://music.apple.com/us/album/movimento-das-maravilhas-quadradinho-da-borboleta/1221479567?i=1221480290&uo=4",
+        "recording_id": "apple_music:1221480290",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "brazilian_funk",
+        "artist": "Bonde das Maravilhas",
+        "song": "Movimento das Maravilhas (Quadradinho da Borboleta)",
+        "recordingUrl": "https://music.apple.com/us/album/movimento-das-maravilhas-quadradinho-da-borboleta/1221479567?i=1221480290&uo=4",
+        "recordingId": "apple_music:1221480290",
+        "provider": "apple_music",
+        "appleTrackId": "1221480290",
+        "releaseTitle": "Funk du Bom",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e4/c5/8c/e4c58c09-b075-4fd4-40d8-8a7af53104f1/mzaf_6518955486505990479.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/baile-funk-essentials/pl.417cac675faa4b65a37c5db538b2af35",
+        "evidenceLabel": "Baile Funk · Baile Funk Essentials · Movimento das Maravilhas (Quadradinho da Borboleta)",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1221479567",
+        "appleArtistId": "643574454",
+        "applePrimaryGenre": "Alternative",
+        "metadataUrl": "https://music.apple.com/us/album/movimento-das-maravilhas-quadradinho-da-borboleta/1221479567",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Bonde das Maravilhas"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:15.559Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e4/c5/8c/e4c58c09-b075-4fd4-40d8-8a7af53104f1/mzaf_6518955486505990479.plus.aac.p.m4a",
+          "sha256": "f86f59df02e9c731edf8d5857e5a8615648c9ec7c74741f6120568c29460e58e",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1838bf4dfa9180b5439525a5ab439aa19a6fa95cd5c4966b4f00fca42bc9a0a1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3785649830289186,
+          "checkedAt": "2026-12-18T04:59:15.559Z",
+          "recordingId": "apple_music:1221480290",
+          "artist": "Bonde das Maravilhas",
+          "song": "Movimento das Maravilhas (Quadradinho da Borboleta)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e4/c5/8c/e4c58c09-b075-4fd4-40d8-8a7af53104f1/mzaf_6518955486505990479.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "230488117bcd1d94fd67d1a300d19de96a75f9d924562a8a8f8d76c433639710",
+          "playbackRate": 3
+        },
+        "metadataSha256": "b8b2d5586a4ff1ea02a83a8116a4ff51c0aab2de8f728b255473a3018d7f7b58",
+        "playlist": {
+          "name": "Baile Funk Essentials",
+          "position": 35,
+          "url": "https://music.apple.com/us/song/movimento-das-maravilhas-quadradinho-da-borboleta/1221480290",
+          "observedAt": "2026-12-18T04:27:53.390Z",
+          "sha256": "56aba506da4caad007ec6be5545e4768cab558a63d9ebfd053946efd7e815b0b"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "brazilian_funk",
+        "artist": "MC G15",
+        "song": "Deu Onda",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c4/78/ef/c478efbd-ce2c-1a54-a757-84356d13db59/mzaf_10457920826868484821.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/30/39/3b/30393b3a-9ad7-e339-661e-724c3413b0f8/00043972268276_Cover.jpg/600x600bb.jpg",
+        "release_date": "2016-12-15",
+        "duration_sec": "143.8",
+        "artist_genre": "brazilian funk",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/baile-funk-essentials/pl.417cac675faa4b65a37c5db538b2af35",
+        "source_url": "https://music.apple.com/us/album/deu-onda/1507856107?i=1507856110&uo=4",
+        "recording_id": "apple_music:1507856110",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "brazilian_funk",
+        "artist": "MC G15",
+        "song": "Deu Onda",
+        "recordingUrl": "https://music.apple.com/us/album/deu-onda/1507856107?i=1507856110&uo=4",
+        "recordingId": "apple_music:1507856110",
+        "provider": "apple_music",
+        "appleTrackId": "1507856110",
+        "releaseTitle": "Deu Onda - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c4/78/ef/c478efbd-ce2c-1a54-a757-84356d13db59/mzaf_10457920826868484821.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/baile-funk-essentials/pl.417cac675faa4b65a37c5db538b2af35",
+        "evidenceLabel": "Baile Funk · Baile Funk Essentials · Deu Onda",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1507856107",
+        "appleArtistId": "1161064945",
+        "applePrimaryGenre": "Brazilian",
+        "metadataUrl": "https://music.apple.com/us/album/deu-onda/1507856107",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "MC G15"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:13.541Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c4/78/ef/c478efbd-ce2c-1a54-a757-84356d13db59/mzaf_10457920826868484821.plus.aac.p.m4a",
+          "sha256": "00052bb9eefbc79882dc0f323c0fdcf1ec7bd00e2b2ea238cf32718388fa2af3",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "60ad5468fcde809d5093a8b55aae101f7dd885ac96d702c5894fc720569c6d7e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.216736384007266,
+          "checkedAt": "2026-12-18T04:59:13.541Z",
+          "recordingId": "apple_music:1507856110",
+          "artist": "MC G15",
+          "song": "Deu Onda",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c4/78/ef/c478efbd-ce2c-1a54-a757-84356d13db59/mzaf_10457920826868484821.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4b27a0d4d7e5612a8283d5ac7bfe4918895fd2b4dd4b0d23702cc8988c8e1f8f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "1b1a2b009420d37eaa4a70f8764eacac89a22661a4c72a4eaa9d3a4bdbde5a4b",
+        "playlist": {
+          "name": "Baile Funk Essentials",
+          "position": 8,
+          "url": "https://music.apple.com/us/song/deu-onda/1507856110",
+          "observedAt": "2026-12-18T04:27:53.390Z",
+          "sha256": "56aba506da4caad007ec6be5545e4768cab558a63d9ebfd053946efd7e815b0b"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "brazilian_funk",
+        "artist": "Kevinho",
+        "song": "Olha a Explosão",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c0/de/b0/c0deb00b-4d41-b546-0c15-3ba2e77e6205/mzaf_14168657712279509149.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/75/5a/63/755a631a-b49a-6f5f-991c-c161200ab011/195081887593.jpg/600x600bb.jpg",
+        "release_date": "2016-12-15",
+        "duration_sec": "162.074",
+        "artist_genre": "brazilian funk",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/baile-funk-essentials/pl.417cac675faa4b65a37c5db538b2af35",
+        "source_url": "https://music.apple.com/us/album/olha-a-explos%C3%A3o/1520044393?i=1520044401&uo=4",
+        "recording_id": "apple_music:1520044401",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "brazilian_funk",
+        "artist": "Kevinho",
+        "song": "Olha a Explosão",
+        "recordingUrl": "https://music.apple.com/us/album/olha-a-explos%C3%A3o/1520044393?i=1520044401&uo=4",
+        "recordingId": "apple_music:1520044401",
+        "provider": "apple_music",
+        "appleTrackId": "1520044401",
+        "releaseTitle": "Olha a Explosão - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c0/de/b0/c0deb00b-4d41-b546-0c15-3ba2e77e6205/mzaf_14168657712279509149.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/baile-funk-essentials/pl.417cac675faa4b65a37c5db538b2af35",
+        "evidenceLabel": "Baile Funk · Baile Funk Essentials · Olha a Explosão",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1520044393",
+        "appleArtistId": "717299179",
+        "applePrimaryGenre": "Brazilian",
+        "metadataUrl": "https://music.apple.com/us/album/olha-a-explos%C3%A3o/1520044393",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kevinho"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:11.848Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c0/de/b0/c0deb00b-4d41-b546-0c15-3ba2e77e6205/mzaf_14168657712279509149.plus.aac.p.m4a",
+          "sha256": "50f0d73d7073c433f48874d2c0368174d35d53cf1dec4bccc2088915f3a67e20",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c7d6b3175a26ab41db31135c1145fefdab58849a787d57fdbc2d2774d2bb0191",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2641313459726584,
+          "checkedAt": "2026-12-18T04:59:11.848Z",
+          "recordingId": "apple_music:1520044401",
+          "artist": "Kevinho",
+          "song": "Olha a Explosão",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c0/de/b0/c0deb00b-4d41-b546-0c15-3ba2e77e6205/mzaf_14168657712279509149.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "48615a7f3468f317e9107eb96a53b350b36652836fb78aba5a6ce247d151d96d",
+          "playbackRate": 3
+        },
+        "metadataSha256": "1b1a2b009420d37eaa4a70f8764eacac89a22661a4c72a4eaa9d3a4bdbde5a4b",
+        "playlist": {
+          "name": "Baile Funk Essentials",
+          "position": 6,
+          "url": "https://music.apple.com/us/song/olha-a-explos%C3%A3o/1520044401",
+          "observedAt": "2026-12-18T04:27:53.390Z",
+          "sha256": "56aba506da4caad007ec6be5545e4768cab558a63d9ebfd053946efd7e815b0b"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "brazilian_funk",
+        "artist": "Bonde do Vinho",
+        "song": "I Feel Vinho",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4c/5f/5c/4c5f5c30-38a1-4f82-a277-055061a9f302/mzaf_13049012736891291398.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/24/33/89/243389de-f407-c0fa-b15c-cc2d38418e27/7892514000453.jpg/600x600bb.jpg",
+        "release_date": "2000-03-09",
+        "duration_sec": "171.307",
+        "artist_genre": "brazilian funk",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/baile-funk-essentials/pl.417cac675faa4b65a37c5db538b2af35",
+        "source_url": "https://music.apple.com/us/album/i-feel-vinho/1563941265?i=1563941267&uo=4",
+        "recording_id": "apple_music:1563941267",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "brazilian_funk",
+        "artist": "Bonde do Vinho",
+        "song": "I Feel Vinho",
+        "recordingUrl": "https://music.apple.com/us/album/i-feel-vinho/1563941265?i=1563941267&uo=4",
+        "recordingId": "apple_music:1563941267",
+        "provider": "apple_music",
+        "appleTrackId": "1563941267",
+        "releaseTitle": "Só Tem Moleque Bom",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4c/5f/5c/4c5f5c30-38a1-4f82-a277-055061a9f302/mzaf_13049012736891291398.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/baile-funk-essentials/pl.417cac675faa4b65a37c5db538b2af35",
+        "evidenceLabel": "Baile Funk · Baile Funk Essentials · I Feel Vinho",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1563941265",
+        "appleArtistId": "220204792",
+        "applePrimaryGenre": "Brazilian",
+        "metadataUrl": "https://music.apple.com/us/album/i-feel-vinho/1563941265",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Bonde do Vinho"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:11.745Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4c/5f/5c/4c5f5c30-38a1-4f82-a277-055061a9f302/mzaf_13049012736891291398.plus.aac.p.m4a",
+          "sha256": "8767d8f90ce004ccc311c13520786807d52fc28bffd97c11559a4b7dba77c293",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b477c412e390401345dff5f057a94810e4310e2d0e2d6c8ea4d179247a2f0fcf",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3838128529966816,
+          "checkedAt": "2026-12-18T04:59:11.745Z",
+          "recordingId": "apple_music:1563941267",
+          "artist": "Bonde do Vinho",
+          "song": "I Feel Vinho",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4c/5f/5c/4c5f5c30-38a1-4f82-a277-055061a9f302/mzaf_13049012736891291398.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b9470be18b2108cb177f96d7e60cb84c0f4774e46325ed1dff61422b7fe9eb72",
+          "playbackRate": 3
+        },
+        "metadataSha256": "1b1a2b009420d37eaa4a70f8764eacac89a22661a4c72a4eaa9d3a4bdbde5a4b",
+        "playlist": {
+          "name": "Baile Funk Essentials",
+          "position": 3,
+          "url": "https://music.apple.com/us/song/i-feel-vinho/1563941267",
+          "observedAt": "2026-12-18T04:27:53.390Z",
+          "sha256": "56aba506da4caad007ec6be5545e4768cab558a63d9ebfd053946efd7e815b0b"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "brazilian_funk",
+        "artist": "Latino",
+        "song": "Me Leva",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/06/a0/60/06a060f2-797f-f1c7-b411-067bb169b8a1/mzaf_4343497132179307316.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/6e/a1/8f/mzi.sbntukjo.jpg/600x600bb.jpg",
+        "release_date": "1994-01-01",
+        "duration_sec": "216.6",
+        "artist_genre": "brazilian funk",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/baile-funk-essentials/pl.417cac675faa4b65a37c5db538b2af35",
+        "source_url": "https://music.apple.com/us/album/me-leva/471090546?i=471090627&uo=4",
+        "recording_id": "apple_music:471090627",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "brazilian_funk",
+        "artist": "Latino",
+        "song": "Me Leva",
+        "recordingUrl": "https://music.apple.com/us/album/me-leva/471090546?i=471090627&uo=4",
+        "recordingId": "apple_music:471090627",
+        "provider": "apple_music",
+        "appleTrackId": "471090627",
+        "releaseTitle": "Marcas de Amor",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/06/a0/60/06a060f2-797f-f1c7-b411-067bb169b8a1/mzaf_4343497132179307316.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/baile-funk-essentials/pl.417cac675faa4b65a37c5db538b2af35",
+        "evidenceLabel": "Baile Funk · Baile Funk Essentials · Me Leva",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "471090546",
+        "appleArtistId": "204794649",
+        "applePrimaryGenre": "Brazilian",
+        "metadataUrl": "https://music.apple.com/us/album/me-leva/471090546",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Latino"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:14.756Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/06/a0/60/06a060f2-797f-f1c7-b411-067bb169b8a1/mzaf_4343497132179307316.plus.aac.p.m4a",
+          "sha256": "69dad58b0c250356b933ee601038373c9fa977ae2acb222649623348158c48a5",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.01898,
+            "pcmBytes": 10590696
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8ea30883666cbf29a92cb11aba3fb88a66a72da1736f00c79c06b4a83d0763a8",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2465896860137744,
+          "checkedAt": "2026-12-18T04:59:14.756Z",
+          "recordingId": "apple_music:471090627",
+          "artist": "Latino",
+          "song": "Me Leva",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/06/a0/60/06a060f2-797f-f1c7-b411-067bb169b8a1/mzaf_4343497132179307316.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "28c33322062dcb9412cfd00e500b60d7579fdb0f3dfd622417de7ca374472c9f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "1b1a2b009420d37eaa4a70f8764eacac89a22661a4c72a4eaa9d3a4bdbde5a4b",
+        "playlist": {
+          "name": "Baile Funk Essentials",
+          "position": 9,
+          "url": "https://music.apple.com/us/song/me-leva/471090627",
+          "observedAt": "2026-12-18T04:27:53.390Z",
+          "sha256": "56aba506da4caad007ec6be5545e4768cab558a63d9ebfd053946efd7e815b0b"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "brazilian_funk",
+        "artist": "MC Júnior e MC Leonardo",
+        "song": "Rap das Armas",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5d/c5/f8/5dc5f8e5-3233-1957-230d-99dab2e4f659/mzaf_12730834734019174353.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c3/d2/f8/c3d2f8a8-08ae-83dd-1bdb-9bc048f2c7a1/5099747910227.jpg/600x600bb.jpg",
+        "release_date": "1995-01-01",
+        "duration_sec": "230.6",
+        "artist_genre": "brazilian funk",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/baile-funk-essentials/pl.417cac675faa4b65a37c5db538b2af35",
+        "source_url": "https://music.apple.com/us/album/rap-das-armas/482365368?i=482365427&uo=4",
+        "recording_id": "apple_music:482365427",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "brazilian_funk",
+        "artist": "MC Júnior e MC Leonardo",
+        "song": "Rap das Armas",
+        "recordingUrl": "https://music.apple.com/us/album/rap-das-armas/482365368?i=482365427&uo=4",
+        "recordingId": "apple_music:482365427",
+        "provider": "apple_music",
+        "appleTrackId": "482365427",
+        "releaseTitle": "De Baile em Baile",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5d/c5/f8/5dc5f8e5-3233-1957-230d-99dab2e4f659/mzaf_12730834734019174353.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/baile-funk-essentials/pl.417cac675faa4b65a37c5db538b2af35",
+        "evidenceLabel": "Baile Funk · Baile Funk Essentials · Rap das Armas",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "482365368",
+        "appleArtistId": "395102920",
+        "applePrimaryGenre": "Brazilian",
+        "metadataUrl": "https://music.apple.com/us/album/rap-das-armas/482365368",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "MC Júnior e MC Leonardo"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:17.583Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5d/c5/f8/5dc5f8e5-3233-1957-230d-99dab2e4f659/mzaf_12730834734019174353.plus.aac.p.m4a",
+          "sha256": "d5f38ac1033988d1467e8f7b94f9f0f953edf0c6cc97290effd8cfbb69409518",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.01898,
+            "pcmBytes": 10590696
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "93b4832aaf269654a58461af0012c712303b478dbcc7ab14ee75ad22b7668fe2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.331397839998744,
+          "checkedAt": "2026-12-18T04:59:17.583Z",
+          "recordingId": "apple_music:482365427",
+          "artist": "MC Júnior e MC Leonardo",
+          "song": "Rap das Armas",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5d/c5/f8/5dc5f8e5-3233-1957-230d-99dab2e4f659/mzaf_12730834734019174353.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6599a2a1d2261d9d53c687f6a077f382dbca6b44f7a2609119d4903bec5c39f3",
+          "playbackRate": 3
+        },
+        "metadataSha256": "b8b2d5586a4ff1ea02a83a8116a4ff51c0aab2de8f728b255473a3018d7f7b58",
+        "playlist": {
+          "name": "Baile Funk Essentials",
+          "position": 26,
+          "url": "https://music.apple.com/us/song/rap-das-armas/482365427",
+          "observedAt": "2026-12-18T04:27:53.390Z",
+          "sha256": "56aba506da4caad007ec6be5545e4768cab558a63d9ebfd053946efd7e815b0b"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "brazilian_funk",
+        "artist": "MC Pele",
+        "song": "Tapinha",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/be/db/eb/bedbeb4b-e3e6-2000-d07c-531f8b80ce27/mzaf_11579807149482748392.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/68/f2/23/68f223ad-3f26-ad78-ecad-31e98f0b4552/4220731.jpg/600x600bb.jpg",
+        "release_date": "2026-08-28",
+        "duration_sec": "155.756",
+        "artist_genre": "brazilian funk",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/baile-funk-essentials/pl.417cac675faa4b65a37c5db538b2af35",
+        "source_url": "https://music.apple.com/us/album/tapinha/6805187446?i=6805187447&uo=4",
+        "recording_id": "apple_music:6805187447",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "brazilian_funk",
+        "artist": "MC Pele",
+        "song": "Tapinha",
+        "recordingUrl": "https://music.apple.com/us/album/tapinha/6805187446?i=6805187447&uo=4",
+        "recordingId": "apple_music:6805187447",
+        "provider": "apple_music",
+        "appleTrackId": "6805187447",
+        "releaseTitle": "Tapinha - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/be/db/eb/bedbeb4b-e3e6-2000-d07c-531f8b80ce27/mzaf_11579807149482748392.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/baile-funk-essentials/pl.417cac675faa4b65a37c5db538b2af35",
+        "evidenceLabel": "Baile Funk · Baile Funk Essentials · Tapinha",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6805187446",
+        "appleArtistId": "666196226",
+        "applePrimaryGenre": "Latin",
+        "metadataUrl": "https://music.apple.com/us/album/tapinha/6805187446",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "MC Pele"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:13.748Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/be/db/eb/bedbeb4b-e3e6-2000-d07c-531f8b80ce27/mzaf_11579807149482748392.plus.aac.p.m4a",
+          "sha256": "be1542c58d4036d056c819bc1c64bc83eba2b434a32070cd55253b48635e8c1c",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "febf535fd51f3c99b502acf6fa8b46e946751d1e708f44fac9f463970c6f41a3",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3450322639795016,
+          "checkedAt": "2026-12-18T04:59:13.748Z",
+          "recordingId": "apple_music:6805187447",
+          "artist": "MC Pele",
+          "song": "Tapinha",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/be/db/eb/bedbeb4b-e3e6-2000-d07c-531f8b80ce27/mzaf_11579807149482748392.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8f0e135a4fc23373ad2093b66098b5e45b4ee53c8b0fb9450effa5c2dd987ad2",
+          "playbackRate": 3
+        },
+        "metadataSha256": "1b1a2b009420d37eaa4a70f8764eacac89a22661a4c72a4eaa9d3a4bdbde5a4b",
+        "playlist": {
+          "name": "Baile Funk Essentials",
+          "position": 11,
+          "url": "https://music.apple.com/us/song/tapinha/6805187447",
+          "observedAt": "2026-12-18T04:27:53.390Z",
+          "sha256": "56aba506da4caad007ec6be5545e4768cab558a63d9ebfd053946efd7e815b0b"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "brazilian_funk",
+        "artist": "LUDMILLA",
+        "song": "24 Horas por Dia",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d3/4c/ab/d34cab90-be74-fb82-026a-47d608b9998c/mzaf_8139021638974289990.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/5d/c5/59/5dc55924-97df-7614-e5df-4a90b9191680/825646229574.jpg/600x600bb.jpg",
+        "release_date": "2014-08-11",
+        "duration_sec": "192.962",
+        "artist_genre": "brazilian funk",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/baile-funk-essentials/pl.417cac675faa4b65a37c5db538b2af35",
+        "source_url": "https://music.apple.com/us/album/24-horas-por-dia/910089038?i=910089051&uo=4",
+        "recording_id": "apple_music:910089051",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "brazilian_funk",
+        "artist": "LUDMILLA",
+        "song": "24 Horas por Dia",
+        "recordingUrl": "https://music.apple.com/us/album/24-horas-por-dia/910089038?i=910089051&uo=4",
+        "recordingId": "apple_music:910089051",
+        "provider": "apple_music",
+        "appleTrackId": "910089051",
+        "releaseTitle": "Hoje",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d3/4c/ab/d34cab90-be74-fb82-026a-47d608b9998c/mzaf_8139021638974289990.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/baile-funk-essentials/pl.417cac675faa4b65a37c5db538b2af35",
+        "evidenceLabel": "Baile Funk · Baile Funk Essentials · 24 Horas por Dia",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "910089038",
+        "appleArtistId": "894822570",
+        "applePrimaryGenre": "Brazilian",
+        "metadataUrl": "https://music.apple.com/us/album/24-horas-por-dia/910089038",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "LUDMILLA"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:18.494Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d3/4c/ab/d34cab90-be74-fb82-026a-47d608b9998c/mzaf_8139021638974289990.plus.aac.p.m4a",
+          "sha256": "3207de78fd3e615a6b085816e38a745e37630b4b44f5397a0e236f3c5afdee80",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.003537,
+            "pcmBytes": 10585248
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "51b6d8cb90eab6c2c1cca4d233e214c993af778ca07d00a48cbc1f07cde6b09f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2417820949725082,
+          "checkedAt": "2026-12-18T04:59:18.494Z",
+          "recordingId": "apple_music:910089051",
+          "artist": "LUDMILLA",
+          "song": "24 Horas por Dia",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d3/4c/ab/d34cab90-be74-fb82-026a-47d608b9998c/mzaf_8139021638974289990.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "549ebe31c1c1ef520c2b62784134dfe5f2d35405f7f0d002ef9853daf8e0f710",
+          "playbackRate": 3
+        },
+        "metadataSha256": "b8b2d5586a4ff1ea02a83a8116a4ff51c0aab2de8f728b255473a3018d7f7b58",
+        "playlist": {
+          "name": "Baile Funk Essentials",
+          "position": 41,
+          "url": "https://music.apple.com/us/song/24-horas-por-dia/910089051",
+          "observedAt": "2026-12-18T04:27:53.390Z",
+          "sha256": "56aba506da4caad007ec6be5545e4768cab558a63d9ebfd053946efd7e815b0b"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "brazilian_funk",
+        "artist": "Perlla",
+        "song": "Tremendo Vacilão",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/33/c0/27/33c027d6-22a3-a23f-18ec-5cff2589d74d/mzaf_1958633794933518910.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/45/a3/bf/45a3bfd7-aba8-7341-8041-5e3821dfaa6a/7898324302336.jpg/600x600bb.jpg",
+        "release_date": "2000-01-01",
+        "duration_sec": "224.027",
+        "artist_genre": "brazilian funk",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/baile-funk-essentials/pl.417cac675faa4b65a37c5db538b2af35",
+        "source_url": "https://music.apple.com/us/album/tremendo-vacil%C3%A3o/977383767?i=977383769&uo=4",
+        "recording_id": "apple_music:977383769",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "brazilian_funk",
+        "artist": "Perlla",
+        "song": "Tremendo Vacilão",
+        "recordingUrl": "https://music.apple.com/us/album/tremendo-vacil%C3%A3o/977383767?i=977383769&uo=4",
+        "recordingId": "apple_music:977383769",
+        "provider": "apple_music",
+        "appleTrackId": "977383769",
+        "releaseTitle": "Eu Só Quero Ser Livre",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/33/c0/27/33c027d6-22a3-a23f-18ec-5cff2589d74d/mzaf_1958633794933518910.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/baile-funk-essentials/pl.417cac675faa4b65a37c5db538b2af35",
+        "evidenceLabel": "Baile Funk · Baile Funk Essentials · Tremendo Vacilão",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "977383767",
+        "appleArtistId": "259300892",
+        "applePrimaryGenre": "Brazilian",
+        "metadataUrl": "https://music.apple.com/us/album/tremendo-vacil%C3%A3o/977383767",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Perlla"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:16.315Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/33/c0/27/33c027d6-22a3-a23f-18ec-5cff2589d74d/mzaf_1958633794933518910.plus.aac.p.m4a",
+          "sha256": "be4f49887ed45b9a6165301f612d7317575d3bd7481d36b8273a786973cd1923",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c10d5ff116d067e96f5a8a7182a7c452dc869fb60d33712060008fc24d104df3",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.357800660989928,
+          "checkedAt": "2026-12-18T04:59:16.315Z",
+          "recordingId": "apple_music:977383769",
+          "artist": "Perlla",
+          "song": "Tremendo Vacilão",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/33/c0/27/33c027d6-22a3-a23f-18ec-5cff2589d74d/mzaf_1958633794933518910.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "167c7193b3b47acbb7880617a722ac0f24792caccb7da77a09775e4652cbb787",
+          "playbackRate": 3
+        },
+        "metadataSha256": "b8b2d5586a4ff1ea02a83a8116a4ff51c0aab2de8f728b255473a3018d7f7b58",
+        "playlist": {
+          "name": "Baile Funk Essentials",
+          "position": 48,
+          "url": "https://music.apple.com/us/song/tremendo-vacil%C3%A3o/977383769",
+          "observedAt": "2026-12-18T04:27:53.390Z",
+          "sha256": "56aba506da4caad007ec6be5545e4768cab558a63d9ebfd053946efd7e815b0b"
         }
       }
     }

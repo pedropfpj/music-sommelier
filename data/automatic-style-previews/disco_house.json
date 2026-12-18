@@ -1272,12 +1272,1336 @@
         },
         "metadataSha256": "01db8b4a960d4f823f49be906437e934cd37632a727399683e0b3b8326c61405"
       }
+    },
+    {
+      "row": {
+        "style": "disco_house",
+        "artist": "Cassius",
+        "song": "La Mouche",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/88/53/1c/88531c47-ee41-7169-3de5-63a46fcf33d5/mzaf_9500795598226182718.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/fe/c7/29/fec7296d-dab3-6869-f912-4e85fe0f7f76/5060421564876_cover.jpg/600x600bb.jpg",
+        "release_date": "1999-01-01",
+        "duration_sec": "280.867",
+        "artist_genre": "disco house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/es/playlist/lo-mejor-del-disco-house/pl.53d3ae5c8d9441cbbb19d71e0cb02bc6",
+        "source_url": "https://music.apple.com/us/album/la-mouche/1090980191?i=1090980216&uo=4",
+        "recording_id": "apple_music:1090980216",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "disco_house",
+        "artist": "Cassius",
+        "song": "La Mouche",
+        "recordingUrl": "https://music.apple.com/us/album/la-mouche/1090980191?i=1090980216&uo=4",
+        "recordingId": "apple_music:1090980216",
+        "provider": "apple_music",
+        "appleTrackId": "1090980216",
+        "releaseTitle": "1999 (Deluxe Edition)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/88/53/1c/88531c47-ee41-7169-3de5-63a46fcf33d5/mzaf_9500795598226182718.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/es/playlist/lo-mejor-del-disco-house/pl.53d3ae5c8d9441cbbb19d71e0cb02bc6",
+        "evidenceLabel": "Apple Music · Lo mejor del disco house · La Mouche",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1090980191",
+        "appleArtistId": "14959761",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/la-mouche/1090980191",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Cassius"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:37:20.097Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/88/53/1c/88531c47-ee41-7169-3de5-63a46fcf33d5/mzaf_9500795598226182718.plus.aac.p.m4a",
+          "sha256": "fdd3e9c8767d63220d9d678047a00bf27e9b384340137f7807e85a92b7914eb7",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ada0f07caf1eecad56203b2ddb68c82dddecdcac3826b7903f36432ad75cb388",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.8613007060073725,
+          "checkedAt": "2026-12-18T04:37:20.097Z",
+          "recordingId": "apple_music:1090980216",
+          "artist": "Cassius",
+          "song": "La Mouche",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/88/53/1c/88531c47-ee41-7169-3de5-63a46fcf33d5/mzaf_9500795598226182718.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "82c5ed61192726c75f53f4a788589c188cd0177565bd88a7c87872047026bcd0",
+          "playbackRate": 3
+        },
+        "metadataSha256": "0450513b7e15fc68c76d873b217e20861f14892a91b820d7dcee7bb9b224b0e6",
+        "playlist": {
+          "name": "Lo mejor del disco house",
+          "position": 1,
+          "url": "https://music.apple.com/es/song/la-mouche/1090980216",
+          "observedAt": "2026-12-18T04:29:25.508Z",
+          "sha256": "b30517d398ed4bb0cb28781894f32d28c3e0d0c3e5e3e28302edad7c0e2fd615"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "disco_house",
+        "artist": "Folamour",
+        "song": "Don't Make Me Leave You Again, Girl",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/be/e1/b6/bee1b637-4200-c61c-6db3-22f87782a57d/mzaf_9638679256651018051.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f1/d2/fd/f1d2fd34-553f-4047-5be3-8c7b89e079c1/cover.jpg/600x600bb.jpg",
+        "release_date": "2019-02-15",
+        "duration_sec": "404.0",
+        "artist_genre": "disco house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/these-are-just-places-to-me-now/1469880784?i=1469881138&uo=4",
+        "source_url": "https://music.apple.com/br/album/dont-make-me-leave-you-again-girl/1469880784?i=1469880797&uo=4",
+        "recording_id": "apple_music:1469880797",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "disco_house",
+        "artist": "Folamour",
+        "song": "Don't Make Me Leave You Again, Girl",
+        "recordingUrl": "https://music.apple.com/br/album/dont-make-me-leave-you-again-girl/1469880784?i=1469880797&uo=4",
+        "recordingId": "apple_music:1469880797",
+        "provider": "apple_music",
+        "appleTrackId": "1469880797",
+        "releaseTitle": "Ordinary Drugs",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/be/e1/b6/bee1b637-4200-c61c-6db3-22f87782a57d/mzaf_9638679256651018051.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/these-are-just-places-to-me-now/1469880784?i=1469881138&uo=4",
+        "evidenceLabel": "Ordinary Drugs",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1469880784",
+        "appleArtistId": "945475884",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/br/album/dont-make-me-leave-you-again-girl/1469880784",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Folamour"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:31:08.892Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/be/e1/b6/bee1b637-4200-c61c-6db3-22f87782a57d/mzaf_9638679256651018051.plus.aac.p.m4a",
+          "sha256": "f7c05c222db687bd9b7133f4494cbdf052f01cadcab33caccd0797fc0baf7175",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000907,
+            "pcmBytes": 5296256
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1c56b651d2c7ec1314cf3668f24360d91860c36ed1999561a0c08608f674991e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3467200519851286,
+          "checkedAt": "2026-12-18T04:31:08.892Z",
+          "recordingId": "apple_music:1469880797",
+          "artist": "Folamour",
+          "song": "Don't Make Me Leave You Again, Girl",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/be/e1/b6/bee1b637-4200-c61c-6db3-22f87782a57d/mzaf_9638679256651018051.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "fcabeb9980799912b6edbdd32f1f0562e84c8a133bb514c24fac6870aae7fc44",
+          "playbackRate": 3
+        },
+        "metadataSha256": "cccde43a63df00f47faaba0c2d0e1a737fb897d7d9ad199299f6f7bc95e2ba5d",
+        "anchorRecordingId": "apple_music:1469881138",
+        "anchorArtistName": "Folamour",
+        "anchorTrackName": "These Are Just Places To Me Now"
+      }
+    },
+    {
+      "row": {
+        "style": "disco_house",
+        "artist": "Folamour",
+        "song": "Parfums d'Aurore",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d0/e4/69/d0e4694d-5072-0211-b479-be497d8708f7/mzaf_12168753061669119126.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f1/d2/fd/f1d2fd34-553f-4047-5be3-8c7b89e079c1/cover.jpg/600x600bb.jpg",
+        "release_date": "2019-02-15",
+        "duration_sec": "270.0",
+        "artist_genre": "disco house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/these-are-just-places-to-me-now/1469880784?i=1469881138&uo=4",
+        "source_url": "https://music.apple.com/br/album/parfums-daurore/1469880784?i=1469880805&uo=4",
+        "recording_id": "apple_music:1469880805",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "disco_house",
+        "artist": "Folamour",
+        "song": "Parfums d'Aurore",
+        "recordingUrl": "https://music.apple.com/br/album/parfums-daurore/1469880784?i=1469880805&uo=4",
+        "recordingId": "apple_music:1469880805",
+        "provider": "apple_music",
+        "appleTrackId": "1469880805",
+        "releaseTitle": "Ordinary Drugs",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d0/e4/69/d0e4694d-5072-0211-b479-be497d8708f7/mzaf_12168753061669119126.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/these-are-just-places-to-me-now/1469880784?i=1469881138&uo=4",
+        "evidenceLabel": "Ordinary Drugs",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1469880784",
+        "appleArtistId": "945475884",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/br/album/parfums-daurore/1469880784",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Folamour"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:03:58.314Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d0/e4/69/d0e4694d-5072-0211-b479-be497d8708f7/mzaf_12168753061669119126.plus.aac.p.m4a",
+          "sha256": "5e2b689c29ec1f11de013da3bea4a9fb9ee0350537048065c46466e833624ccc",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000907,
+            "pcmBytes": 10584320
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1c56b651d2c7ec1314cf3668f24360d91860c36ed1999561a0c08608f674991e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1871051759899727,
+          "checkedAt": "2026-12-18T05:03:58.314Z",
+          "recordingId": "apple_music:1469880805",
+          "artist": "Folamour",
+          "song": "Parfums d'Aurore",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d0/e4/69/d0e4694d-5072-0211-b479-be497d8708f7/mzaf_12168753061669119126.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "508a6e1ffb9d27280691a4cad87a7e07bd99a5bb86f7293c5c9e90691861bb66",
+          "playbackRate": 3
+        },
+        "metadataSha256": "cccde43a63df00f47faaba0c2d0e1a737fb897d7d9ad199299f6f7bc95e2ba5d",
+        "anchorRecordingId": "apple_music:1469881138",
+        "anchorArtistName": "Folamour",
+        "anchorTrackName": "These Are Just Places To Me Now"
+      }
+    },
+    {
+      "row": {
+        "style": "disco_house",
+        "artist": "Folamour",
+        "song": "Christmas Is Only Beautiful in TV Shows",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/85/d2/43/85d2438f-e135-3214-1bcc-9f4402eaab0d/mzaf_14847113633637749066.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f1/d2/fd/f1d2fd34-553f-4047-5be3-8c7b89e079c1/cover.jpg/600x600bb.jpg",
+        "release_date": "2019-02-15",
+        "duration_sec": "441.77",
+        "artist_genre": "disco house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/these-are-just-places-to-me-now/1469880784?i=1469881138&uo=4",
+        "source_url": "https://music.apple.com/br/album/christmas-is-only-beautiful-in-tv-shows/1469880784?i=1469881144&uo=4",
+        "recording_id": "apple_music:1469881144",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "disco_house",
+        "artist": "Folamour",
+        "song": "Christmas Is Only Beautiful in TV Shows",
+        "recordingUrl": "https://music.apple.com/br/album/christmas-is-only-beautiful-in-tv-shows/1469880784?i=1469881144&uo=4",
+        "recordingId": "apple_music:1469881144",
+        "provider": "apple_music",
+        "appleTrackId": "1469881144",
+        "releaseTitle": "Ordinary Drugs",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/85/d2/43/85d2438f-e135-3214-1bcc-9f4402eaab0d/mzaf_14847113633637749066.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/these-are-just-places-to-me-now/1469880784?i=1469881138&uo=4",
+        "evidenceLabel": "Ordinary Drugs",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1469880784",
+        "appleArtistId": "945475884",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/br/album/christmas-is-only-beautiful-in-tv-shows/1469880784",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Folamour"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:07:51.672Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/85/d2/43/85d2438f-e135-3214-1bcc-9f4402eaab0d/mzaf_14847113633637749066.plus.aac.p.m4a",
+          "sha256": "484d4ef5376d943ec56cddd07c69e4c12771178ef4460c42316c6673096e32f5",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000907,
+            "pcmBytes": 10584320
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1c56b651d2c7ec1314cf3668f24360d91860c36ed1999561a0c08608f674991e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.229414125016691,
+          "checkedAt": "2026-12-18T05:07:51.672Z",
+          "recordingId": "apple_music:1469881144",
+          "artist": "Folamour",
+          "song": "Christmas Is Only Beautiful in TV Shows",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/85/d2/43/85d2438f-e135-3214-1bcc-9f4402eaab0d/mzaf_14847113633637749066.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3957e5769d67e311b6e031b96730ed5033b381400670b516c9477c8ee4f4f96c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "cccde43a63df00f47faaba0c2d0e1a737fb897d7d9ad199299f6f7bc95e2ba5d",
+        "anchorRecordingId": "apple_music:1469881138",
+        "anchorArtistName": "Folamour",
+        "anchorTrackName": "These Are Just Places To Me Now"
+      }
+    },
+    {
+      "row": {
+        "style": "disco_house",
+        "artist": "Folamour",
+        "song": "Theme for Marie Marvingt",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/41/1f/3d/411f3ddf-69e7-25e7-81ce-a90fc999ebd0/mzaf_13300463463388283184.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f1/d2/fd/f1d2fd34-553f-4047-5be3-8c7b89e079c1/cover.jpg/600x600bb.jpg",
+        "release_date": "2019-02-15",
+        "duration_sec": "256.471",
+        "artist_genre": "disco house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/these-are-just-places-to-me-now/1469880784?i=1469881138&uo=4",
+        "source_url": "https://music.apple.com/br/album/theme-for-marie-marvingt/1469880784?i=1469881151&uo=4",
+        "recording_id": "apple_music:1469881151",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "disco_house",
+        "artist": "Folamour",
+        "song": "Theme for Marie Marvingt",
+        "recordingUrl": "https://music.apple.com/br/album/theme-for-marie-marvingt/1469880784?i=1469881151&uo=4",
+        "recordingId": "apple_music:1469881151",
+        "provider": "apple_music",
+        "appleTrackId": "1469881151",
+        "releaseTitle": "Ordinary Drugs",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/41/1f/3d/411f3ddf-69e7-25e7-81ce-a90fc999ebd0/mzaf_13300463463388283184.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/these-are-just-places-to-me-now/1469880784?i=1469881138&uo=4",
+        "evidenceLabel": "Ordinary Drugs",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1469880784",
+        "appleArtistId": "945475884",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/br/album/theme-for-marie-marvingt/1469880784",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Folamour"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:12:20.709Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/41/1f/3d/411f3ddf-69e7-25e7-81ce-a90fc999ebd0/mzaf_13300463463388283184.plus.aac.p.m4a",
+          "sha256": "e2e3904701735860088fe08388e63415a22eaaba9073d122f16595634b811bfa",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000907,
+            "pcmBytes": 10584320
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1c56b651d2c7ec1314cf3668f24360d91860c36ed1999561a0c08608f674991e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.372244048002835,
+          "checkedAt": "2026-12-18T05:12:20.709Z",
+          "recordingId": "apple_music:1469881151",
+          "artist": "Folamour",
+          "song": "Theme for Marie Marvingt",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/41/1f/3d/411f3ddf-69e7-25e7-81ce-a90fc999ebd0/mzaf_13300463463388283184.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "fc400402452c412f6ac49a6732a9dfb24fc90a5c2d7035079d8ebc159b42ff80",
+          "playbackRate": 3
+        },
+        "metadataSha256": "cccde43a63df00f47faaba0c2d0e1a737fb897d7d9ad199299f6f7bc95e2ba5d",
+        "anchorRecordingId": "apple_music:1469881138",
+        "anchorArtistName": "Folamour",
+        "anchorTrackName": "These Are Just Places To Me Now"
+      }
+    },
+    {
+      "row": {
+        "style": "disco_house",
+        "artist": "Folamour",
+        "song": "You Never Told You I'll Miss You That Much",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f1/75/4c/f1754cc6-635a-9b0c-13b1-b8c508e2c678/mzaf_693005089489600953.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/71/8b/71/718b717f-823c-1341-0dcb-847dda20e9db/cover.jpg/600x600bb.jpg",
+        "release_date": "2016-07-29",
+        "duration_sec": "423.078",
+        "artist_genre": "disco house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/when-u-came-into-my-life/1704306374?i=1704306509&uo=4",
+        "source_url": "https://music.apple.com/de/album/you-never-told-you-ill-miss-you-that-much/1704306374?i=1704306856&uo=4",
+        "recording_id": "apple_music:1704306856",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "disco_house",
+        "artist": "Folamour",
+        "song": "You Never Told You I'll Miss You That Much",
+        "recordingUrl": "https://music.apple.com/de/album/you-never-told-you-ill-miss-you-that-much/1704306374?i=1704306856&uo=4",
+        "recordingId": "apple_music:1704306856",
+        "provider": "apple_music",
+        "appleTrackId": "1704306856",
+        "releaseTitle": "Fort Bellefleur",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f1/75/4c/f1754cc6-635a-9b0c-13b1-b8c508e2c678/mzaf_693005089489600953.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/when-u-came-into-my-life/1704306374?i=1704306509&uo=4",
+        "evidenceLabel": "Fort Bellefleur",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1704306374",
+        "appleArtistId": "945475884",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/de/album/you-never-told-you-ill-miss-you-that-much/1704306374",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Folamour"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:00:08.835Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f1/75/4c/f1754cc6-635a-9b0c-13b1-b8c508e2c678/mzaf_693005089489600953.plus.aac.p.m4a",
+          "sha256": "58bf6d412f6b87cb990cee4173a886bc0c8844561a0e40e588a29c516a84da5a",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000907,
+            "pcmBytes": 10584320
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8f90319f67a5b29b9175961c164edd784b486b7657efc0288ec1d1c14c3bea1e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1715904469907614,
+          "checkedAt": "2026-12-18T05:00:08.835Z",
+          "recordingId": "apple_music:1704306856",
+          "artist": "Folamour",
+          "song": "You Never Told You I'll Miss You That Much",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f1/75/4c/f1754cc6-635a-9b0c-13b1-b8c508e2c678/mzaf_693005089489600953.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "744e5118f56bd464ce5b5898d5acc7cff087f2dde5e351997d4e68fdff60d86c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "46b23945a4db754963ff05a22b16a1146ddbd3f9239f1e75a5d2330a3e6e2879",
+        "anchorRecordingId": "apple_music:1704306509",
+        "anchorArtistName": "Folamour",
+        "anchorTrackName": "When U Came Into My Life"
+      }
+    },
+    {
+      "row": {
+        "style": "disco_house",
+        "artist": "Bob Sinclar",
+        "song": "I Feel for You",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b3/c1/54/b3c154c6-366a-e855-7875-aabcf56b164a/mzaf_1379487889003592375.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/d3/13/85/d31385fb-d831-d866-713b-be5f7b8b7e95/3596974592995_cover.jpg/600x600bb.jpg",
+        "release_date": "2000-10-01",
+        "duration_sec": "350.813",
+        "artist_genre": "disco house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/disco-house-extravaganza/pl.dd6183a8852d4556857c4c3bcf958146",
+        "source_url": "https://music.apple.com/us/album/i-feel-for-you/1732750917?i=1732751087&uo=4",
+        "recording_id": "apple_music:1732751087",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "disco_house",
+        "artist": "Bob Sinclar",
+        "song": "I Feel for You",
+        "recordingUrl": "https://music.apple.com/us/album/i-feel-for-you/1732750917?i=1732751087&uo=4",
+        "recordingId": "apple_music:1732751087",
+        "provider": "apple_music",
+        "appleTrackId": "1732751087",
+        "releaseTitle": "Champs Elysées",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b3/c1/54/b3c154c6-366a-e855-7875-aabcf56b164a/mzaf_1379487889003592375.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/disco-house-extravaganza/pl.dd6183a8852d4556857c4c3bcf958146",
+        "evidenceLabel": "Apple Music · Disco House Extravaganza · I Feel for You",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1732750917",
+        "appleArtistId": "14606058",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/i-feel-for-you/1732750917",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Bob Sinclar"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:37:19.900Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b3/c1/54/b3c154c6-366a-e855-7875-aabcf56b164a/mzaf_1379487889003592375.plus.aac.p.m4a",
+          "sha256": "344f9fbef4ced4dded2ae10fad710ec79c570b21e0e4211b662c986a25cba1b0",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "97805b1a4aea5ec77e8ca3be86520f883058221e301daf641469352abe5e664a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2844798480208848,
+          "checkedAt": "2026-12-18T04:37:19.900Z",
+          "recordingId": "apple_music:1732751087",
+          "artist": "Bob Sinclar",
+          "song": "I Feel for You",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b3/c1/54/b3c154c6-366a-e855-7875-aabcf56b164a/mzaf_1379487889003592375.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "263a527f5b3ac0876d952a995242f6b80a4e792dda1771dc8b578438ea2e085c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "0450513b7e15fc68c76d873b217e20861f14892a91b820d7dcee7bb9b224b0e6",
+        "playlist": {
+          "name": "Disco House Extravaganza",
+          "position": 5,
+          "url": "https://music.apple.com/us/song/i-feel-for-you/1732751087",
+          "observedAt": "2026-12-18T04:29:24.222Z",
+          "sha256": "07cdcf18164a1acd9d7bd6c60e031cc6346e9e26edc5a1623402cae3300ce617"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "disco_house",
+        "artist": "Oliver Lieb",
+        "song": "Elektroh",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/17/f9/eb/17f9ebfc-06d2-18e0-5100-e3aa20085464/mzaf_15177994907114018283.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/01/02/d5/0102d545-aa1d-cf9e-bc89-6f7ad2a0e5ce/859716395661.jpg/600x600bb.jpg",
+        "release_date": "2012-12-02",
+        "duration_sec": "163.989",
+        "artist_genre": "disco house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/elektroh/1757915368",
+        "source_url": "https://music.apple.com/us/album/elektroh/1757915368?i=1757916178&uo=4",
+        "recording_id": "apple_music:1757916178",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "disco_house",
+        "artist": "Oliver Lieb",
+        "song": "Elektroh",
+        "recordingUrl": "https://music.apple.com/us/album/elektroh/1757915368?i=1757916178&uo=4",
+        "recordingId": "apple_music:1757916178",
+        "provider": "apple_music",
+        "appleTrackId": "1757916178",
+        "releaseTitle": "Disco House",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/17/f9/eb/17f9ebfc-06d2-18e0-5100-e3aa20085464/mzaf_15177994907114018283.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/elektroh/1757915368",
+        "evidenceLabel": "Apple Music · Disco House",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1757915368",
+        "appleArtistId": "14341883",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/elektroh/1757915368",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Oliver Lieb"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:14:56.464Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/17/f9/eb/17f9ebfc-06d2-18e0-5100-e3aa20085464/mzaf_15177994907114018283.plus.aac.p.m4a",
+          "sha256": "612dba9770d0050f00115eeb4270c094b01cf9ad2db3de9298d6128b849fa4f6",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "fe958a7e1ed27d9d6957e3c0d974a14d8ddaa193a1aa00f6aa9d380da2ace24a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1868713040032026,
+          "checkedAt": "2026-12-18T05:14:56.464Z",
+          "recordingId": "apple_music:1757916178",
+          "artist": "Oliver Lieb",
+          "song": "Elektroh",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/17/f9/eb/17f9ebfc-06d2-18e0-5100-e3aa20085464/mzaf_15177994907114018283.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6ccaeb27321b9ddadce7dea59ab603afcacad1065a039783ba375d61cc51d83b",
+          "playbackRate": 3
+        },
+        "metadataSha256": "70610b7436f61ce227c67358767565b0ebc6f30873bf7780260aee2c3c50a120"
+      }
+    },
+    {
+      "row": {
+        "style": "disco_house",
+        "artist": "Patrizio Knight",
+        "song": "Chips Challenge",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ab/4e/92/ab4e92f2-b90b-3e8d-e001-e5f70336e9a6/mzaf_6548520706431591727.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/01/02/d5/0102d545-aa1d-cf9e-bc89-6f7ad2a0e5ce/859716395661.jpg/600x600bb.jpg",
+        "release_date": "2012-12-02",
+        "duration_sec": "161.355",
+        "artist_genre": "disco house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/chips-challenge/1757915368",
+        "source_url": "https://music.apple.com/us/album/chips-challenge/1757915368?i=1757916561&uo=4",
+        "recording_id": "apple_music:1757916561",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "disco_house",
+        "artist": "Patrizio Knight",
+        "song": "Chips Challenge",
+        "recordingUrl": "https://music.apple.com/us/album/chips-challenge/1757915368?i=1757916561&uo=4",
+        "recordingId": "apple_music:1757916561",
+        "provider": "apple_music",
+        "appleTrackId": "1757916561",
+        "releaseTitle": "Disco House",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ab/4e/92/ab4e92f2-b90b-3e8d-e001-e5f70336e9a6/mzaf_6548520706431591727.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/chips-challenge/1757915368",
+        "evidenceLabel": "Apple Music · Disco House",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1757915368",
+        "appleArtistId": "542538555",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/chips-challenge/1757915368",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Patrizio Knight"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:14:56.556Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ab/4e/92/ab4e92f2-b90b-3e8d-e001-e5f70336e9a6/mzaf_6548520706431591727.plus.aac.p.m4a",
+          "sha256": "63e3329493cfc53c1f8be1f78d759924f7cfa0080943f9b9e74442e374981b2e",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "fe958a7e1ed27d9d6957e3c0d974a14d8ddaa193a1aa00f6aa9d380da2ace24a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2199938770070173,
+          "checkedAt": "2026-12-18T05:14:56.556Z",
+          "recordingId": "apple_music:1757916561",
+          "artist": "Patrizio Knight",
+          "song": "Chips Challenge",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ab/4e/92/ab4e92f2-b90b-3e8d-e001-e5f70336e9a6/mzaf_6548520706431591727.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f42f2207c7e70494beca81e7caf3419f6b09c9a935d1dcece7af396f71d7e314",
+          "playbackRate": 3
+        },
+        "metadataSha256": "70610b7436f61ce227c67358767565b0ebc6f30873bf7780260aee2c3c50a120"
+      }
+    },
+    {
+      "row": {
+        "style": "disco_house",
+        "artist": "Duck Sauce",
+        "song": "Barbra Streisand",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/19/48/21/194821f3-51f7-653f-8f82-8352fffda03b/mzaf_16676227162148062725.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4c/f9/eb/4cf9eb94-0b7f-56d5-0d2b-e3b37f7539b9/840401713167.png/600x600bb.jpg",
+        "release_date": "2010-10-18",
+        "duration_sec": "294.5",
+        "artist_genre": "disco house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/disco-house-extravaganza/pl.dd6183a8852d4556857c4c3bcf958146",
+        "source_url": "https://music.apple.com/us/album/barbra-streisand/1786856059?i=1786856060&uo=4",
+        "recording_id": "apple_music:1786856060",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "disco_house",
+        "artist": "Duck Sauce",
+        "song": "Barbra Streisand",
+        "recordingUrl": "https://music.apple.com/us/album/barbra-streisand/1786856059?i=1786856060&uo=4",
+        "recordingId": "apple_music:1786856060",
+        "provider": "apple_music",
+        "appleTrackId": "1786856060",
+        "releaseTitle": "Barbra Streisand - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/19/48/21/194821f3-51f7-653f-8f82-8352fffda03b/mzaf_16676227162148062725.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/disco-house-extravaganza/pl.dd6183a8852d4556857c4c3bcf958146",
+        "evidenceLabel": "Apple Music · Disco House Extravaganza · Barbra Streisand",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1786856059",
+        "appleArtistId": "335319790",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/barbra-streisand/1786856059",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Duck Sauce"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:43:22.894Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/19/48/21/194821f3-51f7-653f-8f82-8352fffda03b/mzaf_16676227162148062725.plus.aac.p.m4a",
+          "sha256": "55df0619fc42f696c99d6f8306b4b8ef631e28acc7a743b63c93c2f50ffd7301",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a862ba689225a4a4dae8722f4a1922138725d5313b142fc1e0bf6275dce7b0f3",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.126826515007552,
+          "checkedAt": "2026-12-18T04:43:22.894Z",
+          "recordingId": "apple_music:1786856060",
+          "artist": "Duck Sauce",
+          "song": "Barbra Streisand",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/19/48/21/194821f3-51f7-653f-8f82-8352fffda03b/mzaf_16676227162148062725.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "02632133941b93482aefe1787e6774ab26e61a8ad9bb30b03c70153b848bb4fc",
+          "playbackRate": 3
+        },
+        "metadataSha256": "0450513b7e15fc68c76d873b217e20861f14892a91b820d7dcee7bb9b224b0e6",
+        "playlist": {
+          "name": "Disco House Extravaganza",
+          "position": 7,
+          "url": "https://music.apple.com/us/song/barbra-streisand/1786856060",
+          "observedAt": "2026-12-18T04:29:24.222Z",
+          "sha256": "07cdcf18164a1acd9d7bd6c60e031cc6346e9e26edc5a1623402cae3300ce617"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "disco_house",
+        "artist": "Prins Thomas",
+        "song": "Wendy not Walter",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b5/20/94/b5209414-19c9-9a9d-401d-af0bc55d0749/mzaf_16998270068939166083.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/cd/fe/08/mzi.tqmtpzrv.jpg/600x600bb.jpg",
+        "release_date": "2010-03-29",
+        "duration_sec": "568.827",
+        "artist_genre": "disco house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/es/playlist/lo-mejor-del-disco-house/pl.53d3ae5c8d9441cbbb19d71e0cb02bc6",
+        "source_url": "https://music.apple.com/us/album/wendy-not-walter/442888810?i=442888858&uo=4",
+        "recording_id": "apple_music:442888858",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "disco_house",
+        "artist": "Prins Thomas",
+        "song": "Wendy not Walter",
+        "recordingUrl": "https://music.apple.com/us/album/wendy-not-walter/442888810?i=442888858&uo=4",
+        "recordingId": "apple_music:442888858",
+        "provider": "apple_music",
+        "appleTrackId": "442888858",
+        "releaseTitle": "Prins Thomas",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b5/20/94/b5209414-19c9-9a9d-401d-af0bc55d0749/mzaf_16998270068939166083.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/es/playlist/lo-mejor-del-disco-house/pl.53d3ae5c8d9441cbbb19d71e0cb02bc6",
+        "evidenceLabel": "Apple Music · Lo mejor del disco house · Wendy not Walter",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "442888810",
+        "appleArtistId": "264749609",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/wendy-not-walter/442888810",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Prins Thomas"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:43:22.791Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b5/20/94/b5209414-19c9-9a9d-401d-af0bc55d0749/mzaf_16998270068939166083.plus.aac.p.m4a",
+          "sha256": "e77d330b3bd6c609486e26d4ae9941bbfbb8dea557c4e471a83e69a5bc2b5f9b",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "18bf1c1c48bc8aac9cfe43cc7c85aeb5d01f34a3788c9919946c329419e8adf0",
+          "width": 595,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.303567472009177,
+          "checkedAt": "2026-12-18T04:43:22.791Z",
+          "recordingId": "apple_music:442888858",
+          "artist": "Prins Thomas",
+          "song": "Wendy not Walter",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b5/20/94/b5209414-19c9-9a9d-401d-af0bc55d0749/mzaf_16998270068939166083.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "af8ff4e2f86be8ea0049df5cdede719b2b7720dd14731c4dff3172a4c7056eb5",
+          "playbackRate": 3
+        },
+        "metadataSha256": "0450513b7e15fc68c76d873b217e20861f14892a91b820d7dcee7bb9b224b0e6",
+        "playlist": {
+          "name": "Lo mejor del disco house",
+          "position": 12,
+          "url": "https://music.apple.com/es/song/wendy-not-walter/442888858",
+          "observedAt": "2026-12-18T04:29:25.508Z",
+          "sha256": "b30517d398ed4bb0cb28781894f32d28c3e0d0c3e5e3e28302edad7c0e2fd615"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "disco_house",
+        "artist": "Daft Punk",
+        "song": "Voyager",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/60/d3/cf/60d3cf87-d9ac-03e5-a057-032b94cfd59e/mzaf_11149912225012968836.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fd/4a/77/fd4a77db-0ebc-d043-41a2-f32fa1bb0fb4/dj.qrikkdwj.jpg/600x600bb.jpg",
+        "release_date": "2001-02-26",
+        "duration_sec": "227.867",
+        "artist_genre": "disco house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/disco-house-extravaganza/pl.dd6183a8852d4556857c4c3bcf958146",
+        "source_url": "https://music.apple.com/us/album/voyager/697194953?i=697195991&uo=4",
+        "recording_id": "apple_music:697195991",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "disco_house",
+        "artist": "Daft Punk",
+        "song": "Voyager",
+        "recordingUrl": "https://music.apple.com/us/album/voyager/697194953?i=697195991&uo=4",
+        "recordingId": "apple_music:697195991",
+        "provider": "apple_music",
+        "appleTrackId": "697195991",
+        "releaseTitle": "Discovery",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/60/d3/cf/60d3cf87-d9ac-03e5-a057-032b94cfd59e/mzaf_11149912225012968836.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/disco-house-extravaganza/pl.dd6183a8852d4556857c4c3bcf958146",
+        "evidenceLabel": "Apple Music · Disco House Extravaganza · Voyager",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "697194953",
+        "appleArtistId": "5468295",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/voyager/697194953",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Daft Punk"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:37:20.023Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/60/d3/cf/60d3cf87-d9ac-03e5-a057-032b94cfd59e/mzaf_11149912225012968836.plus.aac.p.m4a",
+          "sha256": "6e347365347245cec368c0d0f1f84ba1b7130ae2b95ff073773fe7464153a7ac",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.003537,
+            "pcmBytes": 10585248
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "724224ad631f120dbc9f8d7f04a4311499dad0b8260d85bac9a3fbe0c9d3b917",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.5901391300082524,
+          "checkedAt": "2026-12-18T04:37:20.023Z",
+          "recordingId": "apple_music:697195991",
+          "artist": "Daft Punk",
+          "song": "Voyager",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/60/d3/cf/60d3cf87-d9ac-03e5-a057-032b94cfd59e/mzaf_11149912225012968836.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c4f72435acd5bd813662a6520d0a28506007f174e35ae9c2c394db0f31b6da54",
+          "playbackRate": 3
+        },
+        "metadataSha256": "0450513b7e15fc68c76d873b217e20861f14892a91b820d7dcee7bb9b224b0e6",
+        "playlist": {
+          "name": "Disco House Extravaganza",
+          "position": 11,
+          "url": "https://music.apple.com/us/song/voyager/697195991",
+          "observedAt": "2026-12-18T04:29:24.222Z",
+          "sha256": "07cdcf18164a1acd9d7bd6c60e031cc6346e9e26edc5a1623402cae3300ce617"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "disco_house",
+        "artist": "Todd Terje",
+        "song": "Inspector Norse",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c6/6b/20/c66b20e1-1b49-ecbb-7711-7270d2b1c552/mzaf_17941269834228774119.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/46/77/b2/4677b224-666b-c9ef-1956-648168a58839/600116081919.jpg/600x600bb.jpg",
+        "release_date": "2012-01-09",
+        "duration_sec": "400.751",
+        "artist_genre": "disco house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/es/playlist/lo-mejor-del-disco-house/pl.53d3ae5c8d9441cbbb19d71e0cb02bc6",
+        "source_url": "https://music.apple.com/us/album/inspector-norse/840127312?i=840127313&uo=4",
+        "recording_id": "apple_music:840127313",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "disco_house",
+        "artist": "Todd Terje",
+        "song": "Inspector Norse",
+        "recordingUrl": "https://music.apple.com/us/album/inspector-norse/840127312?i=840127313&uo=4",
+        "recordingId": "apple_music:840127313",
+        "provider": "apple_music",
+        "appleTrackId": "840127313",
+        "releaseTitle": "It's the Arps - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c6/6b/20/c66b20e1-1b49-ecbb-7711-7270d2b1c552/mzaf_17941269834228774119.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/es/playlist/lo-mejor-del-disco-house/pl.53d3ae5c8d9441cbbb19d71e0cb02bc6",
+        "evidenceLabel": "Apple Music · Lo mejor del disco house · Inspector Norse",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "840127312",
+        "appleArtistId": "162165640",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/inspector-norse/840127312",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Todd Terje"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:43:24.328Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c6/6b/20/c66b20e1-1b49-ecbb-7711-7270d2b1c552/mzaf_17941269834228774119.plus.aac.p.m4a",
+          "sha256": "4a91179de71577be3f0bcb613ece989c2a6cbc499b161b56ac694a6823efc3a5",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "38ca7652241c4ba7dc64f974a99e3816d99ad3849786e9365afbe8ee6d339ff0",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2160398689700553,
+          "checkedAt": "2026-12-18T04:43:24.328Z",
+          "recordingId": "apple_music:840127313",
+          "artist": "Todd Terje",
+          "song": "Inspector Norse",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c6/6b/20/c66b20e1-1b49-ecbb-7711-7270d2b1c552/mzaf_17941269834228774119.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "edda6aa48c5df387249ce12b7af22c879a08f2e1a7335206cd3b4047e2a1a042",
+          "playbackRate": 3
+        },
+        "metadataSha256": "0450513b7e15fc68c76d873b217e20861f14892a91b820d7dcee7bb9b224b0e6",
+        "playlist": {
+          "name": "Lo mejor del disco house",
+          "position": 16,
+          "url": "https://music.apple.com/es/song/inspector-norse/840127313",
+          "observedAt": "2026-12-18T04:29:25.508Z",
+          "sha256": "b30517d398ed4bb0cb28781894f32d28c3e0d0c3e5e3e28302edad7c0e2fd615"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "disco_house",
+        "artist": "Louis La Roche",
+        "song": "Ghost",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/2f/31/c1/2f31c130-f39d-14b0-8085-51668bf07dff/mzaf_15209983482348877139.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/28/45/6e/28456ebd-a476-aae9-4ac7-5b88f68f8968/artwork.jpg/600x600bb.jpg",
+        "release_date": "2014-09-19",
+        "duration_sec": "221.706",
+        "artist_genre": "disco house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/disco-house-extravaganza/pl.dd6183a8852d4556857c4c3bcf958146",
+        "source_url": "https://music.apple.com/us/album/ghost/918747262?i=918747265&uo=4",
+        "recording_id": "apple_music:918747265",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "disco_house",
+        "artist": "Louis La Roche",
+        "song": "Ghost",
+        "recordingUrl": "https://music.apple.com/us/album/ghost/918747262?i=918747265&uo=4",
+        "recordingId": "apple_music:918747265",
+        "provider": "apple_music",
+        "appleTrackId": "918747265",
+        "releaseTitle": "Dusty Cassette EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/2f/31/c1/2f31c130-f39d-14b0-8085-51668bf07dff/mzaf_15209983482348877139.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/disco-house-extravaganza/pl.dd6183a8852d4556857c4c3bcf958146",
+        "evidenceLabel": "Apple Music · Disco House Extravaganza · Ghost",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "918747262",
+        "appleArtistId": "312690298",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/ghost/918747262",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Louis La Roche"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:43:22.890Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/2f/31/c1/2f31c130-f39d-14b0-8085-51668bf07dff/mzaf_15209983482348877139.plus.aac.p.m4a",
+          "sha256": "a29e5c4135e914cfdf7744de57288dccda3e61214c31b478e96fed73eaea908f",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b0d4201f00c6f1d6357361ec6c5dc9b412a125e4b083487241634f550bd31e7b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3803499029747983,
+          "checkedAt": "2026-12-18T04:43:22.890Z",
+          "recordingId": "apple_music:918747265",
+          "artist": "Louis La Roche",
+          "song": "Ghost",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/2f/31/c1/2f31c130-f39d-14b0-8085-51668bf07dff/mzaf_15209983482348877139.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8b2bbcc8f0fc824c270ad20435250781d6549ff53e2c8b4c4f1c5419ead3e0c6",
+          "playbackRate": 3
+        },
+        "metadataSha256": "0450513b7e15fc68c76d873b217e20861f14892a91b820d7dcee7bb9b224b0e6",
+        "playlist": {
+          "name": "Disco House Extravaganza",
+          "position": 8,
+          "url": "https://music.apple.com/us/song/ghost/918747265",
+          "observedAt": "2026-12-18T04:29:24.222Z",
+          "sha256": "07cdcf18164a1acd9d7bd6c60e031cc6346e9e26edc5a1623402cae3300ce617"
+        }
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-18T03:26:25.562Z",
+  "checkedAt": "2026-12-18T05:14:56.556Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:1598128321",

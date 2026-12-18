@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "ballroom_vogue_beats",
-  "checkedAt": "2026-12-18T03:29:08.755Z",
+  "checkedAt": "2026-12-18T05:19:15.293Z",
   "records": [
     {
       "row": {
@@ -3461,6 +3461,2424 @@
           "muted": true,
           "extraPlayCalls": 0,
           "receiptSha256": "8d0244fb561e51fdcaf6f18e879ecff97d7c5d896be01eefcff2b22ee0d4f81a"
+        },
+        "metadataSha256": "53cea9721e11bc932489321bf1a393fb9173400e1941ec97fe7a950d50161737",
+        "anchorRecordingId": "apple_music:6769992970",
+        "anchorArtistName": "PUMPDABEAT",
+        "anchorTrackName": "COME FROM BEHIND"
+      }
+    },
+    {
+      "row": {
+        "style": "ballroom_vogue_beats",
+        "artist": "Vjuan Allure",
+        "song": "Ectopus",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview30/v4/e0/d6/12/e0d6120c-ccec-37e4-5dc5-c236df0c4861/mzaf_3519692538949926961.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music60/v4/2c/5c/b0/2c5cb048-f99a-9980-a844-8eaca3bb2fc8/848422107859.jpg/600x600bb.jpg",
+        "release_date": "2013-10-20",
+        "duration_sec": "388.359",
+        "artist_genre": "ballroom vogue beats",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/bandit/1126074601?i=1126074799&uo=4",
+        "source_url": "https://music.apple.com/us/album/ectopus/1126074601?i=1126074800&uo=4",
+        "recording_id": "apple_music:1126074800",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ballroom_vogue_beats",
+        "artist": "Vjuan Allure",
+        "song": "Ectopus",
+        "recordingUrl": "https://music.apple.com/us/album/ectopus/1126074601?i=1126074800&uo=4",
+        "recordingId": "apple_music:1126074800",
+        "provider": "apple_music",
+        "appleTrackId": "1126074800",
+        "releaseTitle": "Bandit - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview30/v4/e0/d6/12/e0d6120c-ccec-37e4-5dc5-c236df0c4861/mzaf_3519692538949926961.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/bandit/1126074601?i=1126074799&uo=4",
+        "evidenceLabel": "Bandit - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1126074601",
+        "appleArtistId": "421874661",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/ectopus/1126074601",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Vjuan Allure"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:02:16.075Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview30/v4/e0/d6/12/e0d6120c-ccec-37e4-5dc5-c236df0c4861/mzaf_3519692538949926961.plus.aac.p.m4a",
+          "sha256": "ddca54fdb67d5a92bf8a183d4a56381002c19c846aecdf15322774b46e524d77",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "72c4d0ed405305d6a42c24f763b5458bfaac4cfccad60a945d08b456fc15cc6d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3891298690026255,
+          "checkedAt": "2026-12-18T05:02:16.075Z",
+          "recordingId": "apple_music:1126074800",
+          "artist": "Vjuan Allure",
+          "song": "Ectopus",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview30/v4/e0/d6/12/e0d6120c-ccec-37e4-5dc5-c236df0c4861/mzaf_3519692538949926961.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3004f2b27d2f4db508c35f7e13b0f2bbc8f3c23a7f25569667fab8bd83d6d571",
+          "playbackRate": 3
+        },
+        "metadataSha256": "61171fc271002b7a51774c2b533660ebec7ba704c6390337c051eedb23e355ae",
+        "anchorRecordingId": "apple_music:1126074799",
+        "anchorArtistName": "Vjuan Allure",
+        "anchorTrackName": "Bandit"
+      }
+    },
+    {
+      "row": {
+        "style": "ballroom_vogue_beats",
+        "artist": "Vjuan Allure",
+        "song": "Fella Silva Bump",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/17/bf/6f/17bf6f91-e3ff-c49a-03f9-7d585fdb1614/mzaf_15733685506589396002.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music60/v4/2c/5c/b0/2c5cb048-f99a-9980-a844-8eaca3bb2fc8/848422107859.jpg/600x600bb.jpg",
+        "release_date": "2013-10-20",
+        "duration_sec": "288.75",
+        "artist_genre": "ballroom vogue beats",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/bandit/1126074601?i=1126074799&uo=4",
+        "source_url": "https://music.apple.com/us/album/fella-silva-bump/1126074601?i=1126074801&uo=4",
+        "recording_id": "apple_music:1126074801",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ballroom_vogue_beats",
+        "artist": "Vjuan Allure",
+        "song": "Fella Silva Bump",
+        "recordingUrl": "https://music.apple.com/us/album/fella-silva-bump/1126074601?i=1126074801&uo=4",
+        "recordingId": "apple_music:1126074801",
+        "provider": "apple_music",
+        "appleTrackId": "1126074801",
+        "releaseTitle": "Bandit - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/17/bf/6f/17bf6f91-e3ff-c49a-03f9-7d585fdb1614/mzaf_15733685506589396002.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/bandit/1126074601?i=1126074799&uo=4",
+        "evidenceLabel": "Bandit - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1126074601",
+        "appleArtistId": "421874661",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/fella-silva-bump/1126074601",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Vjuan Allure"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:10:45.940Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/17/bf/6f/17bf6f91-e3ff-c49a-03f9-7d585fdb1614/mzaf_15733685506589396002.plus.aac.p.m4a",
+          "sha256": "f7aeffed5995b9492ac4091cdfa60c92d8232df44f033546777a7ca2d74c74af",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "72c4d0ed405305d6a42c24f763b5458bfaac4cfccad60a945d08b456fc15cc6d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.488181303996937,
+          "checkedAt": "2026-12-18T05:10:45.940Z",
+          "recordingId": "apple_music:1126074801",
+          "artist": "Vjuan Allure",
+          "song": "Fella Silva Bump",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/17/bf/6f/17bf6f91-e3ff-c49a-03f9-7d585fdb1614/mzaf_15733685506589396002.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "15594e6eeb4dfb5901c5b3da2850f4f81867758cce3151203f8a8b462d7eadb1",
+          "playbackRate": 3
+        },
+        "metadataSha256": "61171fc271002b7a51774c2b533660ebec7ba704c6390337c051eedb23e355ae",
+        "anchorRecordingId": "apple_music:1126074799",
+        "anchorArtistName": "Vjuan Allure",
+        "anchorTrackName": "Bandit"
+      }
+    },
+    {
+      "row": {
+        "style": "ballroom_vogue_beats",
+        "artist": "Vjuan Allure",
+        "song": "Reclaiming My Time",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/59/6d/10/596d1002-8281-e46c-2cfa-4c99c50db126/mzaf_14504360817953988524.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/91/42/71/914271ac-cc3f-7fe0-d0a5-4fe9367a467d/5055803533922.png/600x600bb.jpg",
+        "release_date": "2017-12-22",
+        "duration_sec": "365.34",
+        "artist_genre": "ballroom vogue beats",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/thundakats/1319876993?i=1319876995&uo=4",
+        "source_url": "https://music.apple.com/gb/album/reclaiming-my-time/1319876993?i=1319876997&uo=4",
+        "recording_id": "apple_music:1319876997",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ballroom_vogue_beats",
+        "artist": "Vjuan Allure",
+        "song": "Reclaiming My Time",
+        "recordingUrl": "https://music.apple.com/gb/album/reclaiming-my-time/1319876993?i=1319876997&uo=4",
+        "recordingId": "apple_music:1319876997",
+        "provider": "apple_music",
+        "appleTrackId": "1319876997",
+        "releaseTitle": "Thundakats - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/59/6d/10/596d1002-8281-e46c-2cfa-4c99c50db126/mzaf_14504360817953988524.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/thundakats/1319876993?i=1319876995&uo=4",
+        "evidenceLabel": "Thundakats - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1319876993",
+        "appleArtistId": "421874661",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/reclaiming-my-time/1319876993",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Vjuan Allure"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:57:40.795Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/59/6d/10/596d1002-8281-e46c-2cfa-4c99c50db126/mzaf_14504360817953988524.plus.aac.p.m4a",
+          "sha256": "e36daab1a584c32d5e299841be31171b31f2476f3ec3cd5e4484effb3a8751d5",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "088263d54fa6f565640b6c636a780fb91d1bc9c72d2701cd4de5c27726280f3b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2851535609813225,
+          "checkedAt": "2026-12-18T04:57:40.795Z",
+          "recordingId": "apple_music:1319876997",
+          "artist": "Vjuan Allure",
+          "song": "Reclaiming My Time",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/59/6d/10/596d1002-8281-e46c-2cfa-4c99c50db126/mzaf_14504360817953988524.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d5698451129bbeaa3e1d72b38dab6a3f9d6607e873249c19e721c08631c45db8",
+          "playbackRate": 3
+        },
+        "metadataSha256": "9fbe08416918fe38062cb12b45575bb0796f5cb934a424f78e836bdf48f89e18",
+        "anchorRecordingId": "apple_music:1319876995",
+        "anchorArtistName": "Vjuan Allure",
+        "anchorTrackName": "ThundaKats"
+      }
+    },
+    {
+      "row": {
+        "style": "ballroom_vogue_beats",
+        "artist": "Vjuan Allure",
+        "song": "Reclaiming My Beatz",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/31/b7/33/31b733c2-abc2-a390-656e-f650554b70cd/mzaf_13142091903037294901.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/91/42/71/914271ac-cc3f-7fe0-d0a5-4fe9367a467d/5055803533922.png/600x600bb.jpg",
+        "release_date": "2017-12-22",
+        "duration_sec": "356.815",
+        "artist_genre": "ballroom vogue beats",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/thundakats/1319876993?i=1319876995&uo=4",
+        "source_url": "https://music.apple.com/gb/album/reclaiming-my-beatz/1319876993?i=1319876998&uo=4",
+        "recording_id": "apple_music:1319876998",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ballroom_vogue_beats",
+        "artist": "Vjuan Allure",
+        "song": "Reclaiming My Beatz",
+        "recordingUrl": "https://music.apple.com/gb/album/reclaiming-my-beatz/1319876993?i=1319876998&uo=4",
+        "recordingId": "apple_music:1319876998",
+        "provider": "apple_music",
+        "appleTrackId": "1319876998",
+        "releaseTitle": "Thundakats - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/31/b7/33/31b733c2-abc2-a390-656e-f650554b70cd/mzaf_13142091903037294901.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/thundakats/1319876993?i=1319876995&uo=4",
+        "evidenceLabel": "Thundakats - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1319876993",
+        "appleArtistId": "421874661",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/reclaiming-my-beatz/1319876993",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Vjuan Allure"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:06:21.961Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/31/b7/33/31b733c2-abc2-a390-656e-f650554b70cd/mzaf_13142091903037294901.plus.aac.p.m4a",
+          "sha256": "b52e72bb3c31255364aabec6bce7e1a7fa71f89b38b3657458b95c9294b38dbf",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "088263d54fa6f565640b6c636a780fb91d1bc9c72d2701cd4de5c27726280f3b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 4.792041210987012,
+          "checkedAt": "2026-12-18T05:06:21.961Z",
+          "recordingId": "apple_music:1319876998",
+          "artist": "Vjuan Allure",
+          "song": "Reclaiming My Beatz",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/31/b7/33/31b733c2-abc2-a390-656e-f650554b70cd/mzaf_13142091903037294901.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f91ccc06e510b1dfbea3b153c475593c68ed8d743763dcce5a6c792c10d84f2a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "9fbe08416918fe38062cb12b45575bb0796f5cb934a424f78e836bdf48f89e18",
+        "anchorRecordingId": "apple_music:1319876995",
+        "anchorArtistName": "Vjuan Allure",
+        "anchorTrackName": "ThundaKats"
+      }
+    },
+    {
+      "row": {
+        "style": "ballroom_vogue_beats",
+        "artist": "Divoli S'vere",
+        "song": "That's What Is Is",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ab/5c/1a/ab5c1ae3-b4f7-6ed3-452e-6dcaf5f15288/mzaf_5007341979084037433.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/89/f4/c3/89f4c336-17df-eecb-645a-6b655c570ab0/artwork.jpg/600x600bb.jpg",
+        "release_date": "2012-04-30",
+        "duration_sec": "213.76",
+        "artist_genre": "ballroom vogue beats",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/kitty-bounce-feat-b-ames/1370562625?i=1370563260&uo=4",
+        "source_url": "https://music.apple.com/us/album/thats-what-is-is/1370562625?i=1370563485&uo=4",
+        "recording_id": "apple_music:1370563485",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ballroom_vogue_beats",
+        "artist": "Divoli S'vere",
+        "song": "That's What Is Is",
+        "recordingUrl": "https://music.apple.com/us/album/thats-what-is-is/1370562625?i=1370563485&uo=4",
+        "recordingId": "apple_music:1370563485",
+        "provider": "apple_music",
+        "appleTrackId": "1370563485",
+        "releaseTitle": "The Anti Drug",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ab/5c/1a/ab5c1ae3-b4f7-6ed3-452e-6dcaf5f15288/mzaf_5007341979084037433.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/kitty-bounce-feat-b-ames/1370562625?i=1370563260&uo=4",
+        "evidenceLabel": "The Anti Drug",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1370562625",
+        "appleArtistId": "524707104",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/thats-what-is-is/1370562625",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Divoli S'vere"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:57:40.853Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ab/5c/1a/ab5c1ae3-b4f7-6ed3-452e-6dcaf5f15288/mzaf_5007341979084037433.plus.aac.p.m4a",
+          "sha256": "81b0a873a37892172093eb3a78f618c545dd71b790ccf4e2e7720c8e2625de8f",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "19ae91d49828e73b151de232e80a97fd71febda895c1807fc170313dae3e0ef2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1304774119828433,
+          "checkedAt": "2026-12-18T04:57:40.853Z",
+          "recordingId": "apple_music:1370563485",
+          "artist": "Divoli S'vere",
+          "song": "That's What Is Is",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ab/5c/1a/ab5c1ae3-b4f7-6ed3-452e-6dcaf5f15288/mzaf_5007341979084037433.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b025d6151d6414bb3cf18294e60ffb4ece7cda57a4bcb199bc66b6f86f1a6511",
+          "playbackRate": 3
+        },
+        "metadataSha256": "329c5dc05e44f8cb13e83a9a2c9052804c8c2bad5a1096d82ed648be237d82c6",
+        "anchorRecordingId": "apple_music:1370563260",
+        "anchorArtistName": "Divoli S'vere",
+        "anchorTrackName": "Kitty Bounce (feat. B. Ames)"
+      }
+    },
+    {
+      "row": {
+        "style": "ballroom_vogue_beats",
+        "artist": "Divoli S'vere",
+        "song": "Classy Gurl (Leggoh's Anthem)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/96/45/4a/96454a02-a5ab-4fe2-0c1f-94eb43e8fc18/mzaf_15973428397995739012.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/89/f4/c3/89f4c336-17df-eecb-645a-6b655c570ab0/artwork.jpg/600x600bb.jpg",
+        "release_date": "2012-04-30",
+        "duration_sec": "137.273",
+        "artist_genre": "ballroom vogue beats",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/kitty-bounce-feat-b-ames/1370562625?i=1370563260&uo=4",
+        "source_url": "https://music.apple.com/us/album/classy-gurl-leggohs-anthem/1370562625?i=1370563489&uo=4",
+        "recording_id": "apple_music:1370563489",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ballroom_vogue_beats",
+        "artist": "Divoli S'vere",
+        "song": "Classy Gurl (Leggoh's Anthem)",
+        "recordingUrl": "https://music.apple.com/us/album/classy-gurl-leggohs-anthem/1370562625?i=1370563489&uo=4",
+        "recordingId": "apple_music:1370563489",
+        "provider": "apple_music",
+        "appleTrackId": "1370563489",
+        "releaseTitle": "The Anti Drug",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/96/45/4a/96454a02-a5ab-4fe2-0c1f-94eb43e8fc18/mzaf_15973428397995739012.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/kitty-bounce-feat-b-ames/1370562625?i=1370563260&uo=4",
+        "evidenceLabel": "The Anti Drug",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1370562625",
+        "appleArtistId": "524707104",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/classy-gurl-leggohs-anthem/1370562625",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Divoli S'vere"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:02:15.934Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/96/45/4a/96454a02-a5ab-4fe2-0c1f-94eb43e8fc18/mzaf_15973428397995739012.plus.aac.p.m4a",
+          "sha256": "8160b3cdaab677b0a04d33585a4962625e775b40b1dbe0aafe6c811127a73b8d",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "19ae91d49828e73b151de232e80a97fd71febda895c1807fc170313dae3e0ef2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3735962899942455,
+          "checkedAt": "2026-12-18T05:02:15.934Z",
+          "recordingId": "apple_music:1370563489",
+          "artist": "Divoli S'vere",
+          "song": "Classy Gurl (Leggoh's Anthem)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/96/45/4a/96454a02-a5ab-4fe2-0c1f-94eb43e8fc18/mzaf_15973428397995739012.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f0a09f535aa83d82750c9b536ef7c37ffa7c76f0e72d9cdb864fce15dae36eb7",
+          "playbackRate": 3
+        },
+        "metadataSha256": "329c5dc05e44f8cb13e83a9a2c9052804c8c2bad5a1096d82ed648be237d82c6",
+        "anchorRecordingId": "apple_music:1370563260",
+        "anchorArtistName": "Divoli S'vere",
+        "anchorTrackName": "Kitty Bounce (feat. B. Ames)"
+      }
+    },
+    {
+      "row": {
+        "style": "ballroom_vogue_beats",
+        "artist": "MikeQ",
+        "song": "Don'tUUU",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4a/55/1d/4a551d3f-f8d2-0fe4-727e-67027ef54477/mzaf_16932249836342205933.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/e8/51/09/e85109d2-16d8-6a14-19e3-31aa2f4b06bb/810025343552_cover.jpg/600x600bb.jpg",
+        "release_date": "2019-11-01",
+        "duration_sec": "270.462",
+        "artist_genre": "ballroom vogue beats",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/d-a-r-l-i-n-g-feat-dj-diz/1482697497?i=1482697512&uo=4",
+        "source_url": "https://music.apple.com/us/album/dontuuu/1482697497?i=1482697511&uo=4",
+        "recording_id": "apple_music:1482697511",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ballroom_vogue_beats",
+        "artist": "MikeQ",
+        "song": "Don'tUUU",
+        "recordingUrl": "https://music.apple.com/us/album/dontuuu/1482697497?i=1482697511&uo=4",
+        "recordingId": "apple_music:1482697511",
+        "provider": "apple_music",
+        "appleTrackId": "1482697511",
+        "releaseTitle": "Elevate - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4a/55/1d/4a551d3f-f8d2-0fe4-727e-67027ef54477/mzaf_16932249836342205933.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/d-a-r-l-i-n-g-feat-dj-diz/1482697497?i=1482697512&uo=4",
+        "evidenceLabel": "Elevate - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1482697497",
+        "appleArtistId": "469035145",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/dontuuu/1482697497",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "MikeQ"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:57:40.578Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4a/55/1d/4a551d3f-f8d2-0fe4-727e-67027ef54477/mzaf_16932249836342205933.plus.aac.p.m4a",
+          "sha256": "b9af563290035cb035e0b129b96159dbb960fc9da318c853615ffa08681d03d8",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6d96055a4c07132cc867cc4d6bfc1cb536e16a1a512194126c13e8818940c991",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3280796779751207,
+          "checkedAt": "2026-12-18T04:57:40.578Z",
+          "recordingId": "apple_music:1482697511",
+          "artist": "MikeQ",
+          "song": "Don'tUUU",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4a/55/1d/4a551d3f-f8d2-0fe4-727e-67027ef54477/mzaf_16932249836342205933.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8cea0ba06d855ce22b7a682822184b423ef0212053b4199969d41f5af536f30b",
+          "playbackRate": 3
+        },
+        "metadataSha256": "73f3184fcf2f1c75be45ad8b7b173f446160c6c997a22b3cd4fbceb06381bfb6",
+        "anchorRecordingId": "apple_music:1482697512",
+        "anchorArtistName": "MikeQ",
+        "anchorTrackName": "D.A.R.L.I.N.G"
+      }
+    },
+    {
+      "row": {
+        "style": "ballroom_vogue_beats",
+        "artist": "NET GALA",
+        "song": "Kick Comes The Time",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/87/e8/75/87e8755d-24a5-24fa-9222-57fb169e3bf5/mzaf_5139681619189582527.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/13/ed/32/13ed3268-d0e6-fb1a-cd44-6c824c3ea1df/47976.jpg/600x600bb.jpg",
+        "release_date": "2024-10-18",
+        "duration_sec": "263.0",
+        "artist_genre": "ballroom vogue beats",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/joappa/1764133097?i=1764133265&uo=4",
+        "source_url": "https://music.apple.com/us/album/kick-comes-the-time/1764133097?i=1764133510&uo=4",
+        "recording_id": "apple_music:1764133510",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ballroom_vogue_beats",
+        "artist": "NET GALA",
+        "song": "Kick Comes The Time",
+        "recordingUrl": "https://music.apple.com/us/album/kick-comes-the-time/1764133097?i=1764133510&uo=4",
+        "recordingId": "apple_music:1764133510",
+        "provider": "apple_music",
+        "appleTrackId": "1764133510",
+        "releaseTitle": "GALAPAGGOT",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/87/e8/75/87e8755d-24a5-24fa-9222-57fb169e3bf5/mzaf_5139681619189582527.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/joappa/1764133097?i=1764133265&uo=4",
+        "evidenceLabel": "GALAPAGGOT",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1764133097",
+        "appleArtistId": "1449947235",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/kick-comes-the-time/1764133097",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "NET GALA"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:57:45.255Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/87/e8/75/87e8755d-24a5-24fa-9222-57fb169e3bf5/mzaf_5139681619189582527.plus.aac.p.m4a",
+          "sha256": "d3feb076a1409e71322805cd0456babf476a846a089913c0ceeebfc99bd49081",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a918324a8fc30b17edda277e5dfe4f032dfc64d7fb0435e584e74b80fef072c5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.244999323031547,
+          "checkedAt": "2026-12-18T04:57:45.255Z",
+          "recordingId": "apple_music:1764133510",
+          "artist": "NET GALA",
+          "song": "Kick Comes The Time",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/87/e8/75/87e8755d-24a5-24fa-9222-57fb169e3bf5/mzaf_5139681619189582527.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b4320aefdecfb8841e3da4957551dfddf071a36481d4f14d6db1a50c916ed869",
+          "playbackRate": 3
+        },
+        "metadataSha256": "895e9f374b36920130f6090a66c28bf4a379bafe91962bc1ec953193115172e4",
+        "anchorRecordingId": "apple_music:1764133265",
+        "anchorArtistName": "NET GALA",
+        "anchorTrackName": "Joappa"
+      }
+    },
+    {
+      "row": {
+        "style": "ballroom_vogue_beats",
+        "artist": "NET GALA",
+        "song": "KATRINAKATRINAKATRINA",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8b/73/9b/8b739bd2-6c20-b422-9c58-078f173f8104/mzaf_15840876078877711847.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/13/ed/32/13ed3268-d0e6-fb1a-cd44-6c824c3ea1df/47976.jpg/600x600bb.jpg",
+        "release_date": "2024-10-18",
+        "duration_sec": "216.0",
+        "artist_genre": "ballroom vogue beats",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/joappa/1764133097?i=1764133265&uo=4",
+        "source_url": "https://music.apple.com/us/album/katrinakatrinakatrina/1764133097?i=1764133759&uo=4",
+        "recording_id": "apple_music:1764133759",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ballroom_vogue_beats",
+        "artist": "NET GALA",
+        "song": "KATRINAKATRINAKATRINA",
+        "recordingUrl": "https://music.apple.com/us/album/katrinakatrinakatrina/1764133097?i=1764133759&uo=4",
+        "recordingId": "apple_music:1764133759",
+        "provider": "apple_music",
+        "appleTrackId": "1764133759",
+        "releaseTitle": "GALAPAGGOT",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8b/73/9b/8b739bd2-6c20-b422-9c58-078f173f8104/mzaf_15840876078877711847.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/joappa/1764133097?i=1764133265&uo=4",
+        "evidenceLabel": "GALAPAGGOT",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1764133097",
+        "appleArtistId": "1449947235",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/katrinakatrinakatrina/1764133097",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "NET GALA"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:02:17.385Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8b/73/9b/8b739bd2-6c20-b422-9c58-078f173f8104/mzaf_15840876078877711847.plus.aac.p.m4a",
+          "sha256": "b9c61fad2fad354a50309835f05ae8947d033efaa89dab895a1f9bb9b0ffeeaf",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a918324a8fc30b17edda277e5dfe4f032dfc64d7fb0435e584e74b80fef072c5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2419280329995623,
+          "checkedAt": "2026-12-18T05:02:17.385Z",
+          "recordingId": "apple_music:1764133759",
+          "artist": "NET GALA",
+          "song": "KATRINAKATRINAKATRINA",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8b/73/9b/8b739bd2-6c20-b422-9c58-078f173f8104/mzaf_15840876078877711847.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5cc132142626c2d5962ac839c433193f9612f86f4a7e47a0d217b41ff60c1d98",
+          "playbackRate": 3
+        },
+        "metadataSha256": "895e9f374b36920130f6090a66c28bf4a379bafe91962bc1ec953193115172e4",
+        "anchorRecordingId": "apple_music:1764133265",
+        "anchorArtistName": "NET GALA",
+        "anchorTrackName": "Joappa"
+      }
+    },
+    {
+      "row": {
+        "style": "ballroom_vogue_beats",
+        "artist": "NET GALA",
+        "song": "Warp This P***y (For Kitty)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3a/ad/ed/3aaded15-a3bb-4571-615b-3093f8269975/mzaf_10002389096654565456.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/13/ed/32/13ed3268-d0e6-fb1a-cd44-6c824c3ea1df/47976.jpg/600x600bb.jpg",
+        "release_date": "2024-10-18",
+        "duration_sec": "144.0",
+        "artist_genre": "ballroom vogue beats",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/joappa/1764133097?i=1764133265&uo=4",
+        "source_url": "https://music.apple.com/us/album/warp-this-p-y-for-kitty/1764133097?i=1764133768&uo=4",
+        "recording_id": "apple_music:1764133768",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ballroom_vogue_beats",
+        "artist": "NET GALA",
+        "song": "Warp This P***y (For Kitty)",
+        "recordingUrl": "https://music.apple.com/us/album/warp-this-p-y-for-kitty/1764133097?i=1764133768&uo=4",
+        "recordingId": "apple_music:1764133768",
+        "provider": "apple_music",
+        "appleTrackId": "1764133768",
+        "releaseTitle": "GALAPAGGOT",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3a/ad/ed/3aaded15-a3bb-4571-615b-3093f8269975/mzaf_10002389096654565456.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/joappa/1764133097?i=1764133265&uo=4",
+        "evidenceLabel": "GALAPAGGOT",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1764133097",
+        "appleArtistId": "1449947235",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/warp-this-p-y-for-kitty/1764133097",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "NET GALA"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:06:24.059Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3a/ad/ed/3aaded15-a3bb-4571-615b-3093f8269975/mzaf_10002389096654565456.plus.aac.p.m4a",
+          "sha256": "2b0ff2216733ea39c832b23bd4086d777eba07e04f90f444757a940fc6549e33",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a918324a8fc30b17edda277e5dfe4f032dfc64d7fb0435e584e74b80fef072c5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.423010439000792,
+          "checkedAt": "2026-12-18T05:06:24.059Z",
+          "recordingId": "apple_music:1764133768",
+          "artist": "NET GALA",
+          "song": "Warp This P***y (For Kitty)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3a/ad/ed/3aaded15-a3bb-4571-615b-3093f8269975/mzaf_10002389096654565456.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "af023a2d95a8e2fca41df50738b61c1fcf9122a5e6c5561e88a42896558ca101",
+          "playbackRate": 3
+        },
+        "metadataSha256": "895e9f374b36920130f6090a66c28bf4a379bafe91962bc1ec953193115172e4",
+        "anchorRecordingId": "apple_music:1764133265",
+        "anchorArtistName": "NET GALA",
+        "anchorTrackName": "Joappa"
+      }
+    },
+    {
+      "row": {
+        "style": "ballroom_vogue_beats",
+        "artist": "NET GALA",
+        "song": "Retrograde (But I Won't Run Away From You)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b4/6a/61/b46a612b-2e75-b842-c145-edd51879681c/mzaf_14162181306188883535.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/13/ed/32/13ed3268-d0e6-fb1a-cd44-6c824c3ea1df/47976.jpg/600x600bb.jpg",
+        "release_date": "2024-10-18",
+        "duration_sec": "296.0",
+        "artist_genre": "ballroom vogue beats",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/joappa/1764133097?i=1764133265&uo=4",
+        "source_url": "https://music.apple.com/us/album/retrograde-but-i-wont-run-away-from-you/1764133097?i=1764133773&uo=4",
+        "recording_id": "apple_music:1764133773",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ballroom_vogue_beats",
+        "artist": "NET GALA",
+        "song": "Retrograde (But I Won't Run Away From You)",
+        "recordingUrl": "https://music.apple.com/us/album/retrograde-but-i-wont-run-away-from-you/1764133097?i=1764133773&uo=4",
+        "recordingId": "apple_music:1764133773",
+        "provider": "apple_music",
+        "appleTrackId": "1764133773",
+        "releaseTitle": "GALAPAGGOT",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b4/6a/61/b46a612b-2e75-b842-c145-edd51879681c/mzaf_14162181306188883535.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/joappa/1764133097?i=1764133265&uo=4",
+        "evidenceLabel": "GALAPAGGOT",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1764133097",
+        "appleArtistId": "1449947235",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/retrograde-but-i-wont-run-away-from-you/1764133097",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "NET GALA"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:10:45.815Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b4/6a/61/b46a612b-2e75-b842-c145-edd51879681c/mzaf_14162181306188883535.plus.aac.p.m4a",
+          "sha256": "fd2d360c688e31dda9680112e31605eaeddff309259fa94a0b121d4f803a796d",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a918324a8fc30b17edda277e5dfe4f032dfc64d7fb0435e584e74b80fef072c5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.272467585005338,
+          "checkedAt": "2026-12-18T05:10:45.815Z",
+          "recordingId": "apple_music:1764133773",
+          "artist": "NET GALA",
+          "song": "Retrograde (But I Won't Run Away From You)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b4/6a/61/b46a612b-2e75-b842-c145-edd51879681c/mzaf_14162181306188883535.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "750277f44337c567e65018f042b4e9249f9b262b5807efe508d61539db411f93",
+          "playbackRate": 3
+        },
+        "metadataSha256": "895e9f374b36920130f6090a66c28bf4a379bafe91962bc1ec953193115172e4",
+        "anchorRecordingId": "apple_music:1764133265",
+        "anchorArtistName": "NET GALA",
+        "anchorTrackName": "Joappa"
+      }
+    },
+    {
+      "row": {
+        "style": "ballroom_vogue_beats",
+        "artist": "NET GALA",
+        "song": "Cistem Boom",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/23/90/d8/2390d8c0-60cc-1b6e-088a-ebdf7d8c25e9/mzaf_4949272669570320244.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/13/ed/32/13ed3268-d0e6-fb1a-cd44-6c824c3ea1df/47976.jpg/600x600bb.jpg",
+        "release_date": "2024-10-18",
+        "duration_sec": "219.188",
+        "artist_genre": "ballroom vogue beats",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/joappa/1764133097?i=1764133265&uo=4",
+        "source_url": "https://music.apple.com/us/album/cistem-boom/1764133097?i=1764133947&uo=4",
+        "recording_id": "apple_music:1764133947",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ballroom_vogue_beats",
+        "artist": "NET GALA",
+        "song": "Cistem Boom",
+        "recordingUrl": "https://music.apple.com/us/album/cistem-boom/1764133097?i=1764133947&uo=4",
+        "recordingId": "apple_music:1764133947",
+        "provider": "apple_music",
+        "appleTrackId": "1764133947",
+        "releaseTitle": "GALAPAGGOT",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/23/90/d8/2390d8c0-60cc-1b6e-088a-ebdf7d8c25e9/mzaf_4949272669570320244.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/joappa/1764133097?i=1764133265&uo=4",
+        "evidenceLabel": "GALAPAGGOT",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1764133097",
+        "appleArtistId": "1449947235",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/cistem-boom/1764133097",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "NET GALA"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:40.530Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/23/90/d8/2390d8c0-60cc-1b6e-088a-ebdf7d8c25e9/mzaf_4949272669570320244.plus.aac.p.m4a",
+          "sha256": "2ebdd7014bcc94f4927c3b6fe00ede2147ae56803e9f57905e6547b51986c687",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a918324a8fc30b17edda277e5dfe4f032dfc64d7fb0435e584e74b80fef072c5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3717970339817254,
+          "checkedAt": "2026-12-18T05:13:40.530Z",
+          "recordingId": "apple_music:1764133947",
+          "artist": "NET GALA",
+          "song": "Cistem Boom",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/23/90/d8/2390d8c0-60cc-1b6e-088a-ebdf7d8c25e9/mzaf_4949272669570320244.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e2a4c9c7727dcd2caa612ef0745ebdbf79ef08fa11b36e388c4661b3e7eda302",
+          "playbackRate": 3
+        },
+        "metadataSha256": "895e9f374b36920130f6090a66c28bf4a379bafe91962bc1ec953193115172e4",
+        "anchorRecordingId": "apple_music:1764133265",
+        "anchorArtistName": "NET GALA",
+        "anchorTrackName": "Joappa"
+      }
+    },
+    {
+      "row": {
+        "style": "ballroom_vogue_beats",
+        "artist": "NET GALA",
+        "song": "No More Drama",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c7/bb/ab/c7bbab22-0a64-e8bc-9482-445ed1e984ea/mzaf_483387547837008002.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/13/ed/32/13ed3268-d0e6-fb1a-cd44-6c824c3ea1df/47976.jpg/600x600bb.jpg",
+        "release_date": "2024-10-18",
+        "duration_sec": "286.0",
+        "artist_genre": "ballroom vogue beats",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/joappa/1764133097?i=1764133265&uo=4",
+        "source_url": "https://music.apple.com/us/album/no-more-drama/1764133097?i=1764133954&uo=4",
+        "recording_id": "apple_music:1764133954",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ballroom_vogue_beats",
+        "artist": "NET GALA",
+        "song": "No More Drama",
+        "recordingUrl": "https://music.apple.com/us/album/no-more-drama/1764133097?i=1764133954&uo=4",
+        "recordingId": "apple_music:1764133954",
+        "provider": "apple_music",
+        "appleTrackId": "1764133954",
+        "releaseTitle": "GALAPAGGOT",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c7/bb/ab/c7bbab22-0a64-e8bc-9482-445ed1e984ea/mzaf_483387547837008002.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/joappa/1764133097?i=1764133265&uo=4",
+        "evidenceLabel": "GALAPAGGOT",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1764133097",
+        "appleArtistId": "1449947235",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/no-more-drama/1764133097",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "NET GALA"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:15:23.866Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c7/bb/ab/c7bbab22-0a64-e8bc-9482-445ed1e984ea/mzaf_483387547837008002.plus.aac.p.m4a",
+          "sha256": "4e9c962a59af9f90a308be69bae87bee4c27a86ad498ade3740b35af0c013a0c",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a918324a8fc30b17edda277e5dfe4f032dfc64d7fb0435e584e74b80fef072c5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3143845459799066,
+          "checkedAt": "2026-12-18T05:15:23.866Z",
+          "recordingId": "apple_music:1764133954",
+          "artist": "NET GALA",
+          "song": "No More Drama",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c7/bb/ab/c7bbab22-0a64-e8bc-9482-445ed1e984ea/mzaf_483387547837008002.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3ff4bfc31afd7badd45ae20f6db75bffe15213b77aca5c8478e6a0e6d0918422",
+          "playbackRate": 3
+        },
+        "metadataSha256": "895e9f374b36920130f6090a66c28bf4a379bafe91962bc1ec953193115172e4",
+        "anchorRecordingId": "apple_music:1764133265",
+        "anchorArtistName": "NET GALA",
+        "anchorTrackName": "Joappa"
+      }
+    },
+    {
+      "row": {
+        "style": "ballroom_vogue_beats",
+        "artist": "Mike MFN Love",
+        "song": "Gypsy",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6e/c7/c8/6ec7c8f5-35af-0546-1db8-dd16257d9c6e/mzaf_13264533099956949034.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9e/41/17/9e4117de-896a-a5b6-d4bc-659d588f7be4/cover.jpg/600x600bb.jpg",
+        "release_date": "2023-11-03",
+        "duration_sec": "343.68",
+        "artist_genre": "ballroom vogue beats",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/bah/1822610784?i=1822610785&uo=4",
+        "source_url": "https://music.apple.com/us/album/gypsy/1822610784?i=1822610792&uo=4",
+        "recording_id": "apple_music:1822610792",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ballroom_vogue_beats",
+        "artist": "Mike MFN Love",
+        "song": "Gypsy",
+        "recordingUrl": "https://music.apple.com/us/album/gypsy/1822610784?i=1822610792&uo=4",
+        "recordingId": "apple_music:1822610792",
+        "provider": "apple_music",
+        "appleTrackId": "1822610792",
+        "releaseTitle": "Ballroom Beats, Vol. 1 - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6e/c7/c8/6ec7c8f5-35af-0546-1db8-dd16257d9c6e/mzaf_13264533099956949034.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/bah/1822610784?i=1822610785&uo=4",
+        "evidenceLabel": "Ballroom Beats, Vol. 1 - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1822610784",
+        "appleArtistId": "1672712998",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/gypsy/1822610784",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Mike MFN Love"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:57:49.211Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6e/c7/c8/6ec7c8f5-35af-0546-1db8-dd16257d9c6e/mzaf_13264533099956949034.plus.aac.p.m4a",
+          "sha256": "c63856675f0f001aa468dc8461dd558e8612263908d6164422fd717cb2fadd18",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2401c946b724967e5259e32532ba74da98b4cc7637110bc3b073687fa65b3009",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3365969889848417,
+          "checkedAt": "2026-12-18T04:57:49.211Z",
+          "recordingId": "apple_music:1822610792",
+          "artist": "Mike MFN Love",
+          "song": "Gypsy",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6e/c7/c8/6ec7c8f5-35af-0546-1db8-dd16257d9c6e/mzaf_13264533099956949034.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "dd4c85bda3955746d4d33d763022ccbb771a3f577cbbaad489c5ffe595b34930",
+          "playbackRate": 3
+        },
+        "metadataSha256": "2e2ff3e32b02864460067ded627ddda4622d2e18a22d48a81d5c69f11fd15bd7",
+        "anchorRecordingId": "apple_music:1822610785",
+        "anchorArtistName": "Mike MFN Love",
+        "anchorTrackName": "Bah"
+      }
+    },
+    {
+      "row": {
+        "style": "ballroom_vogue_beats",
+        "artist": "Vjuan Allure",
+        "song": "Da Aktavata (Reaktavated)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4c/50/e1/4c50e1c4-c998-839e-5883-11853f002c6c/mzaf_2756741298321665931.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/6a/10/ce/6a10ce37-d56b-10ae-3714-c223e65c5ed8/Jeffrees_FinalHiRes_NewColor.jpg/600x600bb.jpg",
+        "release_date": "2013-04-23",
+        "duration_sec": "355.171",
+        "artist_genre": "ballroom vogue beats",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/fierce-and-shady-tens-gurl-feat-miss-jay/635039883?i=635040006&uo=4",
+        "source_url": "https://music.apple.com/gb/album/da-aktavata-reaktavated/635039883?i=635040003&uo=4",
+        "recording_id": "apple_music:635040003",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ballroom_vogue_beats",
+        "artist": "Vjuan Allure",
+        "song": "Da Aktavata (Reaktavated)",
+        "recordingUrl": "https://music.apple.com/gb/album/da-aktavata-reaktavated/635039883?i=635040003&uo=4",
+        "recordingId": "apple_music:635040003",
+        "provider": "apple_music",
+        "appleTrackId": "635040003",
+        "releaseTitle": "Jeffree's, Vol. 8",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4c/50/e1/4c50e1c4-c998-839e-5883-11853f002c6c/mzaf_2756741298321665931.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/fierce-and-shady-tens-gurl-feat-miss-jay/635039883?i=635040006&uo=4",
+        "evidenceLabel": "Jeffree's, Vol. 8",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "635039883",
+        "appleArtistId": "421874661",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/da-aktavata-reaktavated/635039883",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Vjuan Allure"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:39.859Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4c/50/e1/4c50e1c4-c998-839e-5883-11853f002c6c/mzaf_2756741298321665931.plus.aac.p.m4a",
+          "sha256": "b99aa059fdee4b9e503e1791067c9df5f0c927d0ccf5be36ea2f140bc53f6403",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "85644b3318dc9751a73180b5c842fd6036a54d0463ae81bd165cdcf014e73c13",
+          "width": 599,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3456126970361417,
+          "checkedAt": "2026-12-18T05:13:39.859Z",
+          "recordingId": "apple_music:635040003",
+          "artist": "Vjuan Allure",
+          "song": "Da Aktavata (Reaktavated)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4c/50/e1/4c50e1c4-c998-839e-5883-11853f002c6c/mzaf_2756741298321665931.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9bcf87182df50ceecc39646ebe61e59861ff04dafdfeecf599aaa1143c0a020a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "9fbe08416918fe38062cb12b45575bb0796f5cb934a424f78e836bdf48f89e18",
+        "anchorRecordingId": "apple_music:635040006",
+        "anchorArtistName": "Vjuan Allure",
+        "anchorTrackName": "Fierce and Shady Tens (Gurl) [feat. Miss Jay]"
+      }
+    },
+    {
+      "row": {
+        "style": "ballroom_vogue_beats",
+        "artist": "Vjuan Allure",
+        "song": "The En-Na-Er-Gi Bounce (Rebounce)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a3/1b/e3/a31be3f7-2c95-a3cc-5d7d-7f3e89ee0883/mzaf_1282302345554214105.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/6a/10/ce/6a10ce37-d56b-10ae-3714-c223e65c5ed8/Jeffrees_FinalHiRes_NewColor.jpg/600x600bb.jpg",
+        "release_date": "2013-04-23",
+        "duration_sec": "281.573",
+        "artist_genre": "ballroom vogue beats",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/fierce-and-shady-tens-gurl-feat-miss-jay/635039883?i=635040006&uo=4",
+        "source_url": "https://music.apple.com/gb/album/the-en-na-er-gi-bounce-rebounce/635039883?i=635040009&uo=4",
+        "recording_id": "apple_music:635040009",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ballroom_vogue_beats",
+        "artist": "Vjuan Allure",
+        "song": "The En-Na-Er-Gi Bounce (Rebounce)",
+        "recordingUrl": "https://music.apple.com/gb/album/the-en-na-er-gi-bounce-rebounce/635039883?i=635040009&uo=4",
+        "recordingId": "apple_music:635040009",
+        "provider": "apple_music",
+        "appleTrackId": "635040009",
+        "releaseTitle": "Jeffree's, Vol. 8",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a3/1b/e3/a31be3f7-2c95-a3cc-5d7d-7f3e89ee0883/mzaf_1282302345554214105.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/fierce-and-shady-tens-gurl-feat-miss-jay/635039883?i=635040006&uo=4",
+        "evidenceLabel": "Jeffree's, Vol. 8",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "635039883",
+        "appleArtistId": "421874661",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/the-en-na-er-gi-bounce-rebounce/635039883",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Vjuan Allure"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:15:24.580Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a3/1b/e3/a31be3f7-2c95-a3cc-5d7d-7f3e89ee0883/mzaf_1282302345554214105.plus.aac.p.m4a",
+          "sha256": "877b9aea173794ce70a6c2c67957015f76e364c49243c0fd741c5097b5db4f8f",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "85644b3318dc9751a73180b5c842fd6036a54d0463ae81bd165cdcf014e73c13",
+          "width": 599,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.210853594007325,
+          "checkedAt": "2026-12-18T05:15:24.580Z",
+          "recordingId": "apple_music:635040009",
+          "artist": "Vjuan Allure",
+          "song": "The En-Na-Er-Gi Bounce (Rebounce)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a3/1b/e3/a31be3f7-2c95-a3cc-5d7d-7f3e89ee0883/mzaf_1282302345554214105.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "106685eb5150f13ebc28ae66a87ca0c110fd524266ab401fb09cdc325fb1767b",
+          "playbackRate": 3
+        },
+        "metadataSha256": "9fbe08416918fe38062cb12b45575bb0796f5cb934a424f78e836bdf48f89e18",
+        "anchorRecordingId": "apple_music:635040006",
+        "anchorArtistName": "Vjuan Allure",
+        "anchorTrackName": "Fierce and Shady Tens (Gurl) [feat. Miss Jay]"
+      }
+    },
+    {
+      "row": {
+        "style": "ballroom_vogue_beats",
+        "artist": "Vjuan Allure",
+        "song": "Percussonix",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/94/54/6b/94546b4e-d9e8-b2e1-6c59-43691854725e/mzaf_15585363481616781710.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/6a/10/ce/6a10ce37-d56b-10ae-3714-c223e65c5ed8/Jeffrees_FinalHiRes_NewColor.jpg/600x600bb.jpg",
+        "release_date": "2013-04-23",
+        "duration_sec": "264.314",
+        "artist_genre": "ballroom vogue beats",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/fierce-and-shady-tens-gurl-feat-miss-jay/635039883?i=635040006&uo=4",
+        "source_url": "https://music.apple.com/gb/album/percussonix/635039883?i=635040010&uo=4",
+        "recording_id": "apple_music:635040010",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ballroom_vogue_beats",
+        "artist": "Vjuan Allure",
+        "song": "Percussonix",
+        "recordingUrl": "https://music.apple.com/gb/album/percussonix/635039883?i=635040010&uo=4",
+        "recordingId": "apple_music:635040010",
+        "provider": "apple_music",
+        "appleTrackId": "635040010",
+        "releaseTitle": "Jeffree's, Vol. 8",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/94/54/6b/94546b4e-d9e8-b2e1-6c59-43691854725e/mzaf_15585363481616781710.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/fierce-and-shady-tens-gurl-feat-miss-jay/635039883?i=635040006&uo=4",
+        "evidenceLabel": "Jeffree's, Vol. 8",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "635039883",
+        "appleArtistId": "421874661",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/percussonix/635039883",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Vjuan Allure"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:17:01.566Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/94/54/6b/94546b4e-d9e8-b2e1-6c59-43691854725e/mzaf_15585363481616781710.plus.aac.p.m4a",
+          "sha256": "d911a39246b424c56445c5f906a43be6d8076e36fcba1fe40ec2b3a18368236c",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "85644b3318dc9751a73180b5c842fd6036a54d0463ae81bd165cdcf014e73c13",
+          "width": 599,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.4072473660194933,
+          "checkedAt": "2026-12-18T05:17:01.566Z",
+          "recordingId": "apple_music:635040010",
+          "artist": "Vjuan Allure",
+          "song": "Percussonix",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/94/54/6b/94546b4e-d9e8-b2e1-6c59-43691854725e/mzaf_15585363481616781710.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5be8d97fe6f4625afa0db4f8cce559a2ada6982f14223928c40fb3098165523b",
+          "playbackRate": 3
+        },
+        "metadataSha256": "9fbe08416918fe38062cb12b45575bb0796f5cb934a424f78e836bdf48f89e18",
+        "anchorRecordingId": "apple_music:635040006",
+        "anchorArtistName": "Vjuan Allure",
+        "anchorTrackName": "Fierce and Shady Tens (Gurl) [feat. Miss Jay]"
+      }
+    },
+    {
+      "row": {
+        "style": "ballroom_vogue_beats",
+        "artist": "PUMPDABEAT",
+        "song": "THE HOUSES",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5a/67/90/5a67902f-6de4-45f3-b86a-b4dbafc17ae7/mzaf_12885282465202597796.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/af/71/5d/af715d22-7870-148b-c002-580497dad4d6/artwork.jpg/600x600bb.jpg",
+        "release_date": "2026-05-09",
+        "duration_sec": "136.6",
+        "artist_genre": "ballroom vogue beats",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/jp/album/come-from-behind/6769992779?i=6769992970&uo=4",
+        "source_url": "https://music.apple.com/jp/album/the-houses/6769992779?i=6769992783&uo=4",
+        "recording_id": "apple_music:6769992783",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ballroom_vogue_beats",
+        "artist": "PUMPDABEAT",
+        "song": "THE HOUSES",
+        "recordingUrl": "https://music.apple.com/jp/album/the-houses/6769992779?i=6769992783&uo=4",
+        "recordingId": "apple_music:6769992783",
+        "provider": "apple_music",
+        "appleTrackId": "6769992783",
+        "releaseTitle": "BALLROOM IS DEAD",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5a/67/90/5a67902f-6de4-45f3-b86a-b4dbafc17ae7/mzaf_12885282465202597796.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/jp/album/come-from-behind/6769992779?i=6769992970&uo=4",
+        "evidenceLabel": "BALLROOM IS DEAD",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6769992779",
+        "appleArtistId": "1462355303",
+        "applePrimaryGenre": "ダンス",
+        "metadataUrl": "https://music.apple.com/jp/album/the-houses/6769992779",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "PUMPDABEAT"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:57:45.449Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5a/67/90/5a67902f-6de4-45f3-b86a-b4dbafc17ae7/mzaf_12885282465202597796.plus.aac.p.m4a",
+          "sha256": "ab400fc39d5154418d7722ba100fd89364eb980edf0a60335b86fd3d11693fb6",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "91264757b3eec38f195b1d111e40ba13b38cacf36d516889c0fa8461602a6707",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3187322850190215,
+          "checkedAt": "2026-12-18T04:57:45.449Z",
+          "recordingId": "apple_music:6769992783",
+          "artist": "PUMPDABEAT",
+          "song": "THE HOUSES",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5a/67/90/5a67902f-6de4-45f3-b86a-b4dbafc17ae7/mzaf_12885282465202597796.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "58b06190e0aff2a9bd23229b169a64031ac204d87bb08fd35399f23db185b4ce",
+          "playbackRate": 3
+        },
+        "metadataSha256": "53cea9721e11bc932489321bf1a393fb9173400e1941ec97fe7a950d50161737",
+        "anchorRecordingId": "apple_music:6769992970",
+        "anchorArtistName": "PUMPDABEAT",
+        "anchorTrackName": "COME FROM BEHIND"
+      }
+    },
+    {
+      "row": {
+        "style": "ballroom_vogue_beats",
+        "artist": "PUMPDABEAT",
+        "song": "FIERCE",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e5/aa/54/e5aa5431-b796-ea6f-c3a7-82b9d7db56a9/mzaf_12453273986920967995.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/af/71/5d/af715d22-7870-148b-c002-580497dad4d6/artwork.jpg/600x600bb.jpg",
+        "release_date": "2026-05-09",
+        "duration_sec": "299.92",
+        "artist_genre": "ballroom vogue beats",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/jp/album/come-from-behind/6769992779?i=6769992970&uo=4",
+        "source_url": "https://music.apple.com/jp/album/fierce/6769992779?i=6769992784&uo=4",
+        "recording_id": "apple_music:6769992784",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ballroom_vogue_beats",
+        "artist": "PUMPDABEAT",
+        "song": "FIERCE",
+        "recordingUrl": "https://music.apple.com/jp/album/fierce/6769992779?i=6769992784&uo=4",
+        "recordingId": "apple_music:6769992784",
+        "provider": "apple_music",
+        "appleTrackId": "6769992784",
+        "releaseTitle": "BALLROOM IS DEAD",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e5/aa/54/e5aa5431-b796-ea6f-c3a7-82b9d7db56a9/mzaf_12453273986920967995.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/jp/album/come-from-behind/6769992779?i=6769992970&uo=4",
+        "evidenceLabel": "BALLROOM IS DEAD",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6769992779",
+        "appleArtistId": "1462355303",
+        "applePrimaryGenre": "ダンス",
+        "metadataUrl": "https://music.apple.com/jp/album/fierce/6769992779",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "PUMPDABEAT"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:02:16.757Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e5/aa/54/e5aa5431-b796-ea6f-c3a7-82b9d7db56a9/mzaf_12453273986920967995.plus.aac.p.m4a",
+          "sha256": "a5a8ac9703e600ce4cdd9d3f2933376c98ef7146450689e59e9442d67fc1973e",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "91264757b3eec38f195b1d111e40ba13b38cacf36d516889c0fa8461602a6707",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.406623749038183,
+          "checkedAt": "2026-12-18T05:02:16.757Z",
+          "recordingId": "apple_music:6769992784",
+          "artist": "PUMPDABEAT",
+          "song": "FIERCE",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e5/aa/54/e5aa5431-b796-ea6f-c3a7-82b9d7db56a9/mzaf_12453273986920967995.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "59fc1e1f5839dbdbec64b9b3655a6f2b48f817dce3074a323c11b4935291f59d",
+          "playbackRate": 3
+        },
+        "metadataSha256": "53cea9721e11bc932489321bf1a393fb9173400e1941ec97fe7a950d50161737",
+        "anchorRecordingId": "apple_music:6769992970",
+        "anchorArtistName": "PUMPDABEAT",
+        "anchorTrackName": "COME FROM BEHIND"
+      }
+    },
+    {
+      "row": {
+        "style": "ballroom_vogue_beats",
+        "artist": "PUMPDABEAT",
+        "song": "BQ WORK FOR IT",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/09/2b/c5/092bc5cf-af6b-b736-4bb2-aca6e5243888/mzaf_13000534019109969441.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/af/71/5d/af715d22-7870-148b-c002-580497dad4d6/artwork.jpg/600x600bb.jpg",
+        "release_date": "2026-05-09",
+        "duration_sec": "217.68",
+        "artist_genre": "ballroom vogue beats",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/jp/album/come-from-behind/6769992779?i=6769992970&uo=4",
+        "source_url": "https://music.apple.com/jp/album/bq-work-for-it/6769992779?i=6769992785&uo=4",
+        "recording_id": "apple_music:6769992785",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ballroom_vogue_beats",
+        "artist": "PUMPDABEAT",
+        "song": "BQ WORK FOR IT",
+        "recordingUrl": "https://music.apple.com/jp/album/bq-work-for-it/6769992779?i=6769992785&uo=4",
+        "recordingId": "apple_music:6769992785",
+        "provider": "apple_music",
+        "appleTrackId": "6769992785",
+        "releaseTitle": "BALLROOM IS DEAD",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/09/2b/c5/092bc5cf-af6b-b736-4bb2-aca6e5243888/mzaf_13000534019109969441.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/jp/album/come-from-behind/6769992779?i=6769992970&uo=4",
+        "evidenceLabel": "BALLROOM IS DEAD",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6769992779",
+        "appleArtistId": "1462355303",
+        "applePrimaryGenre": "ダンス",
+        "metadataUrl": "https://music.apple.com/jp/album/bq-work-for-it/6769992779",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "PUMPDABEAT"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:06:23.794Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/09/2b/c5/092bc5cf-af6b-b736-4bb2-aca6e5243888/mzaf_13000534019109969441.plus.aac.p.m4a",
+          "sha256": "7e8022ba8209afa00fc0a963e68761e524e3c98980f6c4c0711a6d71b2b17e31",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "91264757b3eec38f195b1d111e40ba13b38cacf36d516889c0fa8461602a6707",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3391280229851996,
+          "checkedAt": "2026-12-18T05:06:23.794Z",
+          "recordingId": "apple_music:6769992785",
+          "artist": "PUMPDABEAT",
+          "song": "BQ WORK FOR IT",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/09/2b/c5/092bc5cf-af6b-b736-4bb2-aca6e5243888/mzaf_13000534019109969441.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "abb13535dfec29aafd8b4440ada135a71d20228c135a21c16fc5e65e6213acf3",
+          "playbackRate": 3
+        },
+        "metadataSha256": "53cea9721e11bc932489321bf1a393fb9173400e1941ec97fe7a950d50161737",
+        "anchorRecordingId": "apple_music:6769992970",
+        "anchorArtistName": "PUMPDABEAT",
+        "anchorTrackName": "COME FROM BEHIND"
+      }
+    },
+    {
+      "row": {
+        "style": "ballroom_vogue_beats",
+        "artist": "PUMPDABEAT",
+        "song": "FF WORK FOR IT",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/28/ca/1e/28ca1e9d-c2a6-9b15-78db-416f17295e2d/mzaf_8725180585225766242.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/af/71/5d/af715d22-7870-148b-c002-580497dad4d6/artwork.jpg/600x600bb.jpg",
+        "release_date": "2026-05-09",
+        "duration_sec": "261.12",
+        "artist_genre": "ballroom vogue beats",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/jp/album/come-from-behind/6769992779?i=6769992970&uo=4",
+        "source_url": "https://music.apple.com/jp/album/ff-work-for-it/6769992779?i=6769992786&uo=4",
+        "recording_id": "apple_music:6769992786",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ballroom_vogue_beats",
+        "artist": "PUMPDABEAT",
+        "song": "FF WORK FOR IT",
+        "recordingUrl": "https://music.apple.com/jp/album/ff-work-for-it/6769992779?i=6769992786&uo=4",
+        "recordingId": "apple_music:6769992786",
+        "provider": "apple_music",
+        "appleTrackId": "6769992786",
+        "releaseTitle": "BALLROOM IS DEAD",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/28/ca/1e/28ca1e9d-c2a6-9b15-78db-416f17295e2d/mzaf_8725180585225766242.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/jp/album/come-from-behind/6769992779?i=6769992970&uo=4",
+        "evidenceLabel": "BALLROOM IS DEAD",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6769992779",
+        "appleArtistId": "1462355303",
+        "applePrimaryGenre": "ダンス",
+        "metadataUrl": "https://music.apple.com/jp/album/ff-work-for-it/6769992779",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "PUMPDABEAT"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:10:46.033Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/28/ca/1e/28ca1e9d-c2a6-9b15-78db-416f17295e2d/mzaf_8725180585225766242.plus.aac.p.m4a",
+          "sha256": "21023493a6bdc92f815c437faab1710318d3ce7103b8beb1a3fe269168586289",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "91264757b3eec38f195b1d111e40ba13b38cacf36d516889c0fa8461602a6707",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.292846377021072,
+          "checkedAt": "2026-12-18T05:10:46.033Z",
+          "recordingId": "apple_music:6769992786",
+          "artist": "PUMPDABEAT",
+          "song": "FF WORK FOR IT",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/28/ca/1e/28ca1e9d-c2a6-9b15-78db-416f17295e2d/mzaf_8725180585225766242.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f9419ffc01713f18f70cf2fc6e68478f71597c4c2a88eac937c875078814e62d",
+          "playbackRate": 3
+        },
+        "metadataSha256": "53cea9721e11bc932489321bf1a393fb9173400e1941ec97fe7a950d50161737",
+        "anchorRecordingId": "apple_music:6769992970",
+        "anchorArtistName": "PUMPDABEAT",
+        "anchorTrackName": "COME FROM BEHIND"
+      }
+    },
+    {
+      "row": {
+        "style": "ballroom_vogue_beats",
+        "artist": "PUMPDABEAT",
+        "song": "AFTER WE BALL",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6f/6d/30/6f6d304b-c810-2cb4-422e-d88b1361672d/mzaf_17648687674844994269.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/af/71/5d/af715d22-7870-148b-c002-580497dad4d6/artwork.jpg/600x600bb.jpg",
+        "release_date": "2026-05-09",
+        "duration_sec": "240.0",
+        "artist_genre": "ballroom vogue beats",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/jp/album/come-from-behind/6769992779?i=6769992970&uo=4",
+        "source_url": "https://music.apple.com/jp/album/after-we-ball/6769992779?i=6769992787&uo=4",
+        "recording_id": "apple_music:6769992787",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ballroom_vogue_beats",
+        "artist": "PUMPDABEAT",
+        "song": "AFTER WE BALL",
+        "recordingUrl": "https://music.apple.com/jp/album/after-we-ball/6769992779?i=6769992787&uo=4",
+        "recordingId": "apple_music:6769992787",
+        "provider": "apple_music",
+        "appleTrackId": "6769992787",
+        "releaseTitle": "BALLROOM IS DEAD",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6f/6d/30/6f6d304b-c810-2cb4-422e-d88b1361672d/mzaf_17648687674844994269.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/jp/album/come-from-behind/6769992779?i=6769992970&uo=4",
+        "evidenceLabel": "BALLROOM IS DEAD",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6769992779",
+        "appleArtistId": "1462355303",
+        "applePrimaryGenre": "ダンス",
+        "metadataUrl": "https://music.apple.com/jp/album/after-we-ball/6769992779",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "PUMPDABEAT"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:38.065Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6f/6d/30/6f6d304b-c810-2cb4-422e-d88b1361672d/mzaf_17648687674844994269.plus.aac.p.m4a",
+          "sha256": "c6a98623cf34064d60ef695beeef18628e0604a88e39b1bd6db5200b43c6d44e",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "91264757b3eec38f195b1d111e40ba13b38cacf36d516889c0fa8461602a6707",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.403192038023623,
+          "checkedAt": "2026-12-18T05:13:38.065Z",
+          "recordingId": "apple_music:6769992787",
+          "artist": "PUMPDABEAT",
+          "song": "AFTER WE BALL",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6f/6d/30/6f6d304b-c810-2cb4-422e-d88b1361672d/mzaf_17648687674844994269.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "74abb8d8c1645eb69633145ac92da2b4cca0591d1c8f828c7b13cf3e80f36a03",
+          "playbackRate": 3
+        },
+        "metadataSha256": "53cea9721e11bc932489321bf1a393fb9173400e1941ec97fe7a950d50161737",
+        "anchorRecordingId": "apple_music:6769992970",
+        "anchorArtistName": "PUMPDABEAT",
+        "anchorTrackName": "COME FROM BEHIND"
+      }
+    },
+    {
+      "row": {
+        "style": "ballroom_vogue_beats",
+        "artist": "PUMPDABEAT",
+        "song": "DON'T KILL MY SISTER",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/aa/d1/71/aad17133-7037-b6a8-6853-ce323c75ff4b/mzaf_387032793656399497.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/af/71/5d/af715d22-7870-148b-c002-580497dad4d6/artwork.jpg/600x600bb.jpg",
+        "release_date": "2026-05-09",
+        "duration_sec": "304.92",
+        "artist_genre": "ballroom vogue beats",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/jp/album/come-from-behind/6769992779?i=6769992970&uo=4",
+        "source_url": "https://music.apple.com/jp/album/dont-kill-my-sister/6769992779?i=6769992788&uo=4",
+        "recording_id": "apple_music:6769992788",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ballroom_vogue_beats",
+        "artist": "PUMPDABEAT",
+        "song": "DON'T KILL MY SISTER",
+        "recordingUrl": "https://music.apple.com/jp/album/dont-kill-my-sister/6769992779?i=6769992788&uo=4",
+        "recordingId": "apple_music:6769992788",
+        "provider": "apple_music",
+        "appleTrackId": "6769992788",
+        "releaseTitle": "BALLROOM IS DEAD",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/aa/d1/71/aad17133-7037-b6a8-6853-ce323c75ff4b/mzaf_387032793656399497.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/jp/album/come-from-behind/6769992779?i=6769992970&uo=4",
+        "evidenceLabel": "BALLROOM IS DEAD",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6769992779",
+        "appleArtistId": "1462355303",
+        "applePrimaryGenre": "ダンス",
+        "metadataUrl": "https://music.apple.com/jp/album/dont-kill-my-sister/6769992779",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "PUMPDABEAT"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:15:23.594Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/aa/d1/71/aad17133-7037-b6a8-6853-ce323c75ff4b/mzaf_387032793656399497.plus.aac.p.m4a",
+          "sha256": "bf3ff65fd6a478e7017658a8edba638e3efa3d5eab35a47bd40bc159f62011a0",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "91264757b3eec38f195b1d111e40ba13b38cacf36d516889c0fa8461602a6707",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.302896062000014,
+          "checkedAt": "2026-12-18T05:15:23.594Z",
+          "recordingId": "apple_music:6769992788",
+          "artist": "PUMPDABEAT",
+          "song": "DON'T KILL MY SISTER",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/aa/d1/71/aad17133-7037-b6a8-6853-ce323c75ff4b/mzaf_387032793656399497.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "80ee8e9f4e0861fefb3105bb3d926cfa46f7ad165a39ca00864ac68bc766617e",
+          "playbackRate": 3
+        },
+        "metadataSha256": "53cea9721e11bc932489321bf1a393fb9173400e1941ec97fe7a950d50161737",
+        "anchorRecordingId": "apple_music:6769992970",
+        "anchorArtistName": "PUMPDABEAT",
+        "anchorTrackName": "COME FROM BEHIND"
+      }
+    },
+    {
+      "row": {
+        "style": "ballroom_vogue_beats",
+        "artist": "PUMPDABEAT",
+        "song": "HOUSE MEETING",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dc/e6/4a/dce64ac4-c686-54cd-233d-65681132dd23/mzaf_1727968141115064554.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/af/71/5d/af715d22-7870-148b-c002-580497dad4d6/artwork.jpg/600x600bb.jpg",
+        "release_date": "2026-05-09",
+        "duration_sec": "314.92",
+        "artist_genre": "ballroom vogue beats",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/jp/album/come-from-behind/6769992779?i=6769992970&uo=4",
+        "source_url": "https://music.apple.com/jp/album/house-meeting/6769992779?i=6769992789&uo=4",
+        "recording_id": "apple_music:6769992789",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ballroom_vogue_beats",
+        "artist": "PUMPDABEAT",
+        "song": "HOUSE MEETING",
+        "recordingUrl": "https://music.apple.com/jp/album/house-meeting/6769992779?i=6769992789&uo=4",
+        "recordingId": "apple_music:6769992789",
+        "provider": "apple_music",
+        "appleTrackId": "6769992789",
+        "releaseTitle": "BALLROOM IS DEAD",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dc/e6/4a/dce64ac4-c686-54cd-233d-65681132dd23/mzaf_1727968141115064554.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/jp/album/come-from-behind/6769992779?i=6769992970&uo=4",
+        "evidenceLabel": "BALLROOM IS DEAD",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6769992779",
+        "appleArtistId": "1462355303",
+        "applePrimaryGenre": "ダンス",
+        "metadataUrl": "https://music.apple.com/jp/album/house-meeting/6769992779",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "PUMPDABEAT"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:16:57.754Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dc/e6/4a/dce64ac4-c686-54cd-233d-65681132dd23/mzaf_1727968141115064554.plus.aac.p.m4a",
+          "sha256": "aee3f8397461adca1d9bc024cc7e724f220252457740b0a6267e9ed86ccdbeb6",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "91264757b3eec38f195b1d111e40ba13b38cacf36d516889c0fa8461602a6707",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.20666162699591,
+          "checkedAt": "2026-12-18T05:16:57.754Z",
+          "recordingId": "apple_music:6769992789",
+          "artist": "PUMPDABEAT",
+          "song": "HOUSE MEETING",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dc/e6/4a/dce64ac4-c686-54cd-233d-65681132dd23/mzaf_1727968141115064554.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ba423be656cf71c99fd7f6ecd4dc45dc7f1873c276157143031798be9250a082",
+          "playbackRate": 3
+        },
+        "metadataSha256": "53cea9721e11bc932489321bf1a393fb9173400e1941ec97fe7a950d50161737",
+        "anchorRecordingId": "apple_music:6769992970",
+        "anchorArtistName": "PUMPDABEAT",
+        "anchorTrackName": "COME FROM BEHIND"
+      }
+    },
+    {
+      "row": {
+        "style": "ballroom_vogue_beats",
+        "artist": "PUMPDABEAT",
+        "song": "DO IT",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/85/09/32/850932bf-49a3-13e3-6eb6-3e79d03a04a8/mzaf_5111603820195174603.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/af/71/5d/af715d22-7870-148b-c002-580497dad4d6/artwork.jpg/600x600bb.jpg",
+        "release_date": "2026-05-09",
+        "duration_sec": "222.6",
+        "artist_genre": "ballroom vogue beats",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/jp/album/come-from-behind/6769992779?i=6769992970&uo=4",
+        "source_url": "https://music.apple.com/jp/album/do-it/6769992779?i=6769992971&uo=4",
+        "recording_id": "apple_music:6769992971",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ballroom_vogue_beats",
+        "artist": "PUMPDABEAT",
+        "song": "DO IT",
+        "recordingUrl": "https://music.apple.com/jp/album/do-it/6769992779?i=6769992971&uo=4",
+        "recordingId": "apple_music:6769992971",
+        "provider": "apple_music",
+        "appleTrackId": "6769992971",
+        "releaseTitle": "BALLROOM IS DEAD",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/85/09/32/850932bf-49a3-13e3-6eb6-3e79d03a04a8/mzaf_5111603820195174603.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/jp/album/come-from-behind/6769992779?i=6769992970&uo=4",
+        "evidenceLabel": "BALLROOM IS DEAD",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6769992779",
+        "appleArtistId": "1462355303",
+        "applePrimaryGenre": "ダンス",
+        "metadataUrl": "https://music.apple.com/jp/album/do-it/6769992779",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "PUMPDABEAT"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:18:19.488Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/85/09/32/850932bf-49a3-13e3-6eb6-3e79d03a04a8/mzaf_5111603820195174603.plus.aac.p.m4a",
+          "sha256": "811c1a243861d7f77351002e61b679e374e24bde9f14983014dfaee7ec3c57af",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "91264757b3eec38f195b1d111e40ba13b38cacf36d516889c0fa8461602a6707",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.307549550991037,
+          "checkedAt": "2026-12-18T05:18:19.488Z",
+          "recordingId": "apple_music:6769992971",
+          "artist": "PUMPDABEAT",
+          "song": "DO IT",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/85/09/32/850932bf-49a3-13e3-6eb6-3e79d03a04a8/mzaf_5111603820195174603.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "34f917d446c83e7e31d18129f68e6de1da27c295bc73a9217f9ecfd53d8287f6",
+          "playbackRate": 3
+        },
+        "metadataSha256": "53cea9721e11bc932489321bf1a393fb9173400e1941ec97fe7a950d50161737",
+        "anchorRecordingId": "apple_music:6769992970",
+        "anchorArtistName": "PUMPDABEAT",
+        "anchorTrackName": "COME FROM BEHIND"
+      }
+    },
+    {
+      "row": {
+        "style": "ballroom_vogue_beats",
+        "artist": "PUMPDABEAT",
+        "song": "NARCAN",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/22/de/e9/22dee97f-9f2e-9221-cca4-28452b4e8a26/mzaf_7871966463274732854.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/af/71/5d/af715d22-7870-148b-c002-580497dad4d6/artwork.jpg/600x600bb.jpg",
+        "release_date": "2026-05-09",
+        "duration_sec": "251.92",
+        "artist_genre": "ballroom vogue beats",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/jp/album/come-from-behind/6769992779?i=6769992970&uo=4",
+        "source_url": "https://music.apple.com/jp/album/narcan/6769992779?i=6769992972&uo=4",
+        "recording_id": "apple_music:6769992972",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ballroom_vogue_beats",
+        "artist": "PUMPDABEAT",
+        "song": "NARCAN",
+        "recordingUrl": "https://music.apple.com/jp/album/narcan/6769992779?i=6769992972&uo=4",
+        "recordingId": "apple_music:6769992972",
+        "provider": "apple_music",
+        "appleTrackId": "6769992972",
+        "releaseTitle": "BALLROOM IS DEAD",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/22/de/e9/22dee97f-9f2e-9221-cca4-28452b4e8a26/mzaf_7871966463274732854.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/jp/album/come-from-behind/6769992779?i=6769992970&uo=4",
+        "evidenceLabel": "BALLROOM IS DEAD",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6769992779",
+        "appleArtistId": "1462355303",
+        "applePrimaryGenre": "ダンス",
+        "metadataUrl": "https://music.apple.com/jp/album/narcan/6769992779",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "PUMPDABEAT"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:19:15.293Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/22/de/e9/22dee97f-9f2e-9221-cca4-28452b4e8a26/mzaf_7871966463274732854.plus.aac.p.m4a",
+          "sha256": "538b9f3958870a487ac3364a8689595cba971d8a7db0d49f6277d2ac0c448d2e",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "91264757b3eec38f195b1d111e40ba13b38cacf36d516889c0fa8461602a6707",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.31126264898594,
+          "checkedAt": "2026-12-18T05:19:15.293Z",
+          "recordingId": "apple_music:6769992972",
+          "artist": "PUMPDABEAT",
+          "song": "NARCAN",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/22/de/e9/22dee97f-9f2e-9221-cca4-28452b4e8a26/mzaf_7871966463274732854.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3a51a15936efb81d7c1542c16bc12281ec20a66de0af462b77b286db9ae35829",
+          "playbackRate": 3
         },
         "metadataSha256": "53cea9721e11bc932489321bf1a393fb9173400e1941ec97fe7a950d50161737",
         "anchorRecordingId": "apple_music:6769992970",

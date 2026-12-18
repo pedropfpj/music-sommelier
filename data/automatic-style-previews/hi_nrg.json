@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "hi_nrg",
-  "checkedAt": "2026-12-18T03:21:01.590Z",
+  "checkedAt": "2026-12-18T05:14:51.723Z",
   "records": [
     {
       "row": {
@@ -1802,6 +1802,1284 @@
           "receiptSha256": "0db82c01b4221f7b8db7a39df94702e1d1c0f1452cd2cf6f754d198ef10a6de0"
         },
         "metadataSha256": "ac366bb026b2c4317045c8903c7faf811ef21d55500dfef5de046aa69c9f4342"
+      }
+    },
+    {
+      "row": {
+        "style": "hi_nrg",
+        "artist": "Sylvester",
+        "song": "Body Strong",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ec/f3/be/ecf3be4b-62ff-df50-90aa-fa9fee887e27/mzaf_11104051408544597934.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/8a/cd/2f/8acd2f29-bf0f-13b0-5bf1-4b186888ba2f/00025218771023.rgb.jpg/600x600bb.jpg",
+        "release_date": "1989-01-01",
+        "duration_sec": "519.64",
+        "artist_genre": "hi nrg",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/you-make-me-feel-mighty-real/1444143449?i=1444143456&uo=4",
+        "source_url": "https://music.apple.com/gb/album/body-strong/1444143449?i=1444143912&uo=4",
+        "recording_id": "apple_music:1444143912",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hi_nrg",
+        "artist": "Sylvester",
+        "song": "Body Strong",
+        "recordingUrl": "https://music.apple.com/gb/album/body-strong/1444143449?i=1444143912&uo=4",
+        "recordingId": "apple_music:1444143912",
+        "provider": "apple_music",
+        "appleTrackId": "1444143912",
+        "releaseTitle": "The Original Hits",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ec/f3/be/ecf3be4b-62ff-df50-90aa-fa9fee887e27/mzaf_11104051408544597934.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/you-make-me-feel-mighty-real/1444143449?i=1444143456&uo=4",
+        "evidenceLabel": "The Original Hits",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1444143449",
+        "appleArtistId": "266221530",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/body-strong/1444143449",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sylvester"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:33:59.767Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ec/f3/be/ecf3be4b-62ff-df50-90aa-fa9fee887e27/mzaf_11104051408544597934.plus.aac.p.m4a",
+          "sha256": "aeb36276fd9db53487211fb6ed15d3fcef942599b7881104256704171b142f04",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6f4edd4392041ef1bf27fca65e6b7d0409323aa247ca9428b38d4148054edef9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.5557529820121174,
+          "checkedAt": "2026-12-18T04:33:59.767Z",
+          "recordingId": "apple_music:1444143912",
+          "artist": "Sylvester",
+          "song": "Body Strong",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ec/f3/be/ecf3be4b-62ff-df50-90aa-fa9fee887e27/mzaf_11104051408544597934.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d8ce4cd1a88f5e6db364f82bd7fbc65a98f200efbbac7138589a1db6f14d2f50",
+          "playbackRate": 3
+        },
+        "metadataSha256": "8fcbd3026e786a67bed25fb46c56b7efaea4b567c7d8c9dca2556093235b9077",
+        "anchorRecordingId": "apple_music:1444143456",
+        "anchorArtistName": "Sylvester",
+        "anchorTrackName": "You Make Me Feel (Mighty Real)"
+      }
+    },
+    {
+      "row": {
+        "style": "hi_nrg",
+        "artist": "Sylvester",
+        "song": "I Need You",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9e/9d/d2/9e9dd2a0-875c-d746-e88b-9cdfa3095b6b/mzaf_11264103851656835799.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/8a/cd/2f/8acd2f29-bf0f-13b0-5bf1-4b186888ba2f/00025218771023.rgb.jpg/600x600bb.jpg",
+        "release_date": "1989-01-01",
+        "duration_sec": "274.44",
+        "artist_genre": "hi nrg",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/you-make-me-feel-mighty-real/1444143449?i=1444143456&uo=4",
+        "source_url": "https://music.apple.com/gb/album/i-need-you/1444143449?i=1444143915&uo=4",
+        "recording_id": "apple_music:1444143915",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hi_nrg",
+        "artist": "Sylvester",
+        "song": "I Need You",
+        "recordingUrl": "https://music.apple.com/gb/album/i-need-you/1444143449?i=1444143915&uo=4",
+        "recordingId": "apple_music:1444143915",
+        "provider": "apple_music",
+        "appleTrackId": "1444143915",
+        "releaseTitle": "The Original Hits",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9e/9d/d2/9e9dd2a0-875c-d746-e88b-9cdfa3095b6b/mzaf_11264103851656835799.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/you-make-me-feel-mighty-real/1444143449?i=1444143456&uo=4",
+        "evidenceLabel": "The Original Hits",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1444143449",
+        "appleArtistId": "266221530",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/i-need-you/1444143449",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sylvester"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:08.356Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9e/9d/d2/9e9dd2a0-875c-d746-e88b-9cdfa3095b6b/mzaf_11264103851656835799.plus.aac.p.m4a",
+          "sha256": "b221d3dffa0eed21f79c981b73e3913e977dbf5bca36c79ea10b7289042792fd",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6f4edd4392041ef1bf27fca65e6b7d0409323aa247ca9428b38d4148054edef9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2624597500343424,
+          "checkedAt": "2026-12-18T05:01:08.356Z",
+          "recordingId": "apple_music:1444143915",
+          "artist": "Sylvester",
+          "song": "I Need You",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9e/9d/d2/9e9dd2a0-875c-d746-e88b-9cdfa3095b6b/mzaf_11264103851656835799.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2d269a6c97b924d4f75dfe8831c963e819a639da08c92ee641e240bbd399da2a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "8fcbd3026e786a67bed25fb46c56b7efaea4b567c7d8c9dca2556093235b9077",
+        "anchorRecordingId": "apple_music:1444143456",
+        "anchorArtistName": "Sylvester",
+        "anchorTrackName": "You Make Me Feel (Mighty Real)"
+      }
+    },
+    {
+      "row": {
+        "style": "hi_nrg",
+        "artist": "Sylvester",
+        "song": "Sell My Soul",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e6/9c/de/e69cdea0-19a5-9a51-7a7c-624e1dc417f8/mzaf_17614036989382652795.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/8a/cd/2f/8acd2f29-bf0f-13b0-5bf1-4b186888ba2f/00025218771023.rgb.jpg/600x600bb.jpg",
+        "release_date": "1989-01-01",
+        "duration_sec": "395.293",
+        "artist_genre": "hi nrg",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/you-make-me-feel-mighty-real/1444143449?i=1444143456&uo=4",
+        "source_url": "https://music.apple.com/gb/album/sell-my-soul/1444143449?i=1444143917&uo=4",
+        "recording_id": "apple_music:1444143917",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hi_nrg",
+        "artist": "Sylvester",
+        "song": "Sell My Soul",
+        "recordingUrl": "https://music.apple.com/gb/album/sell-my-soul/1444143449?i=1444143917&uo=4",
+        "recordingId": "apple_music:1444143917",
+        "provider": "apple_music",
+        "appleTrackId": "1444143917",
+        "releaseTitle": "The Original Hits",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e6/9c/de/e69cdea0-19a5-9a51-7a7c-624e1dc417f8/mzaf_17614036989382652795.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/you-make-me-feel-mighty-real/1444143449?i=1444143456&uo=4",
+        "evidenceLabel": "The Original Hits",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1444143449",
+        "appleArtistId": "266221530",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/sell-my-soul/1444143449",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sylvester"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:08.285Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e6/9c/de/e69cdea0-19a5-9a51-7a7c-624e1dc417f8/mzaf_17614036989382652795.plus.aac.p.m4a",
+          "sha256": "f0efe346e94515f10a23894306667736d646932975564ee941353f4a09b54d6d",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6f4edd4392041ef1bf27fca65e6b7d0409323aa247ca9428b38d4148054edef9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.19320933101569,
+          "checkedAt": "2026-12-18T05:05:08.285Z",
+          "recordingId": "apple_music:1444143917",
+          "artist": "Sylvester",
+          "song": "Sell My Soul",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e6/9c/de/e69cdea0-19a5-9a51-7a7c-624e1dc417f8/mzaf_17614036989382652795.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "007b7e2967c22bd7cccbfbe8786134af4c6a270d34f59dcd19d582860218a7d8",
+          "playbackRate": 3
+        },
+        "metadataSha256": "8fcbd3026e786a67bed25fb46c56b7efaea4b567c7d8c9dca2556093235b9077",
+        "anchorRecordingId": "apple_music:1444143456",
+        "anchorArtistName": "Sylvester",
+        "anchorTrackName": "You Make Me Feel (Mighty Real)"
+      }
+    },
+    {
+      "row": {
+        "style": "hi_nrg",
+        "artist": "Sylvester",
+        "song": "Cry Me a River",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/23/76/62/23766211-e9b7-5844-b03d-04f2a2592d55/mzaf_14157493514440464937.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/8a/cd/2f/8acd2f29-bf0f-13b0-5bf1-4b186888ba2f/00025218771023.rgb.jpg/600x600bb.jpg",
+        "release_date": "1989-01-01",
+        "duration_sec": "187.427",
+        "artist_genre": "hi nrg",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/you-make-me-feel-mighty-real/1444143449?i=1444143456&uo=4",
+        "source_url": "https://music.apple.com/gb/album/cry-me-a-river/1444143449?i=1444143920&uo=4",
+        "recording_id": "apple_music:1444143920",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hi_nrg",
+        "artist": "Sylvester",
+        "song": "Cry Me a River",
+        "recordingUrl": "https://music.apple.com/gb/album/cry-me-a-river/1444143449?i=1444143920&uo=4",
+        "recordingId": "apple_music:1444143920",
+        "provider": "apple_music",
+        "appleTrackId": "1444143920",
+        "releaseTitle": "The Original Hits",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/23/76/62/23766211-e9b7-5844-b03d-04f2a2592d55/mzaf_14157493514440464937.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/you-make-me-feel-mighty-real/1444143449?i=1444143456&uo=4",
+        "evidenceLabel": "The Original Hits",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1444143449",
+        "appleArtistId": "266221530",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/cry-me-a-river/1444143449",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sylvester"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:08:55.734Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/23/76/62/23766211-e9b7-5844-b03d-04f2a2592d55/mzaf_14157493514440464937.plus.aac.p.m4a",
+          "sha256": "985c81964465c8f25a0fccd8fa2a6a00e990a5dbf30a48e563220c7093fa192e",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6f4edd4392041ef1bf27fca65e6b7d0409323aa247ca9428b38d4148054edef9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3944281520214923,
+          "checkedAt": "2026-12-18T05:08:55.734Z",
+          "recordingId": "apple_music:1444143920",
+          "artist": "Sylvester",
+          "song": "Cry Me a River",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/23/76/62/23766211-e9b7-5844-b03d-04f2a2592d55/mzaf_14157493514440464937.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "513c720277661f1b3ba9f4438b44dc8b9391f1d13bd463b6cefc943fd6dc5c2c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "8fcbd3026e786a67bed25fb46c56b7efaea4b567c7d8c9dca2556093235b9077",
+        "anchorRecordingId": "apple_music:1444143456",
+        "anchorArtistName": "Sylvester",
+        "anchorTrackName": "You Make Me Feel (Mighty Real)"
+      }
+    },
+    {
+      "row": {
+        "style": "hi_nrg",
+        "artist": "Sylvester",
+        "song": "Ooo Baby Baby",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6f/a5/1b/6fa51b1a-7c8f-3085-73b7-e51f3a87f267/mzaf_7566854468555377426.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/8a/cd/2f/8acd2f29-bf0f-13b0-5bf1-4b186888ba2f/00025218771023.rgb.jpg/600x600bb.jpg",
+        "release_date": "1989-01-01",
+        "duration_sec": "195.893",
+        "artist_genre": "hi nrg",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/you-make-me-feel-mighty-real/1444143449?i=1444143456&uo=4",
+        "source_url": "https://music.apple.com/gb/album/ooo-baby-baby/1444143449?i=1444143924&uo=4",
+        "recording_id": "apple_music:1444143924",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hi_nrg",
+        "artist": "Sylvester",
+        "song": "Ooo Baby Baby",
+        "recordingUrl": "https://music.apple.com/gb/album/ooo-baby-baby/1444143449?i=1444143924&uo=4",
+        "recordingId": "apple_music:1444143924",
+        "provider": "apple_music",
+        "appleTrackId": "1444143924",
+        "releaseTitle": "The Original Hits",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6f/a5/1b/6fa51b1a-7c8f-3085-73b7-e51f3a87f267/mzaf_7566854468555377426.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/you-make-me-feel-mighty-real/1444143449?i=1444143456&uo=4",
+        "evidenceLabel": "The Original Hits",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1444143449",
+        "appleArtistId": "266221530",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/ooo-baby-baby/1444143449",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sylvester"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:02.412Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6f/a5/1b/6fa51b1a-7c8f-3085-73b7-e51f3a87f267/mzaf_7566854468555377426.plus.aac.p.m4a",
+          "sha256": "367b5814ef380cd689d8a16751867545407c5ebf0d8da5e219aa48e45412f4cb",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6f4edd4392041ef1bf27fca65e6b7d0409323aa247ca9428b38d4148054edef9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2095324420034914,
+          "checkedAt": "2026-12-18T05:13:02.412Z",
+          "recordingId": "apple_music:1444143924",
+          "artist": "Sylvester",
+          "song": "Ooo Baby Baby",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6f/a5/1b/6fa51b1a-7c8f-3085-73b7-e51f3a87f267/mzaf_7566854468555377426.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "498af4ff1cd94bdfbd71e7971e3ac5e8d17e920d58f2ed0ac8250a41cb79f6fe",
+          "playbackRate": 3
+        },
+        "metadataSha256": "8fcbd3026e786a67bed25fb46c56b7efaea4b567c7d8c9dca2556093235b9077",
+        "anchorRecordingId": "apple_music:1444143456",
+        "anchorArtistName": "Sylvester",
+        "anchorTrackName": "You Make Me Feel (Mighty Real)"
+      }
+    },
+    {
+      "row": {
+        "style": "hi_nrg",
+        "artist": "Sylvester",
+        "song": "Can't Stop Dancing",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/89/9e/71/899e71f2-0f7b-87af-8d85-ff186cc8ebb8/mzaf_12497865491980156640.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/8a/cd/2f/8acd2f29-bf0f-13b0-5bf1-4b186888ba2f/00025218771023.rgb.jpg/600x600bb.jpg",
+        "release_date": "1989-01-01",
+        "duration_sec": "463.693",
+        "artist_genre": "hi nrg",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/you-make-me-feel-mighty-real/1444143449?i=1444143456&uo=4",
+        "source_url": "https://music.apple.com/gb/album/cant-stop-dancing/1444143449?i=1444143926&uo=4",
+        "recording_id": "apple_music:1444143926",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hi_nrg",
+        "artist": "Sylvester",
+        "song": "Can't Stop Dancing",
+        "recordingUrl": "https://music.apple.com/gb/album/cant-stop-dancing/1444143449?i=1444143926&uo=4",
+        "recordingId": "apple_music:1444143926",
+        "provider": "apple_music",
+        "appleTrackId": "1444143926",
+        "releaseTitle": "The Original Hits",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/89/9e/71/899e71f2-0f7b-87af-8d85-ff186cc8ebb8/mzaf_12497865491980156640.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/you-make-me-feel-mighty-real/1444143449?i=1444143456&uo=4",
+        "evidenceLabel": "The Original Hits",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1444143449",
+        "appleArtistId": "266221530",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/cant-stop-dancing/1444143449",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sylvester"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:14:51.723Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/89/9e/71/899e71f2-0f7b-87af-8d85-ff186cc8ebb8/mzaf_12497865491980156640.plus.aac.p.m4a",
+          "sha256": "d8dee1f1fff337d69a6948c45a6411a051cf335a803b69b3e705848480d65a3a",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6f4edd4392041ef1bf27fca65e6b7d0409323aa247ca9428b38d4148054edef9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.199344197988341,
+          "checkedAt": "2026-12-18T05:14:51.723Z",
+          "recordingId": "apple_music:1444143926",
+          "artist": "Sylvester",
+          "song": "Can't Stop Dancing",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/89/9e/71/899e71f2-0f7b-87af-8d85-ff186cc8ebb8/mzaf_12497865491980156640.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5d4b153ccd38d443d40dbe8ac8a31d2eefe005eab819fd388989b5c4d66b4dfe",
+          "playbackRate": 3
+        },
+        "metadataSha256": "8fcbd3026e786a67bed25fb46c56b7efaea4b567c7d8c9dca2556093235b9077",
+        "anchorRecordingId": "apple_music:1444143456",
+        "anchorArtistName": "Sylvester",
+        "anchorTrackName": "You Make Me Feel (Mighty Real)"
+      }
+    },
+    {
+      "row": {
+        "style": "hi_nrg",
+        "artist": "Evelyn Thomas",
+        "song": "High Energy",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/8c/23/26/8c232685-0b4a-2e70-ba39-dbf22645f42d/mzaf_10439442307125256043.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/30/6c/d7/mzi.oachldcn.tif/600x600bb.jpg",
+        "release_date": "1984-01-01",
+        "duration_sec": "471.093",
+        "artist_genre": "hi nrg",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/high-energy/201343148",
+        "source_url": "https://music.apple.com/us/album/high-energy/201343148?i=201343275&uo=4",
+        "recording_id": "apple_music:201343275",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hi_nrg",
+        "artist": "Evelyn Thomas",
+        "song": "High Energy",
+        "recordingUrl": "https://music.apple.com/us/album/high-energy/201343148?i=201343275&uo=4",
+        "recordingId": "apple_music:201343275",
+        "provider": "apple_music",
+        "appleTrackId": "201343275",
+        "releaseTitle": "Masters of Hi-NRG",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/8c/23/26/8c232685-0b4a-2e70-ba39-dbf22645f42d/mzaf_10439442307125256043.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/high-energy/201343148",
+        "evidenceLabel": "Apple Music · Masters of Hi-NRG",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "201343148",
+        "appleArtistId": "86497253",
+        "applePrimaryGenre": "Pop",
+        "metadataUrl": "https://music.apple.com/us/album/high-energy/201343148",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Evelyn Thomas"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:02:08.409Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/8c/23/26/8c232685-0b4a-2e70-ba39-dbf22645f42d/mzaf_10439442307125256043.plus.aac.p.m4a",
+          "sha256": "b44070716cb069362082b56e4a86a564985412ee8fb39b9a303987261f073725",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "fe26b1d728c536a62849d8c07f302c17654088e050395b2f7de797c679169a71",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1575555970036144,
+          "checkedAt": "2026-12-18T05:02:08.409Z",
+          "recordingId": "apple_music:201343275",
+          "artist": "Evelyn Thomas",
+          "song": "High Energy",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/8c/23/26/8c232685-0b4a-2e70-ba39-dbf22645f42d/mzaf_10439442307125256043.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "cd226858ca487ce3227b8967e416a46e76b50045d7f858c183944a4332439241",
+          "playbackRate": 3
+        },
+        "metadataSha256": "c1c574c53af20ba5552bb212e3ee531fa4554228f32ae0060e844090d91cde3c"
+      }
+    },
+    {
+      "row": {
+        "style": "hi_nrg",
+        "artist": "Earlene Bentley",
+        "song": "I'm Living My Own Life",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/86/0d/88/860d8884-31db-6e7f-b05d-56e31690353e/mzaf_538125341951680647.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/30/6c/d7/mzi.oachldcn.tif/600x600bb.jpg",
+        "release_date": "2006-10-31",
+        "duration_sec": "442.04",
+        "artist_genre": "hi nrg",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/im-living-my-own-life/201343148",
+        "source_url": "https://music.apple.com/us/album/im-living-my-own-life/201343148?i=201343284&uo=4",
+        "recording_id": "apple_music:201343284",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hi_nrg",
+        "artist": "Earlene Bentley",
+        "song": "I'm Living My Own Life",
+        "recordingUrl": "https://music.apple.com/us/album/im-living-my-own-life/201343148?i=201343284&uo=4",
+        "recordingId": "apple_music:201343284",
+        "provider": "apple_music",
+        "appleTrackId": "201343284",
+        "releaseTitle": "Masters of Hi-NRG",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/86/0d/88/860d8884-31db-6e7f-b05d-56e31690353e/mzaf_538125341951680647.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/im-living-my-own-life/201343148",
+        "evidenceLabel": "Apple Music · Masters of Hi-NRG",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "201343148",
+        "appleArtistId": "126339790",
+        "applePrimaryGenre": "Pop",
+        "metadataUrl": "https://music.apple.com/us/album/im-living-my-own-life/201343148",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Earlene Bentley"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:02:08.220Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/86/0d/88/860d8884-31db-6e7f-b05d-56e31690353e/mzaf_538125341951680647.plus.aac.p.m4a",
+          "sha256": "e62207c9903198ba2eba903e17560f1aabd0844eb365de92978de6d21b27019c",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "fe26b1d728c536a62849d8c07f302c17654088e050395b2f7de797c679169a71",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3523449000147156,
+          "checkedAt": "2026-12-18T05:02:08.220Z",
+          "recordingId": "apple_music:201343284",
+          "artist": "Earlene Bentley",
+          "song": "I'm Living My Own Life",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/86/0d/88/860d8884-31db-6e7f-b05d-56e31690353e/mzaf_538125341951680647.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "eedfe8bc84d6100556ba9a89fc6c1f6988dd097c8b916a9f146a29a33a81b744",
+          "playbackRate": 3
+        },
+        "metadataSha256": "c1c574c53af20ba5552bb212e3ee531fa4554228f32ae0060e844090d91cde3c"
+      }
+    },
+    {
+      "row": {
+        "style": "hi_nrg",
+        "artist": "Seventh Avenue",
+        "song": "Love's Gone Mad",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e4/e7/c0/e4e7c00f-d1eb-4dfd-0b3b-fce0d902c9bf/mzaf_2392094560568826402.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Features/b9/7f/2c/dj.xjqhaefi.tif/600x600bb.jpg",
+        "release_date": "2006-10-31",
+        "duration_sec": "488.507",
+        "artist_genre": "hi nrg",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/loves-gone-mad/207229770",
+        "source_url": "https://music.apple.com/us/album/loves-gone-mad/207229770?i=207229798&uo=4",
+        "recording_id": "apple_music:207229798",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hi_nrg",
+        "artist": "Seventh Avenue",
+        "song": "Love's Gone Mad",
+        "recordingUrl": "https://music.apple.com/us/album/loves-gone-mad/207229770?i=207229798&uo=4",
+        "recordingId": "apple_music:207229798",
+        "provider": "apple_music",
+        "appleTrackId": "207229798",
+        "releaseTitle": "Ultimate HI-NRG",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e4/e7/c0/e4e7c00f-d1eb-4dfd-0b3b-fce0d902c9bf/mzaf_2392094560568826402.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/loves-gone-mad/207229770",
+        "evidenceLabel": "Apple Music · Ultimate HI-NRG",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "207229770",
+        "appleArtistId": "126339960",
+        "applePrimaryGenre": "Pop",
+        "metadataUrl": "https://music.apple.com/us/album/loves-gone-mad/207229770",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Seventh Avenue"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:02:09.947Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e4/e7/c0/e4e7c00f-d1eb-4dfd-0b3b-fce0d902c9bf/mzaf_2392094560568826402.plus.aac.p.m4a",
+          "sha256": "a182e19c0fb3b2ac53f7902d3a52a8b650a421cf5f54e8cb7d09bbb42172bdf8",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6f3e4c988e321e9867ef438ff26078e4ea01678b6e9bcdd6896dd959311d4b8b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3788093950128766,
+          "checkedAt": "2026-12-18T05:02:09.947Z",
+          "recordingId": "apple_music:207229798",
+          "artist": "Seventh Avenue",
+          "song": "Love's Gone Mad",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e4/e7/c0/e4e7c00f-d1eb-4dfd-0b3b-fce0d902c9bf/mzaf_2392094560568826402.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2cbf0acb56428750cb0a7f3816ae1080c3a759e03702a369cb72e34644c4585f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "c1c574c53af20ba5552bb212e3ee531fa4554228f32ae0060e844090d91cde3c"
+      }
+    },
+    {
+      "row": {
+        "style": "hi_nrg",
+        "artist": "Laura Pallas",
+        "song": "Emergency",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/30/dc/f8/30dcf806-67f3-c9fb-522a-74e1a356a2f0/mzaf_10308334716499274505.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Features/b9/7f/2c/dj.xjqhaefi.tif/600x600bb.jpg",
+        "release_date": "1990-10-17",
+        "duration_sec": "454.893",
+        "artist_genre": "hi nrg",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/emergency/207229770",
+        "source_url": "https://music.apple.com/us/album/emergency/207229770?i=207229973&uo=4",
+        "recording_id": "apple_music:207229973",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hi_nrg",
+        "artist": "Laura Pallas",
+        "song": "Emergency",
+        "recordingUrl": "https://music.apple.com/us/album/emergency/207229770?i=207229973&uo=4",
+        "recordingId": "apple_music:207229973",
+        "provider": "apple_music",
+        "appleTrackId": "207229973",
+        "releaseTitle": "Ultimate HI-NRG",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/30/dc/f8/30dcf806-67f3-c9fb-522a-74e1a356a2f0/mzaf_10308334716499274505.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/emergency/207229770",
+        "evidenceLabel": "Apple Music · Ultimate HI-NRG",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "207229770",
+        "appleArtistId": "126339973",
+        "applePrimaryGenre": "Pop",
+        "metadataUrl": "https://music.apple.com/us/album/emergency/207229770",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Laura Pallas"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:02:11.503Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/30/dc/f8/30dcf806-67f3-c9fb-522a-74e1a356a2f0/mzaf_10308334716499274505.plus.aac.p.m4a",
+          "sha256": "8f3a8a35a455611cb8517f3dfb3fbf3841492057d95f93b85a8c0e3b46ca954c",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6f3e4c988e321e9867ef438ff26078e4ea01678b6e9bcdd6896dd959311d4b8b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.216659286032558,
+          "checkedAt": "2026-12-18T05:02:11.503Z",
+          "recordingId": "apple_music:207229973",
+          "artist": "Laura Pallas",
+          "song": "Emergency",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/30/dc/f8/30dcf806-67f3-c9fb-522a-74e1a356a2f0/mzaf_10308334716499274505.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "24a1a94e3bba0019f1c428be1b12d08727c94a36b7167ac3063dbe9eb971654a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "c1c574c53af20ba5552bb212e3ee531fa4554228f32ae0060e844090d91cde3c"
+      }
+    },
+    {
+      "row": {
+        "style": "hi_nrg",
+        "artist": "Barbara Pennington",
+        "song": "All American Boy",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b8/78/b7/b878b7cd-2228-a861-234b-2b81b91382b5/mzaf_5702682677822755477.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Features/b9/7f/2c/dj.xjqhaefi.tif/600x600bb.jpg",
+        "release_date": "1994-09-28",
+        "duration_sec": "460.04",
+        "artist_genre": "hi nrg",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/all-american-boy/207229770",
+        "source_url": "https://music.apple.com/us/album/all-american-boy/207229770?i=207229982&uo=4",
+        "recording_id": "apple_music:207229982",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hi_nrg",
+        "artist": "Barbara Pennington",
+        "song": "All American Boy",
+        "recordingUrl": "https://music.apple.com/us/album/all-american-boy/207229770?i=207229982&uo=4",
+        "recordingId": "apple_music:207229982",
+        "provider": "apple_music",
+        "appleTrackId": "207229982",
+        "releaseTitle": "Ultimate HI-NRG",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b8/78/b7/b878b7cd-2228-a861-234b-2b81b91382b5/mzaf_5702682677822755477.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/all-american-boy/207229770",
+        "evidenceLabel": "Apple Music · Ultimate HI-NRG",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "207229770",
+        "appleArtistId": "92080920",
+        "applePrimaryGenre": "Pop",
+        "metadataUrl": "https://music.apple.com/us/album/all-american-boy/207229770",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Barbara Pennington"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:02:11.426Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b8/78/b7/b878b7cd-2228-a861-234b-2b81b91382b5/mzaf_5702682677822755477.plus.aac.p.m4a",
+          "sha256": "524afb312726a96404c39e5aa0d0e2d7accf9422a1c4be32dece130696a454fc",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6f3e4c988e321e9867ef438ff26078e4ea01678b6e9bcdd6896dd959311d4b8b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2258165129824956,
+          "checkedAt": "2026-12-18T05:02:11.426Z",
+          "recordingId": "apple_music:207229982",
+          "artist": "Barbara Pennington",
+          "song": "All American Boy",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b8/78/b7/b878b7cd-2228-a861-234b-2b81b91382b5/mzaf_5702682677822755477.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "779a616a16a1922e11c96a730066523d1f89c61d9d1e60a38233e072c7f3c78f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "c1c574c53af20ba5552bb212e3ee531fa4554228f32ae0060e844090d91cde3c"
+      }
+    },
+    {
+      "row": {
+        "style": "hi_nrg",
+        "artist": "Marsha Raven",
+        "song": "Disguise",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/23/f9/9c/23f99c1e-e958-273d-e66c-a3d5d8a59574/mzaf_11042100234349437993.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Features/b9/7f/2c/dj.xjqhaefi.tif/600x600bb.jpg",
+        "release_date": "1995-10-17",
+        "duration_sec": "490.4",
+        "artist_genre": "hi nrg",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/disguise/207229770",
+        "source_url": "https://music.apple.com/us/album/disguise/207229770?i=207230122&uo=4",
+        "recording_id": "apple_music:207230122",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hi_nrg",
+        "artist": "Marsha Raven",
+        "song": "Disguise",
+        "recordingUrl": "https://music.apple.com/us/album/disguise/207229770?i=207230122&uo=4",
+        "recordingId": "apple_music:207230122",
+        "provider": "apple_music",
+        "appleTrackId": "207230122",
+        "releaseTitle": "Ultimate HI-NRG",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/23/f9/9c/23f99c1e-e958-273d-e66c-a3d5d8a59574/mzaf_11042100234349437993.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/disguise/207229770",
+        "evidenceLabel": "Apple Music · Ultimate HI-NRG",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "207229770",
+        "appleArtistId": "120971715",
+        "applePrimaryGenre": "Pop",
+        "metadataUrl": "https://music.apple.com/us/album/disguise/207229770",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Marsha Raven"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:02:13.769Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/23/f9/9c/23f99c1e-e958-273d-e66c-a3d5d8a59574/mzaf_11042100234349437993.plus.aac.p.m4a",
+          "sha256": "dc76145a12ba56a9ca3dae75693cd74498ac084a150cc382ff4e6084e500e25c",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6f3e4c988e321e9867ef438ff26078e4ea01678b6e9bcdd6896dd959311d4b8b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.343634185985735,
+          "checkedAt": "2026-12-18T05:02:13.769Z",
+          "recordingId": "apple_music:207230122",
+          "artist": "Marsha Raven",
+          "song": "Disguise",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/23/f9/9c/23f99c1e-e958-273d-e66c-a3d5d8a59574/mzaf_11042100234349437993.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2cf7154e4f36f2fa40329a32cf4420282401fc51b45a7e79ba277f702e4ea83b",
+          "playbackRate": 3
+        },
+        "metadataSha256": "c1c574c53af20ba5552bb212e3ee531fa4554228f32ae0060e844090d91cde3c"
+      }
+    },
+    {
+      "row": {
+        "style": "hi_nrg",
+        "artist": "Kelly Marie",
+        "song": "Born to Be Alive",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/97/9a/55/979a5588-48de-41ca-8f16-f22d1a0305c6/mzaf_11790326246816087543.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/3f/6f/8b/3f6f8bf4-55b6-319e-4834-79147c21a39c/888002639301.jpg/600x600bb.jpg",
+        "release_date": "1985-01-01",
+        "duration_sec": "220.0",
+        "artist_genre": "hi nrg",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/born-to-be-alive/662811361",
+        "source_url": "https://music.apple.com/us/album/born-to-be-alive/662811361?i=662811365&uo=4",
+        "recording_id": "apple_music:662811365",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hi_nrg",
+        "artist": "Kelly Marie",
+        "song": "Born to Be Alive",
+        "recordingUrl": "https://music.apple.com/us/album/born-to-be-alive/662811361?i=662811365&uo=4",
+        "recordingId": "apple_music:662811365",
+        "provider": "apple_music",
+        "appleTrackId": "662811365",
+        "releaseTitle": "Definitive Hi-Nrg: 80's Passion Classics",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/97/9a/55/979a5588-48de-41ca-8f16-f22d1a0305c6/mzaf_11790326246816087543.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/born-to-be-alive/662811361",
+        "evidenceLabel": "Apple Music · Definitive Hi-Nrg: 80's Passion Classics",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "662811361",
+        "appleArtistId": "79660363",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/born-to-be-alive/662811361",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kelly Marie"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:34.512Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/97/9a/55/979a5588-48de-41ca-8f16-f22d1a0305c6/mzaf_11790326246816087543.plus.aac.p.m4a",
+          "sha256": "31baca14a89a3f8a6fe38134989aa40494391737cdf10e3ceeeabb6baf11028e",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7c0e1251b2182b4f35f0be39aad39a3668829e433bc5cfd3faed1944380fac5e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2868336740134176,
+          "checkedAt": "2026-12-18T05:05:34.512Z",
+          "recordingId": "apple_music:662811365",
+          "artist": "Kelly Marie",
+          "song": "Born to Be Alive",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/97/9a/55/979a5588-48de-41ca-8f16-f22d1a0305c6/mzaf_11790326246816087543.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "78d842b54b68b722612bd493c0cee28d9bb5bb9c232322fd3047830df262ef62",
+          "playbackRate": 3
+        },
+        "metadataSha256": "ef0da46fe0bc3511b6da7832197421a224dacb3b02d967805a53ebbd446f057c"
+      }
+    },
+    {
+      "row": {
+        "style": "hi_nrg",
+        "artist": "Dee Dee Martin",
+        "song": "Save Yourself for Me",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/f0/2a/e1/f02ae1d4-0b0b-103a-f5e6-d44f3935dffa/mzaf_6271800728253224263.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/3f/6f/8b/3f6f8bf4-55b6-319e-4834-79147c21a39c/888002639301.jpg/600x600bb.jpg",
+        "release_date": "2013-06-17",
+        "duration_sec": "200.0",
+        "artist_genre": "hi nrg",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/save-yourself-for-me/662811361",
+        "source_url": "https://music.apple.com/us/album/save-yourself-for-me/662811361?i=662811520&uo=4",
+        "recording_id": "apple_music:662811520",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hi_nrg",
+        "artist": "Dee Dee Martin",
+        "song": "Save Yourself for Me",
+        "recordingUrl": "https://music.apple.com/us/album/save-yourself-for-me/662811361?i=662811520&uo=4",
+        "recordingId": "apple_music:662811520",
+        "provider": "apple_music",
+        "appleTrackId": "662811520",
+        "releaseTitle": "Definitive Hi-Nrg: 80's Passion Classics",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/f0/2a/e1/f02ae1d4-0b0b-103a-f5e6-d44f3935dffa/mzaf_6271800728253224263.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/save-yourself-for-me/662811361",
+        "evidenceLabel": "Apple Music · Definitive Hi-Nrg: 80's Passion Classics",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "662811361",
+        "appleArtistId": "634542523",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/save-yourself-for-me/662811361",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dee Dee Martin"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:34.617Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/f0/2a/e1/f02ae1d4-0b0b-103a-f5e6-d44f3935dffa/mzaf_6271800728253224263.plus.aac.p.m4a",
+          "sha256": "8b028620876fde948fc5730320cd06e438886389a13aad3bda6336a98f4adc54",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7c0e1251b2182b4f35f0be39aad39a3668829e433bc5cfd3faed1944380fac5e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3733522089961405,
+          "checkedAt": "2026-12-18T05:05:34.617Z",
+          "recordingId": "apple_music:662811520",
+          "artist": "Dee Dee Martin",
+          "song": "Save Yourself for Me",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/f0/2a/e1/f02ae1d4-0b0b-103a-f5e6-d44f3935dffa/mzaf_6271800728253224263.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0f7611273e678179ad9262ac2ab4caaaf8b1275b0ec5f4d146ed383a29834532",
+          "playbackRate": 3
+        },
+        "metadataSha256": "ef0da46fe0bc3511b6da7832197421a224dacb3b02d967805a53ebbd446f057c"
       }
     }
   ],

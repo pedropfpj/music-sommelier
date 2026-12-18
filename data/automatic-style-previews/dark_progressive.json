@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "dark_progressive",
-  "checkedAt": "2026-12-18T03:21:59.194Z",
+  "checkedAt": "2026-12-18T05:06:52.471Z",
   "records": [
     {
       "row": {
@@ -4861,6 +4861,2610 @@
         "anchorRecordingId": "apple_music:553353584",
         "anchorArtistName": "Merkaba",
         "anchorTrackName": "Primal Earthly Pledge"
+      }
+    },
+    {
+      "row": {
+        "style": "dark_progressive",
+        "artist": "Ryanosaurus",
+        "song": "Creeper",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/23/1a/83/231a83f7-ac58-3608-1339-373937e7b284/mzaf_12046244705426021376.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/19/a6/b9/19a6b9d2-d859-91e3-89cb-c577312dd122/889326414445_Cover.jpg/600x600bb.jpg",
+        "release_date": "2015-11-09",
+        "duration_sec": "504.964",
+        "artist_genre": "dark progressive",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/irritum-collectivus-feat-san-tac-electrypnose-phsiris/1048323202?i=1048323203&uo=4",
+        "source_url": "https://music.apple.com/gb/album/creeper/1048323202?i=1048323204&uo=4",
+        "recording_id": "apple_music:1048323204",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_progressive",
+        "artist": "Ryanosaurus",
+        "song": "Creeper",
+        "recordingUrl": "https://music.apple.com/gb/album/creeper/1048323202?i=1048323204&uo=4",
+        "recordingId": "apple_music:1048323204",
+        "provider": "apple_music",
+        "appleTrackId": "1048323204",
+        "releaseTitle": "Create Relate",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/23/1a/83/231a83f7-ac58-3608-1339-373937e7b284/mzaf_12046244705426021376.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/irritum-collectivus-feat-san-tac-electrypnose-phsiris/1048323202?i=1048323203&uo=4",
+        "evidenceLabel": "Create Relate",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1048323202",
+        "appleArtistId": "656384984",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/creeper/1048323202",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ryanosaurus"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:38.357Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/23/1a/83/231a83f7-ac58-3608-1339-373937e7b284/mzaf_12046244705426021376.plus.aac.p.m4a",
+          "sha256": "4750e9178b84a0a833259429ee04c4be1b6790075ef73df54dc32c1efd9d7be2",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "98ed62310c3a5479e23045b2d47fc3b52a67a4af3ce3a689ef1460b1892ab78c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3153881899950726,
+          "checkedAt": "2026-12-18T04:58:38.357Z",
+          "recordingId": "apple_music:1048323204",
+          "artist": "Ryanosaurus",
+          "song": "Creeper",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/23/1a/83/231a83f7-ac58-3608-1339-373937e7b284/mzaf_12046244705426021376.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0b6277e5894be9fdd1488e1d31fc2ff7b22582df101164ebd550c9b340034a7a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "5aaf7288668835cc0e72a35214e31bd09fc64d304a07124debef03607a4d3f32",
+        "anchorRecordingId": "apple_music:1048323203",
+        "anchorArtistName": "Ryanosaurus",
+        "anchorTrackName": "Irritum Collectivus"
+      }
+    },
+    {
+      "row": {
+        "style": "dark_progressive",
+        "artist": "Ryanosaurus",
+        "song": "Being",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ad/4f/1a/ad4f1a6f-7eb5-5495-17a1-b777e9632da1/mzaf_14657327108479674846.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/19/a6/b9/19a6b9d2-d859-91e3-89cb-c577312dd122/889326414445_Cover.jpg/600x600bb.jpg",
+        "release_date": "2015-11-09",
+        "duration_sec": "462.734",
+        "artist_genre": "dark progressive",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/irritum-collectivus-feat-san-tac-electrypnose-phsiris/1048323202?i=1048323203&uo=4",
+        "source_url": "https://music.apple.com/gb/album/being/1048323202?i=1048323208&uo=4",
+        "recording_id": "apple_music:1048323208",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_progressive",
+        "artist": "Ryanosaurus",
+        "song": "Being",
+        "recordingUrl": "https://music.apple.com/gb/album/being/1048323202?i=1048323208&uo=4",
+        "recordingId": "apple_music:1048323208",
+        "provider": "apple_music",
+        "appleTrackId": "1048323208",
+        "releaseTitle": "Create Relate",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ad/4f/1a/ad4f1a6f-7eb5-5495-17a1-b777e9632da1/mzaf_14657327108479674846.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/irritum-collectivus-feat-san-tac-electrypnose-phsiris/1048323202?i=1048323203&uo=4",
+        "evidenceLabel": "Create Relate",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1048323202",
+        "appleArtistId": "656384984",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/being/1048323202",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ryanosaurus"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:02:54.776Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ad/4f/1a/ad4f1a6f-7eb5-5495-17a1-b777e9632da1/mzaf_14657327108479674846.plus.aac.p.m4a",
+          "sha256": "d447672b5b424856390bd219d65bb4c75b17c582abb83843ffceeee9c7e3cb09",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "98ed62310c3a5479e23045b2d47fc3b52a67a4af3ce3a689ef1460b1892ab78c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2887011349957485,
+          "checkedAt": "2026-12-18T05:02:54.776Z",
+          "recordingId": "apple_music:1048323208",
+          "artist": "Ryanosaurus",
+          "song": "Being",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ad/4f/1a/ad4f1a6f-7eb5-5495-17a1-b777e9632da1/mzaf_14657327108479674846.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9c4bc1645c261b9c4b20ed7a141ddeb06705fec3c9f21ec094ff98567cb20478",
+          "playbackRate": 3
+        },
+        "metadataSha256": "5aaf7288668835cc0e72a35214e31bd09fc64d304a07124debef03607a4d3f32",
+        "anchorRecordingId": "apple_music:1048323203",
+        "anchorArtistName": "Ryanosaurus",
+        "anchorTrackName": "Irritum Collectivus"
+      }
+    },
+    {
+      "row": {
+        "style": "dark_progressive",
+        "artist": "Grouch",
+        "song": "World of the Future",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6e/87/4d/6e874d27-9cc3-f35f-c677-0eef3c613c1b/mzaf_4391763219324484122.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/01/78/f4/0178f447-6dbd-9460-d7d7-674235b69391/722589405204_Cover.jpg/600x600bb.jpg",
+        "release_date": "2016-06-27",
+        "duration_sec": "527.665",
+        "artist_genre": "dark progressive",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/orientation-station/1126563383?i=1126563585&uo=4",
+        "source_url": "https://music.apple.com/gb/album/world-of-the-future/1126563383?i=1126563589&uo=4",
+        "recording_id": "apple_music:1126563589",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_progressive",
+        "artist": "Grouch",
+        "song": "World of the Future",
+        "recordingUrl": "https://music.apple.com/gb/album/world-of-the-future/1126563383?i=1126563589&uo=4",
+        "recordingId": "apple_music:1126563589",
+        "provider": "apple_music",
+        "appleTrackId": "1126563589",
+        "releaseTitle": "Corpus Callosum",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6e/87/4d/6e874d27-9cc3-f35f-c677-0eef3c613c1b/mzaf_4391763219324484122.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/orientation-station/1126563383?i=1126563585&uo=4",
+        "evidenceLabel": "Corpus Callosum",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1126563383",
+        "appleArtistId": "5894247",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/world-of-the-future/1126563383",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Grouch"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:06:49.188Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6e/87/4d/6e874d27-9cc3-f35f-c677-0eef3c613c1b/mzaf_4391763219324484122.plus.aac.p.m4a",
+          "sha256": "ff099a452c0304ee4cb9251767fa55027505bbda8359634f6ebb03ad5d06e058",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2e47eea6a5157194cfc9aa0640b661aec24e7c6d144305ade9537fdb5b98ecb5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.417744421005213,
+          "checkedAt": "2026-12-18T05:06:49.188Z",
+          "recordingId": "apple_music:1126563589",
+          "artist": "Grouch",
+          "song": "World of the Future",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6e/87/4d/6e874d27-9cc3-f35f-c677-0eef3c613c1b/mzaf_4391763219324484122.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3aaeaf9540e4671854189b432d6c438009b22e98f965f93bc4fe7c5dd5cc59a7",
+          "playbackRate": 3
+        },
+        "metadataSha256": "81567f45837bbdb22d99534ab350d5d686a137093e142ef78f5379708bd01454",
+        "anchorRecordingId": "apple_music:1126563585",
+        "anchorArtistName": "Grouch",
+        "anchorTrackName": "Orientation Station"
+      }
+    },
+    {
+      "row": {
+        "style": "dark_progressive",
+        "artist": "Sumiruna",
+        "song": "Entrenched",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/4e/b8/87/4eb8874a-b542-12f2-959f-bc799f5a8998/mzaf_10828588625184153906.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/89/ca/90/89ca90dc-a170-06f2-719a-26fba10586fc/192641397332_Cover.jpg/600x600bb.jpg",
+        "release_date": "2019-11-28",
+        "duration_sec": "447.429",
+        "artist_genre": "dark progressive",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/conexion/1487278159?i=1487278161&uo=4",
+        "source_url": "https://music.apple.com/gb/album/entrenched/1487278159?i=1487278392&uo=4",
+        "recording_id": "apple_music:1487278392",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_progressive",
+        "artist": "Sumiruna",
+        "song": "Entrenched",
+        "recordingUrl": "https://music.apple.com/gb/album/entrenched/1487278159?i=1487278392&uo=4",
+        "recordingId": "apple_music:1487278392",
+        "provider": "apple_music",
+        "appleTrackId": "1487278392",
+        "releaseTitle": "Conexion",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/4e/b8/87/4eb8874a-b542-12f2-959f-bc799f5a8998/mzaf_10828588625184153906.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/conexion/1487278159?i=1487278161&uo=4",
+        "evidenceLabel": "Conexion",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1487278159",
+        "appleArtistId": "946324116",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/entrenched/1487278159",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sumiruna"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:02:54.698Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/4e/b8/87/4eb8874a-b542-12f2-959f-bc799f5a8998/mzaf_10828588625184153906.plus.aac.p.m4a",
+          "sha256": "a342d82dfa0e912dcb1d0c918c19b7510953380bc561cd1ef60e8afb29b08d4c",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ef0e3e57970394aa18e891e240fd0d880af56608bd304b64a02376afe655d524",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.303134546010467,
+          "checkedAt": "2026-12-18T05:02:54.698Z",
+          "recordingId": "apple_music:1487278392",
+          "artist": "Sumiruna",
+          "song": "Entrenched",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/4e/b8/87/4eb8874a-b542-12f2-959f-bc799f5a8998/mzaf_10828588625184153906.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "01a7a69a878e475e5df76238b2032147f45950414f7f3b41baafa6ba2e1a05ac",
+          "playbackRate": 3
+        },
+        "metadataSha256": "81567f45837bbdb22d99534ab350d5d686a137093e142ef78f5379708bd01454",
+        "anchorRecordingId": "apple_music:1487278161",
+        "anchorArtistName": "Sumiruna",
+        "anchorTrackName": "Conexion"
+      }
+    },
+    {
+      "row": {
+        "style": "dark_progressive",
+        "artist": "Hellquist",
+        "song": "Intensitivity 2.0",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c2/ce/d3/c2ced383-073a-4952-1774-861f69bd9c69/mzaf_379383891776926942.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/f0/84/8c/f0848caa-dcd0-de8f-c743-74fff92687b6/192641590900_Cover.jpg/600x600bb.jpg",
+        "release_date": "2020-12-10",
+        "duration_sec": "510.0",
+        "artist_genre": "dark progressive",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/tuporto/1538082628?i=1538083146&uo=4",
+        "source_url": "https://music.apple.com/us/album/intensitivity-2-0/1538082628?i=1538082630&uo=4",
+        "recording_id": "apple_music:1538082630",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_progressive",
+        "artist": "Hellquist",
+        "song": "Intensitivity 2.0",
+        "recordingUrl": "https://music.apple.com/us/album/intensitivity-2-0/1538082628?i=1538082630&uo=4",
+        "recordingId": "apple_music:1538082630",
+        "provider": "apple_music",
+        "appleTrackId": "1538082630",
+        "releaseTitle": "Rigged",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c2/ce/d3/c2ced383-073a-4952-1774-861f69bd9c69/mzaf_379383891776926942.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/tuporto/1538082628?i=1538083146&uo=4",
+        "evidenceLabel": "Rigged",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1538082628",
+        "appleArtistId": "280175774",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/intensitivity-2-0/1538082628",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Hellquist"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:02:49.610Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c2/ce/d3/c2ced383-073a-4952-1774-861f69bd9c69/mzaf_379383891776926942.plus.aac.p.m4a",
+          "sha256": "b9bcb5eea88471711043fc5b02f174d6c2a10d0d45b7ef211fb36d43cf594458",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "898f9df1841485dc7f1f3c23a08a9f3333d2b14822ccdabfd596c7f16db07263",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1568385070159164,
+          "checkedAt": "2026-12-18T05:02:49.610Z",
+          "recordingId": "apple_music:1538082630",
+          "artist": "Hellquist",
+          "song": "Intensitivity 2.0",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c2/ce/d3/c2ced383-073a-4952-1774-861f69bd9c69/mzaf_379383891776926942.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7ba1b90026c73b675c77f43fcea7daec74b7aca30f23f397acd386dcfc3dd7b7",
+          "playbackRate": 3
+        },
+        "metadataSha256": "3a38bff82db54645b597fcaed2fb163dc94d8107c1695722c9636280af655396",
+        "anchorRecordingId": "apple_music:1538083146",
+        "anchorArtistName": "Hellquist",
+        "anchorTrackName": "Tuporto"
+      }
+    },
+    {
+      "row": {
+        "style": "dark_progressive",
+        "artist": "Sumiruna",
+        "song": "Intrepid",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/6f/ef/07/6fef0769-35bb-6b8d-045c-36678a015550/mzaf_17607126329387656060.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/0b/44/c6/0b44c627-c022-09d0-8b64-2c2d41fb5cb5/192641784743_Cover.jpg/600x600bb.jpg",
+        "release_date": "2021-08-12",
+        "duration_sec": "403.478",
+        "artist_genre": "dark progressive",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/engulfed/1577605517?i=1577605534&uo=4",
+        "source_url": "https://music.apple.com/us/album/intrepid/1577605517?i=1577605899&uo=4",
+        "recording_id": "apple_music:1577605899",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_progressive",
+        "artist": "Sumiruna",
+        "song": "Intrepid",
+        "recordingUrl": "https://music.apple.com/us/album/intrepid/1577605517?i=1577605899&uo=4",
+        "recordingId": "apple_music:1577605899",
+        "provider": "apple_music",
+        "appleTrackId": "1577605899",
+        "releaseTitle": "Intrepid",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/6f/ef/07/6fef0769-35bb-6b8d-045c-36678a015550/mzaf_17607126329387656060.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/engulfed/1577605517?i=1577605534&uo=4",
+        "evidenceLabel": "Intrepid",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1577605517",
+        "appleArtistId": "946324116",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/intrepid/1577605517",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sumiruna"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:40.742Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/6f/ef/07/6fef0769-35bb-6b8d-045c-36678a015550/mzaf_17607126329387656060.plus.aac.p.m4a",
+          "sha256": "2b66da682df078176fa0870fe165b836ee2b41a30a1eebec1f04611d0491d7d1",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "cf96a10c584b1734679e19f73cb6392b34633a7e12172e1feffdb14fbe11c335",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.316345457002289,
+          "checkedAt": "2026-12-18T04:58:40.742Z",
+          "recordingId": "apple_music:1577605899",
+          "artist": "Sumiruna",
+          "song": "Intrepid",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/6f/ef/07/6fef0769-35bb-6b8d-045c-36678a015550/mzaf_17607126329387656060.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "39432f814f8bf855cde59ac97f0e809cdadf83e17d411d88c0cff0f6d7299047",
+          "playbackRate": 3
+        },
+        "metadataSha256": "53a23ccead488c762953a791c0ca58d7d9577506be04d54d444e16a1e452cc18",
+        "anchorRecordingId": "apple_music:1577605534",
+        "anchorArtistName": "Sumiruna",
+        "anchorTrackName": "Engulfed"
+      }
+    },
+    {
+      "row": {
+        "style": "dark_progressive",
+        "artist": "Grouch",
+        "song": "Masa Karas",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/d4/11/05/d411052e-038d-bf82-e79a-9de1447ad1bc/mzaf_15072521419010587955.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/61/4e/7f/614e7f81-a361-b544-7e1e-8a80a2974d7c/artwork.jpg/600x600bb.jpg",
+        "release_date": "2011-02-18",
+        "duration_sec": "383.96",
+        "artist_genre": "dark progressive",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/monster/1627109040?i=1627109109&uo=4",
+        "source_url": "https://music.apple.com/gb/album/masa-karas/1627109040?i=1627109043&uo=4",
+        "recording_id": "apple_music:1627109043",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_progressive",
+        "artist": "Grouch",
+        "song": "Masa Karas",
+        "recordingUrl": "https://music.apple.com/gb/album/masa-karas/1627109040?i=1627109043&uo=4",
+        "recordingId": "apple_music:1627109043",
+        "provider": "apple_music",
+        "appleTrackId": "1627109043",
+        "releaseTitle": "Further",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/d4/11/05/d411052e-038d-bf82-e79a-9de1447ad1bc/mzaf_15072521419010587955.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/monster/1627109040?i=1627109109&uo=4",
+        "evidenceLabel": "Further",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1627109040",
+        "appleArtistId": "5894247",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/masa-karas/1627109040",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Grouch"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:33.302Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/d4/11/05/d411052e-038d-bf82-e79a-9de1447ad1bc/mzaf_15072521419010587955.plus.aac.p.m4a",
+          "sha256": "41f950c780fcb6740fbcca3e3dc2c665766302a6b49bac1b1b41571f6ac307e2",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c49a0b694c184301c9ad81183a61acbeee6c5c061114f49b00e107e3ccc151e7",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.252401634015747,
+          "checkedAt": "2026-12-18T04:58:33.302Z",
+          "recordingId": "apple_music:1627109043",
+          "artist": "Grouch",
+          "song": "Masa Karas",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/d4/11/05/d411052e-038d-bf82-e79a-9de1447ad1bc/mzaf_15072521419010587955.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1ef027461857ae803168e7b6db711b774246a1e4824341c60a0dc86b74b979a1",
+          "playbackRate": 3
+        },
+        "metadataSha256": "81567f45837bbdb22d99534ab350d5d686a137093e142ef78f5379708bd01454",
+        "anchorRecordingId": "apple_music:1627109109",
+        "anchorArtistName": "Grouch",
+        "anchorTrackName": "Monster"
+      }
+    },
+    {
+      "row": {
+        "style": "dark_progressive",
+        "artist": "Grouch",
+        "song": "Octophlange",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/dd/f0/0f/ddf00f5c-bd9a-9b81-f683-c147e7489be3/mzaf_3396577548431920274.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/61/4e/7f/614e7f81-a361-b544-7e1e-8a80a2974d7c/artwork.jpg/600x600bb.jpg",
+        "release_date": "2011-02-18",
+        "duration_sec": "489.347",
+        "artist_genre": "dark progressive",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/monster/1627109040?i=1627109109&uo=4",
+        "source_url": "https://music.apple.com/gb/album/octophlange/1627109040?i=1627109044&uo=4",
+        "recording_id": "apple_music:1627109044",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_progressive",
+        "artist": "Grouch",
+        "song": "Octophlange",
+        "recordingUrl": "https://music.apple.com/gb/album/octophlange/1627109040?i=1627109044&uo=4",
+        "recordingId": "apple_music:1627109044",
+        "provider": "apple_music",
+        "appleTrackId": "1627109044",
+        "releaseTitle": "Further",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/dd/f0/0f/ddf00f5c-bd9a-9b81-f683-c147e7489be3/mzaf_3396577548431920274.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/monster/1627109040?i=1627109109&uo=4",
+        "evidenceLabel": "Further",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1627109040",
+        "appleArtistId": "5894247",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/octophlange/1627109040",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Grouch"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:02:48.748Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/dd/f0/0f/ddf00f5c-bd9a-9b81-f683-c147e7489be3/mzaf_3396577548431920274.plus.aac.p.m4a",
+          "sha256": "b2737cbabf30d035433196cae8f0defc8d54d9ac63f0dbafcd316f429c4cdc0b",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c49a0b694c184301c9ad81183a61acbeee6c5c061114f49b00e107e3ccc151e7",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3430418739946512,
+          "checkedAt": "2026-12-18T05:02:48.748Z",
+          "recordingId": "apple_music:1627109044",
+          "artist": "Grouch",
+          "song": "Octophlange",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/dd/f0/0f/ddf00f5c-bd9a-9b81-f683-c147e7489be3/mzaf_3396577548431920274.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6d1baf8235128de7767c4c18a1c57e0374c3fb3c0752523715668612c089fd97",
+          "playbackRate": 3
+        },
+        "metadataSha256": "81567f45837bbdb22d99534ab350d5d686a137093e142ef78f5379708bd01454",
+        "anchorRecordingId": "apple_music:1627109109",
+        "anchorArtistName": "Grouch",
+        "anchorTrackName": "Monster"
+      }
+    },
+    {
+      "row": {
+        "style": "dark_progressive",
+        "artist": "Triforce",
+        "song": "Psyche",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/df/89/bf/df89bfd0-d495-97b6-0db8-8c64e8f99ab0/mzaf_1888089940821747557.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/d3/a7/65/d3a765f4-253d-4103-6260-13e996aea3e3/196922535352_Cover.jpg/600x600bb.jpg",
+        "release_date": "2023-08-31",
+        "duration_sec": "443.176",
+        "artist_genre": "dark progressive",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/elixir-field/1694499944?i=1694500511&uo=4",
+        "source_url": "https://music.apple.com/gb/album/psyche/1694499944?i=1694500505&uo=4",
+        "recording_id": "apple_music:1694500505",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_progressive",
+        "artist": "Triforce",
+        "song": "Psyche",
+        "recordingUrl": "https://music.apple.com/gb/album/psyche/1694499944?i=1694500505&uo=4",
+        "recordingId": "apple_music:1694500505",
+        "provider": "apple_music",
+        "appleTrackId": "1694500505",
+        "releaseTitle": "Arise",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/df/89/bf/df89bfd0-d495-97b6-0db8-8c64e8f99ab0/mzaf_1888089940821747557.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/elixir-field/1694499944?i=1694500511&uo=4",
+        "evidenceLabel": "Arise",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1694499944",
+        "appleArtistId": "1694487219",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/gb/album/psyche/1694499944",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Triforce"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:37.059Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/df/89/bf/df89bfd0-d495-97b6-0db8-8c64e8f99ab0/mzaf_1888089940821747557.plus.aac.p.m4a",
+          "sha256": "639b71fc77d7fe00cbb555efe1be3b89e4f0d392b2bb2a2b0dd28d903d92555c",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6dcb53f3e3a92c4b68325600f36e333ed12f31227fca86831c3832b7d9464853",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2455343080010524,
+          "checkedAt": "2026-12-18T04:58:37.059Z",
+          "recordingId": "apple_music:1694500505",
+          "artist": "Triforce",
+          "song": "Psyche",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/df/89/bf/df89bfd0-d495-97b6-0db8-8c64e8f99ab0/mzaf_1888089940821747557.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8e76c798ade96c46db6a07df4cfac227aee7211548f945c710e1732171732292",
+          "playbackRate": 3
+        },
+        "metadataSha256": "99887c487e4efd5ce3e595580881fa9ab9402d16f18214ce8a246309aced94ed",
+        "anchorRecordingId": "apple_music:1694500511",
+        "anchorArtistName": "Triforce",
+        "anchorTrackName": "Elixir Field"
+      }
+    },
+    {
+      "row": {
+        "style": "dark_progressive",
+        "artist": "Triforce",
+        "song": "Absorption",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/6b/78/3b/6b783b73-7fb5-9e9c-ccfd-ada54bbe99ea/mzaf_11620250020469801023.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/d3/a7/65/d3a765f4-253d-4103-6260-13e996aea3e3/196922535352_Cover.jpg/600x600bb.jpg",
+        "release_date": "2023-08-31",
+        "duration_sec": "438.248",
+        "artist_genre": "dark progressive",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/elixir-field/1694499944?i=1694500511&uo=4",
+        "source_url": "https://music.apple.com/gb/album/absorption/1694499944?i=1694500816&uo=4",
+        "recording_id": "apple_music:1694500816",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_progressive",
+        "artist": "Triforce",
+        "song": "Absorption",
+        "recordingUrl": "https://music.apple.com/gb/album/absorption/1694499944?i=1694500816&uo=4",
+        "recordingId": "apple_music:1694500816",
+        "provider": "apple_music",
+        "appleTrackId": "1694500816",
+        "releaseTitle": "Arise",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/6b/78/3b/6b783b73-7fb5-9e9c-ccfd-ada54bbe99ea/mzaf_11620250020469801023.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/elixir-field/1694499944?i=1694500511&uo=4",
+        "evidenceLabel": "Arise",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1694499944",
+        "appleArtistId": "1694487219",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/gb/album/absorption/1694499944",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Triforce"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:02:52.040Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/6b/78/3b/6b783b73-7fb5-9e9c-ccfd-ada54bbe99ea/mzaf_11620250020469801023.plus.aac.p.m4a",
+          "sha256": "97ce99d97d7295eeca94cb2c90e1c4025d4df9cd3ea142c315d583be1c5f42a1",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6dcb53f3e3a92c4b68325600f36e333ed12f31227fca86831c3832b7d9464853",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.249912425995393,
+          "checkedAt": "2026-12-18T05:02:52.040Z",
+          "recordingId": "apple_music:1694500816",
+          "artist": "Triforce",
+          "song": "Absorption",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/6b/78/3b/6b783b73-7fb5-9e9c-ccfd-ada54bbe99ea/mzaf_11620250020469801023.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b3398f1d35aa644e719d8b43f7bba497aa616782091b0108841da595ca7ec473",
+          "playbackRate": 3
+        },
+        "metadataSha256": "99887c487e4efd5ce3e595580881fa9ab9402d16f18214ce8a246309aced94ed",
+        "anchorRecordingId": "apple_music:1694500511",
+        "anchorArtistName": "Triforce",
+        "anchorTrackName": "Elixir Field"
+      }
+    },
+    {
+      "row": {
+        "style": "dark_progressive",
+        "artist": "Kromagon",
+        "song": "Hexed",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/28/90/5b/28905b74-ae33-5b32-f9ee-57aee5159510/mzaf_9003112791523299415.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/52/8d/69528da4-1c91-0ddb-364c-9bb64aaae567/196922999468_Cover.jpg/600x600bb.jpg",
+        "release_date": "2024-06-06",
+        "duration_sec": "639.5",
+        "artist_genre": "dark progressive",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/the-dark-descent/1748764299?i=1748764624&uo=4",
+        "source_url": "https://music.apple.com/gb/album/hexed/1748764299?i=1748764636&uo=4",
+        "recording_id": "apple_music:1748764636",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_progressive",
+        "artist": "Kromagon",
+        "song": "Hexed",
+        "recordingUrl": "https://music.apple.com/gb/album/hexed/1748764299?i=1748764636&uo=4",
+        "recordingId": "apple_music:1748764636",
+        "provider": "apple_music",
+        "appleTrackId": "1748764636",
+        "releaseTitle": "Kult of the Black Moon",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/28/90/5b/28905b74-ae33-5b32-f9ee-57aee5159510/mzaf_9003112791523299415.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/the-dark-descent/1748764299?i=1748764624&uo=4",
+        "evidenceLabel": "Kult of the Black Moon",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1748764299",
+        "appleArtistId": "597490592",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/hexed/1748764299",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kromagon"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:34.836Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/28/90/5b/28905b74-ae33-5b32-f9ee-57aee5159510/mzaf_9003112791523299415.plus.aac.p.m4a",
+          "sha256": "5601ccd04e0c011b4c33c03fb46e784595ca75872fa1aedea76397c2327ad19b",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4cf37998b52f5b056828786b97d9af2b253c5a778215042df1dfabebe300f6bb",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2320847549949208,
+          "checkedAt": "2026-12-18T04:58:34.836Z",
+          "recordingId": "apple_music:1748764636",
+          "artist": "Kromagon",
+          "song": "Hexed",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/28/90/5b/28905b74-ae33-5b32-f9ee-57aee5159510/mzaf_9003112791523299415.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3006705765e96c75061c79121777cac3471e81b9b83ddd291915d8de4dd6fd1d",
+          "playbackRate": 3
+        },
+        "metadataSha256": "81567f45837bbdb22d99534ab350d5d686a137093e142ef78f5379708bd01454",
+        "anchorRecordingId": "apple_music:1748764624",
+        "anchorArtistName": "Kromagon",
+        "anchorTrackName": "The Dark Descent"
+      }
+    },
+    {
+      "row": {
+        "style": "dark_progressive",
+        "artist": "Kromagon",
+        "song": "Black Holes Colliding",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/79/55/e1/7955e1dc-2168-d9a4-5714-4e2bba7b5d57/mzaf_14424447140365557340.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/52/8d/69528da4-1c91-0ddb-364c-9bb64aaae567/196922999468_Cover.jpg/600x600bb.jpg",
+        "release_date": "2024-06-06",
+        "duration_sec": "520.046",
+        "artist_genre": "dark progressive",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/the-dark-descent/1748764299?i=1748764624&uo=4",
+        "source_url": "https://music.apple.com/gb/album/black-holes-colliding/1748764299?i=1748764856&uo=4",
+        "recording_id": "apple_music:1748764856",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_progressive",
+        "artist": "Kromagon",
+        "song": "Black Holes Colliding",
+        "recordingUrl": "https://music.apple.com/gb/album/black-holes-colliding/1748764299?i=1748764856&uo=4",
+        "recordingId": "apple_music:1748764856",
+        "provider": "apple_music",
+        "appleTrackId": "1748764856",
+        "releaseTitle": "Kult of the Black Moon",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/79/55/e1/7955e1dc-2168-d9a4-5714-4e2bba7b5d57/mzaf_14424447140365557340.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/the-dark-descent/1748764299?i=1748764624&uo=4",
+        "evidenceLabel": "Kult of the Black Moon",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1748764299",
+        "appleArtistId": "597490592",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/black-holes-colliding/1748764299",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kromagon"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:02:51.342Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/79/55/e1/7955e1dc-2168-d9a4-5714-4e2bba7b5d57/mzaf_14424447140365557340.plus.aac.p.m4a",
+          "sha256": "6b6e25fafebce571a36d9f2ff5ea92263be584e53767192e400046ea358af0f3",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4cf37998b52f5b056828786b97d9af2b253c5a778215042df1dfabebe300f6bb",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2935838620025892,
+          "checkedAt": "2026-12-18T05:02:51.342Z",
+          "recordingId": "apple_music:1748764856",
+          "artist": "Kromagon",
+          "song": "Black Holes Colliding",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/79/55/e1/7955e1dc-2168-d9a4-5714-4e2bba7b5d57/mzaf_14424447140365557340.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6e40ae6a6e76d79547bd9ac31cce44a60f0d69d681cfc9352b549c7a7abadbb8",
+          "playbackRate": 3
+        },
+        "metadataSha256": "81567f45837bbdb22d99534ab350d5d686a137093e142ef78f5379708bd01454",
+        "anchorRecordingId": "apple_music:1748764624",
+        "anchorArtistName": "Kromagon",
+        "anchorTrackName": "The Dark Descent"
+      }
+    },
+    {
+      "row": {
+        "style": "dark_progressive",
+        "artist": "Kromagon",
+        "song": "Kosmic Order Eradicated",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ed/60/1f/ed601ff1-f598-147f-80bd-f95db5dda379/mzaf_8519801743717101943.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/52/8d/69528da4-1c91-0ddb-364c-9bb64aaae567/196922999468_Cover.jpg/600x600bb.jpg",
+        "release_date": "2024-06-06",
+        "duration_sec": "557.349",
+        "artist_genre": "dark progressive",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/the-dark-descent/1748764299?i=1748764624&uo=4",
+        "source_url": "https://music.apple.com/gb/album/kosmic-order-eradicated/1748764299?i=1748764940&uo=4",
+        "recording_id": "apple_music:1748764940",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_progressive",
+        "artist": "Kromagon",
+        "song": "Kosmic Order Eradicated",
+        "recordingUrl": "https://music.apple.com/gb/album/kosmic-order-eradicated/1748764299?i=1748764940&uo=4",
+        "recordingId": "apple_music:1748764940",
+        "provider": "apple_music",
+        "appleTrackId": "1748764940",
+        "releaseTitle": "Kult of the Black Moon",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ed/60/1f/ed601ff1-f598-147f-80bd-f95db5dda379/mzaf_8519801743717101943.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/the-dark-descent/1748764299?i=1748764624&uo=4",
+        "evidenceLabel": "Kult of the Black Moon",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1748764299",
+        "appleArtistId": "597490592",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/kosmic-order-eradicated/1748764299",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kromagon"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:06:49.743Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ed/60/1f/ed601ff1-f598-147f-80bd-f95db5dda379/mzaf_8519801743717101943.plus.aac.p.m4a",
+          "sha256": "77551a3fe1fc7b806e49e46d2c5b670cb1de38b82f6eb247e09bf1ad1dd1cfe4",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4cf37998b52f5b056828786b97d9af2b253c5a778215042df1dfabebe300f6bb",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.150733851981238,
+          "checkedAt": "2026-12-18T05:06:49.743Z",
+          "recordingId": "apple_music:1748764940",
+          "artist": "Kromagon",
+          "song": "Kosmic Order Eradicated",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ed/60/1f/ed601ff1-f598-147f-80bd-f95db5dda379/mzaf_8519801743717101943.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "edf243655fff097e8ecda3ba63b7dba31a5461d4c01fb46b02e8ae3ef713e47a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "81567f45837bbdb22d99534ab350d5d686a137093e142ef78f5379708bd01454",
+        "anchorRecordingId": "apple_music:1748764624",
+        "anchorArtistName": "Kromagon",
+        "anchorTrackName": "The Dark Descent"
+      }
+    },
+    {
+      "row": {
+        "style": "dark_progressive",
+        "artist": "SourOne",
+        "song": "Hopf Vibration",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/76/51/7c/76517c6b-9fa3-c579-652a-654e1c7951eb/mzaf_2423325788315038710.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a5/a4/e0/a5a4e08b-50c4-7518-6270-c2564d2a7566/198704110580_Cover.jpg/600x600bb.jpg",
+        "release_date": "2024-09-12",
+        "duration_sec": "645.455",
+        "artist_genre": "dark progressive",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/songbird/1763212393?i=1763212646&uo=4",
+        "source_url": "https://music.apple.com/gb/album/hopf-vibration/1763212393?i=1763212657&uo=4",
+        "recording_id": "apple_music:1763212657",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_progressive",
+        "artist": "SourOne",
+        "song": "Hopf Vibration",
+        "recordingUrl": "https://music.apple.com/gb/album/hopf-vibration/1763212393?i=1763212657&uo=4",
+        "recordingId": "apple_music:1763212657",
+        "provider": "apple_music",
+        "appleTrackId": "1763212657",
+        "releaseTitle": "Reuptake",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/76/51/7c/76517c6b-9fa3-c579-652a-654e1c7951eb/mzaf_2423325788315038710.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/songbird/1763212393?i=1763212646&uo=4",
+        "evidenceLabel": "Reuptake",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1763212393",
+        "appleArtistId": "357052726",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/hopf-vibration/1763212393",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "SourOne"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:37.684Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/76/51/7c/76517c6b-9fa3-c579-652a-654e1c7951eb/mzaf_2423325788315038710.plus.aac.p.m4a",
+          "sha256": "8b76f91c1f9f519fb44881cee9d7f117017a73f06b002b9ecfb3db498aab20a4",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "11f75b1622b7785a443d9d1d2876c9a02205ad1d1eb235c985df5dbfa0887acc",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.10550102398313,
+          "checkedAt": "2026-12-18T04:58:37.684Z",
+          "recordingId": "apple_music:1763212657",
+          "artist": "SourOne",
+          "song": "Hopf Vibration",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/76/51/7c/76517c6b-9fa3-c579-652a-654e1c7951eb/mzaf_2423325788315038710.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "90d1bba1d62084485148fbd6f347005b3d9201b6c5fd14317251b9de403b4cf8",
+          "playbackRate": 3
+        },
+        "metadataSha256": "ec60e83bb309c9375078d25f9054e01d220533144e1a9b7013c99b56da1dde4a",
+        "anchorRecordingId": "apple_music:1763212646",
+        "anchorArtistName": "SourOne",
+        "anchorTrackName": "Songbird"
+      }
+    },
+    {
+      "row": {
+        "style": "dark_progressive",
+        "artist": "SourOne",
+        "song": "Paradigm Shift",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/aa/f7/c5/aaf7c577-7742-b7d7-b46c-75dcc7161817/mzaf_5204760919018474935.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e1/8a/b6/e18ab6fc-0b84-104a-513c-f7b2f7f01c39/198704768712_Cover.jpg/600x600bb.jpg",
+        "release_date": "2025-10-23",
+        "duration_sec": "614.681",
+        "artist_genre": "dark progressive",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/vague-answer/1843889657?i=1843889658&uo=4",
+        "source_url": "https://music.apple.com/gb/album/paradigm-shift/1843889657?i=1843889659&uo=4",
+        "recording_id": "apple_music:1843889659",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_progressive",
+        "artist": "SourOne",
+        "song": "Paradigm Shift",
+        "recordingUrl": "https://music.apple.com/gb/album/paradigm-shift/1843889657?i=1843889659&uo=4",
+        "recordingId": "apple_music:1843889659",
+        "provider": "apple_music",
+        "appleTrackId": "1843889659",
+        "releaseTitle": "Equilibrium",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/aa/f7/c5/aaf7c577-7742-b7d7-b46c-75dcc7161817/mzaf_5204760919018474935.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/vague-answer/1843889657?i=1843889658&uo=4",
+        "evidenceLabel": "Equilibrium",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1843889657",
+        "appleArtistId": "357052726",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/paradigm-shift/1843889657",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "SourOne"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:02:51.953Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/aa/f7/c5/aaf7c577-7742-b7d7-b46c-75dcc7161817/mzaf_5204760919018474935.plus.aac.p.m4a",
+          "sha256": "130f753e553b92062bb3bac6d468fe95d47ae210be30e39fb02a4145a045c153",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "10fb627d0d7640b7539aa48bb0ca031b0e88ced9e5d7e0c819bfe78c148be9ac",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.249655478017234,
+          "checkedAt": "2026-12-18T05:02:51.953Z",
+          "recordingId": "apple_music:1843889659",
+          "artist": "SourOne",
+          "song": "Paradigm Shift",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/aa/f7/c5/aaf7c577-7742-b7d7-b46c-75dcc7161817/mzaf_5204760919018474935.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "aef24e5973c8096e3e67c07e1ed774d4c3b157f35dd74ef2fadb57f9b6ce1719",
+          "playbackRate": 3
+        },
+        "metadataSha256": "ec60e83bb309c9375078d25f9054e01d220533144e1a9b7013c99b56da1dde4a",
+        "anchorRecordingId": "apple_music:1843889658",
+        "anchorArtistName": "SourOne",
+        "anchorTrackName": "Vague Answer"
+      }
+    },
+    {
+      "row": {
+        "style": "dark_progressive",
+        "artist": "Hybrid",
+        "song": "Reactant",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bf/1b/5e/bf1b5e90-91cb-6324-0b67-1b05374b711d/mzaf_12957897283661770425.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0f/2b/41/0f2b410c-cc3b-71a6-2b16-63289087ccaa/198704974137_Cover.jpg/600x600bb.jpg",
+        "release_date": "2026-02-18",
+        "duration_sec": "409.209",
+        "artist_genre": "dark progressive",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/bottom-floor/1872402194?i=1872402196&uo=4",
+        "source_url": "https://music.apple.com/us/album/reactant/1872402194?i=1872402202&uo=4",
+        "recording_id": "apple_music:1872402202",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_progressive",
+        "artist": "Hybrid",
+        "song": "Reactant",
+        "recordingUrl": "https://music.apple.com/us/album/reactant/1872402194?i=1872402202&uo=4",
+        "recordingId": "apple_music:1872402202",
+        "provider": "apple_music",
+        "appleTrackId": "1872402202",
+        "releaseTitle": "Abstractions - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bf/1b/5e/bf1b5e90-91cb-6324-0b67-1b05374b711d/mzaf_12957897283661770425.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/bottom-floor/1872402194?i=1872402196&uo=4",
+        "evidenceLabel": "Abstractions - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1872402194",
+        "appleArtistId": "1720793737",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/reactant/1872402194",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Hybrid"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:39.187Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bf/1b/5e/bf1b5e90-91cb-6324-0b67-1b05374b711d/mzaf_12957897283661770425.plus.aac.p.m4a",
+          "sha256": "32ad4178f8368e54f14a396c7a3b50c9fd07fbe562ada716f277e2f1db41bd98",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8a1fd49bf917dc3358a4a1dee1da5d3317c3adf0a2a16280ba512c8fa99f75f6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2560222500010756,
+          "checkedAt": "2026-12-18T04:58:39.187Z",
+          "recordingId": "apple_music:1872402202",
+          "artist": "Hybrid",
+          "song": "Reactant",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bf/1b/5e/bf1b5e90-91cb-6324-0b67-1b05374b711d/mzaf_12957897283661770425.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "97091b7bbb41a9f85f79ee5a63fb47746b6050bde34d3b796e65f4475c4a3305",
+          "playbackRate": 3
+        },
+        "metadataSha256": "05ef723c70c61eb55452f3c7f328d12242792f86c00ad3d664606a22d6e8a80c",
+        "anchorRecordingId": "apple_music:1872402196",
+        "anchorArtistName": "Hybrid",
+        "anchorTrackName": "Bottom Floor"
+      }
+    },
+    {
+      "row": {
+        "style": "dark_progressive",
+        "artist": "Hybrid",
+        "song": "Conduit",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5e/ad/1b/5ead1bcf-ef87-f4ad-93d7-b4c16d3bc6da/mzaf_3323810700865086965.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0f/2b/41/0f2b410c-cc3b-71a6-2b16-63289087ccaa/198704974137_Cover.jpg/600x600bb.jpg",
+        "release_date": "2026-02-18",
+        "duration_sec": "387.556",
+        "artist_genre": "dark progressive",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/bottom-floor/1872402194?i=1872402196&uo=4",
+        "source_url": "https://music.apple.com/us/album/conduit/1872402194?i=1872402204&uo=4",
+        "recording_id": "apple_music:1872402204",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_progressive",
+        "artist": "Hybrid",
+        "song": "Conduit",
+        "recordingUrl": "https://music.apple.com/us/album/conduit/1872402194?i=1872402204&uo=4",
+        "recordingId": "apple_music:1872402204",
+        "provider": "apple_music",
+        "appleTrackId": "1872402204",
+        "releaseTitle": "Abstractions - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5e/ad/1b/5ead1bcf-ef87-f4ad-93d7-b4c16d3bc6da/mzaf_3323810700865086965.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/bottom-floor/1872402194?i=1872402196&uo=4",
+        "evidenceLabel": "Abstractions - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1872402194",
+        "appleArtistId": "1720793737",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/conduit/1872402194",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Hybrid"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:02:52.566Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5e/ad/1b/5ead1bcf-ef87-f4ad-93d7-b4c16d3bc6da/mzaf_3323810700865086965.plus.aac.p.m4a",
+          "sha256": "024fdc31ec1a08e64b29c0996b54d90831e6ffdb85a0647cb2cbe984a630b9d8",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8a1fd49bf917dc3358a4a1dee1da5d3317c3adf0a2a16280ba512c8fa99f75f6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1792166819726666,
+          "checkedAt": "2026-12-18T05:02:52.566Z",
+          "recordingId": "apple_music:1872402204",
+          "artist": "Hybrid",
+          "song": "Conduit",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5e/ad/1b/5ead1bcf-ef87-f4ad-93d7-b4c16d3bc6da/mzaf_3323810700865086965.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a969c7b2411e71e29a6824cd53e92e2c90e3518732abd28ff626f75a5472f82c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "05ef723c70c61eb55452f3c7f328d12242792f86c00ad3d664606a22d6e8a80c",
+        "anchorRecordingId": "apple_music:1872402196",
+        "anchorArtistName": "Hybrid",
+        "anchorTrackName": "Bottom Floor"
+      }
+    },
+    {
+      "row": {
+        "style": "dark_progressive",
+        "artist": "Pspiralife",
+        "song": "Abyss",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/6f/2d/ad/6f2dad7e-dad9-eed5-f0f7-8f37c877b6af/mzaf_8849608359410757088.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/e5/69/41/mzi.kmbzggby.jpg/600x600bb.jpg",
+        "release_date": "2011-10-03",
+        "duration_sec": "646.504",
+        "artist_genre": "dark progressive",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/fraquadelic/463902990?i=463903030&uo=4",
+        "source_url": "https://music.apple.com/gb/album/abyss/463902990?i=463903005&uo=4",
+        "recording_id": "apple_music:463903005",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_progressive",
+        "artist": "Pspiralife",
+        "song": "Abyss",
+        "recordingUrl": "https://music.apple.com/gb/album/abyss/463902990?i=463903005&uo=4",
+        "recordingId": "apple_music:463903005",
+        "provider": "apple_music",
+        "appleTrackId": "463903005",
+        "releaseTitle": "Self Similar",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/6f/2d/ad/6f2dad7e-dad9-eed5-f0f7-8f37c877b6af/mzaf_8849608359410757088.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/fraquadelic/463902990?i=463903030&uo=4",
+        "evidenceLabel": "Self Similar",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "463902990",
+        "appleArtistId": "450767701",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/abyss/463902990",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Pspiralife"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:39.977Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/6f/2d/ad/6f2dad7e-dad9-eed5-f0f7-8f37c877b6af/mzaf_8849608359410757088.plus.aac.p.m4a",
+          "sha256": "ae729659352b9f94ff0c8ca89664254b527bb043b961e19ec05a4c10d1ce8946",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "735e89723907382461e46271d771f76af1f677e862bc0e88c50294a421cbd708",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.329209894021429,
+          "checkedAt": "2026-12-18T04:58:39.977Z",
+          "recordingId": "apple_music:463903005",
+          "artist": "Pspiralife",
+          "song": "Abyss",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/6f/2d/ad/6f2dad7e-dad9-eed5-f0f7-8f37c877b6af/mzaf_8849608359410757088.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c0857377c70ff87a67908da5756b5daf5eedebca05511ee41d8eb3453cfb00e6",
+          "playbackRate": 3
+        },
+        "metadataSha256": "6280630334f6ca23561317010437ce53be36a1dd1b52e48ff5ee279811ef0c27",
+        "anchorRecordingId": "apple_music:463903030",
+        "anchorArtistName": "Pspiralife",
+        "anchorTrackName": "Fraquadelic"
+      }
+    },
+    {
+      "row": {
+        "style": "dark_progressive",
+        "artist": "Pspiralife",
+        "song": "Boobyallen",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/7c/79/14/7c79147a-c9a3-7354-8446-21ca800a5d2c/mzaf_9601991747400753143.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/e5/69/41/mzi.kmbzggby.jpg/600x600bb.jpg",
+        "release_date": "2011-10-03",
+        "duration_sec": "531.598",
+        "artist_genre": "dark progressive",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/fraquadelic/463902990?i=463903030&uo=4",
+        "source_url": "https://music.apple.com/gb/album/boobyallen/463902990?i=463903023&uo=4",
+        "recording_id": "apple_music:463903023",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_progressive",
+        "artist": "Pspiralife",
+        "song": "Boobyallen",
+        "recordingUrl": "https://music.apple.com/gb/album/boobyallen/463902990?i=463903023&uo=4",
+        "recordingId": "apple_music:463903023",
+        "provider": "apple_music",
+        "appleTrackId": "463903023",
+        "releaseTitle": "Self Similar",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/7c/79/14/7c79147a-c9a3-7354-8446-21ca800a5d2c/mzaf_9601991747400753143.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/fraquadelic/463902990?i=463903030&uo=4",
+        "evidenceLabel": "Self Similar",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "463902990",
+        "appleArtistId": "450767701",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/boobyallen/463902990",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Pspiralife"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:02:56.695Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/7c/79/14/7c79147a-c9a3-7354-8446-21ca800a5d2c/mzaf_9601991747400753143.plus.aac.p.m4a",
+          "sha256": "9ec756d25e821bb2c65534ed5a2d28933c4c05cbb2e8b4ae5b04da5deb9aef5e",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "735e89723907382461e46271d771f76af1f677e862bc0e88c50294a421cbd708",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2183327699991784,
+          "checkedAt": "2026-12-18T05:02:56.695Z",
+          "recordingId": "apple_music:463903023",
+          "artist": "Pspiralife",
+          "song": "Boobyallen",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/7c/79/14/7c79147a-c9a3-7354-8446-21ca800a5d2c/mzaf_9601991747400753143.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "19f5bbf8429f07ea63015998e28d93b89248bcab93bb25bdfcf930cdf0f3131f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "6280630334f6ca23561317010437ce53be36a1dd1b52e48ff5ee279811ef0c27",
+        "anchorRecordingId": "apple_music:463903030",
+        "anchorArtistName": "Pspiralife",
+        "anchorTrackName": "Fraquadelic"
+      }
+    },
+    {
+      "row": {
+        "style": "dark_progressive",
+        "artist": "Sensient",
+        "song": "A New World",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/22/97/be/2297be40-efe9-639a-e31d-54ac0adc3874/mzaf_7946430828177644094.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/5d/16/69/5d16695b-8175-9506-5d68-9628fab126c3/5017744102285_Cover.jpg/600x600bb.jpg",
+        "release_date": "2006-11-10",
+        "duration_sec": "577.933",
+        "artist_genre": "dark progressive",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/simple-sex/472076174?i=472076181&uo=4",
+        "source_url": "https://music.apple.com/us/album/a-new-world/472076174?i=472076176&uo=4",
+        "recording_id": "apple_music:472076176",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_progressive",
+        "artist": "Sensient",
+        "song": "A New World",
+        "recordingUrl": "https://music.apple.com/us/album/a-new-world/472076174?i=472076176&uo=4",
+        "recordingId": "apple_music:472076176",
+        "provider": "apple_music",
+        "appleTrackId": "472076176",
+        "releaseTitle": "Antifluoro",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/22/97/be/2297be40-efe9-639a-e31d-54ac0adc3874/mzaf_7946430828177644094.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/simple-sex/472076174?i=472076181&uo=4",
+        "evidenceLabel": "Antifluoro",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "472076174",
+        "appleArtistId": "206787281",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/a-new-world/472076174",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sensient"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:37.519Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/22/97/be/2297be40-efe9-639a-e31d-54ac0adc3874/mzaf_7946430828177644094.plus.aac.p.m4a",
+          "sha256": "251a58b23d6a13af98280e8e8924a7c198e6b6e8af4b229463437c30fc685b80",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9d2f1fb972de8c465fe4b446d86b24e64944f75151760ef329aef327bcce9e51",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3385864220139987,
+          "checkedAt": "2026-12-18T04:58:37.519Z",
+          "recordingId": "apple_music:472076176",
+          "artist": "Sensient",
+          "song": "A New World",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/22/97/be/2297be40-efe9-639a-e31d-54ac0adc3874/mzaf_7946430828177644094.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "cef8389d971ec63ecad7325e754ff8256ef730c97d0b1e385e192795e1041465",
+          "playbackRate": 3
+        },
+        "metadataSha256": "5881b34020bf5edbce6935208acc92c356202470f17dfdb736af10bff5baa21d",
+        "anchorRecordingId": "apple_music:472076181",
+        "anchorArtistName": "Sensient",
+        "anchorTrackName": "Simple Sex"
+      }
+    },
+    {
+      "row": {
+        "style": "dark_progressive",
+        "artist": "Sensient",
+        "song": "Nectar",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/36/97/91/36979193-84ed-bd8a-d341-5893ffd58219/mzaf_15442696392199377984.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/5d/16/69/5d16695b-8175-9506-5d68-9628fab126c3/5017744102285_Cover.jpg/600x600bb.jpg",
+        "release_date": "2006-11-10",
+        "duration_sec": "515.96",
+        "artist_genre": "dark progressive",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/simple-sex/472076174?i=472076181&uo=4",
+        "source_url": "https://music.apple.com/us/album/nectar/472076174?i=472076346&uo=4",
+        "recording_id": "apple_music:472076346",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_progressive",
+        "artist": "Sensient",
+        "song": "Nectar",
+        "recordingUrl": "https://music.apple.com/us/album/nectar/472076174?i=472076346&uo=4",
+        "recordingId": "apple_music:472076346",
+        "provider": "apple_music",
+        "appleTrackId": "472076346",
+        "releaseTitle": "Antifluoro",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/36/97/91/36979193-84ed-bd8a-d341-5893ffd58219/mzaf_15442696392199377984.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/simple-sex/472076174?i=472076181&uo=4",
+        "evidenceLabel": "Antifluoro",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "472076174",
+        "appleArtistId": "206787281",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/nectar/472076174",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sensient"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:02:54.478Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/36/97/91/36979193-84ed-bd8a-d341-5893ffd58219/mzaf_15442696392199377984.plus.aac.p.m4a",
+          "sha256": "56d10adb6067977f2c33ffc3a72d67324bdc24f33ea4d79373c70683174adbcc",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9d2f1fb972de8c465fe4b446d86b24e64944f75151760ef329aef327bcce9e51",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.414669954018295,
+          "checkedAt": "2026-12-18T05:02:54.478Z",
+          "recordingId": "apple_music:472076346",
+          "artist": "Sensient",
+          "song": "Nectar",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/36/97/91/36979193-84ed-bd8a-d341-5893ffd58219/mzaf_15442696392199377984.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e23933cd7efc7c19b78a8c7d8f8412d5479de1c834185f243834caa740ecd7ec",
+          "playbackRate": 3
+        },
+        "metadataSha256": "5881b34020bf5edbce6935208acc92c356202470f17dfdb736af10bff5baa21d",
+        "anchorRecordingId": "apple_music:472076181",
+        "anchorArtistName": "Sensient",
+        "anchorTrackName": "Simple Sex"
+      }
+    },
+    {
+      "row": {
+        "style": "dark_progressive",
+        "artist": "Tetrameth",
+        "song": "Operation Mind Harvest",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4d/af/59/4daf598c-2a97-bdfb-349f-14093fcdc396/mzaf_11260782183557175744.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/41/1e/05/411e05c2-a464-bf65-f458-6380f3c0d803/5017744101042_Cover.jpg/600x600bb.jpg",
+        "release_date": "2006-05-21",
+        "duration_sec": "488.293",
+        "artist_genre": "dark progressive",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/jungle-weapon/472155094?i=472155237&uo=4",
+        "source_url": "https://music.apple.com/gb/album/operation-mind-harvest/472155094?i=472155100&uo=4",
+        "recording_id": "apple_music:472155100",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_progressive",
+        "artist": "Tetrameth",
+        "song": "Operation Mind Harvest",
+        "recordingUrl": "https://music.apple.com/gb/album/operation-mind-harvest/472155094?i=472155100&uo=4",
+        "recordingId": "apple_music:472155100",
+        "provider": "apple_music",
+        "appleTrackId": "472155100",
+        "releaseTitle": "Psychological Pyrotechnics",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4d/af/59/4daf598c-2a97-bdfb-349f-14093fcdc396/mzaf_11260782183557175744.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/jungle-weapon/472155094?i=472155237&uo=4",
+        "evidenceLabel": "Psychological Pyrotechnics",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "472155094",
+        "appleArtistId": "256838781",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/operation-mind-harvest/472155094",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Tetrameth"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:34.924Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4d/af/59/4daf598c-2a97-bdfb-349f-14093fcdc396/mzaf_11260782183557175744.plus.aac.p.m4a",
+          "sha256": "92e79921358ed0386ef480f9e2c93e8314740eb1aed400c8823dc1dfecebc4a8",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "66e36ddfc78c428e1ea3568dd2e9afa44584545bd345f5ecec7492d6440e6ac4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2499877709659555,
+          "checkedAt": "2026-12-18T04:58:34.924Z",
+          "recordingId": "apple_music:472155100",
+          "artist": "Tetrameth",
+          "song": "Operation Mind Harvest",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4d/af/59/4daf598c-2a97-bdfb-349f-14093fcdc396/mzaf_11260782183557175744.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c933de3e1ae98041ecd9054fb52bdea3f3ba4351399322f7694c8c6a9a3d0445",
+          "playbackRate": 3
+        },
+        "metadataSha256": "5aaf7288668835cc0e72a35214e31bd09fc64d304a07124debef03607a4d3f32",
+        "anchorRecordingId": "apple_music:472155237",
+        "anchorArtistName": "Tetrameth",
+        "anchorTrackName": "Jungle Weapon"
+      }
+    },
+    {
+      "row": {
+        "style": "dark_progressive",
+        "artist": "Tetrameth",
+        "song": "The 49th Vibration",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/22/33/4c/22334c78-e8e4-6ebf-ac04-f989517c10b4/mzaf_1959487964343171279.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/41/1e/05/411e05c2-a464-bf65-f458-6380f3c0d803/5017744101042_Cover.jpg/600x600bb.jpg",
+        "release_date": "2006-05-21",
+        "duration_sec": "498.067",
+        "artist_genre": "dark progressive",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/jungle-weapon/472155094?i=472155237&uo=4",
+        "source_url": "https://music.apple.com/gb/album/the-49th-vibration/472155094?i=472155101&uo=4",
+        "recording_id": "apple_music:472155101",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_progressive",
+        "artist": "Tetrameth",
+        "song": "The 49th Vibration",
+        "recordingUrl": "https://music.apple.com/gb/album/the-49th-vibration/472155094?i=472155101&uo=4",
+        "recordingId": "apple_music:472155101",
+        "provider": "apple_music",
+        "appleTrackId": "472155101",
+        "releaseTitle": "Psychological Pyrotechnics",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/22/33/4c/22334c78-e8e4-6ebf-ac04-f989517c10b4/mzaf_1959487964343171279.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/jungle-weapon/472155094?i=472155237&uo=4",
+        "evidenceLabel": "Psychological Pyrotechnics",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "472155094",
+        "appleArtistId": "256838781",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/the-49th-vibration/472155094",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Tetrameth"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:02:49.539Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/22/33/4c/22334c78-e8e4-6ebf-ac04-f989517c10b4/mzaf_1959487964343171279.plus.aac.p.m4a",
+          "sha256": "3303d0ff6d29d40859971cd4de177a01d769faaf5174fa4363fd23cebe1ceb3f",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "66e36ddfc78c428e1ea3568dd2e9afa44584545bd345f5ecec7492d6440e6ac4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2689564130142696,
+          "checkedAt": "2026-12-18T05:02:49.539Z",
+          "recordingId": "apple_music:472155101",
+          "artist": "Tetrameth",
+          "song": "The 49th Vibration",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/22/33/4c/22334c78-e8e4-6ebf-ac04-f989517c10b4/mzaf_1959487964343171279.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1e8a521fe25246fb6e65c9d56708a816de2f2a99839c0a636d1be949945ae13d",
+          "playbackRate": 3
+        },
+        "metadataSha256": "5aaf7288668835cc0e72a35214e31bd09fc64d304a07124debef03607a4d3f32",
+        "anchorRecordingId": "apple_music:472155237",
+        "anchorArtistName": "Tetrameth",
+        "anchorTrackName": "Jungle Weapon"
+      }
+    },
+    {
+      "row": {
+        "style": "dark_progressive",
+        "artist": "Tetrameth",
+        "song": "Easy Way Out",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/83/4f/7f/834f7f46-26ff-d824-fc3b-4c57fed2d0fd/mzaf_13495820337079591737.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/41/1e/05/411e05c2-a464-bf65-f458-6380f3c0d803/5017744101042_Cover.jpg/600x600bb.jpg",
+        "release_date": "2006-05-21",
+        "duration_sec": "565.813",
+        "artist_genre": "dark progressive",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/jungle-weapon/472155094?i=472155237&uo=4",
+        "source_url": "https://music.apple.com/gb/album/easy-way-out/472155094?i=472155102&uo=4",
+        "recording_id": "apple_music:472155102",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_progressive",
+        "artist": "Tetrameth",
+        "song": "Easy Way Out",
+        "recordingUrl": "https://music.apple.com/gb/album/easy-way-out/472155094?i=472155102&uo=4",
+        "recordingId": "apple_music:472155102",
+        "provider": "apple_music",
+        "appleTrackId": "472155102",
+        "releaseTitle": "Psychological Pyrotechnics",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/83/4f/7f/834f7f46-26ff-d824-fc3b-4c57fed2d0fd/mzaf_13495820337079591737.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/jungle-weapon/472155094?i=472155237&uo=4",
+        "evidenceLabel": "Psychological Pyrotechnics",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "472155094",
+        "appleArtistId": "256838781",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/easy-way-out/472155094",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Tetrameth"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:06:50.473Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/83/4f/7f/834f7f46-26ff-d824-fc3b-4c57fed2d0fd/mzaf_13495820337079591737.plus.aac.p.m4a",
+          "sha256": "319770962ce3e99fe638369339d623eac25f6289cad88f9717cc55ff7e134072",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "66e36ddfc78c428e1ea3568dd2e9afa44584545bd345f5ecec7492d6440e6ac4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 4.576233494995705,
+          "checkedAt": "2026-12-18T05:06:50.473Z",
+          "recordingId": "apple_music:472155102",
+          "artist": "Tetrameth",
+          "song": "Easy Way Out",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/83/4f/7f/834f7f46-26ff-d824-fc3b-4c57fed2d0fd/mzaf_13495820337079591737.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9aa9e4893c597a07796c023081f91ec34dd401518ce0ded6a001df901842ed81",
+          "playbackRate": 3
+        },
+        "metadataSha256": "5aaf7288668835cc0e72a35214e31bd09fc64d304a07124debef03607a4d3f32",
+        "anchorRecordingId": "apple_music:472155237",
+        "anchorArtistName": "Tetrameth",
+        "anchorTrackName": "Jungle Weapon"
+      }
+    },
+    {
+      "row": {
+        "style": "dark_progressive",
+        "artist": "Merkaba",
+        "song": "Tantric Fusion",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/93/c7/e9/93c7e91f-23db-a5cb-ca78-70a324516435/mzaf_15231835456970383313.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e5/a4/29/e5a42902-e0c7-0937-7ac9-eadddefcc178/887158154003_Cover.jpg/600x600bb.jpg",
+        "release_date": "2012-07-18",
+        "duration_sec": "567.31",
+        "artist_genre": "dark progressive",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/primal-earthly-pledge/553353579?i=553353584&uo=4",
+        "source_url": "https://music.apple.com/us/album/tantric-fusion/553353579?i=553353672&uo=4",
+        "recording_id": "apple_music:553353672",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_progressive",
+        "artist": "Merkaba",
+        "song": "Tantric Fusion",
+        "recordingUrl": "https://music.apple.com/us/album/tantric-fusion/553353579?i=553353672&uo=4",
+        "recordingId": "apple_music:553353672",
+        "provider": "apple_music",
+        "appleTrackId": "553353672",
+        "releaseTitle": "Language of Light",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/93/c7/e9/93c7e91f-23db-a5cb-ca78-70a324516435/mzaf_15231835456970383313.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/primal-earthly-pledge/553353579?i=553353584&uo=4",
+        "evidenceLabel": "Language of Light",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "553353579",
+        "appleArtistId": "30837345",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/tantric-fusion/553353579",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Merkaba"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:35.219Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/93/c7/e9/93c7e91f-23db-a5cb-ca78-70a324516435/mzaf_15231835456970383313.plus.aac.p.m4a",
+          "sha256": "60c4686ab1e744fafa9c304224127b53db03e5dfdfbff50315ab1f3ced908a39",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c26b1ef48214f5f5f8a54e41cf2125e662f49493ed9d5977660f5a622bc6bb91",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.358044076994874,
+          "checkedAt": "2026-12-18T04:58:35.219Z",
+          "recordingId": "apple_music:553353672",
+          "artist": "Merkaba",
+          "song": "Tantric Fusion",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/93/c7/e9/93c7e91f-23db-a5cb-ca78-70a324516435/mzaf_15231835456970383313.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b07b3ac16b28ac673347e4429161c6dbfce05f69e07f348e2c38353d0dcdaa05",
+          "playbackRate": 3
+        },
+        "metadataSha256": "13cbf78acbc6887eeaf0987246220e7af8a0a285c405a2b5562820073b91b802",
+        "anchorRecordingId": "apple_music:553353584",
+        "anchorArtistName": "Merkaba",
+        "anchorTrackName": "Primal Earthly Pledge"
+      }
+    },
+    {
+      "row": {
+        "style": "dark_progressive",
+        "artist": "Merkaba",
+        "song": "Organical Mechanical",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f1/26/66/f1266650-6eac-4703-37a2-ab22fdb08a18/mzaf_12443738219593941758.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e5/a4/29/e5a42902-e0c7-0937-7ac9-eadddefcc178/887158154003_Cover.jpg/600x600bb.jpg",
+        "release_date": "2012-07-18",
+        "duration_sec": "580.267",
+        "artist_genre": "dark progressive",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/primal-earthly-pledge/553353579?i=553353584&uo=4",
+        "source_url": "https://music.apple.com/us/album/organical-mechanical/553353579?i=553353673&uo=4",
+        "recording_id": "apple_music:553353673",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_progressive",
+        "artist": "Merkaba",
+        "song": "Organical Mechanical",
+        "recordingUrl": "https://music.apple.com/us/album/organical-mechanical/553353579?i=553353673&uo=4",
+        "recordingId": "apple_music:553353673",
+        "provider": "apple_music",
+        "appleTrackId": "553353673",
+        "releaseTitle": "Language of Light",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f1/26/66/f1266650-6eac-4703-37a2-ab22fdb08a18/mzaf_12443738219593941758.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/primal-earthly-pledge/553353579?i=553353584&uo=4",
+        "evidenceLabel": "Language of Light",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "553353579",
+        "appleArtistId": "30837345",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/organical-mechanical/553353579",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Merkaba"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:02:51.386Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f1/26/66/f1266650-6eac-4703-37a2-ab22fdb08a18/mzaf_12443738219593941758.plus.aac.p.m4a",
+          "sha256": "5fc32bdeacdffe244fb5d91e5bc865a520a8a0f94dbc8b3416e088443be14082",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c26b1ef48214f5f5f8a54e41cf2125e662f49493ed9d5977660f5a622bc6bb91",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1365577910062483,
+          "checkedAt": "2026-12-18T05:02:51.386Z",
+          "recordingId": "apple_music:553353673",
+          "artist": "Merkaba",
+          "song": "Organical Mechanical",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f1/26/66/f1266650-6eac-4703-37a2-ab22fdb08a18/mzaf_12443738219593941758.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d6865fcdca02aad0c4ebaa268be4a9a74b79598886bbadcb7bb4bc20382d1195",
+          "playbackRate": 3
+        },
+        "metadataSha256": "13cbf78acbc6887eeaf0987246220e7af8a0a285c405a2b5562820073b91b802",
+        "anchorRecordingId": "apple_music:553353584",
+        "anchorArtistName": "Merkaba",
+        "anchorTrackName": "Primal Earthly Pledge"
+      }
+    },
+    {
+      "row": {
+        "style": "dark_progressive",
+        "artist": "Merkaba",
+        "song": "Icaro",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/6c/c5/84/6cc58493-c5e6-ab1e-9ead-e211c94d7f24/mzaf_2253580639851956073.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e5/a4/29/e5a42902-e0c7-0937-7ac9-eadddefcc178/887158154003_Cover.jpg/600x600bb.jpg",
+        "release_date": "2012-07-18",
+        "duration_sec": "695.763",
+        "artist_genre": "dark progressive",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/primal-earthly-pledge/553353579?i=553353584&uo=4",
+        "source_url": "https://music.apple.com/us/album/icaro/553353579?i=553353674&uo=4",
+        "recording_id": "apple_music:553353674",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_progressive",
+        "artist": "Merkaba",
+        "song": "Icaro",
+        "recordingUrl": "https://music.apple.com/us/album/icaro/553353579?i=553353674&uo=4",
+        "recordingId": "apple_music:553353674",
+        "provider": "apple_music",
+        "appleTrackId": "553353674",
+        "releaseTitle": "Language of Light",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/6c/c5/84/6cc58493-c5e6-ab1e-9ead-e211c94d7f24/mzaf_2253580639851956073.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/primal-earthly-pledge/553353579?i=553353584&uo=4",
+        "evidenceLabel": "Language of Light",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "553353579",
+        "appleArtistId": "30837345",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/icaro/553353579",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Merkaba"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:06:52.471Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/6c/c5/84/6cc58493-c5e6-ab1e-9ead-e211c94d7f24/mzaf_2253580639851956073.plus.aac.p.m4a",
+          "sha256": "ed70d90a97d12c1629687b56d8703ce6e43bfa4ac06259e24e3a7fa839e2a594",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c26b1ef48214f5f5f8a54e41cf2125e662f49493ed9d5977660f5a622bc6bb91",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3157389910210964,
+          "checkedAt": "2026-12-18T05:06:52.471Z",
+          "recordingId": "apple_music:553353674",
+          "artist": "Merkaba",
+          "song": "Icaro",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/6c/c5/84/6cc58493-c5e6-ab1e-9ead-e211c94d7f24/mzaf_2253580639851956073.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "eb7b8340bd342435f89bc6cc391bf73d1a0e66ee56f7fdebe6c611287898592f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "13cbf78acbc6887eeaf0987246220e7af8a0a285c405a2b5562820073b91b802",
+        "anchorRecordingId": "apple_music:553353584",
+        "anchorArtistName": "Merkaba",
+        "anchorTrackName": "Primal Earthly Pledge"
+      }
+    },
+    {
+      "row": {
+        "style": "dark_progressive",
+        "artist": "Hellquist",
+        "song": "Northern Night",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f2/70/73/f27073e0-a095-2dbc-1131-79ccad8fdcda/mzaf_3521199818865795520.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/df/c3/cc/dfc3cc06-9cb7-7ef7-fa5c-4f0b9056e6a1/887158305603_Cover.jpg/600x600bb.jpg",
+        "release_date": "2013-01-28",
+        "duration_sec": "636.413",
+        "artist_genre": "dark progressive",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/musical-immobilization/591556735?i=591556742&uo=4",
+        "source_url": "https://music.apple.com/gb/album/northern-night/591556735?i=591556741&uo=4",
+        "recording_id": "apple_music:591556741",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_progressive",
+        "artist": "Hellquist",
+        "song": "Northern Night",
+        "recordingUrl": "https://music.apple.com/gb/album/northern-night/591556735?i=591556741&uo=4",
+        "recordingId": "apple_music:591556741",
+        "provider": "apple_music",
+        "appleTrackId": "591556741",
+        "releaseTitle": "Secret Level",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f2/70/73/f27073e0-a095-2dbc-1131-79ccad8fdcda/mzaf_3521199818865795520.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/musical-immobilization/591556735?i=591556742&uo=4",
+        "evidenceLabel": "Secret Level",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "591556735",
+        "appleArtistId": "280175774",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/northern-night/591556735",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Hellquist"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:35.593Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f2/70/73/f27073e0-a095-2dbc-1131-79ccad8fdcda/mzaf_3521199818865795520.plus.aac.p.m4a",
+          "sha256": "bd3d93d8909a79118c13bcc3bd91273730228a78edf47c77284a6ee4bca5c22e",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "37ca9a734115168c311f0a445ba1bf11bf4e3a19e4c89742f1b52f2af25eb7e2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.216402692002996,
+          "checkedAt": "2026-12-18T04:58:35.593Z",
+          "recordingId": "apple_music:591556741",
+          "artist": "Hellquist",
+          "song": "Northern Night",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f2/70/73/f27073e0-a095-2dbc-1131-79ccad8fdcda/mzaf_3521199818865795520.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "13cd58e94a03ff0168ad197da80081d39ac2c4dc1a10b10379169d52af93eeb1",
+          "playbackRate": 3
+        },
+        "metadataSha256": "6280630334f6ca23561317010437ce53be36a1dd1b52e48ff5ee279811ef0c27",
+        "anchorRecordingId": "apple_music:591556742",
+        "anchorArtistName": "Hellquist",
+        "anchorTrackName": "Musical Immobilization"
       }
     }
   ],

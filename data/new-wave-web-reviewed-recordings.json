@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "new_wave",
-  "checkedAt": "2026-12-01T10:07:50.076Z",
+  "checkedAt": "2026-12-18T05:17:35.592Z",
   "records": [
     {
       "row": {
@@ -685,6 +685,2454 @@
           "audio_browser_verified"
         ],
         "checkedAt": "2026-12-01T10:07:50.076Z"
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "new_wave",
+        "artist": "Orchestral Manoeuvres In the Dark",
+        "song": "Electricity",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/31/a8/b9/31a8b9d1-6494-fdf1-2e24-fbe0eab3b376/mzaf_5486493401076744960.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/19/e8/14/19e814d4-fdf1-1df5-f0cb-d1a5182169ed/00724358150551.jpg/600x600bb.jpg",
+        "release_date": "1980-02-22",
+        "duration_sec": "219",
+        "artist_genre": "new_wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/new-wave-deep-cuts/pl.35e391780df048d6a33be2c42ff2ab1a",
+        "source_url": "https://music.apple.com/us/album/electricity/714727396?i=714727521",
+        "recording_id": "apple_music:714727521",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218b;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "new_wave",
+        "artist": "Orchestral Manoeuvres In the Dark",
+        "song": "Electricity",
+        "recordingUrl": "https://music.apple.com/us/album/electricity/714727396?i=714727521",
+        "evidenceUrl": "https://music.apple.com/us/playlist/new-wave-deep-cuts/pl.35e391780df048d6a33be2c42ff2ab1a",
+        "recordingId": "apple_music:714727521",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Alternative in New Wave Deep Cuts",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/31/a8/b9/31a8b9d1-6494-fdf1-2e24-fbe0eab3b376/mzaf_5486493401076744960.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "714727521",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218b"
+        ],
+        "checkedAt": "2026-12-18T05:17:04.001Z",
+        "appleArtistId": "74157865",
+        "appleCollectionId": "714727396",
+        "metadataSha256": "0135ab0e9bc78dff5e35ae15660a335d378336ed7eada2e02daa88774dbddb63",
+        "playlist": {
+          "name": "New Wave Deep Cuts",
+          "position": 1,
+          "url": "https://music.apple.com/us/song/electricity/714727521",
+          "sha256": "dfec11c44092680c6970ff79324cebb8a9930d6e6575f74e4c28eb5e1d13c281",
+          "observedAt": "2026-12-18T05:07:02.940Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "58a157fede930460193095d02d87bf0c2333b74f2435b56f5d34b05e32d8e2fc",
+          "durationSec": 30.000454,
+          "method": "AudioToolbox",
+          "pcmBytes": 10584160
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "6357f38f85b6fdb9abf9a6777036947f0e91504e14fd396c84ae0d365287aadc",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/19/e8/14/19e814d4-fdf1-1df5-f0cb-d1a5182169ed/00724358150551.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.388563774979201
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "new_wave",
+        "artist": "a-ha",
+        "song": "Take On Me",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5a/72/97/5a729722-0f0d-f65b-e088-869fcac3f8b3/mzaf_3653491339244192782.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/dd/c7/fd/ddc7fd6c-5db5-81c4-0e31-b03b65cc985a/075992677325.jpg/600x600bb.jpg",
+        "release_date": "1984-10-19",
+        "duration_sec": "225",
+        "artist_genre": "new_wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/new-wave-essentials/pl.d8553b6b087248938e6ead475e3baa6f",
+        "source_url": "https://music.apple.com/us/album/take-on-me/747796629?i=747796769",
+        "recording_id": "apple_music:747796769",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218b;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "new_wave",
+        "artist": "a-ha",
+        "song": "Take On Me",
+        "recordingUrl": "https://music.apple.com/us/album/take-on-me/747796629?i=747796769",
+        "evidenceUrl": "https://music.apple.com/us/playlist/new-wave-essentials/pl.d8553b6b087248938e6ead475e3baa6f",
+        "recordingId": "apple_music:747796769",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Alternative in New Wave Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5a/72/97/5a729722-0f0d-f65b-e088-869fcac3f8b3/mzaf_3653491339244192782.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "747796769",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218b"
+        ],
+        "checkedAt": "2026-12-18T05:17:03.896Z",
+        "appleArtistId": "166566",
+        "appleCollectionId": "747796629",
+        "metadataSha256": "513fd8e9cd7854968c4e5bcda3f4cc553e0082bbf689c612a13538096cf5fcbf",
+        "playlist": {
+          "name": "New Wave Essentials",
+          "position": 2,
+          "url": "https://music.apple.com/us/song/take-on-me/747796769",
+          "sha256": "d30148265ae29d739708a0b6e0d227981f590481133c9b519c87db192ba45290",
+          "observedAt": "2026-12-18T05:07:03.687Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "cf3683db6f566064b86b31951443b5dc2f5beafb359a33fc2587f44c2e8cbad3",
+          "durationSec": 30.003537,
+          "method": "AudioToolbox",
+          "pcmBytes": 10585248
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "4f12ec538b763067b3e2e461edf4ecd291fa0e50c8fa2c0ef6a9521084bbd4c5",
+          "width": 600,
+          "height": 595,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/dd/c7/fd/ddc7fd6c-5db5-81c4-0e31-b03b65cc985a/075992677325.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.3199995239856754
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "new_wave",
+        "artist": "Modern English",
+        "song": "I Melt with You",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b1/81/c8/b181c87e-6645-53f6-dfba-e2e12ab498f6/mzaf_15534837482340096788.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/5d/9f/fd/5d9ffd88-96b4-3621-8ce5-d32acb3b7339/193483492940.jpg/600x600bb.jpg",
+        "release_date": "1982-05-03",
+        "duration_sec": "252",
+        "artist_genre": "new_wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/new-wave-essentials/pl.d8553b6b087248938e6ead475e3baa6f",
+        "source_url": "https://music.apple.com/us/album/i-melt-with-you/1452734901?i=1452735552",
+        "recording_id": "apple_music:1452735552",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218b;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "new_wave",
+        "artist": "Modern English",
+        "song": "I Melt with You",
+        "recordingUrl": "https://music.apple.com/us/album/i-melt-with-you/1452734901?i=1452735552",
+        "evidenceUrl": "https://music.apple.com/us/playlist/new-wave-essentials/pl.d8553b6b087248938e6ead475e3baa6f",
+        "recordingId": "apple_music:1452735552",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Alternative in New Wave Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b1/81/c8/b181c87e-6645-53f6-dfba-e2e12ab498f6/mzaf_15534837482340096788.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1452735552",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218b"
+        ],
+        "checkedAt": "2026-12-18T05:17:05.014Z",
+        "appleArtistId": "755615",
+        "appleCollectionId": "1452734901",
+        "metadataSha256": "513fd8e9cd7854968c4e5bcda3f4cc553e0082bbf689c612a13538096cf5fcbf",
+        "playlist": {
+          "name": "New Wave Essentials",
+          "position": 3,
+          "url": "https://music.apple.com/us/song/i-melt-with-you/1452735552",
+          "sha256": "d30148265ae29d739708a0b6e0d227981f590481133c9b519c87db192ba45290",
+          "observedAt": "2026-12-18T05:07:03.687Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "9fbd3da2cf35210ea1d4fda6369b60abaef39a927cf116dc6523463a89aa82af",
+          "durationSec": 30.000181,
+          "method": "AudioToolbox",
+          "pcmBytes": 10584064
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "f7584dad97771ac69fe336ccfb7101b546ab1127f87a6eda2e8da44a695af7b8",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/5d/9f/fd/5d9ffd88-96b4-3621-8ce5-d32acb3b7339/193483492940.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.300663940998179
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "new_wave",
+        "artist": "The Go-Go's",
+        "song": "This Town",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b2/1b/ae/b21bae41-2f84-1f4b-fc32-6cd6c79a988f/mzaf_1187758655408930212.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/10/24/fc/1024fcc2-7cbe-fcee-90ce-f906292f9832/06UMGIM00679.rgb.jpg/600x600bb.jpg",
+        "release_date": "1981-07-08",
+        "duration_sec": "198",
+        "artist_genre": "new_wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/new-wave-deep-cuts/pl.35e391780df048d6a33be2c42ff2ab1a",
+        "source_url": "https://music.apple.com/us/album/this-town/1440843867?i=1440843875",
+        "recording_id": "apple_music:1440843875",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218b;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "new_wave",
+        "artist": "The Go-Go's",
+        "song": "This Town",
+        "recordingUrl": "https://music.apple.com/us/album/this-town/1440843867?i=1440843875",
+        "evidenceUrl": "https://music.apple.com/us/playlist/new-wave-deep-cuts/pl.35e391780df048d6a33be2c42ff2ab1a",
+        "recordingId": "apple_music:1440843875",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Alternative in New Wave Deep Cuts",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b2/1b/ae/b21bae41-2f84-1f4b-fc32-6cd6c79a988f/mzaf_1187758655408930212.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1440843875",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218b"
+        ],
+        "checkedAt": "2026-12-18T05:17:07.292Z",
+        "appleArtistId": "43033",
+        "appleCollectionId": "1440843867",
+        "metadataSha256": "0135ab0e9bc78dff5e35ae15660a335d378336ed7eada2e02daa88774dbddb63",
+        "playlist": {
+          "name": "New Wave Deep Cuts",
+          "position": 3,
+          "url": "https://music.apple.com/us/song/this-town/1440843875",
+          "sha256": "dfec11c44092680c6970ff79324cebb8a9930d6e6575f74e4c28eb5e1d13c281",
+          "observedAt": "2026-12-18T05:07:02.940Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "7f33922492b44cf162cd70e35dc1807297214e2b652ced366fe74b8b1d7bfdac",
+          "durationSec": 30.004989,
+          "method": "AudioToolbox",
+          "pcmBytes": 10585760
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "9bc18750b9750323f2193ccdfb3897acfc27f63bf8192f3fd898da6112d7c6ba",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/10/24/fc/1024fcc2-7cbe-fcee-90ce-f906292f9832/06UMGIM00679.rgb.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.176247935969149
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "new_wave",
+        "artist": "Thomas Dolby",
+        "song": "Europa and the Pirate Twins (2009 Remaster)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/34/61/89/346189cd-e784-ba0f-6e1f-08132e0dd8e0/mzaf_12423462810202367409.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/d7/ae/16/d7ae1624-3239-8b73-d682-876d9d36f53b/5099926791555.jpg/600x600bb.jpg",
+        "release_date": "1982-03-01",
+        "duration_sec": "199",
+        "artist_genre": "new_wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/new-wave-deep-cuts/pl.35e391780df048d6a33be2c42ff2ab1a",
+        "source_url": "https://music.apple.com/us/album/europa-and-the-pirate-twins-2009-remaster/1437325196?i=1437325464",
+        "recording_id": "apple_music:1437325464",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218b;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "new_wave",
+        "artist": "Thomas Dolby",
+        "song": "Europa and the Pirate Twins (2009 Remaster)",
+        "recordingUrl": "https://music.apple.com/us/album/europa-and-the-pirate-twins-2009-remaster/1437325196?i=1437325464",
+        "evidenceUrl": "https://music.apple.com/us/playlist/new-wave-deep-cuts/pl.35e391780df048d6a33be2c42ff2ab1a",
+        "recordingId": "apple_music:1437325464",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Alternative in New Wave Deep Cuts",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/34/61/89/346189cd-e784-ba0f-6e1f-08132e0dd8e0/mzaf_12423462810202367409.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1437325464",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218b"
+        ],
+        "checkedAt": "2026-12-18T05:17:07.368Z",
+        "appleArtistId": "487209",
+        "appleCollectionId": "1437325196",
+        "metadataSha256": "0135ab0e9bc78dff5e35ae15660a335d378336ed7eada2e02daa88774dbddb63",
+        "playlist": {
+          "name": "New Wave Deep Cuts",
+          "position": 4,
+          "url": "https://music.apple.com/us/song/europa-and-the-pirate-twins-2009-remaster/1437325464",
+          "sha256": "dfec11c44092680c6970ff79324cebb8a9930d6e6575f74e4c28eb5e1d13c281",
+          "observedAt": "2026-12-18T05:07:02.940Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "eb88dc9cd9ab2af3ca00465df2407c235553405efb68354c8e1891541b091aef",
+          "durationSec": 30.000454,
+          "method": "AudioToolbox",
+          "pcmBytes": 10584160
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "15f6d25386a264e0450468b93245f048169fc42acd3a237f62971ca6d9669aee",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/d7/ae/16/d7ae1624-3239-8b73-d682-876d9d36f53b/5099926791555.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.2497514749606253
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "new_wave",
+        "artist": "Culture Club",
+        "song": "Karma Chameleon",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a9/42/20/a942207e-d148-976a-b9e7-d6b1eaef3952/mzaf_1604336396931130918.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ea/dc/39/eadc39bf-f349-a141-a5c4-12b3d9b018cb/14ULAIM00351.rgb.jpg/600x600bb.jpg",
+        "release_date": "1983-09-05",
+        "duration_sec": "253",
+        "artist_genre": "new_wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/new-wave-essentials/pl.d8553b6b087248938e6ead475e3baa6f",
+        "source_url": "https://music.apple.com/us/album/karma-chameleon/724214023?i=724214046",
+        "recording_id": "apple_music:724214046",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218b;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "new_wave",
+        "artist": "Culture Club",
+        "song": "Karma Chameleon",
+        "recordingUrl": "https://music.apple.com/us/album/karma-chameleon/724214023?i=724214046",
+        "evidenceUrl": "https://music.apple.com/us/playlist/new-wave-essentials/pl.d8553b6b087248938e6ead475e3baa6f",
+        "recordingId": "apple_music:724214046",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Alternative in New Wave Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a9/42/20/a942207e-d148-976a-b9e7-d6b1eaef3952/mzaf_1604336396931130918.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "724214046",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218b"
+        ],
+        "checkedAt": "2026-12-18T05:17:07.637Z",
+        "appleArtistId": "525481",
+        "appleCollectionId": "724214023",
+        "metadataSha256": "513fd8e9cd7854968c4e5bcda3f4cc553e0082bbf689c612a13538096cf5fcbf",
+        "playlist": {
+          "name": "New Wave Essentials",
+          "position": 5,
+          "url": "https://music.apple.com/us/song/karma-chameleon/724214046",
+          "sha256": "d30148265ae29d739708a0b6e0d227981f590481133c9b519c87db192ba45290",
+          "observedAt": "2026-12-18T05:07:03.687Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "eb1e57c0fd226e00c62c493f663edc0457d26715f75556d146a58668bbda2912",
+          "durationSec": 30.017982,
+          "method": "AudioToolbox",
+          "pcmBytes": 10590344
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "50790987142e3d79f2a2e7bd7d3c3ab7916c8f3aae44a6e9375932cc1daf3fdd",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ea/dc/39/eadc39bf-f349-a141-a5c4-12b3d9b018cb/14ULAIM00351.rgb.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.300208653985166
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "new_wave",
+        "artist": "Adam Ant",
+        "song": "Goody Two Shoes",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/65/7a/2a/657a2aa8-be5d-d82e-e23c-2c1558ec7210/mzaf_7094668320097321908.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/48/11/38/481138b8-3edd-c0d7-d8a5-ec3172e92061/mzi.gucjzbuz.jpg/600x600bb.jpg",
+        "release_date": "1982-05-07",
+        "duration_sec": "209",
+        "artist_genre": "new_wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/new-wave-essentials/pl.d8553b6b087248938e6ead475e3baa6f",
+        "source_url": "https://music.apple.com/us/album/goody-two-shoes/212249538?i=212249807",
+        "recording_id": "apple_music:212249807",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218b;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "new_wave",
+        "artist": "Adam Ant",
+        "song": "Goody Two Shoes",
+        "recordingUrl": "https://music.apple.com/us/album/goody-two-shoes/212249538?i=212249807",
+        "evidenceUrl": "https://music.apple.com/us/playlist/new-wave-essentials/pl.d8553b6b087248938e6ead475e3baa6f",
+        "recordingId": "apple_music:212249807",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Alternative in New Wave Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/65/7a/2a/657a2aa8-be5d-d82e-e23c-2c1558ec7210/mzaf_7094668320097321908.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "212249807",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218b"
+        ],
+        "checkedAt": "2026-12-18T05:17:10.933Z",
+        "appleArtistId": "647739",
+        "appleCollectionId": "212249538",
+        "metadataSha256": "513fd8e9cd7854968c4e5bcda3f4cc553e0082bbf689c612a13538096cf5fcbf",
+        "playlist": {
+          "name": "New Wave Essentials",
+          "position": 7,
+          "url": "https://music.apple.com/us/song/goody-two-shoes/212249807",
+          "sha256": "d30148265ae29d739708a0b6e0d227981f590481133c9b519c87db192ba45290",
+          "observedAt": "2026-12-18T05:07:03.687Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "74c2bc94eba455022e6a27f32c708bd8fb65288a8cc99dc156f7a6cbd4aff6eb",
+          "durationSec": 30.01898,
+          "method": "AudioToolbox",
+          "pcmBytes": 10590696
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "5db444174747f8313ec9b0de3cda81fbd38604010797d5f64cf02863e3e44564",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/48/11/38/481138b8-3edd-c0d7-d8a5-ec3172e92061/mzi.gucjzbuz.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.304753149007826
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "new_wave",
+        "artist": "Eurythmics",
+        "song": "Sweet Dreams (Are Made of This)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/65/eb/89/65eb89f3-63b5-51d1-84e9-362ddb0259e1/mzaf_13469396206931835946.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/ad/d3/3d/add33dea-0a4d-9509-643b-939ba6735733/dj.vpugapfp.jpg/600x600bb.jpg",
+        "release_date": "1983-01-04",
+        "duration_sec": "217",
+        "artist_genre": "new_wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/new-wave-essentials/pl.d8553b6b087248938e6ead475e3baa6f",
+        "source_url": "https://music.apple.com/us/album/sweet-dreams-are-made-of-this/207056852?i=207057617",
+        "recording_id": "apple_music:207057617",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218b;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "new_wave",
+        "artist": "Eurythmics",
+        "song": "Sweet Dreams (Are Made of This)",
+        "recordingUrl": "https://music.apple.com/us/album/sweet-dreams-are-made-of-this/207056852?i=207057617",
+        "evidenceUrl": "https://music.apple.com/us/playlist/new-wave-essentials/pl.d8553b6b087248938e6ead475e3baa6f",
+        "recordingId": "apple_music:207057617",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Alternative in New Wave Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/65/eb/89/65eb89f3-63b5-51d1-84e9-362ddb0259e1/mzaf_13469396206931835946.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "207057617",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218b"
+        ],
+        "checkedAt": "2026-12-18T05:17:08.996Z",
+        "appleArtistId": "395777",
+        "appleCollectionId": "207056852",
+        "metadataSha256": "513fd8e9cd7854968c4e5bcda3f4cc553e0082bbf689c612a13538096cf5fcbf",
+        "playlist": {
+          "name": "New Wave Essentials",
+          "position": 8,
+          "url": "https://music.apple.com/us/song/sweet-dreams-are-made-of-this/207057617",
+          "sha256": "d30148265ae29d739708a0b6e0d227981f590481133c9b519c87db192ba45290",
+          "observedAt": "2026-12-18T05:07:03.687Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "5492c94ee692e75069bc7240a81fac766f588ec3fe377a29ef439997a298864e",
+          "durationSec": 30.009796,
+          "method": "AudioToolbox",
+          "pcmBytes": 10587456
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "6462030f1648abd32035e82bf1e39b8c30953eee8f8cfd21d4567cbf78f6d7cb",
+          "width": 600,
+          "height": 548,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/ad/d3/3d/add33dea-0a4d-9509-643b-939ba6735733/dj.vpugapfp.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.2303592699972667
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "new_wave",
+        "artist": "The Police",
+        "song": "Roxanne (Remastered 2003)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f7/a7/6a/f7a76a18-cdc7-9222-12e8-98ceb6177f2d/mzaf_2178124545148447319.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/47/de/29/47de29d9-5109-2020-d296-1021a7378574/16UMGIM60880.rgb.jpg/600x600bb.jpg",
+        "release_date": "1978-04-07",
+        "duration_sec": "194",
+        "artist_genre": "new_wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/new-wave-essentials/pl.d8553b6b087248938e6ead475e3baa6f",
+        "source_url": "https://music.apple.com/us/album/roxanne-remastered-2003/1440797181?i=1440797616",
+        "recording_id": "apple_music:1440797616",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218b;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "new_wave",
+        "artist": "The Police",
+        "song": "Roxanne (Remastered 2003)",
+        "recordingUrl": "https://music.apple.com/us/album/roxanne-remastered-2003/1440797181?i=1440797616",
+        "evidenceUrl": "https://music.apple.com/us/playlist/new-wave-essentials/pl.d8553b6b087248938e6ead475e3baa6f",
+        "recordingId": "apple_music:1440797616",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Alternative in New Wave Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f7/a7/6a/f7a76a18-cdc7-9222-12e8-98ceb6177f2d/mzaf_2178124545148447319.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1440797616",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218b"
+        ],
+        "checkedAt": "2026-12-18T05:17:10.942Z",
+        "appleArtistId": "93818",
+        "appleCollectionId": "1440797181",
+        "metadataSha256": "513fd8e9cd7854968c4e5bcda3f4cc553e0082bbf689c612a13538096cf5fcbf",
+        "playlist": {
+          "name": "New Wave Essentials",
+          "position": 12,
+          "url": "https://music.apple.com/us/song/roxanne-remastered-2003/1440797616",
+          "sha256": "d30148265ae29d739708a0b6e0d227981f590481133c9b519c87db192ba45290",
+          "observedAt": "2026-12-18T05:07:03.687Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "2ed798ca516b6fd518b462be518a6733cd922481604530b2ee1af5593d0328e3",
+          "durationSec": 30.010998,
+          "method": "AudioToolbox",
+          "pcmBytes": 10587880
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "67f4c7bad56d78da68b2d2998d5e65f3ef4b1f4358247b4912d18f0850c794cc",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/47/de/29/47de29d9-5109-2020-d296-1021a7378574/16UMGIM60880.rgb.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.1480442989979753
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "new_wave",
+        "artist": "A Flock of Seagulls",
+        "song": "I Ran (So Far Away) [2023 Remaster]",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/14/ff/1f/14ff1f88-a3ab-e422-9297-547e1e0f4f50/mzaf_3092508607785613622.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/85/13/b0/8513b061-f468-e585-f7ca-04c921b0f801/4099964238242.jpg/600x600bb.jpg",
+        "release_date": "2023-02-17",
+        "duration_sec": "308",
+        "artist_genre": "new_wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/new-wave-essentials/pl.d8553b6b087248938e6ead475e3baa6f",
+        "source_url": "https://music.apple.com/us/album/i-ran-so-far-away-2023-remaster/1874712362?i=1874712365",
+        "recording_id": "apple_music:1874712365",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218b;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "new_wave",
+        "artist": "A Flock of Seagulls",
+        "song": "I Ran (So Far Away) [2023 Remaster]",
+        "recordingUrl": "https://music.apple.com/us/album/i-ran-so-far-away-2023-remaster/1874712362?i=1874712365",
+        "evidenceUrl": "https://music.apple.com/us/playlist/new-wave-essentials/pl.d8553b6b087248938e6ead475e3baa6f",
+        "recordingId": "apple_music:1874712365",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Alternative in New Wave Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/14/ff/1f/14ff1f88-a3ab-e422-9297-547e1e0f4f50/mzaf_3092508607785613622.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1874712365",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218b"
+        ],
+        "checkedAt": "2026-12-18T05:17:11.026Z",
+        "appleArtistId": "2323031",
+        "appleCollectionId": "1874712362",
+        "metadataSha256": "513fd8e9cd7854968c4e5bcda3f4cc553e0082bbf689c612a13538096cf5fcbf",
+        "playlist": {
+          "name": "New Wave Essentials",
+          "position": 13,
+          "url": "https://music.apple.com/us/song/i-ran-so-far-away-2023-remaster/1874712365",
+          "sha256": "d30148265ae29d739708a0b6e0d227981f590481133c9b519c87db192ba45290",
+          "observedAt": "2026-12-18T05:07:03.687Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "8ad4394b61e4737b9e45ca50674ede6b2f5bdf0b7fdacc255a43903426185cef",
+          "durationSec": 30.000454,
+          "method": "AudioToolbox",
+          "pcmBytes": 10584160
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "9602de79aeee7cd23c302e5ad614b04a9b0953493f40211ff2ac2355272e9b3e",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/85/13/b0/8513b061-f468-e585-f7ca-04c921b0f801/4099964238242.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.200299057992555
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "new_wave",
+        "artist": "The Motels",
+        "song": "Mission of Mercy",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e9/2f/6f/e92f6fa6-c860-3e3c-abc2-c246468a421c/mzaf_8270393497742017566.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/41/db/15/41db15a9-7b83-fb4a-784a-f9e96d12c230/00724352069651.jpg/600x600bb.jpg",
+        "release_date": "1982-04-06",
+        "duration_sec": "182",
+        "artist_genre": "new_wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/new-wave-deep-cuts/pl.35e391780df048d6a33be2c42ff2ab1a",
+        "source_url": "https://music.apple.com/us/album/mission-of-mercy/715958675?i=715958718",
+        "recording_id": "apple_music:715958718",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218b;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "new_wave",
+        "artist": "The Motels",
+        "song": "Mission of Mercy",
+        "recordingUrl": "https://music.apple.com/us/album/mission-of-mercy/715958675?i=715958718",
+        "evidenceUrl": "https://music.apple.com/us/playlist/new-wave-deep-cuts/pl.35e391780df048d6a33be2c42ff2ab1a",
+        "recordingId": "apple_music:715958718",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Alternative in New Wave Deep Cuts",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e9/2f/6f/e92f6fa6-c860-3e3c-abc2-c246468a421c/mzaf_8270393497742017566.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "715958718",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218b"
+        ],
+        "checkedAt": "2026-12-18T05:17:14.165Z",
+        "appleArtistId": "51212949",
+        "appleCollectionId": "715958675",
+        "metadataSha256": "0135ab0e9bc78dff5e35ae15660a335d378336ed7eada2e02daa88774dbddb63",
+        "playlist": {
+          "name": "New Wave Deep Cuts",
+          "position": 15,
+          "url": "https://music.apple.com/us/song/mission-of-mercy/715958718",
+          "sha256": "dfec11c44092680c6970ff79324cebb8a9930d6e6575f74e4c28eb5e1d13c281",
+          "observedAt": "2026-12-18T05:07:02.940Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "0677fe23b64531857419d64671bd1e990657f5011f63ab10d6c9afc57706d845",
+          "durationSec": 30.000454,
+          "method": "AudioToolbox",
+          "pcmBytes": 10584160
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "5035830edf7c5ebb19f6be57a28a5c3e62f3ec354637e096b2431590b8d42bfe",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/41/db/15/41db15a9-7b83-fb4a-784a-f9e96d12c230/00724352069651.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.1571571160089706
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "new_wave",
+        "artist": "After the Fire",
+        "song": "Der Kommissar",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e7/d6/77/e7d67706-d67e-7772-a8f9-f8acfc49f122/mzaf_1413715711025346052.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/39/cb/87/39cb87eb-2950-4d9c-9c7c-eca94a05af12/mzi.idxesfrt.jpg/600x600bb.jpg",
+        "release_date": "2006-07-18",
+        "duration_sec": "337",
+        "artist_genre": "new_wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/new-wave-essentials/pl.d8553b6b087248938e6ead475e3baa6f",
+        "source_url": "https://music.apple.com/us/album/der-kommissar/308899269?i=308899539",
+        "recording_id": "apple_music:308899539",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218b;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "new_wave",
+        "artist": "After the Fire",
+        "song": "Der Kommissar",
+        "recordingUrl": "https://music.apple.com/us/album/der-kommissar/308899269?i=308899539",
+        "evidenceUrl": "https://music.apple.com/us/playlist/new-wave-essentials/pl.d8553b6b087248938e6ead475e3baa6f",
+        "recordingId": "apple_music:308899539",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Alternative in New Wave Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e7/d6/77/e7d67706-d67e-7772-a8f9-f8acfc49f122/mzaf_1413715711025346052.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "308899539",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218b"
+        ],
+        "checkedAt": "2026-12-18T05:17:14.423Z",
+        "appleArtistId": "18254145",
+        "appleCollectionId": "308899269",
+        "metadataSha256": "513fd8e9cd7854968c4e5bcda3f4cc553e0082bbf689c612a13538096cf5fcbf",
+        "playlist": {
+          "name": "New Wave Essentials",
+          "position": 16,
+          "url": "https://music.apple.com/us/song/der-kommissar/308899539",
+          "sha256": "d30148265ae29d739708a0b6e0d227981f590481133c9b519c87db192ba45290",
+          "observedAt": "2026-12-18T05:07:03.687Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "771a2d37ff978680cbfc760350fda89b76bb03264ba3f427c57ef6b767a2bd72",
+          "durationSec": 30.01898,
+          "method": "AudioToolbox",
+          "pcmBytes": 10590696
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "4b17f82f96058acda8551c504e430f9c33ad70abdd254ba10d57b395aa689485",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/39/cb/87/39cb87eb-2950-4d9c-9c7c-eca94a05af12/mzi.idxesfrt.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.1551095460087537
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "new_wave",
+        "artist": "Simple Minds",
+        "song": "Don't You (Forget About Me)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/45/ea/da/45eada03-0d10-fdd1-3c48-dba500a7ec46/mzaf_16257786380485513644.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/28/6e/43/286e43ed-12e3-f007-966f-ebd6c25b96bf/15UMGIM42148.rgb.jpg/600x600bb.jpg",
+        "release_date": "1985-01-01",
+        "duration_sec": "263",
+        "artist_genre": "new_wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/new-wave-essentials/pl.d8553b6b087248938e6ead475e3baa6f",
+        "source_url": "https://music.apple.com/us/album/dont-you-forget-about-me/1443233330?i=1443234020",
+        "recording_id": "apple_music:1443234020",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218b;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "new_wave",
+        "artist": "Simple Minds",
+        "song": "Don't You (Forget About Me)",
+        "recordingUrl": "https://music.apple.com/us/album/dont-you-forget-about-me/1443233330?i=1443234020",
+        "evidenceUrl": "https://music.apple.com/us/playlist/new-wave-essentials/pl.d8553b6b087248938e6ead475e3baa6f",
+        "recordingId": "apple_music:1443234020",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Alternative in New Wave Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/45/ea/da/45eada03-0d10-fdd1-3c48-dba500a7ec46/mzaf_16257786380485513644.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1443234020",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218b"
+        ],
+        "checkedAt": "2026-12-18T05:17:15.446Z",
+        "appleArtistId": "645533",
+        "appleCollectionId": "1443233330",
+        "metadataSha256": "513fd8e9cd7854968c4e5bcda3f4cc553e0082bbf689c612a13538096cf5fcbf",
+        "playlist": {
+          "name": "New Wave Essentials",
+          "position": 17,
+          "url": "https://music.apple.com/us/song/dont-you-forget-about-me/1443234020",
+          "sha256": "d30148265ae29d739708a0b6e0d227981f590481133c9b519c87db192ba45290",
+          "observedAt": "2026-12-18T05:07:03.687Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "75b1f750e77adace583cbf25c20f8e4a64c003efdbceaa516aa483c6158e665c",
+          "durationSec": 30.004989,
+          "method": "AudioToolbox",
+          "pcmBytes": 10585760
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "5ff2502f7486effe4795cf9879ebb89d88ff57ade2b64fd1e4728fa1c6a5aad9",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/28/6e/43/286e43ed-12e3-f007-966f-ebd6c25b96bf/15UMGIM42148.rgb.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.1611638500185872
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "new_wave",
+        "artist": "Bow Wow Wow",
+        "song": "C30 C60 C90 Go",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f0/c6/c2/f0c6c2e1-c308-80e8-275a-d470ef3a650c/mzaf_12937649823346787822.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/65/76/1d/65761d17-e0f4-7edd-fe53-5ea9f0bda9b8/0724382722359_1400x1400_300dpi.jpg/600x600bb.jpg",
+        "release_date": "1980-07-01",
+        "duration_sec": "183",
+        "artist_genre": "new_wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/new-wave-deep-cuts/pl.35e391780df048d6a33be2c42ff2ab1a",
+        "source_url": "https://music.apple.com/us/album/c30-c60-c90-go/697411312?i=697411889",
+        "recording_id": "apple_music:697411889",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218b;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "new_wave",
+        "artist": "Bow Wow Wow",
+        "song": "C30 C60 C90 Go",
+        "recordingUrl": "https://music.apple.com/us/album/c30-c60-c90-go/697411312?i=697411889",
+        "evidenceUrl": "https://music.apple.com/us/playlist/new-wave-deep-cuts/pl.35e391780df048d6a33be2c42ff2ab1a",
+        "recordingId": "apple_music:697411889",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Alternative in New Wave Deep Cuts",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f0/c6/c2/f0c6c2e1-c308-80e8-275a-d470ef3a650c/mzaf_12937649823346787822.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "697411889",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218b"
+        ],
+        "checkedAt": "2026-12-18T05:17:16.344Z",
+        "appleArtistId": "636669",
+        "appleCollectionId": "697411312",
+        "metadataSha256": "0135ab0e9bc78dff5e35ae15660a335d378336ed7eada2e02daa88774dbddb63",
+        "playlist": {
+          "name": "New Wave Deep Cuts",
+          "position": 17,
+          "url": "https://music.apple.com/us/song/c30-c60-c90-go/697411889",
+          "sha256": "dfec11c44092680c6970ff79324cebb8a9930d6e6575f74e4c28eb5e1d13c281",
+          "observedAt": "2026-12-18T05:07:02.940Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "9377391d8ad7bc34e3496a01cb20325b180f2bc8e4b9139d1d42e5879ec3ad64",
+          "durationSec": 29.92907,
+          "method": "AudioToolbox",
+          "pcmBytes": 10558976
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "2869192987e9dd2fea46bc7ce22b532195b0f259a371f2134bf8230261062788",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/65/76/1d/65761d17-e0f4-7edd-fe53-5ea9f0bda9b8/0724382722359_1400x1400_300dpi.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.3008034680334166
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "new_wave",
+        "artist": "Berlin",
+        "song": "The Metro",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c1/91/e4/c191e4ca-10a9-6a2a-b8c6-fd7eda8145bc/mzaf_4318121278501130471.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/de/d8/3f/ded83f10-4162-4876-5fec-030bbb7c986c/00720642203620.rgb.jpg/600x600bb.jpg",
+        "release_date": "1981-01-01",
+        "duration_sec": "251",
+        "artist_genre": "new_wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/new-wave-essentials/pl.d8553b6b087248938e6ead475e3baa6f",
+        "source_url": "https://music.apple.com/us/album/the-metro/1440915419?i=1440915717",
+        "recording_id": "apple_music:1440915717",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218b;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "new_wave",
+        "artist": "Berlin",
+        "song": "The Metro",
+        "recordingUrl": "https://music.apple.com/us/album/the-metro/1440915419?i=1440915717",
+        "evidenceUrl": "https://music.apple.com/us/playlist/new-wave-essentials/pl.d8553b6b087248938e6ead475e3baa6f",
+        "recordingId": "apple_music:1440915717",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Alternative in New Wave Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c1/91/e4/c191e4ca-10a9-6a2a-b8c6-fd7eda8145bc/mzaf_4318121278501130471.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1440915717",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218b"
+        ],
+        "checkedAt": "2026-12-18T05:17:16.169Z",
+        "appleArtistId": "364321",
+        "appleCollectionId": "1440915419",
+        "metadataSha256": "513fd8e9cd7854968c4e5bcda3f4cc553e0082bbf689c612a13538096cf5fcbf",
+        "playlist": {
+          "name": "New Wave Essentials",
+          "position": 18,
+          "url": "https://music.apple.com/us/song/the-metro/1440915717",
+          "sha256": "d30148265ae29d739708a0b6e0d227981f590481133c9b519c87db192ba45290",
+          "observedAt": "2026-12-18T05:07:03.687Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "a765b57603203b120546e5bc2d9fcf8be78f3aa1578eaa75a6ea0504d87b20c7",
+          "durationSec": 30.004989,
+          "method": "AudioToolbox",
+          "pcmBytes": 10585760
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "e8d25cde216d1c6b8a19b820d93550e22e976aa666c4856e565bb0e403a9b9af",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/de/d8/3f/ded83f10-4162-4876-5fec-030bbb7c986c/00720642203620.rgb.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.2927595570049983
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "new_wave",
+        "artist": "Tears for Fears",
+        "song": "The Hurting",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/97/88/b3/9788b357-7c3a-b678-e88b-a8d8886e7d36/mzaf_13906417099726690015.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f2/91/fd/f291fdb1-9857-7e8f-2f14-592b39fb53dc/06UMGIM52624.rgb.jpg/600x600bb.jpg",
+        "release_date": "1983-03-07",
+        "duration_sec": "256",
+        "artist_genre": "new_wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/new-wave-deep-cuts/pl.35e391780df048d6a33be2c42ff2ab1a",
+        "source_url": "https://music.apple.com/us/album/the-hurting/1440912595?i=1440912603",
+        "recording_id": "apple_music:1440912603",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218b;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "new_wave",
+        "artist": "Tears for Fears",
+        "song": "The Hurting",
+        "recordingUrl": "https://music.apple.com/us/album/the-hurting/1440912595?i=1440912603",
+        "evidenceUrl": "https://music.apple.com/us/playlist/new-wave-deep-cuts/pl.35e391780df048d6a33be2c42ff2ab1a",
+        "recordingId": "apple_music:1440912603",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Alternative in New Wave Deep Cuts",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/97/88/b3/9788b357-7c3a-b678-e88b-a8d8886e7d36/mzaf_13906417099726690015.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1440912603",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218b"
+        ],
+        "checkedAt": "2026-12-18T05:17:18.406Z",
+        "appleArtistId": "45218",
+        "appleCollectionId": "1440912595",
+        "metadataSha256": "0135ab0e9bc78dff5e35ae15660a335d378336ed7eada2e02daa88774dbddb63",
+        "playlist": {
+          "name": "New Wave Deep Cuts",
+          "position": 18,
+          "url": "https://music.apple.com/us/song/the-hurting/1440912603",
+          "sha256": "dfec11c44092680c6970ff79324cebb8a9930d6e6575f74e4c28eb5e1d13c281",
+          "observedAt": "2026-12-18T05:07:02.940Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "21b8cc8fd93cdaf4a211580724e0296adeef384e3ece0754158610e33eb25d9a",
+          "durationSec": 30.014603,
+          "method": "AudioToolbox",
+          "pcmBytes": 10589152
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "28c6c3df48a8e028f24acbb96b17b3c24b36ab28ba80a0fe839d2a69492f27c1",
+          "width": 600,
+          "height": 595,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f2/91/fd/f291fdb1-9857-7e8f-2f14-592b39fb53dc/06UMGIM52624.rgb.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.153269920004623
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "new_wave",
+        "artist": "Thompson Twins",
+        "song": "In the Name of Love",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/bc/30/30/bc303077-5f78-4f86-429e-31b96c791e22/mzaf_15666277608827510782.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/e9/69/4b/e9694b59-aeb7-ab74-3b86-3d746ae57346/0884977816280.jpg/600x600bb.jpg",
+        "release_date": "1982-02-26",
+        "duration_sec": "233",
+        "artist_genre": "new_wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/new-wave-deep-cuts/pl.35e391780df048d6a33be2c42ff2ab1a",
+        "source_url": "https://music.apple.com/us/album/in-the-name-of-love/1675299288?i=1675299289",
+        "recording_id": "apple_music:1675299289",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218b;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "new_wave",
+        "artist": "Thompson Twins",
+        "song": "In the Name of Love",
+        "recordingUrl": "https://music.apple.com/us/album/in-the-name-of-love/1675299288?i=1675299289",
+        "evidenceUrl": "https://music.apple.com/us/playlist/new-wave-deep-cuts/pl.35e391780df048d6a33be2c42ff2ab1a",
+        "recordingId": "apple_music:1675299289",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Alternative in New Wave Deep Cuts",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/bc/30/30/bc303077-5f78-4f86-429e-31b96c791e22/mzaf_15666277608827510782.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1675299289",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218b"
+        ],
+        "checkedAt": "2026-12-18T05:17:19.187Z",
+        "appleArtistId": "395429",
+        "appleCollectionId": "1675299288",
+        "metadataSha256": "0135ab0e9bc78dff5e35ae15660a335d378336ed7eada2e02daa88774dbddb63",
+        "playlist": {
+          "name": "New Wave Deep Cuts",
+          "position": 19,
+          "url": "https://music.apple.com/us/song/in-the-name-of-love/1675299289",
+          "sha256": "dfec11c44092680c6970ff79324cebb8a9930d6e6575f74e4c28eb5e1d13c281",
+          "observedAt": "2026-12-18T05:07:02.940Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "bd4c53d589c427d60eb5b94217a3a413b00975cd55b9279d97cabdded69284a2",
+          "durationSec": 29.92907,
+          "method": "AudioToolbox",
+          "pcmBytes": 10558976
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "23bf7c49440f217de2484288f9c4344e327ff0eb5cdd8717a0356427c09e032d",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/e9/69/4b/e9694b59-aeb7-ab74-3b86-3d746ae57346/0884977816280.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.3727106969991283
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "new_wave",
+        "artist": "'Til Tuesday",
+        "song": "Voices Carry",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/00/b6/f2/00b6f289-b0cc-3b94-2a0d-6bbb01b98ac3/mzaf_249628898318284294.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/2e/7d/bd/2e7dbdc6-7f24-147c-9a9b-2108dc39dba9/886446661773.jpg/600x600bb.jpg",
+        "release_date": "2012-02-27",
+        "duration_sec": "264",
+        "artist_genre": "new_wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/new-wave-essentials/pl.d8553b6b087248938e6ead475e3baa6f",
+        "source_url": "https://music.apple.com/us/album/voices-carry/1282208222?i=1282208712",
+        "recording_id": "apple_music:1282208712",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218b;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "new_wave",
+        "artist": "'Til Tuesday",
+        "song": "Voices Carry",
+        "recordingUrl": "https://music.apple.com/us/album/voices-carry/1282208222?i=1282208712",
+        "evidenceUrl": "https://music.apple.com/us/playlist/new-wave-essentials/pl.d8553b6b087248938e6ead475e3baa6f",
+        "recordingId": "apple_music:1282208712",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Alternative in New Wave Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/00/b6/f2/00b6f289-b0cc-3b94-2a0d-6bbb01b98ac3/mzaf_249628898318284294.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1282208712",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218b"
+        ],
+        "checkedAt": "2026-12-18T05:17:20.031Z",
+        "appleArtistId": "658057",
+        "appleCollectionId": "1282208222",
+        "metadataSha256": "513fd8e9cd7854968c4e5bcda3f4cc553e0082bbf689c612a13538096cf5fcbf",
+        "playlist": {
+          "name": "New Wave Essentials",
+          "position": 20,
+          "url": "https://music.apple.com/us/song/voices-carry/1282208712",
+          "sha256": "d30148265ae29d739708a0b6e0d227981f590481133c9b519c87db192ba45290",
+          "observedAt": "2026-12-18T05:07:03.687Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "6663b19432ee76555af012c786580a2b0330762dd401a7f76db8fb6bd28b4a78",
+          "durationSec": 30.01898,
+          "method": "AudioToolbox",
+          "pcmBytes": 10590696
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "481cd12ed9b45998e9cffa643f60562113f2a618eb8d4569c86c358917f43e19",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/2e/7d/bd/2e7dbdc6-7f24-147c-9a9b-2108dc39dba9/886446661773.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.214252407988298
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "new_wave",
+        "artist": "Men At Work",
+        "song": "It's a Mistake",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/90/da/73/90da7355-1abc-2f56-b425-d3d6bb1bcc7a/mzaf_13193621775801071294.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/98/cc/af/mzi.cysqreaq.jpg/600x600bb.jpg",
+        "release_date": "1983-01-01",
+        "duration_sec": "287",
+        "artist_genre": "new_wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/new-wave-deep-cuts/pl.35e391780df048d6a33be2c42ff2ab1a",
+        "source_url": "https://music.apple.com/us/album/its-a-mistake/402297195?i=402297433",
+        "recording_id": "apple_music:402297433",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218b;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "new_wave",
+        "artist": "Men At Work",
+        "song": "It's a Mistake",
+        "recordingUrl": "https://music.apple.com/us/album/its-a-mistake/402297195?i=402297433",
+        "evidenceUrl": "https://music.apple.com/us/playlist/new-wave-deep-cuts/pl.35e391780df048d6a33be2c42ff2ab1a",
+        "recordingId": "apple_music:402297433",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Alternative in New Wave Deep Cuts",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/90/da/73/90da7355-1abc-2f56-b425-d3d6bb1bcc7a/mzaf_13193621775801071294.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "402297433",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218b"
+        ],
+        "checkedAt": "2026-12-18T05:17:20.481Z",
+        "appleArtistId": "15412031",
+        "appleCollectionId": "402297195",
+        "metadataSha256": "0135ab0e9bc78dff5e35ae15660a335d378336ed7eada2e02daa88774dbddb63",
+        "playlist": {
+          "name": "New Wave Deep Cuts",
+          "position": 20,
+          "url": "https://music.apple.com/us/song/its-a-mistake/402297433",
+          "sha256": "dfec11c44092680c6970ff79324cebb8a9930d6e6575f74e4c28eb5e1d13c281",
+          "observedAt": "2026-12-18T05:07:02.940Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "b6723961d687c2e1f08142f69451411000938487468185e14b4499d6901f7ce1",
+          "durationSec": 30.01898,
+          "method": "AudioToolbox",
+          "pcmBytes": 10590696
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "952c052e4cc83cd27eacc301deadce306a1ff46c4872b68c1c2f30747e9c5a7f",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/98/cc/af/mzi.cysqreaq.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.295218586982343
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "new_wave",
+        "artist": "Animotion",
+        "song": "Obsession",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1a/c0/a3/1ac0a35f-8354-309a-a9f7-9779effd36c0/mzaf_13254687180020290026.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ca/a3/2c/caa32c65-d970-9b5c-2959-0a7203ee326b/25UMGIM41680.rgb.jpg/600x600bb.jpg",
+        "release_date": "1984-09-10",
+        "duration_sec": "335",
+        "artist_genre": "new_wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/new-wave-essentials/pl.d8553b6b087248938e6ead475e3baa6f",
+        "source_url": "https://music.apple.com/us/album/obsession/1860380711?i=1860380722",
+        "recording_id": "apple_music:1860380722",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218b;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "new_wave",
+        "artist": "Animotion",
+        "song": "Obsession",
+        "recordingUrl": "https://music.apple.com/us/album/obsession/1860380711?i=1860380722",
+        "evidenceUrl": "https://music.apple.com/us/playlist/new-wave-essentials/pl.d8553b6b087248938e6ead475e3baa6f",
+        "recordingId": "apple_music:1860380722",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Alternative in New Wave Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1a/c0/a3/1ac0a35f-8354-309a-a9f7-9779effd36c0/mzaf_13254687180020290026.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1860380722",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218b"
+        ],
+        "checkedAt": "2026-12-18T05:17:22.101Z",
+        "appleArtistId": "382775",
+        "appleCollectionId": "1860380711",
+        "metadataSha256": "513fd8e9cd7854968c4e5bcda3f4cc553e0082bbf689c612a13538096cf5fcbf",
+        "playlist": {
+          "name": "New Wave Essentials",
+          "position": 21,
+          "url": "https://music.apple.com/us/song/obsession/1860380722",
+          "sha256": "d30148265ae29d739708a0b6e0d227981f590481133c9b519c87db192ba45290",
+          "observedAt": "2026-12-18T05:07:03.687Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "f4514f85d283eee243d75569ec3ac1b18ba5ce8b1e79658df2d9fc48a0c73847",
+          "durationSec": 30.007982,
+          "method": "AudioToolbox",
+          "pcmBytes": 10586816
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "55b9ac5500cfb9cdae05edc49e28fd2da4ad25f2b7f3b0cd49823e38a0015332",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ca/a3/2c/caa32c65-d970-9b5c-2959-0a7203ee326b/25UMGIM41680.rgb.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.1468379799930224
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "new_wave",
+        "artist": "The Vapors",
+        "song": "Turning Japanese",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6f/a2/93/6fa293c5-a69f-be3e-89e8-5f10a5c9b81d/mzaf_12622198780008395638.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/0d/b4/35/0db43514-6c62-bb39-de5b-a625d1afaa7d/05099964844350.jpg/600x600bb.jpg",
+        "release_date": "2010-08-24",
+        "duration_sec": "225",
+        "artist_genre": "new_wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/new-wave-essentials/pl.d8553b6b087248938e6ead475e3baa6f",
+        "source_url": "https://music.apple.com/us/album/turning-japanese/714836889?i=714837031",
+        "recording_id": "apple_music:714837031",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218b;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "new_wave",
+        "artist": "The Vapors",
+        "song": "Turning Japanese",
+        "recordingUrl": "https://music.apple.com/us/album/turning-japanese/714836889?i=714837031",
+        "evidenceUrl": "https://music.apple.com/us/playlist/new-wave-essentials/pl.d8553b6b087248938e6ead475e3baa6f",
+        "recordingId": "apple_music:714837031",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Alternative in New Wave Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6f/a2/93/6fa293c5-a69f-be3e-89e8-5f10a5c9b81d/mzaf_12622198780008395638.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "714837031",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218b"
+        ],
+        "checkedAt": "2026-12-18T05:17:22.866Z",
+        "appleArtistId": "18622460",
+        "appleCollectionId": "714836889",
+        "metadataSha256": "513fd8e9cd7854968c4e5bcda3f4cc553e0082bbf689c612a13538096cf5fcbf",
+        "playlist": {
+          "name": "New Wave Essentials",
+          "position": 27,
+          "url": "https://music.apple.com/us/song/turning-japanese/714837031",
+          "sha256": "d30148265ae29d739708a0b6e0d227981f590481133c9b519c87db192ba45290",
+          "observedAt": "2026-12-18T05:07:03.687Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "4219a01abe3fd2df9eef1859f45a934214ebec8c9859a3414b36b7e5753c80d1",
+          "durationSec": 30.000454,
+          "method": "AudioToolbox",
+          "pcmBytes": 10584160
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "461203d3d59368b3eaf4e407632750da539e14e112bb70f176adc1728463800f",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/0d/b4/35/0db43514-6c62-bb39-de5b-a625d1afaa7d/05099964844350.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.1468324449661753
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "new_wave",
+        "artist": "Wang Chung",
+        "song": "Everybody Have Fun Tonight",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9c/de/e3/9cdee385-d63f-7bc7-2d0d-0aedf476b5dd/mzaf_11914343575120324935.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/75/55/35/75553525-c277-3b2a-8406-321a28a45edb/06UMGIM10781.rgb.jpg/600x600bb.jpg",
+        "release_date": "1986-09-01",
+        "duration_sec": "287",
+        "artist_genre": "new_wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/new-wave-essentials/pl.d8553b6b087248938e6ead475e3baa6f",
+        "source_url": "https://music.apple.com/us/album/everybody-have-fun-tonight/1444090564?i=1444090821",
+        "recording_id": "apple_music:1444090821",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218b;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "new_wave",
+        "artist": "Wang Chung",
+        "song": "Everybody Have Fun Tonight",
+        "recordingUrl": "https://music.apple.com/us/album/everybody-have-fun-tonight/1444090564?i=1444090821",
+        "evidenceUrl": "https://music.apple.com/us/playlist/new-wave-essentials/pl.d8553b6b087248938e6ead475e3baa6f",
+        "recordingId": "apple_music:1444090821",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Alternative in New Wave Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9c/de/e3/9cdee385-d63f-7bc7-2d0d-0aedf476b5dd/mzaf_11914343575120324935.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1444090821",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218b"
+        ],
+        "checkedAt": "2026-12-18T05:17:23.546Z",
+        "appleArtistId": "113231",
+        "appleCollectionId": "1444090564",
+        "metadataSha256": "513fd8e9cd7854968c4e5bcda3f4cc553e0082bbf689c612a13538096cf5fcbf",
+        "playlist": {
+          "name": "New Wave Essentials",
+          "position": 31,
+          "url": "https://music.apple.com/us/song/everybody-have-fun-tonight/1444090821",
+          "sha256": "d30148265ae29d739708a0b6e0d227981f590481133c9b519c87db192ba45290",
+          "observedAt": "2026-12-18T05:07:03.687Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "acdf19349ca3c7ad1e1d0156f4ab0d442e551b02910323da34d307f1ae3e2412",
+          "durationSec": 30.010998,
+          "method": "AudioToolbox",
+          "pcmBytes": 10587880
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "79c487ba4da9047038d7f093b88b7ee7b921f8e80051b1504ba84f41642e63b6",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/75/55/35/75553525-c277-3b2a-8406-321a28a45edb/06UMGIM10781.rgb.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.101501619007778
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "new_wave",
+        "artist": "Haircut 100",
+        "song": "Love Plus One",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/21/04/1a/21041ab0-b454-e66f-9d0b-a860774bd072/mzaf_14556283316526741048.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/d1/36/50/mzi.ajfopjmy.jpg/600x600bb.jpg",
+        "release_date": "1982-01-01",
+        "duration_sec": "213",
+        "artist_genre": "new_wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/new-wave-essentials/pl.d8553b6b087248938e6ead475e3baa6f",
+        "source_url": "https://music.apple.com/us/album/love-plus-one/288989497?i=288989515",
+        "recording_id": "apple_music:288989515",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218b;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "new_wave",
+        "artist": "Haircut 100",
+        "song": "Love Plus One",
+        "recordingUrl": "https://music.apple.com/us/album/love-plus-one/288989497?i=288989515",
+        "evidenceUrl": "https://music.apple.com/us/playlist/new-wave-essentials/pl.d8553b6b087248938e6ead475e3baa6f",
+        "recordingId": "apple_music:288989515",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Alternative in New Wave Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/21/04/1a/21041ab0-b454-e66f-9d0b-a860774bd072/mzaf_14556283316526741048.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "288989515",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218b"
+        ],
+        "checkedAt": "2026-12-18T05:17:24.006Z",
+        "appleArtistId": "13653048",
+        "appleCollectionId": "288989497",
+        "metadataSha256": "513fd8e9cd7854968c4e5bcda3f4cc553e0082bbf689c612a13538096cf5fcbf",
+        "playlist": {
+          "name": "New Wave Essentials",
+          "position": 33,
+          "url": "https://music.apple.com/us/song/love-plus-one/288989515",
+          "sha256": "d30148265ae29d739708a0b6e0d227981f590481133c9b519c87db192ba45290",
+          "observedAt": "2026-12-18T05:07:03.687Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "8e5fb34f891c969effbde3b43688f43127cb1502d0369339277b2379d594c094",
+          "durationSec": 29.92907,
+          "method": "AudioToolbox",
+          "pcmBytes": 10558976
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "8cd3ba18f2ca081485d5b12662e15d06ce7c055a377a8930b7591a859861b4b1",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/d1/36/50/mzi.ajfopjmy.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.363507496003497
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "new_wave",
+        "artist": "Japan",
+        "song": "All Tomorrow's Parties (7\" Version)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/77/75/16/77751613-cc58-d40e-c9f8-3482c62955b2/mzaf_14543603119451863482.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/12/a5/0d/12a50d48-3956-ad9e-718e-82e18f4323ea/888880494566.jpg/600x600bb.jpg",
+        "release_date": "1981-09-11",
+        "duration_sec": "254",
+        "artist_genre": "new_wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/new-wave-deep-cuts/pl.35e391780df048d6a33be2c42ff2ab1a",
+        "source_url": "https://music.apple.com/us/album/all-tomorrows-parties-7-version/309676576?i=309676591",
+        "recording_id": "apple_music:309676591",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218b;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "new_wave",
+        "artist": "Japan",
+        "song": "All Tomorrow's Parties (7\" Version)",
+        "recordingUrl": "https://music.apple.com/us/album/all-tomorrows-parties-7-version/309676576?i=309676591",
+        "evidenceUrl": "https://music.apple.com/us/playlist/new-wave-deep-cuts/pl.35e391780df048d6a33be2c42ff2ab1a",
+        "recordingId": "apple_music:309676591",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Alternative in New Wave Deep Cuts",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/77/75/16/77751613-cc58-d40e-c9f8-3482c62955b2/mzaf_14543603119451863482.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "309676591",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218b"
+        ],
+        "checkedAt": "2026-12-18T05:17:25.745Z",
+        "appleArtistId": "13670529",
+        "appleCollectionId": "309676576",
+        "metadataSha256": "0135ab0e9bc78dff5e35ae15660a335d378336ed7eada2e02daa88774dbddb63",
+        "playlist": {
+          "name": "New Wave Deep Cuts",
+          "position": 35,
+          "url": "https://music.apple.com/us/song/all-tomorrows-parties-7-version/309676591",
+          "sha256": "dfec11c44092680c6970ff79324cebb8a9930d6e6575f74e4c28eb5e1d13c281",
+          "observedAt": "2026-12-18T05:07:02.940Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "b1e7833826ae42b4211f844f0a6ac907d7ec18b98c1c3d5fe63d129127a212c0",
+          "durationSec": 30.01898,
+          "method": "AudioToolbox",
+          "pcmBytes": 10590696
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "99778f48a851ab967a5f2030791b163c91738d9911d38c42263e439bdf780667",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/12/a5/0d/12a50d48-3956-ad9e-718e-82e18f4323ea/888880494566.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.351226882001787
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "new_wave",
+        "artist": "Heaven 17",
+        "song": "Play to Win",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fa/4d/15/fa4d15fd-4957-1ef6-b6b9-c0c832a4d606/mzaf_3863075147862583865.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/aa/e0/40/aae04046-febb-fc3b-40b9-d86d00b94b97/00094637650950.jpg/600x600bb.jpg",
+        "release_date": "1981-01-01",
+        "duration_sec": "218",
+        "artist_genre": "new_wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/new-wave-deep-cuts/pl.35e391780df048d6a33be2c42ff2ab1a",
+        "source_url": "https://music.apple.com/us/album/play-to-win/714604615?i=714605230",
+        "recording_id": "apple_music:714605230",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218b;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "new_wave",
+        "artist": "Heaven 17",
+        "song": "Play to Win",
+        "recordingUrl": "https://music.apple.com/us/album/play-to-win/714604615?i=714605230",
+        "evidenceUrl": "https://music.apple.com/us/playlist/new-wave-deep-cuts/pl.35e391780df048d6a33be2c42ff2ab1a",
+        "recordingId": "apple_music:714605230",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Alternative in New Wave Deep Cuts",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fa/4d/15/fa4d15fd-4957-1ef6-b6b9-c0c832a4d606/mzaf_3863075147862583865.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "714605230",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218b"
+        ],
+        "checkedAt": "2026-12-18T05:17:25.590Z",
+        "appleArtistId": "5903146",
+        "appleCollectionId": "714604615",
+        "metadataSha256": "0135ab0e9bc78dff5e35ae15660a335d378336ed7eada2e02daa88774dbddb63",
+        "playlist": {
+          "name": "New Wave Deep Cuts",
+          "position": 36,
+          "url": "https://music.apple.com/us/song/play-to-win/714605230",
+          "sha256": "dfec11c44092680c6970ff79324cebb8a9930d6e6575f74e4c28eb5e1d13c281",
+          "observedAt": "2026-12-18T05:07:02.940Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "b02f282050baaef68371f42322e8d6aa3ddb4238b9e1674393c77efb3034d9a6",
+          "durationSec": 30.020408,
+          "method": "AudioToolbox",
+          "pcmBytes": 10591200
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "85a7ad4ba099cc1671924d2cde869e28afe977fcb4a29cfe7fd11507dcad36cd",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/aa/e0/40/aae04046-febb-fc3b-40b9-d86d00b94b97/00094637650950.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.128737815966114
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "new_wave",
+        "artist": "Nena",
+        "song": "99 Luftballons (Remastered 2024)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/38/c3/e7/38c3e7e9-07c7-9cb6-4d06-2dbd8564d141/mzaf_16891194927922214237.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/05/ab/e0/05abe006-c717-5db3-db84-b3179f0af8bf/4099964122190.jpg/600x600bb.jpg",
+        "release_date": "2024-11-01",
+        "duration_sec": "233",
+        "artist_genre": "new_wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/new-wave-essentials/pl.d8553b6b087248938e6ead475e3baa6f",
+        "source_url": "https://music.apple.com/us/album/99-luftballons-remastered-2024/1765320021?i=1765320242",
+        "recording_id": "apple_music:1765320242",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218b;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "new_wave",
+        "artist": "Nena",
+        "song": "99 Luftballons (Remastered 2024)",
+        "recordingUrl": "https://music.apple.com/us/album/99-luftballons-remastered-2024/1765320021?i=1765320242",
+        "evidenceUrl": "https://music.apple.com/us/playlist/new-wave-essentials/pl.d8553b6b087248938e6ead475e3baa6f",
+        "recordingId": "apple_music:1765320242",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Alternative in New Wave Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/38/c3/e7/38c3e7e9-07c7-9cb6-4d06-2dbd8564d141/mzaf_16891194927922214237.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1765320242",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218b"
+        ],
+        "checkedAt": "2026-12-18T05:17:26.784Z",
+        "appleArtistId": "14430880",
+        "appleCollectionId": "1765320021",
+        "metadataSha256": "513fd8e9cd7854968c4e5bcda3f4cc553e0082bbf689c612a13538096cf5fcbf",
+        "playlist": {
+          "name": "New Wave Essentials",
+          "position": 37,
+          "url": "https://music.apple.com/us/song/99-luftballons-remastered-2024/1765320242",
+          "sha256": "d30148265ae29d739708a0b6e0d227981f590481133c9b519c87db192ba45290",
+          "observedAt": "2026-12-18T05:07:03.687Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "cf640fb9619c9cf45dbf3122aa808e6086618323bd439ed63a9cd9a29ac65051",
+          "durationSec": 30.000454,
+          "method": "AudioToolbox",
+          "pcmBytes": 10584160
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "70c4e6ae73c41e41fa69678e36ac70fdca19ca5145bf7b162e4c42a7058699c9",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/05/ab/e0/05abe006-c717-5db3-db84-b3179f0af8bf/4099964122190.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.130731156997828
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "new_wave",
+        "artist": "The Psychedelic Furs",
+        "song": "Heaven",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a4/dc/dc/a4dcdcd9-62d3-2cbb-902c-d109c8a8289e/mzaf_1816560072840500500.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/55/af/55/mzi.cwgncpag.jpg/600x600bb.jpg",
+        "release_date": "1984-08-21",
+        "duration_sec": "207",
+        "artist_genre": "new_wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/new-wave-deep-cuts/pl.35e391780df048d6a33be2c42ff2ab1a",
+        "source_url": "https://music.apple.com/us/album/heaven/185821140?i=185821290",
+        "recording_id": "apple_music:185821290",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218b;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "new_wave",
+        "artist": "The Psychedelic Furs",
+        "song": "Heaven",
+        "recordingUrl": "https://music.apple.com/us/album/heaven/185821140?i=185821290",
+        "evidenceUrl": "https://music.apple.com/us/playlist/new-wave-deep-cuts/pl.35e391780df048d6a33be2c42ff2ab1a",
+        "recordingId": "apple_music:185821290",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Alternative in New Wave Deep Cuts",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a4/dc/dc/a4dcdcd9-62d3-2cbb-902c-d109c8a8289e/mzaf_1816560072840500500.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "185821290",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218b"
+        ],
+        "checkedAt": "2026-12-18T05:17:29.026Z",
+        "appleArtistId": "515449",
+        "appleCollectionId": "185821140",
+        "metadataSha256": "0135ab0e9bc78dff5e35ae15660a335d378336ed7eada2e02daa88774dbddb63",
+        "playlist": {
+          "name": "New Wave Deep Cuts",
+          "position": 37,
+          "url": "https://music.apple.com/us/song/heaven/185821290",
+          "sha256": "dfec11c44092680c6970ff79324cebb8a9930d6e6575f74e4c28eb5e1d13c281",
+          "observedAt": "2026-12-18T05:07:02.940Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "01329c238c03b6ac22983fb4f9e48ee431005d434d0686fd16e039b99f1470b7",
+          "durationSec": 30.01898,
+          "method": "AudioToolbox",
+          "pcmBytes": 10590696
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "dd7cff13fa48649ce87073de06cce085fe1c24bdf6099d7ed270dadb9a5f0725",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/55/af/55/mzi.cwgncpag.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.2698305239780368
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "new_wave",
+        "artist": "Kajagoogoo",
+        "song": "Too Shy",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6b/77/42/6b7742c7-7a9a-3329-cb89-9c82926432f8/mzaf_13166666944237627433.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/07/a4/22/07a422e9-063f-3108-69ff-d423dac45fe1/dj.ukhxppvd.jpg/600x600bb.jpg",
+        "release_date": "1987-01-01",
+        "duration_sec": "222",
+        "artist_genre": "new_wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/new-wave-essentials/pl.d8553b6b087248938e6ead475e3baa6f",
+        "source_url": "https://music.apple.com/us/album/too-shy/695557891?i=695557897",
+        "recording_id": "apple_music:695557897",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218b;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "new_wave",
+        "artist": "Kajagoogoo",
+        "song": "Too Shy",
+        "recordingUrl": "https://music.apple.com/us/album/too-shy/695557891?i=695557897",
+        "evidenceUrl": "https://music.apple.com/us/playlist/new-wave-essentials/pl.d8553b6b087248938e6ead475e3baa6f",
+        "recordingId": "apple_music:695557897",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Alternative in New Wave Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6b/77/42/6b7742c7-7a9a-3329-cb89-9c82926432f8/mzaf_13166666944237627433.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "695557897",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218b"
+        ],
+        "checkedAt": "2026-12-18T05:17:27.492Z",
+        "appleArtistId": "18410708",
+        "appleCollectionId": "695557891",
+        "metadataSha256": "513fd8e9cd7854968c4e5bcda3f4cc553e0082bbf689c612a13538096cf5fcbf",
+        "playlist": {
+          "name": "New Wave Essentials",
+          "position": 38,
+          "url": "https://music.apple.com/us/song/too-shy/695557897",
+          "sha256": "d30148265ae29d739708a0b6e0d227981f590481133c9b519c87db192ba45290",
+          "observedAt": "2026-12-18T05:07:03.687Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "5dc54aaedf3e434862c0aece9bdf6be698e97c6af8b568bf8705e600bcb47117",
+          "durationSec": 30.01898,
+          "method": "AudioToolbox",
+          "pcmBytes": 10590696
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "b41aad43d9477f0a25fe0c95d45890c4a14f01bbc7f7bdf39486a48c402f66a2",
+          "width": 600,
+          "height": 594,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/07/a4/22/07a422e9-063f-3108-69ff-d423dac45fe1/dj.ukhxppvd.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.2160684069931036
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "new_wave",
+        "artist": "The Romantics",
+        "song": "What I Like About You",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c3/d1/73/c3d17335-75cf-329d-d78f-d057220ca1b4/mzaf_5606494873775236322.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/2a/dc/12/2adc126a-9423-c7b1-c688-08b5b13a1fb7/mzi.wdsyzrlg.jpg/600x600bb.jpg",
+        "release_date": "1980-01-04",
+        "duration_sec": "175",
+        "artist_genre": "new_wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/new-wave-essentials/pl.d8553b6b087248938e6ead475e3baa6f",
+        "source_url": "https://music.apple.com/us/album/what-i-like-about-you/203279456?i=203280224",
+        "recording_id": "apple_music:203280224",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218b;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "new_wave",
+        "artist": "The Romantics",
+        "song": "What I Like About You",
+        "recordingUrl": "https://music.apple.com/us/album/what-i-like-about-you/203279456?i=203280224",
+        "evidenceUrl": "https://music.apple.com/us/playlist/new-wave-essentials/pl.d8553b6b087248938e6ead475e3baa6f",
+        "recordingId": "apple_music:203280224",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Alternative in New Wave Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c3/d1/73/c3d17335-75cf-329d-d78f-d057220ca1b4/mzaf_5606494873775236322.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "203280224",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218b"
+        ],
+        "checkedAt": "2026-12-18T05:17:29.147Z",
+        "appleArtistId": "522219",
+        "appleCollectionId": "203279456",
+        "metadataSha256": "513fd8e9cd7854968c4e5bcda3f4cc553e0082bbf689c612a13538096cf5fcbf",
+        "playlist": {
+          "name": "New Wave Essentials",
+          "position": 39,
+          "url": "https://music.apple.com/us/song/what-i-like-about-you/203280224",
+          "sha256": "d30148265ae29d739708a0b6e0d227981f590481133c9b519c87db192ba45290",
+          "observedAt": "2026-12-18T05:07:03.687Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "5f02c32c8d4b03b96247b44ba62727b352d624f4cb941f717397a1e6ef51bc51",
+          "durationSec": 30.01898,
+          "method": "AudioToolbox",
+          "pcmBytes": 10590696
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "2c9f5adaa32306a316cade81d5881c60b46acad3c8dd3368c23ac0ca5fa1a6ff",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/2a/dc/12/2adc126a-9423-c7b1-c688-08b5b13a1fb7/mzi.wdsyzrlg.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.2976239100202425
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "new_wave",
+        "artist": "Roxy Music",
+        "song": "More Than This",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b9/36/7b/b9367b55-1020-2d34-640c-ca0b54ed5cd1/mzaf_11272239635944078517.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/72/ec/3b/72ec3b11-1060-be9d-1927-ddc611609be0/13UABIM59240.rgb.jpg/600x600bb.jpg",
+        "release_date": "1982-05-28",
+        "duration_sec": "271",
+        "artist_genre": "new_wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/new-wave-essentials/pl.d8553b6b087248938e6ead475e3baa6f",
+        "source_url": "https://music.apple.com/us/album/more-than-this/723875837?i=723876319",
+        "recording_id": "apple_music:723876319",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218b;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "new_wave",
+        "artist": "Roxy Music",
+        "song": "More Than This",
+        "recordingUrl": "https://music.apple.com/us/album/more-than-this/723875837?i=723876319",
+        "evidenceUrl": "https://music.apple.com/us/playlist/new-wave-essentials/pl.d8553b6b087248938e6ead475e3baa6f",
+        "recordingId": "apple_music:723876319",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Alternative in New Wave Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b9/36/7b/b9367b55-1020-2d34-640c-ca0b54ed5cd1/mzaf_11272239635944078517.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "723876319",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218b"
+        ],
+        "checkedAt": "2026-12-18T05:17:29.211Z",
+        "appleArtistId": "650587",
+        "appleCollectionId": "723875837",
+        "metadataSha256": "5e9a90f7f175f9e588f0d526730f2d6429f095eed246ceba3237e90afc9c76dc",
+        "playlist": {
+          "name": "New Wave Essentials",
+          "position": 40,
+          "url": "https://music.apple.com/us/song/more-than-this/723876319",
+          "sha256": "d30148265ae29d739708a0b6e0d227981f590481133c9b519c87db192ba45290",
+          "observedAt": "2026-12-18T05:07:03.687Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "caea1cf3946fc6fbab5765927943c9512fd80f66daf6efc765560ee96d2128eb",
+          "durationSec": 30.000454,
+          "method": "AudioToolbox",
+          "pcmBytes": 10584160
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "997d461130613d3090430a035430019d2c93dea2fdb5870b611c76df066af059",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/72/ec/3b/72ec3b11-1060-be9d-1927-ddc611609be0/13UABIM59240.rgb.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.245927947017749
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "new_wave",
+        "artist": "China Crisis",
+        "song": "The Highest High",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/40/3d/e3/403de3f2-9a66-4e79-e8b8-c9c81b884dc8/mzaf_17422051308176150959.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/37/5c/00/375c0075-b298-1ac4-4eb6-ac1cd5c17a41/00077778670759.jpg/600x600bb.jpg",
+        "release_date": "1985-01-01",
+        "duration_sec": "255",
+        "artist_genre": "new_wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/new-wave-deep-cuts/pl.35e391780df048d6a33be2c42ff2ab1a",
+        "source_url": "https://music.apple.com/us/album/the-highest-high/723332639?i=723332644",
+        "recording_id": "apple_music:723332644",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218b;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "new_wave",
+        "artist": "China Crisis",
+        "song": "The Highest High",
+        "recordingUrl": "https://music.apple.com/us/album/the-highest-high/723332639?i=723332644",
+        "evidenceUrl": "https://music.apple.com/us/playlist/new-wave-deep-cuts/pl.35e391780df048d6a33be2c42ff2ab1a",
+        "recordingId": "apple_music:723332644",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Alternative in New Wave Deep Cuts",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/40/3d/e3/403de3f2-9a66-4e79-e8b8-c9c81b884dc8/mzaf_17422051308176150959.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "723332644",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218b"
+        ],
+        "checkedAt": "2026-12-18T05:17:32.034Z",
+        "appleArtistId": "14139910",
+        "appleCollectionId": "723332639",
+        "metadataSha256": "0135ab0e9bc78dff5e35ae15660a335d378336ed7eada2e02daa88774dbddb63",
+        "playlist": {
+          "name": "New Wave Deep Cuts",
+          "position": 41,
+          "url": "https://music.apple.com/us/song/the-highest-high/723332644",
+          "sha256": "dfec11c44092680c6970ff79324cebb8a9930d6e6575f74e4c28eb5e1d13c281",
+          "observedAt": "2026-12-18T05:07:02.940Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "0259a0a88821cd992b31c5679121540190688931b8dbc4b707be8bd23b97cb45",
+          "durationSec": 30.000454,
+          "method": "AudioToolbox",
+          "pcmBytes": 10584160
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "839a669c82615e665721f11c5cc172b25ce142b0e293b80ee5f06d65e7d29720",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/37/5c/00/375c0075-b298-1ac4-4eb6-ac1cd5c17a41/00077778670759.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.140653222018984
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "new_wave",
+        "artist": "The Buggles",
+        "song": "Video Killed the Radio Star",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f8/86/41/f8864178-e88b-c457-ba5e-d3735c24b64b/mzaf_11658591132409709159.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/16/21/ea/1621eaf0-f7c8-c9e9-5eaf-e11a7ec87610/06UMGIM01037.rgb.jpg/600x600bb.jpg",
+        "release_date": "1979-10-01",
+        "duration_sec": "254",
+        "artist_genre": "new_wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/new-wave-essentials/pl.d8553b6b087248938e6ead475e3baa6f",
+        "source_url": "https://music.apple.com/us/album/video-killed-the-radio-star/1444090125?i=1444090128",
+        "recording_id": "apple_music:1444090128",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218b;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "new_wave",
+        "artist": "The Buggles",
+        "song": "Video Killed the Radio Star",
+        "recordingUrl": "https://music.apple.com/us/album/video-killed-the-radio-star/1444090125?i=1444090128",
+        "evidenceUrl": "https://music.apple.com/us/playlist/new-wave-essentials/pl.d8553b6b087248938e6ead475e3baa6f",
+        "recordingId": "apple_music:1444090128",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Alternative in New Wave Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f8/86/41/f8864178-e88b-c457-ba5e-d3735c24b64b/mzaf_11658591132409709159.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1444090128",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218b"
+        ],
+        "checkedAt": "2026-12-18T05:17:32.134Z",
+        "appleArtistId": "1534861",
+        "appleCollectionId": "1444090125",
+        "metadataSha256": "5e9a90f7f175f9e588f0d526730f2d6429f095eed246ceba3237e90afc9c76dc",
+        "playlist": {
+          "name": "New Wave Essentials",
+          "position": 42,
+          "url": "https://music.apple.com/us/song/video-killed-the-radio-star/1444090128",
+          "sha256": "d30148265ae29d739708a0b6e0d227981f590481133c9b519c87db192ba45290",
+          "observedAt": "2026-12-18T05:07:03.687Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "3c2013d37db4aa2607aa60a13b9910ca4bbc673b828e8d9d7f4db17f90ab488d",
+          "durationSec": 30.01898,
+          "method": "AudioToolbox",
+          "pcmBytes": 10590696
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "ba2c292021fc7827837cc07e756a5a5b6a7ff37428ca87c1e9a874d46a03d965",
+          "width": 600,
+          "height": 585,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/16/21/ea/1621eaf0-f7c8-c9e9-5eaf-e11a7ec87610/06UMGIM01037.rgb.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.2227175769932543
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "new_wave",
+        "artist": "Naked Eyes",
+        "song": "When the Lights Go Out (2018 Remaster)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d4/5c/00/d45c0055-7eaa-76ce-487d-e24f9de91126/mzaf_34876529907008451.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/4a/8a/3c/4a8a3c90-e939-0f66-34ce-58ead22e914e/5060516092673.png/600x600bb.jpg",
+        "release_date": "1983-01-01",
+        "duration_sec": "183",
+        "artist_genre": "new_wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/new-wave-deep-cuts/pl.35e391780df048d6a33be2c42ff2ab1a",
+        "source_url": "https://music.apple.com/us/album/when-the-lights-go-out-2018-remaster/1629189338?i=1629189341",
+        "recording_id": "apple_music:1629189341",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218b;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "new_wave",
+        "artist": "Naked Eyes",
+        "song": "When the Lights Go Out (2018 Remaster)",
+        "recordingUrl": "https://music.apple.com/us/album/when-the-lights-go-out-2018-remaster/1629189338?i=1629189341",
+        "evidenceUrl": "https://music.apple.com/us/playlist/new-wave-deep-cuts/pl.35e391780df048d6a33be2c42ff2ab1a",
+        "recordingId": "apple_music:1629189341",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Alternative in New Wave Deep Cuts",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d4/5c/00/d45c0055-7eaa-76ce-487d-e24f9de91126/mzaf_34876529907008451.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1629189341",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218b"
+        ],
+        "checkedAt": "2026-12-18T05:17:33.636Z",
+        "appleArtistId": "532313",
+        "appleCollectionId": "1629189338",
+        "metadataSha256": "0135ab0e9bc78dff5e35ae15660a335d378336ed7eada2e02daa88774dbddb63",
+        "playlist": {
+          "name": "New Wave Deep Cuts",
+          "position": 42,
+          "url": "https://music.apple.com/us/song/when-the-lights-go-out-2018-remaster/1629189341",
+          "sha256": "dfec11c44092680c6970ff79324cebb8a9930d6e6575f74e4c28eb5e1d13c281",
+          "observedAt": "2026-12-18T05:07:02.940Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "fd5c7d4ff6787f8cd5569d655389579c0664309b76f3f0722d1ad45fda40612e",
+          "durationSec": 30.009705,
+          "method": "AudioToolbox",
+          "pcmBytes": 10587424
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "e4b3b5b48bc6d9ffd8949cb667d771f74fdbceee8153dba594d5d8d4afcb548f",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/4a/8a/3c/4a8a3c90-e939-0f66-34ce-58ead22e914e/5060516092673.png/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.193961802017191
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "new_wave",
+        "artist": "Missing Persons",
+        "song": "Walking In L.A.",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/44/0a/f4/440af43d-7fb6-0a78-9ee3-e55754327717/mzaf_7475373262741634883.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/60/21/fd/6021fd64-53eb-03f3-6475-ce27bcc55c9a/13UABIM54811.rgb.jpg/600x600bb.jpg",
+        "release_date": "1982-10-08",
+        "duration_sec": "241",
+        "artist_genre": "new_wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/new-wave-essentials/pl.d8553b6b087248938e6ead475e3baa6f",
+        "source_url": "https://music.apple.com/us/album/walking-in-l-a/716217726?i=716218132",
+        "recording_id": "apple_music:716218132",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218b;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "new_wave",
+        "artist": "Missing Persons",
+        "song": "Walking In L.A.",
+        "recordingUrl": "https://music.apple.com/us/album/walking-in-l-a/716217726?i=716218132",
+        "evidenceUrl": "https://music.apple.com/us/playlist/new-wave-essentials/pl.d8553b6b087248938e6ead475e3baa6f",
+        "recordingId": "apple_music:716218132",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Alternative in New Wave Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/44/0a/f4/440af43d-7fb6-0a78-9ee3-e55754327717/mzaf_7475373262741634883.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "716218132",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218b"
+        ],
+        "checkedAt": "2026-12-18T05:17:35.126Z",
+        "appleArtistId": "6478716",
+        "appleCollectionId": "716217726",
+        "metadataSha256": "5e9a90f7f175f9e588f0d526730f2d6429f095eed246ceba3237e90afc9c76dc",
+        "playlist": {
+          "name": "New Wave Essentials",
+          "position": 47,
+          "url": "https://music.apple.com/us/song/walking-in-l-a/716218132",
+          "sha256": "d30148265ae29d739708a0b6e0d227981f590481133c9b519c87db192ba45290",
+          "observedAt": "2026-12-18T05:07:03.687Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "288cc050411683894e2569aa68b01966ca45301d6f79583939dffa8b23069efd",
+          "durationSec": 30.011429,
+          "method": "AudioToolbox",
+          "pcmBytes": 10588032
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "b2231fcbeba5c261b9af1122233965a5cc88c8a1d8bab40bdf6cca10570fbf1f",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/60/21/fd/6021fd64-53eb-03f3-6475-ce27bcc55c9a/13UABIM54811.rgb.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.2569965350055217
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "new_wave",
+        "artist": "General Public",
+        "song": "Tenderness",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f2/10/3f/f2103f1e-8b4e-4587-7a5c-52e65d47af2b/mzaf_12443363967546325877.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/03/37/5f/03375fec-fd80-50c2-ab75-29cda92eab97/0826663135039.jpg/600x600bb.jpg",
+        "release_date": "1984-01-28",
+        "duration_sec": "218",
+        "artist_genre": "new_wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/new-wave-essentials/pl.d8553b6b087248938e6ead475e3baa6f",
+        "source_url": "https://music.apple.com/us/album/tenderness/1671574636?i=1671574670",
+        "recording_id": "apple_music:1671574670",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218b;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "new_wave",
+        "artist": "General Public",
+        "song": "Tenderness",
+        "recordingUrl": "https://music.apple.com/us/album/tenderness/1671574636?i=1671574670",
+        "evidenceUrl": "https://music.apple.com/us/playlist/new-wave-essentials/pl.d8553b6b087248938e6ead475e3baa6f",
+        "recordingId": "apple_music:1671574670",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Alternative in New Wave Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f2/10/3f/f2103f1e-8b4e-4587-7a5c-52e65d47af2b/mzaf_12443363967546325877.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1671574670",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218b"
+        ],
+        "checkedAt": "2026-12-18T05:17:35.300Z",
+        "appleArtistId": "81464854",
+        "appleCollectionId": "1671574636",
+        "metadataSha256": "5e9a90f7f175f9e588f0d526730f2d6429f095eed246ceba3237e90afc9c76dc",
+        "playlist": {
+          "name": "New Wave Essentials",
+          "position": 53,
+          "url": "https://music.apple.com/us/song/tenderness/1671574670",
+          "sha256": "d30148265ae29d739708a0b6e0d227981f590481133c9b519c87db192ba45290",
+          "observedAt": "2026-12-18T05:07:03.687Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "5919a57e61859d496f57332e5564e9a165ea5042c76ac6683d8e647da9d85c6d",
+          "durationSec": 30,
+          "method": "AudioToolbox",
+          "pcmBytes": 10584000
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "e3b364e55f2cd5e2f25e53240340c71cb3a507a1d25ee6c466ce81507cd93de2",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/03/37/5f/03375fec-fd80-50c2-ab75-29cda92eab97/0826663135039.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.220960573001698
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "new_wave",
+        "artist": "Freur",
+        "song": "Doot-Doot",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/90/c1/eb/90c1eb19-7a9a-9598-7a0c-9ab13761e4b6/mzaf_14271698046827171186.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/3b/a3/95/3ba395c4-6a26-2a6e-1acc-7b30d9c3085b/mzi.incykilk.jpg/600x600bb.jpg",
+        "release_date": "1983-01-01",
+        "duration_sec": "243",
+        "artist_genre": "new_wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/new-wave-deep-cuts/pl.35e391780df048d6a33be2c42ff2ab1a",
+        "source_url": "https://music.apple.com/us/album/doot-doot/324027594?i=324027595",
+        "recording_id": "apple_music:324027595",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218b;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "new_wave",
+        "artist": "Freur",
+        "song": "Doot-Doot",
+        "recordingUrl": "https://music.apple.com/us/album/doot-doot/324027594?i=324027595",
+        "evidenceUrl": "https://music.apple.com/us/playlist/new-wave-deep-cuts/pl.35e391780df048d6a33be2c42ff2ab1a",
+        "recordingId": "apple_music:324027595",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Alternative in New Wave Deep Cuts",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/90/c1/eb/90c1eb19-7a9a-9598-7a0c-9ab13761e4b6/mzaf_14271698046827171186.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "324027595",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218b"
+        ],
+        "checkedAt": "2026-12-18T05:17:35.592Z",
+        "appleArtistId": "16347954",
+        "appleCollectionId": "324027594",
+        "metadataSha256": "d2c76cbe84477936e427ea566799d2ddac8cc81ec8e3cf4aedee38db429a95b0",
+        "playlist": {
+          "name": "New Wave Deep Cuts",
+          "position": 62,
+          "url": "https://music.apple.com/us/song/doot-doot/324027595",
+          "sha256": "dfec11c44092680c6970ff79324cebb8a9930d6e6575f74e4c28eb5e1d13c281",
+          "observedAt": "2026-12-18T05:07:02.940Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "3fbe9d4d8d6b74761472f1c0f52e6309c2d581f6837ad0fcc7ff864ac72c0aa0",
+          "durationSec": 30.01898,
+          "method": "AudioToolbox",
+          "pcmBytes": 10590696
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "96dc207d78bc10f9771d1f109c8da3a0356370128d11677704917999a85b99ea",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/3b/a3/95/3ba395c4-6a26-2a6e-1acc-7b30d9c3085b/mzi.incykilk.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.172080346031417
+        }
       }
     }
   ],

@@ -1539,12 +1539,2627 @@
         "anchorArtistName": "Knock2",
         "anchorTrackName": "select@"
       }
+    },
+    {
+      "row": {
+        "style": "bass_house",
+        "artist": "Knock2",
+        "song": "ready 2",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fa/42/f5/fa42f546-753d-7d4e-9604-d36ace379407/mzaf_12590262594690883928.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ae/a6/96/aea69698-3ee9-2550-0e34-47022a892865/199066189108.jpg/600x600bb.jpg",
+        "release_date": "2025-01-17",
+        "duration_sec": "166.913",
+        "artist_genre": "bass house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/select/1784353212?i=1784353716&uo=4",
+        "source_url": "https://music.apple.com/us/album/ready-2/1784353212?i=1784353728&uo=4",
+        "recording_id": "apple_music:1784353728",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "bass_house",
+        "artist": "Knock2",
+        "song": "ready 2",
+        "recordingUrl": "https://music.apple.com/us/album/ready-2/1784353212?i=1784353728&uo=4",
+        "recordingId": "apple_music:1784353728",
+        "provider": "apple_music",
+        "appleTrackId": "1784353728",
+        "releaseTitle": "nolimit",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fa/42/f5/fa42f546-753d-7d4e-9604-d36ace379407/mzaf_12590262594690883928.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/select/1784353212?i=1784353716&uo=4",
+        "evidenceLabel": "nolimit",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1784353212",
+        "appleArtistId": "966450646",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/ready-2/1784353212",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Knock2"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:57:33.519Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fa/42/f5/fa42f546-753d-7d4e-9604-d36ace379407/mzaf_12590262594690883928.plus.aac.p.m4a",
+          "sha256": "092173fe07657587a35f30476fdb4d9eed6029a79b8bf9e3a7f159e38bbc1385",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.010998,
+            "pcmBytes": 10587880
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e69d2d30183eb162dc77884b85c9eac04a73d4e41a1e9aaa69256cdb735e3c88",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.223282506991226,
+          "checkedAt": "2026-12-18T04:57:33.519Z",
+          "recordingId": "apple_music:1784353728",
+          "artist": "Knock2",
+          "song": "ready 2",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fa/42/f5/fa42f546-753d-7d4e-9604-d36ace379407/mzaf_12590262594690883928.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8bac5be77441136d60d9da4f6921119cf72f99529a278b57aa219d63effca0c7",
+          "playbackRate": 3
+        },
+        "metadataSha256": "80a05ff790aa260fe19ee0e6ea2840a25a4b444dacebc0a8bdb455d0eca0d2ff",
+        "anchorRecordingId": "apple_music:1784353716",
+        "anchorArtistName": "Knock2",
+        "anchorTrackName": "select@"
+      }
+    },
+    {
+      "row": {
+        "style": "bass_house",
+        "artist": "Kai Wachi",
+        "song": "Butterfly Dream",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/66/52/c2/6652c2ec-9d93-454a-d77c-5fd77721a4a4/mzaf_4077975578375817615.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/22/c1/8f/22c18f09-0e01-79ec-7ea9-5dcf51cf2f19/663918184424.jpg/600x600bb.jpg",
+        "release_date": "2025-05-09",
+        "duration_sec": "144.96",
+        "artist_genre": "bass house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/bass-house/pl.0a01d1f8c6284affb0916a14c7a11299",
+        "source_url": "https://music.apple.com/us/album/butterfly-dream/1807883820?i=1807883821&uo=4",
+        "recording_id": "apple_music:1807883821",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "bass_house",
+        "artist": "Kai Wachi",
+        "song": "Butterfly Dream",
+        "recordingUrl": "https://music.apple.com/us/album/butterfly-dream/1807883820?i=1807883821&uo=4",
+        "recordingId": "apple_music:1807883821",
+        "provider": "apple_music",
+        "appleTrackId": "1807883821",
+        "releaseTitle": "Butterfly Dream - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/66/52/c2/6652c2ec-9d93-454a-d77c-5fd77721a4a4/mzaf_4077975578375817615.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/bass-house/pl.0a01d1f8c6284affb0916a14c7a11299",
+        "evidenceLabel": "Apple Music Dance · Bass House · Butterfly Dream",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1807883820",
+        "appleArtistId": "533509509",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/butterfly-dream/1807883820",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kai Wachi"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:55:07.721Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/66/52/c2/6652c2ec-9d93-454a-d77c-5fd77721a4a4/mzaf_4077975578375817615.plus.aac.p.m4a",
+          "sha256": "300b4cfd8485885a22df2300f535ab395d3be5e044c5e9b69198c20a0bf35b03",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e200c7ea24ea0949fbfd2abdd0c7667e71042153c72210bdd55c6d132652744d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1877447820066216,
+          "checkedAt": "2026-12-18T04:55:07.721Z",
+          "recordingId": "apple_music:1807883821",
+          "artist": "Kai Wachi",
+          "song": "Butterfly Dream",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/66/52/c2/6652c2ec-9d93-454a-d77c-5fd77721a4a4/mzaf_4077975578375817615.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "214b288c0ff5e2e05e3c143bb102d7755c0f65772dfd2b93c680401ec524619c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "038c65d4ce24926922eb738f2e548f1e31b4f62d5fc99d182adbe59e5544fcdd",
+        "playlist": {
+          "name": "Bass House",
+          "position": 46,
+          "url": "https://music.apple.com/us/song/butterfly-dream/1807883821",
+          "observedAt": "2026-12-18T04:29:29.669Z",
+          "sha256": "79c8a7e7bfd512c64860c709251d02853e0d3733e3ee7837a952be84f173bd58"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "bass_house",
+        "artist": "Sikdope",
+        "song": "Move",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/30/3f/b6/303fb61c-e3d9-c1af-1d06-8c26cf4f2dec/mzaf_1594159035224491356.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/36/b1/6936b1f8-9861-96ed-3b7e-f6e6e8090fda/663918569511.jpg/600x600bb.jpg",
+        "release_date": "2025-10-17",
+        "duration_sec": "112.615",
+        "artist_genre": "bass house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/bass-house/pl.0a01d1f8c6284affb0916a14c7a11299",
+        "source_url": "https://music.apple.com/us/album/move/1843980451?i=1843980902&uo=4",
+        "recording_id": "apple_music:1843980902",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "bass_house",
+        "artist": "Sikdope",
+        "song": "Move",
+        "recordingUrl": "https://music.apple.com/us/album/move/1843980451?i=1843980902&uo=4",
+        "recordingId": "apple_music:1843980902",
+        "provider": "apple_music",
+        "appleTrackId": "1843980902",
+        "releaseTitle": "Move - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/30/3f/b6/303fb61c-e3d9-c1af-1d06-8c26cf4f2dec/mzaf_1594159035224491356.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/bass-house/pl.0a01d1f8c6284affb0916a14c7a11299",
+        "evidenceLabel": "Apple Music Dance · Bass House · Move",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1843980451",
+        "appleArtistId": "420690671",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/move/1843980451",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sikdope"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:55:15.552Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/30/3f/b6/303fb61c-e3d9-c1af-1d06-8c26cf4f2dec/mzaf_1594159035224491356.plus.aac.p.m4a",
+          "sha256": "34acc356ee73b4524e4a45fdf04059c0b8347fcf9f8fca5978608152593ed22e",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8d2b016004e2377f22d51f849116b301074f16258a1461c7ccda4c712fc6a884",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.399591157975713,
+          "checkedAt": "2026-12-18T04:55:15.552Z",
+          "recordingId": "apple_music:1843980902",
+          "artist": "Sikdope",
+          "song": "Move",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/30/3f/b6/303fb61c-e3d9-c1af-1d06-8c26cf4f2dec/mzaf_1594159035224491356.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "31610b45a55be8809bc1193d7619ff425a42ca02908e02a0f39f15be8f44d0b0",
+          "playbackRate": 3
+        },
+        "metadataSha256": "038c65d4ce24926922eb738f2e548f1e31b4f62d5fc99d182adbe59e5544fcdd",
+        "playlist": {
+          "name": "Bass House",
+          "position": 41,
+          "url": "https://music.apple.com/us/song/move/1843980902",
+          "observedAt": "2026-12-18T04:29:29.669Z",
+          "sha256": "79c8a7e7bfd512c64860c709251d02853e0d3733e3ee7837a952be84f173bd58"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "bass_house",
+        "artist": "BISHU",
+        "song": "WHAT YOU RUNNING FROM",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/87/18/7b/87187b1a-a3b5-cb36-ed8c-c421b8404393/mzaf_15333469160489161793.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6e/c6/eb/6ec6ebfe-b66b-6112-c8b5-2ac11095c4e9/663918625361.jpg/600x600bb.jpg",
+        "release_date": "2025-11-28",
+        "duration_sec": "147.0",
+        "artist_genre": "bass house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/bass-house/pl.0a01d1f8c6284affb0916a14c7a11299",
+        "source_url": "https://music.apple.com/us/album/what-you-running-from/1850001916?i=1850001917&uo=4",
+        "recording_id": "apple_music:1850001917",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "bass_house",
+        "artist": "BISHU",
+        "song": "WHAT YOU RUNNING FROM",
+        "recordingUrl": "https://music.apple.com/us/album/what-you-running-from/1850001916?i=1850001917&uo=4",
+        "recordingId": "apple_music:1850001917",
+        "provider": "apple_music",
+        "appleTrackId": "1850001917",
+        "releaseTitle": "WHAT YOU RUNNING FROM - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/87/18/7b/87187b1a-a3b5-cb36-ed8c-c421b8404393/mzaf_15333469160489161793.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/bass-house/pl.0a01d1f8c6284affb0916a14c7a11299",
+        "evidenceLabel": "Apple Music Dance · Bass House · WHAT YOU RUNNING FROM",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1850001916",
+        "appleArtistId": "920613068",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/what-you-running-from/1850001916",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "BISHU"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:55:05.446Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/87/18/7b/87187b1a-a3b5-cb36-ed8c-c421b8404393/mzaf_15333469160489161793.plus.aac.p.m4a",
+          "sha256": "9974654fb9266b6b03a04d75d4d2f0988f9a384b9c8329c1c0f157a2e90c60d0",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7fd7e50c56c708a35347faa222c54133a922678f019bba94c05e247b30f3b322",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2945030800009154,
+          "checkedAt": "2026-12-18T04:55:05.446Z",
+          "recordingId": "apple_music:1850001917",
+          "artist": "BISHU",
+          "song": "WHAT YOU RUNNING FROM",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/87/18/7b/87187b1a-a3b5-cb36-ed8c-c421b8404393/mzaf_15333469160489161793.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "63ebaf60fb52597f6fd14c3adc9d5498c31981a6ae5efd2c19b41ccb7f703bf9",
+          "playbackRate": 3
+        },
+        "metadataSha256": "038c65d4ce24926922eb738f2e548f1e31b4f62d5fc99d182adbe59e5544fcdd",
+        "playlist": {
+          "name": "Bass House",
+          "position": 36,
+          "url": "https://music.apple.com/us/song/what-you-running-from/1850001917",
+          "observedAt": "2026-12-18T04:29:29.669Z",
+          "sha256": "79c8a7e7bfd512c64860c709251d02853e0d3733e3ee7837a952be84f173bd58"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "bass_house",
+        "artist": "FrostTop & RemK",
+        "song": "GET LOUD",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9a/5c/f4/9a5cf42c-619d-cdc2-6903-f13671aa9b9a/mzaf_7318318962659805448.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/67/e1/4e/67e14eed-5050-67b6-a139-fbc24dd23990/663918799345.jpg/600x600bb.jpg",
+        "release_date": "2026-01-23",
+        "duration_sec": "189.844",
+        "artist_genre": "bass house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/bass-house/pl.0a01d1f8c6284affb0916a14c7a11299",
+        "source_url": "https://music.apple.com/us/album/get-loud/1867903287?i=1867903438&uo=4",
+        "recording_id": "apple_music:1867903438",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "bass_house",
+        "artist": "FrostTop & RemK",
+        "song": "GET LOUD",
+        "recordingUrl": "https://music.apple.com/us/album/get-loud/1867903287?i=1867903438&uo=4",
+        "recordingId": "apple_music:1867903438",
+        "provider": "apple_music",
+        "appleTrackId": "1867903438",
+        "releaseTitle": "GET LOUD - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9a/5c/f4/9a5cf42c-619d-cdc2-6903-f13671aa9b9a/mzaf_7318318962659805448.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/bass-house/pl.0a01d1f8c6284affb0916a14c7a11299",
+        "evidenceLabel": "Apple Music Dance · Bass House · GET LOUD",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1867903287",
+        "appleArtistId": "1177758641",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/get-loud/1867903287",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "FrostTop & RemK"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:55:11.613Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9a/5c/f4/9a5cf42c-619d-cdc2-6903-f13671aa9b9a/mzaf_7318318962659805448.plus.aac.p.m4a",
+          "sha256": "4ebb104502db92169cf088f8ab641bf314e83de1008879f33993b827bc1aafbf",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "300d87bef32bded24130bd80262e3f1a386ccaa267e16af989e819d4b201cf59",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.368333030983946,
+          "checkedAt": "2026-12-18T04:55:11.613Z",
+          "recordingId": "apple_music:1867903438",
+          "artist": "FrostTop & RemK",
+          "song": "GET LOUD",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9a/5c/f4/9a5cf42c-619d-cdc2-6903-f13671aa9b9a/mzaf_7318318962659805448.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "76ed3032671a1e753a878c729b9c2a8ef87a4ca551396abc29690c18dbb81484",
+          "playbackRate": 3
+        },
+        "metadataSha256": "038c65d4ce24926922eb738f2e548f1e31b4f62d5fc99d182adbe59e5544fcdd",
+        "playlist": {
+          "name": "Bass House",
+          "position": 35,
+          "url": "https://music.apple.com/us/song/get-loud/1867903438",
+          "observedAt": "2026-12-18T04:29:29.669Z",
+          "sha256": "79c8a7e7bfd512c64860c709251d02853e0d3733e3ee7837a952be84f173bd58"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "bass_house",
+        "artist": "CHYL",
+        "song": "Odyssey",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b7/60/26/b76026fb-c03f-91ac-0b42-3cce7dd205ae/mzaf_4889571502447625230.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2b/18/c2/2b18c284-904a-e889-7bf2-e9690aae5139/196874025529.jpg/600x600bb.jpg",
+        "release_date": "2026-02-06",
+        "duration_sec": "186.337",
+        "artist_genre": "bass house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/bass-house/pl.0a01d1f8c6284affb0916a14c7a11299",
+        "source_url": "https://music.apple.com/us/album/odyssey/1869781050?i=1869781053&uo=4",
+        "recording_id": "apple_music:1869781053",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "bass_house",
+        "artist": "CHYL",
+        "song": "Odyssey",
+        "recordingUrl": "https://music.apple.com/us/album/odyssey/1869781050?i=1869781053&uo=4",
+        "recordingId": "apple_music:1869781053",
+        "provider": "apple_music",
+        "appleTrackId": "1869781053",
+        "releaseTitle": "Odyssey - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b7/60/26/b76026fb-c03f-91ac-0b42-3cce7dd205ae/mzaf_4889571502447625230.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/bass-house/pl.0a01d1f8c6284affb0916a14c7a11299",
+        "evidenceLabel": "Apple Music Dance · Bass House · Odyssey",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1869781050",
+        "appleArtistId": "1501938593",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/odyssey/1869781050",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "CHYL"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:55:06.277Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b7/60/26/b76026fb-c03f-91ac-0b42-3cce7dd205ae/mzaf_4889571502447625230.plus.aac.p.m4a",
+          "sha256": "c6d7078789502b7d76f2a5259bdf97cb052f7fe1c2beca0995c87b7ffa8e88b9",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.01898,
+            "pcmBytes": 10590696
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b1e2fe5c0f0ecb53af507ae18ef75d92aa7a6b37510efedcdfbc564965196442",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.4091557510085235,
+          "checkedAt": "2026-12-18T04:55:06.277Z",
+          "recordingId": "apple_music:1869781053",
+          "artist": "CHYL",
+          "song": "Odyssey",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b7/60/26/b76026fb-c03f-91ac-0b42-3cce7dd205ae/mzaf_4889571502447625230.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ab3f3fef026ffe069211653524bee0d413ff9b7f5d177258b40dd75045ff10cc",
+          "playbackRate": 3
+        },
+        "metadataSha256": "038c65d4ce24926922eb738f2e548f1e31b4f62d5fc99d182adbe59e5544fcdd",
+        "playlist": {
+          "name": "Bass House",
+          "position": 39,
+          "url": "https://music.apple.com/us/song/odyssey/1869781053",
+          "observedAt": "2026-12-18T04:29:29.669Z",
+          "sha256": "79c8a7e7bfd512c64860c709251d02853e0d3733e3ee7837a952be84f173bd58"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "bass_house",
+        "artist": "Gentlemens Club",
+        "song": "Hit The Ground",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/41/56/c3/4156c362-ce44-bcc7-d2dc-794f5ac628ab/mzaf_2293426395758953751.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2b/ce/6b/2bce6b30-115e-64ba-0cab-82ca9112ddda/cover.jpg/600x600bb.jpg",
+        "release_date": "2026-03-06",
+        "duration_sec": "196.522",
+        "artist_genre": "bass house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/bass-house/pl.0a01d1f8c6284affb0916a14c7a11299",
+        "source_url": "https://music.apple.com/us/album/hit-the-ground/1873283692?i=1873283693&uo=4",
+        "recording_id": "apple_music:1873283693",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "bass_house",
+        "artist": "Gentlemens Club",
+        "song": "Hit The Ground",
+        "recordingUrl": "https://music.apple.com/us/album/hit-the-ground/1873283692?i=1873283693&uo=4",
+        "recordingId": "apple_music:1873283693",
+        "provider": "apple_music",
+        "appleTrackId": "1873283693",
+        "releaseTitle": "Hit The Ground - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/41/56/c3/4156c362-ce44-bcc7-d2dc-794f5ac628ab/mzaf_2293426395758953751.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/bass-house/pl.0a01d1f8c6284affb0916a14c7a11299",
+        "evidenceLabel": "Apple Music Dance · Bass House · Hit The Ground",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1873283692",
+        "appleArtistId": "1180322928",
+        "applePrimaryGenre": "Garage",
+        "metadataUrl": "https://music.apple.com/us/album/hit-the-ground/1873283692",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Gentlemens Club"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:55:05.542Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/41/56/c3/4156c362-ce44-bcc7-d2dc-794f5ac628ab/mzaf_2293426395758953751.plus.aac.p.m4a",
+          "sha256": "e2a53896ffde6cb28672c9a4e0b5db9f16a7ddd39fc9e9afee5e3b2ab500dd25",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.004989,
+            "pcmBytes": 10585760
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f8b5718a9682f1d9a7f2f9d1b4612052397df7abda9a2485f2f2bf736b476a70",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2815225120100937,
+          "checkedAt": "2026-12-18T04:55:05.542Z",
+          "recordingId": "apple_music:1873283693",
+          "artist": "Gentlemens Club",
+          "song": "Hit The Ground",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/41/56/c3/4156c362-ce44-bcc7-d2dc-794f5ac628ab/mzaf_2293426395758953751.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "490d9f1194c751c481a14de4a6407914e6b6c357e44cae1e2a5df87452c422c5",
+          "playbackRate": 3
+        },
+        "metadataSha256": "038c65d4ce24926922eb738f2e548f1e31b4f62d5fc99d182adbe59e5544fcdd",
+        "playlist": {
+          "name": "Bass House",
+          "position": 29,
+          "url": "https://music.apple.com/us/song/hit-the-ground/1873283693",
+          "observedAt": "2026-12-18T04:29:29.669Z",
+          "sha256": "79c8a7e7bfd512c64860c709251d02853e0d3733e3ee7837a952be84f173bd58"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "bass_house",
+        "artist": "DJ Susan & Dave Summer",
+        "song": "Serve Bass",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e4/ea/8d/e4ea8d7e-17fc-7f80-1c08-1d519bdc35a7/mzaf_2098443870128289024.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b6/de/19/b6de197c-7ca0-8609-995f-51b6c6691a4d/00_Cover_Art.jpg/600x600bb.jpg",
+        "release_date": "2026-03-06",
+        "duration_sec": "167.269",
+        "artist_genre": "bass house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/bass-house/pl.0a01d1f8c6284affb0916a14c7a11299",
+        "source_url": "https://music.apple.com/us/album/serve-bass/1873620417?i=1873620418&uo=4",
+        "recording_id": "apple_music:1873620418",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "bass_house",
+        "artist": "DJ Susan & Dave Summer",
+        "song": "Serve Bass",
+        "recordingUrl": "https://music.apple.com/us/album/serve-bass/1873620417?i=1873620418&uo=4",
+        "recordingId": "apple_music:1873620418",
+        "provider": "apple_music",
+        "appleTrackId": "1873620418",
+        "releaseTitle": "Serve Bass - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e4/ea/8d/e4ea8d7e-17fc-7f80-1c08-1d519bdc35a7/mzaf_2098443870128289024.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/bass-house/pl.0a01d1f8c6284affb0916a14c7a11299",
+        "evidenceLabel": "Apple Music Dance · Bass House · Serve Bass",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1873620417",
+        "appleArtistId": "878605656",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/serve-bass/1873620417",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Susan & Dave Summer"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:55:12.686Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e4/ea/8d/e4ea8d7e-17fc-7f80-1c08-1d519bdc35a7/mzaf_2098443870128289024.plus.aac.p.m4a",
+          "sha256": "40f883eac6788a42174fae50ed8b9822ea056937e8b0ca04ba31a859a0a69f17",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000907,
+            "pcmBytes": 10584320
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "077ac1fb17a6e58803ec4725513fe98b49c06cbecc5b087eec4a16c35012dbb3",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.231073251013903,
+          "checkedAt": "2026-12-18T04:55:12.686Z",
+          "recordingId": "apple_music:1873620418",
+          "artist": "DJ Susan & Dave Summer",
+          "song": "Serve Bass",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e4/ea/8d/e4ea8d7e-17fc-7f80-1c08-1d519bdc35a7/mzaf_2098443870128289024.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "eee017667024ea1650556133234f94cc1bcb25f8fcf90202ba3d810a74fe6576",
+          "playbackRate": 3
+        },
+        "metadataSha256": "038c65d4ce24926922eb738f2e548f1e31b4f62d5fc99d182adbe59e5544fcdd",
+        "playlist": {
+          "name": "Bass House",
+          "position": 48,
+          "url": "https://music.apple.com/us/song/serve-bass/1873620418",
+          "observedAt": "2026-12-18T04:29:29.669Z",
+          "sha256": "79c8a7e7bfd512c64860c709251d02853e0d3733e3ee7837a952be84f173bd58"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "bass_house",
+        "artist": "Sentinel",
+        "song": "Like Fire",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3e/a8/b5/3ea8b5e1-06c9-b52c-805c-234b01665667/mzaf_5763646665137359215.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/64/6b/84/646b8494-25de-9887-394e-33db00623561/198704987281_Cover.jpg/600x600bb.jpg",
+        "release_date": "2026-03-13",
+        "duration_sec": "165.115",
+        "artist_genre": "bass house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/bass-house/pl.0a01d1f8c6284affb0916a14c7a11299",
+        "source_url": "https://music.apple.com/us/album/like-fire/1874117850?i=1874117854&uo=4",
+        "recording_id": "apple_music:1874117854",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "bass_house",
+        "artist": "Sentinel",
+        "song": "Like Fire",
+        "recordingUrl": "https://music.apple.com/us/album/like-fire/1874117850?i=1874117854&uo=4",
+        "recordingId": "apple_music:1874117854",
+        "provider": "apple_music",
+        "appleTrackId": "1874117854",
+        "releaseTitle": "Like Fire - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3e/a8/b5/3ea8b5e1-06c9-b52c-805c-234b01665667/mzaf_5763646665137359215.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/bass-house/pl.0a01d1f8c6284affb0916a14c7a11299",
+        "evidenceLabel": "Apple Music Dance · Bass House · Like Fire",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1874117850",
+        "appleArtistId": "1075964349",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/like-fire/1874117850",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sentinel"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:55:09.526Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3e/a8/b5/3ea8b5e1-06c9-b52c-805c-234b01665667/mzaf_5763646665137359215.plus.aac.p.m4a",
+          "sha256": "c67e856637af63b4f0eb9a7a7d4f7e27eb80ec319edfb72e406bbd96666f6bdc",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6796af968258b268e09cbd7a6c0f07f14a836a0007caa51c1a84a8fc492c6519",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2392943379798544,
+          "checkedAt": "2026-12-18T04:55:09.526Z",
+          "recordingId": "apple_music:1874117854",
+          "artist": "Sentinel",
+          "song": "Like Fire",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3e/a8/b5/3ea8b5e1-06c9-b52c-805c-234b01665667/mzaf_5763646665137359215.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7043a0b433de1c7737b0f3441a806e9a779e3ef3c426bed6f7536a857f884d5d",
+          "playbackRate": 3
+        },
+        "metadataSha256": "038c65d4ce24926922eb738f2e548f1e31b4f62d5fc99d182adbe59e5544fcdd",
+        "playlist": {
+          "name": "Bass House",
+          "position": 49,
+          "url": "https://music.apple.com/us/song/like-fire/1874117854",
+          "observedAt": "2026-12-18T04:29:29.669Z",
+          "sha256": "79c8a7e7bfd512c64860c709251d02853e0d3733e3ee7837a952be84f173bd58"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "bass_house",
+        "artist": "Bessey",
+        "song": "Fatal Dose",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fe/69/b6/fe69b68b-28b1-9f67-9277-d9f75ae9d44f/mzaf_8535087627315525451.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/54/23/8f/54238f06-f24d-084e-48a7-6b104bf17799/663918849118.jpg/600x600bb.jpg",
+        "release_date": "2026-02-05",
+        "duration_sec": "151.992",
+        "artist_genre": "bass house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/bass-house/pl.0a01d1f8c6284affb0916a14c7a11299",
+        "source_url": "https://music.apple.com/us/album/fatal-dose/1875123961?i=1875123962&uo=4",
+        "recording_id": "apple_music:1875123962",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "bass_house",
+        "artist": "Bessey",
+        "song": "Fatal Dose",
+        "recordingUrl": "https://music.apple.com/us/album/fatal-dose/1875123961?i=1875123962&uo=4",
+        "recordingId": "apple_music:1875123962",
+        "provider": "apple_music",
+        "appleTrackId": "1875123962",
+        "releaseTitle": "Fatal Dose - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fe/69/b6/fe69b68b-28b1-9f67-9277-d9f75ae9d44f/mzaf_8535087627315525451.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/bass-house/pl.0a01d1f8c6284affb0916a14c7a11299",
+        "evidenceLabel": "Apple Music Dance · Bass House · Fatal Dose",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1875123961",
+        "appleArtistId": "326099166",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/fatal-dose/1875123961",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Bessey"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:55:05.116Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fe/69/b6/fe69b68b-28b1-9f67-9277-d9f75ae9d44f/mzaf_8535087627315525451.plus.aac.p.m4a",
+          "sha256": "2666ad90f5d811013bb0c7ea5d39414d66364c7b23d47ceaabcfcb6e8b52dfd1",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "348e2816a4e686f07eadb2f565e3c91e29ad3bd8c3e68f2406e915f7442de52b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3349924570275222,
+          "checkedAt": "2026-12-18T04:55:05.116Z",
+          "recordingId": "apple_music:1875123962",
+          "artist": "Bessey",
+          "song": "Fatal Dose",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fe/69/b6/fe69b68b-28b1-9f67-9277-d9f75ae9d44f/mzaf_8535087627315525451.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "24ee5d55fef0d7bca6e286ad192f161111260a54a01e338e6dab5d417459e1c9",
+          "playbackRate": 3
+        },
+        "metadataSha256": "038c65d4ce24926922eb738f2e548f1e31b4f62d5fc99d182adbe59e5544fcdd",
+        "playlist": {
+          "name": "Bass House",
+          "position": 27,
+          "url": "https://music.apple.com/us/song/fatal-dose/1875123962",
+          "observedAt": "2026-12-18T04:29:29.669Z",
+          "sha256": "79c8a7e7bfd512c64860c709251d02853e0d3733e3ee7837a952be84f173bd58"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "bass_house",
+        "artist": "Breez",
+        "song": "Xtc",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c4/31/45/c431451a-f359-de7c-2d70-ab6aa9138841/mzaf_6426484743011548651.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/13/35/b7/1335b75f-34db-56a0-7190-9be1a7028b22/8721465744774.png/600x600bb.jpg",
+        "release_date": "2026-03-20",
+        "duration_sec": "136.384",
+        "artist_genre": "bass house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/bass-house/pl.0a01d1f8c6284affb0916a14c7a11299",
+        "source_url": "https://music.apple.com/us/album/xtc/1876783326?i=1876783327&uo=4",
+        "recording_id": "apple_music:1876783327",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "bass_house",
+        "artist": "Breez",
+        "song": "Xtc",
+        "recordingUrl": "https://music.apple.com/us/album/xtc/1876783326?i=1876783327&uo=4",
+        "recordingId": "apple_music:1876783327",
+        "provider": "apple_music",
+        "appleTrackId": "1876783327",
+        "releaseTitle": "Xtc - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c4/31/45/c431451a-f359-de7c-2d70-ab6aa9138841/mzaf_6426484743011548651.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/bass-house/pl.0a01d1f8c6284affb0916a14c7a11299",
+        "evidenceLabel": "Apple Music Dance · Bass House · Xtc",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1876783326",
+        "appleArtistId": "1559316357",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/xtc/1876783326",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Breez"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:55:09.637Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c4/31/45/c431451a-f359-de7c-2d70-ab6aa9138841/mzaf_6426484743011548651.plus.aac.p.m4a",
+          "sha256": "050698bccdd4fd7114d9b8856620b5d10cca905692bd12d8fc9d39d4cf89258a",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.003447,
+            "pcmBytes": 10585216
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "351e4ab09d04af99846b3de2a5a25615a902991a6a3c92e6b62e0a332e0c8e8b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3284440999946447,
+          "checkedAt": "2026-12-18T04:55:09.637Z",
+          "recordingId": "apple_music:1876783327",
+          "artist": "Breez",
+          "song": "Xtc",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c4/31/45/c431451a-f359-de7c-2d70-ab6aa9138841/mzaf_6426484743011548651.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "32a4552348c20cf3a93ca60e6caedc34e31917e1da0ee89b67c75b8cd6c4eb7b",
+          "playbackRate": 3
+        },
+        "metadataSha256": "038c65d4ce24926922eb738f2e548f1e31b4f62d5fc99d182adbe59e5544fcdd",
+        "playlist": {
+          "name": "Bass House",
+          "position": 47,
+          "url": "https://music.apple.com/us/song/xtc/1876783327",
+          "observedAt": "2026-12-18T04:29:29.669Z",
+          "sha256": "79c8a7e7bfd512c64860c709251d02853e0d3733e3ee7837a952be84f173bd58"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "bass_house",
+        "artist": "Allenora",
+        "song": "YOU WANT IT",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e8/69/4d/e8694d1a-2f66-93e8-46df-20a9fb93fba5/mzaf_948251812376789243.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/91/ac/f4/91acf449-1f72-b1f4-490b-364b20535900/663918867860.jpg/600x600bb.jpg",
+        "release_date": "2026-03-06",
+        "duration_sec": "198.857",
+        "artist_genre": "bass house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/bass-house/pl.0a01d1f8c6284affb0916a14c7a11299",
+        "source_url": "https://music.apple.com/us/album/you-want-it/1877782412?i=1877782413&uo=4",
+        "recording_id": "apple_music:1877782413",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "bass_house",
+        "artist": "Allenora",
+        "song": "YOU WANT IT",
+        "recordingUrl": "https://music.apple.com/us/album/you-want-it/1877782412?i=1877782413&uo=4",
+        "recordingId": "apple_music:1877782413",
+        "provider": "apple_music",
+        "appleTrackId": "1877782413",
+        "releaseTitle": "YOU WANT IT - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e8/69/4d/e8694d1a-2f66-93e8-46df-20a9fb93fba5/mzaf_948251812376789243.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/bass-house/pl.0a01d1f8c6284affb0916a14c7a11299",
+        "evidenceLabel": "Apple Music Dance · Bass House · YOU WANT IT",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1877782412",
+        "appleArtistId": "1817269353",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/you-want-it/1877782412",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Allenora"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:55:04.313Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e8/69/4d/e8694d1a-2f66-93e8-46df-20a9fb93fba5/mzaf_948251812376789243.plus.aac.p.m4a",
+          "sha256": "7ffec7ddaf6627619bcac13f4a3e78a149935439ecaafa258ed1fd1eebb14a76",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "811d8b00b07d6884b716db00914e86fc564aefc3462dc15c7014c3ae9a408a99",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.22925605300571,
+          "checkedAt": "2026-12-18T04:55:04.313Z",
+          "recordingId": "apple_music:1877782413",
+          "artist": "Allenora",
+          "song": "YOU WANT IT",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e8/69/4d/e8694d1a-2f66-93e8-46df-20a9fb93fba5/mzaf_948251812376789243.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e9d86061bce4f4598d83ff1e20b76a26778d5559acd4bc09b96895f35e0b2884",
+          "playbackRate": 3
+        },
+        "metadataSha256": "038c65d4ce24926922eb738f2e548f1e31b4f62d5fc99d182adbe59e5544fcdd",
+        "playlist": {
+          "name": "Bass House",
+          "position": 26,
+          "url": "https://music.apple.com/us/song/you-want-it/1877782413",
+          "observedAt": "2026-12-18T04:29:29.669Z",
+          "sha256": "79c8a7e7bfd512c64860c709251d02853e0d3733e3ee7837a952be84f173bd58"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "bass_house",
+        "artist": "Nostalgix & Levex",
+        "song": "Shine",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/06/dc/e4/06dce483-ea77-9c12-8986-a7d6555609ce/mzaf_11441465850883412341.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/59/c6/84/59c6842a-438e-c75e-bb2d-4c2506b4a61b/742779560568.png/600x600bb.jpg",
+        "release_date": "2026-03-27",
+        "duration_sec": "151.548",
+        "artist_genre": "bass house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/bass-house/pl.0a01d1f8c6284affb0916a14c7a11299",
+        "source_url": "https://music.apple.com/us/album/shine/1881885180?i=1881885189&uo=4",
+        "recording_id": "apple_music:1881885189",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "bass_house",
+        "artist": "Nostalgix & Levex",
+        "song": "Shine",
+        "recordingUrl": "https://music.apple.com/us/album/shine/1881885180?i=1881885189&uo=4",
+        "recordingId": "apple_music:1881885189",
+        "provider": "apple_music",
+        "appleTrackId": "1881885189",
+        "releaseTitle": "Inferno",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/06/dc/e4/06dce483-ea77-9c12-8986-a7d6555609ce/mzaf_11441465850883412341.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/bass-house/pl.0a01d1f8c6284affb0916a14c7a11299",
+        "evidenceLabel": "Apple Music Dance · Bass House · Shine",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1881885180",
+        "appleArtistId": "1263162912",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/shine/1881885180",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Nostalgix & Levex"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:55:09.776Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/06/dc/e4/06dce483-ea77-9c12-8986-a7d6555609ce/mzaf_11441465850883412341.plus.aac.p.m4a",
+          "sha256": "3d5590ebbd0b06d5427bb7246061a3c5f55cf569c50eca9b1df0a36c332d1e3a",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.020499,
+            "pcmBytes": 10591232
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8ff39e52901c560d22b9662c65f30f5b9bd4ce99a66b2d9dcb28fd242140e9e3",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.225294227971454,
+          "checkedAt": "2026-12-18T04:55:09.776Z",
+          "recordingId": "apple_music:1881885189",
+          "artist": "Nostalgix & Levex",
+          "song": "Shine",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/06/dc/e4/06dce483-ea77-9c12-8986-a7d6555609ce/mzaf_11441465850883412341.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ee565d6ae3036f5bc8a55138de9b12065224ad46dc5562ffddac9172fbc7f86f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "038c65d4ce24926922eb738f2e548f1e31b4f62d5fc99d182adbe59e5544fcdd",
+        "playlist": {
+          "name": "Bass House",
+          "position": 38,
+          "url": "https://music.apple.com/us/song/shine/1881885189",
+          "observedAt": "2026-12-18T04:29:29.669Z",
+          "sha256": "79c8a7e7bfd512c64860c709251d02853e0d3733e3ee7837a952be84f173bd58"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "bass_house",
+        "artist": "Big Gigantic & AVELLO",
+        "song": "Psychedelic Symphony",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e2/f5/17/e2f51774-0089-7b46-d08c-d18d5aaee49e/mzaf_11008240181687260049.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4c/76/54/4c7654c9-5d50-8b16-3140-bbf6f93e09c8/820233529617.jpg/600x600bb.jpg",
+        "release_date": "2026-06-26",
+        "duration_sec": "217.674",
+        "artist_genre": "bass house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/bass-house/pl.0a01d1f8c6284affb0916a14c7a11299",
+        "source_url": "https://music.apple.com/us/album/psychedelic-symphony/6775667987?i=6775667988&uo=4",
+        "recording_id": "apple_music:6775667988",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "bass_house",
+        "artist": "Big Gigantic & AVELLO",
+        "song": "Psychedelic Symphony",
+        "recordingUrl": "https://music.apple.com/us/album/psychedelic-symphony/6775667987?i=6775667988&uo=4",
+        "recordingId": "apple_music:6775667988",
+        "provider": "apple_music",
+        "appleTrackId": "6775667988",
+        "releaseTitle": "Psychedelic Symphony - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e2/f5/17/e2f51774-0089-7b46-d08c-d18d5aaee49e/mzaf_11008240181687260049.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/bass-house/pl.0a01d1f8c6284affb0916a14c7a11299",
+        "evidenceLabel": "Apple Music Dance · Bass House · Psychedelic Symphony",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6775667987",
+        "appleArtistId": "353636649",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/psychedelic-symphony/6775667987",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Big Gigantic & AVELLO"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:55:15.757Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e2/f5/17/e2f51774-0089-7b46-d08c-d18d5aaee49e/mzaf_11008240181687260049.plus.aac.p.m4a",
+          "sha256": "079c25665bdb40b6c68c27c943b160dd1c0e860ec950b09c0bb6d9cb8969e3e0",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.003628,
+            "pcmBytes": 10585280
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "77a4fd7848b092edc1053b266a0251d2f0610baa3d6c1e4c4b9b01e3c32802f1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2459640529938207,
+          "checkedAt": "2026-12-18T04:55:15.757Z",
+          "recordingId": "apple_music:6775667988",
+          "artist": "Big Gigantic & AVELLO",
+          "song": "Psychedelic Symphony",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e2/f5/17/e2f51774-0089-7b46-d08c-d18d5aaee49e/mzaf_11008240181687260049.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "42ee1ceb92130ba71053c342f552efa7acbedd3d9851bebc2e419aadf27e8582",
+          "playbackRate": 3
+        },
+        "metadataSha256": "038c65d4ce24926922eb738f2e548f1e31b4f62d5fc99d182adbe59e5544fcdd",
+        "playlist": {
+          "name": "Bass House",
+          "position": 33,
+          "url": "https://music.apple.com/us/song/psychedelic-symphony/6775667988",
+          "observedAt": "2026-12-18T04:29:29.669Z",
+          "sha256": "79c8a7e7bfd512c64860c709251d02853e0d3733e3ee7837a952be84f173bd58"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "bass_house",
+        "artist": "WAVES",
+        "song": "BASS REPEAT",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4d/ef/ef/4defef62-2cff-2c64-f7de-a62f30263c08/mzaf_17296578743580819866.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5b/1c/d9/5b1cd9e8-9fb1-5ee7-0b2d-e2ca6005d230/8721555788138.png/600x600bb.jpg",
+        "release_date": "2026-07-17",
+        "duration_sec": "162.412",
+        "artist_genre": "bass house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/bass-house/pl.0a01d1f8c6284affb0916a14c7a11299",
+        "source_url": "https://music.apple.com/us/album/bass-repeat/6788177202?i=6788177203&uo=4",
+        "recording_id": "apple_music:6788177203",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "bass_house",
+        "artist": "WAVES",
+        "song": "BASS REPEAT",
+        "recordingUrl": "https://music.apple.com/us/album/bass-repeat/6788177202?i=6788177203&uo=4",
+        "recordingId": "apple_music:6788177203",
+        "provider": "apple_music",
+        "appleTrackId": "6788177203",
+        "releaseTitle": "BASS REPEAT - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4d/ef/ef/4defef62-2cff-2c64-f7de-a62f30263c08/mzaf_17296578743580819866.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/bass-house/pl.0a01d1f8c6284affb0916a14c7a11299",
+        "evidenceLabel": "Apple Music Dance · Bass House · BASS REPEAT",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6788177202",
+        "appleArtistId": "1195167736",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/bass-repeat/6788177202",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "WAVES"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:55:03.487Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4d/ef/ef/4defef62-2cff-2c64-f7de-a62f30263c08/mzaf_17296578743580819866.plus.aac.p.m4a",
+          "sha256": "e87ff79c2c626a320a369007643cbfbb90d72c200485417acdf486bf0308350c",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6d5a968291d8b1861afd09aab940d4fe0a85a6d75526f16b8a873f47743016f2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2791984950125252,
+          "checkedAt": "2026-12-18T04:55:03.487Z",
+          "recordingId": "apple_music:6788177203",
+          "artist": "WAVES",
+          "song": "BASS REPEAT",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4d/ef/ef/4defef62-2cff-2c64-f7de-a62f30263c08/mzaf_17296578743580819866.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d301ba201030b36669a75b64990fa5fff08be2791975450aee1c7eaaf9c785ca",
+          "playbackRate": 3
+        },
+        "metadataSha256": "038c65d4ce24926922eb738f2e548f1e31b4f62d5fc99d182adbe59e5544fcdd",
+        "playlist": {
+          "name": "Bass House",
+          "position": 25,
+          "url": "https://music.apple.com/us/song/bass-repeat/6788177203",
+          "observedAt": "2026-12-18T04:29:29.669Z",
+          "sha256": "79c8a7e7bfd512c64860c709251d02853e0d3733e3ee7837a952be84f173bd58"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "bass_house",
+        "artist": "LUKE ALEXANDER & DEV",
+        "song": "Sinner",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/34/a6/bc/34a6bc73-9dd6-6c52-3449-e337a3630835/mzaf_7127934206782680498.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/10/ee/df/10eedf3d-40ea-adc1-55a6-3a894b2686c8/742779564979.png/600x600bb.jpg",
+        "release_date": "2026-08-20",
+        "duration_sec": "150.462",
+        "artist_genre": "bass house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/bass-house/pl.0a01d1f8c6284affb0916a14c7a11299",
+        "source_url": "https://music.apple.com/us/album/sinner/6798014951?i=6798014953&uo=4",
+        "recording_id": "apple_music:6798014953",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "bass_house",
+        "artist": "LUKE ALEXANDER & DEV",
+        "song": "Sinner",
+        "recordingUrl": "https://music.apple.com/us/album/sinner/6798014951?i=6798014953&uo=4",
+        "recordingId": "apple_music:6798014953",
+        "provider": "apple_music",
+        "appleTrackId": "6798014953",
+        "releaseTitle": "Sinner - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/34/a6/bc/34a6bc73-9dd6-6c52-3449-e337a3630835/mzaf_7127934206782680498.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/bass-house/pl.0a01d1f8c6284affb0916a14c7a11299",
+        "evidenceLabel": "Apple Music Dance · Bass House · Sinner",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6798014951",
+        "appleArtistId": "1323260147",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/sinner/6798014951",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "LUKE ALEXANDER & DEV"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:55:09.685Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/34/a6/bc/34a6bc73-9dd6-6c52-3449-e337a3630835/mzaf_7127934206782680498.plus.aac.p.m4a",
+          "sha256": "cf75f212e6bab59edd48f2548793a9663098c5b207cafae59424976379706825",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.010998,
+            "pcmBytes": 10587880
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3954110f463b039848ab16c694fbe90c99875eaa0130bed09b4ec1d1f0e4b370",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2172491939904586,
+          "checkedAt": "2026-12-18T04:55:09.685Z",
+          "recordingId": "apple_music:6798014953",
+          "artist": "LUKE ALEXANDER & DEV",
+          "song": "Sinner",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/34/a6/bc/34a6bc73-9dd6-6c52-3449-e337a3630835/mzaf_7127934206782680498.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7a2d520a52b1302502281b65323092cdb86a8dccf5a969cf120b30cc51dbaa07",
+          "playbackRate": 3
+        },
+        "metadataSha256": "038c65d4ce24926922eb738f2e548f1e31b4f62d5fc99d182adbe59e5544fcdd",
+        "playlist": {
+          "name": "Bass House",
+          "position": 18,
+          "url": "https://music.apple.com/us/song/sinner/6798014953",
+          "observedAt": "2026-12-18T04:29:29.669Z",
+          "sha256": "79c8a7e7bfd512c64860c709251d02853e0d3733e3ee7837a952be84f173bd58"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "bass_house",
+        "artist": "CID & Taylr Renee",
+        "song": "1800",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3c/53/a2/3c53a2a1-f25f-664f-86b5-56ce55e7a577/mzaf_12370426158827751827.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d9/84/8d/d9848db8-0437-a807-777e-61c54d928cd8/612891181722.jpg/600x600bb.jpg",
+        "release_date": "2026-08-28",
+        "duration_sec": "153.084",
+        "artist_genre": "bass house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/bass-house/pl.0a01d1f8c6284affb0916a14c7a11299",
+        "source_url": "https://music.apple.com/us/album/1800/6800082500?i=6800082501&uo=4",
+        "recording_id": "apple_music:6800082501",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "bass_house",
+        "artist": "CID & Taylr Renee",
+        "song": "1800",
+        "recordingUrl": "https://music.apple.com/us/album/1800/6800082500?i=6800082501&uo=4",
+        "recordingId": "apple_music:6800082501",
+        "provider": "apple_music",
+        "appleTrackId": "6800082501",
+        "releaseTitle": "1800 - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3c/53/a2/3c53a2a1-f25f-664f-86b5-56ce55e7a577/mzaf_12370426158827751827.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/bass-house/pl.0a01d1f8c6284affb0916a14c7a11299",
+        "evidenceLabel": "Apple Music Dance · Bass House · 1800",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6800082500",
+        "appleArtistId": "443666401",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/1800/6800082500",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "CID & Taylr Renee"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:55:15.623Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3c/53/a2/3c53a2a1-f25f-664f-86b5-56ce55e7a577/mzaf_12370426158827751827.plus.aac.p.m4a",
+          "sha256": "18432e401584dd4b61e2a6dc039e4859d21e3d0365dc34cce45c4fce7348b882",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c81424d05c3535103cb6045dab582590df9a92cd9f021db66ccef66c9b8f020b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.335397247001737,
+          "checkedAt": "2026-12-18T04:55:15.623Z",
+          "recordingId": "apple_music:6800082501",
+          "artist": "CID & Taylr Renee",
+          "song": "1800",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3c/53/a2/3c53a2a1-f25f-664f-86b5-56ce55e7a577/mzaf_12370426158827751827.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "19492a8e011c16b2a1f2ff0e4b99670c7cca189efffe97eba12bb11b2650f298",
+          "playbackRate": 3
+        },
+        "metadataSha256": "038c65d4ce24926922eb738f2e548f1e31b4f62d5fc99d182adbe59e5544fcdd",
+        "playlist": {
+          "name": "Bass House",
+          "position": 20,
+          "url": "https://music.apple.com/us/song/1800/6800082501",
+          "observedAt": "2026-12-18T04:29:29.669Z",
+          "sha256": "79c8a7e7bfd512c64860c709251d02853e0d3733e3ee7837a952be84f173bd58"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "bass_house",
+        "artist": "SKILAH",
+        "song": "GOMF",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/86/95/af/8695afee-8cb9-8333-7ff6-03ff4c1fd91c/mzaf_2953586698746816692.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/60/35/76/603576d1-a11e-c55a-59f9-258745a2d523/8721554295262.png/600x600bb.jpg",
+        "release_date": "2026-09-18",
+        "duration_sec": "156.003",
+        "artist_genre": "bass house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/bass-house/pl.0a01d1f8c6284affb0916a14c7a11299",
+        "source_url": "https://music.apple.com/us/album/gomf/6803049794?i=6803049795&uo=4",
+        "recording_id": "apple_music:6803049795",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "bass_house",
+        "artist": "SKILAH",
+        "song": "GOMF",
+        "recordingUrl": "https://music.apple.com/us/album/gomf/6803049794?i=6803049795&uo=4",
+        "recordingId": "apple_music:6803049795",
+        "provider": "apple_music",
+        "appleTrackId": "6803049795",
+        "releaseTitle": "GOMF - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/86/95/af/8695afee-8cb9-8333-7ff6-03ff4c1fd91c/mzaf_2953586698746816692.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/bass-house/pl.0a01d1f8c6284affb0916a14c7a11299",
+        "evidenceLabel": "Apple Music Dance · Bass House · GOMF",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6803049794",
+        "appleArtistId": "1771069045",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/gomf/6803049794",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "SKILAH"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:55:02.685Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/86/95/af/8695afee-8cb9-8333-7ff6-03ff4c1fd91c/mzaf_2953586698746816692.plus.aac.p.m4a",
+          "sha256": "a08cd4806d265b323ce182c7f1e94e1126990e3cf2301c6ccf036fbc2de9c8d4",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.018776,
+            "pcmBytes": 10590624
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "37747b859e65f74f06b11a999484e4e3df406ece9880bc505a702a4a8d852e22",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1847631950063127,
+          "checkedAt": "2026-12-18T04:55:02.685Z",
+          "recordingId": "apple_music:6803049795",
+          "artist": "SKILAH",
+          "song": "GOMF",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/86/95/af/8695afee-8cb9-8333-7ff6-03ff4c1fd91c/mzaf_2953586698746816692.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b4daee3574a37543232809d2a6dbdbcafc31f291512c026b368ec25565615943",
+          "playbackRate": 3
+        },
+        "metadataSha256": "e1512e3992a8457283a3f29420b0925ee850b8f4a2835e66ca1df9e51c2b0957",
+        "playlist": {
+          "name": "Bass House",
+          "position": 12,
+          "url": "https://music.apple.com/us/song/gomf/6803049795",
+          "observedAt": "2026-12-18T04:29:29.669Z",
+          "sha256": "79c8a7e7bfd512c64860c709251d02853e0d3733e3ee7837a952be84f173bd58"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "bass_house",
+        "artist": "Arya",
+        "song": "play with it",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a4/c1/96/a4c19602-15d3-e646-aebd-ead3a11f0abd/mzaf_5551507330052444189.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6c/c1/73/6cc17304-cf54-6016-1389-31ec7adefd4c/612891207972.jpg/600x600bb.jpg",
+        "release_date": "2026-09-04",
+        "duration_sec": "179.049",
+        "artist_genre": "bass house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/bass-house/pl.0a01d1f8c6284affb0916a14c7a11299",
+        "source_url": "https://music.apple.com/us/album/play-with-it/6805264605?i=6805264606&uo=4",
+        "recording_id": "apple_music:6805264606",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "bass_house",
+        "artist": "Arya",
+        "song": "play with it",
+        "recordingUrl": "https://music.apple.com/us/album/play-with-it/6805264605?i=6805264606&uo=4",
+        "recordingId": "apple_music:6805264606",
+        "provider": "apple_music",
+        "appleTrackId": "6805264606",
+        "releaseTitle": "Play With It - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a4/c1/96/a4c19602-15d3-e646-aebd-ead3a11f0abd/mzaf_5551507330052444189.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/bass-house/pl.0a01d1f8c6284affb0916a14c7a11299",
+        "evidenceLabel": "Apple Music Dance · Bass House · play with it",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6805264605",
+        "appleArtistId": "1563427828",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/play-with-it/6805264605",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Arya"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:55:02.660Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a4/c1/96/a4c19602-15d3-e646-aebd-ead3a11f0abd/mzaf_5551507330052444189.plus.aac.p.m4a",
+          "sha256": "166976eb144ff8ed20a64afdc860654011aa6619bfe44c91318a07c01b562644",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "66e4dd586c5e51d73c9e2473c7b9e3a47b54a59035b6abd3ebc0ebe83abdf156",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3315131600006573,
+          "checkedAt": "2026-12-18T04:55:02.660Z",
+          "recordingId": "apple_music:6805264606",
+          "artist": "Arya",
+          "song": "play with it",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a4/c1/96/a4c19602-15d3-e646-aebd-ead3a11f0abd/mzaf_5551507330052444189.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0d5203824b8dc02806d68d08710820112bc5f46ce87259964982d2791c02ee3f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "038c65d4ce24926922eb738f2e548f1e31b4f62d5fc99d182adbe59e5544fcdd",
+        "playlist": {
+          "name": "Bass House",
+          "position": 16,
+          "url": "https://music.apple.com/us/song/play-with-it/6805264606",
+          "observedAt": "2026-12-18T04:29:29.669Z",
+          "sha256": "79c8a7e7bfd512c64860c709251d02853e0d3733e3ee7837a952be84f173bd58"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "bass_house",
+        "artist": "DENIAL",
+        "song": "SUPERSAWRUS",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/45/b0/67/45b0673f-a56b-92bf-995f-2e01b154258a/mzaf_9631102074025275793.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/aa/98/36/aa983621-940a-21e6-2e5b-077607e5b50f/881453758904_cover.jpg/600x600bb.jpg",
+        "release_date": "2026-09-25",
+        "duration_sec": "220.794",
+        "artist_genre": "bass house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/bass-house/pl.0a01d1f8c6284affb0916a14c7a11299",
+        "source_url": "https://music.apple.com/us/album/supersawrus/6806326620?i=6806326621&uo=4",
+        "recording_id": "apple_music:6806326621",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "bass_house",
+        "artist": "DENIAL",
+        "song": "SUPERSAWRUS",
+        "recordingUrl": "https://music.apple.com/us/album/supersawrus/6806326620?i=6806326621&uo=4",
+        "recordingId": "apple_music:6806326621",
+        "provider": "apple_music",
+        "appleTrackId": "6806326621",
+        "releaseTitle": "SUPERSAWRUS - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/45/b0/67/45b0673f-a56b-92bf-995f-2e01b154258a/mzaf_9631102074025275793.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/bass-house/pl.0a01d1f8c6284affb0916a14c7a11299",
+        "evidenceLabel": "Apple Music Dance · Bass House · SUPERSAWRUS",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6806326620",
+        "appleArtistId": "1844926216",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/supersawrus/6806326620",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DENIAL"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:55:13.086Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/45/b0/67/45b0673f-a56b-92bf-995f-2e01b154258a/mzaf_9631102074025275793.plus.aac.p.m4a",
+          "sha256": "906b80894855b907456e9c85a37a7b026f79e2efa36e3d11803bd3e214422d68",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "64e784092c18abdb578c144727894780ace13e101a864edc68a7f3aa51ce7873",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1750685770106495,
+          "checkedAt": "2026-12-18T04:55:13.086Z",
+          "recordingId": "apple_music:6806326621",
+          "artist": "DENIAL",
+          "song": "SUPERSAWRUS",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/45/b0/67/45b0673f-a56b-92bf-995f-2e01b154258a/mzaf_9631102074025275793.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "40ffb5341367e4d9bde12faf2fda5fe6671504ceea26c65873b5993a7d1338f7",
+          "playbackRate": 3
+        },
+        "metadataSha256": "e1512e3992a8457283a3f29420b0925ee850b8f4a2835e66ca1df9e51c2b0957",
+        "playlist": {
+          "name": "Bass House",
+          "position": 4,
+          "url": "https://music.apple.com/us/song/supersawrus/6806326621",
+          "observedAt": "2026-12-18T04:29:29.669Z",
+          "sha256": "79c8a7e7bfd512c64860c709251d02853e0d3733e3ee7837a952be84f173bd58"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "bass_house",
+        "artist": "Kelland, BARTS & Haylee Wood",
+        "song": "BROKE A$$ HOME",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2f/df/f9/2fdff920-b450-28e4-6e52-2307b60ded6f/mzaf_10598288864685081178.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ea/69/ad/ea69ad51-dbd1-aba0-3071-73e662c6ed4e/885288502480.jpg/600x600bb.jpg",
+        "release_date": "2026-09-25",
+        "duration_sec": "133.636",
+        "artist_genre": "bass house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/bass-house/pl.0a01d1f8c6284affb0916a14c7a11299",
+        "source_url": "https://music.apple.com/us/album/broke-a%24%24-home/6809859017?i=6809859324&uo=4",
+        "recording_id": "apple_music:6809859324",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "bass_house",
+        "artist": "Kelland, BARTS & Haylee Wood",
+        "song": "BROKE A$$ HOME",
+        "recordingUrl": "https://music.apple.com/us/album/broke-a%24%24-home/6809859017?i=6809859324&uo=4",
+        "recordingId": "apple_music:6809859324",
+        "provider": "apple_music",
+        "appleTrackId": "6809859324",
+        "releaseTitle": "BROKE A$$ HOME - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2f/df/f9/2fdff920-b450-28e4-6e52-2307b60ded6f/mzaf_10598288864685081178.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/bass-house/pl.0a01d1f8c6284affb0916a14c7a11299",
+        "evidenceLabel": "Apple Music Dance · Bass House · BROKE A$$ HOME",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6809859017",
+        "appleArtistId": "1380531748",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/broke-a%24%24-home/6809859017",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kelland, BARTS & Haylee Wood"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:55:12.787Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2f/df/f9/2fdff920-b450-28e4-6e52-2307b60ded6f/mzaf_10598288864685081178.plus.aac.p.m4a",
+          "sha256": "0de5cbb1bc0e44df53cba2126d77d449508259427bbce0c33c389c6bbcc6baa5",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.018866,
+            "pcmBytes": 10590656
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3a8729942f6ef7921bb1f7ff258cc665f2f1fe739299890ed44e03f3b32af5a3",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2882752950146377,
+          "checkedAt": "2026-12-18T04:55:12.787Z",
+          "recordingId": "apple_music:6809859324",
+          "artist": "Kelland, BARTS & Haylee Wood",
+          "song": "BROKE A$$ HOME",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2f/df/f9/2fdff920-b450-28e4-6e52-2307b60ded6f/mzaf_10598288864685081178.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "880d4e11fd870c2e4dca87a8e54e7125588330eb06a1cb5e66d84dc0d0931851",
+          "playbackRate": 3
+        },
+        "metadataSha256": "e1512e3992a8457283a3f29420b0925ee850b8f4a2835e66ca1df9e51c2b0957",
+        "playlist": {
+          "name": "Bass House",
+          "position": 6,
+          "url": "https://music.apple.com/us/song/broke-a%24%24-home/6809859324",
+          "observedAt": "2026-12-18T04:29:29.669Z",
+          "sha256": "79c8a7e7bfd512c64860c709251d02853e0d3733e3ee7837a952be84f173bd58"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "bass_house",
+        "artist": "Valentino Khan",
+        "song": "Moviestar",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/34/5e/14/345e1471-ee40-24b3-b035-1d4b8cdfa7d3/mzaf_12514204641426913022.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c9/d3/42/c9d342b7-8602-ec1b-1fb3-09c7fc117348/712132166928_cover.jpg/600x600bb.jpg",
+        "release_date": "2026-10-02",
+        "duration_sec": "151.385",
+        "artist_genre": "bass house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/bass-house/pl.0a01d1f8c6284affb0916a14c7a11299",
+        "source_url": "https://music.apple.com/us/album/moviestar/6810321097?i=6810321101&uo=4",
+        "recording_id": "apple_music:6810321101",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "bass_house",
+        "artist": "Valentino Khan",
+        "song": "Moviestar",
+        "recordingUrl": "https://music.apple.com/us/album/moviestar/6810321097?i=6810321101&uo=4",
+        "recordingId": "apple_music:6810321101",
+        "provider": "apple_music",
+        "appleTrackId": "6810321101",
+        "releaseTitle": "Moviestar - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/34/5e/14/345e1471-ee40-24b3-b035-1d4b8cdfa7d3/mzaf_12514204641426913022.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/bass-house/pl.0a01d1f8c6284affb0916a14c7a11299",
+        "evidenceLabel": "Apple Music Dance · Bass House · Moviestar",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6810321097",
+        "appleArtistId": "508730372",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/moviestar/6810321097",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Valentino Khan"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:55:01.070Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/34/5e/14/345e1471-ee40-24b3-b035-1d4b8cdfa7d3/mzaf_12514204641426913022.plus.aac.p.m4a",
+          "sha256": "5a3002ff556f024ec0b3f714f7b617d5b5239277bf5f11588c50c77dc935af33",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e562e634e9b87c3470815c38ed30d2d360d734f0be8ec6dafc17af39f8af3288",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2251279640104893,
+          "checkedAt": "2026-12-18T04:55:01.070Z",
+          "recordingId": "apple_music:6810321101",
+          "artist": "Valentino Khan",
+          "song": "Moviestar",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/34/5e/14/345e1471-ee40-24b3-b035-1d4b8cdfa7d3/mzaf_12514204641426913022.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ff326344a36948a56b41fc2b5f1562433b39ed8231ecb123636d940a844a6978",
+          "playbackRate": 3
+        },
+        "metadataSha256": "e1512e3992a8457283a3f29420b0925ee850b8f4a2835e66ca1df9e51c2b0957",
+        "playlist": {
+          "name": "Bass House",
+          "position": 2,
+          "url": "https://music.apple.com/us/song/moviestar/6810321101",
+          "observedAt": "2026-12-18T04:29:29.669Z",
+          "sha256": "79c8a7e7bfd512c64860c709251d02853e0d3733e3ee7837a952be84f173bd58"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "bass_house",
+        "artist": "BROHUG",
+        "song": "Microphone",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/55/9e/3d/559e3d1f-61eb-f9e9-7202-3620051443c9/mzaf_16470233029075118811.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3a/d4/39/3ad43977-0165-c900-0deb-db5060a6edfb/808391347335.jpg/600x600bb.jpg",
+        "release_date": "2025-12-19",
+        "duration_sec": "168.96",
+        "artist_genre": "bass house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/bass-house/pl.0a01d1f8c6284affb0916a14c7a11299",
+        "source_url": "https://music.apple.com/us/album/microphone/6820246332?i=6820246337&uo=4",
+        "recording_id": "apple_music:6820246337",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "bass_house",
+        "artist": "BROHUG",
+        "song": "Microphone",
+        "recordingUrl": "https://music.apple.com/us/album/microphone/6820246332?i=6820246337&uo=4",
+        "recordingId": "apple_music:6820246337",
+        "provider": "apple_music",
+        "appleTrackId": "6820246337",
+        "releaseTitle": "Microphone - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/55/9e/3d/559e3d1f-61eb-f9e9-7202-3620051443c9/mzaf_16470233029075118811.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/bass-house/pl.0a01d1f8c6284affb0916a14c7a11299",
+        "evidenceLabel": "Apple Music Dance · Bass House · Microphone",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6820246332",
+        "appleArtistId": "1115744117",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/microphone/6820246332",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "BROHUG"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:55:07.813Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/55/9e/3d/559e3d1f-61eb-f9e9-7202-3620051443c9/mzaf_16470233029075118811.plus.aac.p.m4a",
+          "sha256": "e4b2e3c4260d65938c7091dd1c7ecc09a0f87ebc6d3cabb243aa1e72a599c49a",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f95327d43fc141a44e6ae79d06b8a7ef52eec1688f65ba992b383146cecf19e0",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.233224323977941,
+          "checkedAt": "2026-12-18T04:55:07.813Z",
+          "recordingId": "apple_music:6820246337",
+          "artist": "BROHUG",
+          "song": "Microphone",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/55/9e/3d/559e3d1f-61eb-f9e9-7202-3620051443c9/mzaf_16470233029075118811.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2a1a9d526bf1b2dbeb9d510a9d338f9337f623e753a7b8371143bd1bc131f777",
+          "playbackRate": 3
+        },
+        "metadataSha256": "038c65d4ce24926922eb738f2e548f1e31b4f62d5fc99d182adbe59e5544fcdd",
+        "playlist": {
+          "name": "Bass House",
+          "position": 42,
+          "url": "https://music.apple.com/us/song/microphone/6820246337",
+          "observedAt": "2026-12-18T04:29:29.669Z",
+          "sha256": "79c8a7e7bfd512c64860c709251d02853e0d3733e3ee7837a952be84f173bd58"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "bass_house",
+        "artist": "WHIPPED CREAM & L I F E / L I N E",
+        "song": "Taste My Love",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/53/a9/7c/53a97c47-5d33-6058-2a51-99fb875e918d/mzaf_9578179115148723798.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a9/59/a6/a959a673-b76c-b2dd-94d7-ad6e419a3661/742779568298.png/600x600bb.jpg",
+        "release_date": "2026-11-13",
+        "duration_sec": "157.669",
+        "artist_genre": "bass house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/bass-house/pl.0a01d1f8c6284affb0916a14c7a11299",
+        "source_url": "https://music.apple.com/us/album/taste-my-love/6823768782?i=6823768783&uo=4",
+        "recording_id": "apple_music:6823768783",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "bass_house",
+        "artist": "WHIPPED CREAM & L I F E / L I N E",
+        "song": "Taste My Love",
+        "recordingUrl": "https://music.apple.com/us/album/taste-my-love/6823768782?i=6823768783&uo=4",
+        "recordingId": "apple_music:6823768783",
+        "provider": "apple_music",
+        "appleTrackId": "6823768783",
+        "releaseTitle": "Taste My Love - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/53/a9/7c/53a97c47-5d33-6058-2a51-99fb875e918d/mzaf_9578179115148723798.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/bass-house/pl.0a01d1f8c6284affb0916a14c7a11299",
+        "evidenceLabel": "Apple Music Dance · Bass House · Taste My Love",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6823768782",
+        "appleArtistId": "1281669702",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/taste-my-love/6823768782",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "WHIPPED CREAM & L I F E / L I N E"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:55:12.870Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/53/a9/7c/53a97c47-5d33-6058-2a51-99fb875e918d/mzaf_9578179115148723798.plus.aac.p.m4a",
+          "sha256": "8580952bc47b448f24f860594f36f852cd4acbdb7290a63e1420174de2952c14",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "859745400577742f41f1d4a161c70f912fdbb1c381634109c5cde25c6b2ebd44",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2972577959777323,
+          "checkedAt": "2026-12-18T04:55:12.870Z",
+          "recordingId": "apple_music:6823768783",
+          "artist": "WHIPPED CREAM & L I F E / L I N E",
+          "song": "Taste My Love",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/53/a9/7c/53a97c47-5d33-6058-2a51-99fb875e918d/mzaf_9578179115148723798.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6480ff1e516015acb8f325a1d20049d585c9449871b3a5d7a7d5b2ac7a3b1319",
+          "playbackRate": 3
+        },
+        "metadataSha256": "e1512e3992a8457283a3f29420b0925ee850b8f4a2835e66ca1df9e51c2b0957",
+        "playlist": {
+          "name": "Bass House",
+          "position": 7,
+          "url": "https://music.apple.com/us/song/taste-my-love/6823768783",
+          "observedAt": "2026-12-18T04:29:29.669Z",
+          "sha256": "79c8a7e7bfd512c64860c709251d02853e0d3733e3ee7837a952be84f173bd58"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "bass_house",
+        "artist": "ESSE",
+        "song": "Work It",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/26/7c/6f/267c6f9e-8b99-01f5-888d-ee12a8103f6a/mzaf_15055748923996996200.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/25/20/b6/2520b60e-19e5-d7a5-9322-3f139a84f636/808391313132.jpg/600x600bb.jpg",
+        "release_date": "2025-07-11",
+        "duration_sec": "182.812",
+        "artist_genre": "bass house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/bass-house/pl.0a01d1f8c6284affb0916a14c7a11299",
+        "source_url": "https://music.apple.com/us/album/work-it/6823780065?i=6823780070&uo=4",
+        "recording_id": "apple_music:6823780070",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "bass_house",
+        "artist": "ESSE",
+        "song": "Work It",
+        "recordingUrl": "https://music.apple.com/us/album/work-it/6823780065?i=6823780070&uo=4",
+        "recordingId": "apple_music:6823780070",
+        "provider": "apple_music",
+        "appleTrackId": "6823780070",
+        "releaseTitle": "Work It - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/26/7c/6f/267c6f9e-8b99-01f5-888d-ee12a8103f6a/mzaf_15055748923996996200.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/bass-house/pl.0a01d1f8c6284affb0916a14c7a11299",
+        "evidenceLabel": "Apple Music Dance · Bass House · Work It",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6823780065",
+        "appleArtistId": "1541391232",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/work-it/6823780065",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "ESSE"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:55:07.886Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/26/7c/6f/267c6f9e-8b99-01f5-888d-ee12a8103f6a/mzaf_15055748923996996200.plus.aac.p.m4a",
+          "sha256": "cf416c99e35471723a0da7df7331b1ca260e0b36231cff050d2d9cb1fc04c053",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "02be7f59553ddb4546408df0ab24a639d770d8d727565b8d87f96e3128f5a0ee",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1933319189801264,
+          "checkedAt": "2026-12-18T04:55:07.886Z",
+          "recordingId": "apple_music:6823780070",
+          "artist": "ESSE",
+          "song": "Work It",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/26/7c/6f/267c6f9e-8b99-01f5-888d-ee12a8103f6a/mzaf_15055748923996996200.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "edb2c59697db7524827b7c7c0a009a16d73d981fa7de78537b83496153c3e01a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "038c65d4ce24926922eb738f2e548f1e31b4f62d5fc99d182adbe59e5544fcdd",
+        "playlist": {
+          "name": "Bass House",
+          "position": 44,
+          "url": "https://music.apple.com/us/song/work-it/6823780070",
+          "observedAt": "2026-12-18T04:29:29.669Z",
+          "sha256": "79c8a7e7bfd512c64860c709251d02853e0d3733e3ee7837a952be84f173bd58"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "bass_house",
+        "artist": "WINK",
+        "song": "CYCLE",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/15/ff/e2/15ffe20a-d53a-c663-c033-923b25b3e595/mzaf_1627058104820785631.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/15/f4/2a/15f42a00-25b0-a0fb-0e0d-c3acc08f7b16/26SYMIM37888.rgb.jpg/600x600bb.jpg",
+        "release_date": "2026-11-20",
+        "duration_sec": "178.286",
+        "artist_genre": "bass house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/bass-house/pl.0a01d1f8c6284affb0916a14c7a11299",
+        "source_url": "https://music.apple.com/us/album/cycle/6830255493?i=6830255618&uo=4",
+        "recording_id": "apple_music:6830255618",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "bass_house",
+        "artist": "WINK",
+        "song": "CYCLE",
+        "recordingUrl": "https://music.apple.com/us/album/cycle/6830255493?i=6830255618&uo=4",
+        "recordingId": "apple_music:6830255618",
+        "provider": "apple_music",
+        "appleTrackId": "6830255618",
+        "releaseTitle": "CYCLE - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/15/ff/e2/15ffe20a-d53a-c663-c033-923b25b3e595/mzaf_1627058104820785631.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/bass-house/pl.0a01d1f8c6284affb0916a14c7a11299",
+        "evidenceLabel": "Apple Music Dance · Bass House · CYCLE",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6830255493",
+        "appleArtistId": "1701175698",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/cycle/6830255493",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "WINK"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:55:14.935Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/15/ff/e2/15ffe20a-d53a-c663-c033-923b25b3e595/mzaf_1627058104820785631.plus.aac.p.m4a",
+          "sha256": "8c83b2ddc7b6def6d459d4d01180402bac4ac2bcae059cc9304d505274148e6a",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.021995,
+            "pcmBytes": 10591760
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9c9ec56ee46705b09f28f6e89cb92e388d8d1e233b11d90d6088d763de44d3bf",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.319990494020706,
+          "checkedAt": "2026-12-18T04:55:14.935Z",
+          "recordingId": "apple_music:6830255618",
+          "artist": "WINK",
+          "song": "CYCLE",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/15/ff/e2/15ffe20a-d53a-c663-c033-923b25b3e595/mzaf_1627058104820785631.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0e792e510756bd2b8d4bcefb622c220cab7e6e026e568ff44e3646066530b134",
+          "playbackRate": 3
+        },
+        "metadataSha256": "e1512e3992a8457283a3f29420b0925ee850b8f4a2835e66ca1df9e51c2b0957",
+        "playlist": {
+          "name": "Bass House",
+          "position": 5,
+          "url": "https://music.apple.com/us/song/cycle/6830255618",
+          "observedAt": "2026-12-18T04:29:29.669Z",
+          "sha256": "79c8a7e7bfd512c64860c709251d02853e0d3733e3ee7837a952be84f173bd58"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "bass_house",
+        "artist": "ROSSY",
+        "song": "CLEAR THE FLOOR",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b7/62/84/b762846a-9cce-dd0c-a7ab-7b0ba66c91b0/mzaf_2201368621219512239.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c2/1f/ee/c21fee7c-1cff-eedb-2b5c-4b7d158b401c/8721639647016.png/600x600bb.jpg",
+        "release_date": "2026-11-20",
+        "duration_sec": "136.615",
+        "artist_genre": "bass house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/bass-house/pl.0a01d1f8c6284affb0916a14c7a11299",
+        "source_url": "https://music.apple.com/us/album/clear-the-floor/6832658902?i=6832658903&uo=4",
+        "recording_id": "apple_music:6832658903",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "bass_house",
+        "artist": "ROSSY",
+        "song": "CLEAR THE FLOOR",
+        "recordingUrl": "https://music.apple.com/us/album/clear-the-floor/6832658902?i=6832658903&uo=4",
+        "recordingId": "apple_music:6832658903",
+        "provider": "apple_music",
+        "appleTrackId": "6832658903",
+        "releaseTitle": "CLEAR THE FLOOR - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b7/62/84/b762846a-9cce-dd0c-a7ab-7b0ba66c91b0/mzaf_2201368621219512239.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/bass-house/pl.0a01d1f8c6284affb0916a14c7a11299",
+        "evidenceLabel": "Apple Music Dance · Bass House · CLEAR THE FLOOR",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6832658902",
+        "appleArtistId": "1309193200",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/clear-the-floor/6832658902",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "ROSSY"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:55:02.340Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b7/62/84/b762846a-9cce-dd0c-a7ab-7b0ba66c91b0/mzaf_2201368621219512239.plus.aac.p.m4a",
+          "sha256": "d0688eeab3be79533cacd84abb6952a2bf28bf16ba447393fea14252165fa46d",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b0713d1702b789fe1ca07bb2b990e1c272d178a7b0c1d9c918565f7f498157f2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1754860749875435,
+          "checkedAt": "2026-12-18T04:55:02.340Z",
+          "recordingId": "apple_music:6832658903",
+          "artist": "ROSSY",
+          "song": "CLEAR THE FLOOR",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b7/62/84/b762846a-9cce-dd0c-a7ab-7b0ba66c91b0/mzaf_2201368621219512239.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "058408f46921fa99167318c8669dd57e99f8d98f106ebf9a9ed5852ed152efe0",
+          "playbackRate": 3
+        },
+        "metadataSha256": "e1512e3992a8457283a3f29420b0925ee850b8f4a2835e66ca1df9e51c2b0957",
+        "playlist": {
+          "name": "Bass House",
+          "position": 10,
+          "url": "https://music.apple.com/us/song/clear-the-floor/6832658903",
+          "observedAt": "2026-12-18T04:29:29.669Z",
+          "sha256": "79c8a7e7bfd512c64860c709251d02853e0d3733e3ee7837a952be84f173bd58"
+        }
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-18T03:29:51.312Z",
+  "checkedAt": "2026-12-18T04:57:33.519Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:1032868264",

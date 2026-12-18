@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "forest_psy",
-  "checkedAt": "2026-12-18T03:22:05.567Z",
+  "checkedAt": "2026-12-18T04:59:05.995Z",
   "records": [
     {
       "row": {
@@ -4182,6 +4182,1122 @@
         "anchorRecordingId": "apple_music:954877466",
         "anchorArtistName": "Hutti Heita",
         "anchorTrackName": "Bom Bim Bam"
+      }
+    },
+    {
+      "row": {
+        "style": "forest_psy",
+        "artist": "Mubali",
+        "song": "Assfaced",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/3e/c7/1e/3ec71e98-c892-60ec-3cc4-7e73e1e673d4/mzaf_16090270282816752677.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/d9/41/3f/d9413fca-e89c-e35c-9da0-79809b63cf0b/artwork.jpg/600x600bb.jpg",
+        "release_date": "2017-09-01",
+        "duration_sec": "460.0",
+        "artist_genre": "forest psy",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/funk-in-ya-trunk/1278487272?i=1278487295&uo=4",
+        "source_url": "https://music.apple.com/us/album/assfaced/1278487272?i=1278487296&uo=4",
+        "recording_id": "apple_music:1278487296",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "forest_psy",
+        "artist": "Mubali",
+        "song": "Assfaced",
+        "recordingUrl": "https://music.apple.com/us/album/assfaced/1278487272?i=1278487296&uo=4",
+        "recordingId": "apple_music:1278487296",
+        "provider": "apple_music",
+        "appleTrackId": "1278487296",
+        "releaseTitle": "Shenanigans",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/3e/c7/1e/3ec71e98-c892-60ec-3cc4-7e73e1e673d4/mzaf_16090270282816752677.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/funk-in-ya-trunk/1278487272?i=1278487295&uo=4",
+        "evidenceLabel": "Shenanigans",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1278487272",
+        "appleArtistId": "157379111",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/assfaced/1278487272",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Mubali"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:01.797Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/3e/c7/1e/3ec71e98-c892-60ec-3cc4-7e73e1e673d4/mzaf_16090270282816752677.plus.aac.p.m4a",
+          "sha256": "b58caa5ea2fe3cecd9948c20454ada717dfeae910e36b30c55cbeb8123b96bca",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a79c04223827d534a8ccdf8a4226d4fdca57765512393f8ff7a336cb7e6d7a12",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2134403060167283,
+          "checkedAt": "2026-12-18T04:59:01.797Z",
+          "recordingId": "apple_music:1278487296",
+          "artist": "Mubali",
+          "song": "Assfaced",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/3e/c7/1e/3ec71e98-c892-60ec-3cc4-7e73e1e673d4/mzaf_16090270282816752677.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a47c5554288b91d7bf44f3ad392e72d6dc3bb87b52e02be0c1938d179105a928",
+          "playbackRate": 3
+        },
+        "metadataSha256": "5464228318d88843968e160fa69cd6933b61671e86f57caf480c23ad4ea1b11d",
+        "anchorRecordingId": "apple_music:1278487295",
+        "anchorArtistName": "Mubali",
+        "anchorTrackName": "Funk in Ya Trunk"
+      }
+    },
+    {
+      "row": {
+        "style": "forest_psy",
+        "artist": "Drip Drop",
+        "song": "Fringe",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ea/12/4b/ea124b40-640f-affb-b992-083a3852abc8/mzaf_7145400207409583428.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/49/81/cf/4981cfc7-f1ad-36a3-3b38-955c29b9dd6a/192641321160_Cover.jpg/600x600bb.jpg",
+        "release_date": "2019-05-31",
+        "duration_sec": "496.488",
+        "artist_genre": "forest psy",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/blast-your-mind/1466715093?i=1466715114&uo=4",
+        "source_url": "https://music.apple.com/gb/album/fringe/1466715093?i=1466715098&uo=4",
+        "recording_id": "apple_music:1466715098",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "forest_psy",
+        "artist": "Drip Drop",
+        "song": "Fringe",
+        "recordingUrl": "https://music.apple.com/gb/album/fringe/1466715093?i=1466715098&uo=4",
+        "recordingId": "apple_music:1466715098",
+        "provider": "apple_music",
+        "appleTrackId": "1466715098",
+        "releaseTitle": "Drip Drop In Lost City",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ea/12/4b/ea124b40-640f-affb-b992-083a3852abc8/mzaf_7145400207409583428.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/blast-your-mind/1466715093?i=1466715114&uo=4",
+        "evidenceLabel": "Drip Drop In Lost City",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1466715093",
+        "appleArtistId": "867940537",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/fringe/1466715093",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Drip Drop"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:01.017Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ea/12/4b/ea124b40-640f-affb-b992-083a3852abc8/mzaf_7145400207409583428.plus.aac.p.m4a",
+          "sha256": "daa32365cb48c486f57d306830bd820d4b65c6a5be262c02f1e54b44717e6bec",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2e1ecadb26e8f4b3b70c0130b97bfe4b5003df3dfaeb5ad8ae3e020cbb1cacf5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2004323970047133,
+          "checkedAt": "2026-12-18T04:59:01.017Z",
+          "recordingId": "apple_music:1466715098",
+          "artist": "Drip Drop",
+          "song": "Fringe",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ea/12/4b/ea124b40-640f-affb-b992-083a3852abc8/mzaf_7145400207409583428.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "625c764be14a27c137ed495a764831e8b52b6abd228a89ccbc6e23aec158c914",
+          "playbackRate": 3
+        },
+        "metadataSha256": "72b722164565e9c2fd4f8cbbfb6f49cd199f939bc3516269bd7c4b0188fe0c75",
+        "anchorRecordingId": "apple_music:1466715114",
+        "anchorArtistName": "Drip Drop",
+        "anchorTrackName": "BLAST YOUR MIND"
+      }
+    },
+    {
+      "row": {
+        "style": "forest_psy",
+        "artist": "Fantazma",
+        "song": "Disturbia",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/aa/99/3a/aa993a8c-8141-9bcd-46de-78c99a7a5e91/mzaf_11420473567721537590.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/80/cb/ec/80cbec73-1a63-f6e7-5877-18b37ddad355/cover.jpg/600x600bb.jpg",
+        "release_date": "2019-08-05",
+        "duration_sec": "408.163",
+        "artist_genre": "forest psy",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/etical-category/1473387913?i=1473387916&uo=4",
+        "source_url": "https://music.apple.com/gb/album/disturbia/1473387913?i=1473387915&uo=4",
+        "recording_id": "apple_music:1473387915",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "forest_psy",
+        "artist": "Fantazma",
+        "song": "Disturbia",
+        "recordingUrl": "https://music.apple.com/gb/album/disturbia/1473387913?i=1473387915&uo=4",
+        "recordingId": "apple_music:1473387915",
+        "provider": "apple_music",
+        "appleTrackId": "1473387915",
+        "releaseTitle": "Neuroritual - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/aa/99/3a/aa993a8c-8141-9bcd-46de-78c99a7a5e91/mzaf_11420473567721537590.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/etical-category/1473387913?i=1473387916&uo=4",
+        "evidenceLabel": "Neuroritual - Single",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1473387913",
+        "appleArtistId": "269920275",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/disturbia/1473387913",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Fantazma"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:05.995Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/aa/99/3a/aa993a8c-8141-9bcd-46de-78c99a7a5e91/mzaf_11420473567721537590.plus.aac.p.m4a",
+          "sha256": "d9390030d84626d8a970d7d828ba7db3a38203f4a7bed0b14b7e1e28383d0802",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.010431,
+            "pcmBytes": 10587680
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ed1d0840e791c8288b5ab5d84609533e15d7e00463534852498e7ada5518e759",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2802423169751735,
+          "checkedAt": "2026-12-18T04:59:05.995Z",
+          "recordingId": "apple_music:1473387915",
+          "artist": "Fantazma",
+          "song": "Disturbia",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/aa/99/3a/aa993a8c-8141-9bcd-46de-78c99a7a5e91/mzaf_11420473567721537590.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "201fa32c4c52c9eef0c0838dc509074c9939bb492174dcf1cf24bf11eaf95c07",
+          "playbackRate": 3
+        },
+        "metadataSha256": "781448d89516238ec6759773f5ae1f140e00409b6abfb6ee6466ccf5447dee7a",
+        "anchorRecordingId": "apple_music:1473387916",
+        "anchorArtistName": "Fantazma",
+        "anchorTrackName": "Etical Category"
+      }
+    },
+    {
+      "row": {
+        "style": "forest_psy",
+        "artist": "Archaic",
+        "song": "Kykeon",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/7b/f3/cf/7bf3cfe3-abe4-b68c-3a80-efcd2f2e5f8c/mzaf_14529261280610337577.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/a8/a9/53/a8a953bf-a68d-082d-cd4e-8f7a7e7d8438/cover.jpg/600x600bb.jpg",
+        "release_date": "2014-11-19",
+        "duration_sec": "488.575",
+        "artist_genre": "forest psy",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/audio-phenomena/1563039029?i=1563039034&uo=4",
+        "source_url": "https://music.apple.com/gb/album/kykeon/1563039029?i=1563039032&uo=4",
+        "recording_id": "apple_music:1563039032",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "forest_psy",
+        "artist": "Archaic",
+        "song": "Kykeon",
+        "recordingUrl": "https://music.apple.com/gb/album/kykeon/1563039029?i=1563039032&uo=4",
+        "recordingId": "apple_music:1563039032",
+        "provider": "apple_music",
+        "appleTrackId": "1563039032",
+        "releaseTitle": "Parvati Records Kykeon",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/7b/f3/cf/7bf3cfe3-abe4-b68c-3a80-efcd2f2e5f8c/mzaf_14529261280610337577.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/audio-phenomena/1563039029?i=1563039034&uo=4",
+        "evidenceLabel": "Parvati Records Kykeon",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1563039029",
+        "appleArtistId": "300507737",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/kykeon/1563039029",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Archaic"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:02.640Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/7b/f3/cf/7bf3cfe3-abe4-b68c-3a80-efcd2f2e5f8c/mzaf_14529261280610337577.plus.aac.p.m4a",
+          "sha256": "b9d7d666abc5db5d1fa2cea58a89bf0a6e04209902fe9427ec02b58479aedcef",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b8e65ee5889fde9e872686f92ac0a9078b1092d8c21c76c63603b7f1c1918ca0",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1989997390331997,
+          "checkedAt": "2026-12-18T04:59:02.640Z",
+          "recordingId": "apple_music:1563039032",
+          "artist": "Archaic",
+          "song": "Kykeon",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/7b/f3/cf/7bf3cfe3-abe4-b68c-3a80-efcd2f2e5f8c/mzaf_14529261280610337577.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3a6db0094245d1eaa49777e5193f82c2eb4630d61c5180bb88e82552f563f7ca",
+          "playbackRate": 3
+        },
+        "metadataSha256": "72b722164565e9c2fd4f8cbbfb6f49cd199f939bc3516269bd7c4b0188fe0c75",
+        "anchorRecordingId": "apple_music:1563039034",
+        "anchorArtistName": "Archaic",
+        "anchorTrackName": "Audio Phenomena"
+      }
+    },
+    {
+      "row": {
+        "style": "forest_psy",
+        "artist": "Nobot",
+        "song": "Kaizer",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/08/ff/54/08ff54ba-ff0d-f3f7-3f49-860ee8b9e401/mzaf_3520141973583584154.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/a1/6a/20/a16a20d7-6d86-22eb-f884-aead8e07c68e/cover.jpg/600x600bb.jpg",
+        "release_date": "2017-11-27",
+        "duration_sec": "471.892",
+        "artist_genre": "forest psy",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/logjam/1563040136?i=1563040141&uo=4",
+        "source_url": "https://music.apple.com/gb/album/kaizer/1563040136?i=1563040137&uo=4",
+        "recording_id": "apple_music:1563040137",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "forest_psy",
+        "artist": "Nobot",
+        "song": "Kaizer",
+        "recordingUrl": "https://music.apple.com/gb/album/kaizer/1563040136?i=1563040137&uo=4",
+        "recordingId": "apple_music:1563040137",
+        "provider": "apple_music",
+        "appleTrackId": "1563040137",
+        "releaseTitle": "No Fun",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/08/ff/54/08ff54ba-ff0d-f3f7-3f49-860ee8b9e401/mzaf_3520141973583584154.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/logjam/1563040136?i=1563040141&uo=4",
+        "evidenceLabel": "No Fun",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1563040136",
+        "appleArtistId": "276871666",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/kaizer/1563040136",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Nobot"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:05.380Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/08/ff/54/08ff54ba-ff0d-f3f7-3f49-860ee8b9e401/mzaf_3520141973583584154.plus.aac.p.m4a",
+          "sha256": "3541564a85e148e0dbee87aca3584702ba972ddf05e77ea713956a5ba8521169",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b7256e8cfae9c54734d8e72e9dfc289d93ed17a8b9f7308b39dbd100183937da",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1793515460086397,
+          "checkedAt": "2026-12-18T04:59:05.380Z",
+          "recordingId": "apple_music:1563040137",
+          "artist": "Nobot",
+          "song": "Kaizer",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/08/ff/54/08ff54ba-ff0d-f3f7-3f49-860ee8b9e401/mzaf_3520141973583584154.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "315b0ad0b30a9bfdd0baea5c8f5cce44cb7ef4d1307102a3b48dc7e3405dee02",
+          "playbackRate": 3
+        },
+        "metadataSha256": "0ccdc2b666b0227b68e360a6c414781ee6c08309de7a8e668707fd28c1897358",
+        "anchorRecordingId": "apple_music:1563040141",
+        "anchorArtistName": "Nobot",
+        "anchorTrackName": "Logjam"
+      }
+    },
+    {
+      "row": {
+        "style": "forest_psy",
+        "artist": "Farebi Jalebi",
+        "song": "Naad (150 Bpm)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/68/8c/6f/688c6f1b-c6aa-f5bd-e8f3-a5868f17cf68/mzaf_6064640266620717650.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/72/1d/47/721d477c-9d75-71e2-b516-4712bcd02050/cover.jpg/600x600bb.jpg",
+        "release_date": "2021-01-01",
+        "duration_sec": "459.664",
+        "artist_genre": "forest psy",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/keanu-raves-148-bpm/1563042795?i=1563042796&uo=4",
+        "source_url": "https://music.apple.com/gb/album/naad-150-bpm/1563042795?i=1563042798&uo=4",
+        "recording_id": "apple_music:1563042798",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "forest_psy",
+        "artist": "Farebi Jalebi",
+        "song": "Naad (150 Bpm)",
+        "recordingUrl": "https://music.apple.com/gb/album/naad-150-bpm/1563042795?i=1563042798&uo=4",
+        "recordingId": "apple_music:1563042798",
+        "provider": "apple_music",
+        "appleTrackId": "1563042798",
+        "releaseTitle": "Rhathymia",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/68/8c/6f/688c6f1b-c6aa-f5bd-e8f3-a5868f17cf68/mzaf_6064640266620717650.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/keanu-raves-148-bpm/1563042795?i=1563042796&uo=4",
+        "evidenceLabel": "Rhathymia",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1563042795",
+        "appleArtistId": "367021353",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/naad-150-bpm/1563042795",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Farebi Jalebi"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:02.846Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/68/8c/6f/688c6f1b-c6aa-f5bd-e8f3-a5868f17cf68/mzaf_6064640266620717650.plus.aac.p.m4a",
+          "sha256": "dc9c42985afa4d7d2a1a36f13dc0f8551ffbed9ca8d8f0ca61991d716700a7da",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "846f384045c4c49a1d2d595bfac3c5cd220e9294c424671a89cde3e2b9217aac",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.31230996300221,
+          "checkedAt": "2026-12-18T04:59:02.846Z",
+          "recordingId": "apple_music:1563042798",
+          "artist": "Farebi Jalebi",
+          "song": "Naad (150 Bpm)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/68/8c/6f/688c6f1b-c6aa-f5bd-e8f3-a5868f17cf68/mzaf_6064640266620717650.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c13e7258fe828fe119c60d33e56af447aee10b016b19709fb5ed8c38fc62e891",
+          "playbackRate": 3
+        },
+        "metadataSha256": "b9256c9a02c9e50ab09ad6d7c74c90b1291db857b23575c16b70c76e99631a48",
+        "anchorRecordingId": "apple_music:1563042796",
+        "anchorArtistName": "Farebi Jalebi",
+        "anchorTrackName": "Keanu Raves (148 Bpm)"
+      }
+    },
+    {
+      "row": {
+        "style": "forest_psy",
+        "artist": "Ulvae",
+        "song": "Depth Inception",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/51/25/b6/5125b6f4-3270-cb59-8214-b6f320d51f18/mzaf_7309909792103263305.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/62/33/3d/62333d64-0b09-01f8-e37b-f5999606713e/cover.jpg/600x600bb.jpg",
+        "release_date": "2021-06-11",
+        "duration_sec": "448.271",
+        "artist_genre": "forest psy",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/musgo/1570428528?i=1570428534&uo=4",
+        "source_url": "https://music.apple.com/gb/album/depth-inception/1570428528?i=1570428535&uo=4",
+        "recording_id": "apple_music:1570428535",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "forest_psy",
+        "artist": "Ulvae",
+        "song": "Depth Inception",
+        "recordingUrl": "https://music.apple.com/gb/album/depth-inception/1570428528?i=1570428535&uo=4",
+        "recordingId": "apple_music:1570428535",
+        "provider": "apple_music",
+        "appleTrackId": "1570428535",
+        "releaseTitle": "Modus Nocturnus",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/51/25/b6/5125b6f4-3270-cb59-8214-b6f320d51f18/mzaf_7309909792103263305.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/musgo/1570428528?i=1570428534&uo=4",
+        "evidenceLabel": "Modus Nocturnus",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1570428528",
+        "appleArtistId": "516248640",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/depth-inception/1570428528",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ulvae"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:01.939Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/51/25/b6/5125b6f4-3270-cb59-8214-b6f320d51f18/mzaf_7309909792103263305.plus.aac.p.m4a",
+          "sha256": "7dd1c09ba9f3bab993f88f23d50d0144cb727ca627e8e27820a1f35f17957fea",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "32dba3c2d53b5b53feef15d6eb3a353a78f4141064049f9e946b190ded576694",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.378867341990238,
+          "checkedAt": "2026-12-18T04:59:01.939Z",
+          "recordingId": "apple_music:1570428535",
+          "artist": "Ulvae",
+          "song": "Depth Inception",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/51/25/b6/5125b6f4-3270-cb59-8214-b6f320d51f18/mzaf_7309909792103263305.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "edf696733ac838ff66e05f03bd9c0a040a62c0f3cf328e81c7171a28b86ab523",
+          "playbackRate": 3
+        },
+        "metadataSha256": "72b722164565e9c2fd4f8cbbfb6f49cd199f939bc3516269bd7c4b0188fe0c75",
+        "anchorRecordingId": "apple_music:1570428534",
+        "anchorArtistName": "Ulvae",
+        "anchorTrackName": "Musgo"
+      }
+    },
+    {
+      "row": {
+        "style": "forest_psy",
+        "artist": "Thelios",
+        "song": "Fish Beeps",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/30/87/a5/3087a528-8030-f765-521d-ccee786b3ee0/mzaf_11083909163224390998.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/c4/97/73/c49773c8-b741-abe6-8726-e67549f1b3a0/cover.jpg/600x600bb.jpg",
+        "release_date": "2023-01-19",
+        "duration_sec": "455.676",
+        "artist_genre": "forest psy",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/konnakol/1661356048?i=1661356051&uo=4",
+        "source_url": "https://music.apple.com/gb/album/fish-beeps/1661356048?i=1661356049&uo=4",
+        "recording_id": "apple_music:1661356049",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "forest_psy",
+        "artist": "Thelios",
+        "song": "Fish Beeps",
+        "recordingUrl": "https://music.apple.com/gb/album/fish-beeps/1661356048?i=1661356049&uo=4",
+        "recordingId": "apple_music:1661356049",
+        "provider": "apple_music",
+        "appleTrackId": "1661356049",
+        "releaseTitle": "Star Weirds - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/30/87/a5/3087a528-8030-f765-521d-ccee786b3ee0/mzaf_11083909163224390998.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/konnakol/1661356048?i=1661356051&uo=4",
+        "evidenceLabel": "Star Weirds - Single",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1661356048",
+        "appleArtistId": "1497623426",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/fish-beeps/1661356048",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Thelios"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:05.716Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/30/87/a5/3087a528-8030-f765-521d-ccee786b3ee0/mzaf_11083909163224390998.plus.aac.p.m4a",
+          "sha256": "8093d6cdbc4e540352e4133856090db695d9fe75454b2de32fd0b6dc8857a99c",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ff20207ea336eabef567cb69c1ff37fcf95f54dd26cc0d95fec6f68ace529754",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2010433889965326,
+          "checkedAt": "2026-12-18T04:59:05.716Z",
+          "recordingId": "apple_music:1661356049",
+          "artist": "Thelios",
+          "song": "Fish Beeps",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/30/87/a5/3087a528-8030-f765-521d-ccee786b3ee0/mzaf_11083909163224390998.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "29d17e650bdd84136f26581c7eb35b55588950114a9f7f956f26a84cd992338b",
+          "playbackRate": 3
+        },
+        "metadataSha256": "1469ae47021f6a7ac08b619923782ed1473fe26d8f34bd5908dd4594d954b260",
+        "anchorRecordingId": "apple_music:1661356051",
+        "anchorArtistName": "Thelios",
+        "anchorTrackName": "Konnakol"
+      }
+    },
+    {
+      "row": {
+        "style": "forest_psy",
+        "artist": "Atriohm",
+        "song": "Window Seat",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a3/0e/4a/a30e4af4-23bd-7507-e926-331efd66ba92/mzaf_1210681556858761925.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/90/c1/53/90c15354-a919-9068-c612-7b8e90d3b756/cover.jpg/600x600bb.jpg",
+        "release_date": "2023-12-22",
+        "duration_sec": "391.714",
+        "artist_genre": "forest psy",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/run-de-woo/1722103508?i=1722103514&uo=4",
+        "source_url": "https://music.apple.com/us/album/window-seat/1722103508?i=1722103549&uo=4",
+        "recording_id": "apple_music:1722103549",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "forest_psy",
+        "artist": "Atriohm",
+        "song": "Window Seat",
+        "recordingUrl": "https://music.apple.com/us/album/window-seat/1722103508?i=1722103549&uo=4",
+        "recordingId": "apple_music:1722103549",
+        "provider": "apple_music",
+        "appleTrackId": "1722103549",
+        "releaseTitle": "20 Years Journey of Discovery",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a3/0e/4a/a30e4af4-23bd-7507-e926-331efd66ba92/mzaf_1210681556858761925.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/run-de-woo/1722103508?i=1722103514&uo=4",
+        "evidenceLabel": "20 Years Journey of Discovery",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1722103508",
+        "appleArtistId": "211781244",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/window-seat/1722103508",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Atriohm"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:03.794Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a3/0e/4a/a30e4af4-23bd-7507-e926-331efd66ba92/mzaf_1210681556858761925.plus.aac.p.m4a",
+          "sha256": "bb686fcd620319ee115a9c5a871b46e7b332a2005f75acc0cdbf1aea5f6ad98c",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.022766,
+            "pcmBytes": 10592032
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "057de3ac66b68ce4df290de45139898355f5cb6f465b5743da8ae44b9c7eb889",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2407219400229588,
+          "checkedAt": "2026-12-18T04:59:03.794Z",
+          "recordingId": "apple_music:1722103549",
+          "artist": "Atriohm",
+          "song": "Window Seat",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a3/0e/4a/a30e4af4-23bd-7507-e926-331efd66ba92/mzaf_1210681556858761925.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "bce99846c33abe49d65d35e85ffed839ce3035d64e0789eb3d0017c14ff846b3",
+          "playbackRate": 3
+        },
+        "metadataSha256": "5464228318d88843968e160fa69cd6933b61671e86f57caf480c23ad4ea1b11d",
+        "anchorRecordingId": "apple_music:1722103514",
+        "anchorArtistName": "Atriohm",
+        "anchorTrackName": "Run De Woo"
+      }
+    },
+    {
+      "row": {
+        "style": "forest_psy",
+        "artist": "Aardvarkk",
+        "song": "Flabbergasted",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c6/cf/50/c6cf50fd-c334-f48f-ec61-87516a93fcb2/mzaf_2788246247492969887.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a5/59/19/a55919ce-83dd-fb59-b00f-ec6f862eddc3/4067566563062_cover.jpg/600x600bb.jpg",
+        "release_date": "2024-01-19",
+        "duration_sec": "390.811",
+        "artist_genre": "forest psy",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/get-in-the-sea/1782199269?i=1782199270&uo=4",
+        "source_url": "https://music.apple.com/us/album/flabbergasted/1782199269?i=1782199277&uo=4",
+        "recording_id": "apple_music:1782199277",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "forest_psy",
+        "artist": "Aardvarkk",
+        "song": "Flabbergasted",
+        "recordingUrl": "https://music.apple.com/us/album/flabbergasted/1782199269?i=1782199277&uo=4",
+        "recordingId": "apple_music:1782199277",
+        "provider": "apple_music",
+        "appleTrackId": "1782199277",
+        "releaseTitle": "Heroic Dosas",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c6/cf/50/c6cf50fd-c334-f48f-ec61-87516a93fcb2/mzaf_2788246247492969887.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/get-in-the-sea/1782199269?i=1782199270&uo=4",
+        "evidenceLabel": "Heroic Dosas",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1782199269",
+        "appleArtistId": "1073513591",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/flabbergasted/1782199269",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Aardvarkk"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:04.934Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c6/cf/50/c6cf50fd-c334-f48f-ec61-87516a93fcb2/mzaf_2788246247492969887.plus.aac.p.m4a",
+          "sha256": "fa3a6c3b9391233c9e787391d90f97466554681c8f44bb4ce5e967e6052a788a",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "648abb023d90967bf51b0e63b6fe4b1a302c14e5022777ef7f2311a80bfc9646",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1602106419846407,
+          "checkedAt": "2026-12-18T04:59:04.934Z",
+          "recordingId": "apple_music:1782199277",
+          "artist": "Aardvarkk",
+          "song": "Flabbergasted",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c6/cf/50/c6cf50fd-c334-f48f-ec61-87516a93fcb2/mzaf_2788246247492969887.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a6e2b03a0eeadaa48daba248dce565d0c4e0eebf2dac06a40fdc38c4bf751aba",
+          "playbackRate": 3
+        },
+        "metadataSha256": "9fe0a46a48554059f9e147577ac98cc464fb903f9c459450105ace9a2da9f670",
+        "anchorRecordingId": "apple_music:1782199270",
+        "anchorArtistName": "Aardvarkk",
+        "anchorTrackName": "Get In The Sea"
+      }
+    },
+    {
+      "row": {
+        "style": "forest_psy",
+        "artist": "Pantomiman",
+        "song": "Liquidazer",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d6/af/ca/d6afca30-f38e-f893-658a-626c4cbb8a5e/mzaf_12380457626815052175.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cc/19/8c/cc198c8e-a0c5-71d9-0ccb-0ae430f59a3b/4250928381897_cover.jpg/600x600bb.jpg",
+        "release_date": "2016-01-28",
+        "duration_sec": "434.782",
+        "artist_genre": "forest psy",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/yello-blast/1843325728?i=1843325977&uo=4",
+        "source_url": "https://music.apple.com/gb/album/liquidazer/1843325728?i=1843325730&uo=4",
+        "recording_id": "apple_music:1843325730",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "forest_psy",
+        "artist": "Pantomiman",
+        "song": "Liquidazer",
+        "recordingUrl": "https://music.apple.com/gb/album/liquidazer/1843325728?i=1843325730&uo=4",
+        "recordingId": "apple_music:1843325730",
+        "provider": "apple_music",
+        "appleTrackId": "1843325730",
+        "releaseTitle": "Amphe-Theater",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d6/af/ca/d6afca30-f38e-f893-658a-626c4cbb8a5e/mzaf_12380457626815052175.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/yello-blast/1843325728?i=1843325977&uo=4",
+        "evidenceLabel": "Amphe-Theater",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1843325728",
+        "appleArtistId": "374106071",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/liquidazer/1843325728",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Pantomiman"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:59.109Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d6/af/ca/d6afca30-f38e-f893-658a-626c4cbb8a5e/mzaf_12380457626815052175.plus.aac.p.m4a",
+          "sha256": "a3637d6d7b2c45ffccb873f7fdc1df4e76b1408a09193b8e943d53c00e7654b7",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.011995,
+            "pcmBytes": 10588232
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f424f57cab41020bf5d88c3588d4a5d2d30b94b34724c147c72e7fa6ceb6e71d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.364460210998145,
+          "checkedAt": "2026-12-18T04:58:59.109Z",
+          "recordingId": "apple_music:1843325730",
+          "artist": "Pantomiman",
+          "song": "Liquidazer",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d6/af/ca/d6afca30-f38e-f893-658a-626c4cbb8a5e/mzaf_12380457626815052175.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "61a6b7e414301a325d8c5f07ec4b2a5f279b8ecf45518653a7fdba3c4da998dc",
+          "playbackRate": 3
+        },
+        "metadataSha256": "9ddb6f1fac34424e83713c2a15eb3931fd1c82b0a373b57890ce49accd77f0f6",
+        "anchorRecordingId": "apple_music:1843325977",
+        "anchorArtistName": "Pantomiman",
+        "anchorTrackName": "Yello Blast"
+      }
+    },
+    {
+      "row": {
+        "style": "forest_psy",
+        "artist": "Derango",
+        "song": "Made Out of Vapour",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/10/91/bf/1091bf3e-5cb0-8102-13b2-42a7eff51f6a/mzaf_1167856358179040405.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/21/9d/cf/219dcf16-c38b-43ee-6104-36b2a1c747d1/cover.jpg/600x600bb.jpg",
+        "release_date": "2005-10-01",
+        "duration_sec": "490.053",
+        "artist_genre": "forest psy",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/the-poisonous-square/665641671?i=665641681&uo=4",
+        "source_url": "https://music.apple.com/us/album/made-out-of-vapour/665641671?i=665641678&uo=4",
+        "recording_id": "apple_music:665641678",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "forest_psy",
+        "artist": "Derango",
+        "song": "Made Out of Vapour",
+        "recordingUrl": "https://music.apple.com/us/album/made-out-of-vapour/665641671?i=665641678&uo=4",
+        "recordingId": "apple_music:665641678",
+        "provider": "apple_music",
+        "appleTrackId": "665641678",
+        "releaseTitle": "Tumult",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/10/91/bf/1091bf3e-5cb0-8102-13b2-42a7eff51f6a/mzaf_1167856358179040405.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/the-poisonous-square/665641671?i=665641681&uo=4",
+        "evidenceLabel": "Tumult",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "665641671",
+        "appleArtistId": "205871699",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/made-out-of-vapour/665641671",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Derango"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:58:59.867Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/10/91/bf/1091bf3e-5cb0-8102-13b2-42a7eff51f6a/mzaf_1167856358179040405.plus.aac.p.m4a",
+          "sha256": "3a82d1a64f6b3a110c35b2ad6e6e39f8b9fd2d1640592f336515c0b94b151d80",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "51878ca7d6f574bb9e6fab7026187f17bfe4d8620b9c130b4bef9b0269293799",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3064484330073043,
+          "checkedAt": "2026-12-18T04:58:59.867Z",
+          "recordingId": "apple_music:665641678",
+          "artist": "Derango",
+          "song": "Made Out of Vapour",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/10/91/bf/1091bf3e-5cb0-8102-13b2-42a7eff51f6a/mzaf_1167856358179040405.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "08a111ec5e4f977defff9ec7c412bd24260516a17f0d42edf10c9c5dcfdbf1ce",
+          "playbackRate": 3
+        },
+        "metadataSha256": "8dbd6c30e2e8b0260d635b42032392aeecd735c9e1a831d268ac5281ed0fd307",
+        "anchorRecordingId": "apple_music:665641681",
+        "anchorArtistName": "Derango",
+        "anchorTrackName": "The poisonous square"
       }
     }
   ],

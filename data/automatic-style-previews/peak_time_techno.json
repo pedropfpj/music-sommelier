@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "peak_time_techno",
-  "checkedAt": "2026-12-18T03:27:45.227Z",
+  "checkedAt": "2026-12-18T05:15:23.493Z",
   "records": [
     {
       "row": {
@@ -3798,6 +3798,3179 @@
         "anchorRecordingId": "apple_music:1690790881",
         "anchorArtistName": "Joyhauser",
         "anchorTrackName": "LXR02"
+      }
+    },
+    {
+      "row": {
+        "style": "peak_time_techno",
+        "artist": "DRUNKEN KONG",
+        "song": "Temptation",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/ca/e1/72/cae17268-b3bb-84fb-209e-744977da497c/mzaf_3174826547445518330.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/8c/3b/6e/8c3b6edf-d6bb-6c7f-b50e-003217fb2d14/cover.jpg/600x600bb.jpg",
+        "release_date": "2022-10-28",
+        "duration_sec": "385.898",
+        "artist_genre": "peak time techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/tonight/1648788510?i=1648788511&uo=4",
+        "source_url": "https://music.apple.com/us/album/temptation/1648788510?i=1648788514&uo=4",
+        "recording_id": "apple_music:1648788514",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "peak_time_techno",
+        "artist": "DRUNKEN KONG",
+        "song": "Temptation",
+        "recordingUrl": "https://music.apple.com/us/album/temptation/1648788510?i=1648788514&uo=4",
+        "recordingId": "apple_music:1648788514",
+        "provider": "apple_music",
+        "appleTrackId": "1648788514",
+        "releaseTitle": "Tonight - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/ca/e1/72/cae17268-b3bb-84fb-209e-744977da497c/mzaf_3174826547445518330.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/tonight/1648788510?i=1648788511&uo=4",
+        "evidenceLabel": "Tonight - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1648788510",
+        "appleArtistId": "448301675",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/temptation/1648788510",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DRUNKEN KONG"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:57:45.593Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/ca/e1/72/cae17268-b3bb-84fb-209e-744977da497c/mzaf_3174826547445518330.plus.aac.p.m4a",
+          "sha256": "100e9f0556a4a67321f99d53bfdd5837666162c63a183f4bf41b3494dd147056",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "98a4cc1180fec3d1c38d7e22c9a9ea2492a663c5e580896793c97771b474e562",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3759303040034774,
+          "checkedAt": "2026-12-18T04:57:45.593Z",
+          "recordingId": "apple_music:1648788514",
+          "artist": "DRUNKEN KONG",
+          "song": "Temptation",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/ca/e1/72/cae17268-b3bb-84fb-209e-744977da497c/mzaf_3174826547445518330.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ba554d72d44811481a56fc73a7b5b57b7535342d041be6accb014d0055bc2584",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f6b29cdfcbe6c6e8cd11dd5b76097221ad9059b8ce684bd6e532e1338795546f",
+        "anchorRecordingId": "apple_music:1648788511",
+        "anchorArtistName": "DRUNKEN KONG",
+        "anchorTrackName": "Tonight"
+      }
+    },
+    {
+      "row": {
+        "style": "peak_time_techno",
+        "artist": "Tom Wax",
+        "song": "A New Generation",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/50/a4/27/50a427f6-45da-259f-3bf1-abc1e97205d8/mzaf_7672818267605093894.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/04/f8/30/04f830d7-711b-c30e-0ef4-c46b13770f4b/197077988727_cover.jpg/600x600bb.jpg",
+        "release_date": "2023-01-20",
+        "duration_sec": "346.987",
+        "artist_genre": "peak time techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/peak-time-techno/pl.6465b3a878b34517b0f88fd331663fe6",
+        "source_url": "https://music.apple.com/us/album/a-new-generation/1664233117?i=1664233118&uo=4",
+        "recording_id": "apple_music:1664233118",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "peak_time_techno",
+        "artist": "Tom Wax",
+        "song": "A New Generation",
+        "recordingUrl": "https://music.apple.com/us/album/a-new-generation/1664233117?i=1664233118&uo=4",
+        "recordingId": "apple_music:1664233118",
+        "provider": "apple_music",
+        "appleTrackId": "1664233118",
+        "releaseTitle": "A New Generation",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/50/a4/27/50a427f6-45da-259f-3bf1-abc1e97205d8/mzaf_7672818267605093894.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/peak-time-techno/pl.6465b3a878b34517b0f88fd331663fe6",
+        "evidenceLabel": "dig dis! · Peak Time Techno · A New Generation",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1664233117",
+        "appleArtistId": "1214707469",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/a-new-generation/1664233117",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Tom Wax"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:55:26.653Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/50/a4/27/50a427f6-45da-259f-3bf1-abc1e97205d8/mzaf_7672818267605093894.plus.aac.p.m4a",
+          "sha256": "d6572724869faa001806e1883a88e8ebd26c5a30957ce2e4b07cc4dff7e99fa4",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c090c09d2e5d15ed8396888abf6c0a53b2f93407d6234e890130b7707fcbe60f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1921522890329603,
+          "checkedAt": "2026-12-18T04:55:26.653Z",
+          "recordingId": "apple_music:1664233118",
+          "artist": "Tom Wax",
+          "song": "A New Generation",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/50/a4/27/50a427f6-45da-259f-3bf1-abc1e97205d8/mzaf_7672818267605093894.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a2109bedeee11b530d34ee969017ed7d85edd22376a7297e5e9d33c4241f3759",
+          "playbackRate": 3
+        },
+        "metadataSha256": "332a7e31236599d585bcc9a0390f2e3ec86d5d51ab5ce7d92f5ec058a474232a",
+        "playlist": {
+          "name": "Peak Time Techno",
+          "position": 26,
+          "url": "https://music.apple.com/us/song/a-new-generation/1664233118",
+          "observedAt": "2026-12-18T04:29:38.333Z",
+          "sha256": "1a4e370d376114498f579328a0b62c8e610c30f9ba45bb5f6d1762678fa94631"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "peak_time_techno",
+        "artist": "Clocks & Clowns",
+        "song": "Immer Wenn Er Pillen Nahm",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/8d/bf/d7/8dbfd7aa-8c30-9446-389b-f05d5a312d31/mzaf_5089140354390771990.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/17/3b/50/173b50f5-fc64-7d31-01ef-4b3d84092678/4065328184029.png/600x600bb.jpg",
+        "release_date": "2023-02-17",
+        "duration_sec": "124.552",
+        "artist_genre": "peak time techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/peak-time-techno/pl.6465b3a878b34517b0f88fd331663fe6",
+        "source_url": "https://music.apple.com/us/album/immer-wenn-er-pillen-nahm/1670969937?i=1670969938&uo=4",
+        "recording_id": "apple_music:1670969938",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "peak_time_techno",
+        "artist": "Clocks & Clowns",
+        "song": "Immer Wenn Er Pillen Nahm",
+        "recordingUrl": "https://music.apple.com/us/album/immer-wenn-er-pillen-nahm/1670969937?i=1670969938&uo=4",
+        "recordingId": "apple_music:1670969938",
+        "provider": "apple_music",
+        "appleTrackId": "1670969938",
+        "releaseTitle": "Immer Wenn Er Pillen Nahm - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/8d/bf/d7/8dbfd7aa-8c30-9446-389b-f05d5a312d31/mzaf_5089140354390771990.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/peak-time-techno/pl.6465b3a878b34517b0f88fd331663fe6",
+        "evidenceLabel": "dig dis! · Peak Time Techno · Immer Wenn Er Pillen Nahm",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1670969937",
+        "appleArtistId": "1670969171",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/immer-wenn-er-pillen-nahm/1670969937",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Clocks & Clowns"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:00:02.544Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/8d/bf/d7/8dbfd7aa-8c30-9446-389b-f05d5a312d31/mzaf_5089140354390771990.plus.aac.p.m4a",
+          "sha256": "2718f8cf3faeb48c666602d554a86945e64c5171550157968ee2e2ac1a449984",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4bfc83a27bccebc7acbab05e5d766bb12810267c998fac2edba07ee3d11a59e4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.250491548997309,
+          "checkedAt": "2026-12-18T05:00:02.544Z",
+          "recordingId": "apple_music:1670969938",
+          "artist": "Clocks & Clowns",
+          "song": "Immer Wenn Er Pillen Nahm",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/8d/bf/d7/8dbfd7aa-8c30-9446-389b-f05d5a312d31/mzaf_5089140354390771990.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4ad59c37e930ccbf78a199ae5796112a32d34143cc06ecc69f95ee71bc24f9af",
+          "playbackRate": 3
+        },
+        "metadataSha256": "93d72c49134f1020988676ab490d75db65044217c41b7465b89837c30eac94cf",
+        "playlist": {
+          "name": "Peak Time Techno",
+          "position": 86,
+          "url": "https://music.apple.com/us/song/immer-wenn-er-pillen-nahm/1670969938",
+          "observedAt": "2026-12-18T04:29:38.333Z",
+          "sha256": "1a4e370d376114498f579328a0b62c8e610c30f9ba45bb5f6d1762678fa94631"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "peak_time_techno",
+        "artist": "Anahit Vardanyan",
+        "song": "Be a Human",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/07/b5/f4/07b5f455-12e1-7d07-d61b-33b196902a80/mzaf_3677269137845991970.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/a1/a1/74/a1a174bc-892d-25c6-43a7-ec9c080115b7/4065328216492.png/600x600bb.jpg",
+        "release_date": "2023-06-12",
+        "duration_sec": "422.004",
+        "artist_genre": "peak time techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/peak-time-techno/pl.6465b3a878b34517b0f88fd331663fe6",
+        "source_url": "https://music.apple.com/us/album/be-a-human/1684016067?i=1684016068&uo=4",
+        "recording_id": "apple_music:1684016068",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "peak_time_techno",
+        "artist": "Anahit Vardanyan",
+        "song": "Be a Human",
+        "recordingUrl": "https://music.apple.com/us/album/be-a-human/1684016067?i=1684016068&uo=4",
+        "recordingId": "apple_music:1684016068",
+        "provider": "apple_music",
+        "appleTrackId": "1684016068",
+        "releaseTitle": "Be a Human - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/07/b5/f4/07b5f455-12e1-7d07-d61b-33b196902a80/mzaf_3677269137845991970.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/peak-time-techno/pl.6465b3a878b34517b0f88fd331663fe6",
+        "evidenceLabel": "dig dis! · Peak Time Techno · Be a Human",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1684016067",
+        "appleArtistId": "1467620050",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/be-a-human/1684016067",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Anahit Vardanyan"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:55:34.509Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/07/b5/f4/07b5f455-12e1-7d07-d61b-33b196902a80/mzaf_3677269137845991970.plus.aac.p.m4a",
+          "sha256": "eb1dc12e716897a94fb41dce92dec7dc8d9bc3066aa5ab1dd3f9f75999ce5975",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0945ce055b5c2529668c3d05e0d813feb83c6bb8db68facab94609546ce8801d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2611996450051346,
+          "checkedAt": "2026-12-18T04:55:34.509Z",
+          "recordingId": "apple_music:1684016068",
+          "artist": "Anahit Vardanyan",
+          "song": "Be a Human",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/07/b5/f4/07b5f455-12e1-7d07-d61b-33b196902a80/mzaf_3677269137845991970.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "37ec37cc3248a6c4ba9ed66121afafd145068dbcd9351ef5a90088167c42b66f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "332a7e31236599d585bcc9a0390f2e3ec86d5d51ab5ce7d92f5ec058a474232a",
+        "playlist": {
+          "name": "Peak Time Techno",
+          "position": 40,
+          "url": "https://music.apple.com/us/song/be-a-human/1684016068",
+          "observedAt": "2026-12-18T04:29:38.333Z",
+          "sha256": "1a4e370d376114498f579328a0b62c8e610c30f9ba45bb5f6d1762678fa94631"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "peak_time_techno",
+        "artist": "Luca Napoli",
+        "song": "Move Yourself",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/c9/af/2b/c9af2b6e-2ba6-ef12-0285-9ee18eef7d57/mzaf_17076972458439995996.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/9e/03/09/9e030923-cf5c-9dc3-8dc2-ddef7b19a532/4065328218243.png/600x600bb.jpg",
+        "release_date": "2023-05-12",
+        "duration_sec": "444.179",
+        "artist_genre": "peak time techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/peak-time-techno/pl.6465b3a878b34517b0f88fd331663fe6",
+        "source_url": "https://music.apple.com/us/album/move-yourself/1684255994?i=1684255995&uo=4",
+        "recording_id": "apple_music:1684255995",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "peak_time_techno",
+        "artist": "Luca Napoli",
+        "song": "Move Yourself",
+        "recordingUrl": "https://music.apple.com/us/album/move-yourself/1684255994?i=1684255995&uo=4",
+        "recordingId": "apple_music:1684255995",
+        "provider": "apple_music",
+        "appleTrackId": "1684255995",
+        "releaseTitle": "Move Yourself - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/c9/af/2b/c9af2b6e-2ba6-ef12-0285-9ee18eef7d57/mzaf_17076972458439995996.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/peak-time-techno/pl.6465b3a878b34517b0f88fd331663fe6",
+        "evidenceLabel": "dig dis! · Peak Time Techno · Move Yourself",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1684255994",
+        "appleArtistId": "1590181410",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/move-yourself/1684255994",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Luca Napoli"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:59:59.916Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/c9/af/2b/c9af2b6e-2ba6-ef12-0285-9ee18eef7d57/mzaf_17076972458439995996.plus.aac.p.m4a",
+          "sha256": "0db6119ad370529b9a10e1285cddaa24cabc39892985aa325129eb30fbd40465",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d2fba842239e43c7ffff013fbff34865276653ca9984ba2fa05cb974da1e2e8f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3532518779955267,
+          "checkedAt": "2026-12-18T04:59:59.916Z",
+          "recordingId": "apple_music:1684255995",
+          "artist": "Luca Napoli",
+          "song": "Move Yourself",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/c9/af/2b/c9af2b6e-2ba6-ef12-0285-9ee18eef7d57/mzaf_17076972458439995996.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1fd58a378bff971904149e2d69f11b8fc80f983a9cfdf14821a9803ce667c370",
+          "playbackRate": 3
+        },
+        "metadataSha256": "93d72c49134f1020988676ab490d75db65044217c41b7465b89837c30eac94cf",
+        "playlist": {
+          "name": "Peak Time Techno",
+          "position": 82,
+          "url": "https://music.apple.com/us/song/move-yourself/1684255995",
+          "observedAt": "2026-12-18T04:29:38.333Z",
+          "sha256": "1a4e370d376114498f579328a0b62c8e610c30f9ba45bb5f6d1762678fa94631"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "peak_time_techno",
+        "artist": "Chris Veron",
+        "song": "Pluto Fever",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/98/12/80/98128060-97f7-000d-8078-daa25c59ab9c/mzaf_17168323130976356597.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f0/72/e8/f072e84e-613b-b47f-f050-7e97e192d205/4065328223254.png/600x600bb.jpg",
+        "release_date": "2023-06-02",
+        "duration_sec": "384.187",
+        "artist_genre": "peak time techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/peak-time-techno/pl.6465b3a878b34517b0f88fd331663fe6",
+        "source_url": "https://music.apple.com/us/album/pluto-fever/1685807543?i=1685807544&uo=4",
+        "recording_id": "apple_music:1685807544",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "peak_time_techno",
+        "artist": "Chris Veron",
+        "song": "Pluto Fever",
+        "recordingUrl": "https://music.apple.com/us/album/pluto-fever/1685807543?i=1685807544&uo=4",
+        "recordingId": "apple_music:1685807544",
+        "provider": "apple_music",
+        "appleTrackId": "1685807544",
+        "releaseTitle": "Pluto Fever - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/98/12/80/98128060-97f7-000d-8078-daa25c59ab9c/mzaf_17168323130976356597.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/peak-time-techno/pl.6465b3a878b34517b0f88fd331663fe6",
+        "evidenceLabel": "dig dis! · Peak Time Techno · Pluto Fever",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1685807543",
+        "appleArtistId": "1239902888",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/pluto-fever/1685807543",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Chris Veron"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:55:37.018Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/98/12/80/98128060-97f7-000d-8078-daa25c59ab9c/mzaf_17168323130976356597.plus.aac.p.m4a",
+          "sha256": "0e735c1e26f5833a2bfa3805298d99985f8972123520eb01c1c0dbaa6b9ff8f4",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2d1f254a273e9a9ba2cb2e0ced81c0c832f788cac1c25a0116b8cb95cb76aacc",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2164044189967553,
+          "checkedAt": "2026-12-18T04:55:37.018Z",
+          "recordingId": "apple_music:1685807544",
+          "artist": "Chris Veron",
+          "song": "Pluto Fever",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/98/12/80/98128060-97f7-000d-8078-daa25c59ab9c/mzaf_17168323130976356597.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2186ab9cb19a5d930710f7e8891b4497193e1fb6db8d5fed125f643535b7db45",
+          "playbackRate": 3
+        },
+        "metadataSha256": "e2f486a9503cea4452a0b75da208d93852f77f2f5b2e2ea1385f5d4b0e25216e",
+        "playlist": {
+          "name": "Peak Time Techno",
+          "position": 64,
+          "url": "https://music.apple.com/us/song/pluto-fever/1685807544",
+          "observedAt": "2026-12-18T04:29:38.333Z",
+          "sha256": "1a4e370d376114498f579328a0b62c8e610c30f9ba45bb5f6d1762678fa94631"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "peak_time_techno",
+        "artist": "Klanglos",
+        "song": "Colliding Worlds",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/07/89/d5/0789d572-412f-2fc3-8567-2b9ab480b17d/mzaf_16047880263714554243.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/b5/42/18/b54218fa-4dba-1dd3-6a76-94c17e81a57b/4065328230214.png/600x600bb.jpg",
+        "release_date": "2023-06-23",
+        "duration_sec": "392.7",
+        "artist_genre": "peak time techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/peak-time-techno/pl.6465b3a878b34517b0f88fd331663fe6",
+        "source_url": "https://music.apple.com/us/album/colliding-worlds/1687928321?i=1687928323&uo=4",
+        "recording_id": "apple_music:1687928323",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "peak_time_techno",
+        "artist": "Klanglos",
+        "song": "Colliding Worlds",
+        "recordingUrl": "https://music.apple.com/us/album/colliding-worlds/1687928321?i=1687928323&uo=4",
+        "recordingId": "apple_music:1687928323",
+        "provider": "apple_music",
+        "appleTrackId": "1687928323",
+        "releaseTitle": "Colliding Worlds - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/07/89/d5/0789d572-412f-2fc3-8567-2b9ab480b17d/mzaf_16047880263714554243.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/peak-time-techno/pl.6465b3a878b34517b0f88fd331663fe6",
+        "evidenceLabel": "dig dis! · Peak Time Techno · Colliding Worlds",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1687928321",
+        "appleArtistId": "573210726",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/colliding-worlds/1687928321",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Klanglos"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:55:33.889Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/07/89/d5/0789d572-412f-2fc3-8567-2b9ab480b17d/mzaf_16047880263714554243.plus.aac.p.m4a",
+          "sha256": "220e9ea33a07e607f06cf8572f7a4180445fb12f934477cfb6eaed8c556df728",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "14e2e8aa5f6ad57d5c438cc6e4a3db723f0d07a67c205ea4c764f866ca3e92d0",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3721313020124013,
+          "checkedAt": "2026-12-18T04:55:33.889Z",
+          "recordingId": "apple_music:1687928323",
+          "artist": "Klanglos",
+          "song": "Colliding Worlds",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/07/89/d5/0789d572-412f-2fc3-8567-2b9ab480b17d/mzaf_16047880263714554243.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "23e327e8a1f4798fc7a1e0287585fac139150406ff963cbb7de19ab9a0f8ca0c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "332a7e31236599d585bcc9a0390f2e3ec86d5d51ab5ce7d92f5ec058a474232a",
+        "playlist": {
+          "name": "Peak Time Techno",
+          "position": 63,
+          "url": "https://music.apple.com/us/song/colliding-worlds/1687928323",
+          "observedAt": "2026-12-18T04:29:38.333Z",
+          "sha256": "1a4e370d376114498f579328a0b62c8e610c30f9ba45bb5f6d1762678fa94631"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "peak_time_techno",
+        "artist": "Phil Gonzo",
+        "song": "Surrender",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/d1/8e/72/d18e72a3-29a4-cfc9-a3cc-e41abc04d8f8/mzaf_17907190531650865346.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ef/7a/12/ef7a12ec-4281-e190-1a9d-6057fd8fe6f6/6096140052058.png/600x600bb.jpg",
+        "release_date": "2023-06-16",
+        "duration_sec": "299.008",
+        "artist_genre": "peak time techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/peak-time-techno/pl.6465b3a878b34517b0f88fd331663fe6",
+        "source_url": "https://music.apple.com/us/album/surrender/1689001894?i=1689001895&uo=4",
+        "recording_id": "apple_music:1689001895",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "peak_time_techno",
+        "artist": "Phil Gonzo",
+        "song": "Surrender",
+        "recordingUrl": "https://music.apple.com/us/album/surrender/1689001894?i=1689001895&uo=4",
+        "recordingId": "apple_music:1689001895",
+        "provider": "apple_music",
+        "appleTrackId": "1689001895",
+        "releaseTitle": "Surrender - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/d1/8e/72/d18e72a3-29a4-cfc9-a3cc-e41abc04d8f8/mzaf_17907190531650865346.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/peak-time-techno/pl.6465b3a878b34517b0f88fd331663fe6",
+        "evidenceLabel": "dig dis! · Peak Time Techno · Surrender",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1689001894",
+        "appleArtistId": "1308356755",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/surrender/1689001894",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Phil Gonzo"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:00:00.697Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/d1/8e/72/d18e72a3-29a4-cfc9-a3cc-e41abc04d8f8/mzaf_17907190531650865346.plus.aac.p.m4a",
+          "sha256": "5b9365853bbf781aabd6b10e42e340f8f374dca07b4a21d9d453883e28624c6e",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "32ec352251ea71272c704d5f43a7e5a8fe3fca3e0f63dba15ab78cab177f8fc9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.174688231992161,
+          "checkedAt": "2026-12-18T05:00:00.697Z",
+          "recordingId": "apple_music:1689001895",
+          "artist": "Phil Gonzo",
+          "song": "Surrender",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/d1/8e/72/d18e72a3-29a4-cfc9-a3cc-e41abc04d8f8/mzaf_17907190531650865346.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8f3942c762cf689e81541321124bc98a8adbedafcd136e484df521046243cb98",
+          "playbackRate": 3
+        },
+        "metadataSha256": "93d72c49134f1020988676ab490d75db65044217c41b7465b89837c30eac94cf",
+        "playlist": {
+          "name": "Peak Time Techno",
+          "position": 83,
+          "url": "https://music.apple.com/us/song/surrender/1689001895",
+          "observedAt": "2026-12-18T04:29:38.333Z",
+          "sha256": "1a4e370d376114498f579328a0b62c8e610c30f9ba45bb5f6d1762678fa94631"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "peak_time_techno",
+        "artist": "Joyhauser",
+        "song": "Liberty",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/49/8f/3b/498f3b72-3bcd-99aa-9819-3a2b7a9bd95c/mzaf_397849387227963605.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d9/ae/5e/d9ae5e6e-598d-f1e3-f909-9c22e8fcff1a/4065328245089.png/600x600bb.jpg",
+        "release_date": "2023-04-21",
+        "duration_sec": "317.084",
+        "artist_genre": "peak time techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/lxr02/1690790874?i=1690790881&uo=4",
+        "source_url": "https://music.apple.com/gb/album/liberty/1690790874?i=1690790883&uo=4",
+        "recording_id": "apple_music:1690790883",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "peak_time_techno",
+        "artist": "Joyhauser",
+        "song": "Liberty",
+        "recordingUrl": "https://music.apple.com/gb/album/liberty/1690790874?i=1690790883&uo=4",
+        "recordingId": "apple_music:1690790883",
+        "provider": "apple_music",
+        "appleTrackId": "1690790883",
+        "releaseTitle": "In Memoro",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/49/8f/3b/498f3b72-3bcd-99aa-9819-3a2b7a9bd95c/mzaf_397849387227963605.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/lxr02/1690790874?i=1690790881&uo=4",
+        "evidenceLabel": "In Memoro",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1690790874",
+        "appleArtistId": "766450661",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/gb/album/liberty/1690790874",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Joyhauser"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:57:45.350Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/49/8f/3b/498f3b72-3bcd-99aa-9819-3a2b7a9bd95c/mzaf_397849387227963605.plus.aac.p.m4a",
+          "sha256": "fb0c5bdaef7da2b5166b1b46e27c01e465cae1f3f6436016d165093cb1e58301",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "30103da2a57306b2dae6b3903d66eb382e271d1bc63e16dae59922c931460e13",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2655626400296773,
+          "checkedAt": "2026-12-18T04:57:45.350Z",
+          "recordingId": "apple_music:1690790883",
+          "artist": "Joyhauser",
+          "song": "Liberty",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/49/8f/3b/498f3b72-3bcd-99aa-9819-3a2b7a9bd95c/mzaf_397849387227963605.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "77f6145c0c6de90ee119e2f40837d3131a2b5996ec7c35e2ccd2c2810a0fc507",
+          "playbackRate": 3
+        },
+        "metadataSha256": "bfd937426d250dcc283b8db36c9d919fe28f0b2748753290d67b5ba64944f3ee",
+        "anchorRecordingId": "apple_music:1690790881",
+        "anchorArtistName": "Joyhauser",
+        "anchorTrackName": "LXR02"
+      }
+    },
+    {
+      "row": {
+        "style": "peak_time_techno",
+        "artist": "Joyhauser",
+        "song": "Hemera",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/ec/2f/dc/ec2fdc7e-a0ab-5df2-d3f5-e443ecae92ff/mzaf_2490830886527681881.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d9/ae/5e/d9ae5e6e-598d-f1e3-f909-9c22e8fcff1a/4065328245089.png/600x600bb.jpg",
+        "release_date": "2023-06-23",
+        "duration_sec": "339.982",
+        "artist_genre": "peak time techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/lxr02/1690790874?i=1690790881&uo=4",
+        "source_url": "https://music.apple.com/gb/album/hemera/1690790874?i=1690790885&uo=4",
+        "recording_id": "apple_music:1690790885",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "peak_time_techno",
+        "artist": "Joyhauser",
+        "song": "Hemera",
+        "recordingUrl": "https://music.apple.com/gb/album/hemera/1690790874?i=1690790885&uo=4",
+        "recordingId": "apple_music:1690790885",
+        "provider": "apple_music",
+        "appleTrackId": "1690790885",
+        "releaseTitle": "In Memoro",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/ec/2f/dc/ec2fdc7e-a0ab-5df2-d3f5-e443ecae92ff/mzaf_2490830886527681881.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/lxr02/1690790874?i=1690790881&uo=4",
+        "evidenceLabel": "In Memoro",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1690790874",
+        "appleArtistId": "766450661",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/gb/album/hemera/1690790874",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Joyhauser"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:02:17.790Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/ec/2f/dc/ec2fdc7e-a0ab-5df2-d3f5-e443ecae92ff/mzaf_2490830886527681881.plus.aac.p.m4a",
+          "sha256": "f21e7704c4bfc32e97b24bb0475d221e65e1f1ceb0f9479556e89c15a9e31c19",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "30103da2a57306b2dae6b3903d66eb382e271d1bc63e16dae59922c931460e13",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.168635678996809,
+          "checkedAt": "2026-12-18T05:02:17.790Z",
+          "recordingId": "apple_music:1690790885",
+          "artist": "Joyhauser",
+          "song": "Hemera",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/ec/2f/dc/ec2fdc7e-a0ab-5df2-d3f5-e443ecae92ff/mzaf_2490830886527681881.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "17c809a9c51c4ac45e07d27a8179ea92834e102a5e261efaa8100b4fa97a39bb",
+          "playbackRate": 3
+        },
+        "metadataSha256": "bfd937426d250dcc283b8db36c9d919fe28f0b2748753290d67b5ba64944f3ee",
+        "anchorRecordingId": "apple_music:1690790881",
+        "anchorArtistName": "Joyhauser",
+        "anchorTrackName": "LXR02"
+      }
+    },
+    {
+      "row": {
+        "style": "peak_time_techno",
+        "artist": "Joyhauser",
+        "song": "Pulsar",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/23/38/b7/2338b727-135d-38e4-a325-880a35988104/mzaf_11982845654544141298.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d9/ae/5e/d9ae5e6e-598d-f1e3-f909-9c22e8fcff1a/4065328245089.png/600x600bb.jpg",
+        "release_date": "2023-06-23",
+        "duration_sec": "323.478",
+        "artist_genre": "peak time techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/lxr02/1690790874?i=1690790881&uo=4",
+        "source_url": "https://music.apple.com/gb/album/pulsar/1690790874?i=1690790886&uo=4",
+        "recording_id": "apple_music:1690790886",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "peak_time_techno",
+        "artist": "Joyhauser",
+        "song": "Pulsar",
+        "recordingUrl": "https://music.apple.com/gb/album/pulsar/1690790874?i=1690790886&uo=4",
+        "recordingId": "apple_music:1690790886",
+        "provider": "apple_music",
+        "appleTrackId": "1690790886",
+        "releaseTitle": "In Memoro",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/23/38/b7/2338b727-135d-38e4-a325-880a35988104/mzaf_11982845654544141298.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/lxr02/1690790874?i=1690790881&uo=4",
+        "evidenceLabel": "In Memoro",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1690790874",
+        "appleArtistId": "766450661",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/gb/album/pulsar/1690790874",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Joyhauser"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:06:23.891Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/23/38/b7/2338b727-135d-38e4-a325-880a35988104/mzaf_11982845654544141298.plus.aac.p.m4a",
+          "sha256": "11c2bcfed3636f666b56a6411a7b92e84f617cba0a2ce2ca769978174e1a26ad",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "30103da2a57306b2dae6b3903d66eb382e271d1bc63e16dae59922c931460e13",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1626628210059726,
+          "checkedAt": "2026-12-18T05:06:23.891Z",
+          "recordingId": "apple_music:1690790886",
+          "artist": "Joyhauser",
+          "song": "Pulsar",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/23/38/b7/2338b727-135d-38e4-a325-880a35988104/mzaf_11982845654544141298.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d353743630b8fc4a952c436410c4f357f596f13c03075dae594b76671a9e7264",
+          "playbackRate": 3
+        },
+        "metadataSha256": "bfd937426d250dcc283b8db36c9d919fe28f0b2748753290d67b5ba64944f3ee",
+        "anchorRecordingId": "apple_music:1690790881",
+        "anchorArtistName": "Joyhauser",
+        "anchorTrackName": "LXR02"
+      }
+    },
+    {
+      "row": {
+        "style": "peak_time_techno",
+        "artist": "Joyhauser",
+        "song": "Astral Soundscape",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/75/a2/8a/75a28a1c-f7c6-e200-74a1-4fd7f1f07a08/mzaf_17792222244431396297.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d9/ae/5e/d9ae5e6e-598d-f1e3-f909-9c22e8fcff1a/4065328245089.png/600x600bb.jpg",
+        "release_date": "2023-06-23",
+        "duration_sec": "208.902",
+        "artist_genre": "peak time techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/lxr02/1690790874?i=1690790881&uo=4",
+        "source_url": "https://music.apple.com/gb/album/astral-soundscape/1690790874?i=1690790887&uo=4",
+        "recording_id": "apple_music:1690790887",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "peak_time_techno",
+        "artist": "Joyhauser",
+        "song": "Astral Soundscape",
+        "recordingUrl": "https://music.apple.com/gb/album/astral-soundscape/1690790874?i=1690790887&uo=4",
+        "recordingId": "apple_music:1690790887",
+        "provider": "apple_music",
+        "appleTrackId": "1690790887",
+        "releaseTitle": "In Memoro",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/75/a2/8a/75a28a1c-f7c6-e200-74a1-4fd7f1f07a08/mzaf_17792222244431396297.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/lxr02/1690790874?i=1690790881&uo=4",
+        "evidenceLabel": "In Memoro",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1690790874",
+        "appleArtistId": "766450661",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/gb/album/astral-soundscape/1690790874",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Joyhauser"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:10:52.696Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/75/a2/8a/75a28a1c-f7c6-e200-74a1-4fd7f1f07a08/mzaf_17792222244431396297.plus.aac.p.m4a",
+          "sha256": "36b2225fca48cfb90bc4348bb7becac8937d63287d5d0f23d02c54c26db545b8",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "30103da2a57306b2dae6b3903d66eb382e271d1bc63e16dae59922c931460e13",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.7255110039689554,
+          "checkedAt": "2026-12-18T05:10:52.696Z",
+          "recordingId": "apple_music:1690790887",
+          "artist": "Joyhauser",
+          "song": "Astral Soundscape",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/75/a2/8a/75a28a1c-f7c6-e200-74a1-4fd7f1f07a08/mzaf_17792222244431396297.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "110ceb7d2cd90e2fdf1b88c4c0db11e8ff4f93253f1e2b9c357d15d7b676d091",
+          "playbackRate": 3
+        },
+        "metadataSha256": "bfd937426d250dcc283b8db36c9d919fe28f0b2748753290d67b5ba64944f3ee",
+        "anchorRecordingId": "apple_music:1690790881",
+        "anchorArtistName": "Joyhauser",
+        "anchorTrackName": "LXR02"
+      }
+    },
+    {
+      "row": {
+        "style": "peak_time_techno",
+        "artist": "Joyhauser",
+        "song": "Wasted",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/f9/0b/87/f90b8721-bf7f-525e-0a6e-6fe0426a8473/mzaf_7193092365569855752.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d9/ae/5e/d9ae5e6e-598d-f1e3-f909-9c22e8fcff1a/4065328245089.png/600x600bb.jpg",
+        "release_date": "2023-03-10",
+        "duration_sec": "292.174",
+        "artist_genre": "peak time techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/lxr02/1690790874?i=1690790881&uo=4",
+        "source_url": "https://music.apple.com/gb/album/wasted/1690790874?i=1690790890&uo=4",
+        "recording_id": "apple_music:1690790890",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "peak_time_techno",
+        "artist": "Joyhauser",
+        "song": "Wasted",
+        "recordingUrl": "https://music.apple.com/gb/album/wasted/1690790874?i=1690790890&uo=4",
+        "recordingId": "apple_music:1690790890",
+        "provider": "apple_music",
+        "appleTrackId": "1690790890",
+        "releaseTitle": "In Memoro",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/f9/0b/87/f90b8721-bf7f-525e-0a6e-6fe0426a8473/mzaf_7193092365569855752.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/lxr02/1690790874?i=1690790881&uo=4",
+        "evidenceLabel": "In Memoro",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1690790874",
+        "appleArtistId": "766450661",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/gb/album/wasted/1690790874",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Joyhauser"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:41.512Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/f9/0b/87/f90b8721-bf7f-525e-0a6e-6fe0426a8473/mzaf_7193092365569855752.plus.aac.p.m4a",
+          "sha256": "67b1a5d0b40603c3b87b003785efdded77e47a1e7dc8577a29add5bd247387bc",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "30103da2a57306b2dae6b3903d66eb382e271d1bc63e16dae59922c931460e13",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2281295739929274,
+          "checkedAt": "2026-12-18T05:13:41.512Z",
+          "recordingId": "apple_music:1690790890",
+          "artist": "Joyhauser",
+          "song": "Wasted",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/f9/0b/87/f90b8721-bf7f-525e-0a6e-6fe0426a8473/mzaf_7193092365569855752.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "302bfeeb6e49974f79ba22a532dbb3771375920327c0eb53649fb33961d008f6",
+          "playbackRate": 3
+        },
+        "metadataSha256": "bfd937426d250dcc283b8db36c9d919fe28f0b2748753290d67b5ba64944f3ee",
+        "anchorRecordingId": "apple_music:1690790881",
+        "anchorArtistName": "Joyhauser",
+        "anchorTrackName": "LXR02"
+      }
+    },
+    {
+      "row": {
+        "style": "peak_time_techno",
+        "artist": "Joyhauser",
+        "song": "Lightbringers",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/60/3a/28/603a284a-a1cf-d4f5-4ad8-2f22b6731e20/mzaf_2934312398986432273.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d9/ae/5e/d9ae5e6e-598d-f1e3-f909-9c22e8fcff1a/4065328245089.png/600x600bb.jpg",
+        "release_date": "2023-06-23",
+        "duration_sec": "310.286",
+        "artist_genre": "peak time techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/lxr02/1690790874?i=1690790881&uo=4",
+        "source_url": "https://music.apple.com/gb/album/lightbringers/1690790874?i=1690790891&uo=4",
+        "recording_id": "apple_music:1690790891",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "peak_time_techno",
+        "artist": "Joyhauser",
+        "song": "Lightbringers",
+        "recordingUrl": "https://music.apple.com/gb/album/lightbringers/1690790874?i=1690790891&uo=4",
+        "recordingId": "apple_music:1690790891",
+        "provider": "apple_music",
+        "appleTrackId": "1690790891",
+        "releaseTitle": "In Memoro",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/60/3a/28/603a284a-a1cf-d4f5-4ad8-2f22b6731e20/mzaf_2934312398986432273.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/lxr02/1690790874?i=1690790881&uo=4",
+        "evidenceLabel": "In Memoro",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1690790874",
+        "appleArtistId": "766450661",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/gb/album/lightbringers/1690790874",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Joyhauser"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:15:23.493Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/60/3a/28/603a284a-a1cf-d4f5-4ad8-2f22b6731e20/mzaf_2934312398986432273.plus.aac.p.m4a",
+          "sha256": "b19997692c2fb9e8225c19150e245be3f94cb82bd3eb2074a3bf7d4bbb385c98",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "30103da2a57306b2dae6b3903d66eb382e271d1bc63e16dae59922c931460e13",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2586358209937294,
+          "checkedAt": "2026-12-18T05:15:23.493Z",
+          "recordingId": "apple_music:1690790891",
+          "artist": "Joyhauser",
+          "song": "Lightbringers",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/60/3a/28/603a284a-a1cf-d4f5-4ad8-2f22b6731e20/mzaf_2934312398986432273.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ffb02c9e33715d548d38191936ab4b3af6cee15d0d5d0b1969c3444ac7debb96",
+          "playbackRate": 3
+        },
+        "metadataSha256": "bfd937426d250dcc283b8db36c9d919fe28f0b2748753290d67b5ba64944f3ee",
+        "anchorRecordingId": "apple_music:1690790881",
+        "anchorArtistName": "Joyhauser",
+        "anchorTrackName": "LXR02"
+      }
+    },
+    {
+      "row": {
+        "style": "peak_time_techno",
+        "artist": "Julien Earle",
+        "song": "Mind, Body & Soul",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/e1/31/54/e131548c-7691-5a7c-0999-939bac9ee984/mzaf_14283475229041420718.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/89/ba/7b/89ba7b7d-783c-348c-71e6-21d09ec361d7/4065328242392.png/600x600bb.jpg",
+        "release_date": "2023-06-30",
+        "duration_sec": "336.0",
+        "artist_genre": "peak time techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/peak-time-techno/pl.6465b3a878b34517b0f88fd331663fe6",
+        "source_url": "https://music.apple.com/us/album/mind-body-soul/1691252241?i=1691252242&uo=4",
+        "recording_id": "apple_music:1691252242",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "peak_time_techno",
+        "artist": "Julien Earle",
+        "song": "Mind, Body & Soul",
+        "recordingUrl": "https://music.apple.com/us/album/mind-body-soul/1691252241?i=1691252242&uo=4",
+        "recordingId": "apple_music:1691252242",
+        "provider": "apple_music",
+        "appleTrackId": "1691252242",
+        "releaseTitle": "Mind, Body & Soul - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/e1/31/54/e131548c-7691-5a7c-0999-939bac9ee984/mzaf_14283475229041420718.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/peak-time-techno/pl.6465b3a878b34517b0f88fd331663fe6",
+        "evidenceLabel": "dig dis! · Peak Time Techno · Mind, Body & Soul",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1691252241",
+        "appleArtistId": "1214946184",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/mind-body-soul/1691252241",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Julien Earle"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:55:37.078Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/e1/31/54/e131548c-7691-5a7c-0999-939bac9ee984/mzaf_14283475229041420718.plus.aac.p.m4a",
+          "sha256": "bdf7c1704df283dec9f514e1a032593b88cf0d7e3d4fe0c98addd1950b506436",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "88323b3832f7cf3a25d32118be8da8b55c1c9d72dd4d5fc0cfcc851c705ba48a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2909183889616576,
+          "checkedAt": "2026-12-18T04:55:37.078Z",
+          "recordingId": "apple_music:1691252242",
+          "artist": "Julien Earle",
+          "song": "Mind, Body & Soul",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/e1/31/54/e131548c-7691-5a7c-0999-939bac9ee984/mzaf_14283475229041420718.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "faefc230419e4e12d187863444c1f6f147cb96a092ed3b395ec6db16c5344a6e",
+          "playbackRate": 3
+        },
+        "metadataSha256": "e2f486a9503cea4452a0b75da208d93852f77f2f5b2e2ea1385f5d4b0e25216e",
+        "playlist": {
+          "name": "Peak Time Techno",
+          "position": 66,
+          "url": "https://music.apple.com/us/song/mind-body-soul/1691252242",
+          "observedAt": "2026-12-18T04:29:38.333Z",
+          "sha256": "1a4e370d376114498f579328a0b62c8e610c30f9ba45bb5f6d1762678fa94631"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "peak_time_techno",
+        "artist": "Patrik Berg",
+        "song": "Punchline",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/93/a3/e7/93a3e7c2-a09b-eadb-7fc6-cf8e7cb4e9d2/mzaf_13385866309614879192.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ac/f1/88/acf188bb-eb23-15c3-b59a-2684ee51f56f/4065328240664.png/600x600bb.jpg",
+        "release_date": "2023-06-30",
+        "duration_sec": "381.972",
+        "artist_genre": "peak time techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/peak-time-techno/pl.6465b3a878b34517b0f88fd331663fe6",
+        "source_url": "https://music.apple.com/us/album/punchline/1691468857?i=1691468858&uo=4",
+        "recording_id": "apple_music:1691468858",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "peak_time_techno",
+        "artist": "Patrik Berg",
+        "song": "Punchline",
+        "recordingUrl": "https://music.apple.com/us/album/punchline/1691468857?i=1691468858&uo=4",
+        "recordingId": "apple_music:1691468858",
+        "provider": "apple_music",
+        "appleTrackId": "1691468858",
+        "releaseTitle": "Punchline - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/93/a3/e7/93a3e7c2-a09b-eadb-7fc6-cf8e7cb4e9d2/mzaf_13385866309614879192.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/peak-time-techno/pl.6465b3a878b34517b0f88fd331663fe6",
+        "evidenceLabel": "dig dis! · Peak Time Techno · Punchline",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1691468857",
+        "appleArtistId": "824109016",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/punchline/1691468857",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Patrik Berg"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:55:26.878Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/93/a3/e7/93a3e7c2-a09b-eadb-7fc6-cf8e7cb4e9d2/mzaf_13385866309614879192.plus.aac.p.m4a",
+          "sha256": "7b00b9bf38b3fa083f6a8fbbd1193b82dc726503d78ee3c40de9d6a99a256e6d",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "629776af23873c709ba72a9bb888deb92cacbbfaf57b950fb97c600c1d32b94a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.661230734006757,
+          "checkedAt": "2026-12-18T04:55:26.878Z",
+          "recordingId": "apple_music:1691468858",
+          "artist": "Patrik Berg",
+          "song": "Punchline",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/93/a3/e7/93a3e7c2-a09b-eadb-7fc6-cf8e7cb4e9d2/mzaf_13385866309614879192.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b7aecd0e9bc88ef7d219972f495503485919f8b53875c8d073e1ca3a38caa433",
+          "playbackRate": 3
+        },
+        "metadataSha256": "332a7e31236599d585bcc9a0390f2e3ec86d5d51ab5ce7d92f5ec058a474232a",
+        "playlist": {
+          "name": "Peak Time Techno",
+          "position": 30,
+          "url": "https://music.apple.com/us/song/punchline/1691468858",
+          "observedAt": "2026-12-18T04:29:38.333Z",
+          "sha256": "1a4e370d376114498f579328a0b62c8e610c30f9ba45bb5f6d1762678fa94631"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "peak_time_techno",
+        "artist": "Misstress Barbara & Paul Nazca",
+        "song": "Corniche",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/24/1f/0c/241f0c4e-bae4-898a-6473-c107ba84079d/mzaf_2933683505358193483.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/70/6d/64/706d649b-78a8-e56e-0f48-d22636743ddc/4065328250021.png/600x600bb.jpg",
+        "release_date": "2023-07-14",
+        "duration_sec": "343.111",
+        "artist_genre": "peak time techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/peak-time-techno/pl.6465b3a878b34517b0f88fd331663fe6",
+        "source_url": "https://music.apple.com/us/album/corniche/1692894880?i=1692894884&uo=4",
+        "recording_id": "apple_music:1692894884",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "peak_time_techno",
+        "artist": "Misstress Barbara & Paul Nazca",
+        "song": "Corniche",
+        "recordingUrl": "https://music.apple.com/us/album/corniche/1692894880?i=1692894884&uo=4",
+        "recordingId": "apple_music:1692894884",
+        "provider": "apple_music",
+        "appleTrackId": "1692894884",
+        "releaseTitle": "Mbpn, Vol. 1 - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/24/1f/0c/241f0c4e-bae4-898a-6473-c107ba84079d/mzaf_2933683505358193483.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/peak-time-techno/pl.6465b3a878b34517b0f88fd331663fe6",
+        "evidenceLabel": "dig dis! · Peak Time Techno · Corniche",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1692894880",
+        "appleArtistId": "199453582",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/corniche/1692894880",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Misstress Barbara & Paul Nazca"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:55:39.204Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/24/1f/0c/241f0c4e-bae4-898a-6473-c107ba84079d/mzaf_2933683505358193483.plus.aac.p.m4a",
+          "sha256": "38849aa597bc9978ebe585272a3610d8d0ef9a4f16d6b63ba917b9f5c7e6fbcb",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c9dae3590469bd1648e1cef1fbd1da05fb3953f17ca0dc8940c928542679113a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2821984929859065,
+          "checkedAt": "2026-12-18T04:55:39.204Z",
+          "recordingId": "apple_music:1692894884",
+          "artist": "Misstress Barbara & Paul Nazca",
+          "song": "Corniche",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/24/1f/0c/241f0c4e-bae4-898a-6473-c107ba84079d/mzaf_2933683505358193483.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "bcfcffc5d73a3834e0e7e153f70d9941c06e77be46e602fad29e92765fa8d6da",
+          "playbackRate": 3
+        },
+        "metadataSha256": "332a7e31236599d585bcc9a0390f2e3ec86d5d51ab5ce7d92f5ec058a474232a",
+        "playlist": {
+          "name": "Peak Time Techno",
+          "position": 58,
+          "url": "https://music.apple.com/us/song/corniche/1692894884",
+          "observedAt": "2026-12-18T04:29:38.333Z",
+          "sha256": "1a4e370d376114498f579328a0b62c8e610c30f9ba45bb5f6d1762678fa94631"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "peak_time_techno",
+        "artist": "Aitor Ronda & Pig&Dan",
+        "song": "Nautilus",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/0c/e4/0e/0ce40e95-a96b-f741-0088-98dfcbad88f6/mzaf_17712242893857515243.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/ed/19/0e/ed190e89-e1ef-17ad-4688-3ebfb3853019/4065328248820.png/600x600bb.jpg",
+        "release_date": "2023-07-07",
+        "duration_sec": "344.889",
+        "artist_genre": "peak time techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/peak-time-techno/pl.6465b3a878b34517b0f88fd331663fe6",
+        "source_url": "https://music.apple.com/us/album/nautilus/1692898234?i=1692898236&uo=4",
+        "recording_id": "apple_music:1692898236",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "peak_time_techno",
+        "artist": "Aitor Ronda & Pig&Dan",
+        "song": "Nautilus",
+        "recordingUrl": "https://music.apple.com/us/album/nautilus/1692898234?i=1692898236&uo=4",
+        "recordingId": "apple_music:1692898236",
+        "provider": "apple_music",
+        "appleTrackId": "1692898236",
+        "releaseTitle": "Nautilus - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/0c/e4/0e/0ce40e95-a96b-f741-0088-98dfcbad88f6/mzaf_17712242893857515243.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/peak-time-techno/pl.6465b3a878b34517b0f88fd331663fe6",
+        "evidenceLabel": "dig dis! · Peak Time Techno · Nautilus",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1692898234",
+        "appleArtistId": "256555405",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/nautilus/1692898234",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Aitor Ronda & Pig&Dan"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:00:03.704Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/0c/e4/0e/0ce40e95-a96b-f741-0088-98dfcbad88f6/mzaf_17712242893857515243.plus.aac.p.m4a",
+          "sha256": "8188277de727ddcaee1c87118f3a41f44cf31aa8c9b9d56ba2c3fe4a2f88be98",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "13d78ee6bbfdf5b2f66f69df2cf035c1ec09b645b06c0530fa0257d189fea6a3",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2069978740078056,
+          "checkedAt": "2026-12-18T05:00:03.704Z",
+          "recordingId": "apple_music:1692898236",
+          "artist": "Aitor Ronda & Pig&Dan",
+          "song": "Nautilus",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/0c/e4/0e/0ce40e95-a96b-f741-0088-98dfcbad88f6/mzaf_17712242893857515243.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9a99fea0f640a4b62bb6a2f0627511d1904596807bb879a6597cbb7db5d081c6",
+          "playbackRate": 3
+        },
+        "metadataSha256": "93d72c49134f1020988676ab490d75db65044217c41b7465b89837c30eac94cf",
+        "playlist": {
+          "name": "Peak Time Techno",
+          "position": 80,
+          "url": "https://music.apple.com/us/song/nautilus/1692898236",
+          "observedAt": "2026-12-18T04:29:38.333Z",
+          "sha256": "1a4e370d376114498f579328a0b62c8e610c30f9ba45bb5f6d1762678fa94631"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "peak_time_techno",
+        "artist": "Justus Reim",
+        "song": "Axis Mundi",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/e2/d4/a9/e2d4a97f-f6f7-bb1b-c100-89319bcab094/mzaf_9147813324144073984.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/b4/9b/8d/b49b8d9c-4ede-18c0-e4ab-91e8dbf852d6/4065328249131.png/600x600bb.jpg",
+        "release_date": "2023-07-21",
+        "duration_sec": "371.077",
+        "artist_genre": "peak time techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/peak-time-techno/pl.6465b3a878b34517b0f88fd331663fe6",
+        "source_url": "https://music.apple.com/us/album/axis-mundi/1693045932?i=1693045933&uo=4",
+        "recording_id": "apple_music:1693045933",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "peak_time_techno",
+        "artist": "Justus Reim",
+        "song": "Axis Mundi",
+        "recordingUrl": "https://music.apple.com/us/album/axis-mundi/1693045932?i=1693045933&uo=4",
+        "recordingId": "apple_music:1693045933",
+        "provider": "apple_music",
+        "appleTrackId": "1693045933",
+        "releaseTitle": "Axis Mundi - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/e2/d4/a9/e2d4a97f-f6f7-bb1b-c100-89319bcab094/mzaf_9147813324144073984.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/peak-time-techno/pl.6465b3a878b34517b0f88fd331663fe6",
+        "evidenceLabel": "dig dis! · Peak Time Techno · Axis Mundi",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1693045932",
+        "appleArtistId": "1468553462",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/axis-mundi/1693045932",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Justus Reim"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:55:26.876Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/e2/d4/a9/e2d4a97f-f6f7-bb1b-c100-89319bcab094/mzaf_9147813324144073984.plus.aac.p.m4a",
+          "sha256": "0bb9601dd79cfc8c4466a9ea4822ef922d629aa29a8b9f267e3d364b5238e59b",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "72a82605f4f5c20cc507c411c42ecba57be8bd8089e9f24f7a2f26f8f68f86b5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.4045875970156145,
+          "checkedAt": "2026-12-18T04:55:26.876Z",
+          "recordingId": "apple_music:1693045933",
+          "artist": "Justus Reim",
+          "song": "Axis Mundi",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/e2/d4/a9/e2d4a97f-f6f7-bb1b-c100-89319bcab094/mzaf_9147813324144073984.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "626c681b6312770ad1d970fc8c785f63abb642ef4fe31221e41f1afdd3127f27",
+          "playbackRate": 3
+        },
+        "metadataSha256": "332a7e31236599d585bcc9a0390f2e3ec86d5d51ab5ce7d92f5ec058a474232a",
+        "playlist": {
+          "name": "Peak Time Techno",
+          "position": 37,
+          "url": "https://music.apple.com/us/song/axis-mundi/1693045933",
+          "observedAt": "2026-12-18T04:29:38.333Z",
+          "sha256": "1a4e370d376114498f579328a0b62c8e610c30f9ba45bb5f6d1762678fa94631"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "peak_time_techno",
+        "artist": "Nicolo (AR)",
+        "song": "Fifth Avenue",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/66/a2/05/66a20527-5dd1-4fb3-f80e-95f9e23096d8/mzaf_5749514300302298588.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/d4/bc/a9/d4bca9c3-c467-8112-6245-31af825fa063/4065328249155.png/600x600bb.jpg",
+        "release_date": "2023-08-04",
+        "duration_sec": "378.947",
+        "artist_genre": "peak time techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/peak-time-techno/pl.6465b3a878b34517b0f88fd331663fe6",
+        "source_url": "https://music.apple.com/us/album/fifth-avenue/1693046027?i=1693046030&uo=4",
+        "recording_id": "apple_music:1693046030",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "peak_time_techno",
+        "artist": "Nicolo (AR)",
+        "song": "Fifth Avenue",
+        "recordingUrl": "https://music.apple.com/us/album/fifth-avenue/1693046027?i=1693046030&uo=4",
+        "recordingId": "apple_music:1693046030",
+        "provider": "apple_music",
+        "appleTrackId": "1693046030",
+        "releaseTitle": "Fifth Avenue - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/66/a2/05/66a20527-5dd1-4fb3-f80e-95f9e23096d8/mzaf_5749514300302298588.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/peak-time-techno/pl.6465b3a878b34517b0f88fd331663fe6",
+        "evidenceLabel": "dig dis! · Peak Time Techno · Fifth Avenue",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1693046027",
+        "appleArtistId": "1522873724",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/fifth-avenue/1693046027",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Nicolo (AR)"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:55:26.858Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/66/a2/05/66a20527-5dd1-4fb3-f80e-95f9e23096d8/mzaf_5749514300302298588.plus.aac.p.m4a",
+          "sha256": "3f494e23026dab8173d1c0697177f0d1170ae072a0ec94c302288288fb81631e",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3f497a4dbe4fb470f95fec0e56dae9cf6e3e224d4fe9f0bda4ece9f8b28d8e34",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 4.156283472003051,
+          "checkedAt": "2026-12-18T04:55:26.858Z",
+          "recordingId": "apple_music:1693046030",
+          "artist": "Nicolo (AR)",
+          "song": "Fifth Avenue",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/66/a2/05/66a20527-5dd1-4fb3-f80e-95f9e23096d8/mzaf_5749514300302298588.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "55dc4c70e0b74c69c9445d1f845f00eeee12eea1c2e623e1f3bf7a23614ffec7",
+          "playbackRate": 3
+        },
+        "metadataSha256": "332a7e31236599d585bcc9a0390f2e3ec86d5d51ab5ce7d92f5ec058a474232a",
+        "playlist": {
+          "name": "Peak Time Techno",
+          "position": 39,
+          "url": "https://music.apple.com/us/song/fifth-avenue/1693046030",
+          "observedAt": "2026-12-18T04:29:38.333Z",
+          "sha256": "1a4e370d376114498f579328a0b62c8e610c30f9ba45bb5f6d1762678fa94631"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "peak_time_techno",
+        "artist": "Skober",
+        "song": "Spiritual Experience",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/e1/a4/ed/e1a4ed0f-d06e-513b-c0a6-d5401b496ee2/mzaf_11885000475018806281.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/12/29/70/1229707c-5419-feac-8d4c-19748acef181/4065328253749.png/600x600bb.jpg",
+        "release_date": "2023-06-30",
+        "duration_sec": "273.636",
+        "artist_genre": "peak time techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/peak-time-techno/pl.6465b3a878b34517b0f88fd331663fe6",
+        "source_url": "https://music.apple.com/us/album/spiritual-experience/1693793192?i=1693793197&uo=4",
+        "recording_id": "apple_music:1693793197",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "peak_time_techno",
+        "artist": "Skober",
+        "song": "Spiritual Experience",
+        "recordingUrl": "https://music.apple.com/us/album/spiritual-experience/1693793192?i=1693793197&uo=4",
+        "recordingId": "apple_music:1693793197",
+        "provider": "apple_music",
+        "appleTrackId": "1693793197",
+        "releaseTitle": "Bangers, Vol. 8 - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/e1/a4/ed/e1a4ed0f-d06e-513b-c0a6-d5401b496ee2/mzaf_11885000475018806281.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/peak-time-techno/pl.6465b3a878b34517b0f88fd331663fe6",
+        "evidenceLabel": "dig dis! · Peak Time Techno · Spiritual Experience",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1693793192",
+        "appleArtistId": "288356011",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/spiritual-experience/1693793192",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Skober"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:55:37.099Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/e1/a4/ed/e1a4ed0f-d06e-513b-c0a6-d5401b496ee2/mzaf_11885000475018806281.plus.aac.p.m4a",
+          "sha256": "87a156d06da59c7b4c0531fcd828128fb37341adbd4ee2dbfe64f967f18fc1ee",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ff86dbea52455645d45eb4c534ea72d1fd449fe118d8de9685258be55370ab5f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1154680240183303,
+          "checkedAt": "2026-12-18T04:55:37.099Z",
+          "recordingId": "apple_music:1693793197",
+          "artist": "Skober",
+          "song": "Spiritual Experience",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/e1/a4/ed/e1a4ed0f-d06e-513b-c0a6-d5401b496ee2/mzaf_11885000475018806281.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2d84dcc29a8e0aa13cae70ebdc85562ad8caf418d88a45b28efe433aa4ab25c2",
+          "playbackRate": 3
+        },
+        "metadataSha256": "e2f486a9503cea4452a0b75da208d93852f77f2f5b2e2ea1385f5d4b0e25216e",
+        "playlist": {
+          "name": "Peak Time Techno",
+          "position": 71,
+          "url": "https://music.apple.com/us/song/spiritual-experience/1693793197",
+          "observedAt": "2026-12-18T04:29:38.333Z",
+          "sha256": "1a4e370d376114498f579328a0b62c8e610c30f9ba45bb5f6d1762678fa94631"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "peak_time_techno",
+        "artist": "Julien Riess",
+        "song": "Take You Higher",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/6d/05/78/6d057843-6c8e-fcab-c724-33828a3028b6/mzaf_4807907805466144308.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/12/29/70/1229707c-5419-feac-8d4c-19748acef181/4065328253749.png/600x600bb.jpg",
+        "release_date": "2023-06-30",
+        "duration_sec": "260.149",
+        "artist_genre": "peak time techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/peak-time-techno/pl.6465b3a878b34517b0f88fd331663fe6",
+        "source_url": "https://music.apple.com/us/album/take-you-higher/1693793192?i=1693793198&uo=4",
+        "recording_id": "apple_music:1693793198",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "peak_time_techno",
+        "artist": "Julien Riess",
+        "song": "Take You Higher",
+        "recordingUrl": "https://music.apple.com/us/album/take-you-higher/1693793192?i=1693793198&uo=4",
+        "recordingId": "apple_music:1693793198",
+        "provider": "apple_music",
+        "appleTrackId": "1693793198",
+        "releaseTitle": "Bangers, Vol. 8 - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/6d/05/78/6d057843-6c8e-fcab-c724-33828a3028b6/mzaf_4807907805466144308.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/peak-time-techno/pl.6465b3a878b34517b0f88fd331663fe6",
+        "evidenceLabel": "dig dis! · Peak Time Techno · Take You Higher",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1693793192",
+        "appleArtistId": "1416537817",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/take-you-higher/1693793192",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Julien Riess"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:55:37.006Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/6d/05/78/6d057843-6c8e-fcab-c724-33828a3028b6/mzaf_4807907805466144308.plus.aac.p.m4a",
+          "sha256": "e91abcea25b46157307277f390c84d6ec387e854ec23574819dedfc073df920e",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ff86dbea52455645d45eb4c534ea72d1fd449fe118d8de9685258be55370ab5f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.4655647009964134,
+          "checkedAt": "2026-12-18T04:55:37.006Z",
+          "recordingId": "apple_music:1693793198",
+          "artist": "Julien Riess",
+          "song": "Take You Higher",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/6d/05/78/6d057843-6c8e-fcab-c724-33828a3028b6/mzaf_4807907805466144308.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7845ce7ac376f060836d1f07662a9b376d0d0b4ba94ca900d0fbc7c144493884",
+          "playbackRate": 3
+        },
+        "metadataSha256": "e2f486a9503cea4452a0b75da208d93852f77f2f5b2e2ea1385f5d4b0e25216e",
+        "playlist": {
+          "name": "Peak Time Techno",
+          "position": 65,
+          "url": "https://music.apple.com/us/song/take-you-higher/1693793198",
+          "observedAt": "2026-12-18T04:29:38.333Z",
+          "sha256": "1a4e370d376114498f579328a0b62c8e610c30f9ba45bb5f6d1762678fa94631"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "peak_time_techno",
+        "artist": "Vakhtang",
+        "song": "Horizon",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/65/6e/58/656e58f5-a74d-aef3-f392-ac65cbd0e9a8/mzaf_3199124149181360289.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/70/19/ae/7019aefa-df27-5ae3-7f32-fb2bdb8f2969/6096130367353.png/600x600bb.jpg",
+        "release_date": "2023-08-04",
+        "duration_sec": "279.609",
+        "artist_genre": "peak time techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/peak-time-techno/pl.6465b3a878b34517b0f88fd331663fe6",
+        "source_url": "https://music.apple.com/us/album/horizon/1695692296?i=1695692297&uo=4",
+        "recording_id": "apple_music:1695692297",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "peak_time_techno",
+        "artist": "Vakhtang",
+        "song": "Horizon",
+        "recordingUrl": "https://music.apple.com/us/album/horizon/1695692296?i=1695692297&uo=4",
+        "recordingId": "apple_music:1695692297",
+        "provider": "apple_music",
+        "appleTrackId": "1695692297",
+        "releaseTitle": "Horizon - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/65/6e/58/656e58f5-a74d-aef3-f392-ac65cbd0e9a8/mzaf_3199124149181360289.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/peak-time-techno/pl.6465b3a878b34517b0f88fd331663fe6",
+        "evidenceLabel": "dig dis! · Peak Time Techno · Horizon",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1695692296",
+        "appleArtistId": "1270218052",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/horizon/1695692296",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Vakhtang"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:55:32.721Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/65/6e/58/656e58f5-a74d-aef3-f392-ac65cbd0e9a8/mzaf_3199124149181360289.plus.aac.p.m4a",
+          "sha256": "94762010300bf9ce6cb8f745e34648a3be3f1820e2de55295e317498f82c8684",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "04e45e01447d40d3ad8da5da52b05cccef80e62cbc39b1258f6d8b21fa4a146b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2135161219699544,
+          "checkedAt": "2026-12-18T04:55:32.721Z",
+          "recordingId": "apple_music:1695692297",
+          "artist": "Vakhtang",
+          "song": "Horizon",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/65/6e/58/656e58f5-a74d-aef3-f392-ac65cbd0e9a8/mzaf_3199124149181360289.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b05575e9eb4cdc21dc0c6b80d203c3c45308b1c6341b3604491bfe8cb0abedd8",
+          "playbackRate": 3
+        },
+        "metadataSha256": "332a7e31236599d585bcc9a0390f2e3ec86d5d51ab5ce7d92f5ec058a474232a",
+        "playlist": {
+          "name": "Peak Time Techno",
+          "position": 49,
+          "url": "https://music.apple.com/us/song/horizon/1695692297",
+          "observedAt": "2026-12-18T04:29:38.333Z",
+          "sha256": "1a4e370d376114498f579328a0b62c8e610c30f9ba45bb5f6d1762678fa94631"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "peak_time_techno",
+        "artist": "Alex Stein & Victor Ruiz",
+        "song": "Human Robot",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/18/89/3a/18893a06-2735-66a8-48f2-b567c63f52a0/mzaf_5696826546603582470.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/10/be/31/10be31d5-d211-a0cf-01ee-9d51d8580fff/volta013.jpg/600x600bb.jpg",
+        "release_date": "2023-08-04",
+        "duration_sec": "416.818",
+        "artist_genre": "peak time techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/peak-time-techno/pl.6465b3a878b34517b0f88fd331663fe6",
+        "source_url": "https://music.apple.com/us/album/human-robot/1695932182?i=1695932183&uo=4",
+        "recording_id": "apple_music:1695932183",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "peak_time_techno",
+        "artist": "Alex Stein & Victor Ruiz",
+        "song": "Human Robot",
+        "recordingUrl": "https://music.apple.com/us/album/human-robot/1695932182?i=1695932183&uo=4",
+        "recordingId": "apple_music:1695932183",
+        "provider": "apple_music",
+        "appleTrackId": "1695932183",
+        "releaseTitle": "Human Robot - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/18/89/3a/18893a06-2735-66a8-48f2-b567c63f52a0/mzaf_5696826546603582470.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/peak-time-techno/pl.6465b3a878b34517b0f88fd331663fe6",
+        "evidenceLabel": "dig dis! · Peak Time Techno · Human Robot",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1695932182",
+        "appleArtistId": "382173002",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/human-robot/1695932182",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Alex Stein & Victor Ruiz"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:55:39.078Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/18/89/3a/18893a06-2735-66a8-48f2-b567c63f52a0/mzaf_5696826546603582470.plus.aac.p.m4a",
+          "sha256": "689f5d8d82b13943b6a246200a483430330f438b7db3cbe1ba4837728403f6c0",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.01898,
+            "pcmBytes": 10590696
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "28295de49b305f8bfc72502b35e4e9c01e755f9d298eb9693d34827b3beb94ca",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.167875469986223,
+          "checkedAt": "2026-12-18T04:55:39.078Z",
+          "recordingId": "apple_music:1695932183",
+          "artist": "Alex Stein & Victor Ruiz",
+          "song": "Human Robot",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/18/89/3a/18893a06-2735-66a8-48f2-b567c63f52a0/mzaf_5696826546603582470.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "860e20841a4c5dddf302be9afe47787edf2f40fa5afdf5381d12cd140f03da69",
+          "playbackRate": 3
+        },
+        "metadataSha256": "332a7e31236599d585bcc9a0390f2e3ec86d5d51ab5ce7d92f5ec058a474232a",
+        "playlist": {
+          "name": "Peak Time Techno",
+          "position": 31,
+          "url": "https://music.apple.com/us/song/human-robot/1695932183",
+          "observedAt": "2026-12-18T04:29:38.333Z",
+          "sha256": "1a4e370d376114498f579328a0b62c8e610c30f9ba45bb5f6d1762678fa94631"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "peak_time_techno",
+        "artist": "Yokubo",
+        "song": "Unbearable",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/0f/91/1f/0f911f2a-06d7-d6b6-c52e-55c09191a572/mzaf_1864250572233205245.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/57/47/44/574744ab-51dc-b9b0-5157-79b964caecfd/4065328260686.png/600x600bb.jpg",
+        "release_date": "2023-08-18",
+        "duration_sec": "452.958",
+        "artist_genre": "peak time techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/peak-time-techno/pl.6465b3a878b34517b0f88fd331663fe6",
+        "source_url": "https://music.apple.com/us/album/unbearable/1697873729?i=1697873730&uo=4",
+        "recording_id": "apple_music:1697873730",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "peak_time_techno",
+        "artist": "Yokubo",
+        "song": "Unbearable",
+        "recordingUrl": "https://music.apple.com/us/album/unbearable/1697873729?i=1697873730&uo=4",
+        "recordingId": "apple_music:1697873730",
+        "provider": "apple_music",
+        "appleTrackId": "1697873730",
+        "releaseTitle": "Unbearable - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/0f/91/1f/0f911f2a-06d7-d6b6-c52e-55c09191a572/mzaf_1864250572233205245.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/peak-time-techno/pl.6465b3a878b34517b0f88fd331663fe6",
+        "evidenceLabel": "dig dis! · Peak Time Techno · Unbearable",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1697873729",
+        "appleArtistId": "1471604870",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/unbearable/1697873729",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Yokubo"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:55:32.904Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/0f/91/1f/0f911f2a-06d7-d6b6-c52e-55c09191a572/mzaf_1864250572233205245.plus.aac.p.m4a",
+          "sha256": "009cbc85966a42c39599a7087530976d937f30977d93fdb4683af8f0ca5720fa",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.016689,
+            "pcmBytes": 10589888
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "07526fb6cb6051668f918b0800dbec7a26c13b9d849470e45566cadff5b59738",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.29579411197696,
+          "checkedAt": "2026-12-18T04:55:32.904Z",
+          "recordingId": "apple_music:1697873730",
+          "artist": "Yokubo",
+          "song": "Unbearable",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/0f/91/1f/0f911f2a-06d7-d6b6-c52e-55c09191a572/mzaf_1864250572233205245.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ee2546e1620fc83857ec85d70b9f63e052f2fe406f549bc32fe221dd011b5982",
+          "playbackRate": 3
+        },
+        "metadataSha256": "332a7e31236599d585bcc9a0390f2e3ec86d5d51ab5ce7d92f5ec058a474232a",
+        "playlist": {
+          "name": "Peak Time Techno",
+          "position": 59,
+          "url": "https://music.apple.com/us/song/unbearable/1697873730",
+          "observedAt": "2026-12-18T04:29:38.333Z",
+          "sha256": "1a4e370d376114498f579328a0b62c8e610c30f9ba45bb5f6d1762678fa94631"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "peak_time_techno",
+        "artist": "Maurice Burgbacher",
+        "song": "Inside Your Mind",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/ae/9a/a3/ae9aa30e-46d9-2270-b593-d7c1c05de59f/mzaf_12691608735422975023.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/6a/1b/53/6a1b533d-249a-3fa2-d81c-72bb68a31860/4065328264875.png/600x600bb.jpg",
+        "release_date": "2023-09-15",
+        "duration_sec": "278.333",
+        "artist_genre": "peak time techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/peak-time-techno/pl.6465b3a878b34517b0f88fd331663fe6",
+        "source_url": "https://music.apple.com/us/album/inside-your-mind/1699167618?i=1699167620&uo=4",
+        "recording_id": "apple_music:1699167620",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "peak_time_techno",
+        "artist": "Maurice Burgbacher",
+        "song": "Inside Your Mind",
+        "recordingUrl": "https://music.apple.com/us/album/inside-your-mind/1699167618?i=1699167620&uo=4",
+        "recordingId": "apple_music:1699167620",
+        "provider": "apple_music",
+        "appleTrackId": "1699167620",
+        "releaseTitle": "Inside Your Mind - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/ae/9a/a3/ae9aa30e-46d9-2270-b593-d7c1c05de59f/mzaf_12691608735422975023.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/peak-time-techno/pl.6465b3a878b34517b0f88fd331663fe6",
+        "evidenceLabel": "dig dis! · Peak Time Techno · Inside Your Mind",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1699167618",
+        "appleArtistId": "1491415741",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/inside-your-mind/1699167618",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Maurice Burgbacher"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:55:26.860Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/ae/9a/a3/ae9aa30e-46d9-2270-b593-d7c1c05de59f/mzaf_12691608735422975023.plus.aac.p.m4a",
+          "sha256": "7618d2682499b66c378acec298251893758b3e1234284bc3915026dde794e1ca",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.014875,
+            "pcmBytes": 10589248
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "93c332f702b516aeffd7d206fe20689eb23985ebd8d88a86d5e888a8e8f15fa7",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1372789889964796,
+          "checkedAt": "2026-12-18T04:55:26.860Z",
+          "recordingId": "apple_music:1699167620",
+          "artist": "Maurice Burgbacher",
+          "song": "Inside Your Mind",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/ae/9a/a3/ae9aa30e-46d9-2270-b593-d7c1c05de59f/mzaf_12691608735422975023.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "091d5846ed94660bd7b6a6e01fd7c4c723e05196c3422e3967494ea3944893c4",
+          "playbackRate": 3
+        },
+        "metadataSha256": "332a7e31236599d585bcc9a0390f2e3ec86d5d51ab5ce7d92f5ec058a474232a",
+        "playlist": {
+          "name": "Peak Time Techno",
+          "position": 33,
+          "url": "https://music.apple.com/us/song/inside-your-mind/1699167620",
+          "observedAt": "2026-12-18T04:29:38.333Z",
+          "sha256": "1a4e370d376114498f579328a0b62c8e610c30f9ba45bb5f6d1762678fa94631"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "peak_time_techno",
+        "artist": "Daniel Levak",
+        "song": "Joker",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/7e/64/8f/7e648fdb-ab4c-b719-8192-7d5dfaedc40e/mzaf_16359997918929449759.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/e6/85/fc/e685fcd4-569e-1585-e5d0-fc7329b8ddab/4065328269160.png/600x600bb.jpg",
+        "release_date": "2023-08-18",
+        "duration_sec": "415.731",
+        "artist_genre": "peak time techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/peak-time-techno/pl.6465b3a878b34517b0f88fd331663fe6",
+        "source_url": "https://music.apple.com/us/album/joker/1699928180?i=1699928182&uo=4",
+        "recording_id": "apple_music:1699928182",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "peak_time_techno",
+        "artist": "Daniel Levak",
+        "song": "Joker",
+        "recordingUrl": "https://music.apple.com/us/album/joker/1699928180?i=1699928182&uo=4",
+        "recordingId": "apple_music:1699928182",
+        "provider": "apple_music",
+        "appleTrackId": "1699928182",
+        "releaseTitle": "Joker - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/7e/64/8f/7e648fdb-ab4c-b719-8192-7d5dfaedc40e/mzaf_16359997918929449759.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/peak-time-techno/pl.6465b3a878b34517b0f88fd331663fe6",
+        "evidenceLabel": "dig dis! · Peak Time Techno · Joker",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1699928180",
+        "appleArtistId": "1439911755",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/joker/1699928180",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Daniel Levak"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:55:32.698Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/7e/64/8f/7e648fdb-ab4c-b719-8192-7d5dfaedc40e/mzaf_16359997918929449759.plus.aac.p.m4a",
+          "sha256": "d0ff1d304d0ba1ed966b3ca7ab8469f62c4ce0d6dfe699704a77888c0e288aca",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e8c638f5672c879a7e47752c3d4e8889fbefdc31af7106e23aaa634662298bc8",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.403885524018507,
+          "checkedAt": "2026-12-18T04:55:32.698Z",
+          "recordingId": "apple_music:1699928182",
+          "artist": "Daniel Levak",
+          "song": "Joker",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/7e/64/8f/7e648fdb-ab4c-b719-8192-7d5dfaedc40e/mzaf_16359997918929449759.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "07a63a15dc1a0b5f2012cc095ad148cc7513139175757dc47a5376f843c5fac3",
+          "playbackRate": 3
+        },
+        "metadataSha256": "332a7e31236599d585bcc9a0390f2e3ec86d5d51ab5ce7d92f5ec058a474232a",
+        "playlist": {
+          "name": "Peak Time Techno",
+          "position": 44,
+          "url": "https://music.apple.com/us/song/joker/1699928182",
+          "observedAt": "2026-12-18T04:29:38.333Z",
+          "sha256": "1a4e370d376114498f579328a0b62c8e610c30f9ba45bb5f6d1762678fa94631"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "peak_time_techno",
+        "artist": "Maddix & Fēlēs",
+        "song": "My Gasoline",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c8/bc/89/c8bc8924-3d10-6252-65dd-d47fa346e55c/mzaf_9766593255610368116.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6d/76/74/6d7674e5-f8fa-fc7f-6c92-60b57da239b1/8720923551169.png/600x600bb.jpg",
+        "release_date": "2023-08-18",
+        "duration_sec": "237.0",
+        "artist_genre": "peak time techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/peak-time-techno/pl.6465b3a878b34517b0f88fd331663fe6",
+        "source_url": "https://music.apple.com/us/album/my-gasoline/1700696435?i=1700696438&uo=4",
+        "recording_id": "apple_music:1700696438",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "peak_time_techno",
+        "artist": "Maddix & Fēlēs",
+        "song": "My Gasoline",
+        "recordingUrl": "https://music.apple.com/us/album/my-gasoline/1700696435?i=1700696438&uo=4",
+        "recordingId": "apple_music:1700696438",
+        "provider": "apple_music",
+        "appleTrackId": "1700696438",
+        "releaseTitle": "My Gasoline - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c8/bc/89/c8bc8924-3d10-6252-65dd-d47fa346e55c/mzaf_9766593255610368116.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/peak-time-techno/pl.6465b3a878b34517b0f88fd331663fe6",
+        "evidenceLabel": "dig dis! · Peak Time Techno · My Gasoline",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1700696435",
+        "appleArtistId": "268115002",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/my-gasoline/1700696435",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Maddix & Fēlēs"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:55:38.979Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c8/bc/89/c8bc8924-3d10-6252-65dd-d47fa346e55c/mzaf_9766593255610368116.plus.aac.p.m4a",
+          "sha256": "3bf5fc5b58814b6cbfda63870fb25c7652a2b2fb947f1933d1281d3fefd3dfad",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.004989,
+            "pcmBytes": 10585760
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6b709a0ecdc346b4b691349581fe895b32286350c2c5ca7433cf209e55346b91",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.102476091001721,
+          "checkedAt": "2026-12-18T04:55:38.979Z",
+          "recordingId": "apple_music:1700696438",
+          "artist": "Maddix & Fēlēs",
+          "song": "My Gasoline",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c8/bc/89/c8bc8924-3d10-6252-65dd-d47fa346e55c/mzaf_9766593255610368116.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ac718faefbfe69fd435f60f2477d9c6df7a33b7962aa3201c90460752f682136",
+          "playbackRate": 3
+        },
+        "metadataSha256": "332a7e31236599d585bcc9a0390f2e3ec86d5d51ab5ce7d92f5ec058a474232a",
+        "playlist": {
+          "name": "Peak Time Techno",
+          "position": 5,
+          "url": "https://music.apple.com/us/song/my-gasoline/1700696438",
+          "observedAt": "2026-12-18T04:29:38.333Z",
+          "sha256": "1a4e370d376114498f579328a0b62c8e610c30f9ba45bb5f6d1762678fa94631"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "peak_time_techno",
+        "artist": "Tiwea",
+        "song": "One Hour",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/6f/83/2b/6f832b38-0605-bbe5-574a-b7f09c72630f/mzaf_15446715412299958946.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/5a/89/08/5a890827-93dc-4b80-262d-f0a48acec710/4065328301785.png/600x600bb.jpg",
+        "release_date": "2023-11-10",
+        "duration_sec": "219.564",
+        "artist_genre": "peak time techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/peak-time-techno/pl.6465b3a878b34517b0f88fd331663fe6",
+        "source_url": "https://music.apple.com/us/album/one-hour/1711360525?i=1711360526&uo=4",
+        "recording_id": "apple_music:1711360526",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "peak_time_techno",
+        "artist": "Tiwea",
+        "song": "One Hour",
+        "recordingUrl": "https://music.apple.com/us/album/one-hour/1711360525?i=1711360526&uo=4",
+        "recordingId": "apple_music:1711360526",
+        "provider": "apple_music",
+        "appleTrackId": "1711360526",
+        "releaseTitle": "One Hour - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/6f/83/2b/6f832b38-0605-bbe5-574a-b7f09c72630f/mzaf_15446715412299958946.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/peak-time-techno/pl.6465b3a878b34517b0f88fd331663fe6",
+        "evidenceLabel": "dig dis! · Peak Time Techno · One Hour",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1711360525",
+        "appleArtistId": "1642193052",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/one-hour/1711360525",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Tiwea"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:55:19.843Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/6f/83/2b/6f832b38-0605-bbe5-574a-b7f09c72630f/mzaf_15446715412299958946.plus.aac.p.m4a",
+          "sha256": "9fcb0b45c498e468723264eaaec7f81038bb3aed85a042fe4327ea6f12a0f4c5",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.006712,
+            "pcmBytes": 10586368
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "969d1aa3e2dadee45c9c8f500186d8430eaba17819347323630f942fa220b8da",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3094549389845036,
+          "checkedAt": "2026-12-18T04:55:19.843Z",
+          "recordingId": "apple_music:1711360526",
+          "artist": "Tiwea",
+          "song": "One Hour",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/6f/83/2b/6f832b38-0605-bbe5-574a-b7f09c72630f/mzaf_15446715412299958946.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e9cdbb4a3d3888722134b533851819fcbf8dcb82d8621f82ad93b9e0b370e268",
+          "playbackRate": 3
+        },
+        "metadataSha256": "332a7e31236599d585bcc9a0390f2e3ec86d5d51ab5ce7d92f5ec058a474232a",
+        "playlist": {
+          "name": "Peak Time Techno",
+          "position": 25,
+          "url": "https://music.apple.com/us/song/one-hour/1711360526",
+          "observedAt": "2026-12-18T04:29:38.333Z",
+          "sha256": "1a4e370d376114498f579328a0b62c8e610c30f9ba45bb5f6d1762678fa94631"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "peak_time_techno",
+        "artist": "Kaspar",
+        "song": "We Won't Go Home",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/b5/73/f7/b573f7f8-24bc-e904-1b48-559d420d4dbf/mzaf_16912595340041622931.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/0c/91/f3/0c91f350-5943-9f3d-5ba4-26a7c6355e3b/cover.jpg/600x600bb.jpg",
+        "release_date": "2023-11-24",
+        "duration_sec": "356.571",
+        "artist_genre": "peak time techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/peak-time-techno/pl.6465b3a878b34517b0f88fd331663fe6",
+        "source_url": "https://music.apple.com/us/album/we-wont-go-home/1715519095?i=1715519109&uo=4",
+        "recording_id": "apple_music:1715519109",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "peak_time_techno",
+        "artist": "Kaspar",
+        "song": "We Won't Go Home",
+        "recordingUrl": "https://music.apple.com/us/album/we-wont-go-home/1715519095?i=1715519109&uo=4",
+        "recordingId": "apple_music:1715519109",
+        "provider": "apple_music",
+        "appleTrackId": "1715519109",
+        "releaseTitle": "We Won't Go Home - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/b5/73/f7/b573f7f8-24bc-e904-1b48-559d420d4dbf/mzaf_16912595340041622931.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/peak-time-techno/pl.6465b3a878b34517b0f88fd331663fe6",
+        "evidenceLabel": "dig dis! · Peak Time Techno · We Won't Go Home",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1715519095",
+        "appleArtistId": "326066854",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/we-wont-go-home/1715519095",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kaspar"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:55:19.478Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/b5/73/f7/b573f7f8-24bc-e904-1b48-559d420d4dbf/mzaf_16912595340041622931.plus.aac.p.m4a",
+          "sha256": "632e72399948a0b7288dc791d063c19f9c7c2b57fcf6223aad61edb9085faa2b",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.008889,
+            "pcmBytes": 10587136
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "cdfbf202f0e8a5f086ecf7f3d0cad05a87ed11531fbc174e6555fe3f6afd1d79",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.4062079200161324,
+          "checkedAt": "2026-12-18T04:55:19.478Z",
+          "recordingId": "apple_music:1715519109",
+          "artist": "Kaspar",
+          "song": "We Won't Go Home",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/b5/73/f7/b573f7f8-24bc-e904-1b48-559d420d4dbf/mzaf_16912595340041622931.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "974666e732734222113603c2c8bc394ac5be6a0d609958350243b5a65c28e4ae",
+          "playbackRate": 3
+        },
+        "metadataSha256": "332a7e31236599d585bcc9a0390f2e3ec86d5d51ab5ce7d92f5ec058a474232a",
+        "playlist": {
+          "name": "Peak Time Techno",
+          "position": 11,
+          "url": "https://music.apple.com/us/song/we-wont-go-home/1715519109",
+          "observedAt": "2026-12-18T04:29:38.333Z",
+          "sha256": "1a4e370d376114498f579328a0b62c8e610c30f9ba45bb5f6d1762678fa94631"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "peak_time_techno",
+        "artist": "Mark Dekoda",
+        "song": "Raum Und Zeit",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/11/00/f8/1100f894-276e-480e-115a-1693b1de7e31/mzaf_8959642416125130775.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ea/4c/16/ea4c1685-caf6-9714-c820-62293a9be954/4065328362144.png/600x600bb.jpg",
+        "release_date": "2024-02-16",
+        "duration_sec": "253.913",
+        "artist_genre": "peak time techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/peak-time-techno/pl.6465b3a878b34517b0f88fd331663fe6",
+        "source_url": "https://music.apple.com/us/album/raum-und-zeit/1728217552?i=1728217553&uo=4",
+        "recording_id": "apple_music:1728217553",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "peak_time_techno",
+        "artist": "Mark Dekoda",
+        "song": "Raum Und Zeit",
+        "recordingUrl": "https://music.apple.com/us/album/raum-und-zeit/1728217552?i=1728217553&uo=4",
+        "recordingId": "apple_music:1728217553",
+        "provider": "apple_music",
+        "appleTrackId": "1728217553",
+        "releaseTitle": "Raum Und Zeit - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/11/00/f8/1100f894-276e-480e-115a-1693b1de7e31/mzaf_8959642416125130775.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/peak-time-techno/pl.6465b3a878b34517b0f88fd331663fe6",
+        "evidenceLabel": "dig dis! · Peak Time Techno · Raum Und Zeit",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1728217552",
+        "appleArtistId": "394225823",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/raum-und-zeit/1728217552",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Mark Dekoda"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:55:17.545Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/11/00/f8/1100f894-276e-480e-115a-1693b1de7e31/mzaf_8959642416125130775.plus.aac.p.m4a",
+          "sha256": "572e0de973e1cf036d1d2a9f5ffdba27dee78c344f2d6aab9d79ffb3710ec909",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.014875,
+            "pcmBytes": 10589248
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4dd92162e7e2a13a1e90b81f72db30ceb2575b4343955fa939d7e6995d5af75f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2451149889992252,
+          "checkedAt": "2026-12-18T04:55:17.545Z",
+          "recordingId": "apple_music:1728217553",
+          "artist": "Mark Dekoda",
+          "song": "Raum Und Zeit",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/11/00/f8/1100f894-276e-480e-115a-1693b1de7e31/mzaf_8959642416125130775.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "915cc6b782fbcee62d3697eec6444f30917bdff65100e98782510e47ee5ce4fc",
+          "playbackRate": 3
+        },
+        "metadataSha256": "332a7e31236599d585bcc9a0390f2e3ec86d5d51ab5ce7d92f5ec058a474232a",
+        "playlist": {
+          "name": "Peak Time Techno",
+          "position": 6,
+          "url": "https://music.apple.com/us/song/raum-und-zeit/1728217553",
+          "observedAt": "2026-12-18T04:29:38.333Z",
+          "sha256": "1a4e370d376114498f579328a0b62c8e610c30f9ba45bb5f6d1762678fa94631"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "peak_time_techno",
+        "artist": "Torsten Kanzler",
+        "song": "Rave",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/3a/d1/1b/3ad11b99-797d-c69a-f64c-9889ccf93ffa/mzaf_17345477361014050175.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/e8/e7/64/e8e764b4-85b7-3b9c-fdb2-fb7655b396d8/4065328373614.png/600x600bb.jpg",
+        "release_date": "2024-03-08",
+        "duration_sec": "365.632",
+        "artist_genre": "peak time techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/peak-time-techno/pl.6465b3a878b34517b0f88fd331663fe6",
+        "source_url": "https://music.apple.com/us/album/rave/1731506773?i=1731506775&uo=4",
+        "recording_id": "apple_music:1731506775",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "peak_time_techno",
+        "artist": "Torsten Kanzler",
+        "song": "Rave",
+        "recordingUrl": "https://music.apple.com/us/album/rave/1731506773?i=1731506775&uo=4",
+        "recordingId": "apple_music:1731506775",
+        "provider": "apple_music",
+        "appleTrackId": "1731506775",
+        "releaseTitle": "Rave - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/3a/d1/1b/3ad11b99-797d-c69a-f64c-9889ccf93ffa/mzaf_17345477361014050175.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/peak-time-techno/pl.6465b3a878b34517b0f88fd331663fe6",
+        "evidenceLabel": "dig dis! · Peak Time Techno · Rave",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1731506773",
+        "appleArtistId": "158581001",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/rave/1731506773",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Torsten Kanzler"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:55:19.074Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/3a/d1/1b/3ad11b99-797d-c69a-f64c-9889ccf93ffa/mzaf_17345477361014050175.plus.aac.p.m4a",
+          "sha256": "cf4ab08e04ab1e6a4bac84dd12f2232e933631c73e7fd6736b3b4e7dc39ea384",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.011973,
+            "pcmBytes": 10588224
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "092a813ee48623f84a136162baa85912a2d9c1a51f85e8c4c665d0c87e9c3c0f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2041371550086155,
+          "checkedAt": "2026-12-18T04:55:19.074Z",
+          "recordingId": "apple_music:1731506775",
+          "artist": "Torsten Kanzler",
+          "song": "Rave",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/3a/d1/1b/3ad11b99-797d-c69a-f64c-9889ccf93ffa/mzaf_17345477361014050175.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "691a6a46eb2f360000aac816b40cc3c717d29c4dc79d9f2890c121c1c0a77798",
+          "playbackRate": 3
+        },
+        "metadataSha256": "332a7e31236599d585bcc9a0390f2e3ec86d5d51ab5ce7d92f5ec058a474232a",
+        "playlist": {
+          "name": "Peak Time Techno",
+          "position": 10,
+          "url": "https://music.apple.com/us/song/rave/1731506775",
+          "observedAt": "2026-12-18T04:29:38.333Z",
+          "sha256": "1a4e370d376114498f579328a0b62c8e610c30f9ba45bb5f6d1762678fa94631"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "peak_time_techno",
+        "artist": "Sam Paganini",
+        "song": "Demon",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cd/3c/7c/cd3c7c02-576b-39f7-43e8-752e3950601a/mzaf_4346077119329039303.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/27/ed/65/27ed6537-b0b0-39a5-9cf2-e49133f2c0c9/cover.jpg/600x600bb.jpg",
+        "release_date": "2023-05-26",
+        "duration_sec": "353.466",
+        "artist_genre": "peak time techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/peak-time-techno/pl.6465b3a878b34517b0f88fd331663fe6",
+        "source_url": "https://music.apple.com/us/album/demon/1874392167?i=1874392176&uo=4",
+        "recording_id": "apple_music:1874392176",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "peak_time_techno",
+        "artist": "Sam Paganini",
+        "song": "Demon",
+        "recordingUrl": "https://music.apple.com/us/album/demon/1874392167?i=1874392176&uo=4",
+        "recordingId": "apple_music:1874392176",
+        "provider": "apple_music",
+        "appleTrackId": "1874392176",
+        "releaseTitle": "Body Ride / Demon - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cd/3c/7c/cd3c7c02-576b-39f7-43e8-752e3950601a/mzaf_4346077119329039303.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/peak-time-techno/pl.6465b3a878b34517b0f88fd331663fe6",
+        "evidenceLabel": "dig dis! · Peak Time Techno · Demon",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1874392167",
+        "appleArtistId": "206301293",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/demon/1874392167",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sam Paganini"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:00:02.186Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cd/3c/7c/cd3c7c02-576b-39f7-43e8-752e3950601a/mzaf_4346077119329039303.plus.aac.p.m4a",
+          "sha256": "734cc802455b9ab1b6d30c128a72f5704bc761f36f8ef85f1c8cd0c62146b017",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000907,
+            "pcmBytes": 10584320
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e1ddc3651148718ead61cdecd8794d2499715776e7c5310512542dccfd94fd45",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2719834239958865,
+          "checkedAt": "2026-12-18T05:00:02.186Z",
+          "recordingId": "apple_music:1874392176",
+          "artist": "Sam Paganini",
+          "song": "Demon",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cd/3c/7c/cd3c7c02-576b-39f7-43e8-752e3950601a/mzaf_4346077119329039303.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "aad6f1c7a6b8dc080e7f9a4e9c9796d0a9e351a559ff55d68a55f13274182e3d",
+          "playbackRate": 3
+        },
+        "metadataSha256": "93d72c49134f1020988676ab490d75db65044217c41b7465b89837c30eac94cf",
+        "playlist": {
+          "name": "Peak Time Techno",
+          "position": 81,
+          "url": "https://music.apple.com/us/song/demon/1874392176",
+          "observedAt": "2026-12-18T04:29:38.333Z",
+          "sha256": "1a4e370d376114498f579328a0b62c8e610c30f9ba45bb5f6d1762678fa94631"
+        }
       }
     }
   ],

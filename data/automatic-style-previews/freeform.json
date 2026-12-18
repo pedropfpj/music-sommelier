@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "freeform",
-  "checkedAt": "2026-12-18T03:19:55.969Z",
+  "checkedAt": "2026-12-18T05:19:42.316Z",
   "records": [
     {
       "row": {
@@ -1826,6 +1826,3075 @@
         "anchorRecordingId": "apple_music:1777818126",
         "anchorArtistName": "At Work",
         "anchorTrackName": "Orgasmo Em Pratigi"
+      }
+    },
+    {
+      "row": {
+        "style": "freeform",
+        "artist": "Texas Faggott",
+        "song": "Love Ice",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/26/d7/e6/26d7e667-e384-fb06-8d93-fdf3cfeba9aa/mzaf_16126396831214396676.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/72/bd/9c/72bd9c11-6b4a-3ec4-1567-2c69a12f5f5a/cover.jpg/600x600bb.jpg",
+        "release_date": "2000-09-01",
+        "duration_sec": "251.787",
+        "artist_genre": "freeform",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/hoosianna/1069844937?i=1069845211&uo=4",
+        "source_url": "https://music.apple.com/us/album/love-ice/1069844937?i=1069845210&uo=4",
+        "recording_id": "apple_music:1069845210",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "freeform",
+        "artist": "Texas Faggott",
+        "song": "Love Ice",
+        "recordingUrl": "https://music.apple.com/us/album/love-ice/1069844937?i=1069845210&uo=4",
+        "recordingId": "apple_music:1069845210",
+        "provider": "apple_music",
+        "appleTrackId": "1069845210",
+        "releaseTitle": "Petoman's Peflett",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/26/d7/e6/26d7e667-e384-fb06-8d93-fdf3cfeba9aa/mzaf_16126396831214396676.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/hoosianna/1069844937?i=1069845211&uo=4",
+        "evidenceLabel": "Petoman's Peflett",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1069844937",
+        "appleArtistId": "199278530",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/love-ice/1069844937",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Texas Faggott"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:33:39.211Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/26/d7/e6/26d7e667-e384-fb06-8d93-fdf3cfeba9aa/mzaf_16126396831214396676.plus.aac.p.m4a",
+          "sha256": "2947eab4a5c0baad22e6b79ef4bce7df78042a6dbb2a67b693f541f6316447e9",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "560939c383335b626bdad227e824f20c46953689bd4955db78c90d51a0e67124",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.126369735989505,
+          "checkedAt": "2026-12-18T04:33:39.211Z",
+          "recordingId": "apple_music:1069845210",
+          "artist": "Texas Faggott",
+          "song": "Love Ice",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/26/d7/e6/26d7e667-e384-fb06-8d93-fdf3cfeba9aa/mzaf_16126396831214396676.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2236ec320c8a4a13f393e7f1a3a4c0a39b6303aa3193b842d3a38e28d6c374f6",
+          "playbackRate": 3
+        },
+        "metadataSha256": "42ad3a3f1e3658b26a44d3d634d761447a465d46bf4f13c13d6d70bf086f3196",
+        "anchorRecordingId": "apple_music:1069845211",
+        "anchorArtistName": "Texas Faggott",
+        "anchorTrackName": "Hoosianna"
+      }
+    },
+    {
+      "row": {
+        "style": "freeform",
+        "artist": "Texas Faggott",
+        "song": "Jäätelöautomaatti",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ae/13/0d/ae130d4b-060d-727f-0e0a-0ca633495996/mzaf_1434543302935469292.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/72/bd/9c/72bd9c11-6b4a-3ec4-1567-2c69a12f5f5a/cover.jpg/600x600bb.jpg",
+        "release_date": "2000-09-01",
+        "duration_sec": "218.667",
+        "artist_genre": "freeform",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/hoosianna/1069844937?i=1069845211&uo=4",
+        "source_url": "https://music.apple.com/us/album/j%C3%A4%C3%A4tel%C3%B6automaatti/1069844937?i=1069845215&uo=4",
+        "recording_id": "apple_music:1069845215",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "freeform",
+        "artist": "Texas Faggott",
+        "song": "Jäätelöautomaatti",
+        "recordingUrl": "https://music.apple.com/us/album/j%C3%A4%C3%A4tel%C3%B6automaatti/1069844937?i=1069845215&uo=4",
+        "recordingId": "apple_music:1069845215",
+        "provider": "apple_music",
+        "appleTrackId": "1069845215",
+        "releaseTitle": "Petoman's Peflett",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ae/13/0d/ae130d4b-060d-727f-0e0a-0ca633495996/mzaf_1434543302935469292.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/hoosianna/1069844937?i=1069845211&uo=4",
+        "evidenceLabel": "Petoman's Peflett",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1069844937",
+        "appleArtistId": "199278530",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/j%C3%A4%C3%A4tel%C3%B6automaatti/1069844937",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Texas Faggott"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:04.088Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ae/13/0d/ae130d4b-060d-727f-0e0a-0ca633495996/mzaf_1434543302935469292.plus.aac.p.m4a",
+          "sha256": "58a1d66881f0047aa20604d097a5d715b591164ed91bd41d1b727cd454f60346",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "560939c383335b626bdad227e824f20c46953689bd4955db78c90d51a0e67124",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.266475636989005,
+          "checkedAt": "2026-12-18T05:01:04.088Z",
+          "recordingId": "apple_music:1069845215",
+          "artist": "Texas Faggott",
+          "song": "Jäätelöautomaatti",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ae/13/0d/ae130d4b-060d-727f-0e0a-0ca633495996/mzaf_1434543302935469292.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "71f96ed3c00614adf1e60ed56a6acb14f7ac945665f94d7f600394d5f3505246",
+          "playbackRate": 3
+        },
+        "metadataSha256": "42ad3a3f1e3658b26a44d3d634d761447a465d46bf4f13c13d6d70bf086f3196",
+        "anchorRecordingId": "apple_music:1069845211",
+        "anchorArtistName": "Texas Faggott",
+        "anchorTrackName": "Hoosianna"
+      }
+    },
+    {
+      "row": {
+        "style": "freeform",
+        "artist": "Texas Faggott",
+        "song": "Rock the Beat Now",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a3/3d/2d/a33d2da5-9509-f153-6c64-de823091ab7b/mzaf_8045786375350626181.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/72/bd/9c/72bd9c11-6b4a-3ec4-1567-2c69a12f5f5a/cover.jpg/600x600bb.jpg",
+        "release_date": "2000-09-01",
+        "duration_sec": "376.08",
+        "artist_genre": "freeform",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/hoosianna/1069844937?i=1069845211&uo=4",
+        "source_url": "https://music.apple.com/us/album/rock-the-beat-now/1069844937?i=1069845219&uo=4",
+        "recording_id": "apple_music:1069845219",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "freeform",
+        "artist": "Texas Faggott",
+        "song": "Rock the Beat Now",
+        "recordingUrl": "https://music.apple.com/us/album/rock-the-beat-now/1069844937?i=1069845219&uo=4",
+        "recordingId": "apple_music:1069845219",
+        "provider": "apple_music",
+        "appleTrackId": "1069845219",
+        "releaseTitle": "Petoman's Peflett",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a3/3d/2d/a33d2da5-9509-f153-6c64-de823091ab7b/mzaf_8045786375350626181.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/hoosianna/1069844937?i=1069845211&uo=4",
+        "evidenceLabel": "Petoman's Peflett",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1069844937",
+        "appleArtistId": "199278530",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/rock-the-beat-now/1069844937",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Texas Faggott"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:05.227Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a3/3d/2d/a33d2da5-9509-f153-6c64-de823091ab7b/mzaf_8045786375350626181.plus.aac.p.m4a",
+          "sha256": "26f6c495ae8c3002ff97be5f2ad17b242514aef08255907a92ae1db107794f0c",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "560939c383335b626bdad227e824f20c46953689bd4955db78c90d51a0e67124",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3899314089741632,
+          "checkedAt": "2026-12-18T05:05:05.227Z",
+          "recordingId": "apple_music:1069845219",
+          "artist": "Texas Faggott",
+          "song": "Rock the Beat Now",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a3/3d/2d/a33d2da5-9509-f153-6c64-de823091ab7b/mzaf_8045786375350626181.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1e061a4f25849af7f62832dbc4ae0a7ea504f22c002d96dffc09b6ff78693726",
+          "playbackRate": 3
+        },
+        "metadataSha256": "42ad3a3f1e3658b26a44d3d634d761447a465d46bf4f13c13d6d70bf086f3196",
+        "anchorRecordingId": "apple_music:1069845211",
+        "anchorArtistName": "Texas Faggott",
+        "anchorTrackName": "Hoosianna"
+      }
+    },
+    {
+      "row": {
+        "style": "freeform",
+        "artist": "Texas Faggott",
+        "song": "Impastil",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c8/55/10/c8551061-96a6-13ea-1002-4268c0924679/mzaf_14413690884388956735.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/72/bd/9c/72bd9c11-6b4a-3ec4-1567-2c69a12f5f5a/cover.jpg/600x600bb.jpg",
+        "release_date": "2000-09-01",
+        "duration_sec": "213.4",
+        "artist_genre": "freeform",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/hoosianna/1069844937?i=1069845211&uo=4",
+        "source_url": "https://music.apple.com/us/album/impastil/1069844937?i=1069845220&uo=4",
+        "recording_id": "apple_music:1069845220",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "freeform",
+        "artist": "Texas Faggott",
+        "song": "Impastil",
+        "recordingUrl": "https://music.apple.com/us/album/impastil/1069844937?i=1069845220&uo=4",
+        "recordingId": "apple_music:1069845220",
+        "provider": "apple_music",
+        "appleTrackId": "1069845220",
+        "releaseTitle": "Petoman's Peflett",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c8/55/10/c8551061-96a6-13ea-1002-4268c0924679/mzaf_14413690884388956735.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/hoosianna/1069844937?i=1069845211&uo=4",
+        "evidenceLabel": "Petoman's Peflett",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1069844937",
+        "appleArtistId": "199278530",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/impastil/1069844937",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Texas Faggott"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:08:41.144Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c8/55/10/c8551061-96a6-13ea-1002-4268c0924679/mzaf_14413690884388956735.plus.aac.p.m4a",
+          "sha256": "b208be7ed20260f16b61bac3c96025066cdad78b973c66427e49bf6e97d98dc9",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "560939c383335b626bdad227e824f20c46953689bd4955db78c90d51a0e67124",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1784150570077823,
+          "checkedAt": "2026-12-18T05:08:41.144Z",
+          "recordingId": "apple_music:1069845220",
+          "artist": "Texas Faggott",
+          "song": "Impastil",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c8/55/10/c8551061-96a6-13ea-1002-4268c0924679/mzaf_14413690884388956735.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7e89a581385c91eb397486afa2280330fb4d953c2912c004cc7e8ea7508c6b2c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "42ad3a3f1e3658b26a44d3d634d761447a465d46bf4f13c13d6d70bf086f3196",
+        "anchorRecordingId": "apple_music:1069845211",
+        "anchorArtistName": "Texas Faggott",
+        "anchorTrackName": "Hoosianna"
+      }
+    },
+    {
+      "row": {
+        "style": "freeform",
+        "artist": "Texas Faggott",
+        "song": "Breast Boogie",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f6/81/01/f6810189-e33b-34d9-706a-ce95ca3c7488/mzaf_9115166550167223541.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/72/bd/9c/72bd9c11-6b4a-3ec4-1567-2c69a12f5f5a/cover.jpg/600x600bb.jpg",
+        "release_date": "2000-09-01",
+        "duration_sec": "327.213",
+        "artist_genre": "freeform",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/hoosianna/1069844937?i=1069845211&uo=4",
+        "source_url": "https://music.apple.com/us/album/breast-boogie/1069844937?i=1069846185&uo=4",
+        "recording_id": "apple_music:1069846185",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "freeform",
+        "artist": "Texas Faggott",
+        "song": "Breast Boogie",
+        "recordingUrl": "https://music.apple.com/us/album/breast-boogie/1069844937?i=1069846185&uo=4",
+        "recordingId": "apple_music:1069846185",
+        "provider": "apple_music",
+        "appleTrackId": "1069846185",
+        "releaseTitle": "Petoman's Peflett",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f6/81/01/f6810189-e33b-34d9-706a-ce95ca3c7488/mzaf_9115166550167223541.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/hoosianna/1069844937?i=1069845211&uo=4",
+        "evidenceLabel": "Petoman's Peflett",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1069844937",
+        "appleArtistId": "199278530",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/breast-boogie/1069844937",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Texas Faggott"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:12:59.064Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f6/81/01/f6810189-e33b-34d9-706a-ce95ca3c7488/mzaf_9115166550167223541.plus.aac.p.m4a",
+          "sha256": "93d21d23574ad03465af442e78435e5b15011691c55931742ec52f978bfb5941",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "560939c383335b626bdad227e824f20c46953689bd4955db78c90d51a0e67124",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.375173060003968,
+          "checkedAt": "2026-12-18T05:12:59.064Z",
+          "recordingId": "apple_music:1069846185",
+          "artist": "Texas Faggott",
+          "song": "Breast Boogie",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f6/81/01/f6810189-e33b-34d9-706a-ce95ca3c7488/mzaf_9115166550167223541.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3d6b3e3a8138e47032e2e99ee5d8d70f987aef694937f8f1abae6f0ffaef6090",
+          "playbackRate": 3
+        },
+        "metadataSha256": "42ad3a3f1e3658b26a44d3d634d761447a465d46bf4f13c13d6d70bf086f3196",
+        "anchorRecordingId": "apple_music:1069845211",
+        "anchorArtistName": "Texas Faggott",
+        "anchorTrackName": "Hoosianna"
+      }
+    },
+    {
+      "row": {
+        "style": "freeform",
+        "artist": "Texas Faggott",
+        "song": "Lemuria",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ca/ea/f0/caeaf08a-6db4-677f-8aa9-98c4786ea263/mzaf_1026239423188451965.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/72/bd/9c/72bd9c11-6b4a-3ec4-1567-2c69a12f5f5a/cover.jpg/600x600bb.jpg",
+        "release_date": "2000-04-03",
+        "duration_sec": "187.947",
+        "artist_genre": "freeform",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/hoosianna/1069844937?i=1069845211&uo=4",
+        "source_url": "https://music.apple.com/us/album/lemuria/1069844937?i=1069846187&uo=4",
+        "recording_id": "apple_music:1069846187",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "freeform",
+        "artist": "Texas Faggott",
+        "song": "Lemuria",
+        "recordingUrl": "https://music.apple.com/us/album/lemuria/1069844937?i=1069846187&uo=4",
+        "recordingId": "apple_music:1069846187",
+        "provider": "apple_music",
+        "appleTrackId": "1069846187",
+        "releaseTitle": "Petoman's Peflett",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ca/ea/f0/caeaf08a-6db4-677f-8aa9-98c4786ea263/mzaf_1026239423188451965.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/hoosianna/1069844937?i=1069845211&uo=4",
+        "evidenceLabel": "Petoman's Peflett",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1069844937",
+        "appleArtistId": "199278530",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/lemuria/1069844937",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Texas Faggott"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:14:52.033Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ca/ea/f0/caeaf08a-6db4-677f-8aa9-98c4786ea263/mzaf_1026239423188451965.plus.aac.p.m4a",
+          "sha256": "47d67d725722fc4b246cfa56b834ea612b912a125a6b2ec9147c7b7dd4dd8456",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "560939c383335b626bdad227e824f20c46953689bd4955db78c90d51a0e67124",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3561212329991625,
+          "checkedAt": "2026-12-18T05:14:52.033Z",
+          "recordingId": "apple_music:1069846187",
+          "artist": "Texas Faggott",
+          "song": "Lemuria",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ca/ea/f0/caeaf08a-6db4-677f-8aa9-98c4786ea263/mzaf_1026239423188451965.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b8dbdca44ec213248d61e3378232c2f5d4f1c19dd1cc4d774fd7a46b23c8ba3d",
+          "playbackRate": 3
+        },
+        "metadataSha256": "42ad3a3f1e3658b26a44d3d634d761447a465d46bf4f13c13d6d70bf086f3196",
+        "anchorRecordingId": "apple_music:1069845211",
+        "anchorArtistName": "Texas Faggott",
+        "anchorTrackName": "Hoosianna"
+      }
+    },
+    {
+      "row": {
+        "style": "freeform",
+        "artist": "Texas Faggott",
+        "song": "Resergean",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/73/23/f0/7323f08c-99a0-37b6-db3d-4050d1d68f9f/mzaf_8887217271823557295.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/72/bd/9c/72bd9c11-6b4a-3ec4-1567-2c69a12f5f5a/cover.jpg/600x600bb.jpg",
+        "release_date": "2000-09-01",
+        "duration_sec": "339.6",
+        "artist_genre": "freeform",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/hoosianna/1069844937?i=1069845211&uo=4",
+        "source_url": "https://music.apple.com/us/album/resergean/1069844937?i=1069846206&uo=4",
+        "recording_id": "apple_music:1069846206",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "freeform",
+        "artist": "Texas Faggott",
+        "song": "Resergean",
+        "recordingUrl": "https://music.apple.com/us/album/resergean/1069844937?i=1069846206&uo=4",
+        "recordingId": "apple_music:1069846206",
+        "provider": "apple_music",
+        "appleTrackId": "1069846206",
+        "releaseTitle": "Petoman's Peflett",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/73/23/f0/7323f08c-99a0-37b6-db3d-4050d1d68f9f/mzaf_8887217271823557295.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/hoosianna/1069844937?i=1069845211&uo=4",
+        "evidenceLabel": "Petoman's Peflett",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1069844937",
+        "appleArtistId": "199278530",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/resergean/1069844937",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Texas Faggott"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:16:25.714Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/73/23/f0/7323f08c-99a0-37b6-db3d-4050d1d68f9f/mzaf_8887217271823557295.plus.aac.p.m4a",
+          "sha256": "33942ff00664dd1d8efdcc84000f3fb640404ac656f930b3dafab570a32361ef",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "560939c383335b626bdad227e824f20c46953689bd4955db78c90d51a0e67124",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.264456007008359,
+          "checkedAt": "2026-12-18T05:16:25.714Z",
+          "recordingId": "apple_music:1069846206",
+          "artist": "Texas Faggott",
+          "song": "Resergean",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/73/23/f0/7323f08c-99a0-37b6-db3d-4050d1d68f9f/mzaf_8887217271823557295.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7e2211498f40872de4ca20cc7b6c5b06b4f4f46fddeb47697fd123ac835cd007",
+          "playbackRate": 3
+        },
+        "metadataSha256": "42ad3a3f1e3658b26a44d3d634d761447a465d46bf4f13c13d6d70bf086f3196",
+        "anchorRecordingId": "apple_music:1069845211",
+        "anchorArtistName": "Texas Faggott",
+        "anchorTrackName": "Hoosianna"
+      }
+    },
+    {
+      "row": {
+        "style": "freeform",
+        "artist": "Salakavala",
+        "song": "Clubitakki",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f6/5f/73/f65f7312-e96e-3cf2-9965-f5079e7620d0/mzaf_1711455476843616993.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/10/a6/d4/10a6d496-7298-2f66-75c4-96074e73d54a/9008798248742_cover.jpg/600x600bb.jpg",
+        "release_date": "2018-01-03",
+        "duration_sec": "407.027",
+        "artist_genre": "freeform",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/catronaut/1378045521?i=1378045528&uo=4",
+        "source_url": "https://music.apple.com/us/album/clubitakki/1378045521?i=1378045526&uo=4",
+        "recording_id": "apple_music:1378045526",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "freeform",
+        "artist": "Salakavala",
+        "song": "Clubitakki",
+        "recordingUrl": "https://music.apple.com/us/album/clubitakki/1378045521?i=1378045526&uo=4",
+        "recordingId": "apple_music:1378045526",
+        "provider": "apple_music",
+        "appleTrackId": "1378045526",
+        "releaseTitle": "Magic Carpet",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f6/5f/73/f65f7312-e96e-3cf2-9965-f5079e7620d0/mzaf_1711455476843616993.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/catronaut/1378045521?i=1378045528&uo=4",
+        "evidenceLabel": "Magic Carpet",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1378045521",
+        "appleArtistId": "214876980",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/clubitakki/1378045521",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Salakavala"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:34:26.343Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f6/5f/73/f65f7312-e96e-3cf2-9965-f5079e7620d0/mzaf_1711455476843616993.plus.aac.p.m4a",
+          "sha256": "00ce5f163e4dce32667092477cc63f4f44838da0d99d755e95b423a3cc732166",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "be536bec06acedf47e29ff7dc9b781e47816ea473a389f5768efd6c17f5e79a6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.320580889985623,
+          "checkedAt": "2026-12-18T04:34:26.343Z",
+          "recordingId": "apple_music:1378045526",
+          "artist": "Salakavala",
+          "song": "Clubitakki",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f6/5f/73/f65f7312-e96e-3cf2-9965-f5079e7620d0/mzaf_1711455476843616993.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b6562dc18aac4ea2edcd93431456de07d9f1b99788e43f7e9a4d4e10968f2ee5",
+          "playbackRate": 3
+        },
+        "metadataSha256": "07dae1d70c5b58e3029f3dfedb93d53721c5cb10fff3345b4bf006a568ac84c5",
+        "anchorRecordingId": "apple_music:1378045528",
+        "anchorArtistName": "Salakavala",
+        "anchorTrackName": "Catronaut"
+      }
+    },
+    {
+      "row": {
+        "style": "freeform",
+        "artist": "Salakavala",
+        "song": "Rusty Spacecraft",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f8/87/d9/f887d9db-5bc8-bc81-d2e8-ea6a17df5c07/mzaf_3749625642578360992.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/10/a6/d4/10a6d496-7298-2f66-75c4-96074e73d54a/9008798248742_cover.jpg/600x600bb.jpg",
+        "release_date": "2018-01-03",
+        "duration_sec": "441.081",
+        "artist_genre": "freeform",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/catronaut/1378045521?i=1378045528&uo=4",
+        "source_url": "https://music.apple.com/us/album/rusty-spacecraft/1378045521?i=1378045527&uo=4",
+        "recording_id": "apple_music:1378045527",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "freeform",
+        "artist": "Salakavala",
+        "song": "Rusty Spacecraft",
+        "recordingUrl": "https://music.apple.com/us/album/rusty-spacecraft/1378045521?i=1378045527&uo=4",
+        "recordingId": "apple_music:1378045527",
+        "provider": "apple_music",
+        "appleTrackId": "1378045527",
+        "releaseTitle": "Magic Carpet",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f8/87/d9/f887d9db-5bc8-bc81-d2e8-ea6a17df5c07/mzaf_3749625642578360992.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/catronaut/1378045521?i=1378045528&uo=4",
+        "evidenceLabel": "Magic Carpet",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1378045521",
+        "appleArtistId": "214876980",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/rusty-spacecraft/1378045521",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Salakavala"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:14.989Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f8/87/d9/f887d9db-5bc8-bc81-d2e8-ea6a17df5c07/mzaf_3749625642578360992.plus.aac.p.m4a",
+          "sha256": "a05d15969a46cecd9f5c07f56c27bb864e8323e1e02a4066ebe4e58d1e8494f3",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "be536bec06acedf47e29ff7dc9b781e47816ea473a389f5768efd6c17f5e79a6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.200378270004301,
+          "checkedAt": "2026-12-18T05:01:14.989Z",
+          "recordingId": "apple_music:1378045527",
+          "artist": "Salakavala",
+          "song": "Rusty Spacecraft",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f8/87/d9/f887d9db-5bc8-bc81-d2e8-ea6a17df5c07/mzaf_3749625642578360992.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2fac73ea1540b6aa0694353451e25f7c20b96b33e1f9dbd4a11f588c4bab4c89",
+          "playbackRate": 3
+        },
+        "metadataSha256": "07dae1d70c5b58e3029f3dfedb93d53721c5cb10fff3345b4bf006a568ac84c5",
+        "anchorRecordingId": "apple_music:1378045528",
+        "anchorArtistName": "Salakavala",
+        "anchorTrackName": "Catronaut"
+      }
+    },
+    {
+      "row": {
+        "style": "freeform",
+        "artist": "Salakavala",
+        "song": "Magic Carpet",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/45/53/ff/4553ffad-0b5e-dc7a-c2b8-df8a92503c7a/mzaf_1696021205507449646.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/10/a6/d4/10a6d496-7298-2f66-75c4-96074e73d54a/9008798248742_cover.jpg/600x600bb.jpg",
+        "release_date": "2018-01-03",
+        "duration_sec": "429.73",
+        "artist_genre": "freeform",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/catronaut/1378045521?i=1378045528&uo=4",
+        "source_url": "https://music.apple.com/us/album/magic-carpet/1378045521?i=1378045529&uo=4",
+        "recording_id": "apple_music:1378045529",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "freeform",
+        "artist": "Salakavala",
+        "song": "Magic Carpet",
+        "recordingUrl": "https://music.apple.com/us/album/magic-carpet/1378045521?i=1378045529&uo=4",
+        "recordingId": "apple_music:1378045529",
+        "provider": "apple_music",
+        "appleTrackId": "1378045529",
+        "releaseTitle": "Magic Carpet",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/45/53/ff/4553ffad-0b5e-dc7a-c2b8-df8a92503c7a/mzaf_1696021205507449646.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/catronaut/1378045521?i=1378045528&uo=4",
+        "evidenceLabel": "Magic Carpet",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1378045521",
+        "appleArtistId": "214876980",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/magic-carpet/1378045521",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Salakavala"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:15.844Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/45/53/ff/4553ffad-0b5e-dc7a-c2b8-df8a92503c7a/mzaf_1696021205507449646.plus.aac.p.m4a",
+          "sha256": "ea4f3d41b95a99f66763ece69e3b460f2a287e0e3632b54698f5e6b65fa84bd5",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "be536bec06acedf47e29ff7dc9b781e47816ea473a389f5768efd6c17f5e79a6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3547149990138467,
+          "checkedAt": "2026-12-18T05:05:15.844Z",
+          "recordingId": "apple_music:1378045529",
+          "artist": "Salakavala",
+          "song": "Magic Carpet",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/45/53/ff/4553ffad-0b5e-dc7a-c2b8-df8a92503c7a/mzaf_1696021205507449646.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c6ceac39a6912e71955f9c4766d0d65ac07519c6196820b33fa61cde83224fd1",
+          "playbackRate": 3
+        },
+        "metadataSha256": "07dae1d70c5b58e3029f3dfedb93d53721c5cb10fff3345b4bf006a568ac84c5",
+        "anchorRecordingId": "apple_music:1378045528",
+        "anchorArtistName": "Salakavala",
+        "anchorTrackName": "Catronaut"
+      }
+    },
+    {
+      "row": {
+        "style": "freeform",
+        "artist": "Salakavala",
+        "song": "Foggy Matter",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/af/ea/00/afea003f-0c1c-d083-405e-ad9a9fc08071/mzaf_3505535155134264543.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/10/a6/d4/10a6d496-7298-2f66-75c4-96074e73d54a/9008798248742_cover.jpg/600x600bb.jpg",
+        "release_date": "2018-01-03",
+        "duration_sec": "460.541",
+        "artist_genre": "freeform",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/catronaut/1378045521?i=1378045528&uo=4",
+        "source_url": "https://music.apple.com/us/album/foggy-matter/1378045521?i=1378045530&uo=4",
+        "recording_id": "apple_music:1378045530",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "freeform",
+        "artist": "Salakavala",
+        "song": "Foggy Matter",
+        "recordingUrl": "https://music.apple.com/us/album/foggy-matter/1378045521?i=1378045530&uo=4",
+        "recordingId": "apple_music:1378045530",
+        "provider": "apple_music",
+        "appleTrackId": "1378045530",
+        "releaseTitle": "Magic Carpet",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/af/ea/00/afea003f-0c1c-d083-405e-ad9a9fc08071/mzaf_3505535155134264543.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/catronaut/1378045521?i=1378045528&uo=4",
+        "evidenceLabel": "Magic Carpet",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1378045521",
+        "appleArtistId": "214876980",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/foggy-matter/1378045521",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Salakavala"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:09:02.721Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/af/ea/00/afea003f-0c1c-d083-405e-ad9a9fc08071/mzaf_3505535155134264543.plus.aac.p.m4a",
+          "sha256": "cbd681d91142801212f445a2d0140b0edbf215fe0a2e891f20ef64a04e91b2ca",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "be536bec06acedf47e29ff7dc9b781e47816ea473a389f5768efd6c17f5e79a6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.6464837319964647,
+          "checkedAt": "2026-12-18T05:09:02.721Z",
+          "recordingId": "apple_music:1378045530",
+          "artist": "Salakavala",
+          "song": "Foggy Matter",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/af/ea/00/afea003f-0c1c-d083-405e-ad9a9fc08071/mzaf_3505535155134264543.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e5781f9956ee2535679b796ff4d1fd37763af03e39147545777a8cdc0d4b9ba3",
+          "playbackRate": 3
+        },
+        "metadataSha256": "07dae1d70c5b58e3029f3dfedb93d53721c5cb10fff3345b4bf006a568ac84c5",
+        "anchorRecordingId": "apple_music:1378045528",
+        "anchorArtistName": "Salakavala",
+        "anchorTrackName": "Catronaut"
+      }
+    },
+    {
+      "row": {
+        "style": "freeform",
+        "artist": "Salakavala",
+        "song": "Unordinary Level",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b1/ed/ad/b1edad63-a20c-d06d-eb9e-42bdc706721f/mzaf_8546408351130749366.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/10/a6/d4/10a6d496-7298-2f66-75c4-96074e73d54a/9008798248742_cover.jpg/600x600bb.jpg",
+        "release_date": "2018-01-03",
+        "duration_sec": "428.108",
+        "artist_genre": "freeform",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/catronaut/1378045521?i=1378045528&uo=4",
+        "source_url": "https://music.apple.com/us/album/unordinary-level/1378045521?i=1378045531&uo=4",
+        "recording_id": "apple_music:1378045531",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "freeform",
+        "artist": "Salakavala",
+        "song": "Unordinary Level",
+        "recordingUrl": "https://music.apple.com/us/album/unordinary-level/1378045521?i=1378045531&uo=4",
+        "recordingId": "apple_music:1378045531",
+        "provider": "apple_music",
+        "appleTrackId": "1378045531",
+        "releaseTitle": "Magic Carpet",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b1/ed/ad/b1edad63-a20c-d06d-eb9e-42bdc706721f/mzaf_8546408351130749366.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/catronaut/1378045521?i=1378045528&uo=4",
+        "evidenceLabel": "Magic Carpet",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1378045521",
+        "appleArtistId": "214876980",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/unordinary-level/1378045521",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Salakavala"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:06.560Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b1/ed/ad/b1edad63-a20c-d06d-eb9e-42bdc706721f/mzaf_8546408351130749366.plus.aac.p.m4a",
+          "sha256": "e24e199494eff847652d19eeace43739e44b609a83dae27b90f4a3ac04ed7ec5",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "be536bec06acedf47e29ff7dc9b781e47816ea473a389f5768efd6c17f5e79a6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.609139547012138,
+          "checkedAt": "2026-12-18T05:13:06.560Z",
+          "recordingId": "apple_music:1378045531",
+          "artist": "Salakavala",
+          "song": "Unordinary Level",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b1/ed/ad/b1edad63-a20c-d06d-eb9e-42bdc706721f/mzaf_8546408351130749366.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5798e3f4242973ac29f41d6a4bee0f034321251029483b7e8eaa7f30ff346677",
+          "playbackRate": 3
+        },
+        "metadataSha256": "07dae1d70c5b58e3029f3dfedb93d53721c5cb10fff3345b4bf006a568ac84c5",
+        "anchorRecordingId": "apple_music:1378045528",
+        "anchorArtistName": "Salakavala",
+        "anchorTrackName": "Catronaut"
+      }
+    },
+    {
+      "row": {
+        "style": "freeform",
+        "artist": "Salakavala",
+        "song": "Hijacked Fridge",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a9/f6/08/a9f608b1-3fc5-e94e-0c36-5f729b5f784e/mzaf_7632393162906664299.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/10/a6/d4/10a6d496-7298-2f66-75c4-96074e73d54a/9008798248742_cover.jpg/600x600bb.jpg",
+        "release_date": "2018-01-03",
+        "duration_sec": "428.108",
+        "artist_genre": "freeform",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/catronaut/1378045521?i=1378045528&uo=4",
+        "source_url": "https://music.apple.com/us/album/hijacked-fridge/1378045521?i=1378045532&uo=4",
+        "recording_id": "apple_music:1378045532",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "freeform",
+        "artist": "Salakavala",
+        "song": "Hijacked Fridge",
+        "recordingUrl": "https://music.apple.com/us/album/hijacked-fridge/1378045521?i=1378045532&uo=4",
+        "recordingId": "apple_music:1378045532",
+        "provider": "apple_music",
+        "appleTrackId": "1378045532",
+        "releaseTitle": "Magic Carpet",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a9/f6/08/a9f608b1-3fc5-e94e-0c36-5f729b5f784e/mzaf_7632393162906664299.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/catronaut/1378045521?i=1378045528&uo=4",
+        "evidenceLabel": "Magic Carpet",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1378045521",
+        "appleArtistId": "214876980",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/hijacked-fridge/1378045521",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Salakavala"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:14:59.141Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a9/f6/08/a9f608b1-3fc5-e94e-0c36-5f729b5f784e/mzaf_7632393162906664299.plus.aac.p.m4a",
+          "sha256": "0dac04ea8013c1049ce61ec61d7981471600c587390fdf40950e64734929aa40",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "be536bec06acedf47e29ff7dc9b781e47816ea473a389f5768efd6c17f5e79a6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.162965036017743,
+          "checkedAt": "2026-12-18T05:14:59.141Z",
+          "recordingId": "apple_music:1378045532",
+          "artist": "Salakavala",
+          "song": "Hijacked Fridge",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a9/f6/08/a9f608b1-3fc5-e94e-0c36-5f729b5f784e/mzaf_7632393162906664299.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0849ad1cb0343dff7d29d58e65302c388423eac02c54384bfb527efd7d2a2b87",
+          "playbackRate": 3
+        },
+        "metadataSha256": "07dae1d70c5b58e3029f3dfedb93d53721c5cb10fff3345b4bf006a568ac84c5",
+        "anchorRecordingId": "apple_music:1378045528",
+        "anchorArtistName": "Salakavala",
+        "anchorTrackName": "Catronaut"
+      }
+    },
+    {
+      "row": {
+        "style": "freeform",
+        "artist": "Salakavala",
+        "song": "Far-Fetched",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/aa/20/92/aa2092c5-6023-3d05-23fd-82cbc54680c0/mzaf_1818990115986742491.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/10/a6/d4/10a6d496-7298-2f66-75c4-96074e73d54a/9008798248742_cover.jpg/600x600bb.jpg",
+        "release_date": "2018-01-03",
+        "duration_sec": "439.459",
+        "artist_genre": "freeform",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/catronaut/1378045521?i=1378045528&uo=4",
+        "source_url": "https://music.apple.com/us/album/far-fetched/1378045521?i=1378045533&uo=4",
+        "recording_id": "apple_music:1378045533",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "freeform",
+        "artist": "Salakavala",
+        "song": "Far-Fetched",
+        "recordingUrl": "https://music.apple.com/us/album/far-fetched/1378045521?i=1378045533&uo=4",
+        "recordingId": "apple_music:1378045533",
+        "provider": "apple_music",
+        "appleTrackId": "1378045533",
+        "releaseTitle": "Magic Carpet",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/aa/20/92/aa2092c5-6023-3d05-23fd-82cbc54680c0/mzaf_1818990115986742491.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/catronaut/1378045521?i=1378045528&uo=4",
+        "evidenceLabel": "Magic Carpet",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1378045521",
+        "appleArtistId": "214876980",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/far-fetched/1378045521",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Salakavala"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:16:28.700Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/aa/20/92/aa2092c5-6023-3d05-23fd-82cbc54680c0/mzaf_1818990115986742491.plus.aac.p.m4a",
+          "sha256": "d8bcca2f923d47a1f87d1eac8ed2bd620ea0c973f4a7e83a969e5679faad44a0",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "be536bec06acedf47e29ff7dc9b781e47816ea473a389f5768efd6c17f5e79a6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2202679119949784,
+          "checkedAt": "2026-12-18T05:16:28.700Z",
+          "recordingId": "apple_music:1378045533",
+          "artist": "Salakavala",
+          "song": "Far-Fetched",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/aa/20/92/aa2092c5-6023-3d05-23fd-82cbc54680c0/mzaf_1818990115986742491.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "73aad911acb0443853b83f2c2098a9a338b12f32535413814dcaf0e1ca7b16b7",
+          "playbackRate": 3
+        },
+        "metadataSha256": "07dae1d70c5b58e3029f3dfedb93d53721c5cb10fff3345b4bf006a568ac84c5",
+        "anchorRecordingId": "apple_music:1378045528",
+        "anchorArtistName": "Salakavala",
+        "anchorTrackName": "Catronaut"
+      }
+    },
+    {
+      "row": {
+        "style": "freeform",
+        "artist": "Salakavala",
+        "song": "Sauceror",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/41/6a/16/416a16aa-cd3c-01fd-5c0b-e9934618fa51/mzaf_2460909121338036134.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/10/a6/d4/10a6d496-7298-2f66-75c4-96074e73d54a/9008798248742_cover.jpg/600x600bb.jpg",
+        "release_date": "2018-01-03",
+        "duration_sec": "400.541",
+        "artist_genre": "freeform",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/catronaut/1378045521?i=1378045528&uo=4",
+        "source_url": "https://music.apple.com/us/album/sauceror/1378045521?i=1378045534&uo=4",
+        "recording_id": "apple_music:1378045534",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "freeform",
+        "artist": "Salakavala",
+        "song": "Sauceror",
+        "recordingUrl": "https://music.apple.com/us/album/sauceror/1378045521?i=1378045534&uo=4",
+        "recordingId": "apple_music:1378045534",
+        "provider": "apple_music",
+        "appleTrackId": "1378045534",
+        "releaseTitle": "Magic Carpet",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/41/6a/16/416a16aa-cd3c-01fd-5c0b-e9934618fa51/mzaf_2460909121338036134.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/catronaut/1378045521?i=1378045528&uo=4",
+        "evidenceLabel": "Magic Carpet",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1378045521",
+        "appleArtistId": "214876980",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/sauceror/1378045521",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Salakavala"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:18:01.579Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/41/6a/16/416a16aa-cd3c-01fd-5c0b-e9934618fa51/mzaf_2460909121338036134.plus.aac.p.m4a",
+          "sha256": "3a474bc40c2e0ad01049008ce23106b3554ca9b9675ed4fbfbe97399429a1f6e",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "be536bec06acedf47e29ff7dc9b781e47816ea473a389f5768efd6c17f5e79a6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.323676096995526,
+          "checkedAt": "2026-12-18T05:18:01.579Z",
+          "recordingId": "apple_music:1378045534",
+          "artist": "Salakavala",
+          "song": "Sauceror",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/41/6a/16/416a16aa-cd3c-01fd-5c0b-e9934618fa51/mzaf_2460909121338036134.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6894a6c8824def92b6205065cb314fc310de3ec3a86fb03501193b23ba0edb20",
+          "playbackRate": 3
+        },
+        "metadataSha256": "07dae1d70c5b58e3029f3dfedb93d53721c5cb10fff3345b4bf006a568ac84c5",
+        "anchorRecordingId": "apple_music:1378045528",
+        "anchorArtistName": "Salakavala",
+        "anchorTrackName": "Catronaut"
+      }
+    },
+    {
+      "row": {
+        "style": "freeform",
+        "artist": "Salakavala",
+        "song": "Early Picker",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/c4/3a/95/c43a95bb-eb41-926f-b904-be0148625823/mzaf_7128868507670087629.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/10/a6/d4/10a6d496-7298-2f66-75c4-96074e73d54a/9008798248742_cover.jpg/600x600bb.jpg",
+        "release_date": "2018-01-03",
+        "duration_sec": "432.973",
+        "artist_genre": "freeform",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/catronaut/1378045521?i=1378045528&uo=4",
+        "source_url": "https://music.apple.com/us/album/early-picker/1378045521?i=1378045535&uo=4",
+        "recording_id": "apple_music:1378045535",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "freeform",
+        "artist": "Salakavala",
+        "song": "Early Picker",
+        "recordingUrl": "https://music.apple.com/us/album/early-picker/1378045521?i=1378045535&uo=4",
+        "recordingId": "apple_music:1378045535",
+        "provider": "apple_music",
+        "appleTrackId": "1378045535",
+        "releaseTitle": "Magic Carpet",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/c4/3a/95/c43a95bb-eb41-926f-b904-be0148625823/mzaf_7128868507670087629.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/catronaut/1378045521?i=1378045528&uo=4",
+        "evidenceLabel": "Magic Carpet",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1378045521",
+        "appleArtistId": "214876980",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/early-picker/1378045521",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Salakavala"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:18:55.386Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/c4/3a/95/c43a95bb-eb41-926f-b904-be0148625823/mzaf_7128868507670087629.plus.aac.p.m4a",
+          "sha256": "59cdc872d5939fc9925e235bb0ec481f5aecbdc47497f2218df3de7570ee4b02",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "be536bec06acedf47e29ff7dc9b781e47816ea473a389f5768efd6c17f5e79a6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.194695030018255,
+          "checkedAt": "2026-12-18T05:18:55.386Z",
+          "recordingId": "apple_music:1378045535",
+          "artist": "Salakavala",
+          "song": "Early Picker",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/c4/3a/95/c43a95bb-eb41-926f-b904-be0148625823/mzaf_7128868507670087629.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3862784e8eedad6caa36183966eda8add7c844c1ff769978af490397f3bfe924",
+          "playbackRate": 3
+        },
+        "metadataSha256": "07dae1d70c5b58e3029f3dfedb93d53721c5cb10fff3345b4bf006a568ac84c5",
+        "anchorRecordingId": "apple_music:1378045528",
+        "anchorArtistName": "Salakavala",
+        "anchorTrackName": "Catronaut"
+      }
+    },
+    {
+      "row": {
+        "style": "freeform",
+        "artist": "Igor Swamp",
+        "song": "Ancient Oarswomen",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/b7/6c/ab/b76cab88-1b3b-4f99-ff5c-3cdf86ebfc4a/mzaf_4597982608889793315.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/ef/63/27/ef63271e-b227-7c19-2873-2f065aa9d43c/9008798267996_cover.jpg/600x600bb.jpg",
+        "release_date": "2018-09-27",
+        "duration_sec": "525.405",
+        "artist_genre": "freeform",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/attack-from-far-east/1437629120?i=1437629133&uo=4",
+        "source_url": "https://music.apple.com/us/album/ancient-oarswomen/1437629120?i=1437629126&uo=4",
+        "recording_id": "apple_music:1437629126",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "freeform",
+        "artist": "Igor Swamp",
+        "song": "Ancient Oarswomen",
+        "recordingUrl": "https://music.apple.com/us/album/ancient-oarswomen/1437629120?i=1437629126&uo=4",
+        "recordingId": "apple_music:1437629126",
+        "provider": "apple_music",
+        "appleTrackId": "1437629126",
+        "releaseTitle": "Akrabadabra",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/b7/6c/ab/b76cab88-1b3b-4f99-ff5c-3cdf86ebfc4a/mzaf_4597982608889793315.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/attack-from-far-east/1437629120?i=1437629133&uo=4",
+        "evidenceLabel": "Akrabadabra",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1437629120",
+        "appleArtistId": "272944694",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/ancient-oarswomen/1437629120",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Igor Swamp"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:05.029Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/b7/6c/ab/b76cab88-1b3b-4f99-ff5c-3cdf86ebfc4a/mzaf_4597982608889793315.plus.aac.p.m4a",
+          "sha256": "20429b15c3b98f64bd2113db3c4b447d5b464e285270b76cbfdc0f2503298ffe",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3bef6789b3cbffef9803f33e3ff6fa7d449fd443013fef88978b52acdc4c3e8e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.150314086994276,
+          "checkedAt": "2026-12-18T05:05:05.029Z",
+          "recordingId": "apple_music:1437629126",
+          "artist": "Igor Swamp",
+          "song": "Ancient Oarswomen",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/b7/6c/ab/b76cab88-1b3b-4f99-ff5c-3cdf86ebfc4a/mzaf_4597982608889793315.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6f7de23fa0b60c3dacc7bd77d2e066598bb51fa29ed161368e2745357af67fda",
+          "playbackRate": 3
+        },
+        "metadataSha256": "6be84ba2a27d289d774510046ffe2f1c4f31ceb62945d1dbe05171c3c21daf9d",
+        "anchorRecordingId": "apple_music:1437629133",
+        "anchorArtistName": "Igor Swamp",
+        "anchorTrackName": "Attack From Far East"
+      }
+    },
+    {
+      "row": {
+        "style": "freeform",
+        "artist": "Igor Swamp",
+        "song": "Gluhwein Tourist",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/51/de/90/51de9096-ad9e-6b22-5be4-a0951eca70bc/mzaf_4573611615146231598.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/ef/63/27/ef63271e-b227-7c19-2873-2f065aa9d43c/9008798267996_cover.jpg/600x600bb.jpg",
+        "release_date": "2018-09-27",
+        "duration_sec": "491.03",
+        "artist_genre": "freeform",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/attack-from-far-east/1437629120?i=1437629133&uo=4",
+        "source_url": "https://music.apple.com/us/album/gluhwein-tourist/1437629120?i=1437629127&uo=4",
+        "recording_id": "apple_music:1437629127",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "freeform",
+        "artist": "Igor Swamp",
+        "song": "Gluhwein Tourist",
+        "recordingUrl": "https://music.apple.com/us/album/gluhwein-tourist/1437629120?i=1437629127&uo=4",
+        "recordingId": "apple_music:1437629127",
+        "provider": "apple_music",
+        "appleTrackId": "1437629127",
+        "releaseTitle": "Akrabadabra",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/51/de/90/51de9096-ad9e-6b22-5be4-a0951eca70bc/mzaf_4573611615146231598.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/attack-from-far-east/1437629120?i=1437629133&uo=4",
+        "evidenceLabel": "Akrabadabra",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1437629120",
+        "appleArtistId": "272944694",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/gluhwein-tourist/1437629120",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Igor Swamp"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:08:41.408Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/51/de/90/51de9096-ad9e-6b22-5be4-a0951eca70bc/mzaf_4573611615146231598.plus.aac.p.m4a",
+          "sha256": "690031db7995673b2bbf54371b091047624176f5764454517bd5603df022a816",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3bef6789b3cbffef9803f33e3ff6fa7d449fd443013fef88978b52acdc4c3e8e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3155638980036097,
+          "checkedAt": "2026-12-18T05:08:41.408Z",
+          "recordingId": "apple_music:1437629127",
+          "artist": "Igor Swamp",
+          "song": "Gluhwein Tourist",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/51/de/90/51de9096-ad9e-6b22-5be4-a0951eca70bc/mzaf_4573611615146231598.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c40c052b903bac7138c724ddfb07b7f607816a83b78128d1e2e3bc8c03208d3a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "6be84ba2a27d289d774510046ffe2f1c4f31ceb62945d1dbe05171c3c21daf9d",
+        "anchorRecordingId": "apple_music:1437629133",
+        "anchorArtistName": "Igor Swamp",
+        "anchorTrackName": "Attack From Far East"
+      }
+    },
+    {
+      "row": {
+        "style": "freeform",
+        "artist": "Igor Swamp",
+        "song": "Hygge B3000",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/79/b7/f1/79b7f123-861d-2f70-e9a0-293d1060aec9/mzaf_4121780695334226732.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/ef/63/27/ef63271e-b227-7c19-2873-2f065aa9d43c/9008798267996_cover.jpg/600x600bb.jpg",
+        "release_date": "2018-09-27",
+        "duration_sec": "437.838",
+        "artist_genre": "freeform",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/attack-from-far-east/1437629120?i=1437629133&uo=4",
+        "source_url": "https://music.apple.com/us/album/hygge-b3000/1437629120?i=1437629130&uo=4",
+        "recording_id": "apple_music:1437629130",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "freeform",
+        "artist": "Igor Swamp",
+        "song": "Hygge B3000",
+        "recordingUrl": "https://music.apple.com/us/album/hygge-b3000/1437629120?i=1437629130&uo=4",
+        "recordingId": "apple_music:1437629130",
+        "provider": "apple_music",
+        "appleTrackId": "1437629130",
+        "releaseTitle": "Akrabadabra",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/79/b7/f1/79b7f123-861d-2f70-e9a0-293d1060aec9/mzaf_4121780695334226732.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/attack-from-far-east/1437629120?i=1437629133&uo=4",
+        "evidenceLabel": "Akrabadabra",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1437629120",
+        "appleArtistId": "272944694",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/hygge-b3000/1437629120",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Igor Swamp"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:18:52.936Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/79/b7/f1/79b7f123-861d-2f70-e9a0-293d1060aec9/mzaf_4121780695334226732.plus.aac.p.m4a",
+          "sha256": "09610c276eface88acb2f436e12de831c56222ca6ec8f95658da5ac90bd67d0f",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3bef6789b3cbffef9803f33e3ff6fa7d449fd443013fef88978b52acdc4c3e8e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.264683052000707,
+          "checkedAt": "2026-12-18T05:18:52.936Z",
+          "recordingId": "apple_music:1437629130",
+          "artist": "Igor Swamp",
+          "song": "Hygge B3000",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/79/b7/f1/79b7f123-861d-2f70-e9a0-293d1060aec9/mzaf_4121780695334226732.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6cfcf94945e33a953544128898a12dc22bc94fcad174062611ea64fb241ddfc1",
+          "playbackRate": 3
+        },
+        "metadataSha256": "6be84ba2a27d289d774510046ffe2f1c4f31ceb62945d1dbe05171c3c21daf9d",
+        "anchorRecordingId": "apple_music:1437629133",
+        "anchorArtistName": "Igor Swamp",
+        "anchorTrackName": "Attack From Far East"
+      }
+    },
+    {
+      "row": {
+        "style": "freeform",
+        "artist": "Igor Swamp",
+        "song": "Scrolling",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/53/61/17/53611723-87f7-4a21-067b-047157571b7e/mzaf_8198490301184867870.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/ef/63/27/ef63271e-b227-7c19-2873-2f065aa9d43c/9008798267996_cover.jpg/600x600bb.jpg",
+        "release_date": "2018-09-27",
+        "duration_sec": "536.757",
+        "artist_genre": "freeform",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/attack-from-far-east/1437629120?i=1437629133&uo=4",
+        "source_url": "https://music.apple.com/us/album/scrolling/1437629120?i=1437629135&uo=4",
+        "recording_id": "apple_music:1437629135",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "freeform",
+        "artist": "Igor Swamp",
+        "song": "Scrolling",
+        "recordingUrl": "https://music.apple.com/us/album/scrolling/1437629120?i=1437629135&uo=4",
+        "recordingId": "apple_music:1437629135",
+        "provider": "apple_music",
+        "appleTrackId": "1437629135",
+        "releaseTitle": "Akrabadabra",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/53/61/17/53611723-87f7-4a21-067b-047157571b7e/mzaf_8198490301184867870.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/attack-from-far-east/1437629120?i=1437629133&uo=4",
+        "evidenceLabel": "Akrabadabra",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1437629120",
+        "appleArtistId": "272944694",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/scrolling/1437629120",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Igor Swamp"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:33:32.688Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/53/61/17/53611723-87f7-4a21-067b-047157571b7e/mzaf_8198490301184867870.plus.aac.p.m4a",
+          "sha256": "877ff200fa03ba83fb18c2c64d763084560475be0f897d57eb4bb3fbbfd3728c",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3bef6789b3cbffef9803f33e3ff6fa7d449fd443013fef88978b52acdc4c3e8e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.296238983995714,
+          "checkedAt": "2026-12-18T04:33:32.688Z",
+          "recordingId": "apple_music:1437629135",
+          "artist": "Igor Swamp",
+          "song": "Scrolling",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/53/61/17/53611723-87f7-4a21-067b-047157571b7e/mzaf_8198490301184867870.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "64bc8633a44556c262a37ab69f733fbdc633d7f3e9d0087a565049bcd488efee",
+          "playbackRate": 3
+        },
+        "metadataSha256": "6be84ba2a27d289d774510046ffe2f1c4f31ceb62945d1dbe05171c3c21daf9d",
+        "anchorRecordingId": "apple_music:1437629133",
+        "anchorArtistName": "Igor Swamp",
+        "anchorTrackName": "Attack From Far East"
+      }
+    },
+    {
+      "row": {
+        "style": "freeform",
+        "artist": "Igor Swamp",
+        "song": "Becken Boden Trainer",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/7c/9d/76/7c9d761e-2541-a335-d09d-57b94ac19fed/mzaf_1836866360952560269.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/ef/63/27/ef63271e-b227-7c19-2873-2f065aa9d43c/9008798267996_cover.jpg/600x600bb.jpg",
+        "release_date": "2018-09-27",
+        "duration_sec": "569.189",
+        "artist_genre": "freeform",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/attack-from-far-east/1437629120?i=1437629133&uo=4",
+        "source_url": "https://music.apple.com/us/album/becken-boden-trainer/1437629120?i=1437629136&uo=4",
+        "recording_id": "apple_music:1437629136",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "freeform",
+        "artist": "Igor Swamp",
+        "song": "Becken Boden Trainer",
+        "recordingUrl": "https://music.apple.com/us/album/becken-boden-trainer/1437629120?i=1437629136&uo=4",
+        "recordingId": "apple_music:1437629136",
+        "provider": "apple_music",
+        "appleTrackId": "1437629136",
+        "releaseTitle": "Akrabadabra",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/7c/9d/76/7c9d761e-2541-a335-d09d-57b94ac19fed/mzaf_1836866360952560269.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/attack-from-far-east/1437629120?i=1437629133&uo=4",
+        "evidenceLabel": "Akrabadabra",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1437629120",
+        "appleArtistId": "272944694",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/becken-boden-trainer/1437629120",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Igor Swamp"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:04.180Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/7c/9d/76/7c9d761e-2541-a335-d09d-57b94ac19fed/mzaf_1836866360952560269.plus.aac.p.m4a",
+          "sha256": "a83b0e92a26af01e7b33bd6516322c4280d1a4e5741e60738aff3fe0eda86b49",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3bef6789b3cbffef9803f33e3ff6fa7d449fd443013fef88978b52acdc4c3e8e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1933695670275504,
+          "checkedAt": "2026-12-18T05:01:04.180Z",
+          "recordingId": "apple_music:1437629136",
+          "artist": "Igor Swamp",
+          "song": "Becken Boden Trainer",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/7c/9d/76/7c9d761e-2541-a335-d09d-57b94ac19fed/mzaf_1836866360952560269.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d4bcdc708434089c8f7b44108e4b1a32d004fe6c56b34a2688dd5cb56d1ee975",
+          "playbackRate": 3
+        },
+        "metadataSha256": "6be84ba2a27d289d774510046ffe2f1c4f31ceb62945d1dbe05171c3c21daf9d",
+        "anchorRecordingId": "apple_music:1437629133",
+        "anchorArtistName": "Igor Swamp",
+        "anchorTrackName": "Attack From Far East"
+      }
+    },
+    {
+      "row": {
+        "style": "freeform",
+        "artist": "Igor Swamp",
+        "song": "Tuuppa Tupaan",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/75/70/de/7570de4d-a76f-d1f5-fabe-e821742f4d2b/mzaf_4312567612807421485.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/ef/63/27/ef63271e-b227-7c19-2873-2f065aa9d43c/9008798267996_cover.jpg/600x600bb.jpg",
+        "release_date": "2018-09-27",
+        "duration_sec": "353.514",
+        "artist_genre": "freeform",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/attack-from-far-east/1437629120?i=1437629133&uo=4",
+        "source_url": "https://music.apple.com/us/album/tuuppa-tupaan/1437629120?i=1437629137&uo=4",
+        "recording_id": "apple_music:1437629137",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "freeform",
+        "artist": "Igor Swamp",
+        "song": "Tuuppa Tupaan",
+        "recordingUrl": "https://music.apple.com/us/album/tuuppa-tupaan/1437629120?i=1437629137&uo=4",
+        "recordingId": "apple_music:1437629137",
+        "provider": "apple_music",
+        "appleTrackId": "1437629137",
+        "releaseTitle": "Akrabadabra",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/75/70/de/7570de4d-a76f-d1f5-fabe-e821742f4d2b/mzaf_4312567612807421485.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/attack-from-far-east/1437629120?i=1437629133&uo=4",
+        "evidenceLabel": "Akrabadabra",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1437629120",
+        "appleArtistId": "272944694",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/tuuppa-tupaan/1437629120",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Igor Swamp"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:12:59.079Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/75/70/de/7570de4d-a76f-d1f5-fabe-e821742f4d2b/mzaf_4312567612807421485.plus.aac.p.m4a",
+          "sha256": "f593251cc029d4c438fd6c21bdd0151d063dc6252595302eece5c8a7733b0e05",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3bef6789b3cbffef9803f33e3ff6fa7d449fd443013fef88978b52acdc4c3e8e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.339519368020852,
+          "checkedAt": "2026-12-18T05:12:59.079Z",
+          "recordingId": "apple_music:1437629137",
+          "artist": "Igor Swamp",
+          "song": "Tuuppa Tupaan",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/75/70/de/7570de4d-a76f-d1f5-fabe-e821742f4d2b/mzaf_4312567612807421485.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "18162fd15dee7f48442a356bf9f130039f83ac99269ece9e2645fc91f30ebfc1",
+          "playbackRate": 3
+        },
+        "metadataSha256": "6be84ba2a27d289d774510046ffe2f1c4f31ceb62945d1dbe05171c3c21daf9d",
+        "anchorRecordingId": "apple_music:1437629133",
+        "anchorArtistName": "Igor Swamp",
+        "anchorTrackName": "Attack From Far East"
+      }
+    },
+    {
+      "row": {
+        "style": "freeform",
+        "artist": "Igor Swamp",
+        "song": "Elphi's Pipes",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/df/78/df/df78df05-266b-9cb8-50db-c52d3989b9ec/mzaf_7339752758639238094.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/ef/63/27/ef63271e-b227-7c19-2873-2f065aa9d43c/9008798267996_cover.jpg/600x600bb.jpg",
+        "release_date": "2018-09-27",
+        "duration_sec": "544.865",
+        "artist_genre": "freeform",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/attack-from-far-east/1437629120?i=1437629133&uo=4",
+        "source_url": "https://music.apple.com/us/album/elphis-pipes/1437629120?i=1437629138&uo=4",
+        "recording_id": "apple_music:1437629138",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "freeform",
+        "artist": "Igor Swamp",
+        "song": "Elphi's Pipes",
+        "recordingUrl": "https://music.apple.com/us/album/elphis-pipes/1437629120?i=1437629138&uo=4",
+        "recordingId": "apple_music:1437629138",
+        "provider": "apple_music",
+        "appleTrackId": "1437629138",
+        "releaseTitle": "Akrabadabra",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/df/78/df/df78df05-266b-9cb8-50db-c52d3989b9ec/mzaf_7339752758639238094.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/attack-from-far-east/1437629120?i=1437629133&uo=4",
+        "evidenceLabel": "Akrabadabra",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1437629120",
+        "appleArtistId": "272944694",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/elphis-pipes/1437629120",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Igor Swamp"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:14:50.943Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/df/78/df/df78df05-266b-9cb8-50db-c52d3989b9ec/mzaf_7339752758639238094.plus.aac.p.m4a",
+          "sha256": "c6e06dcfde75637da64172d362f91562f1d4a98ea3e3cb0e2e8ea3040d32fdc9",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3bef6789b3cbffef9803f33e3ff6fa7d449fd443013fef88978b52acdc4c3e8e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.154150008018728,
+          "checkedAt": "2026-12-18T05:14:50.943Z",
+          "recordingId": "apple_music:1437629138",
+          "artist": "Igor Swamp",
+          "song": "Elphi's Pipes",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/df/78/df/df78df05-266b-9cb8-50db-c52d3989b9ec/mzaf_7339752758639238094.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "219bd7468c00d6bdb8436fbdb9cca62b37e22dcabba2fb4be82a0ae500063488",
+          "playbackRate": 3
+        },
+        "metadataSha256": "6be84ba2a27d289d774510046ffe2f1c4f31ceb62945d1dbe05171c3c21daf9d",
+        "anchorRecordingId": "apple_music:1437629133",
+        "anchorArtistName": "Igor Swamp",
+        "anchorTrackName": "Attack From Far East"
+      }
+    },
+    {
+      "row": {
+        "style": "freeform",
+        "artist": "Igor Swamp",
+        "song": "Nevai Sector",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/9b/f1/53/9bf153f6-c4ed-4140-fa08-2cdd3f6f0272/mzaf_8843815970030196481.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/ef/63/27/ef63271e-b227-7c19-2873-2f065aa9d43c/9008798267996_cover.jpg/600x600bb.jpg",
+        "release_date": "2018-09-27",
+        "duration_sec": "460.541",
+        "artist_genre": "freeform",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/attack-from-far-east/1437629120?i=1437629133&uo=4",
+        "source_url": "https://music.apple.com/us/album/nevai-sector/1437629120?i=1437629139&uo=4",
+        "recording_id": "apple_music:1437629139",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "freeform",
+        "artist": "Igor Swamp",
+        "song": "Nevai Sector",
+        "recordingUrl": "https://music.apple.com/us/album/nevai-sector/1437629120?i=1437629139&uo=4",
+        "recordingId": "apple_music:1437629139",
+        "provider": "apple_music",
+        "appleTrackId": "1437629139",
+        "releaseTitle": "Akrabadabra",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/9b/f1/53/9bf153f6-c4ed-4140-fa08-2cdd3f6f0272/mzaf_8843815970030196481.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/attack-from-far-east/1437629120?i=1437629133&uo=4",
+        "evidenceLabel": "Akrabadabra",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1437629120",
+        "appleArtistId": "272944694",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/nevai-sector/1437629120",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Igor Swamp"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:16:24.210Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/9b/f1/53/9bf153f6-c4ed-4140-fa08-2cdd3f6f0272/mzaf_8843815970030196481.plus.aac.p.m4a",
+          "sha256": "1fbfcfcb894cbdc9f5e8869938af357c14f6c1eee74c65c4c535aa3251ff76b4",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3bef6789b3cbffef9803f33e3ff6fa7d449fd443013fef88978b52acdc4c3e8e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3455693559851856,
+          "checkedAt": "2026-12-18T05:16:24.210Z",
+          "recordingId": "apple_music:1437629139",
+          "artist": "Igor Swamp",
+          "song": "Nevai Sector",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/9b/f1/53/9bf153f6-c4ed-4140-fa08-2cdd3f6f0272/mzaf_8843815970030196481.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "147506235543ddc7139c4932af51d549478632d9da88d58c1904ac59d5a3bb03",
+          "playbackRate": 3
+        },
+        "metadataSha256": "6be84ba2a27d289d774510046ffe2f1c4f31ceb62945d1dbe05171c3c21daf9d",
+        "anchorRecordingId": "apple_music:1437629133",
+        "anchorArtistName": "Igor Swamp",
+        "anchorTrackName": "Attack From Far East"
+      }
+    },
+    {
+      "row": {
+        "style": "freeform",
+        "artist": "Igor Swamp",
+        "song": "Ryuuguu No Tsukai",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/0c/a0/89/0ca08925-27f6-739b-ff36-17cdebbcf441/mzaf_5321211877827126717.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/ef/63/27/ef63271e-b227-7c19-2873-2f065aa9d43c/9008798267996_cover.jpg/600x600bb.jpg",
+        "release_date": "2018-09-27",
+        "duration_sec": "408.649",
+        "artist_genre": "freeform",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/attack-from-far-east/1437629120?i=1437629133&uo=4",
+        "source_url": "https://music.apple.com/us/album/ryuuguu-no-tsukai/1437629120?i=1437629140&uo=4",
+        "recording_id": "apple_music:1437629140",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "freeform",
+        "artist": "Igor Swamp",
+        "song": "Ryuuguu No Tsukai",
+        "recordingUrl": "https://music.apple.com/us/album/ryuuguu-no-tsukai/1437629120?i=1437629140&uo=4",
+        "recordingId": "apple_music:1437629140",
+        "provider": "apple_music",
+        "appleTrackId": "1437629140",
+        "releaseTitle": "Akrabadabra",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/0c/a0/89/0ca08925-27f6-739b-ff36-17cdebbcf441/mzaf_5321211877827126717.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/attack-from-far-east/1437629120?i=1437629133&uo=4",
+        "evidenceLabel": "Akrabadabra",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1437629120",
+        "appleArtistId": "272944694",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/ryuuguu-no-tsukai/1437629120",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Igor Swamp"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:17:55.783Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/0c/a0/89/0ca08925-27f6-739b-ff36-17cdebbcf441/mzaf_5321211877827126717.plus.aac.p.m4a",
+          "sha256": "9249dd1b12737dd1e2be6ce98d6f1accc1db704d1c0a557b2b924a9a333e8425",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3bef6789b3cbffef9803f33e3ff6fa7d449fd443013fef88978b52acdc4c3e8e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.131130735007418,
+          "checkedAt": "2026-12-18T05:17:55.783Z",
+          "recordingId": "apple_music:1437629140",
+          "artist": "Igor Swamp",
+          "song": "Ryuuguu No Tsukai",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/0c/a0/89/0ca08925-27f6-739b-ff36-17cdebbcf441/mzaf_5321211877827126717.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "eaeeabf0839d70b7a14fa06203490308f4dfb80b34e83be3a668f99dce04cc90",
+          "playbackRate": 3
+        },
+        "metadataSha256": "6be84ba2a27d289d774510046ffe2f1c4f31ceb62945d1dbe05171c3c21daf9d",
+        "anchorRecordingId": "apple_music:1437629133",
+        "anchorArtistName": "Igor Swamp",
+        "anchorTrackName": "Attack From Far East"
+      }
+    },
+    {
+      "row": {
+        "style": "freeform",
+        "artist": "Hongos Longos",
+        "song": "Sabedoria da Incerteza",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/dd/02/18/dd0218a2-5c7a-f46d-6744-790682ae4beb/mzaf_13409692086038216349.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/b9/ff/5f/b9ff5fcc-ab74-24fa-2108-e5f64f78a1e5/cover.jpg/600x600bb.jpg",
+        "release_date": "2019-06-03",
+        "duration_sec": "505.127",
+        "artist_genre": "freeform",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/musica-psytrance-brasilera/1464185994?i=1464186152&uo=4",
+        "source_url": "https://music.apple.com/gb/album/sabedoria-da-incerteza/1464185994?i=1464186146&uo=4",
+        "recording_id": "apple_music:1464186146",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "freeform",
+        "artist": "Hongos Longos",
+        "song": "Sabedoria da Incerteza",
+        "recordingUrl": "https://music.apple.com/gb/album/sabedoria-da-incerteza/1464185994?i=1464186146&uo=4",
+        "recordingId": "apple_music:1464186146",
+        "provider": "apple_music",
+        "appleTrackId": "1464186146",
+        "releaseTitle": "Fungos e Progresso",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/dd/02/18/dd0218a2-5c7a-f46d-6744-790682ae4beb/mzaf_13409692086038216349.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/musica-psytrance-brasilera/1464185994?i=1464186152&uo=4",
+        "evidenceLabel": "Fungos e Progresso",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1464185994",
+        "appleArtistId": "1380117099",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/sabedoria-da-incerteza/1464185994",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Hongos Longos"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:33:53.488Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/dd/02/18/dd0218a2-5c7a-f46d-6744-790682ae4beb/mzaf_13409692086038216349.plus.aac.p.m4a",
+          "sha256": "816b03de698fcdeee97905faf96454dd07d2814def1fb511a52d4ba485de9c83",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6514be974527489d1ae5fced029e591568e3c187a1fb2d54a460a56770819ff1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2782500810008632,
+          "checkedAt": "2026-12-18T04:33:53.488Z",
+          "recordingId": "apple_music:1464186146",
+          "artist": "Hongos Longos",
+          "song": "Sabedoria da Incerteza",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/dd/02/18/dd0218a2-5c7a-f46d-6744-790682ae4beb/mzaf_13409692086038216349.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "fc2153a20952801306fe069761c09650047ae0120c348abe708c80a1808b1309",
+          "playbackRate": 3
+        },
+        "metadataSha256": "1020a0d3115719ebbcaa7dd8320f0de09bdc4a57ced97c5ede4a908671a8bd00",
+        "anchorRecordingId": "apple_music:1464186152",
+        "anchorArtistName": "Hongos Longos",
+        "anchorTrackName": "Musica Psytrance Brasilera"
+      }
+    },
+    {
+      "row": {
+        "style": "freeform",
+        "artist": "Hongos Longos",
+        "song": "Cultivo de Naves Espaciais Pt2",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/47/ab/94/47ab94d6-0a5f-3b74-2cbb-6efb6f8761c3/mzaf_9061668815452637608.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/b9/ff/5f/b9ff5fcc-ab74-24fa-2108-e5f64f78a1e5/cover.jpg/600x600bb.jpg",
+        "release_date": "2019-06-03",
+        "duration_sec": "490.313",
+        "artist_genre": "freeform",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/musica-psytrance-brasilera/1464185994?i=1464186152&uo=4",
+        "source_url": "https://music.apple.com/gb/album/cultivo-de-naves-espaciais-pt2/1464185994?i=1464186148&uo=4",
+        "recording_id": "apple_music:1464186148",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "freeform",
+        "artist": "Hongos Longos",
+        "song": "Cultivo de Naves Espaciais Pt2",
+        "recordingUrl": "https://music.apple.com/gb/album/cultivo-de-naves-espaciais-pt2/1464185994?i=1464186148&uo=4",
+        "recordingId": "apple_music:1464186148",
+        "provider": "apple_music",
+        "appleTrackId": "1464186148",
+        "releaseTitle": "Fungos e Progresso",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/47/ab/94/47ab94d6-0a5f-3b74-2cbb-6efb6f8761c3/mzaf_9061668815452637608.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/musica-psytrance-brasilera/1464185994?i=1464186152&uo=4",
+        "evidenceLabel": "Fungos e Progresso",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1464185994",
+        "appleArtistId": "1380117099",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/cultivo-de-naves-espaciais-pt2/1464185994",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Hongos Longos"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:06.459Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/47/ab/94/47ab94d6-0a5f-3b74-2cbb-6efb6f8761c3/mzaf_9061668815452637608.plus.aac.p.m4a",
+          "sha256": "08be90dcac31c8d858c292e04bae11f4ca99a22e9c4a57b38e250f38dba44993",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6514be974527489d1ae5fced029e591568e3c187a1fb2d54a460a56770819ff1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2005449640283214,
+          "checkedAt": "2026-12-18T05:01:06.459Z",
+          "recordingId": "apple_music:1464186148",
+          "artist": "Hongos Longos",
+          "song": "Cultivo de Naves Espaciais Pt2",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/47/ab/94/47ab94d6-0a5f-3b74-2cbb-6efb6f8761c3/mzaf_9061668815452637608.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f08f6c994c34386963a92a7d53b837bd68e8f471e5ad095bb7ad2156891b9826",
+          "playbackRate": 3
+        },
+        "metadataSha256": "1020a0d3115719ebbcaa7dd8320f0de09bdc4a57ced97c5ede4a908671a8bd00",
+        "anchorRecordingId": "apple_music:1464186152",
+        "anchorArtistName": "Hongos Longos",
+        "anchorTrackName": "Musica Psytrance Brasilera"
+      }
+    },
+    {
+      "row": {
+        "style": "freeform",
+        "artist": "Hongos Longos",
+        "song": "Virose Osbourne",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/67/96/77/67967717-e8f2-a833-7586-308d1dfb298b/mzaf_14248665765968790580.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/b9/ff/5f/b9ff5fcc-ab74-24fa-2108-e5f64f78a1e5/cover.jpg/600x600bb.jpg",
+        "release_date": "2019-06-03",
+        "duration_sec": "528.997",
+        "artist_genre": "freeform",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/musica-psytrance-brasilera/1464185994?i=1464186152&uo=4",
+        "source_url": "https://music.apple.com/gb/album/virose-osbourne/1464185994?i=1464186149&uo=4",
+        "recording_id": "apple_music:1464186149",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "freeform",
+        "artist": "Hongos Longos",
+        "song": "Virose Osbourne",
+        "recordingUrl": "https://music.apple.com/gb/album/virose-osbourne/1464185994?i=1464186149&uo=4",
+        "recordingId": "apple_music:1464186149",
+        "provider": "apple_music",
+        "appleTrackId": "1464186149",
+        "releaseTitle": "Fungos e Progresso",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/67/96/77/67967717-e8f2-a833-7586-308d1dfb298b/mzaf_14248665765968790580.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/musica-psytrance-brasilera/1464185994?i=1464186152&uo=4",
+        "evidenceLabel": "Fungos e Progresso",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1464185994",
+        "appleArtistId": "1380117099",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/virose-osbourne/1464185994",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Hongos Longos"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:07.577Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/67/96/77/67967717-e8f2-a833-7586-308d1dfb298b/mzaf_14248665765968790580.plus.aac.p.m4a",
+          "sha256": "3185eac8791f8126520c43068cfa6628819737f5c5de21660633d2336bb8f7a2",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6514be974527489d1ae5fced029e591568e3c187a1fb2d54a460a56770819ff1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.404515054971821,
+          "checkedAt": "2026-12-18T05:05:07.577Z",
+          "recordingId": "apple_music:1464186149",
+          "artist": "Hongos Longos",
+          "song": "Virose Osbourne",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/67/96/77/67967717-e8f2-a833-7586-308d1dfb298b/mzaf_14248665765968790580.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ff225ec009815e2384fe092215ce3070964a0d6a080a8645a1c34c6304c72e44",
+          "playbackRate": 3
+        },
+        "metadataSha256": "1020a0d3115719ebbcaa7dd8320f0de09bdc4a57ced97c5ede4a908671a8bd00",
+        "anchorRecordingId": "apple_music:1464186152",
+        "anchorArtistName": "Hongos Longos",
+        "anchorTrackName": "Musica Psytrance Brasilera"
+      }
+    },
+    {
+      "row": {
+        "style": "freeform",
+        "artist": "Hongos Longos",
+        "song": "Chikitta",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/6d/7f/6c/6d7f6ca7-c665-8da1-734c-d01799871715/mzaf_695203113274265719.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/b9/ff/5f/b9ff5fcc-ab74-24fa-2108-e5f64f78a1e5/cover.jpg/600x600bb.jpg",
+        "release_date": "2019-06-03",
+        "duration_sec": "431.195",
+        "artist_genre": "freeform",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/musica-psytrance-brasilera/1464185994?i=1464186152&uo=4",
+        "source_url": "https://music.apple.com/gb/album/chikitta/1464185994?i=1464186151&uo=4",
+        "recording_id": "apple_music:1464186151",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "freeform",
+        "artist": "Hongos Longos",
+        "song": "Chikitta",
+        "recordingUrl": "https://music.apple.com/gb/album/chikitta/1464185994?i=1464186151&uo=4",
+        "recordingId": "apple_music:1464186151",
+        "provider": "apple_music",
+        "appleTrackId": "1464186151",
+        "releaseTitle": "Fungos e Progresso",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/6d/7f/6c/6d7f6ca7-c665-8da1-734c-d01799871715/mzaf_695203113274265719.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/musica-psytrance-brasilera/1464185994?i=1464186152&uo=4",
+        "evidenceLabel": "Fungos e Progresso",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1464185994",
+        "appleArtistId": "1380117099",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/chikitta/1464185994",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Hongos Longos"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:08:47.756Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/6d/7f/6c/6d7f6ca7-c665-8da1-734c-d01799871715/mzaf_695203113274265719.plus.aac.p.m4a",
+          "sha256": "acea74d8f0014b74b2cc1591a58788fa2d31828ef63cfacd534ac93d1e05c8d4",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6514be974527489d1ae5fced029e591568e3c187a1fb2d54a460a56770819ff1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.10962730100308,
+          "checkedAt": "2026-12-18T05:08:47.756Z",
+          "recordingId": "apple_music:1464186151",
+          "artist": "Hongos Longos",
+          "song": "Chikitta",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/6d/7f/6c/6d7f6ca7-c665-8da1-734c-d01799871715/mzaf_695203113274265719.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a82c28567951983c39bfd9cf52a436d3b070917b8f7d6c2fd6e1279d962637f8",
+          "playbackRate": 3
+        },
+        "metadataSha256": "1020a0d3115719ebbcaa7dd8320f0de09bdc4a57ced97c5ede4a908671a8bd00",
+        "anchorRecordingId": "apple_music:1464186152",
+        "anchorArtistName": "Hongos Longos",
+        "anchorTrackName": "Musica Psytrance Brasilera"
+      }
+    },
+    {
+      "row": {
+        "style": "freeform",
+        "artist": "Hongos Longos",
+        "song": "V de Vipassana",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/aa/eb/69/aaeb69d4-cc91-b0ce-c7ff-9b974420a7eb/mzaf_7080833510138327730.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/b9/ff/5f/b9ff5fcc-ab74-24fa-2108-e5f64f78a1e5/cover.jpg/600x600bb.jpg",
+        "release_date": "2019-06-03",
+        "duration_sec": "455.475",
+        "artist_genre": "freeform",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/musica-psytrance-brasilera/1464185994?i=1464186152&uo=4",
+        "source_url": "https://music.apple.com/gb/album/v-de-vipassana/1464185994?i=1464186153&uo=4",
+        "recording_id": "apple_music:1464186153",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "freeform",
+        "artist": "Hongos Longos",
+        "song": "V de Vipassana",
+        "recordingUrl": "https://music.apple.com/gb/album/v-de-vipassana/1464185994?i=1464186153&uo=4",
+        "recordingId": "apple_music:1464186153",
+        "provider": "apple_music",
+        "appleTrackId": "1464186153",
+        "releaseTitle": "Fungos e Progresso",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/aa/eb/69/aaeb69d4-cc91-b0ce-c7ff-9b974420a7eb/mzaf_7080833510138327730.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/musica-psytrance-brasilera/1464185994?i=1464186152&uo=4",
+        "evidenceLabel": "Fungos e Progresso",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1464185994",
+        "appleArtistId": "1380117099",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/v-de-vipassana/1464185994",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Hongos Longos"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:12:59.557Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/aa/eb/69/aaeb69d4-cc91-b0ce-c7ff-9b974420a7eb/mzaf_7080833510138327730.plus.aac.p.m4a",
+          "sha256": "1f8f6a8f0214729d5e3a7ba4a3383adf565c427f26d69255dc44753a5c7bd941",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6514be974527489d1ae5fced029e591568e3c187a1fb2d54a460a56770819ff1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.333791021022305,
+          "checkedAt": "2026-12-18T05:12:59.557Z",
+          "recordingId": "apple_music:1464186153",
+          "artist": "Hongos Longos",
+          "song": "V de Vipassana",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/aa/eb/69/aaeb69d4-cc91-b0ce-c7ff-9b974420a7eb/mzaf_7080833510138327730.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6e0102712d8aa7ebcc201ca1f0289c6c39fb0483553bc53ff7d00337ed2635a2",
+          "playbackRate": 3
+        },
+        "metadataSha256": "1020a0d3115719ebbcaa7dd8320f0de09bdc4a57ced97c5ede4a908671a8bd00",
+        "anchorRecordingId": "apple_music:1464186152",
+        "anchorArtistName": "Hongos Longos",
+        "anchorTrackName": "Musica Psytrance Brasilera"
+      }
+    },
+    {
+      "row": {
+        "style": "freeform",
+        "artist": "KIWA",
+        "song": "Human Behavior",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/d4/3a/e9/d43ae912-5f98-f4d7-30b9-d247fbafb0cc/mzaf_8471977984279680240.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/9b/71/04/9b71040d-102d-4026-6819-7204d743e7df/artwork.jpg/600x600bb.jpg",
+        "release_date": "2020-03-26",
+        "duration_sec": "253.227",
+        "artist_genre": "freeform",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/sleepless-feat-vihtahousu/1510443002?i=1510443005&uo=4",
+        "source_url": "https://music.apple.com/us/album/human-behavior/1510443002?i=1510443007&uo=4",
+        "recording_id": "apple_music:1510443007",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "freeform",
+        "artist": "KIWA",
+        "song": "Human Behavior",
+        "recordingUrl": "https://music.apple.com/us/album/human-behavior/1510443002?i=1510443007&uo=4",
+        "recordingId": "apple_music:1510443007",
+        "provider": "apple_music",
+        "appleTrackId": "1510443007",
+        "releaseTitle": "Ikaros EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/d4/3a/e9/d43ae912-5f98-f4d7-30b9-d247fbafb0cc/mzaf_8471977984279680240.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/sleepless-feat-vihtahousu/1510443002?i=1510443005&uo=4",
+        "evidenceLabel": "Ikaros EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1510443002",
+        "appleArtistId": "14327680",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/human-behavior/1510443002",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "KIWA"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:34:41.268Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/d4/3a/e9/d43ae912-5f98-f4d7-30b9-d247fbafb0cc/mzaf_8471977984279680240.plus.aac.p.m4a",
+          "sha256": "1a47d4399dc041270a395606194dc1d6f3f89b39d7c06c2400d0a420670502fb",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "fecc5f55912cb570bfbc34289cd7a70312be81bac4508938c2ded60d84b7bcaf",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.181122203030874,
+          "checkedAt": "2026-12-18T04:34:41.268Z",
+          "recordingId": "apple_music:1510443007",
+          "artist": "KIWA",
+          "song": "Human Behavior",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/d4/3a/e9/d43ae912-5f98-f4d7-30b9-d247fbafb0cc/mzaf_8471977984279680240.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "bd13ccbccb06fd0aecc33c32798f5a9db1a8b4256a9f561f3c0204fcf2883f58",
+          "playbackRate": 3
+        },
+        "metadataSha256": "36fff676bc00dfd851d7bc8c6eed067a613af6bc7ad4a62494e273ad65e87c3d",
+        "anchorRecordingId": "apple_music:1510443005",
+        "anchorArtistName": "KIWA",
+        "anchorTrackName": "Sleepless (feat. Vihtahousu)"
+      }
+    },
+    {
+      "row": {
+        "style": "freeform",
+        "artist": "Igor Swamp",
+        "song": "Hafen Hertz",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/1f/30/a7/1f30a7a8-6cd8-ffdb-c535-ec5237b53a92/mzaf_1022059380501064165.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/6f/e3/2c/6fe32cc4-2fe4-5032-7d4e-0efc438daa74/9008798339501_cover.jpg/600x600bb.jpg",
+        "release_date": "2020-08-02",
+        "duration_sec": "541.622",
+        "artist_genre": "freeform",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/positive-dark-machine/1524838818?i=1524838826&uo=4",
+        "source_url": "https://music.apple.com/us/album/hafen-hertz/1524838818?i=1524838819&uo=4",
+        "recording_id": "apple_music:1524838819",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "freeform",
+        "artist": "Igor Swamp",
+        "song": "Hafen Hertz",
+        "recordingUrl": "https://music.apple.com/us/album/hafen-hertz/1524838818?i=1524838819&uo=4",
+        "recordingId": "apple_music:1524838819",
+        "provider": "apple_music",
+        "appleTrackId": "1524838819",
+        "releaseTitle": "Hafen Hertz",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/1f/30/a7/1f30a7a8-6cd8-ffdb-c535-ec5237b53a92/mzaf_1022059380501064165.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/positive-dark-machine/1524838818?i=1524838826&uo=4",
+        "evidenceLabel": "Hafen Hertz",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1524838818",
+        "appleArtistId": "272944694",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/hafen-hertz/1524838818",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Igor Swamp"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:19:42.316Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/1f/30/a7/1f30a7a8-6cd8-ffdb-c535-ec5237b53a92/mzaf_1022059380501064165.plus.aac.p.m4a",
+          "sha256": "c85f886a9761f25341a2e5d883f92e43ccc2b44ba70bcd2a4c49f2752ba977e3",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "06ce04593ad85cf02f70c2736abfe7f62028085255858f509ee6b3ad057ae80b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2727218420157898,
+          "checkedAt": "2026-12-18T05:19:42.316Z",
+          "recordingId": "apple_music:1524838819",
+          "artist": "Igor Swamp",
+          "song": "Hafen Hertz",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/1f/30/a7/1f30a7a8-6cd8-ffdb-c535-ec5237b53a92/mzaf_1022059380501064165.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8bf16eb5a1008b33d1c42ddd5539d82234b31cfdc6f91dd33015298c95b9b6b8",
+          "playbackRate": 3
+        },
+        "metadataSha256": "6be84ba2a27d289d774510046ffe2f1c4f31ceb62945d1dbe05171c3c21daf9d",
+        "anchorRecordingId": "apple_music:1524838826",
+        "anchorArtistName": "Igor Swamp",
+        "anchorTrackName": "Positive Dark Machine"
+      }
+    },
+    {
+      "row": {
+        "style": "freeform",
+        "artist": "Puoskari",
+        "song": "Far from Home",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/fe/d8/42/fed8427b-0556-1434-0938-86c7268c3ae2/mzaf_2710731893878110068.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/82/a2/0b/82a20b20-39fc-0e20-f8e9-9c1fe03341dd/9366977745292_cover.jpg/600x600bb.jpg",
+        "release_date": "2009-05-28",
+        "duration_sec": "478.76",
+        "artist_genre": "freeform",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/intelligent-msungu/1716388784?i=1716388971&uo=4",
+        "source_url": "https://music.apple.com/us/album/far-from-home/1716388784?i=1716388969&uo=4",
+        "recording_id": "apple_music:1716388969",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "freeform",
+        "artist": "Puoskari",
+        "song": "Far from Home",
+        "recordingUrl": "https://music.apple.com/us/album/far-from-home/1716388784?i=1716388969&uo=4",
+        "recordingId": "apple_music:1716388969",
+        "provider": "apple_music",
+        "appleTrackId": "1716388969",
+        "releaseTitle": "No Tone Unstirred",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/fe/d8/42/fed8427b-0556-1434-0938-86c7268c3ae2/mzaf_2710731893878110068.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/intelligent-msungu/1716388784?i=1716388971&uo=4",
+        "evidenceLabel": "No Tone Unstirred",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1716388784",
+        "appleArtistId": "342574796",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/far-from-home/1716388784",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Puoskari"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:35:16.848Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/fe/d8/42/fed8427b-0556-1434-0938-86c7268c3ae2/mzaf_2710731893878110068.plus.aac.p.m4a",
+          "sha256": "db6adca36cb29d9f72be0311d32a1fd63fc208a666ebf36bba23d197b2bfef8e",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.007528,
+            "pcmBytes": 5297424
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "94105bb0fefa451106a419ba92e5c51590e5a5931ae7f6df7ee4032771f59d12",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1334731710035792,
+          "checkedAt": "2026-12-18T04:35:16.848Z",
+          "recordingId": "apple_music:1716388969",
+          "artist": "Puoskari",
+          "song": "Far from Home",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/fe/d8/42/fed8427b-0556-1434-0938-86c7268c3ae2/mzaf_2710731893878110068.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a60bba6d975974c9e36273c42166fdc19bd0a7d292b91c1d855b365c92cba653",
+          "playbackRate": 3
+        },
+        "metadataSha256": "c94f85c90b7a765da102d18e9378a3680294bc7b64a592395b90b7f0289d7516",
+        "anchorRecordingId": "apple_music:1716388971",
+        "anchorArtistName": "Puoskari",
+        "anchorTrackName": "Intelligent Msungu"
       }
     }
   ],

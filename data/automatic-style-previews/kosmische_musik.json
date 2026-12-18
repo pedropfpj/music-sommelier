@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "kosmische_musik",
-  "checkedAt": "2026-12-18T03:18:13.399Z",
+  "checkedAt": "2026-12-18T05:12:21.831Z",
   "records": [
     {
       "row": {
@@ -1570,6 +1570,186 @@
           "receiptSha256": "b3584d6d13a5aeb5f63c9d393bfc59d4d063a2dea8d732199acb3577ed76471e"
         },
         "metadataSha256": "f47fd23411e770d121dbacf8acf4eb0196ec688bad6e70213c9f43e19659522f"
+      }
+    },
+    {
+      "row": {
+        "style": "kosmische_musik",
+        "artist": "Adelbert Von Deyen",
+        "song": "Time Machine",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/c4/c8/b1/c4c8b169-1372-f461-adde-825d633d45b1/mzaf_480699529258201673.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/10/6a/ee/106aeeeb-4159-08fb-b392-4431c4c5161b/4015698649017.jpg/600x600bb.jpg",
+        "release_date": "2023-06-16",
+        "duration_sec": "298.36",
+        "artist_genre": "kosmische musik",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/time-machine/1677274159",
+        "source_url": "https://music.apple.com/us/album/time-machine/1677274159?i=1677274413&uo=4",
+        "recording_id": "apple_music:1677274413",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "kosmische_musik",
+        "artist": "Adelbert Von Deyen",
+        "song": "Time Machine",
+        "recordingUrl": "https://music.apple.com/us/album/time-machine/1677274159?i=1677274413&uo=4",
+        "recordingId": "apple_music:1677274413",
+        "provider": "apple_music",
+        "appleTrackId": "1677274413",
+        "releaseTitle": "Silberland, Vol. 2 - The Driving Side of Kosmische Musik 1974-1984",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/c4/c8/b1/c4c8b169-1372-f461-adde-825d633d45b1/mzaf_480699529258201673.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/time-machine/1677274159",
+        "evidenceLabel": "Apple Music · Silberland, Vol. 2 - The Driving Side of Kosmische Musik 1974-1984",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1677274159",
+        "appleArtistId": "193755566",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/time-machine/1677274159",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Adelbert Von Deyen"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:12:21.831Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/c4/c8/b1/c4c8b169-1372-f461-adde-825d633d45b1/mzaf_480699529258201673.plus.aac.p.m4a",
+          "sha256": "3716e65d2dc7fff0b7537a1fa2b26ad42224f882e2657999e70c227e6b766f95",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f008c0290ce803fd9bec85c2b6094973f367b9ddb2c752dca3698b3067b2d2c5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3063037769862538,
+          "checkedAt": "2026-12-18T05:12:21.831Z",
+          "recordingId": "apple_music:1677274413",
+          "artist": "Adelbert Von Deyen",
+          "song": "Time Machine",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/c4/c8/b1/c4c8b169-1372-f461-adde-825d633d45b1/mzaf_480699529258201673.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5c390c52811caced02b22ebb9760ffa330d54f2cf59b5cb40c9316de12b869bc",
+          "playbackRate": 3
+        },
+        "metadataSha256": "4ee631e2902929c2d09c9f54a8ead115c3cad9dfe43bd0f7786393ae43a53c73"
+      }
+    },
+    {
+      "row": {
+        "style": "kosmische_musik",
+        "artist": "ObukhovAUDIO",
+        "song": "Sequence in the Silver Key",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/76/7f/3d/767f3dff-c0a0-27e8-a7fd-4e0287d09459/mzaf_11366417700383625136.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f2/5a/b6/f25ab6c9-e941-4722-3fd0-08057f60093d/artwork.jpg/600x600bb.jpg",
+        "release_date": "2025-06-28",
+        "duration_sec": "404.791",
+        "artist_genre": "kosmische musik",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/sequence-in-the-silver-key/1823485509",
+        "source_url": "https://music.apple.com/us/album/sequence-in-the-silver-key/1823485509?i=1823485510&uo=4",
+        "recording_id": "apple_music:1823485510",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "kosmische_musik",
+        "artist": "ObukhovAUDIO",
+        "song": "Sequence in the Silver Key",
+        "recordingUrl": "https://music.apple.com/us/album/sequence-in-the-silver-key/1823485509?i=1823485510&uo=4",
+        "recordingId": "apple_music:1823485510",
+        "provider": "apple_music",
+        "appleTrackId": "1823485510",
+        "releaseTitle": "Kosmische Musik",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/76/7f/3d/767f3dff-c0a0-27e8-a7fd-4e0287d09459/mzaf_11366417700383625136.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/sequence-in-the-silver-key/1823485509",
+        "evidenceLabel": "Apple Music · Kosmische Musik",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1823485509",
+        "appleArtistId": "1598442565",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/sequence-in-the-silver-key/1823485509",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "ObukhovAUDIO"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:12:15.870Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/76/7f/3d/767f3dff-c0a0-27e8-a7fd-4e0287d09459/mzaf_11366417700383625136.plus.aac.p.m4a",
+          "sha256": "eadf53560158fbee4745042280931e18ee6ddc3db6e1cbf7c5ae899365d574df",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "99e0ef830edf70fce16b4faf3dfef92c3bfd81f5a1369bc64448ed67d757da39",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3494241630132295,
+          "checkedAt": "2026-12-18T05:12:15.870Z",
+          "recordingId": "apple_music:1823485510",
+          "artist": "ObukhovAUDIO",
+          "song": "Sequence in the Silver Key",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/76/7f/3d/767f3dff-c0a0-27e8-a7fd-4e0287d09459/mzaf_11366417700383625136.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "dc9a358ce61d8a12462ea26bdc48b9dbb3687609dab96ce34f72e08c5dc01896",
+          "playbackRate": 3
+        },
+        "metadataSha256": "4ee631e2902929c2d09c9f54a8ead115c3cad9dfe43bd0f7786393ae43a53c73"
       }
     }
   ],

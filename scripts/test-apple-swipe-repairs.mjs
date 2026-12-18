@@ -109,7 +109,7 @@ test('all published bindings have verified provider URLs and preserve the bundle
     .filter(file => file.endsWith('.json')).map(file => 'automatic-style-previews/' + file);
   const added = new Set([...packs, 'batida-reviewed-recordings.json']
     .flatMap(file => JSON.parse(text(file)).varietyCheck?.addedIds || []));
-  const previousCatalog = new Set(), releaseIds = new Set();
+  const previousCatalog = new Set(), releaseIds = new Set(), depthIds = new Set();
   const newDepth = new Set(packs.flatMap(file => JSON.parse(text(file)).records
     .filter(({proof}) => proof.requiredTags.includes('automatic_variety_20261217'))
     .map(({row}) => row.recording_id)));
@@ -123,6 +123,12 @@ test('all published bindings have verified provider URLs and preserve the bundle
       const title = token(track.artist) + '::' + token(track.song);
       expanded.add(title);
       const tags = track.source_tags?.split(';') || [];
+      if (tags.includes('automatic_variety_20261218b') || tags.includes('rock_editorial_20261218b')) {
+        assert.ok(!tags.includes('apple_swipe_audio_verified'));
+        assert.ok(track.recording_id && !depthIds.has(track.recording_id), track.recording_id);
+        depthIds.add(track.recording_id);
+        continue;
+      }
       if (tags.includes('automatic_variety_20261218') || tags.includes('rock_editorial_20261218')) {
         assert.ok(!tags.includes('apple_swipe_audio_verified'));
         assert.ok(track.recording_id && !releaseIds.has(track.recording_id), track.recording_id);
@@ -161,6 +167,8 @@ test('all published bindings have verified provider URLs and preserve the bundle
   assert.equal(prior.size, 12995);
   assert.equal(previousCatalog.size, 14242);
   assert.equal(releaseIds.size, 1587);
-  assert.equal(expanded.size, previousCatalog.size + releaseIds.size);
+  assert.equal(depthIds.size, 3642);
+  for (const id of depthIds) assert.ok(!releaseIds.has(id), id);
+  assert.equal(expanded.size, previousCatalog.size + releaseIds.size + depthIds.size);
   assert.equal(manifest.catalogSummary.titleCount, expanded.size);
 });

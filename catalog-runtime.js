@@ -2,7 +2,7 @@
   "use strict";
 
   const BASE_PATH = "data/runtime-catalog-v1";
-  const VERSION = "20261218discovery47";
+  const VERSION = "20261218depth48";
   const REQUEST_TIMEOUT_MS = 6000;
   let manifestPromise = null;
   let corePromise = null;

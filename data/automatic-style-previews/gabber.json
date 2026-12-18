@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "gabber",
-  "checkedAt": "2026-12-18T03:31:29.190Z",
+  "checkedAt": "2026-12-18T05:19:45.112Z",
   "records": [
     {
       "row": {
@@ -2707,6 +2707,3746 @@
           "muted": true,
           "extraPlayCalls": 0,
           "receiptSha256": "e6976adceb8f590505a8a7c81428110c559526d0024db6b8b6384a909f326d26"
+        },
+        "metadataSha256": "0cd8c46c6e390923e938e8937f26d8798079acbe2e5d2e4ff189d083efcd06e8",
+        "anchorRecordingId": "apple_music:740509782",
+        "anchorArtistName": "Ophidian",
+        "anchorTrackName": "The Rain"
+      }
+    },
+    {
+      "row": {
+        "style": "gabber",
+        "artist": "DJ Mad Dog",
+        "song": "Here Comes the Madness",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1a/72/1d/1a721d03-1ae5-3682-9846-69c59996b501/mzaf_8765047045972311897.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/21/85/ee/2185eeb5-a52a-1983-5cd2-f4afef0aec91/mzm.fadgxoax.png/600x600bb.jpg",
+        "release_date": "2015-10-27",
+        "duration_sec": "196.429",
+        "artist_genre": "gabber",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/br/album/rewind-tih/1052590713?i=1052591149&uo=4",
+        "source_url": "https://music.apple.com/us/album/here-comes-the-madness/1052590713?i=1052591050&uo=4",
+        "recording_id": "apple_music:1052591050",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "gabber",
+        "artist": "DJ Mad Dog",
+        "song": "Here Comes the Madness",
+        "recordingUrl": "https://music.apple.com/us/album/here-comes-the-madness/1052590713?i=1052591050&uo=4",
+        "recordingId": "apple_music:1052591050",
+        "provider": "apple_music",
+        "appleTrackId": "1052591050",
+        "releaseTitle": "#Traxtorm20y",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1a/72/1d/1a721d03-1ae5-3682-9846-69c59996b501/mzaf_8765047045972311897.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/br/album/rewind-tih/1052590713?i=1052591149&uo=4",
+        "evidenceLabel": "#Traxtorm20y",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1052590713",
+        "appleArtistId": "285886900",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/here-comes-the-madness/1052590713",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Mad Dog"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:31.064Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1a/72/1d/1a721d03-1ae5-3682-9846-69c59996b501/mzaf_8765047045972311897.plus.aac.p.m4a",
+          "sha256": "acc191ef0851eea398928364463ca212bae2fc534307e749e0fe047e08e4f291",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "461d817cab243f6960eae86e07bfb2a84d829b630af66ce42ca4fc364579d853",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3866347490272224,
+          "checkedAt": "2026-12-18T05:13:31.064Z",
+          "recordingId": "apple_music:1052591050",
+          "artist": "DJ Mad Dog",
+          "song": "Here Comes the Madness",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1a/72/1d/1a721d03-1ae5-3682-9846-69c59996b501/mzaf_8765047045972311897.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "cceb8d7ed3a7d22201b00ae8b90badf12fbd3eb91cade4eecdce091cc6a1ec36",
+          "playbackRate": 3
+        },
+        "metadataSha256": "e1cb406981c2765865440718d7e194eb3b6003500720c6d5b5b67bab7336a1c5",
+        "anchorRecordingId": "apple_music:1052591149",
+        "anchorArtistName": "DJ Mad Dog",
+        "anchorTrackName": "Rewind #TiH"
+      }
+    },
+    {
+      "row": {
+        "style": "gabber",
+        "artist": "DJ Mad Dog",
+        "song": "Dangerous",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/87/35/af/8735af28-46f3-bad6-a6ed-f41b958bcba7/mzaf_10752436604232796405.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/21/85/ee/2185eeb5-a52a-1983-5cd2-f4afef0aec91/mzm.fadgxoax.png/600x600bb.jpg",
+        "release_date": "2015-10-27",
+        "duration_sec": "218.239",
+        "artist_genre": "gabber",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/br/album/rewind-tih/1052590713?i=1052591149&uo=4",
+        "source_url": "https://music.apple.com/br/album/dangerous/1052590713?i=1052591115&uo=4",
+        "recording_id": "apple_music:1052591115",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "gabber",
+        "artist": "DJ Mad Dog",
+        "song": "Dangerous",
+        "recordingUrl": "https://music.apple.com/br/album/dangerous/1052590713?i=1052591115&uo=4",
+        "recordingId": "apple_music:1052591115",
+        "provider": "apple_music",
+        "appleTrackId": "1052591115",
+        "releaseTitle": "#Traxtorm20y",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/87/35/af/8735af28-46f3-bad6-a6ed-f41b958bcba7/mzaf_10752436604232796405.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/br/album/rewind-tih/1052590713?i=1052591149&uo=4",
+        "evidenceLabel": "#Traxtorm20y",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1052590713",
+        "appleArtistId": "285886900",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/br/album/dangerous/1052590713",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Mad Dog"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:15:16.147Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/87/35/af/8735af28-46f3-bad6-a6ed-f41b958bcba7/mzaf_10752436604232796405.plus.aac.p.m4a",
+          "sha256": "081511d091cb7c46bc1fe5e602a3c216224d651e8ac33f026bf32992c4eea54d",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "461d817cab243f6960eae86e07bfb2a84d829b630af66ce42ca4fc364579d853",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2580597229929014,
+          "checkedAt": "2026-12-18T05:15:16.147Z",
+          "recordingId": "apple_music:1052591115",
+          "artist": "DJ Mad Dog",
+          "song": "Dangerous",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/87/35/af/8735af28-46f3-bad6-a6ed-f41b958bcba7/mzaf_10752436604232796405.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2b439ebb9c2b6eebca1ed51f2d077b0b64860286df97187d2ba1fd132c519a0d",
+          "playbackRate": 3
+        },
+        "metadataSha256": "28abe614a1f3adb908dc4d431eea11849c61ab0853c40f5927323dd8280a12f4",
+        "anchorRecordingId": "apple_music:1052591149",
+        "anchorArtistName": "DJ Mad Dog",
+        "anchorTrackName": "Rewind #TiH"
+      }
+    },
+    {
+      "row": {
+        "style": "gabber",
+        "artist": "Art of Fighters",
+        "song": "Keep On Rocking #Tih",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e1/40/a0/e140a00c-78f8-0ada-a0f9-9b24b37cbb26/mzaf_14177838294480130909.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/76/98/6c/76986c32-e831-11dd-7f64-75708722acae/8033148257502.png/600x600bb.jpg",
+        "release_date": "2014-07-23",
+        "duration_sec": "176.0",
+        "artist_genre": "gabber",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/nirvana-of-noise-official-dominator-anthem-2011/1064601046?i=1064601183&uo=4",
+        "source_url": "https://music.apple.com/gb/album/keep-on-rocking-tih/1064601046?i=1064601173&uo=4",
+        "recording_id": "apple_music:1064601173",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "gabber",
+        "artist": "Art of Fighters",
+        "song": "Keep On Rocking #Tih",
+        "recordingUrl": "https://music.apple.com/gb/album/keep-on-rocking-tih/1064601046?i=1064601173&uo=4",
+        "recordingId": "apple_music:1064601173",
+        "provider": "apple_music",
+        "appleTrackId": "1064601173",
+        "releaseTitle": "Still Fighting - 15 Years of Art of Fighters Hardcore",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e1/40/a0/e140a00c-78f8-0ada-a0f9-9b24b37cbb26/mzaf_14177838294480130909.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/nirvana-of-noise-official-dominator-anthem-2011/1064601046?i=1064601183&uo=4",
+        "evidenceLabel": "Still Fighting - 15 Years of Art of Fighters Hardcore",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1064601046",
+        "appleArtistId": "258432521",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/keep-on-rocking-tih/1064601046",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Art of Fighters"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:02:00.305Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e1/40/a0/e140a00c-78f8-0ada-a0f9-9b24b37cbb26/mzaf_14177838294480130909.plus.aac.p.m4a",
+          "sha256": "91f8a41eca02b6c91f62f30f5b3957fe6bd9eed8f1b549a756310446881fa955",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "61e1a19234822cdfb3c05e1a947e1fb4fb5497e9c9cd815d99cce70705b7008b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2091190180143516,
+          "checkedAt": "2026-12-18T05:02:00.305Z",
+          "recordingId": "apple_music:1064601173",
+          "artist": "Art of Fighters",
+          "song": "Keep On Rocking #Tih",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e1/40/a0/e140a00c-78f8-0ada-a0f9-9b24b37cbb26/mzaf_14177838294480130909.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7b0dcdf189fc25874366e29430450aff7efd2f4afb9255ca91dc9af5304b7972",
+          "playbackRate": 3
+        },
+        "metadataSha256": "4ba7042ccaae68d36c707ab58ff3bd4548240c5fc86a78839c40528447d557e8",
+        "anchorRecordingId": "apple_music:1064601183",
+        "anchorArtistName": "Art of Fighters",
+        "anchorTrackName": "Nirvana of noise (Official Dominator Anthem 2011)"
+      }
+    },
+    {
+      "row": {
+        "style": "gabber",
+        "artist": "Art of Fighters",
+        "song": "Toxic Hotel",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b5/87/62/b5876233-44d1-906b-8222-c9dba6363e29/mzaf_14928726394412893548.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/76/98/6c/76986c32-e831-11dd-7f64-75708722acae/8033148257502.png/600x600bb.jpg",
+        "release_date": "2015-12-07",
+        "duration_sec": "181.029",
+        "artist_genre": "gabber",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/nirvana-of-noise-official-dominator-anthem-2011/1064601046?i=1064601183&uo=4",
+        "source_url": "https://music.apple.com/gb/album/toxic-hotel/1064601046?i=1064601181&uo=4",
+        "recording_id": "apple_music:1064601181",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "gabber",
+        "artist": "Art of Fighters",
+        "song": "Toxic Hotel",
+        "recordingUrl": "https://music.apple.com/gb/album/toxic-hotel/1064601046?i=1064601181&uo=4",
+        "recordingId": "apple_music:1064601181",
+        "provider": "apple_music",
+        "appleTrackId": "1064601181",
+        "releaseTitle": "Still Fighting - 15 Years of Art of Fighters Hardcore",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b5/87/62/b5876233-44d1-906b-8222-c9dba6363e29/mzaf_14928726394412893548.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/nirvana-of-noise-official-dominator-anthem-2011/1064601046?i=1064601183&uo=4",
+        "evidenceLabel": "Still Fighting - 15 Years of Art of Fighters Hardcore",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1064601046",
+        "appleArtistId": "258432521",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/toxic-hotel/1064601046",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Art of Fighters"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:06:09.558Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b5/87/62/b5876233-44d1-906b-8222-c9dba6363e29/mzaf_14928726394412893548.plus.aac.p.m4a",
+          "sha256": "3f93be2874cb66abcdd8ca56976df0f4327404067372a9ba4e4a995c6101fe7d",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.007982,
+            "pcmBytes": 10586816
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "61e1a19234822cdfb3c05e1a947e1fb4fb5497e9c9cd815d99cce70705b7008b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.338484380978028,
+          "checkedAt": "2026-12-18T05:06:09.558Z",
+          "recordingId": "apple_music:1064601181",
+          "artist": "Art of Fighters",
+          "song": "Toxic Hotel",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b5/87/62/b5876233-44d1-906b-8222-c9dba6363e29/mzaf_14928726394412893548.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5813c2b32786a82b683d4401acd47a3e9d59910ea3f4aebbca0af7a033042c4d",
+          "playbackRate": 3
+        },
+        "metadataSha256": "4ba7042ccaae68d36c707ab58ff3bd4548240c5fc86a78839c40528447d557e8",
+        "anchorRecordingId": "apple_music:1064601183",
+        "anchorArtistName": "Art of Fighters",
+        "anchorTrackName": "Nirvana of noise (Official Dominator Anthem 2011)"
+      }
+    },
+    {
+      "row": {
+        "style": "gabber",
+        "artist": "Art of Fighters",
+        "song": "Oh My Sun",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/98/52/13/9852135d-e70c-971e-0f46-d7783969ceed/mzaf_8504216626766803008.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/76/98/6c/76986c32-e831-11dd-7f64-75708722acae/8033148257502.png/600x600bb.jpg",
+        "release_date": "2011-06-03",
+        "duration_sec": "220.294",
+        "artist_genre": "gabber",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/nirvana-of-noise-official-dominator-anthem-2011/1064601046?i=1064601183&uo=4",
+        "source_url": "https://music.apple.com/gb/album/oh-my-sun/1064601046?i=1064601322&uo=4",
+        "recording_id": "apple_music:1064601322",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "gabber",
+        "artist": "Art of Fighters",
+        "song": "Oh My Sun",
+        "recordingUrl": "https://music.apple.com/gb/album/oh-my-sun/1064601046?i=1064601322&uo=4",
+        "recordingId": "apple_music:1064601322",
+        "provider": "apple_music",
+        "appleTrackId": "1064601322",
+        "releaseTitle": "Still Fighting - 15 Years of Art of Fighters Hardcore",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/98/52/13/9852135d-e70c-971e-0f46-d7783969ceed/mzaf_8504216626766803008.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/nirvana-of-noise-official-dominator-anthem-2011/1064601046?i=1064601183&uo=4",
+        "evidenceLabel": "Still Fighting - 15 Years of Art of Fighters Hardcore",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1064601046",
+        "appleArtistId": "258432521",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/oh-my-sun/1064601046",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Art of Fighters"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:15:17.264Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/98/52/13/9852135d-e70c-971e-0f46-d7783969ceed/mzaf_8504216626766803008.plus.aac.p.m4a",
+          "sha256": "d86b9c51dae0a523b5903791fefaaa8459404dc66b579451a8407b2f87929040",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000726,
+            "pcmBytes": 10584256
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "61e1a19234822cdfb3c05e1a947e1fb4fb5497e9c9cd815d99cce70705b7008b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2777545750139017,
+          "checkedAt": "2026-12-18T05:15:17.264Z",
+          "recordingId": "apple_music:1064601322",
+          "artist": "Art of Fighters",
+          "song": "Oh My Sun",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/98/52/13/9852135d-e70c-971e-0f46-d7783969ceed/mzaf_8504216626766803008.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d6a82d956b7bf27a734a6c3610661d6ad80dfc7ec446d14315f9b40c17b4a249",
+          "playbackRate": 3
+        },
+        "metadataSha256": "4ba7042ccaae68d36c707ab58ff3bd4548240c5fc86a78839c40528447d557e8",
+        "anchorRecordingId": "apple_music:1064601183",
+        "anchorArtistName": "Art of Fighters",
+        "anchorTrackName": "Nirvana of noise (Official Dominator Anthem 2011)"
+      }
+    },
+    {
+      "row": {
+        "style": "gabber",
+        "artist": "Art of Fighters",
+        "song": "God's Fury",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fd/dd/23/fddd23f7-2311-4aae-5e03-aa8aed5175c8/mzaf_5747168429579923166.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/76/98/6c/76986c32-e831-11dd-7f64-75708722acae/8033148257502.png/600x600bb.jpg",
+        "release_date": "2015-10-27",
+        "duration_sec": "215.231",
+        "artist_genre": "gabber",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/nirvana-of-noise-official-dominator-anthem-2011/1064601046?i=1064601183&uo=4",
+        "source_url": "https://music.apple.com/gb/album/gods-fury/1064601046?i=1064601347&uo=4",
+        "recording_id": "apple_music:1064601347",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "gabber",
+        "artist": "Art of Fighters",
+        "song": "God's Fury",
+        "recordingUrl": "https://music.apple.com/gb/album/gods-fury/1064601046?i=1064601347&uo=4",
+        "recordingId": "apple_music:1064601347",
+        "provider": "apple_music",
+        "appleTrackId": "1064601347",
+        "releaseTitle": "Still Fighting - 15 Years of Art of Fighters Hardcore",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fd/dd/23/fddd23f7-2311-4aae-5e03-aa8aed5175c8/mzaf_5747168429579923166.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/nirvana-of-noise-official-dominator-anthem-2011/1064601046?i=1064601183&uo=4",
+        "evidenceLabel": "Still Fighting - 15 Years of Art of Fighters Hardcore",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1064601046",
+        "appleArtistId": "258432521",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/gods-fury/1064601046",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Art of Fighters"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:57:12.391Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fd/dd/23/fddd23f7-2311-4aae-5e03-aa8aed5175c8/mzaf_5747168429579923166.plus.aac.p.m4a",
+          "sha256": "27179d72cf49a4a97b8a2e0a7250feb1ea3a4da40bef2e81918dcdcca82b2c0e",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.015986,
+            "pcmBytes": 10589640
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "61e1a19234822cdfb3c05e1a947e1fb4fb5497e9c9cd815d99cce70705b7008b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.181646852982806,
+          "checkedAt": "2026-12-18T04:57:12.391Z",
+          "recordingId": "apple_music:1064601347",
+          "artist": "Art of Fighters",
+          "song": "God's Fury",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fd/dd/23/fddd23f7-2311-4aae-5e03-aa8aed5175c8/mzaf_5747168429579923166.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e8f6c19b64697a6fd6d225102bc78d39e6aaa238bcebee67b8d66ab16ecbe01e",
+          "playbackRate": 3
+        },
+        "metadataSha256": "4ba7042ccaae68d36c707ab58ff3bd4548240c5fc86a78839c40528447d557e8",
+        "anchorRecordingId": "apple_music:1064601183",
+        "anchorArtistName": "Art of Fighters",
+        "anchorTrackName": "Nirvana of noise (Official Dominator Anthem 2011)"
+      }
+    },
+    {
+      "row": {
+        "style": "gabber",
+        "artist": "Art of Fighters",
+        "song": "I'm Your Enemy",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/43/5e/8a/435e8a3b-814e-7c0d-63cc-185b9fae156d/mzaf_5488863232778662217.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/76/98/6c/76986c32-e831-11dd-7f64-75708722acae/8033148257502.png/600x600bb.jpg",
+        "release_date": "2015-12-07",
+        "duration_sec": "224.444",
+        "artist_genre": "gabber",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/nirvana-of-noise-official-dominator-anthem-2011/1064601046?i=1064601183&uo=4",
+        "source_url": "https://music.apple.com/gb/album/im-your-enemy/1064601046?i=1064601356&uo=4",
+        "recording_id": "apple_music:1064601356",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "gabber",
+        "artist": "Art of Fighters",
+        "song": "I'm Your Enemy",
+        "recordingUrl": "https://music.apple.com/gb/album/im-your-enemy/1064601046?i=1064601356&uo=4",
+        "recordingId": "apple_music:1064601356",
+        "provider": "apple_music",
+        "appleTrackId": "1064601356",
+        "releaseTitle": "Still Fighting - 15 Years of Art of Fighters Hardcore",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/43/5e/8a/435e8a3b-814e-7c0d-63cc-185b9fae156d/mzaf_5488863232778662217.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/nirvana-of-noise-official-dominator-anthem-2011/1064601046?i=1064601183&uo=4",
+        "evidenceLabel": "Still Fighting - 15 Years of Art of Fighters Hardcore",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1064601046",
+        "appleArtistId": "258432521",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/im-your-enemy/1064601046",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Art of Fighters"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:10:07.416Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/43/5e/8a/435e8a3b-814e-7c0d-63cc-185b9fae156d/mzaf_5488863232778662217.plus.aac.p.m4a",
+          "sha256": "c9ecafdba6bfb6942b6e880aa975a7b99643a59e912f5396669dba5d1c66fd60",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.003991,
+            "pcmBytes": 10585408
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "61e1a19234822cdfb3c05e1a947e1fb4fb5497e9c9cd815d99cce70705b7008b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.223617398025295,
+          "checkedAt": "2026-12-18T05:10:07.416Z",
+          "recordingId": "apple_music:1064601356",
+          "artist": "Art of Fighters",
+          "song": "I'm Your Enemy",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/43/5e/8a/435e8a3b-814e-7c0d-63cc-185b9fae156d/mzaf_5488863232778662217.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a77be1b5bca7ae1dde87fa74eb7cba305bef1166475bbda6b08b4aa19d8a6606",
+          "playbackRate": 3
+        },
+        "metadataSha256": "4ba7042ccaae68d36c707ab58ff3bd4548240c5fc86a78839c40528447d557e8",
+        "anchorRecordingId": "apple_music:1064601183",
+        "anchorArtistName": "Art of Fighters",
+        "anchorTrackName": "Nirvana of noise (Official Dominator Anthem 2011)"
+      }
+    },
+    {
+      "row": {
+        "style": "gabber",
+        "artist": "Art of Fighters",
+        "song": "Artwork",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4a/4d/cb/4a4dcbe1-610e-ae9d-d447-e290407382dd/mzaf_8515799296323889193.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/76/98/6c/76986c32-e831-11dd-7f64-75708722acae/8033148257502.png/600x600bb.jpg",
+        "release_date": "2015-10-27",
+        "duration_sec": "189.086",
+        "artist_genre": "gabber",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/nirvana-of-noise-official-dominator-anthem-2011/1064601046?i=1064601183&uo=4",
+        "source_url": "https://music.apple.com/us/album/artwork/1064601046?i=1064601360&uo=4",
+        "recording_id": "apple_music:1064601360",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "gabber",
+        "artist": "Art of Fighters",
+        "song": "Artwork",
+        "recordingUrl": "https://music.apple.com/us/album/artwork/1064601046?i=1064601360&uo=4",
+        "recordingId": "apple_music:1064601360",
+        "provider": "apple_music",
+        "appleTrackId": "1064601360",
+        "releaseTitle": "Still Fighting - 15 Years of Art of Fighters Hardcore",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4a/4d/cb/4a4dcbe1-610e-ae9d-d447-e290407382dd/mzaf_8515799296323889193.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/nirvana-of-noise-official-dominator-anthem-2011/1064601046?i=1064601183&uo=4",
+        "evidenceLabel": "Still Fighting - 15 Years of Art of Fighters Hardcore",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1064601046",
+        "appleArtistId": "258432521",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/artwork/1064601046",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Art of Fighters"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:33.139Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4a/4d/cb/4a4dcbe1-610e-ae9d-d447-e290407382dd/mzaf_8515799296323889193.plus.aac.p.m4a",
+          "sha256": "17b8bdd0c4fe7c9cb9cb236c37163fff086966716d941b006fe4627b11228117",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.021995,
+            "pcmBytes": 10591760
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "61e1a19234822cdfb3c05e1a947e1fb4fb5497e9c9cd815d99cce70705b7008b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2145908189788774,
+          "checkedAt": "2026-12-18T05:13:33.139Z",
+          "recordingId": "apple_music:1064601360",
+          "artist": "Art of Fighters",
+          "song": "Artwork",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4a/4d/cb/4a4dcbe1-610e-ae9d-d447-e290407382dd/mzaf_8515799296323889193.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "39a1911da49e7908787624547fd961f589ccce81c4bcc8b1714d95075f56f566",
+          "playbackRate": 3
+        },
+        "metadataSha256": "65305201745e00ee27b6e5975276ded3921b25cc72f68db0fc475846970f4ce0",
+        "anchorRecordingId": "apple_music:1064601183",
+        "anchorArtistName": "Art of Fighters",
+        "anchorTrackName": "Nirvana of noise (Official Dominator Anthem 2011)"
+      }
+    },
+    {
+      "row": {
+        "style": "gabber",
+        "artist": "Art of Fighters",
+        "song": "The Beat Can’t Change",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/48/d0/f0/48d0f057-3b8e-c8e8-0404-8b5369fdcd58/mzaf_1258193365548347118.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/76/98/6c/76986c32-e831-11dd-7f64-75708722acae/8033148257502.png/600x600bb.jpg",
+        "release_date": "2015-10-27",
+        "duration_sec": "211.257",
+        "artist_genre": "gabber",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/nirvana-of-noise-official-dominator-anthem-2011/1064601046?i=1064601183&uo=4",
+        "source_url": "https://music.apple.com/us/album/the-beat-cant-change/1064601046?i=1064601361&uo=4",
+        "recording_id": "apple_music:1064601361",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "gabber",
+        "artist": "Art of Fighters",
+        "song": "The Beat Can’t Change",
+        "recordingUrl": "https://music.apple.com/us/album/the-beat-cant-change/1064601046?i=1064601361&uo=4",
+        "recordingId": "apple_music:1064601361",
+        "provider": "apple_music",
+        "appleTrackId": "1064601361",
+        "releaseTitle": "Still Fighting - 15 Years of Art of Fighters Hardcore",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/48/d0/f0/48d0f057-3b8e-c8e8-0404-8b5369fdcd58/mzaf_1258193365548347118.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/nirvana-of-noise-official-dominator-anthem-2011/1064601046?i=1064601183&uo=4",
+        "evidenceLabel": "Still Fighting - 15 Years of Art of Fighters Hardcore",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1064601046",
+        "appleArtistId": "258432521",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/the-beat-cant-change/1064601046",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Art of Fighters"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:16:53.354Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/48/d0/f0/48d0f057-3b8e-c8e8-0404-8b5369fdcd58/mzaf_1258193365548347118.plus.aac.p.m4a",
+          "sha256": "077201b236262974aba6648a1c490ffdf808da206059bbff93a408e00880177c",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "61e1a19234822cdfb3c05e1a947e1fb4fb5497e9c9cd815d99cce70705b7008b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1523920489946393,
+          "checkedAt": "2026-12-18T05:16:53.354Z",
+          "recordingId": "apple_music:1064601361",
+          "artist": "Art of Fighters",
+          "song": "The Beat Can’t Change",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/48/d0/f0/48d0f057-3b8e-c8e8-0404-8b5369fdcd58/mzaf_1258193365548347118.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "62bca494475aa4fd790ce8c06b1bd87822b60b0e462527a9af850beb8c0c5a4b",
+          "playbackRate": 3
+        },
+        "metadataSha256": "65305201745e00ee27b6e5975276ded3921b25cc72f68db0fc475846970f4ce0",
+        "anchorRecordingId": "apple_music:1064601183",
+        "anchorArtistName": "Art of Fighters",
+        "anchorTrackName": "Nirvana of noise (Official Dominator Anthem 2011)"
+      }
+    },
+    {
+      "row": {
+        "style": "gabber",
+        "artist": "Art of Fighters",
+        "song": "Finalino",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9c/60/8e/9c608e41-6749-b91a-64d3-d415a4150967/mzaf_13448141385728706707.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/76/98/6c/76986c32-e831-11dd-7f64-75708722acae/8033148257502.png/600x600bb.jpg",
+        "release_date": "2015-12-07",
+        "duration_sec": "169.729",
+        "artist_genre": "gabber",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/nirvana-of-noise-official-dominator-anthem-2011/1064601046?i=1064601183&uo=4",
+        "source_url": "https://music.apple.com/us/album/finalino/1064601046?i=1064601362&uo=4",
+        "recording_id": "apple_music:1064601362",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "gabber",
+        "artist": "Art of Fighters",
+        "song": "Finalino",
+        "recordingUrl": "https://music.apple.com/us/album/finalino/1064601046?i=1064601362&uo=4",
+        "recordingId": "apple_music:1064601362",
+        "provider": "apple_music",
+        "appleTrackId": "1064601362",
+        "releaseTitle": "Still Fighting - 15 Years of Art of Fighters Hardcore",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9c/60/8e/9c608e41-6749-b91a-64d3-d415a4150967/mzaf_13448141385728706707.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/nirvana-of-noise-official-dominator-anthem-2011/1064601046?i=1064601183&uo=4",
+        "evidenceLabel": "Still Fighting - 15 Years of Art of Fighters Hardcore",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1064601046",
+        "appleArtistId": "258432521",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/finalino/1064601046",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Art of Fighters"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:18:15.980Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9c/60/8e/9c608e41-6749-b91a-64d3-d415a4150967/mzaf_13448141385728706707.plus.aac.p.m4a",
+          "sha256": "9a9da763d6ea20698536afe83f3c6470b258d8fca55841ff9dd536a8109388ab",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "61e1a19234822cdfb3c05e1a947e1fb4fb5497e9c9cd815d99cce70705b7008b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2586556950029726,
+          "checkedAt": "2026-12-18T05:18:15.980Z",
+          "recordingId": "apple_music:1064601362",
+          "artist": "Art of Fighters",
+          "song": "Finalino",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9c/60/8e/9c608e41-6749-b91a-64d3-d415a4150967/mzaf_13448141385728706707.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0120d7feb1cac7e2b26f5ae96a528097167809a90813532ab8a0c74ae29c7017",
+          "playbackRate": 3
+        },
+        "metadataSha256": "65305201745e00ee27b6e5975276ded3921b25cc72f68db0fc475846970f4ce0",
+        "anchorRecordingId": "apple_music:1064601183",
+        "anchorArtistName": "Art of Fighters",
+        "anchorTrackName": "Nirvana of noise (Official Dominator Anthem 2011)"
+      }
+    },
+    {
+      "row": {
+        "style": "gabber",
+        "artist": "Speedcore",
+        "song": "Speedcore",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b1/c9/07/b1c90748-babf-e32e-ce1d-9822351a2ebb/mzaf_12796334566508657104.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/05/8f/f7/058ff7ae-3799-2e80-04d5-65d95059f460/contsched.nphkjflv.jpg/600x600bb.jpg",
+        "release_date": "2013-08-21",
+        "duration_sec": "295.075",
+        "artist_genre": "gabber",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/speedcore/1279797357",
+        "source_url": "https://music.apple.com/us/album/speedcore/1279797357?i=1279797792&uo=4",
+        "recording_id": "apple_music:1279797792",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "gabber",
+        "artist": "Speedcore",
+        "song": "Speedcore",
+        "recordingUrl": "https://music.apple.com/us/album/speedcore/1279797357?i=1279797792&uo=4",
+        "recordingId": "apple_music:1279797792",
+        "provider": "apple_music",
+        "appleTrackId": "1279797792",
+        "releaseTitle": "My Gabber",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b1/c9/07/b1c90748-babf-e32e-ce1d-9822351a2ebb/mzaf_12796334566508657104.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/speedcore/1279797357",
+        "evidenceLabel": "Apple Music · My Gabber",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1279797357",
+        "appleArtistId": "691102353",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/speedcore/1279797357",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Speedcore"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:24.492Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b1/c9/07/b1c90748-babf-e32e-ce1d-9822351a2ebb/mzaf_12796334566508657104.plus.aac.p.m4a",
+          "sha256": "dc076d1e0790d6d2165d101983fe17d9447ee59fbaec72bb86be4c2e55caedd5",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d6cab567b522f61854736c5c379c6ce469ba83540706f643c451522e9e5099a6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.318636355011809,
+          "checkedAt": "2026-12-18T05:01:24.492Z",
+          "recordingId": "apple_music:1279797792",
+          "artist": "Speedcore",
+          "song": "Speedcore",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b1/c9/07/b1c90748-babf-e32e-ce1d-9822351a2ebb/mzaf_12796334566508657104.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c2fe0a33e2f45daec163b99145edd6b35f07912181ae1d4455bf64c8da8125a1",
+          "playbackRate": 3
+        },
+        "metadataSha256": "cde0a5de8f7abeecd52e003e565f0fc63e5935936bea6f387800c6f1b5e8c7ed"
+      }
+    },
+    {
+      "row": {
+        "style": "gabber",
+        "artist": "Korsakoff",
+        "song": "Journey Through Stylez",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/2a/67/02/2a670201-02b4-ec85-ccd5-3a40a60a79ea/mzaf_8832109469549002275.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/3f/75/cf/3f75cfac-0d18-d581-4e0f-80580671de69/8718857697398.png/600x600bb.jpg",
+        "release_date": "2019-02-25",
+        "duration_sec": "169.765",
+        "artist_genre": "gabber",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/br/album/the-warriors/1459614548?i=1459614549&uo=4",
+        "source_url": "https://music.apple.com/br/album/journey-through-stylez/1459614548?i=1459614550&uo=4",
+        "recording_id": "apple_music:1459614550",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "gabber",
+        "artist": "Korsakoff",
+        "song": "Journey Through Stylez",
+        "recordingUrl": "https://music.apple.com/br/album/journey-through-stylez/1459614548?i=1459614550&uo=4",
+        "recordingId": "apple_music:1459614550",
+        "provider": "apple_music",
+        "appleTrackId": "1459614550",
+        "releaseTitle": "The Warriors - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/2a/67/02/2a670201-02b4-ec85-ccd5-3a40a60a79ea/mzaf_8832109469549002275.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/br/album/the-warriors/1459614548?i=1459614549&uo=4",
+        "evidenceLabel": "The Warriors - Single",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1459614548",
+        "appleArtistId": "164410289",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/br/album/journey-through-stylez/1459614548",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Korsakoff"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:19:45.112Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/2a/67/02/2a670201-02b4-ec85-ccd5-3a40a60a79ea/mzaf_8832109469549002275.plus.aac.p.m4a",
+          "sha256": "cf338a4225ce47dd120a6979592a0e2fc09c85815e551829ff2b69c4a06fa23f",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "711799a634352b0ce92927d95fc89a7c1f9b0c0ff048b54d4c1983b87b9ff045",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.21211919501001,
+          "checkedAt": "2026-12-18T05:19:45.112Z",
+          "recordingId": "apple_music:1459614550",
+          "artist": "Korsakoff",
+          "song": "Journey Through Stylez",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/2a/67/02/2a670201-02b4-ec85-ccd5-3a40a60a79ea/mzaf_8832109469549002275.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "111944e41feb63c8e063b6ab07adcabadde36fc7a158f9aa3909491bf32b95c8",
+          "playbackRate": 3
+        },
+        "metadataSha256": "28abe614a1f3adb908dc4d431eea11849c61ab0853c40f5927323dd8280a12f4",
+        "anchorRecordingId": "apple_music:1459614549",
+        "anchorArtistName": "Korsakoff",
+        "anchorTrackName": "The Warriors"
+      }
+    },
+    {
+      "row": {
+        "style": "gabber",
+        "artist": "PSYQUI",
+        "song": "Multitalents",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/17/d0/50/17d05068-563e-5c18-8ab4-4b7ec1f1aa9f/mzaf_1995415583511772387.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/64/dc/33/64dc33f7-240f-9aba-9a2b-5de1b92c5a1d/859755059845_cover.png/600x600bb.jpg",
+        "release_date": "2019-07-14",
+        "duration_sec": "218.094",
+        "artist_genre": "gabber",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/multitalents/1476404591",
+        "source_url": "https://music.apple.com/us/album/multitalents/1476404591?i=1476404601&uo=4",
+        "recording_id": "apple_music:1476404601",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "gabber",
+        "artist": "PSYQUI",
+        "song": "Multitalents",
+        "recordingUrl": "https://music.apple.com/us/album/multitalents/1476404591?i=1476404601&uo=4",
+        "recordingId": "apple_music:1476404601",
+        "provider": "apple_music",
+        "appleTrackId": "1476404601",
+        "releaseTitle": "Funky Gabber",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/17/d0/50/17d05068-563e-5c18-8ab4-4b7ec1f1aa9f/mzaf_1995415583511772387.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/multitalents/1476404591",
+        "evidenceLabel": "Apple Music · Funky Gabber",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1476404591",
+        "appleArtistId": "1346406188",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/multitalents/1476404591",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "PSYQUI"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:15.982Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/17/d0/50/17d05068-563e-5c18-8ab4-4b7ec1f1aa9f/mzaf_1995415583511772387.plus.aac.p.m4a",
+          "sha256": "9ac1608099bfee586cf6ef50fae706c5d051da501e0aa4a9e1476ca3d0d2fd95",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "57d2a829a7202453d429a9c7f5a33c4d86913045216e21482f0362a60a2b936a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.392485456975825,
+          "checkedAt": "2026-12-18T05:01:15.982Z",
+          "recordingId": "apple_music:1476404601",
+          "artist": "PSYQUI",
+          "song": "Multitalents",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/17/d0/50/17d05068-563e-5c18-8ab4-4b7ec1f1aa9f/mzaf_1995415583511772387.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "606851965f8d586bb743b701df00fed1b9f0d41b5150330e3a05d9e7ef1f993d",
+          "playbackRate": 3
+        },
+        "metadataSha256": "cde0a5de8f7abeecd52e003e565f0fc63e5935936bea6f387800c6f1b5e8c7ed"
+      }
+    },
+    {
+      "row": {
+        "style": "gabber",
+        "artist": "Mameyudoufu",
+        "song": "It's Not Much, but It's Mine.",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/35/0a/b5/350ab5ed-84fa-789f-3d00-8b9dca45c033/mzaf_17907510418254640664.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/64/dc/33/64dc33f7-240f-9aba-9a2b-5de1b92c5a1d/859755059845_cover.png/600x600bb.jpg",
+        "release_date": "2019-07-14",
+        "duration_sec": "232.453",
+        "artist_genre": "gabber",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/its-not-much-but-its-mine/1476404591",
+        "source_url": "https://music.apple.com/us/album/its-not-much-but-its-mine/1476404591?i=1476404756&uo=4",
+        "recording_id": "apple_music:1476404756",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "gabber",
+        "artist": "Mameyudoufu",
+        "song": "It's Not Much, but It's Mine.",
+        "recordingUrl": "https://music.apple.com/us/album/its-not-much-but-its-mine/1476404591?i=1476404756&uo=4",
+        "recordingId": "apple_music:1476404756",
+        "provider": "apple_music",
+        "appleTrackId": "1476404756",
+        "releaseTitle": "Funky Gabber",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/35/0a/b5/350ab5ed-84fa-789f-3d00-8b9dca45c033/mzaf_17907510418254640664.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/its-not-much-but-its-mine/1476404591",
+        "evidenceLabel": "Apple Music · Funky Gabber",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1476404591",
+        "appleArtistId": "1462730407",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/its-not-much-but-its-mine/1476404591",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Mameyudoufu"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:18.947Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/35/0a/b5/350ab5ed-84fa-789f-3d00-8b9dca45c033/mzaf_17907510418254640664.plus.aac.p.m4a",
+          "sha256": "9fe8443be7cd401a701c203444d945b1763b4de1c6459d51249067ef04a470d9",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "57d2a829a7202453d429a9c7f5a33c4d86913045216e21482f0362a60a2b936a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3261192869677494,
+          "checkedAt": "2026-12-18T05:01:18.947Z",
+          "recordingId": "apple_music:1476404756",
+          "artist": "Mameyudoufu",
+          "song": "It's Not Much, but It's Mine.",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/35/0a/b5/350ab5ed-84fa-789f-3d00-8b9dca45c033/mzaf_17907510418254640664.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "733414a5746256a0927a493d73974b971a5489b37032f70a118f34b996646d02",
+          "playbackRate": 3
+        },
+        "metadataSha256": "cde0a5de8f7abeecd52e003e565f0fc63e5935936bea6f387800c6f1b5e8c7ed"
+      }
+    },
+    {
+      "row": {
+        "style": "gabber",
+        "artist": "DJ Mad Dog",
+        "song": "Underground",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/5b/ff/0c/5bff0c08-4e81-0838-4daf-597eac914f90/mzaf_12331565825512591947.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/d4/35/06/d435060b-d91a-910d-61f4-9952471ab9cd/8715576200014_cover.jpg/600x600bb.jpg",
+        "release_date": "2021-08-20",
+        "duration_sec": "212.364",
+        "artist_genre": "gabber",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/br/album/what-is-hardcore/1581505237?i=1581506039&uo=4",
+        "source_url": "https://music.apple.com/us/album/underground/1581505237?i=1581505738&uo=4",
+        "recording_id": "apple_music:1581505738",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "gabber",
+        "artist": "DJ Mad Dog",
+        "song": "Underground",
+        "recordingUrl": "https://music.apple.com/us/album/underground/1581505237?i=1581505738&uo=4",
+        "recordingId": "apple_music:1581505738",
+        "provider": "apple_music",
+        "appleTrackId": "1581505738",
+        "releaseTitle": "Decibel Outdoor 2021",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/5b/ff/0c/5bff0c08-4e81-0838-4daf-597eac914f90/mzaf_12331565825512591947.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/br/album/what-is-hardcore/1581505237?i=1581506039&uo=4",
+        "evidenceLabel": "Decibel Outdoor 2021",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1581505237",
+        "appleArtistId": "285886900",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/underground/1581505237",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Mad Dog"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:57:03.752Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/5b/ff/0c/5bff0c08-4e81-0838-4daf-597eac914f90/mzaf_12331565825512591947.plus.aac.p.m4a",
+          "sha256": "cee4d81881b7cc75bb49da864c6afd5226a7f5d5642ab8676645717b7184f13c",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "960ac900505b7ad9d1ba4d1256c70c44e57aa2d4ffc23683e91c955dfcc6ee41",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.157595388999376,
+          "checkedAt": "2026-12-18T04:57:03.752Z",
+          "recordingId": "apple_music:1581505738",
+          "artist": "DJ Mad Dog",
+          "song": "Underground",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/5b/ff/0c/5bff0c08-4e81-0838-4daf-597eac914f90/mzaf_12331565825512591947.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "72b9db12f4a590296408cccfacf44a4d2d5909e2dd9c32c2967ee64d9f5ee5cb",
+          "playbackRate": 3
+        },
+        "metadataSha256": "528d658e48601cbaf0da70a5f4a82e2c84287f87f7e729a367fc586c4d31db8e",
+        "anchorRecordingId": "apple_music:1581506039",
+        "anchorArtistName": "DJ Mad Dog",
+        "anchorTrackName": "What Is Hardcore?"
+      }
+    },
+    {
+      "row": {
+        "style": "gabber",
+        "artist": "DJ Mad Dog",
+        "song": "Mean Street",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ad/2f/f2/ad2ff282-55f9-78fa-d208-91d4a11ef066/mzaf_3473149763038040214.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/d4/35/06/d435060b-d91a-910d-61f4-9952471ab9cd/8715576200014_cover.jpg/600x600bb.jpg",
+        "release_date": "2021-08-20",
+        "duration_sec": "226.833",
+        "artist_genre": "gabber",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/br/album/what-is-hardcore/1581505237?i=1581506039&uo=4",
+        "source_url": "https://music.apple.com/br/album/mean-street/1581505237?i=1581506018&uo=4",
+        "recording_id": "apple_music:1581506018",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "gabber",
+        "artist": "DJ Mad Dog",
+        "song": "Mean Street",
+        "recordingUrl": "https://music.apple.com/br/album/mean-street/1581505237?i=1581506018&uo=4",
+        "recordingId": "apple_music:1581506018",
+        "provider": "apple_music",
+        "appleTrackId": "1581506018",
+        "releaseTitle": "Decibel Outdoor 2021",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ad/2f/f2/ad2ff282-55f9-78fa-d208-91d4a11ef066/mzaf_3473149763038040214.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/br/album/what-is-hardcore/1581505237?i=1581506039&uo=4",
+        "evidenceLabel": "Decibel Outdoor 2021",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1581505237",
+        "appleArtistId": "285886900",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/br/album/mean-street/1581505237",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Mad Dog"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:58.494Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ad/2f/f2/ad2ff282-55f9-78fa-d208-91d4a11ef066/mzaf_3473149763038040214.plus.aac.p.m4a",
+          "sha256": "e289d4a10029fb83ea85470e1e97a38ebb3f40bbef726aaff389bba091c95d58",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "960ac900505b7ad9d1ba4d1256c70c44e57aa2d4ffc23683e91c955dfcc6ee41",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.4080154249729273,
+          "checkedAt": "2026-12-18T05:01:58.494Z",
+          "recordingId": "apple_music:1581506018",
+          "artist": "DJ Mad Dog",
+          "song": "Mean Street",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ad/2f/f2/ad2ff282-55f9-78fa-d208-91d4a11ef066/mzaf_3473149763038040214.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c6ab2ea8d6477123d35bf288df73d515e99a428aca974bb7e3d028698d553e2c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "28abe614a1f3adb908dc4d431eea11849c61ab0853c40f5927323dd8280a12f4",
+        "anchorRecordingId": "apple_music:1581506039",
+        "anchorArtistName": "DJ Mad Dog",
+        "anchorTrackName": "What Is Hardcore?"
+      }
+    },
+    {
+      "row": {
+        "style": "gabber",
+        "artist": "DJ Mad Dog",
+        "song": "Aria",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/cf/52/5e/cf525e81-58c8-b36e-5ef7-89b8fa20de60/mzaf_6308623196792899676.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/d4/35/06/d435060b-d91a-910d-61f4-9952471ab9cd/8715576200014_cover.jpg/600x600bb.jpg",
+        "release_date": "2020-02-26",
+        "duration_sec": "192.0",
+        "artist_genre": "gabber",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/br/album/what-is-hardcore/1581505237?i=1581506039&uo=4",
+        "source_url": "https://music.apple.com/us/album/aria/1581505237?i=1581506028&uo=4",
+        "recording_id": "apple_music:1581506028",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "gabber",
+        "artist": "DJ Mad Dog",
+        "song": "Aria",
+        "recordingUrl": "https://music.apple.com/us/album/aria/1581505237?i=1581506028&uo=4",
+        "recordingId": "apple_music:1581506028",
+        "provider": "apple_music",
+        "appleTrackId": "1581506028",
+        "releaseTitle": "Decibel Outdoor 2021",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/cf/52/5e/cf525e81-58c8-b36e-5ef7-89b8fa20de60/mzaf_6308623196792899676.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/br/album/what-is-hardcore/1581505237?i=1581506039&uo=4",
+        "evidenceLabel": "Decibel Outdoor 2021",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1581505237",
+        "appleArtistId": "285886900",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/aria/1581505237",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Mad Dog"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:06:01.610Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/cf/52/5e/cf525e81-58c8-b36e-5ef7-89b8fa20de60/mzaf_6308623196792899676.plus.aac.p.m4a",
+          "sha256": "cfbdd1e30665d6f9ca3e021e0895a0a330abbbc1278b5ead6157c00b924d2810",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "960ac900505b7ad9d1ba4d1256c70c44e57aa2d4ffc23683e91c955dfcc6ee41",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.33673013597787,
+          "checkedAt": "2026-12-18T05:06:01.610Z",
+          "recordingId": "apple_music:1581506028",
+          "artist": "DJ Mad Dog",
+          "song": "Aria",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/cf/52/5e/cf525e81-58c8-b36e-5ef7-89b8fa20de60/mzaf_6308623196792899676.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6261b74f6211909f163d7f67ab9857eade9829f57d5be73438de7020e8ec42dd",
+          "playbackRate": 3
+        },
+        "metadataSha256": "528d658e48601cbaf0da70a5f4a82e2c84287f87f7e729a367fc586c4d31db8e",
+        "anchorRecordingId": "apple_music:1581506039",
+        "anchorArtistName": "DJ Mad Dog",
+        "anchorTrackName": "What Is Hardcore?"
+      }
+    },
+    {
+      "row": {
+        "style": "gabber",
+        "artist": "DJ Mad Dog",
+        "song": "Obey All Orders",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/23/67/fb/2367fb94-c2f3-9607-6a7b-fa2771a30fa1/mzaf_11717974160728520464.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/d4/35/06/d435060b-d91a-910d-61f4-9952471ab9cd/8715576200014_cover.jpg/600x600bb.jpg",
+        "release_date": "2020-05-07",
+        "duration_sec": "181.333",
+        "artist_genre": "gabber",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/br/album/what-is-hardcore/1581505237?i=1581506039&uo=4",
+        "source_url": "https://music.apple.com/gb/album/obey-all-orders/1581505237?i=1581506201&uo=4",
+        "recording_id": "apple_music:1581506201",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "gabber",
+        "artist": "DJ Mad Dog",
+        "song": "Obey All Orders",
+        "recordingUrl": "https://music.apple.com/gb/album/obey-all-orders/1581505237?i=1581506201&uo=4",
+        "recordingId": "apple_music:1581506201",
+        "provider": "apple_music",
+        "appleTrackId": "1581506201",
+        "releaseTitle": "Decibel Outdoor 2021",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/23/67/fb/2367fb94-c2f3-9607-6a7b-fa2771a30fa1/mzaf_11717974160728520464.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/br/album/what-is-hardcore/1581505237?i=1581506039&uo=4",
+        "evidenceLabel": "Decibel Outdoor 2021",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1581505237",
+        "appleArtistId": "285886900",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/obey-all-orders/1581505237",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Mad Dog"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:09:59.176Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/23/67/fb/2367fb94-c2f3-9607-6a7b-fa2771a30fa1/mzaf_11717974160728520464.plus.aac.p.m4a",
+          "sha256": "a4143dfeb6f79540537b3f555fe3aef670343af83490400a0c0e7970187f9dff",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "960ac900505b7ad9d1ba4d1256c70c44e57aa2d4ffc23683e91c955dfcc6ee41",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 4.451778387005646,
+          "checkedAt": "2026-12-18T05:09:59.176Z",
+          "recordingId": "apple_music:1581506201",
+          "artist": "DJ Mad Dog",
+          "song": "Obey All Orders",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/23/67/fb/2367fb94-c2f3-9607-6a7b-fa2771a30fa1/mzaf_11717974160728520464.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "34cd8f4ab1424ab795fb62239bd28c08774025ef4cfe83d76bfbd0bbb3804cb9",
+          "playbackRate": 3
+        },
+        "metadataSha256": "793099adb328cbcc91a8a5eb6c186e49de149e5622cd436588a21583b094b0f5",
+        "anchorRecordingId": "apple_music:1581506039",
+        "anchorArtistName": "DJ Mad Dog",
+        "anchorTrackName": "What Is Hardcore?"
+      }
+    },
+    {
+      "row": {
+        "style": "gabber",
+        "artist": "DJ Mad Dog",
+        "song": "In My House",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f8/31/f8/f831f87b-2a0d-081f-5f5e-6caa6169d596/mzaf_1141556376677458028.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/d4/35/06/d435060b-d91a-910d-61f4-9952471ab9cd/8715576200014_cover.jpg/600x600bb.jpg",
+        "release_date": "2020-11-20",
+        "duration_sec": "176.727",
+        "artist_genre": "gabber",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/br/album/what-is-hardcore/1581505237?i=1581506039&uo=4",
+        "source_url": "https://music.apple.com/us/album/in-my-house/1581505237?i=1581506401&uo=4",
+        "recording_id": "apple_music:1581506401",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "gabber",
+        "artist": "DJ Mad Dog",
+        "song": "In My House",
+        "recordingUrl": "https://music.apple.com/us/album/in-my-house/1581505237?i=1581506401&uo=4",
+        "recordingId": "apple_music:1581506401",
+        "provider": "apple_music",
+        "appleTrackId": "1581506401",
+        "releaseTitle": "Decibel Outdoor 2021",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f8/31/f8/f831f87b-2a0d-081f-5f5e-6caa6169d596/mzaf_1141556376677458028.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/br/album/what-is-hardcore/1581505237?i=1581506039&uo=4",
+        "evidenceLabel": "Decibel Outdoor 2021",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1581505237",
+        "appleArtistId": "285886900",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/in-my-house/1581505237",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Mad Dog"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:16:49.075Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f8/31/f8/f831f87b-2a0d-081f-5f5e-6caa6169d596/mzaf_1141556376677458028.plus.aac.p.m4a",
+          "sha256": "8d2fbba1f50a46fb2d700b9d3775df518c3b419e6d836663db6a704e6f2eca85",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "960ac900505b7ad9d1ba4d1256c70c44e57aa2d4ffc23683e91c955dfcc6ee41",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.325148698987291,
+          "checkedAt": "2026-12-18T05:16:49.075Z",
+          "recordingId": "apple_music:1581506401",
+          "artist": "DJ Mad Dog",
+          "song": "In My House",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f8/31/f8/f831f87b-2a0d-081f-5f5e-6caa6169d596/mzaf_1141556376677458028.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f3a900da4ae831e09a240c81aee1d15995b5fef901787a0f45e9ca207d5bc1a8",
+          "playbackRate": 3
+        },
+        "metadataSha256": "528d658e48601cbaf0da70a5f4a82e2c84287f87f7e729a367fc586c4d31db8e",
+        "anchorRecordingId": "apple_music:1581506039",
+        "anchorArtistName": "DJ Mad Dog",
+        "anchorTrackName": "What Is Hardcore?"
+      }
+    },
+    {
+      "row": {
+        "style": "gabber",
+        "artist": "The Horrorist",
+        "song": "One Night In NYC",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ee/29/88/ee298891-5e50-0e02-e336-3fbbbd4e81ca/mzaf_17377035709650884565.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/ac/c2/4e/mzi.lstikfvd.tif/600x600bb.jpg",
+        "release_date": "2001-11-01",
+        "duration_sec": "254.8",
+        "artist_genre": "gabber",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/best-of-gabba/pl.6d1f686b978d46eb99242ad9c4373d48",
+        "source_url": "https://music.apple.com/us/album/one-night-in-nyc/159129557?i=159129705&uo=4",
+        "recording_id": "apple_music:159129705",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "gabber",
+        "artist": "The Horrorist",
+        "song": "One Night In NYC",
+        "recordingUrl": "https://music.apple.com/us/album/one-night-in-nyc/159129557?i=159129705&uo=4",
+        "recordingId": "apple_music:159129705",
+        "provider": "apple_music",
+        "appleTrackId": "159129705",
+        "releaseTitle": "Manic Panic",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ee/29/88/ee298891-5e50-0e02-e336-3fbbbd4e81ca/mzaf_17377035709650884565.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/best-of-gabba/pl.6d1f686b978d46eb99242ad9c4373d48",
+        "evidenceLabel": "Apple Music · Best of Gabba · One Night In NYC",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "159129557",
+        "appleArtistId": "53046666",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/one-night-in-nyc/159129557",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "The Horrorist"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:00:37.671Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ee/29/88/ee298891-5e50-0e02-e336-3fbbbd4e81ca/mzaf_17377035709650884565.plus.aac.p.m4a",
+          "sha256": "1c26aaa5dc673fd690bfd530cb730bee27fc130f8b34e9d42dce2acd22f5aaf3",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4d568d0470d3e31e9e363306dd1cbec63a2a0c4921f9e054dd8c2fe7eb7443a8",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1515797650134743,
+          "checkedAt": "2026-12-18T05:00:37.671Z",
+          "recordingId": "apple_music:159129705",
+          "artist": "The Horrorist",
+          "song": "One Night In NYC",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ee/29/88/ee298891-5e50-0e02-e336-3fbbbd4e81ca/mzaf_17377035709650884565.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e9135d39cadd90b3a2c7f9ae37006dd678e4597e440b184c95099875f449a4b5",
+          "playbackRate": 3
+        },
+        "metadataSha256": "c4f3d6e8f33678c35086cd380b4d79693426752ef26f495955c9b289954893cf",
+        "playlist": {
+          "name": "Best of Gabba",
+          "position": 6,
+          "url": "https://music.apple.com/us/song/one-night-in-nyc/159129705",
+          "observedAt": "2026-12-18T04:30:38.615Z",
+          "sha256": "e0edcc4ce0a1554a0971ada2952a2c001a8406fbe8edfb1e139b3f3c9cc3aaac"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "gabber",
+        "artist": "Korsakoff",
+        "song": "Stiletto",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/74/52/fd/7452fda1-4612-5c77-0c8b-379c7a0ce6a7/mzaf_974915362961575557.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fd/58/60/fd58600e-e6c6-159b-1c78-4dc26720b020/8718521009595.jpg/600x600bb.jpg",
+        "release_date": "2012-12-07",
+        "duration_sec": "291.646",
+        "artist_genre": "gabber",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/br/album/the-torment-of-triton-official-masters-of-hardore-anthem/1841997105?i=1841997580&uo=4",
+        "source_url": "https://music.apple.com/br/album/stiletto/1841997105?i=1841997114&uo=4",
+        "recording_id": "apple_music:1841997114",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "gabber",
+        "artist": "Korsakoff",
+        "song": "Stiletto",
+        "recordingUrl": "https://music.apple.com/br/album/stiletto/1841997105?i=1841997114&uo=4",
+        "recordingId": "apple_music:1841997114",
+        "provider": "apple_music",
+        "appleTrackId": "1841997114",
+        "releaseTitle": "Stiletto",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/74/52/fd/7452fda1-4612-5c77-0c8b-379c7a0ce6a7/mzaf_974915362961575557.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/br/album/the-torment-of-triton-official-masters-of-hardore-anthem/1841997105?i=1841997580&uo=4",
+        "evidenceLabel": "Stiletto",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1841997105",
+        "appleArtistId": "164410289",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/br/album/stiletto/1841997105",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Korsakoff"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:18:10.654Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/74/52/fd/7452fda1-4612-5c77-0c8b-379c7a0ce6a7/mzaf_974915362961575557.plus.aac.p.m4a",
+          "sha256": "f6a3f0c5a043cad8ba5330f1e21a4c9cd0e4e48d5266644273a38121d0ed95e7",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.007982,
+            "pcmBytes": 10586816
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c4640650651cfa497e8c4aaae4c432e4d47973c68d3375d35269395ddcaea67e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.154713503008576,
+          "checkedAt": "2026-12-18T05:18:10.654Z",
+          "recordingId": "apple_music:1841997114",
+          "artist": "Korsakoff",
+          "song": "Stiletto",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/74/52/fd/7452fda1-4612-5c77-0c8b-379c7a0ce6a7/mzaf_974915362961575557.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "62bda0f9be314f3c36b35c4850319ba1ca45cb65e0d53d645d28e6ce99d609ee",
+          "playbackRate": 3
+        },
+        "metadataSha256": "28abe614a1f3adb908dc4d431eea11849c61ab0853c40f5927323dd8280a12f4",
+        "anchorRecordingId": "apple_music:1841997580",
+        "anchorArtistName": "Korsakoff",
+        "anchorTrackName": "The torment of triton"
+      }
+    },
+    {
+      "row": {
+        "style": "gabber",
+        "artist": "Korsakoff",
+        "song": "No More Goodbye",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ea/83/35/ea8335e7-e762-d5c7-1221-791f1a564d10/mzaf_16022355847278267177.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fd/58/60/fd58600e-e6c6-159b-1c78-4dc26720b020/8718521009595.jpg/600x600bb.jpg",
+        "release_date": "2012-12-07",
+        "duration_sec": "324.364",
+        "artist_genre": "gabber",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/br/album/the-torment-of-triton-official-masters-of-hardore-anthem/1841997105?i=1841997580&uo=4",
+        "source_url": "https://music.apple.com/br/album/no-more-goodbye/1841997105?i=1841997116&uo=4",
+        "recording_id": "apple_music:1841997116",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "gabber",
+        "artist": "Korsakoff",
+        "song": "No More Goodbye",
+        "recordingUrl": "https://music.apple.com/br/album/no-more-goodbye/1841997105?i=1841997116&uo=4",
+        "recordingId": "apple_music:1841997116",
+        "provider": "apple_music",
+        "appleTrackId": "1841997116",
+        "releaseTitle": "Stiletto",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ea/83/35/ea8335e7-e762-d5c7-1221-791f1a564d10/mzaf_16022355847278267177.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/br/album/the-torment-of-triton-official-masters-of-hardore-anthem/1841997105?i=1841997580&uo=4",
+        "evidenceLabel": "Stiletto",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1841997105",
+        "appleArtistId": "164410289",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/br/album/no-more-goodbye/1841997105",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Korsakoff"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:19:03.226Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ea/83/35/ea8335e7-e762-d5c7-1221-791f1a564d10/mzaf_16022355847278267177.plus.aac.p.m4a",
+          "sha256": "fc9a89c68f70ea0f2e66a07adabdc9887318b85c64bbb9fd514340a7df6cd919",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.006621,
+            "pcmBytes": 10586336
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c4640650651cfa497e8c4aaae4c432e4d47973c68d3375d35269395ddcaea67e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1892247490045977,
+          "checkedAt": "2026-12-18T05:19:03.226Z",
+          "recordingId": "apple_music:1841997116",
+          "artist": "Korsakoff",
+          "song": "No More Goodbye",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ea/83/35/ea8335e7-e762-d5c7-1221-791f1a564d10/mzaf_16022355847278267177.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e6eabf0b150de894b53385758273f531903577e9ae731d770804ec5f2d040885",
+          "playbackRate": 3
+        },
+        "metadataSha256": "28abe614a1f3adb908dc4d431eea11849c61ab0853c40f5927323dd8280a12f4",
+        "anchorRecordingId": "apple_music:1841997580",
+        "anchorArtistName": "Korsakoff",
+        "anchorTrackName": "The torment of triton"
+      }
+    },
+    {
+      "row": {
+        "style": "gabber",
+        "artist": "Korsakoff",
+        "song": "About You",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3f/7d/1b/3f7d1b04-b0ac-43ab-53ce-0f528f09d3b1/mzaf_17883225033581237605.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/04/6f/ae/046fae87-8fe8-0603-8efc-2e6a6e8abc6e/8717825536264.jpg/600x600bb.jpg",
+        "release_date": "2010-04-19",
+        "duration_sec": "286.875",
+        "artist_genre": "gabber",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/br/album/complexion/1861791086?i=1861791294&uo=4",
+        "source_url": "https://music.apple.com/gb/album/about-you/1861791086?i=1861791273&uo=4",
+        "recording_id": "apple_music:1861791273",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "gabber",
+        "artist": "Korsakoff",
+        "song": "About You",
+        "recordingUrl": "https://music.apple.com/gb/album/about-you/1861791086?i=1861791273&uo=4",
+        "recordingId": "apple_music:1861791273",
+        "provider": "apple_music",
+        "appleTrackId": "1861791273",
+        "releaseTitle": "Korsakoff Pres. Pink Noise",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3f/7d/1b/3f7d1b04-b0ac-43ab-53ce-0f528f09d3b1/mzaf_17883225033581237605.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/br/album/complexion/1861791086?i=1861791294&uo=4",
+        "evidenceLabel": "Korsakoff Pres. Pink Noise",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1861791086",
+        "appleArtistId": "164410289",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/about-you/1861791086",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Korsakoff"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:56:49.208Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3f/7d/1b/3f7d1b04-b0ac-43ab-53ce-0f528f09d3b1/mzaf_17883225033581237605.plus.aac.p.m4a",
+          "sha256": "6b14685f9774150d93229e905caf4373cdc8c306d14d78dc8e30a93cb7dcc382",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.003537,
+            "pcmBytes": 10585248
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "990cf1709cd3c2a22c943514bd7bdb96af95082dde945cd48a2314a39b8cc2ba",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3003600670111304,
+          "checkedAt": "2026-12-18T04:56:49.208Z",
+          "recordingId": "apple_music:1861791273",
+          "artist": "Korsakoff",
+          "song": "About You",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3f/7d/1b/3f7d1b04-b0ac-43ab-53ce-0f528f09d3b1/mzaf_17883225033581237605.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ac511a1223e80ff0ba121387df29dd1670f6a14c0327a2cae4714c30b63aa008",
+          "playbackRate": 3
+        },
+        "metadataSha256": "4ba7042ccaae68d36c707ab58ff3bd4548240c5fc86a78839c40528447d557e8",
+        "anchorRecordingId": "apple_music:1861791294",
+        "anchorArtistName": "Korsakoff",
+        "anchorTrackName": "Complexion"
+      }
+    },
+    {
+      "row": {
+        "style": "gabber",
+        "artist": "Korsakoff",
+        "song": "Daydream",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/57/e9/0b/57e90bf8-1867-0340-c22b-3ed906749dfa/mzaf_17193757860245483052.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/04/6f/ae/046fae87-8fe8-0603-8efc-2e6a6e8abc6e/8717825536264.jpg/600x600bb.jpg",
+        "release_date": "2010-04-19",
+        "duration_sec": "317.171",
+        "artist_genre": "gabber",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/br/album/complexion/1861791086?i=1861791294&uo=4",
+        "source_url": "https://music.apple.com/br/album/daydream/1861791086?i=1861791276&uo=4",
+        "recording_id": "apple_music:1861791276",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "gabber",
+        "artist": "Korsakoff",
+        "song": "Daydream",
+        "recordingUrl": "https://music.apple.com/br/album/daydream/1861791086?i=1861791276&uo=4",
+        "recordingId": "apple_music:1861791276",
+        "provider": "apple_music",
+        "appleTrackId": "1861791276",
+        "releaseTitle": "Korsakoff Pres. Pink Noise",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/57/e9/0b/57e90bf8-1867-0340-c22b-3ed906749dfa/mzaf_17193757860245483052.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/br/album/complexion/1861791086?i=1861791294&uo=4",
+        "evidenceLabel": "Korsakoff Pres. Pink Noise",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1861791086",
+        "appleArtistId": "164410289",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/br/album/daydream/1861791086",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Korsakoff"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:49.356Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/57/e9/0b/57e90bf8-1867-0340-c22b-3ed906749dfa/mzaf_17193757860245483052.plus.aac.p.m4a",
+          "sha256": "474b42d859df0659bdbe778113e6fb08cdae07121aa3e2817e09a26b94d307e8",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.003537,
+            "pcmBytes": 10585248
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "990cf1709cd3c2a22c943514bd7bdb96af95082dde945cd48a2314a39b8cc2ba",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.125771276019852,
+          "checkedAt": "2026-12-18T05:01:49.356Z",
+          "recordingId": "apple_music:1861791276",
+          "artist": "Korsakoff",
+          "song": "Daydream",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/57/e9/0b/57e90bf8-1867-0340-c22b-3ed906749dfa/mzaf_17193757860245483052.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e0f1893f8b84623c1d3ade915682f91ca66cfd03053ab84960ae13590939dd79",
+          "playbackRate": 3
+        },
+        "metadataSha256": "28abe614a1f3adb908dc4d431eea11849c61ab0853c40f5927323dd8280a12f4",
+        "anchorRecordingId": "apple_music:1861791294",
+        "anchorArtistName": "Korsakoff",
+        "anchorTrackName": "Complexion"
+      }
+    },
+    {
+      "row": {
+        "style": "gabber",
+        "artist": "Korsakoff",
+        "song": "Close Your Eyes",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/78/02/e9/7802e926-9497-1c49-078a-7e0268612ec7/mzaf_13413606594032694096.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/04/6f/ae/046fae87-8fe8-0603-8efc-2e6a6e8abc6e/8717825536264.jpg/600x600bb.jpg",
+        "release_date": "2010-04-19",
+        "duration_sec": "290.625",
+        "artist_genre": "gabber",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/br/album/complexion/1861791086?i=1861791294&uo=4",
+        "source_url": "https://music.apple.com/br/album/close-your-eyes/1861791086?i=1861791287&uo=4",
+        "recording_id": "apple_music:1861791287",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "gabber",
+        "artist": "Korsakoff",
+        "song": "Close Your Eyes",
+        "recordingUrl": "https://music.apple.com/br/album/close-your-eyes/1861791086?i=1861791287&uo=4",
+        "recordingId": "apple_music:1861791287",
+        "provider": "apple_music",
+        "appleTrackId": "1861791287",
+        "releaseTitle": "Korsakoff Pres. Pink Noise",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/78/02/e9/7802e926-9497-1c49-078a-7e0268612ec7/mzaf_13413606594032694096.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/br/album/complexion/1861791086?i=1861791294&uo=4",
+        "evidenceLabel": "Korsakoff Pres. Pink Noise",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1861791086",
+        "appleArtistId": "164410289",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/br/album/close-your-eyes/1861791086",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Korsakoff"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:05:52.575Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/78/02/e9/7802e926-9497-1c49-078a-7e0268612ec7/mzaf_13413606594032694096.plus.aac.p.m4a",
+          "sha256": "82e14988cb8f5f0ff6510b9d24cd28543872a50bf1f6ad54daa74236f4e4f520",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.003537,
+            "pcmBytes": 10585248
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "990cf1709cd3c2a22c943514bd7bdb96af95082dde945cd48a2314a39b8cc2ba",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1006015680294707,
+          "checkedAt": "2026-12-18T05:05:52.575Z",
+          "recordingId": "apple_music:1861791287",
+          "artist": "Korsakoff",
+          "song": "Close Your Eyes",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/78/02/e9/7802e926-9497-1c49-078a-7e0268612ec7/mzaf_13413606594032694096.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "20244b17cd5165fea67b7ed354c55c1211afbbe2298f35f9926a6a1d98031b26",
+          "playbackRate": 3
+        },
+        "metadataSha256": "28abe614a1f3adb908dc4d431eea11849c61ab0853c40f5927323dd8280a12f4",
+        "anchorRecordingId": "apple_music:1861791294",
+        "anchorArtistName": "Korsakoff",
+        "anchorTrackName": "Complexion"
+      }
+    },
+    {
+      "row": {
+        "style": "gabber",
+        "artist": "Korsakoff",
+        "song": "Surround Me",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ab/ee/04/abee0478-e37c-2d3f-74fc-2af5538c63b8/mzaf_14236449850416196428.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/04/6f/ae/046fae87-8fe8-0603-8efc-2e6a6e8abc6e/8717825536264.jpg/600x600bb.jpg",
+        "release_date": "2010-04-19",
+        "duration_sec": "305.557",
+        "artist_genre": "gabber",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/br/album/complexion/1861791086?i=1861791294&uo=4",
+        "source_url": "https://music.apple.com/br/album/surround-me/1861791086?i=1861791288&uo=4",
+        "recording_id": "apple_music:1861791288",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "gabber",
+        "artist": "Korsakoff",
+        "song": "Surround Me",
+        "recordingUrl": "https://music.apple.com/br/album/surround-me/1861791086?i=1861791288&uo=4",
+        "recordingId": "apple_music:1861791288",
+        "provider": "apple_music",
+        "appleTrackId": "1861791288",
+        "releaseTitle": "Korsakoff Pres. Pink Noise",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ab/ee/04/abee0478-e37c-2d3f-74fc-2af5538c63b8/mzaf_14236449850416196428.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/br/album/complexion/1861791086?i=1861791294&uo=4",
+        "evidenceLabel": "Korsakoff Pres. Pink Noise",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1861791086",
+        "appleArtistId": "164410289",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/br/album/surround-me/1861791086",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Korsakoff"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:09:37.901Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ab/ee/04/abee0478-e37c-2d3f-74fc-2af5538c63b8/mzaf_14236449850416196428.plus.aac.p.m4a",
+          "sha256": "5b548e7fc85cdc1bd00617c5cb873f50b9b952f2d172bf6e52fca0964a5404c2",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.003537,
+            "pcmBytes": 10585248
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "990cf1709cd3c2a22c943514bd7bdb96af95082dde945cd48a2314a39b8cc2ba",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.4862498530239323,
+          "checkedAt": "2026-12-18T05:09:37.901Z",
+          "recordingId": "apple_music:1861791288",
+          "artist": "Korsakoff",
+          "song": "Surround Me",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ab/ee/04/abee0478-e37c-2d3f-74fc-2af5538c63b8/mzaf_14236449850416196428.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "38a66e63c590d6881092f33fad10c1ef8f6143df61de54d88b6b1f61cacf01c3",
+          "playbackRate": 3
+        },
+        "metadataSha256": "28abe614a1f3adb908dc4d431eea11849c61ab0853c40f5927323dd8280a12f4",
+        "anchorRecordingId": "apple_music:1861791294",
+        "anchorArtistName": "Korsakoff",
+        "anchorTrackName": "Complexion"
+      }
+    },
+    {
+      "row": {
+        "style": "gabber",
+        "artist": "Korsakoff",
+        "song": "Focus",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ba/e9/20/bae9203d-f7df-e054-f995-fa08201086f2/mzaf_4051426274477314267.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/04/6f/ae/046fae87-8fe8-0603-8efc-2e6a6e8abc6e/8717825536264.jpg/600x600bb.jpg",
+        "release_date": "2010-04-19",
+        "duration_sec": "310.936",
+        "artist_genre": "gabber",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/br/album/complexion/1861791086?i=1861791294&uo=4",
+        "source_url": "https://music.apple.com/br/album/focus/1861791086?i=1861791292&uo=4",
+        "recording_id": "apple_music:1861791292",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "gabber",
+        "artist": "Korsakoff",
+        "song": "Focus",
+        "recordingUrl": "https://music.apple.com/br/album/focus/1861791086?i=1861791292&uo=4",
+        "recordingId": "apple_music:1861791292",
+        "provider": "apple_music",
+        "appleTrackId": "1861791292",
+        "releaseTitle": "Korsakoff Pres. Pink Noise",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ba/e9/20/bae9203d-f7df-e054-f995-fa08201086f2/mzaf_4051426274477314267.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/br/album/complexion/1861791086?i=1861791294&uo=4",
+        "evidenceLabel": "Korsakoff Pres. Pink Noise",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1861791086",
+        "appleArtistId": "164410289",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/br/album/focus/1861791086",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Korsakoff"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:13:24.328Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ba/e9/20/bae9203d-f7df-e054-f995-fa08201086f2/mzaf_4051426274477314267.plus.aac.p.m4a",
+          "sha256": "b13900765b357b1f3d539ff5995721ebfa3b8404aca6bddddab96039b30699f5",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.003537,
+            "pcmBytes": 10585248
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "990cf1709cd3c2a22c943514bd7bdb96af95082dde945cd48a2314a39b8cc2ba",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1426285919717474,
+          "checkedAt": "2026-12-18T05:13:24.328Z",
+          "recordingId": "apple_music:1861791292",
+          "artist": "Korsakoff",
+          "song": "Focus",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ba/e9/20/bae9203d-f7df-e054-f995-fa08201086f2/mzaf_4051426274477314267.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "44d40f4a6ff96895f3b9343ea5702dd0304468c37db6788a7b9ef25288a0f86f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "28abe614a1f3adb908dc4d431eea11849c61ab0853c40f5927323dd8280a12f4",
+        "anchorRecordingId": "apple_music:1861791294",
+        "anchorArtistName": "Korsakoff",
+        "anchorTrackName": "Complexion"
+      }
+    },
+    {
+      "row": {
+        "style": "gabber",
+        "artist": "Korsakoff",
+        "song": "Free For All",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/20/ef/99/20ef99f1-2b3b-e07c-3a2c-91765a440c88/mzaf_10088732866569075507.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/04/6f/ae/046fae87-8fe8-0603-8efc-2e6a6e8abc6e/8717825536264.jpg/600x600bb.jpg",
+        "release_date": "2010-04-19",
+        "duration_sec": "278.5",
+        "artist_genre": "gabber",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/br/album/complexion/1861791086?i=1861791294&uo=4",
+        "source_url": "https://music.apple.com/gb/album/free-for-all/1861791086?i=1861791295&uo=4",
+        "recording_id": "apple_music:1861791295",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "gabber",
+        "artist": "Korsakoff",
+        "song": "Free For All",
+        "recordingUrl": "https://music.apple.com/gb/album/free-for-all/1861791086?i=1861791295&uo=4",
+        "recordingId": "apple_music:1861791295",
+        "provider": "apple_music",
+        "appleTrackId": "1861791295",
+        "releaseTitle": "Korsakoff Pres. Pink Noise",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/20/ef/99/20ef99f1-2b3b-e07c-3a2c-91765a440c88/mzaf_10088732866569075507.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/br/album/complexion/1861791086?i=1861791294&uo=4",
+        "evidenceLabel": "Korsakoff Pres. Pink Noise",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1861791086",
+        "appleArtistId": "164410289",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/free-for-all/1861791086",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Korsakoff"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:15:12.593Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/20/ef/99/20ef99f1-2b3b-e07c-3a2c-91765a440c88/mzaf_10088732866569075507.plus.aac.p.m4a",
+          "sha256": "ae8800df73f27c6ed774a9bff28a55a246deac170b6463cdac3279cd5904da6d",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.003537,
+            "pcmBytes": 10585248
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "990cf1709cd3c2a22c943514bd7bdb96af95082dde945cd48a2314a39b8cc2ba",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.343482884020559,
+          "checkedAt": "2026-12-18T05:15:12.593Z",
+          "recordingId": "apple_music:1861791295",
+          "artist": "Korsakoff",
+          "song": "Free For All",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/20/ef/99/20ef99f1-2b3b-e07c-3a2c-91765a440c88/mzaf_10088732866569075507.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d6f3b08169b6794bbab0990254080694b96fba13c727bcc921eefe87f2d770d3",
+          "playbackRate": 3
+        },
+        "metadataSha256": "4ba7042ccaae68d36c707ab58ff3bd4548240c5fc86a78839c40528447d557e8",
+        "anchorRecordingId": "apple_music:1861791294",
+        "anchorArtistName": "Korsakoff",
+        "anchorTrackName": "Complexion"
+      }
+    },
+    {
+      "row": {
+        "style": "gabber",
+        "artist": "Korsakoff",
+        "song": "Voices",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/df/aa/56/dfaa568a-31ec-eccb-9689-3ac083378c2e/mzaf_5763653025264422810.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/04/6f/ae/046fae87-8fe8-0603-8efc-2e6a6e8abc6e/8717825536264.jpg/600x600bb.jpg",
+        "release_date": "2010-04-19",
+        "duration_sec": "286.845",
+        "artist_genre": "gabber",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/br/album/complexion/1861791086?i=1861791294&uo=4",
+        "source_url": "https://music.apple.com/br/album/voices/1861791086?i=1861791296&uo=4",
+        "recording_id": "apple_music:1861791296",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "gabber",
+        "artist": "Korsakoff",
+        "song": "Voices",
+        "recordingUrl": "https://music.apple.com/br/album/voices/1861791086?i=1861791296&uo=4",
+        "recordingId": "apple_music:1861791296",
+        "provider": "apple_music",
+        "appleTrackId": "1861791296",
+        "releaseTitle": "Korsakoff Pres. Pink Noise",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/df/aa/56/dfaa568a-31ec-eccb-9689-3ac083378c2e/mzaf_5763653025264422810.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/br/album/complexion/1861791086?i=1861791294&uo=4",
+        "evidenceLabel": "Korsakoff Pres. Pink Noise",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1861791086",
+        "appleArtistId": "164410289",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/br/album/voices/1861791086",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Korsakoff"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:16:45.377Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/df/aa/56/dfaa568a-31ec-eccb-9689-3ac083378c2e/mzaf_5763653025264422810.plus.aac.p.m4a",
+          "sha256": "15b126e4893da1553c9e0834b9773a54c20312ec1fd6a33a181dc7ec7041f5c8",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.003537,
+            "pcmBytes": 10585248
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "990cf1709cd3c2a22c943514bd7bdb96af95082dde945cd48a2314a39b8cc2ba",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.137497648004073,
+          "checkedAt": "2026-12-18T05:16:45.377Z",
+          "recordingId": "apple_music:1861791296",
+          "artist": "Korsakoff",
+          "song": "Voices",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/df/aa/56/dfaa568a-31ec-eccb-9689-3ac083378c2e/mzaf_5763653025264422810.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "99466ab22ffe04cbecb182a2401b2e559770df6306515136b07d3ce75c1c04be",
+          "playbackRate": 3
+        },
+        "metadataSha256": "28abe614a1f3adb908dc4d431eea11849c61ab0853c40f5927323dd8280a12f4",
+        "anchorRecordingId": "apple_music:1861791294",
+        "anchorArtistName": "Korsakoff",
+        "anchorTrackName": "Complexion"
+      }
+    },
+    {
+      "row": {
+        "style": "gabber",
+        "artist": "Manu Le Malin",
+        "song": "X-Terror",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a4/bb/f9/a4bbf96f-2390-c25e-d3eb-8d6384231b91/mzaf_10696681484069767438.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/a6/be/a1/mzi.qskggfcm.tif/600x600bb.jpg",
+        "release_date": "1996-04-15",
+        "duration_sec": "388.589",
+        "artist_genre": "gabber",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/best-of-gabba/pl.6d1f686b978d46eb99242ad9c4373d48",
+        "source_url": "https://music.apple.com/us/album/x-terror/282574104?i=282574140&uo=4",
+        "recording_id": "apple_music:282574140",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "gabber",
+        "artist": "Manu Le Malin",
+        "song": "X-Terror",
+        "recordingUrl": "https://music.apple.com/us/album/x-terror/282574104?i=282574140&uo=4",
+        "recordingId": "apple_music:282574140",
+        "provider": "apple_music",
+        "appleTrackId": "282574140",
+        "releaseTitle": "Outlaw",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a4/bb/f9/a4bbf96f-2390-c25e-d3eb-8d6384231b91/mzaf_10696681484069767438.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/best-of-gabba/pl.6d1f686b978d46eb99242ad9c4373d48",
+        "evidenceLabel": "Apple Music · Best of Gabba · X-Terror",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "282574104",
+        "appleArtistId": "122925237",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/x-terror/282574104",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Manu Le Malin"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:00:34.607Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a4/bb/f9/a4bbf96f-2390-c25e-d3eb-8d6384231b91/mzaf_10696681484069767438.plus.aac.p.m4a",
+          "sha256": "67f27ee2c13430a89ac7a5d17cfb5b01b031f6187fd4ba7d80a235ac2cb10f3c",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7d5ead53363dac64518079b9a5a80e72fb5840bdfe9056759b5d29d2d47f03cf",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1716017870117215,
+          "checkedAt": "2026-12-18T05:00:34.607Z",
+          "recordingId": "apple_music:282574140",
+          "artist": "Manu Le Malin",
+          "song": "X-Terror",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a4/bb/f9/a4bbf96f-2390-c25e-d3eb-8d6384231b91/mzaf_10696681484069767438.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2ebf2019da20709ad28af3a37e61cece194eb7389d0bfc7c8a52aeeff81589c3",
+          "playbackRate": 3
+        },
+        "metadataSha256": "c4f3d6e8f33678c35086cd380b4d79693426752ef26f495955c9b289954893cf",
+        "playlist": {
+          "name": "Best of Gabba",
+          "position": 4,
+          "url": "https://music.apple.com/us/song/x-terror/282574140",
+          "observedAt": "2026-12-18T04:30:38.615Z",
+          "sha256": "e0edcc4ce0a1554a0971ada2952a2c001a8406fbe8edfb1e139b3f3c9cc3aaac"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "gabber",
+        "artist": "Delta 9",
+        "song": "Real Hardcore 98",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e8/63/c7/e863c733-9826-c9f2-a232-8b91ebaf60ce/mzaf_4571226661792886544.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/95/90/00/mzi.wnljufnh.tif/600x600bb.jpg",
+        "release_date": "1998-03-15",
+        "duration_sec": "210.099",
+        "artist_genre": "gabber",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/best-of-gabba/pl.6d1f686b978d46eb99242ad9c4373d48",
+        "source_url": "https://music.apple.com/us/album/real-hardcore-98/290785103?i=290785123&uo=4",
+        "recording_id": "apple_music:290785123",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "gabber",
+        "artist": "Delta 9",
+        "song": "Real Hardcore 98",
+        "recordingUrl": "https://music.apple.com/us/album/real-hardcore-98/290785103?i=290785123&uo=4",
+        "recordingId": "apple_music:290785123",
+        "provider": "apple_music",
+        "appleTrackId": "290785123",
+        "releaseTitle": "Delta 9",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e8/63/c7/e863c733-9826-c9f2-a232-8b91ebaf60ce/mzaf_4571226661792886544.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/best-of-gabba/pl.6d1f686b978d46eb99242ad9c4373d48",
+        "evidenceLabel": "Apple Music · Best of Gabba · Real Hardcore 98",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "290785103",
+        "appleArtistId": "3557016",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/real-hardcore-98/290785103",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Delta 9"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:00:44.483Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e8/63/c7/e863c733-9826-c9f2-a232-8b91ebaf60ce/mzaf_4571226661792886544.plus.aac.p.m4a",
+          "sha256": "bc2e1d298c4d0ac055556f9e2ee7fa0655a3601cac9db47396218028aa581000",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "665ba2cc2f3ecf19b1bc471fcde796f12b2fea7098964e9681c8ccdca1ab7a4b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.358926951012011,
+          "checkedAt": "2026-12-18T05:00:44.483Z",
+          "recordingId": "apple_music:290785123",
+          "artist": "Delta 9",
+          "song": "Real Hardcore 98",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e8/63/c7/e863c733-9826-c9f2-a232-8b91ebaf60ce/mzaf_4571226661792886544.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "cbade2524d23327d37404da75ff228340be23363269258ecaec82930da17de1b",
+          "playbackRate": 3
+        },
+        "metadataSha256": "c4f3d6e8f33678c35086cd380b4d79693426752ef26f495955c9b289954893cf",
+        "playlist": {
+          "name": "Best of Gabba",
+          "position": 14,
+          "url": "https://music.apple.com/us/song/real-hardcore-98/290785123",
+          "observedAt": "2026-12-18T04:30:38.615Z",
+          "sha256": "e0edcc4ce0a1554a0971ada2952a2c001a8406fbe8edfb1e139b3f3c9cc3aaac"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "gabber",
+        "artist": "Pilldriver",
+        "song": "Apocalypse Never",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/49/21/cf/4921cf98-b56d-b19e-60e1-d19b2fe7e7fe/mzaf_9743420884504546390.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/24/e6/f9/mzi.cvvqaknb.jpg/600x600bb.jpg",
+        "release_date": "1997-01-01",
+        "duration_sec": "415.84",
+        "artist_genre": "gabber",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/best-of-gabba/pl.6d1f686b978d46eb99242ad9c4373d48",
+        "source_url": "https://music.apple.com/us/album/apocalypse-never/294228165?i=294228170&uo=4",
+        "recording_id": "apple_music:294228170",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "gabber",
+        "artist": "Pilldriver",
+        "song": "Apocalypse Never",
+        "recordingUrl": "https://music.apple.com/us/album/apocalypse-never/294228165?i=294228170&uo=4",
+        "recordingId": "apple_music:294228170",
+        "provider": "apple_music",
+        "appleTrackId": "294228170",
+        "releaseTitle": "Classic Hardcore, Vol. 3 (Marc Acardipane Presents) [Remastered] - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/49/21/cf/4921cf98-b56d-b19e-60e1-d19b2fe7e7fe/mzaf_9743420884504546390.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/best-of-gabba/pl.6d1f686b978d46eb99242ad9c4373d48",
+        "evidenceLabel": "Apple Music · Best of Gabba · Apocalypse Never",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "294228165",
+        "appleArtistId": "200767694",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/apocalypse-never/294228165",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Pilldriver"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:00:41.017Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/49/21/cf/4921cf98-b56d-b19e-60e1-d19b2fe7e7fe/mzaf_9743420884504546390.plus.aac.p.m4a",
+          "sha256": "5033897fc802647a49b221732687fa027aefe8b72254a7479f13cbb6b0ca6ccc",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b7c9d60fa114f092a0196b5037900c48a2a702ca80667454c4f8ba504eaec652",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1972141360115858,
+          "checkedAt": "2026-12-18T05:00:41.017Z",
+          "recordingId": "apple_music:294228170",
+          "artist": "Pilldriver",
+          "song": "Apocalypse Never",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/49/21/cf/4921cf98-b56d-b19e-60e1-d19b2fe7e7fe/mzaf_9743420884504546390.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "79fc3d8d541a3dadcf797893f122af096a9f97d65d86798478a55f9b33e66794",
+          "playbackRate": 3
+        },
+        "metadataSha256": "c4f3d6e8f33678c35086cd380b4d79693426752ef26f495955c9b289954893cf",
+        "playlist": {
+          "name": "Best of Gabba",
+          "position": 10,
+          "url": "https://music.apple.com/us/song/apocalypse-never/294228170",
+          "observedAt": "2026-12-18T04:30:38.615Z",
+          "sha256": "e0edcc4ce0a1554a0971ada2952a2c001a8406fbe8edfb1e139b3f3c9cc3aaac"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "gabber",
+        "artist": "NASENBLUTEN",
+        "song": "Punks Jump Up to Get Beat Down",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/33/4f/f4/334ff432-916b-9a84-4478-e2c19641e3ae/mzaf_8374949391896030168.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/6f/66/8b/mzi.gypicqet.tif/600x600bb.jpg",
+        "release_date": "1997-03-22",
+        "duration_sec": "278.726",
+        "artist_genre": "gabber",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/best-of-gabba/pl.6d1f686b978d46eb99242ad9c4373d48",
+        "source_url": "https://music.apple.com/us/album/punks-jump-up-to-get-beat-down/294842574?i=294842783&uo=4",
+        "recording_id": "apple_music:294842783",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "gabber",
+        "artist": "NASENBLUTEN",
+        "song": "Punks Jump Up to Get Beat Down",
+        "recordingUrl": "https://music.apple.com/us/album/punks-jump-up-to-get-beat-down/294842574?i=294842783&uo=4",
+        "recordingId": "apple_music:294842783",
+        "provider": "apple_music",
+        "appleTrackId": "294842783",
+        "releaseTitle": "Not As Good As 100% No Soul Guaranteed",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/33/4f/f4/334ff432-916b-9a84-4478-e2c19641e3ae/mzaf_8374949391896030168.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/best-of-gabba/pl.6d1f686b978d46eb99242ad9c4373d48",
+        "evidenceLabel": "Apple Music · Best of Gabba · Punks Jump Up to Get Beat Down",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "294842574",
+        "appleArtistId": "269072134",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/punks-jump-up-to-get-beat-down/294842574",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "NASENBLUTEN"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:00:40.576Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/33/4f/f4/334ff432-916b-9a84-4478-e2c19641e3ae/mzaf_8374949391896030168.plus.aac.p.m4a",
+          "sha256": "48ebb33c9b9d1d38dedc17a9e3529cbf147ec8559540ed289987cf2db4ec9401",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ebedfc6a101136766dff3b28134741a55ceee3000949992dc62c951ec3f031a0",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1568655290213914,
+          "checkedAt": "2026-12-18T05:00:40.576Z",
+          "recordingId": "apple_music:294842783",
+          "artist": "NASENBLUTEN",
+          "song": "Punks Jump Up to Get Beat Down",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/33/4f/f4/334ff432-916b-9a84-4478-e2c19641e3ae/mzaf_8374949391896030168.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4e95e8cc8cd176bc8d6cdc2503d25d9abebaa9dbdaa88c416e4fb08d728fb13e",
+          "playbackRate": 3
+        },
+        "metadataSha256": "c4f3d6e8f33678c35086cd380b4d79693426752ef26f495955c9b289954893cf",
+        "playlist": {
+          "name": "Best of Gabba",
+          "position": 9,
+          "url": "https://music.apple.com/us/song/punks-jump-up-to-get-beat-down/294842783",
+          "observedAt": "2026-12-18T04:30:38.615Z",
+          "sha256": "e0edcc4ce0a1554a0971ada2952a2c001a8406fbe8edfb1e139b3f3c9cc3aaac"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "gabber",
+        "artist": "Lady Dana",
+        "song": "Nasty Girl",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/8d/96/ab/8d96ab1b-c16d-880b-4209-3420304dc1c6/mzaf_4496349621174310180.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/ab/81/82/mzi.flfwjibd.jpg/600x600bb.jpg",
+        "release_date": "2005-06-22",
+        "duration_sec": "318.12",
+        "artist_genre": "gabber",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/best-of-gabba/pl.6d1f686b978d46eb99242ad9c4373d48",
+        "source_url": "https://music.apple.com/us/album/nasty-girl/302792984?i=302792985&uo=4",
+        "recording_id": "apple_music:302792985",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "gabber",
+        "artist": "Lady Dana",
+        "song": "Nasty Girl",
+        "recordingUrl": "https://music.apple.com/us/album/nasty-girl/302792984?i=302792985&uo=4",
+        "recordingId": "apple_music:302792985",
+        "provider": "apple_music",
+        "appleTrackId": "302792985",
+        "releaseTitle": "Nasty Girl - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/8d/96/ab/8d96ab1b-c16d-880b-4209-3420304dc1c6/mzaf_4496349621174310180.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/best-of-gabba/pl.6d1f686b978d46eb99242ad9c4373d48",
+        "evidenceLabel": "Apple Music · Best of Gabba · Nasty Girl",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "302792984",
+        "appleArtistId": "179924536",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/nasty-girl/302792984",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Lady Dana"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:00:39.536Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/8d/96/ab/8d96ab1b-c16d-880b-4209-3420304dc1c6/mzaf_4496349621174310180.plus.aac.p.m4a",
+          "sha256": "204fdc5ea58ce08963a0a5cb56506d250233b1d2e4c38a0b58c9b6fead11cab7",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "489649c0c8852490dbbd745e024f778bd35dab1ca8cb1f4a0c61765ee67a6b9a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1315492529975106,
+          "checkedAt": "2026-12-18T05:00:39.536Z",
+          "recordingId": "apple_music:302792985",
+          "artist": "Lady Dana",
+          "song": "Nasty Girl",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/8d/96/ab/8d96ab1b-c16d-880b-4209-3420304dc1c6/mzaf_4496349621174310180.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d8a1a81da9c71ecd62bf1c068b0a7668c4ae0c9a371bdca624fb1874bfec367f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "c4f3d6e8f33678c35086cd380b4d79693426752ef26f495955c9b289954893cf",
+        "playlist": {
+          "name": "Best of Gabba",
+          "position": 7,
+          "url": "https://music.apple.com/us/song/nasty-girl/302792985",
+          "observedAt": "2026-12-18T04:30:38.615Z",
+          "sha256": "e0edcc4ce0a1554a0971ada2952a2c001a8406fbe8edfb1e139b3f3c9cc3aaac"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "gabber",
+        "artist": "Scott Brown",
+        "song": "Deny the Beat",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview19/v4/eb/cd/61/ebcd6146-1032-16b7-2b6a-b55ebebd48fb/mzaf_2517334743239399053.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/d3/77/fc/mzi.merdoscq.jpg/600x600bb.jpg",
+        "release_date": "2001-01-01",
+        "duration_sec": "299.704",
+        "artist_genre": "gabber",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/best-of-gabba/pl.6d1f686b978d46eb99242ad9c4373d48",
+        "source_url": "https://music.apple.com/us/album/deny-the-beat/328171972?i=328172012&uo=4",
+        "recording_id": "apple_music:328172012",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "gabber",
+        "artist": "Scott Brown",
+        "song": "Deny the Beat",
+        "recordingUrl": "https://music.apple.com/us/album/deny-the-beat/328171972?i=328172012&uo=4",
+        "recordingId": "apple_music:328172012",
+        "provider": "apple_music",
+        "appleTrackId": "328172012",
+        "releaseTitle": "Hardcore Classics",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview19/v4/eb/cd/61/ebcd6146-1032-16b7-2b6a-b55ebebd48fb/mzaf_2517334743239399053.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/best-of-gabba/pl.6d1f686b978d46eb99242ad9c4373d48",
+        "evidenceLabel": "Apple Music · Best of Gabba · Deny the Beat",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "328171972",
+        "appleArtistId": "68236798",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/deny-the-beat/328171972",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Scott Brown"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:12.908Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview19/v4/eb/cd/61/ebcd6146-1032-16b7-2b6a-b55ebebd48fb/mzaf_2517334743239399053.plus.aac.p.m4a",
+          "sha256": "3831a185efe88704f1e1a5eddfd412f8a772221ae640924ce64076e8960f51e2",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4c0e8e5c92977cddd712313da8678a9f5c8fb0c3d6b682aa48ef38183ab484ba",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.373888689999896,
+          "checkedAt": "2026-12-18T05:01:12.908Z",
+          "recordingId": "apple_music:328172012",
+          "artist": "Scott Brown",
+          "song": "Deny the Beat",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview19/v4/eb/cd/61/ebcd6146-1032-16b7-2b6a-b55ebebd48fb/mzaf_2517334743239399053.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5f07e74ea8222cf6b5623bddc633c0775cf534b6670fc119c985dea32c259315",
+          "playbackRate": 3
+        },
+        "metadataSha256": "c4f3d6e8f33678c35086cd380b4d79693426752ef26f495955c9b289954893cf",
+        "playlist": {
+          "name": "Best of Gabba",
+          "position": 15,
+          "url": "https://music.apple.com/us/song/deny-the-beat/328172012",
+          "observedAt": "2026-12-18T04:30:38.615Z",
+          "sha256": "e0edcc4ce0a1554a0971ada2952a2c001a8406fbe8edfb1e139b3f3c9cc3aaac"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "gabber",
+        "artist": "The Dark Twins & Paul Elstak",
+        "song": "Beat the System (The Dark Twins vs. Paul Elstak)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/27/4a/4e/274a4ef4-7e58-8c73-cd34-fb70ce3c2fad/mzaf_7766614419394861088.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/dd/68/db/dd68db23-f0a8-625a-faba-0d41c6e2ed53/cover.jpg/600x600bb.jpg",
+        "release_date": "2012-10-31",
+        "duration_sec": "230.04",
+        "artist_genre": "gabber",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/best-of-gabba/pl.6d1f686b978d46eb99242ad9c4373d48",
+        "source_url": "https://music.apple.com/us/album/beat-the-system-the-dark-twins-vs-paul-elstak/567071507?i=567071559&uo=4",
+        "recording_id": "apple_music:567071559",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "gabber",
+        "artist": "The Dark Twins & Paul Elstak",
+        "song": "Beat the System (The Dark Twins vs. Paul Elstak)",
+        "recordingUrl": "https://music.apple.com/us/album/beat-the-system-the-dark-twins-vs-paul-elstak/567071507?i=567071559&uo=4",
+        "recordingId": "apple_music:567071559",
+        "provider": "apple_music",
+        "appleTrackId": "567071559",
+        "releaseTitle": "The Evolution of Hate",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/27/4a/4e/274a4ef4-7e58-8c73-cd34-fb70ce3c2fad/mzaf_7766614419394861088.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/best-of-gabba/pl.6d1f686b978d46eb99242ad9c4373d48",
+        "evidenceLabel": "Apple Music · Best of Gabba · Beat the System (The Dark Twins vs. Paul Elstak)",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "567071507",
+        "appleArtistId": "567071563",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/us/album/beat-the-system-the-dark-twins-vs-paul-elstak/567071507",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "The Dark Twins & Paul Elstak"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:18.242Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/27/4a/4e/274a4ef4-7e58-8c73-cd34-fb70ce3c2fad/mzaf_7766614419394861088.plus.aac.p.m4a",
+          "sha256": "54b035f2bfda9d841cea16ad8e3224f1732163b6756d910373ebd15b2c73bc15",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.007982,
+            "pcmBytes": 10586816
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2b1730912f0e08a783b5f7f0774095d64513d5f815a7af8133873351b47d33bc",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.215900175988893,
+          "checkedAt": "2026-12-18T05:01:18.242Z",
+          "recordingId": "apple_music:567071559",
+          "artist": "The Dark Twins & Paul Elstak",
+          "song": "Beat the System (The Dark Twins vs. Paul Elstak)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/27/4a/4e/274a4ef4-7e58-8c73-cd34-fb70ce3c2fad/mzaf_7766614419394861088.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5e442247d8e809ad11bd0768ba9ce23880aa5c2e200383a9c64e13206201c4ea",
+          "playbackRate": 3
+        },
+        "metadataSha256": "c4f3d6e8f33678c35086cd380b4d79693426752ef26f495955c9b289954893cf",
+        "playlist": {
+          "name": "Best of Gabba",
+          "position": 11,
+          "url": "https://music.apple.com/us/song/beat-the-system-the-dark-twins-vs-paul-elstak/567071559",
+          "observedAt": "2026-12-18T04:30:38.615Z",
+          "sha256": "e0edcc4ce0a1554a0971ada2952a2c001a8406fbe8edfb1e139b3f3c9cc3aaac"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "gabber",
+        "artist": "Philthy Fingers",
+        "song": "Move Bitch (Original)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f5/4c/2f/f54c2f28-cb79-ad05-1ad5-b793c8738404/mzaf_15866524483974356194.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/d4/45/ea/d445ea10-201a-e422-fc73-76e83f516e84/cover_10052794.jpg/600x600bb.jpg",
+        "release_date": "2012-08-02",
+        "duration_sec": "298.5",
+        "artist_genre": "gabber",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/move-bitch-original/605293812",
+        "source_url": "https://music.apple.com/us/album/move-bitch-original/605293812?i=605293849&uo=4",
+        "recording_id": "apple_music:605293849",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "gabber",
+        "artist": "Philthy Fingers",
+        "song": "Move Bitch (Original)",
+        "recordingUrl": "https://music.apple.com/us/album/move-bitch-original/605293812?i=605293849&uo=4",
+        "recordingId": "apple_music:605293849",
+        "provider": "apple_music",
+        "appleTrackId": "605293849",
+        "releaseTitle": "Gabber Boom!",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f5/4c/2f/f54c2f28-cb79-ad05-1ad5-b793c8738404/mzaf_15866524483974356194.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/move-bitch-original/605293812",
+        "evidenceLabel": "Apple Music · Gabber Boom!",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "605293812",
+        "appleArtistId": "442526864",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/move-bitch-original/605293812",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Philthy Fingers"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:01:20.776Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f5/4c/2f/f54c2f28-cb79-ad05-1ad5-b793c8738404/mzaf_15866524483974356194.plus.aac.p.m4a",
+          "sha256": "0c6a7498ff407b97c926d997beef3645500e3625a986139dc37f65940b3702f0",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d72bf20604acff5403e03a48d1bbd6b154fe7b57ab333adf1aca2cdb49fcc7ea",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1806400600170366,
+          "checkedAt": "2026-12-18T05:01:20.776Z",
+          "recordingId": "apple_music:605293849",
+          "artist": "Philthy Fingers",
+          "song": "Move Bitch (Original)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f5/4c/2f/f54c2f28-cb79-ad05-1ad5-b793c8738404/mzaf_15866524483974356194.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a0b59d5a1ce2ff6d4ae835849760813ec3e82706e1c66a460176dc4e71e8bf9c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "cde0a5de8f7abeecd52e003e565f0fc63e5935936bea6f387800c6f1b5e8c7ed"
+      }
+    },
+    {
+      "row": {
+        "style": "gabber",
+        "artist": "Ophidian",
+        "song": "Harlequin",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/0d/84/3e/0d843e12-c3f7-a9e1-823b-4e187355d77c/mzaf_142997563051692730.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/2e/68/e7/2e68e75f-8402-352e-2f2a-59cbc37007a1/8715576151330.jpg/600x600bb.jpg",
+        "release_date": "2013-11-15",
+        "duration_sec": "352.742",
+        "artist_genre": "gabber",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/the-rain/740509761?i=740509782&uo=4",
+        "source_url": "https://music.apple.com/us/album/harlequin/740509761?i=740509789&uo=4",
+        "recording_id": "apple_music:740509789",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "gabber",
+        "artist": "Ophidian",
+        "song": "Harlequin",
+        "recordingUrl": "https://music.apple.com/us/album/harlequin/740509761?i=740509789&uo=4",
+        "recordingId": "apple_music:740509789",
+        "provider": "apple_music",
+        "appleTrackId": "740509789",
+        "releaseTitle": "Between the Candle and the Star",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/0d/84/3e/0d843e12-c3f7-a9e1-823b-4e187355d77c/mzaf_142997563051692730.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/the-rain/740509761?i=740509782&uo=4",
+        "evidenceLabel": "Between the Candle and the Star",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "740509761",
+        "appleArtistId": "161287333",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/harlequin/740509761",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ophidian"
+          }
+        ],
+        "checkedAt": "2026-12-18T04:57:12.538Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/0d/84/3e/0d843e12-c3f7-a9e1-823b-4e187355d77c/mzaf_142997563051692730.plus.aac.p.m4a",
+          "sha256": "6c6f13371878314a7f95103da439649d6ac828cec61319c14bf4304f8e6c451e",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bf30e2089b01d23d38c3c4dfa1ecd4fecf99825269ab074f762446a325c4460a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3937544459859574,
+          "checkedAt": "2026-12-18T04:57:12.538Z",
+          "recordingId": "apple_music:740509789",
+          "artist": "Ophidian",
+          "song": "Harlequin",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/0d/84/3e/0d843e12-c3f7-a9e1-823b-4e187355d77c/mzaf_142997563051692730.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1e44b1cef814bf5cea0bde56d4c90113f4ff11a9c67d47a3124e4a90f152ff17",
+          "playbackRate": 3
+        },
+        "metadataSha256": "30a940fc65e61b6e52897ffa959586ce687c2170240d8faee0227b5bf55a5611",
+        "anchorRecordingId": "apple_music:740509782",
+        "anchorArtistName": "Ophidian",
+        "anchorTrackName": "The Rain"
+      }
+    },
+    {
+      "row": {
+        "style": "gabber",
+        "artist": "Ophidian",
+        "song": "Kraken",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/85/be/94/85be9403-93df-fc37-302b-177acf69bf16/mzaf_15101665568543323796.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/2e/68/e7/2e68e75f-8402-352e-2f2a-59cbc37007a1/8715576151330.jpg/600x600bb.jpg",
+        "release_date": "2013-11-15",
+        "duration_sec": "261.818",
+        "artist_genre": "gabber",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/the-rain/740509761?i=740509782&uo=4",
+        "source_url": "https://music.apple.com/gb/album/kraken/740509761?i=740509791&uo=4",
+        "recording_id": "apple_music:740509791",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "gabber",
+        "artist": "Ophidian",
+        "song": "Kraken",
+        "recordingUrl": "https://music.apple.com/gb/album/kraken/740509761?i=740509791&uo=4",
+        "recordingId": "apple_music:740509791",
+        "provider": "apple_music",
+        "appleTrackId": "740509791",
+        "releaseTitle": "Between the Candle and the Star",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/85/be/94/85be9403-93df-fc37-302b-177acf69bf16/mzaf_15101665568543323796.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/the-rain/740509761?i=740509782&uo=4",
+        "evidenceLabel": "Between the Candle and the Star",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "740509761",
+        "appleArtistId": "161287333",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/kraken/740509761",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ophidian"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:02:02.539Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/85/be/94/85be9403-93df-fc37-302b-177acf69bf16/mzaf_15101665568543323796.plus.aac.p.m4a",
+          "sha256": "d5314794ad7caa9151111552dcebf07cfcf357ed054f8101f9ef4e615b7ed2f5",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bf30e2089b01d23d38c3c4dfa1ecd4fecf99825269ab074f762446a325c4460a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.238917717013942,
+          "checkedAt": "2026-12-18T05:02:02.539Z",
+          "recordingId": "apple_music:740509791",
+          "artist": "Ophidian",
+          "song": "Kraken",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/85/be/94/85be9403-93df-fc37-302b-177acf69bf16/mzaf_15101665568543323796.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b541fcafb22acb7c9a5137a9f9fcc7e9d37851caebaec1e7fd6df4b465c5af5f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "0cd8c46c6e390923e938e8937f26d8798079acbe2e5d2e4ff189d083efcd06e8",
+        "anchorRecordingId": "apple_music:740509782",
+        "anchorArtistName": "Ophidian",
+        "anchorTrackName": "The Rain"
+      }
+    },
+    {
+      "row": {
+        "style": "gabber",
+        "artist": "Ophidian",
+        "song": "Abandon",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4d/dd/91/4ddd91c0-c336-7594-30e2-f48905a8ef00/mzaf_9422322876362127193.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/2e/68/e7/2e68e75f-8402-352e-2f2a-59cbc37007a1/8715576151330.jpg/600x600bb.jpg",
+        "release_date": "2013-11-15",
+        "duration_sec": "489.6",
+        "artist_genre": "gabber",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/the-rain/740509761?i=740509782&uo=4",
+        "source_url": "https://music.apple.com/gb/album/abandon/740509761?i=740509800&uo=4",
+        "recording_id": "apple_music:740509800",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218b;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "gabber",
+        "artist": "Ophidian",
+        "song": "Abandon",
+        "recordingUrl": "https://music.apple.com/gb/album/abandon/740509761?i=740509800&uo=4",
+        "recordingId": "apple_music:740509800",
+        "provider": "apple_music",
+        "appleTrackId": "740509800",
+        "releaseTitle": "Between the Candle and the Star",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4d/dd/91/4ddd91c0-c336-7594-30e2-f48905a8ef00/mzaf_9422322876362127193.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/the-rain/740509761?i=740509782&uo=4",
+        "evidenceLabel": "Between the Candle and the Star",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218b",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "740509761",
+        "appleArtistId": "161287333",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/abandon/740509761",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ophidian"
+          }
+        ],
+        "checkedAt": "2026-12-18T05:06:07.018Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4d/dd/91/4ddd91c0-c336-7594-30e2-f48905a8ef00/mzaf_9422322876362127193.plus.aac.p.m4a",
+          "sha256": "dc4cfd3ac566223b049b81797e13aa8e210501d2ed2c9402441b999c6ed6535d",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bf30e2089b01d23d38c3c4dfa1ecd4fecf99825269ab074f762446a325c4460a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.429468867981545,
+          "checkedAt": "2026-12-18T05:06:07.018Z",
+          "recordingId": "apple_music:740509800",
+          "artist": "Ophidian",
+          "song": "Abandon",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4d/dd/91/4ddd91c0-c336-7594-30e2-f48905a8ef00/mzaf_9422322876362127193.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "523adddfdebe75cc2bb8d9de08387cd856b18a20b24dc22486e5e4778ab48445",
+          "playbackRate": 3
         },
         "metadataSha256": "0cd8c46c6e390923e938e8937f26d8798079acbe2e5d2e4ff189d083efcd06e8",
         "anchorRecordingId": "apple_music:740509782",
