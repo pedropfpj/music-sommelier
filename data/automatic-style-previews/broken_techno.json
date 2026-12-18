@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "broken_techno",
-  "checkedAt": "2026-12-13T22:26:32.518Z",
+  "checkedAt": "2026-12-18T01:13:06.508Z",
   "records": [
     {
       "row": {
@@ -353,6 +353,297 @@
           "receiptSha256": "9d9f6e10a6fa35b6e910dccee748a55c9cd0cd89db004e8a75b3d07405be3f5b",
           "approvedInputRecordSha256": "933f7c058a2ccc0c109581ed8b6f00f27184ab015cf4b0e93041d500e2109334"
         }
+      }
+    },
+    {
+      "row": {
+        "style": "broken_techno",
+        "artist": "Batu",
+        "song": "Marius",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/2b/12/54/2b1254f1-1f14-d329-7cb1-94911dec11bd/mzaf_4698811898081852817.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/21/d9/fa/21d9fa67-2199-4895-30e8-6ee757bb6b7b/5050580672987.png/600x600bb.jpg",
+        "release_date": "2017-06-23",
+        "duration_sec": "305",
+        "artist_genre": "Broken Techno / UK Bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/marius/1249412554?i=1249413376&uo=4",
+        "source_url": "https://music.apple.com/gb/album/marius/1249412554?i=1249413376&uo=4",
+        "recording_id": "apple_music:1249413376",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;catalog_edition_recovery_46;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "broken_techno",
+        "artist": "Batu",
+        "song": "Marius",
+        "recordingUrl": "https://music.apple.com/gb/album/marius/1249412554?i=1249413376&uo=4",
+        "recordingId": "apple_music:1249413376",
+        "provider": "apple_music",
+        "appleTrackId": "1249413376",
+        "releaseTitle": "Marius - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/2b/12/54/2b1254f1-1f14-d329-7cb1-94911dec11bd/mzaf_4698811898081852817.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/marius/1249412554?i=1249413376&uo=4",
+        "evidenceLabel": "Sonic Search · Broken Techno / UK Bass · techno_enrichment_v3_20260621.csv · Timedance",
+        "evidenceKind": "existing_curated_style_recording",
+        "priorStyleSource": "techno_enrichment_v3_20260621.csv",
+        "priorStyleTags": "",
+        "priorRowSha256": "b80311335e058e5354b4919ffaf6144b56e49f34ef13b9e71769f5ae7c3b2f57",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "catalog_edition_recovery_46",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1249412554",
+        "metadataUrl": "https://music.apple.com/gb/album/marius/1249412554",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Batu"
+          }
+        ],
+        "checkedAt": "2026-12-18T01:13:02.162Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/2b/12/54/2b1254f1-1f14-d329-7cb1-94911dec11bd/mzaf_4698811898081852817.plus.aac.p.m4a",
+          "sha256": "d5182e42fa3d9be5347ce9754e0efff0453a82299ea32a422a6fadcbea3cd784",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9c3e3aec9faa294b9d72f09d2f9202ef62dba1158ab3fdf32a11dee5d148af17",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.14233552332704,
+          "checkedAt": "2026-12-18T01:13:02.162Z",
+          "recordingId": "apple_music:1249413376",
+          "artist": "Batu",
+          "song": "Marius",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/2b/12/54/2b1254f1-1f14-d329-7cb1-94911dec11bd/mzaf_4698811898081852817.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a9970bd78376337f77e22f10667503e5de0e5f481a530144c9ef7f198dc0e71d"
+        },
+        "appleArtistId": "322775923",
+        "appleArtistName": "Batu",
+        "appleTrackName": "Marius",
+        "appleGenre": "Techno",
+        "appleDurationMillis": 305035,
+        "metadataSha256": "a8816468357b65c6b28844c75d98d80927bbad213da06bc043371e4891d1e36d",
+        "matchBasis": "normalized artist and title, curated style, release review",
+        "priorDurationSec": null
+      }
+    },
+    {
+      "row": {
+        "style": "broken_techno",
+        "artist": "Pangaea",
+        "song": "Hex",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/7a/01/8c/7a018cb9-e51a-9c98-f846-1d3835359be0/mzaf_8738298084194000980.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music5/v4/df/c9/f4/dfc9f407-60e5-9f64-d9b4-412b46f70703/5055317216526.jpg/600x600bb.jpg",
+        "release_date": "2011-09-12",
+        "duration_sec": "323",
+        "artist_genre": "Broken Techno / UK Techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/fr/album/hex/915285764?i=915285798&uo=4",
+        "source_url": "https://music.apple.com/fr/album/hex/915285764?i=915285798&uo=4",
+        "recording_id": "apple_music:915285798",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;catalog_edition_recovery_46;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "broken_techno",
+        "artist": "Pangaea",
+        "song": "Hex",
+        "recordingUrl": "https://music.apple.com/fr/album/hex/915285764?i=915285798&uo=4",
+        "recordingId": "apple_music:915285798",
+        "provider": "apple_music",
+        "appleTrackId": "915285798",
+        "releaseTitle": "Hex / Fatalist - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/7a/01/8c/7a018cb9-e51a-9c98-f846-1d3835359be0/mzaf_8738298084194000980.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/fr/album/hex/915285764?i=915285798&uo=4",
+        "evidenceLabel": "Sonic Search · Broken Techno / UK Techno · techno_enrichment_v3_20260621.csv · Hessle Audio",
+        "evidenceKind": "existing_curated_style_recording",
+        "priorStyleSource": "techno_enrichment_v3_20260621.csv",
+        "priorStyleTags": "",
+        "priorRowSha256": "edba7fa6612c0e7f1bcbf1a4a095d38ab53e16afdb4f19924176202356c90f79",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "catalog_edition_recovery_46",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "915285764",
+        "metadataUrl": "https://music.apple.com/fr/album/hex/915285764",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Pangaea"
+          }
+        ],
+        "checkedAt": "2026-12-18T01:13:03.670Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/7a/01/8c/7a018cb9-e51a-9c98-f846-1d3835359be0/mzaf_8738298084194000980.plus.aac.p.m4a",
+          "sha256": "7773ceb5939c41d3df323ffc55b30149e9e4438a6d638112f77183d90e06747a",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "cdc23cda80733e39ed2dc59d3932eaf247114b4fd68db33e9111f80e92976d32",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.147603474667218,
+          "checkedAt": "2026-12-18T01:13:03.670Z",
+          "recordingId": "apple_music:915285798",
+          "artist": "Pangaea",
+          "song": "Hex",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/7a/01/8c/7a018cb9-e51a-9c98-f846-1d3835359be0/mzaf_8738298084194000980.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1b627d25421422babddf91544fea20deb13dea2b0cb0044daf89ed584ea2ec41"
+        },
+        "appleArtistId": "1542680817",
+        "appleArtistName": "Pangaea",
+        "appleTrackName": "Hex",
+        "appleGenre": "Électronique",
+        "appleDurationMillis": 323242,
+        "metadataSha256": "e52b471bb6672100534353a79edc9dd57cc08345ebbea6ee269127bf9f07c1a1",
+        "matchBasis": "normalized artist and title, curated style, release review",
+        "priorDurationSec": null
+      }
+    },
+    {
+      "row": {
+        "style": "broken_techno",
+        "artist": "Pearson Sound",
+        "song": "XLB",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/17/b8/3e/17b83e5a-97a0-386d-50b5-141ea52aa490/mzaf_15897629150409481861.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music60/v4/e1/19/35/e1193572-ad5a-866e-8f16-b4996e5ffa04/5050580657397.jpg/600x600bb.jpg",
+        "release_date": "2016-05-26",
+        "duration_sec": "378",
+        "artist_genre": "Broken Techno / UK Bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/br/album/xlb/1138248733?i=1138248736&uo=4",
+        "source_url": "https://music.apple.com/br/album/xlb/1138248733?i=1138248736&uo=4",
+        "recording_id": "apple_music:1138248736",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;catalog_edition_recovery_46;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "broken_techno",
+        "artist": "Pearson Sound",
+        "song": "XLB",
+        "recordingUrl": "https://music.apple.com/br/album/xlb/1138248733?i=1138248736&uo=4",
+        "recordingId": "apple_music:1138248736",
+        "provider": "apple_music",
+        "appleTrackId": "1138248736",
+        "releaseTitle": "XLB - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/17/b8/3e/17b83e5a-97a0-386d-50b5-141ea52aa490/mzaf_15897629150409481861.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/br/album/xlb/1138248733?i=1138248736&uo=4",
+        "evidenceLabel": "Sonic Search · Broken Techno / UK Bass · techno_enrichment_v4_20260621.csv · Pearson Sound",
+        "evidenceKind": "existing_curated_style_recording",
+        "priorStyleSource": "techno_enrichment_v4_20260621.csv",
+        "priorStyleTags": "",
+        "priorRowSha256": "5df123af1e37579a92c30df8475cb91eba5fe61d890005954808b619a4324d85",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "catalog_edition_recovery_46",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1138248733",
+        "metadataUrl": "https://music.apple.com/br/album/xlb/1138248733",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Pearson Sound"
+          }
+        ],
+        "checkedAt": "2026-12-18T01:13:06.508Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/17/b8/3e/17b83e5a-97a0-386d-50b5-141ea52aa490/mzaf_15897629150409481861.plus.aac.p.m4a",
+          "sha256": "d45fc178dfb8e83410c7d195ae6f7f2c90a02b158dec9c4847a295e83776899a",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f539a7a242d9e80fd3c1d95a26fc235c92d7a7bf6979a00d6d280fea62abc00e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1304509059974053,
+          "checkedAt": "2026-12-18T01:13:06.508Z",
+          "recordingId": "apple_music:1138248736",
+          "artist": "Pearson Sound",
+          "song": "XLB",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/17/b8/3e/17b83e5a-97a0-386d-50b5-141ea52aa490/mzaf_15897629150409481861.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f40146f6167b85b070698b1e004da3c04467de8a1469796baaa56a75e9b907af"
+        },
+        "appleArtistId": "324306080",
+        "appleArtistName": "Pearson Sound",
+        "appleTrackName": "XLB",
+        "appleGenre": "Techno",
+        "appleDurationMillis": 378190,
+        "metadataSha256": "54d831a735baa332f2294c54619cf16994f8390b92e174637aac67b5d719266f",
+        "matchBasis": "normalized artist and title, curated style, release review",
+        "priorDurationSec": null
       }
     }
   ],

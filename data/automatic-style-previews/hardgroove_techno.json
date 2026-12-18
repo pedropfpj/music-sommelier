@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "hardgroove_techno",
-  "checkedAt": "2026-12-17T20:09:36.274Z",
+  "checkedAt": "2026-12-18T01:13:53.906Z",
   "records": [
     {
       "row": {
@@ -1840,6 +1840,103 @@
           "extraPlayCalls": 0,
           "receiptSha256": "6bb2ede03bc47393f63294d3d597264c6cb73ecfc9c5ee5fe4224fa7af8040cb"
         }
+      }
+    },
+    {
+      "row": {
+        "style": "hardgroove_techno",
+        "artist": "Samuel L Session",
+        "song": "Velvet",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/97/cb/bc/97cbbc2e-a8df-5f82-86be-ea45517b5dc2/mzaf_4176736365451525764.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/81/84/fa/8184fa36-ca11-ce0c-f11a-81bd0649ffb3/4065328193298.png/600x600bb.jpg",
+        "release_date": "2023-03-10",
+        "duration_sec": "495",
+        "artist_genre": "Hardgroove Techno / Loop Techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/velvet/1674810535?i=1674810537&uo=4",
+        "source_url": "https://music.apple.com/us/album/velvet/1674810535?i=1674810537&uo=4",
+        "recording_id": "apple_music:1674810537",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;catalog_edition_recovery_46;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardgroove_techno",
+        "artist": "Samuel L Session",
+        "song": "Velvet",
+        "recordingUrl": "https://music.apple.com/us/album/velvet/1674810535?i=1674810537&uo=4",
+        "recordingId": "apple_music:1674810537",
+        "provider": "apple_music",
+        "appleTrackId": "1674810537",
+        "releaseTitle": "New Soil",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/97/cb/bc/97cbbc2e-a8df-5f82-86be-ea45517b5dc2/mzaf_4176736365451525764.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/velvet/1674810535?i=1674810537&uo=4",
+        "evidenceLabel": "Sonic Search · Hardgroove Techno / Loop Techno · techno_enrichment_v3_20260621.csv · New Soil",
+        "evidenceKind": "existing_curated_style_recording",
+        "priorStyleSource": "techno_enrichment_v3_20260621.csv",
+        "priorStyleTags": "",
+        "priorRowSha256": "00ab855f196963ce4bfae54385e3c97828483ddab5cc7bf017345b57ab3b3cf1",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "catalog_edition_recovery_46",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1674810535",
+        "metadataUrl": "https://music.apple.com/us/album/velvet/1674810535",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Samuel L Session"
+          }
+        ],
+        "checkedAt": "2026-12-18T01:13:53.906Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/97/cb/bc/97cbbc2e-a8df-5f82-86be-ea45517b5dc2/mzaf_4176736365451525764.plus.aac.p.m4a",
+          "sha256": "3eb170ba8356bc265a3befccfbf28596310a26c9693ebbac030451b4b4964d4b",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d8e3892bb62d9df02ef25f91a3030aa67f61a7ec70aaa49604b2c545ca574744",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.165478291664238,
+          "checkedAt": "2026-12-18T01:13:53.906Z",
+          "recordingId": "apple_music:1674810537",
+          "artist": "Samuel L Session",
+          "song": "Velvet",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/97/cb/bc/97cbbc2e-a8df-5f82-86be-ea45517b5dc2/mzaf_4176736365451525764.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5d48cb81947ce0e1309acc25dc965f6fa48919b15e22a56443f4e9ab382dbce6"
+        },
+        "appleArtistId": "258174223",
+        "appleArtistName": "Samuel L Session",
+        "appleTrackName": "Velvet",
+        "appleGenre": "Electronic",
+        "appleDurationMillis": 494627,
+        "metadataSha256": "64ee226c4e90144b8cdd42f3090be1ea17279c135ae2d3c7f966f46629903196",
+        "matchBasis": "normalized artist and title, curated style, release review",
+        "priorDurationSec": null
       }
     }
   ],

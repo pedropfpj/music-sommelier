@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "forest_psy",
-  "checkedAt": "2026-12-14T20:31:17.667Z",
+  "checkedAt": "2026-12-18T01:14:18.601Z",
   "records": [
     {
       "row": {
@@ -3625,6 +3625,103 @@
           "receiptSha256": "c643bcd6543a44ba8ddda5f17ef2cebb38d1ad0c9db32bbe7646a36e7977ee50",
           "approvedInputRecordSha256": "7946e4d4b78cdc6734b221bfff2ddc0137d7695694864ca7c5514f6aea6c953f"
         }
+      }
+    },
+    {
+      "row": {
+        "style": "forest_psy",
+        "artist": "Procs",
+        "song": "Procsfound",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/71/c8/62/71c8621d-08ab-cffb-6409-613c581ca429/mzaf_1435307871726473064.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/54/a8/76/54a876e0-04d4-6127-bff2-0187be3cb889/cover.jpg/600x600bb.jpg",
+        "release_date": "2024-05-10",
+        "duration_sec": "849",
+        "artist_genre": "forest psy",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/procsfound/1743973865?i=1743973866&uo=4",
+        "source_url": "https://music.apple.com/gb/album/procsfound/1743973865?i=1743973866&uo=4",
+        "recording_id": "apple_music:1743973866",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;catalog_edition_recovery_46;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "forest_psy",
+        "artist": "Procs",
+        "song": "Procsfound",
+        "recordingUrl": "https://music.apple.com/gb/album/procsfound/1743973865?i=1743973866&uo=4",
+        "recordingId": "apple_music:1743973866",
+        "provider": "apple_music",
+        "appleTrackId": "1743973866",
+        "releaseTitle": "Sol Nedupp G​å​ngen - G​å​ngen - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/71/c8/62/71c8621d-08ab-cffb-6409-613c581ca429/mzaf_1435307871726473064.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/procsfound/1743973865?i=1743973866&uo=4",
+        "evidenceLabel": "Sonic Search · forest psy · verified_deezer_expansion_v7_curated · Sol Nedupp G​å​ngen - G​å​ngen",
+        "evidenceKind": "existing_curated_style_recording",
+        "priorStyleSource": "verified_deezer_expansion_v7_curated",
+        "priorStyleTags": "",
+        "priorRowSha256": "4b41469163721a03a0db9b51626e51c89b89493d585b916445ccf23c1e34faf2",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "catalog_edition_recovery_46",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1743973865",
+        "metadataUrl": "https://music.apple.com/gb/album/procsfound/1743973865",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Procs"
+          }
+        ],
+        "checkedAt": "2026-12-18T01:14:18.601Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/71/c8/62/71c8621d-08ab-cffb-6409-613c581ca429/mzaf_1435307871726473064.plus.aac.p.m4a",
+          "sha256": "89f25d2ff056204a74e109e6641819edb72b34fbbdd8bec262ee9194a9ab4e12",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.017959,
+            "pcmBytes": 5299264
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "492a1a4961ad824180181570449544b80fbcb63f6aa93662e216b546ea7e6463",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1860824166637713,
+          "checkedAt": "2026-12-18T01:14:18.601Z",
+          "recordingId": "apple_music:1743973866",
+          "artist": "Procs",
+          "song": "Procsfound",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/71/c8/62/71c8621d-08ab-cffb-6409-613c581ca429/mzaf_1435307871726473064.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8bea05f33ae291eedd2399a247be986e23575537d9667c77e6c42cf993e45b13"
+        },
+        "appleArtistId": "6080367",
+        "appleArtistName": "Procs",
+        "appleTrackName": "Procsfound",
+        "appleGenre": "Trance",
+        "appleDurationMillis": 849000,
+        "metadataSha256": "781448d89516238ec6759773f5ae1f140e00409b6abfb6ee6466ccf5447dee7a",
+        "matchBasis": "normalized artist and title, curated style, release review, duration within 2.1s",
+        "priorDurationSec": 849
       }
     }
   ],

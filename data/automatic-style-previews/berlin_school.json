@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "berlin_school",
-  "checkedAt": "2026-12-17T20:09:26.375Z",
+  "checkedAt": "2026-12-18T01:13:29.820Z",
   "records": [
     {
       "row": {
@@ -1081,6 +1081,200 @@
           "extraPlayCalls": 0,
           "receiptSha256": "a4335233140a301ef4128e4f99d888176215668b73aeecfdbe1582746747b55f"
         }
+      }
+    },
+    {
+      "row": {
+        "style": "berlin_school",
+        "artist": "Klaus Schulze",
+        "song": "Star Dancer II",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a7/d6/dc/a7d6dcb9-2328-fd96-98be-ce03782b6d4a/mzaf_17978610458836783803.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/03/54/17/03541782-70ac-e1d5-44e8-de7fcccb9069/00602557892598.rgb.jpg/600x600bb.jpg",
+        "release_date": "1977-12-01",
+        "duration_sec": "855",
+        "artist_genre": "Berlin School",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/stardancer-ii/1444180264?i=1444180542&uo=4",
+        "source_url": "https://music.apple.com/gb/album/stardancer-ii/1444180264?i=1444180542&uo=4",
+        "recording_id": "apple_music:1444180542",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;catalog_edition_recovery_46;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "berlin_school",
+        "artist": "Klaus Schulze",
+        "song": "Star Dancer II",
+        "recordingUrl": "https://music.apple.com/gb/album/stardancer-ii/1444180264?i=1444180542&uo=4",
+        "recordingId": "apple_music:1444180542",
+        "provider": "apple_music",
+        "appleTrackId": "1444180542",
+        "releaseTitle": "Body Love, Vol. 2 (Remastered 2017)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a7/d6/dc/a7d6dcb9-2328-fd96-98be-ce03782b6d4a/mzaf_17978610458836783803.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/stardancer-ii/1444180264?i=1444180542&uo=4",
+        "evidenceLabel": "Sonic Search · Berlin School · electronic_subgenre_expansion_v15_20260621 · Body Love",
+        "evidenceKind": "existing_curated_style_recording",
+        "priorStyleSource": "electronic_subgenre_expansion_v15_20260621",
+        "priorStyleTags": "berlin_school;Berlin School;berlin_school_sequencer_artist_depth;electronic_subgenre_expansion_v15_20260621",
+        "priorRowSha256": "8ecb57435a1e7e4f06972133c4f0f2710f3acf3c5254fc7e8d7444922ba2b048",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "catalog_edition_recovery_46",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1444180264",
+        "metadataUrl": "https://music.apple.com/gb/album/stardancer-ii/1444180264",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Klaus Schulze"
+          }
+        ],
+        "checkedAt": "2026-12-18T01:13:29.820Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a7/d6/dc/a7d6dcb9-2328-fd96-98be-ce03782b6d4a/mzaf_17978610458836783803.plus.aac.p.m4a",
+          "sha256": "bc26d06f6877c509040c1b4376bed88cd3194998300587a30b79b343a6011c06",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "703cdb4f47f0dc1533e630e85cb8cedca2dff2058b4cb7c3652a17a4dc668051",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1415186206690633,
+          "checkedAt": "2026-12-18T01:13:29.820Z",
+          "recordingId": "apple_music:1444180542",
+          "artist": "Klaus Schulze",
+          "song": "Star Dancer II",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a7/d6/dc/a7d6dcb9-2328-fd96-98be-ce03782b6d4a/mzaf_17978610458836783803.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2b2b06269b1e016d5026b77d36a2d9cbb48c73ca8079c2cdd69a15e9ad3c69dd"
+        },
+        "appleArtistId": "4076183",
+        "appleArtistName": "Klaus Schulze",
+        "appleTrackName": "Stardancer II",
+        "appleGenre": "Electronic",
+        "appleDurationMillis": 855080,
+        "metadataSha256": "62a89a869573783c1a2f21064d73099600e1eed4486124714b06a762df24c7f7",
+        "matchBasis": "normalized artist and title, curated style, release review, duration within 2.1s",
+        "priorDurationSec": 855
+      }
+    },
+    {
+      "row": {
+        "style": "berlin_school",
+        "artist": "Klaus Schulze",
+        "song": "Stardancer",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/1f/2f/2e/1f2f2e17-fe1a-d761-723b-5ce847d8ff90/mzaf_1798875976120240580.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/58/b9/aa/58b9aaf0-477d-1e54-04bc-afe8e6242201/00042281365829.rgb.jpg/600x600bb.jpg",
+        "release_date": "1977-01-01",
+        "duration_sec": "818",
+        "artist_genre": "Berlin School",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/stardancer/1443372930?i=1443372932&uo=4",
+        "source_url": "https://music.apple.com/gb/album/stardancer/1443372930?i=1443372932&uo=4",
+        "recording_id": "apple_music:1443372932",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;catalog_edition_recovery_46;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "berlin_school",
+        "artist": "Klaus Schulze",
+        "song": "Stardancer",
+        "recordingUrl": "https://music.apple.com/gb/album/stardancer/1443372930?i=1443372932&uo=4",
+        "recordingId": "apple_music:1443372932",
+        "provider": "apple_music",
+        "appleTrackId": "1443372932",
+        "releaseTitle": "Body Love (Original Soundtrack)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/1f/2f/2e/1f2f2e17-fe1a-d761-723b-5ce847d8ff90/mzaf_1798875976120240580.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/stardancer/1443372930?i=1443372932&uo=4",
+        "evidenceLabel": "Sonic Search · Berlin School · electronic_subgenre_expansion_v15_20260621 · Body Love Original Soundtrack",
+        "evidenceKind": "existing_curated_style_recording",
+        "priorStyleSource": "electronic_subgenre_expansion_v15_20260621",
+        "priorStyleTags": "berlin_school;Berlin School;berlin_school_sequencer_artist_depth;electronic_subgenre_expansion_v15_20260621",
+        "priorRowSha256": "ac1b9408c77fcb6b382422d7be7ca261eb67211a1445f7e69686a1729b45e930",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "catalog_edition_recovery_46",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1443372930",
+        "metadataUrl": "https://music.apple.com/gb/album/stardancer/1443372930",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Klaus Schulze"
+          }
+        ],
+        "checkedAt": "2026-12-18T01:13:29.135Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/1f/2f/2e/1f2f2e17-fe1a-d761-723b-5ce847d8ff90/mzaf_1798875976120240580.plus.aac.p.m4a",
+          "sha256": "e29b85f8e84a8905df27439f2c53402448b9088180ec1b86d9beb51f8637803d",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f8b2fa8e29195e347f6a35c584306c95794c15214c8a4545a3a20bf4d2c75d3a",
+          "width": 600,
+          "height": 595,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1360132590085494,
+          "checkedAt": "2026-12-18T01:13:29.135Z",
+          "recordingId": "apple_music:1443372932",
+          "artist": "Klaus Schulze",
+          "song": "Stardancer",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/1f/2f/2e/1f2f2e17-fe1a-d761-723b-5ce847d8ff90/mzaf_1798875976120240580.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c69411889200556560c58e3f5ecc942c4d68f8359071a38b403aaaf678c3697e"
+        },
+        "appleArtistId": "4076183",
+        "appleArtistName": "Klaus Schulze",
+        "appleTrackName": "Stardancer",
+        "appleGenre": "Soundtrack",
+        "appleDurationMillis": 818227,
+        "metadataSha256": "62a89a869573783c1a2f21064d73099600e1eed4486124714b06a762df24c7f7",
+        "matchBasis": "normalized artist and title, curated style, release review, duration within 2.1s",
+        "priorDurationSec": 818
       }
     }
   ],

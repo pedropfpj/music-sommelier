@@ -1177,12 +1177,109 @@
           "receiptSha256": "5b5f8f247902229cdd60460954dc25590d2ec73ad55c131f9b9168aa9c2bd947"
         }
       }
+    },
+    {
+      "row": {
+        "style": "ambient_dub",
+        "artist": "The Orb",
+        "song": "Blue Room",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/be/27/32/be273227-b3d7-dc80-9ad5-39660d0b6685/mzaf_15677893459047038781.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/48/96/32/489632f5-c2b1-6e50-a1f9-28906859cc65/00731451374920.rgb.jpg/600x600bb.jpg",
+        "release_date": "1992-01-01",
+        "duration_sec": "1055",
+        "artist_genre": "Ambient Dub",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/blue-room/1443195868?i=1443196041&uo=4",
+        "source_url": "https://music.apple.com/us/album/blue-room/1443195868?i=1443196041&uo=4",
+        "recording_id": "apple_music:1443196041",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;catalog_edition_recovery_46;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_dub",
+        "artist": "The Orb",
+        "song": "Blue Room",
+        "recordingUrl": "https://music.apple.com/us/album/blue-room/1443195868?i=1443196041&uo=4",
+        "recordingId": "apple_music:1443196041",
+        "provider": "apple_music",
+        "appleTrackId": "1443196041",
+        "releaseTitle": "U.F.Orb",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/be/27/32/be273227-b3d7-dc80-9ad5-39660d0b6685/mzaf_15677893459047038781.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/blue-room/1443195868?i=1443196041&uo=4",
+        "evidenceLabel": "Sonic Search · Ambient Dub · electronic_subgenre_expansion_v15_20260621 · U.F.Orb",
+        "evidenceKind": "existing_curated_style_recording",
+        "priorStyleSource": "electronic_subgenre_expansion_v15_20260621",
+        "priorStyleTags": "ambient_dub;Ambient Dub;ambient_dub_anchor;electronic_subgenre_expansion_v15_20260621",
+        "priorRowSha256": "95bb753587a3b08eeaca6bfb1e639d36047395effe4e5629e90eff386da7b365",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "catalog_edition_recovery_46",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1443195868",
+        "metadataUrl": "https://music.apple.com/us/album/blue-room/1443195868",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "The Orb"
+          }
+        ],
+        "checkedAt": "2026-12-18T01:13:11.739Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/be/27/32/be273227-b3d7-dc80-9ad5-39660d0b6685/mzaf_15677893459047038781.plus.aac.p.m4a",
+          "sha256": "44fcc1a46b57153e96226b8bea811c514060aca664695f36d0e20c52f8fc66e0",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8dc8906e84af27298e0f9a5e111c048cbfd3fb25edbcc42759b582628f28cc39",
+          "width": 600,
+          "height": 595,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1534460483271154,
+          "checkedAt": "2026-12-18T01:13:11.739Z",
+          "recordingId": "apple_music:1443196041",
+          "artist": "The Orb",
+          "song": "Blue Room",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/be/27/32/be273227-b3d7-dc80-9ad5-39660d0b6685/mzaf_15677893459047038781.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6c83fbe742a6eee13f97e921cf42de063ecb5f6b7ce191425d4fa9567e76fab3"
+        },
+        "appleArtistId": "77255",
+        "appleArtistName": "The Orb",
+        "appleTrackName": "Blue Room",
+        "appleGenre": "Pop",
+        "appleDurationMillis": 1054667,
+        "metadataSha256": "cb2ea64600acd6e23ae55acbcd58ee53ba6371be8b52f133db96915aa5465853",
+        "matchBasis": "normalized artist and title, curated style, release review, duration within 2.1s",
+        "priorDurationSec": 1054
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-17T22:05:45.208Z",
+  "checkedAt": "2026-12-18T01:13:11.739Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:1784299476",

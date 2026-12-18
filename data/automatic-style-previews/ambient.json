@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "ambient",
-  "checkedAt": "2026-12-13T22:28:02.428Z",
+  "checkedAt": "2026-12-18T01:14:16.017Z",
   "records": [
     {
       "row": {
@@ -455,6 +455,200 @@
           "receiptSha256": "0a3694cc316e87f7ccc92547cde2c653d8623e78187a1b956c707d9d57212fa6",
           "approvedInputRecordSha256": "c4806134d2d16558498193f340a4b8fa4570f768ba7a04ab9561bba8afedefd0"
         }
+      }
+    },
+    {
+      "row": {
+        "style": "ambient",
+        "artist": "Stars Of The Lid",
+        "song": "Sun Drugs",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/53/b7/39/53b7397d-ea42-1dd2-2121-33519b7c6be2/mzaf_13359150255427241320.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Features/6c/b4/0e/dj.jasufejm.jpg/600x600bb.jpg",
+        "release_date": "1996-01-01",
+        "duration_sec": "741",
+        "artist_genre": "ambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/sun-drugs/40883238?i=40883224&uo=4",
+        "source_url": "https://music.apple.com/us/album/sun-drugs/40883238?i=40883224&uo=4",
+        "recording_id": "apple_music:40883224",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;catalog_edition_recovery_46;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient",
+        "artist": "Stars Of The Lid",
+        "song": "Sun Drugs",
+        "recordingUrl": "https://music.apple.com/us/album/sun-drugs/40883238?i=40883224&uo=4",
+        "recordingId": "apple_music:40883224",
+        "provider": "apple_music",
+        "appleTrackId": "40883224",
+        "releaseTitle": "The Ballasted Orchestra",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/53/b7/39/53b7397d-ea42-1dd2-2121-33519b7c6be2/mzaf_13359150255427241320.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/sun-drugs/40883238?i=40883224&uo=4",
+        "evidenceLabel": "Sonic Search · ambient · catalog_playable_depth_v16_20260622 · The Ballasted Orchestra",
+        "evidenceKind": "existing_curated_style_recording",
+        "priorStyleSource": "catalog_playable_depth_v16_20260622",
+        "priorStyleTags": "ambient;ambient;playable_depth;catalog_playable_depth_v16_20260622",
+        "priorRowSha256": "52fd85e3e0c0eea72ca526b764a23a718b323907df4105ef235ee9cfdff1abf5",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "catalog_edition_recovery_46",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "40883238",
+        "metadataUrl": "https://music.apple.com/us/album/sun-drugs/40883238",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Stars of the Lid"
+          }
+        ],
+        "checkedAt": "2026-12-18T01:14:15.728Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/53/b7/39/53b7397d-ea42-1dd2-2121-33519b7c6be2/mzaf_13359150255427241320.plus.aac.p.m4a",
+          "sha256": "e0c88c2d7617bdd9c3cf5fe4e02c5741fdd81ea1e545ef0dbdc9719f5d8e9bc9",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7bece80a3657886f0823ccfb09975893f3e07a038b68645fc8eb761c77a93ccb",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1411188906591625,
+          "checkedAt": "2026-12-18T01:14:15.728Z",
+          "recordingId": "apple_music:40883224",
+          "artist": "Stars Of The Lid",
+          "song": "Sun Drugs",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/53/b7/39/53b7397d-ea42-1dd2-2121-33519b7c6be2/mzaf_13359150255427241320.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f995638d4ec4d3734216141cae74967b3b92f24bfefe0592a771d32d666fe3a8"
+        },
+        "appleArtistId": "40883221",
+        "appleArtistName": "Stars of the Lid",
+        "appleTrackName": "Sun Drugs",
+        "appleGenre": "Alternative",
+        "appleDurationMillis": 740867,
+        "metadataSha256": "f5f446da3960f545e7191675931a6b5fb1c702e5460184ca33baea049f7cec0d",
+        "matchBasis": "normalized artist and title, curated style, release review, duration within 2.1s",
+        "priorDurationSec": 740
+      }
+    },
+    {
+      "row": {
+        "style": "ambient",
+        "artist": "William Basinski",
+        "song": "dlp 3.1",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/a5/a7/7a/a5a77a33-4bdd-4a89-d10b-4a123359056c/mzaf_4090923213124305151.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/ed/1e/48/ed1e48ff-488b-269d-eafd-5e4df579f319/39011.jpg/600x600bb.jpg",
+        "release_date": "2003-02-11",
+        "duration_sec": "898",
+        "artist_genre": "ambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/dlp-3-1/1683863965?i=1683864194&uo=4",
+        "source_url": "https://music.apple.com/gb/album/dlp-3-1/1683863965?i=1683864194&uo=4",
+        "recording_id": "apple_music:1683864194",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;catalog_edition_recovery_46;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient",
+        "artist": "William Basinski",
+        "song": "dlp 3.1",
+        "recordingUrl": "https://music.apple.com/gb/album/dlp-3-1/1683863965?i=1683864194&uo=4",
+        "recordingId": "apple_music:1683864194",
+        "provider": "apple_music",
+        "appleTrackId": "1683864194",
+        "releaseTitle": "The Disintegration Loops II (Remastered)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/a5/a7/7a/a5a77a33-4bdd-4a89-d10b-4a123359056c/mzaf_4090923213124305151.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/dlp-3-1/1683863965?i=1683864194&uo=4",
+        "evidenceLabel": "Sonic Search · ambient · verified_deezer_expansion_v7_curated · The Disintegration Loops II (Remastered)",
+        "evidenceKind": "existing_curated_style_recording",
+        "priorStyleSource": "verified_deezer_expansion_v7_curated",
+        "priorStyleTags": "",
+        "priorRowSha256": "a121f41f42722ad717b16020674b073e7614783dfee646fcb7304724f492399c",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "catalog_edition_recovery_46",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1683863965",
+        "metadataUrl": "https://music.apple.com/gb/album/dlp-3-1/1683863965",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "William Basinski"
+          }
+        ],
+        "checkedAt": "2026-12-18T01:14:16.017Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/a5/a7/7a/a5a77a33-4bdd-4a89-d10b-4a123359056c/mzaf_4090923213124305151.plus.aac.p.m4a",
+          "sha256": "b3892424bafab125d3e8ab375c55806060e69891c3149cae936feccc8871280c",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1ae549ead58b7711e15837fd2c1648372dc60a8fed8406dbe731fcae09d44de5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1747070389990992,
+          "checkedAt": "2026-12-18T01:14:16.017Z",
+          "recordingId": "apple_music:1683864194",
+          "artist": "William Basinski",
+          "song": "dlp 3.1",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/a5/a7/7a/a5a77a33-4bdd-4a89-d10b-4a123359056c/mzaf_4090923213124305151.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "55864375eb9bc186a8d49956cc3e6b9f74a8e5c3daa667722398dbd2a016f8c3"
+        },
+        "appleArtistId": "14942177",
+        "appleArtistName": "William Basinski",
+        "appleTrackName": "Dlp 3.1",
+        "appleGenre": "Electronic",
+        "appleDurationMillis": 898000,
+        "metadataSha256": "aa5242cce65f7f9289d56fa4390e738e357d17d1b62fa4df01d6f25921bfb4c3",
+        "matchBasis": "normalized artist and title, curated style, release review, duration within 2.1s",
+        "priorDurationSec": 898
       }
     }
   ],

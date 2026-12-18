@@ -30,13 +30,14 @@ async function verifyReceipts() {
   const ids = new Set(), urls = new Set(), audio = new Set();
   const packs = [...AUTOMATIC_REVIEWED_STYLE_SOURCES, ['data/batida-reviewed-recordings.json', 'batida']];
   let legacy = 0;
-  const recovered = new Set();
+  const recovered = new Set(), editions = new Set();
   const added = new Set(), addedArtists = new Set(), addedStyles = new Set();
   for (const [file, style] of packs) {
     const pack = await read(file);
     for (const {row, proof} of pack.records) {
       const existingTitle = proof.requiredTags?.includes('catalog_single_review_20261217');
-      if (!existingTitle && !proof.requiredTags?.includes('automatic_variety_20261217')) continue;
+      const alternate = proof.requiredTags?.includes('catalog_edition_recovery_46');
+      if (!existingTitle && !alternate && !proof.requiredTags?.includes('automatic_variety_20261217')) continue;
       assert.equal(row.style, style);
       assert.ok(app.reviewedCatalogRowMatches(row, proof), row.recording_id);
       assert.equal(new URL(proof.evidenceUrl).protocol, 'https:');
@@ -52,7 +53,7 @@ async function verifyReceipts() {
       assert.ok(cover.httpStatus === 200 && cover.width >= 300 && cover.height >= 300);
       assert.match(cover.sha256, /^[a-f0-9]{64}$/);
       assert.match(check.sha256, /^[a-f0-9]{64}$/);
-      if (existingTitle) {
+      if (existingTitle || alternate) {
         // These are original titles with an Apple URL that was previously
         // filtered out. They must remain bound to the original catalog row.
         const rows = await read('data/runtime-catalog-v1/' + manifest.styles[style]);
@@ -61,13 +62,32 @@ async function verifyReceipts() {
         assert.ok(original, row.recording_id);
         assert.equal(proof.evidenceKind, 'existing_curated_style_recording');
         assert.equal(createHash('sha256').update(JSON.stringify(original)).digest('hex'), proof.priorRowSha256);
-        assert.ok(original.source_tags.split(';').includes('curated_artist'));
-        assert.ok(original.source_tags.split(';').includes(style));
-        assert.equal(original.source_url, row.source_url);
-        assert.equal(original.preview_url, row.preview_url);
-        assert.equal(original.duration_sec, row.duration_sec);
-        assert.match(playback.receiptSha256, /^[a-f0-9]{64}$/);
-        unique(recovered, [row.recording_id], 'Recovered recording');
+        if (alternate) {
+          const norm = value => value.toLowerCase().normalize('NFKD')
+            .replaceAll('&', 'and').replaceAll('ø', 'o').replaceAll('ł', 'l').replace(/[^a-z0-9]/g, '');
+          assert.equal(row.recording_id, 'apple_music:' + proof.appleTrackId);
+          assert.equal(new URL(row.source_url).hostname, 'music.apple.com');
+          assert.equal(new URL(row.source_url).searchParams.get('i'), proof.appleTrackId);
+          assert.equal(row.artist_genre, original.artist_genre);
+          assert.equal(proof.priorStyleTags, original.source_tags || '');
+          assert.equal(norm(proof.appleArtistName), norm(row.artist));
+          assert.equal(norm(proof.appleTrackName), norm(row.song));
+          assert.equal(+row.duration_sec, Math.round(proof.appleDurationMillis / 1000));
+          if (original.duration_sec) {
+            assert.ok(Math.abs(proof.appleDurationMillis - original.duration_sec * 1000) <= 2100);
+          }
+          assert.match(proof.metadataSha256, /^[a-f0-9]{64}$/);
+          assert.match(playback.receiptSha256, /^[a-f0-9]{64}$/);
+          unique(editions, [row.recording_id], 'Recovered edition');
+        } else {
+          assert.ok(original.source_tags.split(';').includes('curated_artist'));
+          assert.ok(original.source_tags.split(';').includes(style));
+          assert.equal(original.source_url, row.source_url);
+          assert.equal(original.preview_url, row.preview_url);
+          assert.equal(original.duration_sec, row.duration_sec);
+          assert.match(playback.receiptSha256, /^[a-f0-9]{64}$/);
+          unique(recovered, [row.recording_id], 'Recovered recording');
+        }
       } else {
         unique(added, [row.recording_id], 'New recording');
         addedArtists.add(proof.appleArtistId);
@@ -113,6 +133,8 @@ async function verifyReceipts() {
   }
   assert.equal(legacy, 27);
   assert.equal(ids.size, 890);
+  assert.equal(editions.size, 62);
+  for (const id of editions) assert.ok(!ids.has(id) && !added.has(id) && !recovered.has(id), 'Reused recording ' + id);
   assert.equal(recovered.size, 41);
   for (const id of recovered) assert.ok(!ids.has(id) && !added.has(id), 'Reused recording ' + id);
   assert.equal(added.size, 403);

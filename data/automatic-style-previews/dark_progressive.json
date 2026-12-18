@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "dark_progressive",
-  "checkedAt": "2026-12-14T20:30:12.012Z",
+  "checkedAt": "2026-12-18T01:14:16.753Z",
   "records": [
     {
       "row": {
@@ -3916,6 +3916,491 @@
           "receiptSha256": "4d3ae6e3be2af46246c559b4680e949eccda16f5fca03c5421f6202e5b3dbba2",
           "approvedInputRecordSha256": "25d80d53b8ebe5d85bf2c5fa698e278ee3439a7a73be2a5586f277922039c529"
         }
+      }
+    },
+    {
+      "row": {
+        "style": "dark_progressive",
+        "artist": "SourOne",
+        "song": "Cosmic Wallaby",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/aa/c6/7a/aac67a9a-2cdc-053e-1ece-3cab278b916f/mzaf_15496881274403119242.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/36/49/af/3649af95-985d-07dd-183e-602d7673ff7c/191515347862_Cover.jpg/600x600bb.jpg",
+        "release_date": "2017-04-17",
+        "duration_sec": "743",
+        "artist_genre": "dark progressive",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/cosmic-wallaby/1224843177?i=1224843539&uo=4",
+        "source_url": "https://music.apple.com/gb/album/cosmic-wallaby/1224843177?i=1224843539&uo=4",
+        "recording_id": "apple_music:1224843539",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;catalog_edition_recovery_46;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_progressive",
+        "artist": "SourOne",
+        "song": "Cosmic Wallaby",
+        "recordingUrl": "https://music.apple.com/gb/album/cosmic-wallaby/1224843177?i=1224843539&uo=4",
+        "recordingId": "apple_music:1224843539",
+        "provider": "apple_music",
+        "appleTrackId": "1224843539",
+        "releaseTitle": "Permutations, Vol. 5",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/aa/c6/7a/aac67a9a-2cdc-053e-1ece-3cab278b916f/mzaf_15496881274403119242.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/cosmic-wallaby/1224843177?i=1224843539&uo=4",
+        "evidenceLabel": "Sonic Search · dark progressive · catalog_playable_depth_v16_20260622 · Permutations, Vol. 5",
+        "evidenceKind": "existing_curated_style_recording",
+        "priorStyleSource": "catalog_playable_depth_v16_20260622",
+        "priorStyleTags": "dark_progressive;dark progressive;playable_depth;catalog_playable_depth_v16_20260622",
+        "priorRowSha256": "d21a327948df74bd3a2db0d00d1a4bdf4c90f3c6be089adb749340a8aa534202",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "catalog_edition_recovery_46",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1224843177",
+        "metadataUrl": "https://music.apple.com/gb/album/cosmic-wallaby/1224843177",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "SourOne"
+          }
+        ],
+        "checkedAt": "2026-12-18T01:14:13.163Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/aa/c6/7a/aac67a9a-2cdc-053e-1ece-3cab278b916f/mzaf_15496881274403119242.plus.aac.p.m4a",
+          "sha256": "a771b691c6b33a810b7fd775198e08838c3475be88971f4382260222f19c6207",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9eaeaab1380229b81a5751360c39bace2634c1345ea5f25bc87324b6d5075d2e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.133841994326772,
+          "checkedAt": "2026-12-18T01:14:13.163Z",
+          "recordingId": "apple_music:1224843539",
+          "artist": "SourOne",
+          "song": "Cosmic Wallaby",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/aa/c6/7a/aac67a9a-2cdc-053e-1ece-3cab278b916f/mzaf_15496881274403119242.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3e370e131337f5f353c1b4ce62714d77a0c144fe3b1194a10cfff3036e645511"
+        },
+        "appleArtistId": "357052726",
+        "appleArtistName": "SourOne",
+        "appleTrackName": "Cosmic Wallaby",
+        "appleGenre": "Trance",
+        "appleDurationMillis": 743466,
+        "metadataSha256": "ec60e83bb309c9375078d25f9054e01d220533144e1a9b7013c99b56da1dde4a",
+        "matchBasis": "normalized artist and title, curated style, release review, duration within 2.1s",
+        "priorDurationSec": 743
+      }
+    },
+    {
+      "row": {
+        "style": "dark_progressive",
+        "artist": "One Tasty Morsel",
+        "song": "How It Is",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ac/0d/63/ac0d63bd-70e0-937f-0bd9-15cbaf5f4911/mzaf_7842903260292079561.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/94/97/48/949748f6-b676-9a84-f5ed-d1e9e700807f/00_Cover_Art.jpg/600x600bb.jpg",
+        "release_date": "2019-11-05",
+        "duration_sec": "790",
+        "artist_genre": "dark progressive / zenonesque",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/how-it-is/1744917343?i=1744917344&uo=4",
+        "source_url": "https://music.apple.com/gb/album/how-it-is/1744917343?i=1744917344&uo=4",
+        "recording_id": "apple_music:1744917344",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;catalog_edition_recovery_46;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_progressive",
+        "artist": "One Tasty Morsel",
+        "song": "How It Is",
+        "recordingUrl": "https://music.apple.com/gb/album/how-it-is/1744917343?i=1744917344&uo=4",
+        "recordingId": "apple_music:1744917344",
+        "provider": "apple_music",
+        "appleTrackId": "1744917344",
+        "releaseTitle": "How It Is - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ac/0d/63/ac0d63bd-70e0-937f-0bd9-15cbaf5f4911/mzaf_7842903260292079561.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/how-it-is/1744917343?i=1744917344&uo=4",
+        "evidenceLabel": "Sonic Search · dark progressive / zenonesque · verified_deezer_expansion_v9_psytrance_subgenres · WEAPON Records 2.0",
+        "evidenceKind": "existing_curated_style_recording",
+        "priorStyleSource": "verified_deezer_expansion_v9_psytrance_subgenres",
+        "priorStyleTags": "",
+        "priorRowSha256": "d942388bc71c23a2f7b4be7ca0e8631e05095d02ddad6e11d2d851d13180af06",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "catalog_edition_recovery_46",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1744917343",
+        "metadataUrl": "https://music.apple.com/gb/album/how-it-is/1744917343",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "One Tasty Morsel"
+          }
+        ],
+        "checkedAt": "2026-12-18T01:14:14.354Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ac/0d/63/ac0d63bd-70e0-937f-0bd9-15cbaf5f4911/mzaf_7842903260292079561.plus.aac.p.m4a",
+          "sha256": "ba77f0fcf3d68478faec0db8036c45b025e04a1e7da02bdc2ae655817f3a6336",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000907,
+            "pcmBytes": 5296256
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9abdc02972c79ac4fda7511a431cd6df54ad012f48b95c66c7b29472c072b5e1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1592146183334933,
+          "checkedAt": "2026-12-18T01:14:14.354Z",
+          "recordingId": "apple_music:1744917344",
+          "artist": "One Tasty Morsel",
+          "song": "How It Is",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ac/0d/63/ac0d63bd-70e0-937f-0bd9-15cbaf5f4911/mzaf_7842903260292079561.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "233186c106fddccedfb9cc83de7338ae81c8e49c94d43567b0321712fe67f365"
+        },
+        "appleArtistId": "299952145",
+        "appleArtistName": "One Tasty Morsel",
+        "appleTrackName": "How It Is",
+        "appleGenre": "Dance",
+        "appleDurationMillis": 790346,
+        "metadataSha256": "e99d1944227cc8a571cf357040baebf9a0abb7dc0da5f19334a3f947ea9df588",
+        "matchBasis": "normalized artist and title, curated style, release review, duration within 2.1s",
+        "priorDurationSec": 790
+      }
+    },
+    {
+      "row": {
+        "style": "dark_progressive",
+        "artist": "Tetrameth",
+        "song": "Suburban Sorcerer",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/17/4c/c7/174cc779-32b7-b90b-7fd4-9081dba145b3/mzaf_18358086571368091.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b2/86/9a/b2869a6f-9e94-1cca-647e-0ca6d4664971/00_Cover_Art.jpg/600x600bb.jpg",
+        "release_date": "2014-08-11",
+        "duration_sec": "854",
+        "artist_genre": "dark progressive / zenonesque",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/suburban-sorcerer/1789710713?i=1789710714&uo=4",
+        "source_url": "https://music.apple.com/gb/album/suburban-sorcerer/1789710713?i=1789710714&uo=4",
+        "recording_id": "apple_music:1789710714",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;catalog_edition_recovery_46;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_progressive",
+        "artist": "Tetrameth",
+        "song": "Suburban Sorcerer",
+        "recordingUrl": "https://music.apple.com/gb/album/suburban-sorcerer/1789710713?i=1789710714&uo=4",
+        "recordingId": "apple_music:1789710714",
+        "provider": "apple_music",
+        "appleTrackId": "1789710714",
+        "releaseTitle": "Planting Seeds",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/17/4c/c7/174cc779-32b7-b90b-7fd4-9081dba145b3/mzaf_18358086571368091.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/suburban-sorcerer/1789710713?i=1789710714&uo=4",
+        "evidenceLabel": "Sonic Search · dark progressive / zenonesque · verified_deezer_expansion_v9_psytrance_subgenres · WEAPON Records 2.0",
+        "evidenceKind": "existing_curated_style_recording",
+        "priorStyleSource": "verified_deezer_expansion_v9_psytrance_subgenres",
+        "priorStyleTags": "",
+        "priorRowSha256": "33462f7c8b8bbe746c9b4054f2e478b5d200acfe0c319bf15ce1a816b2529450",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "catalog_edition_recovery_46",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1789710713",
+        "metadataUrl": "https://music.apple.com/gb/album/suburban-sorcerer/1789710713",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Tetrameth"
+          }
+        ],
+        "checkedAt": "2026-12-18T01:14:15.662Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/17/4c/c7/174cc779-32b7-b90b-7fd4-9081dba145b3/mzaf_18358086571368091.plus.aac.p.m4a",
+          "sha256": "aca5d458a5a1fd32be948c55c02ff6456e07bc0ca2e920f5419937116efcccb8",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000907,
+            "pcmBytes": 5296256
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c8a4a040fb262974b2a85f7b8abcbc19c6137c422dfe0fdfb90464603a67c773",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.158003434010859,
+          "checkedAt": "2026-12-18T01:14:15.662Z",
+          "recordingId": "apple_music:1789710714",
+          "artist": "Tetrameth",
+          "song": "Suburban Sorcerer",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/17/4c/c7/174cc779-32b7-b90b-7fd4-9081dba145b3/mzaf_18358086571368091.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8ac6b0fc8887cdb325c057d977bf8e153c488e12d81b56dc779f3ba22224fad3"
+        },
+        "appleArtistId": "256838781",
+        "appleArtistName": "Tetrameth",
+        "appleTrackName": "Suburban Sorcerer",
+        "appleGenre": "Dance",
+        "appleDurationMillis": 854339,
+        "metadataSha256": "5aaf7288668835cc0e72a35214e31bd09fc64d304a07124debef03607a4d3f32",
+        "matchBasis": "normalized artist and title, curated style, release review, duration within 2.1s",
+        "priorDurationSec": 854
+      }
+    },
+    {
+      "row": {
+        "style": "dark_progressive",
+        "artist": "Merkaba",
+        "song": "Heart Math",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/fa/aa/07/faaa072c-f4a8-dc99-ad47-6338ca9daf17/mzaf_1574878225979502255.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/4c/db/ba/4cdbba5c-c33d-ccec-8e46-149901c45467/887158298097_Cover.jpg/600x600bb.jpg",
+        "release_date": "2012-12-12",
+        "duration_sec": "732",
+        "artist_genre": "dark progressive",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/heart-math/588077563?i=588077565&uo=4",
+        "source_url": "https://music.apple.com/us/album/heart-math/588077563?i=588077565&uo=4",
+        "recording_id": "apple_music:588077565",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;catalog_edition_recovery_46;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_progressive",
+        "artist": "Merkaba",
+        "song": "Heart Math",
+        "recordingUrl": "https://music.apple.com/us/album/heart-math/588077563?i=588077565&uo=4",
+        "recordingId": "apple_music:588077565",
+        "provider": "apple_music",
+        "appleTrackId": "588077565",
+        "releaseTitle": "Galactic Ohm - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/fa/aa/07/faaa072c-f4a8-dc99-ad47-6338ca9daf17/mzaf_1574878225979502255.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/heart-math/588077563?i=588077565&uo=4",
+        "evidenceLabel": "Sonic Search · dark progressive · verified_deezer_expansion_v7_curated · Galactic Ohm",
+        "evidenceKind": "existing_curated_style_recording",
+        "priorStyleSource": "verified_deezer_expansion_v7_curated",
+        "priorStyleTags": "",
+        "priorRowSha256": "16cc5a279ec935210b74215675319f86fc284e325699bb859fd8063d53866f9e",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "catalog_edition_recovery_46",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "588077563",
+        "metadataUrl": "https://music.apple.com/us/album/heart-math/588077563",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Merkaba"
+          }
+        ],
+        "checkedAt": "2026-12-18T01:14:15.559Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/fa/aa/07/faaa072c-f4a8-dc99-ad47-6338ca9daf17/mzaf_1574878225979502255.plus.aac.p.m4a",
+          "sha256": "a9115447152363fd1881e6c0cf10821d81733ecf0204b942f834bc52a1c156a1",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "34dd0b0033d4ec85674ab2d18c800a4d0bc68ff02ebea2dfe385734eb742e33e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.140325157661158,
+          "checkedAt": "2026-12-18T01:14:15.559Z",
+          "recordingId": "apple_music:588077565",
+          "artist": "Merkaba",
+          "song": "Heart Math",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/fa/aa/07/faaa072c-f4a8-dc99-ad47-6338ca9daf17/mzaf_1574878225979502255.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2fbc11be48f4dbfdf7cf8a512071d48457131703cdcd496175066c2f04dfd80d"
+        },
+        "appleArtistId": "30837345",
+        "appleArtistName": "Merkaba",
+        "appleTrackName": "Heart Math",
+        "appleGenre": "Trance",
+        "appleDurationMillis": 731939,
+        "metadataSha256": "13cbf78acbc6887eeaf0987246220e7af8a0a285c405a2b5562820073b91b802",
+        "matchBasis": "normalized artist and title, curated style, release review, duration within 2.1s",
+        "priorDurationSec": 732
+      }
+    },
+    {
+      "row": {
+        "style": "dark_progressive",
+        "artist": "Tetrameth",
+        "song": "Psychological Pyrotechnics",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e4/93/47/e49347ca-ca32-c349-85e8-6d6798b479a2/mzaf_9816425200983694644.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/41/1e/05/411e05c2-a464-bf65-f458-6380f3c0d803/5017744101042_Cover.jpg/600x600bb.jpg",
+        "release_date": "2006-05-21",
+        "duration_sec": "798",
+        "artist_genre": "dark progressive",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/psychological-pyrotechnics/472155094?i=472155097&uo=4",
+        "source_url": "https://music.apple.com/gb/album/psychological-pyrotechnics/472155094?i=472155097&uo=4",
+        "recording_id": "apple_music:472155097",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;catalog_edition_recovery_46;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_progressive",
+        "artist": "Tetrameth",
+        "song": "Psychological Pyrotechnics",
+        "recordingUrl": "https://music.apple.com/gb/album/psychological-pyrotechnics/472155094?i=472155097&uo=4",
+        "recordingId": "apple_music:472155097",
+        "provider": "apple_music",
+        "appleTrackId": "472155097",
+        "releaseTitle": "Psychological Pyrotechnics",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e4/93/47/e49347ca-ca32-c349-85e8-6d6798b479a2/mzaf_9816425200983694644.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/psychological-pyrotechnics/472155094?i=472155097&uo=4",
+        "evidenceLabel": "Sonic Search · dark progressive · verified_deezer_expansion_v7_curated · Psychological Pyrotechnics",
+        "evidenceKind": "existing_curated_style_recording",
+        "priorStyleSource": "verified_deezer_expansion_v7_curated",
+        "priorStyleTags": "",
+        "priorRowSha256": "ba1d97920bff9a4f7ece02d1d645a74f47a121647e679745f0ec146ec09ab0a7",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "catalog_edition_recovery_46",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "472155094",
+        "metadataUrl": "https://music.apple.com/gb/album/psychological-pyrotechnics/472155094",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Tetrameth"
+          }
+        ],
+        "checkedAt": "2026-12-18T01:14:16.753Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e4/93/47/e49347ca-ca32-c349-85e8-6d6798b479a2/mzaf_9816425200983694644.plus.aac.p.m4a",
+          "sha256": "65e0236c7cdb0e7c03df8713da781bd634af9c9c28fe86229440b820b51912e6",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "66e36ddfc78c428e1ea3568dd2e9afa44584545bd345f5ecec7492d6440e6ac4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.140505073677693,
+          "checkedAt": "2026-12-18T01:14:16.753Z",
+          "recordingId": "apple_music:472155097",
+          "artist": "Tetrameth",
+          "song": "Psychological Pyrotechnics",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e4/93/47/e49347ca-ca32-c349-85e8-6d6798b479a2/mzaf_9816425200983694644.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ca247adea6171a03acbd11199aa067e9d362f1a1213bf5feda4a689b34e0e525"
+        },
+        "appleArtistId": "256838781",
+        "appleArtistName": "Tetrameth",
+        "appleTrackName": "Psychological Pyrotechnics",
+        "appleGenre": "Trance",
+        "appleDurationMillis": 797733,
+        "metadataSha256": "5aaf7288668835cc0e72a35214e31bd09fc64d304a07124debef03607a4d3f32",
+        "matchBasis": "normalized artist and title, curated style, release review, duration within 2.1s",
+        "priorDurationSec": 797
       }
     }
   ],

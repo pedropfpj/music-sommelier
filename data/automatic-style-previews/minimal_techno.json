@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "minimal_techno",
-  "checkedAt": "2026-12-17T20:08:58.991Z",
+  "checkedAt": "2026-12-18T01:13:32.209Z",
   "records": [
     {
       "row": {
@@ -617,6 +617,200 @@
           "extraPlayCalls": 0,
           "receiptSha256": "6ecd68a602732a6d2ed24863b97fd87b37d0db8352dd097c265bc52b24d8cf9d"
         }
+      }
+    },
+    {
+      "row": {
+        "style": "minimal_techno",
+        "artist": "Petre Inspirescu",
+        "song": "Miroslav 7",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/e0/dd/08/e0dd08b8-ad97-c4eb-51ff-23e25a1132c9/mzaf_7651400588105057170.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/c8/3a/ae/c83aae35-2629-7b06-9d35-76db3251c5ba/880319882517_cover.jpg/600x600bb.jpg",
+        "release_date": "2017-03-31",
+        "duration_sec": "741",
+        "artist_genre": "minimal techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/miroslav-7/1261735931?i=1261736206&uo=4",
+        "source_url": "https://music.apple.com/us/album/miroslav-7/1261735931?i=1261736206&uo=4",
+        "recording_id": "apple_music:1261736206",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;catalog_edition_recovery_46;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "minimal_techno",
+        "artist": "Petre Inspirescu",
+        "song": "Miroslav 7",
+        "recordingUrl": "https://music.apple.com/us/album/miroslav-7/1261735931?i=1261736206&uo=4",
+        "recordingId": "apple_music:1261736206",
+        "provider": "apple_music",
+        "appleTrackId": "1261736206",
+        "releaseTitle": "Vîntul Prin Salcii",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/e0/dd/08/e0dd08b8-ad97-c4eb-51ff-23e25a1132c9/mzaf_7651400588105057170.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/miroslav-7/1261735931?i=1261736206&uo=4",
+        "evidenceLabel": "Sonic Search · minimal techno · verified_deezer_expansion_v8_scene_depth · Vîntul Prin Salcii",
+        "evidenceKind": "existing_curated_style_recording",
+        "priorStyleSource": "verified_deezer_expansion_v8_scene_depth",
+        "priorStyleTags": "",
+        "priorRowSha256": "6c05e1c68e66853a8261be3e83335126846fab40104490cfd94fccf1c1ee60db",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "catalog_edition_recovery_46",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1261735931",
+        "metadataUrl": "https://music.apple.com/us/album/miroslav-7/1261735931",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Petre Inspirescu"
+          }
+        ],
+        "checkedAt": "2026-12-18T01:13:31.085Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/e0/dd/08/e0dd08b8-ad97-c4eb-51ff-23e25a1132c9/mzaf_7651400588105057170.plus.aac.p.m4a",
+          "sha256": "5e04de53b4de7bc9eb88544d4e8ab63e85240a2d342ff2e3e870d539a45b0c98",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0808877e2a5e1a2a87adb5d5fe3c7689821ced1c88fb73c9dc61021505e60749",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.127014157668961,
+          "checkedAt": "2026-12-18T01:13:31.085Z",
+          "recordingId": "apple_music:1261736206",
+          "artist": "Petre Inspirescu",
+          "song": "Miroslav 7",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/e0/dd/08/e0dd08b8-ad97-c4eb-51ff-23e25a1132c9/mzaf_7651400588105057170.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "43e7b10b2d98898b6d910e2bb3ca5eda4ad5ae12bda398ecab117355e2d11dac"
+        },
+        "appleArtistId": "349544148",
+        "appleArtistName": "Petre Inspirescu",
+        "appleTrackName": "Miroslav 7",
+        "appleGenre": "Electronic",
+        "appleDurationMillis": 740598,
+        "metadataSha256": "7c2f2ed7c5e0738fb6e0ee39aab320593cf39d2a1cf8c7ebbe1086c42d1af155",
+        "matchBasis": "normalized artist and title, curated style, release review, duration within 2.1s",
+        "priorDurationSec": 740
+      }
+    },
+    {
+      "row": {
+        "style": "minimal_techno",
+        "artist": "Plastikman",
+        "song": "Pakard",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fa/c1/3a/fac13afb-e871-63a5-004c-c89b776b2080/mzaf_10234162183431297150.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/d9/e6/4e/d9e64e50-5f4c-5720-fa13-ebccd203e308/192641482212_Cover.jpg/600x600bb.jpg",
+        "release_date": "1998-11-02",
+        "duration_sec": "734",
+        "artist_genre": "minimal techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/pakard/1508238359?i=1508238613&uo=4",
+        "source_url": "https://music.apple.com/gb/album/pakard/1508238359?i=1508238613&uo=4",
+        "recording_id": "apple_music:1508238613",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;catalog_edition_recovery_46;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "minimal_techno",
+        "artist": "Plastikman",
+        "song": "Pakard",
+        "recordingUrl": "https://music.apple.com/gb/album/pakard/1508238359?i=1508238613&uo=4",
+        "recordingId": "apple_music:1508238613",
+        "provider": "apple_music",
+        "appleTrackId": "1508238613",
+        "releaseTitle": "Artifakts (BC)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fa/c1/3a/fac13afb-e871-63a5-004c-c89b776b2080/mzaf_10234162183431297150.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/pakard/1508238359?i=1508238613&uo=4",
+        "evidenceLabel": "Sonic Search · minimal techno · verified_deezer_expansion_v8_scene_depth · Artifakts (BC)",
+        "evidenceKind": "existing_curated_style_recording",
+        "priorStyleSource": "verified_deezer_expansion_v8_scene_depth",
+        "priorStyleTags": "",
+        "priorRowSha256": "42ff7665501a5cb2838b6453a871335a8f00cbefca4b92948bc1600a3a78acbd",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "catalog_edition_recovery_46",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1508238359",
+        "metadataUrl": "https://music.apple.com/gb/album/pakard/1508238359",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Plastikman"
+          }
+        ],
+        "checkedAt": "2026-12-18T01:13:32.209Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fa/c1/3a/fac13afb-e871-63a5-004c-c89b776b2080/mzaf_10234162183431297150.plus.aac.p.m4a",
+          "sha256": "62f8898a90dcef1dbf10eff0f25a5567cbe5240baba2937e030f962bbe022f1e",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.017415,
+            "pcmBytes": 5299168
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6bf44476d09cb7f13a5b1a080cc2b67be2955eb5371df1c0b5b7570c8df74386",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1413196676701807,
+          "checkedAt": "2026-12-18T01:13:32.209Z",
+          "recordingId": "apple_music:1508238613",
+          "artist": "Plastikman",
+          "song": "Pakard",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fa/c1/3a/fac13afb-e871-63a5-004c-c89b776b2080/mzaf_10234162183431297150.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d38be6d640b49d68d85d4403f5c6c37b5bad166994175d025ba406cc436cf381"
+        },
+        "appleArtistId": "19379976",
+        "appleArtistName": "Plastikman",
+        "appleTrackName": "Pakard",
+        "appleGenre": "Techno",
+        "appleDurationMillis": 733840,
+        "metadataSha256": "8e43ab178082206d70649ba048d3f2e73912aa991532c1ff3a07046bfb75248e",
+        "matchBasis": "normalized artist and title, curated style, release review, duration within 2.1s",
+        "priorDurationSec": 733
       }
     }
   ],

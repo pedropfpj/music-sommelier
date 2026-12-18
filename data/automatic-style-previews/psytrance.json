@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "psytrance",
-  "checkedAt": "2026-12-13T22:18:14.563Z",
+  "checkedAt": "2026-12-18T01:13:44.773Z",
   "records": [
     {
       "row": {
@@ -411,6 +411,103 @@
           "receiptSha256": "f78822da6d06ce147cc5fb983bfd5556d38d7fefb84f97996f9168bd0258945d",
           "approvedInputRecordSha256": "49e57417a242518e6f484331c7ce8e0a87984355fd01f9a55827823de5863f43"
         }
+      }
+    },
+    {
+      "row": {
+        "style": "psytrance",
+        "artist": "Astrix",
+        "song": "Shamanic Tales",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e0/b9/26/e0b92643-ed16-4e65-ac8b-3184c91ea0ac/mzaf_5130104089061532355.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/60/e7/2e/60e72e7a-e4fc-2bc9-8eb9-c7eba3260d3f/192641279355_Cover.jpg/600x600bb.jpg",
+        "release_date": "2016-02-29",
+        "duration_sec": "782",
+        "artist_genre": "psytrance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/shamanic-tales/1455444398?i=1455444399&uo=4",
+        "source_url": "https://music.apple.com/us/album/shamanic-tales/1455444398?i=1455444399&uo=4",
+        "recording_id": "apple_music:1455444399",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;catalog_edition_recovery_46;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psytrance",
+        "artist": "Astrix",
+        "song": "Shamanic Tales",
+        "recordingUrl": "https://music.apple.com/us/album/shamanic-tales/1455444398?i=1455444399&uo=4",
+        "recordingId": "apple_music:1455444399",
+        "provider": "apple_music",
+        "appleTrackId": "1455444399",
+        "releaseTitle": "He.Art",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e0/b9/26/e0b92643-ed16-4e65-ac8b-3184c91ea0ac/mzaf_5130104089061532355.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/shamanic-tales/1455444398?i=1455444399&uo=4",
+        "evidenceLabel": "Sonic Search · psytrance · verified_deezer_expansion_v5 · He.art",
+        "evidenceKind": "existing_curated_style_recording",
+        "priorStyleSource": "verified_deezer_expansion_v5",
+        "priorStyleTags": "",
+        "priorRowSha256": "f891ec3deb4f56b90720d144ab7901ad723fe6e04ba64ea6caba3aab88848633",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "catalog_edition_recovery_46",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1455444398",
+        "metadataUrl": "https://music.apple.com/us/album/shamanic-tales/1455444398",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Astrix"
+          }
+        ],
+        "checkedAt": "2026-12-18T01:13:44.773Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e0/b9/26/e0b92643-ed16-4e65-ac8b-3184c91ea0ac/mzaf_5130104089061532355.plus.aac.p.m4a",
+          "sha256": "9137bc8e90accd44543c9d18e2861182106fb93b24e8fbc2214199846ad2bad1",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.001995,
+            "pcmBytes": 5296448
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e30be8318eaabc064556c64aed6de6b2435da2da0caadb659032b825d3e62a6a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1627527929986075,
+          "checkedAt": "2026-12-18T01:13:44.773Z",
+          "recordingId": "apple_music:1455444399",
+          "artist": "Astrix",
+          "song": "Shamanic Tales",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e0/b9/26/e0b92643-ed16-4e65-ac8b-3184c91ea0ac/mzaf_5130104089061532355.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0548ea4e244c8cebb6ee0e6b0681073e4e01e04e21d4c3d4ef2750a187137af3"
+        },
+        "appleArtistId": "71080670",
+        "appleArtistName": "Astrix",
+        "appleTrackName": "Shamanic Tales",
+        "appleGenre": "Trance",
+        "appleDurationMillis": 781623,
+        "metadataSha256": "79d1e3ed0f21cb53da5cd74eb548b2e2fa92145ba595f22d85e6b6eaf00c2d1f",
+        "matchBasis": "normalized artist and title, curated style, release review, duration within 2.1s",
+        "priorDurationSec": 781
       }
     }
   ],

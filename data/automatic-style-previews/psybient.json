@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "psybient",
-  "checkedAt": "2026-12-13T22:26:11.531Z",
+  "checkedAt": "2026-12-18T01:13:55.159Z",
   "records": [
     {
       "row": {
@@ -411,6 +411,103 @@
           "receiptSha256": "d3d17e5e54fb7e57324c5fc383aafeb3c19259953f05baad1b6fe7ced3fc0022",
           "approvedInputRecordSha256": "350c92dff9e22bb5ce3c5b2048974ab1450d91b827524b6bb85909e99de0e009"
         }
+      }
+    },
+    {
+      "row": {
+        "style": "psybient",
+        "artist": "Ott",
+        "song": "Jack's Cheese And Bread Snack",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/95/c0/25/95c025e8-08f2-bc94-1b5c-d0e9e3f58d39/mzaf_709397559032372384.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/cf/8e/dc/cf8edc75-189d-caae-813d-ce4951a53f9b/artwork.jpg/600x600bb.jpg",
+        "release_date": "2003-05-13",
+        "duration_sec": "772",
+        "artist_genre": "psybient",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/jacks-cheese-and-bread-snack/1635647185?i=1635647186&uo=4",
+        "source_url": "https://music.apple.com/us/album/jacks-cheese-and-bread-snack/1635647185?i=1635647186&uo=4",
+        "recording_id": "apple_music:1635647186",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;catalog_edition_recovery_46;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psybient",
+        "artist": "Ott",
+        "song": "Jack's Cheese And Bread Snack",
+        "recordingUrl": "https://music.apple.com/us/album/jacks-cheese-and-bread-snack/1635647185?i=1635647186&uo=4",
+        "recordingId": "apple_music:1635647186",
+        "provider": "apple_music",
+        "appleTrackId": "1635647186",
+        "releaseTitle": "Blumenkraft",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/95/c0/25/95c025e8-08f2-bc94-1b5c-d0e9e3f58d39/mzaf_709397559032372384.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/jacks-cheese-and-bread-snack/1635647185?i=1635647186&uo=4",
+        "evidenceLabel": "Sonic Search · psybient · verified_deezer_expansion_v5 · Blumenkraft",
+        "evidenceKind": "existing_curated_style_recording",
+        "priorStyleSource": "verified_deezer_expansion_v5",
+        "priorStyleTags": "",
+        "priorRowSha256": "d94d6fd19c6e9133eacbcb47c120eb0dd02f9dbb60c4b946e5b2e69829d7835c",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "catalog_edition_recovery_46",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1635647185",
+        "metadataUrl": "https://music.apple.com/us/album/jacks-cheese-and-bread-snack/1635647185",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ott"
+          }
+        ],
+        "checkedAt": "2026-12-18T01:13:55.159Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/95/c0/25/95c025e8-08f2-bc94-1b5c-d0e9e3f58d39/mzaf_709397559032372384.plus.aac.p.m4a",
+          "sha256": "f7ab60244b1da13f15de7909b5a3d810936ecbc34c1c69b8a83c6ea79fd3975c",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c04814b3459e129bd80d4c099bb87cc39e713010a728692436d7d661a7f5c06f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1375961573366915,
+          "checkedAt": "2026-12-18T01:13:55.159Z",
+          "recordingId": "apple_music:1635647186",
+          "artist": "Ott",
+          "song": "Jack's Cheese And Bread Snack",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/95/c0/25/95c025e8-08f2-bc94-1b5c-d0e9e3f58d39/mzaf_709397559032372384.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "46a2f657253cdd62a293aa4ab462f4fda7712893a12ce591d63094e6a050a459"
+        },
+        "appleArtistId": "414806878",
+        "appleArtistName": "Ott",
+        "appleTrackName": "Jack's Cheese and Bread Snack",
+        "appleGenre": "Electronica",
+        "appleDurationMillis": 772400,
+        "metadataSha256": "a5c3689574845880ea19887e14a6f4d8e843ae2ec53127760c99f799e53d4c89",
+        "matchBasis": "normalized artist and title, curated style, release review, duration within 2.1s",
+        "priorDurationSec": 772
       }
     }
   ],

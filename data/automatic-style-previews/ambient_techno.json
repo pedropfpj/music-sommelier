@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "ambient_techno",
-  "checkedAt": "2026-12-17T20:07:41.849Z",
+  "checkedAt": "2026-12-18T01:13:40.234Z",
   "records": [
     {
       "row": {
@@ -1203,6 +1203,491 @@
           "extraPlayCalls": 0,
           "receiptSha256": "45ce4eb827f32016e462ee4327efe74f71c60ecca4c4380dc34890bfa4af60e3"
         }
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_techno",
+        "artist": "GAS",
+        "song": "Gas 2",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1b/b4/d6/1bb4d6b0-2acc-835c-75dc-313d7c3dda06/mzaf_12710777169065781803.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/83/53/ad/8353adb0-7be8-36a0-effa-7f8918fe11d8/880319035326_cover.jpg/600x600bb.jpg",
+        "release_date": "2008-06-02",
+        "duration_sec": "848",
+        "artist_genre": "ambient techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/gas-2/282927378?i=282927447&uo=4",
+        "source_url": "https://music.apple.com/us/album/gas-2/282927378?i=282927447&uo=4",
+        "recording_id": "apple_music:282927447",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;catalog_edition_recovery_46;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_techno",
+        "artist": "GAS",
+        "song": "Gas 2",
+        "recordingUrl": "https://music.apple.com/us/album/gas-2/282927378?i=282927447&uo=4",
+        "recordingId": "apple_music:282927447",
+        "provider": "apple_music",
+        "appleTrackId": "282927447",
+        "releaseTitle": "Nah und fern",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1b/b4/d6/1bb4d6b0-2acc-835c-75dc-313d7c3dda06/mzaf_12710777169065781803.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/gas-2/282927378?i=282927447&uo=4",
+        "evidenceLabel": "Sonic Search · ambient techno · verified_deezer_expansion_v10_playable_depth · Nah Und Fern",
+        "evidenceKind": "existing_curated_style_recording",
+        "priorStyleSource": "verified_deezer_expansion_v10_playable_depth",
+        "priorStyleTags": "",
+        "priorRowSha256": "24333500f746449386af7b99f1bcf3dcfd467746286f54f4bb9313d7bddd42d8",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "catalog_edition_recovery_46",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "282927378",
+        "metadataUrl": "https://music.apple.com/us/album/gas-2/282927378",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Gas"
+          }
+        ],
+        "checkedAt": "2026-12-18T01:13:33.652Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1b/b4/d6/1bb4d6b0-2acc-835c-75dc-313d7c3dda06/mzaf_12710777169065781803.plus.aac.p.m4a",
+          "sha256": "1df6db679668d4aeab0f03d6e273adac1e6f90e4281289d583e8e57e88e5e897",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000726,
+            "pcmBytes": 5296224
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "18b43ef4cf38029acc9195f26427ad09e498f1633692a8ff9cea782a1e5b4665",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.13390655900435,
+          "checkedAt": "2026-12-18T01:13:33.652Z",
+          "recordingId": "apple_music:282927447",
+          "artist": "GAS",
+          "song": "Gas 2",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1b/b4/d6/1bb4d6b0-2acc-835c-75dc-313d7c3dda06/mzaf_12710777169065781803.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b9ccccbaadf98c1b3d1a79e65d63261b5455f534827b26fc90e1d503a7bce12d"
+        },
+        "appleArtistId": "1215088727",
+        "appleArtistName": "Gas",
+        "appleTrackName": "Gas 2",
+        "appleGenre": "Electronic",
+        "appleDurationMillis": 848293,
+        "metadataSha256": "3b7c0843baf7434aee3dbedb63ad047d1d37e818c0f2a8e737da74bef008b058",
+        "matchBasis": "normalized artist and title, curated style, release review, duration within 2.1s",
+        "priorDurationSec": 848
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_techno",
+        "artist": "GAS",
+        "song": "Königsforst 2",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/40/45/e7/4045e7b8-40f2-0fc6-3836-1b07015d923c/mzaf_15770799979977549430.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/a8/d9/b3/a8d9b3bd-f56b-ebfe-dc8f-7177c6c302ae/880319823817_cover.jpg/600x600bb.jpg",
+        "release_date": "2016-10-28",
+        "duration_sec": "836",
+        "artist_genre": "ambient techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/k%C3%B6nigsforst-2/1208640408?i=1208649765&uo=4",
+        "source_url": "https://music.apple.com/us/album/k%C3%B6nigsforst-2/1208640408?i=1208649765&uo=4",
+        "recording_id": "apple_music:1208649765",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;catalog_edition_recovery_46;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_techno",
+        "artist": "GAS",
+        "song": "Königsforst 2",
+        "recordingUrl": "https://music.apple.com/us/album/k%C3%B6nigsforst-2/1208640408?i=1208649765&uo=4",
+        "recordingId": "apple_music:1208649765",
+        "provider": "apple_music",
+        "appleTrackId": "1208649765",
+        "releaseTitle": "Königsforst",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/40/45/e7/4045e7b8-40f2-0fc6-3836-1b07015d923c/mzaf_15770799979977549430.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/k%C3%B6nigsforst-2/1208640408?i=1208649765&uo=4",
+        "evidenceLabel": "Sonic Search · ambient techno · verified_deezer_expansion_v10_playable_depth · Königsforst",
+        "evidenceKind": "existing_curated_style_recording",
+        "priorStyleSource": "verified_deezer_expansion_v10_playable_depth",
+        "priorStyleTags": "",
+        "priorRowSha256": "a4507ba825dfb9b5e1b99c4b642a692e5e0693dd4c47ccb9758b3d0c3a2db462",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "catalog_edition_recovery_46",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1208640408",
+        "metadataUrl": "https://music.apple.com/us/album/k%C3%B6nigsforst-2/1208640408",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Gas"
+          }
+        ],
+        "checkedAt": "2026-12-18T01:13:34.706Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/40/45/e7/4045e7b8-40f2-0fc6-3836-1b07015d923c/mzaf_15770799979977549430.plus.aac.p.m4a",
+          "sha256": "5b8f64db435e737e9733c0719e3abcd25547ec5ba542cba1278872d57c4b8d1d",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000998,
+            "pcmBytes": 5296272
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "010812d8a19aa02e8d6fcdd4a7349b45b1e7d7438ab26e12ab7a5d435dbee30d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.162103366993983,
+          "checkedAt": "2026-12-18T01:13:34.706Z",
+          "recordingId": "apple_music:1208649765",
+          "artist": "GAS",
+          "song": "Königsforst 2",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/40/45/e7/4045e7b8-40f2-0fc6-3836-1b07015d923c/mzaf_15770799979977549430.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "14f48c1b659534df63c4b66b2b3f28f6246ee500480e575704ae7208aed9486b"
+        },
+        "appleArtistId": "1215088727",
+        "appleArtistName": "Gas",
+        "appleTrackName": "Königsforst 2",
+        "appleGenre": "Electronic",
+        "appleDurationMillis": 836400,
+        "metadataSha256": "3b7c0843baf7434aee3dbedb63ad047d1d37e818c0f2a8e737da74bef008b058",
+        "matchBasis": "normalized artist and title, curated style, release review, duration within 2.1s",
+        "priorDurationSec": 836
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_techno",
+        "artist": "GAS",
+        "song": "Königsforst 5",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b4/a0/ad/b4a0ad9c-0000-8001-d585-fad609893593/mzaf_7273864400204235586.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/a8/d9/b3/a8d9b3bd-f56b-ebfe-dc8f-7177c6c302ae/880319823817_cover.jpg/600x600bb.jpg",
+        "release_date": "2016-10-28",
+        "duration_sec": "913",
+        "artist_genre": "ambient techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/k%C3%B6nigsforst-5/1208640408?i=1208653222&uo=4",
+        "source_url": "https://music.apple.com/gb/album/k%C3%B6nigsforst-5/1208640408?i=1208653222&uo=4",
+        "recording_id": "apple_music:1208653222",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;catalog_edition_recovery_46;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_techno",
+        "artist": "GAS",
+        "song": "Königsforst 5",
+        "recordingUrl": "https://music.apple.com/gb/album/k%C3%B6nigsforst-5/1208640408?i=1208653222&uo=4",
+        "recordingId": "apple_music:1208653222",
+        "provider": "apple_music",
+        "appleTrackId": "1208653222",
+        "releaseTitle": "Königsforst",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b4/a0/ad/b4a0ad9c-0000-8001-d585-fad609893593/mzaf_7273864400204235586.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/k%C3%B6nigsforst-5/1208640408?i=1208653222&uo=4",
+        "evidenceLabel": "Sonic Search · ambient techno · verified_deezer_expansion_v10_playable_depth · Königsforst",
+        "evidenceKind": "existing_curated_style_recording",
+        "priorStyleSource": "verified_deezer_expansion_v10_playable_depth",
+        "priorStyleTags": "",
+        "priorRowSha256": "f82f0c848110535af4758f8c2834116c5661d2e41a31ea62802b3e514815cb27",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "catalog_edition_recovery_46",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1208640408",
+        "metadataUrl": "https://music.apple.com/gb/album/k%C3%B6nigsforst-5/1208640408",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Gas"
+          }
+        ],
+        "checkedAt": "2026-12-18T01:13:35.395Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b4/a0/ad/b4a0ad9c-0000-8001-d585-fad609893593/mzaf_7273864400204235586.plus.aac.p.m4a",
+          "sha256": "0062ad8bda002511385d13d8486f7b2bdddae3a3d55e050a08d92693136eb29a",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.001995,
+            "pcmBytes": 5296448
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "010812d8a19aa02e8d6fcdd4a7349b45b1e7d7438ab26e12ab7a5d435dbee30d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.171732381006699,
+          "checkedAt": "2026-12-18T01:13:35.395Z",
+          "recordingId": "apple_music:1208653222",
+          "artist": "GAS",
+          "song": "Königsforst 5",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b4/a0/ad/b4a0ad9c-0000-8001-d585-fad609893593/mzaf_7273864400204235586.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c5af0727eaa4370cddfd225c0873a8c0068bf8268f401d5b0daf55e52caaf03b"
+        },
+        "appleArtistId": "1215088727",
+        "appleArtistName": "Gas",
+        "appleTrackName": "Königsforst 5",
+        "appleGenre": "Electronic",
+        "appleDurationMillis": 912613,
+        "metadataSha256": "aa5242cce65f7f9289d56fa4390e738e357d17d1b62fa4df01d6f25921bfb4c3",
+        "matchBasis": "normalized artist and title, curated style, release review, duration within 2.1s",
+        "priorDurationSec": 912
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_techno",
+        "artist": "B12",
+        "song": "Telefone 529",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/93/3c/79/933c79c2-8b84-cf88-bd5a-bc8cb0f05407/mzaf_10090027921049311258.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/65/1d/90/mzi.lpjwwuut.jpg/600x600bb.jpg",
+        "release_date": "1992-07-06",
+        "duration_sec": "250",
+        "artist_genre": "Ambient Techno / IDM",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/telefone-529/305130854?i=305130873&uo=4",
+        "source_url": "https://music.apple.com/us/album/telefone-529/305130854?i=305130873&uo=4",
+        "recording_id": "apple_music:305130873",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;catalog_edition_recovery_46;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_techno",
+        "artist": "B12",
+        "song": "Telefone 529",
+        "recordingUrl": "https://music.apple.com/us/album/telefone-529/305130854?i=305130873&uo=4",
+        "recordingId": "apple_music:305130873",
+        "provider": "apple_music",
+        "appleTrackId": "305130873",
+        "releaseTitle": "Electro Soma",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/93/3c/79/933c79c2-8b84-cf88-bd5a-bc8cb0f05407/mzaf_10090027921049311258.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/telefone-529/305130854?i=305130873&uo=4",
+        "evidenceLabel": "Sonic Search · Ambient Techno / IDM · techno_enrichment_v3_20260621.csv · Warp Records",
+        "evidenceKind": "existing_curated_style_recording",
+        "priorStyleSource": "techno_enrichment_v3_20260621.csv",
+        "priorStyleTags": "",
+        "priorRowSha256": "9c86d2c6b12cdaf01fc5d41ea2ef9719d8aec7c8dead0b395b8ae7dd13323eee",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "catalog_edition_recovery_46",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "305130854",
+        "metadataUrl": "https://music.apple.com/us/album/telefone-529/305130854",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "B12"
+          }
+        ],
+        "checkedAt": "2026-12-18T01:13:36.643Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/93/3c/79/933c79c2-8b84-cf88-bd5a-bc8cb0f05407/mzaf_10090027921049311258.plus.aac.p.m4a",
+          "sha256": "015ae7368a08b0ef0dac903549203a3f1db9c7c424a16c768809b5751ae98f25",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "50df4035003517368927169fcda26070f84ebbe350935943675d274003ae2890",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.139292899336494,
+          "checkedAt": "2026-12-18T01:13:36.643Z",
+          "recordingId": "apple_music:305130873",
+          "artist": "B12",
+          "song": "Telefone 529",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/93/3c/79/933c79c2-8b84-cf88-bd5a-bc8cb0f05407/mzaf_10090027921049311258.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "98a2f96f4d3e66ab793f5e8398ddce1676b4971042a126cdc119e97231c97003"
+        },
+        "appleArtistId": "170792232",
+        "appleArtistName": "B12",
+        "appleTrackName": "Telefone 529",
+        "appleGenre": "Electronic",
+        "appleDurationMillis": 249800,
+        "metadataSha256": "64ee226c4e90144b8cdd42f3090be1ea17279c135ae2d3c7f966f46629903196",
+        "matchBasis": "normalized artist and title, curated style, release review",
+        "priorDurationSec": null
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_techno",
+        "artist": "Global Communication",
+        "song": "14:31",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1a/f8/9b/1af89b98-2a79-064c-b695-2e7c9e417f4a/mzaf_6280723830488634931.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/52/a1/cd/52a1cdb5-d9a2-6b25-16e1-cdcd837bb959/196871096614.jpg/600x600bb.jpg",
+        "release_date": "1994-05-10",
+        "duration_sec": "871",
+        "artist_genre": "Ambient Techno / Ambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/14-31/1687117665?i=1687118020&uo=4",
+        "source_url": "https://music.apple.com/us/album/14-31/1687117665?i=1687118020&uo=4",
+        "recording_id": "apple_music:1687118020",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;catalog_edition_recovery_46;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_techno",
+        "artist": "Global Communication",
+        "song": "14:31",
+        "recordingUrl": "https://music.apple.com/us/album/14-31/1687117665?i=1687118020&uo=4",
+        "recordingId": "apple_music:1687118020",
+        "provider": "apple_music",
+        "appleTrackId": "1687118020",
+        "releaseTitle": "76:14",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1a/f8/9b/1af89b98-2a79-064c-b695-2e7c9e417f4a/mzaf_6280723830488634931.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/14-31/1687117665?i=1687118020&uo=4",
+        "evidenceLabel": "Sonic Search · Ambient Techno / Ambient · techno_enrichment_v3_20260621.csv · Dedicated",
+        "evidenceKind": "existing_curated_style_recording",
+        "priorStyleSource": "techno_enrichment_v3_20260621.csv",
+        "priorStyleTags": "",
+        "priorRowSha256": "d0bec2d6b9616b514c9167d5b6cb36762572c79cb7d57bf59cb942c9f827e7e4",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "catalog_edition_recovery_46",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1687117665",
+        "metadataUrl": "https://music.apple.com/us/album/14-31/1687117665",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Global Communication"
+          }
+        ],
+        "checkedAt": "2026-12-18T01:13:40.234Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1a/f8/9b/1af89b98-2a79-064c-b695-2e7c9e417f4a/mzaf_6280723830488634931.plus.aac.p.m4a",
+          "sha256": "c170a72e90f297803531d61505430501073d1ab775fed51d36a962698e7c6045",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.01898,
+            "pcmBytes": 5299444
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "605e058f400eda53b0fff649394ed20a7fb5a15c92a80b7fe9c7afe73e259de9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1390303963449213,
+          "checkedAt": "2026-12-18T01:13:40.234Z",
+          "recordingId": "apple_music:1687118020",
+          "artist": "Global Communication",
+          "song": "14:31",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1a/f8/9b/1af89b98-2a79-064c-b695-2e7c9e417f4a/mzaf_6280723830488634931.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7cffd8bd67d110299a2f2fc7844c23374ed4197f43762367752226b5056c11ee"
+        },
+        "appleArtistId": "367543",
+        "appleArtistName": "Global Communication",
+        "appleTrackName": "14:31",
+        "appleGenre": "Electronica",
+        "appleDurationMillis": 871240,
+        "metadataSha256": "bba8bba39ec47803758a87881d782664e79781ab0d20a62477b8d5f2233ee76f",
+        "matchBasis": "normalized artist and title, curated style, release review",
+        "priorDurationSec": null
       }
     }
   ],

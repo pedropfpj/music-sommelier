@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "peak_time_techno",
-  "checkedAt": "2026-12-17T20:07:23.792Z",
+  "checkedAt": "2026-12-18T01:14:03.159Z",
   "records": [
     {
       "row": {
@@ -3236,6 +3236,200 @@
           "extraPlayCalls": 0,
           "receiptSha256": "a36757d5169c20788722efdfc36af84d1d49edf255024a2a50458de3c617e84d"
         }
+      }
+    },
+    {
+      "row": {
+        "style": "peak_time_techno",
+        "artist": "HI-LO",
+        "song": "Kronos",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e8/cc/19/e8cc19d1-6750-ffa5-90e3-2e63300bd1c9/mzaf_5243472475230910662.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/39/f5/f1/39f5f115-e325-d95a-5bec-72798025131c/cover.jpg/600x600bb.jpg",
+        "release_date": "2020-09-21",
+        "duration_sec": "287",
+        "artist_genre": "Peak-time Techno / Big-room Techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/br/album/kronos/1728347709?i=1728347710&uo=4",
+        "source_url": "https://music.apple.com/br/album/kronos/1728347709?i=1728347710&uo=4",
+        "recording_id": "apple_music:1728347710",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;catalog_edition_recovery_46;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "peak_time_techno",
+        "artist": "HI-LO",
+        "song": "Kronos",
+        "recordingUrl": "https://music.apple.com/br/album/kronos/1728347709?i=1728347710&uo=4",
+        "recordingId": "apple_music:1728347710",
+        "provider": "apple_music",
+        "appleTrackId": "1728347710",
+        "releaseTitle": "Kronos - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e8/cc/19/e8cc19d1-6750-ffa5-90e3-2e63300bd1c9/mzaf_5243472475230910662.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/br/album/kronos/1728347709?i=1728347710&uo=4",
+        "evidenceLabel": "Sonic Search · Peak-time Techno / Big-room Techno · techno_enrichment_v4_20260621.csv · Drumcode",
+        "evidenceKind": "existing_curated_style_recording",
+        "priorStyleSource": "techno_enrichment_v4_20260621.csv",
+        "priorStyleTags": "",
+        "priorRowSha256": "0438c4409bb4248b05d574ab1307d03a7ab121fb0bfff119d284f4f62d354881",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "catalog_edition_recovery_46",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1728347709",
+        "metadataUrl": "https://music.apple.com/br/album/kronos/1728347709",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "HI-LO"
+          }
+        ],
+        "checkedAt": "2026-12-18T01:14:02.756Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e8/cc/19/e8cc19d1-6750-ffa5-90e3-2e63300bd1c9/mzaf_5243472475230910662.plus.aac.p.m4a",
+          "sha256": "b336b01fb31aa42f6c75d43d6a7b5a8199da10e366e8bc07b58596cd4202304d",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b49a05dbb0e41d0271c92ab2773803cb6f5cab8fd6b87a53c55784897fc3ca66",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1398307886639327,
+          "checkedAt": "2026-12-18T01:14:02.756Z",
+          "recordingId": "apple_music:1728347710",
+          "artist": "HI-LO",
+          "song": "Kronos",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e8/cc/19/e8cc19d1-6750-ffa5-90e3-2e63300bd1c9/mzaf_5243472475230910662.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5e0fa4386c4e9c67d4c20159fd192ab1b3300d7fdbb2512f7baf87ff83d1059d"
+        },
+        "appleArtistId": "1008492024",
+        "appleArtistName": "HI-LO",
+        "appleTrackName": "Kronos",
+        "appleGenre": "Techno",
+        "appleDurationMillis": 287292,
+        "metadataSha256": "e7b5e0ca9a283ccd26debf478c285713ace327a0d9c88c86d4b2f8742664d461",
+        "matchBasis": "normalized artist and title, curated style, release review",
+        "priorDurationSec": null
+      }
+    },
+    {
+      "row": {
+        "style": "peak_time_techno",
+        "artist": "Space 92",
+        "song": "Phobos",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/9d/2e/9c/9d2e9c2f-9747-bdee-e87b-e713c1320d67/mzaf_15429849035314031665.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/e6/58/ae/e658ae92-7a87-9b99-a411-963a839ecf74/cover.jpg/600x600bb.jpg",
+        "release_date": "2020-10-02",
+        "duration_sec": "451",
+        "artist_genre": "Peak-time Techno / Acid Techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/phobos/1529530266?i=1529530267&uo=4",
+        "source_url": "https://music.apple.com/gb/album/phobos/1529530266?i=1529530267&uo=4",
+        "recording_id": "apple_music:1529530267",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;catalog_edition_recovery_46;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "peak_time_techno",
+        "artist": "Space 92",
+        "song": "Phobos",
+        "recordingUrl": "https://music.apple.com/gb/album/phobos/1529530266?i=1529530267&uo=4",
+        "recordingId": "apple_music:1529530267",
+        "provider": "apple_music",
+        "appleTrackId": "1529530267",
+        "releaseTitle": "Phobos - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/9d/2e/9c/9d2e9c2f-9747-bdee-e87b-e713c1320d67/mzaf_15429849035314031665.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/phobos/1529530266?i=1529530267&uo=4",
+        "evidenceLabel": "Sonic Search · Peak-time Techno / Acid Techno · techno_enrichment_v4_20260621.csv · Filth on Acid",
+        "evidenceKind": "existing_curated_style_recording",
+        "priorStyleSource": "techno_enrichment_v4_20260621.csv",
+        "priorStyleTags": "",
+        "priorRowSha256": "9e7bd0b2a6e91e4e5b8cd1d1816423a6c133f98364694f9c9f7b3943ff0659b3",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "catalog_edition_recovery_46",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1529530266",
+        "metadataUrl": "https://music.apple.com/gb/album/phobos/1529530266",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Space 92"
+          }
+        ],
+        "checkedAt": "2026-12-18T01:14:03.159Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/9d/2e/9c/9d2e9c2f-9747-bdee-e87b-e713c1320d67/mzaf_15429849035314031665.plus.aac.p.m4a",
+          "sha256": "be1cc21e9d3d7bfd3d29da89ed7b2ffea67f4618cf562c7734bf931be70d1176",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1a2f21257ad3d880d523169496ff50da80b254bc8920f62fedd0c5d7a07cda0c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.20163543599361,
+          "checkedAt": "2026-12-18T01:14:03.159Z",
+          "recordingId": "apple_music:1529530267",
+          "artist": "Space 92",
+          "song": "Phobos",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/9d/2e/9c/9d2e9c2f-9747-bdee-e87b-e713c1320d67/mzaf_15429849035314031665.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2d1f6be11381ede44b7f602767556543cc3095c40788569d63cf77be0a5c386a"
+        },
+        "appleArtistId": "1465556022",
+        "appleArtistName": "Space 92",
+        "appleTrackName": "Phobos",
+        "appleGenre": "Techno",
+        "appleDurationMillis": 451044,
+        "metadataSha256": "aaa2adcee03247d7943597d281c87a14f634b9d81a52622dfc24889996be7d43",
+        "matchBasis": "normalized artist and title, curated style, release review",
+        "priorDurationSec": null
       }
     }
   ],

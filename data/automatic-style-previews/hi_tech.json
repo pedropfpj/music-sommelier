@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "hi_tech",
-  "checkedAt": "2026-12-17T20:07:22.971Z",
+  "checkedAt": "2026-12-18T01:14:08.447Z",
   "records": [
     {
       "row": {
@@ -2114,6 +2114,103 @@
           "extraPlayCalls": 0,
           "receiptSha256": "9857f47394d29bb69be0eaeeec0b75acee49c99d839fd6c336c94c062331d39a"
         }
+      }
+    },
+    {
+      "row": {
+        "style": "hi_tech",
+        "artist": "KiLLATK",
+        "song": "Litanies of Satan",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0d/a7/22/0da7220f-1422-a4f0-55e5-f5fa7e81d2f5/mzaf_12846794270369613775.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cf/91/53/cf91536f-0eab-89c6-76ec-ed94c4d5566d/193665869270_cover.jpg/600x600bb.jpg",
+        "release_date": "2018-12-20",
+        "duration_sec": "633",
+        "artist_genre": "hi-tech psytrance / psytrance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/litanies-of-satan/1746208688?i=1746208689&uo=4",
+        "source_url": "https://music.apple.com/gb/album/litanies-of-satan/1746208688?i=1746208689&uo=4",
+        "recording_id": "apple_music:1746208689",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;catalog_edition_recovery_46;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hi_tech",
+        "artist": "KiLLATK",
+        "song": "Litanies of Satan",
+        "recordingUrl": "https://music.apple.com/gb/album/litanies-of-satan/1746208688?i=1746208689&uo=4",
+        "recordingId": "apple_music:1746208689",
+        "provider": "apple_music",
+        "appleTrackId": "1746208689",
+        "releaseTitle": "Litanies of Satan - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0d/a7/22/0da7220f-1422-a4f0-55e5-f5fa7e81d2f5/mzaf_12846794270369613775.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/litanies-of-satan/1746208688?i=1746208689&uo=4",
+        "evidenceLabel": "Sonic Search · hi-tech psytrance / psytrance · mop_brasil_2026_rage_stage_research · KiLLATK",
+        "evidenceKind": "existing_curated_style_recording",
+        "priorStyleSource": "mop_brasil_2026_rage_stage_research",
+        "priorStyleTags": "hi_tech;psytrance",
+        "priorRowSha256": "f30faf2c3a11339c6919b97c3ea9c6c1007fa9b31b0f472cea090d469e560fbe",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "catalog_edition_recovery_46",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1746208688",
+        "metadataUrl": "https://music.apple.com/gb/album/litanies-of-satan/1746208688",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "KiLLATK"
+          }
+        ],
+        "checkedAt": "2026-12-18T01:14:08.447Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0d/a7/22/0da7220f-1422-a4f0-55e5-f5fa7e81d2f5/mzaf_12846794270369613775.plus.aac.p.m4a",
+          "sha256": "1fc8a1ae0ece46691f7d51662af5ebea5fa015a9723b140cbda1dacfc2251862",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000544,
+            "pcmBytes": 5296192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "140e7cb15ed909ce088a50f43189edab39c8c5d1c5a2cdc623cd6450040c2ed7",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1943390490012096,
+          "checkedAt": "2026-12-18T01:14:08.447Z",
+          "recordingId": "apple_music:1746208689",
+          "artist": "KiLLATK",
+          "song": "Litanies of Satan",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0d/a7/22/0da7220f-1422-a4f0-55e5-f5fa7e81d2f5/mzaf_12846794270369613775.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6ad63c98d2d9768af2b3f291b5e71a5e08caec3ab4fdc6db1f9ec01a60613b58"
+        },
+        "appleArtistId": "1082390384",
+        "appleArtistName": "KiLLATK",
+        "appleTrackName": "Litanies of Satan",
+        "appleGenre": "Trance",
+        "appleDurationMillis": 633223,
+        "metadataSha256": "8e02ec597c42ff8d6917e2d29ebaefea4db81a11d13e60d26f8f55823094ed73",
+        "matchBasis": "normalized artist and title, curated style, release review",
+        "priorDurationSec": null
       }
     }
   ],

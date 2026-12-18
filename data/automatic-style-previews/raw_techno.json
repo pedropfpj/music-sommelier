@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "raw_techno",
-  "checkedAt": "2026-12-17T20:10:09.261Z",
+  "checkedAt": "2026-12-18T01:13:44.671Z",
   "records": [
     {
       "row": {
@@ -1920,6 +1920,200 @@
           "extraPlayCalls": 0,
           "receiptSha256": "462f5097bbc9a44ad92d0bc80e6ed7a1b9649547893f05b917095060dcab5113"
         }
+      }
+    },
+    {
+      "row": {
+        "style": "raw_techno",
+        "artist": "Dax J",
+        "song": "Escape The System",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b6/b7/6f/b6b76fca-cdf9-4383-39a4-fb2bf2f659f8/mzaf_17153517404317682289.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music127/v4/37/07/69/37076954-c422-40a5-ec7a-e690e62d4e6b/8790001210202.png/600x600bb.jpg",
+        "release_date": "2015-06-22",
+        "duration_sec": "348",
+        "artist_genre": "Raw Techno / Hard Techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/escape-the-system/1232792655?i=1232793141&uo=4",
+        "source_url": "https://music.apple.com/gb/album/escape-the-system/1232792655?i=1232793141&uo=4",
+        "recording_id": "apple_music:1232793141",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;catalog_edition_recovery_46;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "raw_techno",
+        "artist": "Dax J",
+        "song": "Escape The System",
+        "recordingUrl": "https://music.apple.com/gb/album/escape-the-system/1232792655?i=1232793141&uo=4",
+        "recordingId": "apple_music:1232793141",
+        "provider": "apple_music",
+        "appleTrackId": "1232793141",
+        "releaseTitle": "Escape the System - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b6/b7/6f/b6b76fca-cdf9-4383-39a4-fb2bf2f659f8/mzaf_17153517404317682289.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/escape-the-system/1232792655?i=1232793141&uo=4",
+        "evidenceLabel": "Sonic Search · Raw Techno / Hard Techno · techno_enrichment_v3_20260621.csv · Monnom Black",
+        "evidenceKind": "existing_curated_style_recording",
+        "priorStyleSource": "techno_enrichment_v3_20260621.csv",
+        "priorStyleTags": "",
+        "priorRowSha256": "b82266304d9e095548e408a6249027fe3038a4f6f661393056bd19df7d2dc8f2",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "catalog_edition_recovery_46",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1232792655",
+        "metadataUrl": "https://music.apple.com/gb/album/escape-the-system/1232792655",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dax J"
+          }
+        ],
+        "checkedAt": "2026-12-18T01:13:44.574Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b6/b7/6f/b6b76fca-cdf9-4383-39a4-fb2bf2f659f8/mzaf_17153517404317682289.plus.aac.p.m4a",
+          "sha256": "7b80b21359c0ded099f6eef227f71dbdb328707c0205a6154c398fed9040c2b2",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4ae4b543569176a13b80b58399952e447959211011e59437388f8b9c4cb2df48",
+          "width": 599,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.132483443324341,
+          "checkedAt": "2026-12-18T01:13:44.574Z",
+          "recordingId": "apple_music:1232793141",
+          "artist": "Dax J",
+          "song": "Escape The System",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b6/b7/6f/b6b76fca-cdf9-4383-39a4-fb2bf2f659f8/mzaf_17153517404317682289.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "64098852346ec56a634b71614daac26f38045bdf50bbfdba62cadb1dacc650e7"
+        },
+        "appleArtistId": "288156620",
+        "appleArtistName": "Dax J",
+        "appleTrackName": "Escape the System",
+        "appleGenre": "Techno",
+        "appleDurationMillis": 347927,
+        "metadataSha256": "254b57ad6c86bd7b3c26d4d100c7771ba49a619a9d9bd19b0d21003de53d4185",
+        "matchBasis": "normalized artist and title, curated style, release review",
+        "priorDurationSec": null
+      }
+    },
+    {
+      "row": {
+        "style": "raw_techno",
+        "artist": "Randomer",
+        "song": "Bring",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d7/13/bb/d713bb7e-d5c0-bba7-d092-57c0b99382b0/mzaf_3025430464673935837.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/22/55/8f/22558f41-f179-3500-c6cd-1c588be67507/5055317241757_Cover.jpg/600x600bb.jpg",
+        "release_date": "2013-09-30",
+        "duration_sec": "295",
+        "artist_genre": "Raw Techno / Warehouse Techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/bring/6840113912?i=6840113920&uo=4",
+        "source_url": "https://music.apple.com/gb/album/bring/6840113912?i=6840113920&uo=4",
+        "recording_id": "apple_music:6840113920",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;catalog_edition_recovery_46;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "raw_techno",
+        "artist": "Randomer",
+        "song": "Bring",
+        "recordingUrl": "https://music.apple.com/gb/album/bring/6840113912?i=6840113920&uo=4",
+        "recordingId": "apple_music:6840113920",
+        "provider": "apple_music",
+        "appleTrackId": "6840113920",
+        "releaseTitle": "Bring / Curtains - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d7/13/bb/d713bb7e-d5c0-bba7-d092-57c0b99382b0/mzaf_3025430464673935837.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/bring/6840113912?i=6840113920&uo=4",
+        "evidenceLabel": "Sonic Search · Raw Techno / Warehouse Techno · techno_enrichment_v3_20260621.csv · L.I.E.S.",
+        "evidenceKind": "existing_curated_style_recording",
+        "priorStyleSource": "techno_enrichment_v3_20260621.csv",
+        "priorStyleTags": "",
+        "priorRowSha256": "36128c062ca1729012dff25de81afc61a4f66ddbbbe9eb885210bf62411203d7",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "catalog_edition_recovery_46",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6840113912",
+        "metadataUrl": "https://music.apple.com/gb/album/bring/6840113912",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Randomer"
+          }
+        ],
+        "checkedAt": "2026-12-18T01:13:44.671Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d7/13/bb/d713bb7e-d5c0-bba7-d092-57c0b99382b0/mzaf_3025430464673935837.plus.aac.p.m4a",
+          "sha256": "19c9bdac669e698c1efa1a77ea7cb4b575df9147fbad71fcfe671efe1c7fe8a8",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.014694,
+            "pcmBytes": 5298688
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b435b48bd0e16f69fd8cc05e773bad610a8a58f2c55262e9e7d81b047ceab295",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1456004996626956,
+          "checkedAt": "2026-12-18T01:13:44.671Z",
+          "recordingId": "apple_music:6840113920",
+          "artist": "Randomer",
+          "song": "Bring",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d7/13/bb/d713bb7e-d5c0-bba7-d092-57c0b99382b0/mzaf_3025430464673935837.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7cd5c91f6ed3b56be9eceeb9902839135d6a192c9a57da4e0237f46ad1329109"
+        },
+        "appleArtistId": "274077178",
+        "appleArtistName": "Randomer",
+        "appleTrackName": "Bring",
+        "appleGenre": "Techno",
+        "appleDurationMillis": 294874,
+        "metadataSha256": "50b12cda039a36e45724b00122118ac1c1dd85a0d89c832318e405d8054b1279",
+        "matchBasis": "normalized artist and title, curated style, release review",
+        "priorDurationSec": null
       }
     }
   ],

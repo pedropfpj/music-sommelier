@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "psycore",
-  "checkedAt": "2026-12-10T18:52:05.058Z",
+  "checkedAt": "2026-12-18T01:13:50.895Z",
   "records": [
     {
       "row": {
@@ -1001,6 +1001,396 @@
         "previewHTTPVerified": false,
         "BPMVerified": false,
         "newOwnAppleRecordingNotLegacyAlias": true
+      }
+    },
+    {
+      "row": {
+        "style": "psycore",
+        "artist": "Depuratus",
+        "song": "Hagios",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/f8/18/f6/f818f607-05c1-4be9-a99a-3c9facc051c4/mzaf_13177297973276941596.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/76/40/e0/7640e06b-bb89-2c73-7f4d-ac3eb3d6e288/cover.jpg/600x600bb.jpg",
+        "release_date": "2019-02-14",
+        "duration_sec": "1042",
+        "artist_genre": "psycore / darkpsy / high-BPM psychedelic",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/hagios/1626552462?i=1626552479&uo=4",
+        "source_url": "https://music.apple.com/us/album/hagios/1626552462?i=1626552479&uo=4",
+        "recording_id": "apple_music:1626552479",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;catalog_edition_recovery_46;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psycore",
+        "artist": "Depuratus",
+        "song": "Hagios",
+        "recordingUrl": "https://music.apple.com/us/album/hagios/1626552462?i=1626552479&uo=4",
+        "recordingId": "apple_music:1626552479",
+        "provider": "apple_music",
+        "appleTrackId": "1626552479",
+        "releaseTitle": "The Best Of",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/f8/18/f6/f818f607-05c1-4be9-a99a-3c9facc051c4/mzaf_13177297973276941596.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/hagios/1626552462?i=1626552479&uo=4",
+        "evidenceLabel": "Sonic Search · psycore / darkpsy / high-BPM psychedelic · pachamama_2026_research · Voodoo Hoodoo Recordings",
+        "evidenceKind": "existing_curated_style_recording",
+        "priorStyleSource": "pachamama_2026_research",
+        "priorStyleTags": "psycore;high_bpm",
+        "priorRowSha256": "2907693bee2fcfc5f54a59542b12cd601e23c1af5405a30be4aa993081d41233",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "catalog_edition_recovery_46",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1626552462",
+        "metadataUrl": "https://music.apple.com/us/album/hagios/1626552462",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DEPURATUS"
+          }
+        ],
+        "checkedAt": "2026-12-18T01:13:48.754Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/f8/18/f6/f818f607-05c1-4be9-a99a-3c9facc051c4/mzaf_13177297973276941596.plus.aac.p.m4a",
+          "sha256": "438171da6df40d17f7c2306abf9ec6e17e548511f176888eb7814663294680e2",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7a2d89c2d4c41e4b4a02aec30e350290e17d531fd3caa18a4f4e92d2bfac18d8",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.133442405335395,
+          "checkedAt": "2026-12-18T01:13:48.754Z",
+          "recordingId": "apple_music:1626552479",
+          "artist": "Depuratus",
+          "song": "Hagios",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/f8/18/f6/f818f607-05c1-4be9-a99a-3c9facc051c4/mzaf_13177297973276941596.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "fd7ec920c26333deb69bfd2c3e310c65e9bc6b8a310a19bf528811f1d4369190"
+        },
+        "appleArtistId": "1626551615",
+        "appleArtistName": "DEPURATUS",
+        "appleTrackName": "Hagios",
+        "appleGenre": "Dance",
+        "appleDurationMillis": 1042000,
+        "metadataSha256": "e34031c2481fa7d4b6f475b7563c825b71446f4e9996ec25b6abe2a8f05994c7",
+        "matchBasis": "normalized artist and title, curated style, release review, duration within 2.1s",
+        "priorDurationSec": 1042
+      }
+    },
+    {
+      "row": {
+        "style": "psycore",
+        "artist": "Depuratus",
+        "song": "Pi",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/04/36/e4/0436e4c0-0f5a-97e9-700e-204525bf5d2d/mzaf_3432717843935272004.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/40/8a/ac/408aacfd-be6b-ddfc-c02d-d6db0d1eeded/5059806441970_cover.jpg/600x600bb.jpg",
+        "release_date": "2021-04-02",
+        "duration_sec": "976",
+        "artist_genre": "psycore / darkpsy / high-BPM psychedelic",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/pi/1573266541?i=1573266543&uo=4",
+        "source_url": "https://music.apple.com/us/album/pi/1573266541?i=1573266543&uo=4",
+        "recording_id": "apple_music:1573266543",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;catalog_edition_recovery_46;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psycore",
+        "artist": "Depuratus",
+        "song": "Pi",
+        "recordingUrl": "https://music.apple.com/us/album/pi/1573266541?i=1573266543&uo=4",
+        "recordingId": "apple_music:1573266543",
+        "provider": "apple_music",
+        "appleTrackId": "1573266543",
+        "releaseTitle": "Aluna Ritual, Vol. 2",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/04/36/e4/0436e4c0-0f5a-97e9-700e-204525bf5d2d/mzaf_3432717843935272004.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/pi/1573266541?i=1573266543&uo=4",
+        "evidenceLabel": "Sonic Search · psycore / darkpsy / high-BPM psychedelic · pachamama_2026_research · Labyrinthine Crew",
+        "evidenceKind": "existing_curated_style_recording",
+        "priorStyleSource": "pachamama_2026_research",
+        "priorStyleTags": "psycore;labyrinthine",
+        "priorRowSha256": "19d8d5a6e314ea6006ecb1dfebf60b42bf185f789d782994c8aa963b6e6b463a",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "catalog_edition_recovery_46",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1573266541",
+        "metadataUrl": "https://music.apple.com/us/album/pi/1573266541",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DEPURATUS"
+          }
+        ],
+        "checkedAt": "2026-12-18T01:13:49.360Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/04/36/e4/0436e4c0-0f5a-97e9-700e-204525bf5d2d/mzaf_3432717843935272004.plus.aac.p.m4a",
+          "sha256": "c74371a30a40c69f18bfbbf232bf6a7dda27b09ccb0d89250b3d366208f964df",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "476cd5e73c7791d4ffee82336e6b7f21a7dc147b20cefd0b9feb6ac7fe65a989",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.141183785329546,
+          "checkedAt": "2026-12-18T01:13:49.360Z",
+          "recordingId": "apple_music:1573266543",
+          "artist": "Depuratus",
+          "song": "Pi",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/04/36/e4/0436e4c0-0f5a-97e9-700e-204525bf5d2d/mzaf_3432717843935272004.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "bbe1d4b98e351423973498f487c1ec5d5e39bde4e37612898342caf6d5164460"
+        },
+        "appleArtistId": "1366519011",
+        "appleArtistName": "DEPURATUS",
+        "appleTrackName": "Pi",
+        "appleGenre": "Electronic",
+        "appleDurationMillis": 976000,
+        "metadataSha256": "e34031c2481fa7d4b6f475b7563c825b71446f4e9996ec25b6abe2a8f05994c7",
+        "matchBasis": "normalized artist and title, curated style, release review, duration within 2.1s",
+        "priorDurationSec": 976
+      }
+    },
+    {
+      "row": {
+        "style": "psycore",
+        "artist": "Necropsycho",
+        "song": "Skeleton Dance, La Danza Macabra",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b5/81/0c/b5810c96-356e-7393-c645-a810274e8a72/mzaf_6953143192268836231.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/85/e0/64/85e06446-092a-aa0a-54b6-2786f927c889/cover.jpg/600x600bb.jpg",
+        "release_date": "2014-12-21",
+        "duration_sec": "968",
+        "artist_genre": "psycore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/skeleton-dance-la-danza-macabra/944125627?i=944125633&uo=4",
+        "source_url": "https://music.apple.com/us/album/skeleton-dance-la-danza-macabra/944125627?i=944125633&uo=4",
+        "recording_id": "apple_music:944125633",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;catalog_edition_recovery_46;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psycore",
+        "artist": "Necropsycho",
+        "song": "Skeleton Dance, La Danza Macabra",
+        "recordingUrl": "https://music.apple.com/us/album/skeleton-dance-la-danza-macabra/944125627?i=944125633&uo=4",
+        "recordingId": "apple_music:944125633",
+        "provider": "apple_music",
+        "appleTrackId": "944125633",
+        "releaseTitle": "Santa Muerte",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b5/81/0c/b5810c96-356e-7393-c645-a810274e8a72/mzaf_6953143192268836231.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/skeleton-dance-la-danza-macabra/944125627?i=944125633&uo=4",
+        "evidenceLabel": "Sonic Search · psycore · verified_deezer_expansion_v9_psytrance_subgenres · Popol Vuh Records",
+        "evidenceKind": "existing_curated_style_recording",
+        "priorStyleSource": "verified_deezer_expansion_v9_psytrance_subgenres",
+        "priorStyleTags": "",
+        "priorRowSha256": "430115ef070ab9c8278c36711dbdd69c23dec5b705f6cf65b01829f7f6b0567f",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "catalog_edition_recovery_46",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "944125627",
+        "metadataUrl": "https://music.apple.com/us/album/skeleton-dance-la-danza-macabra/944125627",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Necropsycho"
+          }
+        ],
+        "checkedAt": "2026-12-18T01:13:49.216Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b5/81/0c/b5810c96-356e-7393-c645-a810274e8a72/mzaf_6953143192268836231.plus.aac.p.m4a",
+          "sha256": "33b3b9653b8736221fb9430ea4f44d61c9d8d67e9b3d44c3d01b6e51ff060e64",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a62cf86c0b8624a32fa8dd660a920154e731c3eaf6f94c751920a681ce583f20",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.169158715331865,
+          "checkedAt": "2026-12-18T01:13:49.216Z",
+          "recordingId": "apple_music:944125633",
+          "artist": "Necropsycho",
+          "song": "Skeleton Dance, La Danza Macabra",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b5/81/0c/b5810c96-356e-7393-c645-a810274e8a72/mzaf_6953143192268836231.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d71705db5119f5bad891535952667e1e77b3ef25e1aca8b707a70a6c6cfcfa9c"
+        },
+        "appleArtistId": "314381285",
+        "appleArtistName": "Necropsycho",
+        "appleTrackName": "Skeleton Dance, la Danza Macabra",
+        "appleGenre": "Trance",
+        "appleDurationMillis": 968000,
+        "metadataSha256": "a8814355398ac0a92facab4cbb97cd44a0506b2c64b9fd73fe52fa965385bca8",
+        "matchBasis": "normalized artist and title, curated style, release review, duration within 2.1s",
+        "priorDurationSec": 968
+      }
+    },
+    {
+      "row": {
+        "style": "psycore",
+        "artist": "Oroboro",
+        "song": "Alchemical Mercury (190)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d4/26/74/d42674e0-fdfe-88af-8acd-4b674839db45/mzaf_16681450263403240215.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/83/46/22/8346228e-0fbe-11e5-6b3b-614df10d591b/cover.jpg/600x600bb.jpg",
+        "release_date": "2019-11-21",
+        "duration_sec": "728",
+        "artist_genre": "psycore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/alchemical-mercury-190/1484595473?i=1484595474&uo=4",
+        "source_url": "https://music.apple.com/us/album/alchemical-mercury-190/1484595473?i=1484595474&uo=4",
+        "recording_id": "apple_music:1484595474",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;catalog_edition_recovery_46;bpm_from_track_title;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210",
+        "bpm": "190"
+      },
+      "proof": {
+        "style": "psycore",
+        "artist": "Oroboro",
+        "song": "Alchemical Mercury (190)",
+        "recordingUrl": "https://music.apple.com/us/album/alchemical-mercury-190/1484595473?i=1484595474&uo=4",
+        "recordingId": "apple_music:1484595474",
+        "provider": "apple_music",
+        "appleTrackId": "1484595474",
+        "releaseTitle": "Prima Materia",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d4/26/74/d42674e0-fdfe-88af-8acd-4b674839db45/mzaf_16681450263403240215.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/alchemical-mercury-190/1484595473?i=1484595474&uo=4",
+        "evidenceLabel": "Sonic Search · psycore · verified_deezer_expansion_v9_psytrance_subgenres · Voodoo Hoodoo Recordings",
+        "evidenceKind": "existing_curated_style_recording",
+        "priorStyleSource": "verified_deezer_expansion_v9_psytrance_subgenres",
+        "priorStyleTags": "",
+        "priorRowSha256": "29a8df8f516a4feef49521f075cb0c1c4cfd240d82a112c5372cef98c4f65b3b",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "catalog_edition_recovery_46",
+          "bpm_from_track_title",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1484595473",
+        "metadataUrl": "https://music.apple.com/us/album/alchemical-mercury-190/1484595473",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "OroborO"
+          }
+        ],
+        "checkedAt": "2026-12-18T01:13:50.895Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d4/26/74/d42674e0-fdfe-88af-8acd-4b674839db45/mzaf_16681450263403240215.plus.aac.p.m4a",
+          "sha256": "cdaee9c948d7f102feb756fd84a8cfa49bfd9cc50c937ebd9853089f86c837f0",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a48068c502e5c0839a3c2c382e8e886e4183ba7a60e03d6cb9b3daf4a551ecce",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.141090185666029,
+          "checkedAt": "2026-12-18T01:13:50.895Z",
+          "recordingId": "apple_music:1484595474",
+          "artist": "Oroboro",
+          "song": "Alchemical Mercury (190)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d4/26/74/d42674e0-fdfe-88af-8acd-4b674839db45/mzaf_16681450263403240215.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "60be4656007a683ce69df8a2f6eb037b8374eafb5037c14b4a39f49eed4d46fb"
+        },
+        "appleArtistId": "1488792887",
+        "appleArtistName": "OroborO",
+        "appleTrackName": "Alchemical Mercury (190)",
+        "appleGenre": "Dance",
+        "appleDurationMillis": 727579,
+        "metadataSha256": "4a6e0cdbbcf242d182ba6ea3a2a30ff581a62c9dc0d3f59d4fc4216ee80e09eb",
+        "matchBasis": "normalized artist and title, curated style, release review, duration within 2.1s",
+        "priorDurationSec": 728,
+        "bpmExact": 190
       }
     }
   ],

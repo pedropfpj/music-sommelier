@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "ebm",
-  "checkedAt": "2026-12-10T20:03:36.253Z",
+  "checkedAt": "2026-12-18T01:13:15.310Z",
   "records": [
     {
       "row": {
@@ -1349,6 +1349,297 @@
         "previewHTTPVerified": false,
         "BPMVerified": false,
         "newOwnAppleRecordingNotLegacyAlias": true
+      }
+    },
+    {
+      "row": {
+        "style": "ebm",
+        "artist": "DAF",
+        "song": "Der Mussolini",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/07/38/61/073861c7-e5c4-63c6-b2c7-64d3350bcfb9/mzaf_10443200597326507575.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/ef/ac/68/efac686e-87e2-d631-3107-4f4e5abf5ce4/5060238633611.jpg/600x600bb.jpg",
+        "release_date": "1979-01-01",
+        "duration_sec": "235",
+        "artist_genre": "EBM / Neue Deutsche Welle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/der-mussolini/1355199708?i=1355199972&uo=4",
+        "source_url": "https://music.apple.com/us/album/der-mussolini/1355199708?i=1355199972&uo=4",
+        "recording_id": "apple_music:1355199972",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;catalog_edition_recovery_46;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ebm",
+        "artist": "DAF",
+        "song": "Der Mussolini",
+        "recordingUrl": "https://music.apple.com/us/album/der-mussolini/1355199708?i=1355199972&uo=4",
+        "recordingId": "apple_music:1355199972",
+        "provider": "apple_music",
+        "appleTrackId": "1355199972",
+        "releaseTitle": "Alles Ist Gut",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/07/38/61/073861c7-e5c4-63c6-b2c7-64d3350bcfb9/mzaf_10443200597326507575.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/der-mussolini/1355199708?i=1355199972&uo=4",
+        "evidenceLabel": "Sonic Search · EBM / Neue Deutsche Welle · techno_enrichment_v3_20260621.csv · Virgin",
+        "evidenceKind": "existing_curated_style_recording",
+        "priorStyleSource": "techno_enrichment_v3_20260621.csv",
+        "priorStyleTags": "",
+        "priorRowSha256": "028a5f82b0a02528d99bc66002f5cd2c543756efeb75bf7e51792c569d806278",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "catalog_edition_recovery_46",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1355199708",
+        "metadataUrl": "https://music.apple.com/us/album/der-mussolini/1355199708",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DAF"
+          }
+        ],
+        "checkedAt": "2026-12-18T01:13:13.088Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/07/38/61/073861c7-e5c4-63c6-b2c7-64d3350bcfb9/mzaf_10443200597326507575.plus.aac.p.m4a",
+          "sha256": "e90f24e6d7459a0407fe6e161f703d8019e0cc334f9187f1512cee413f8feb01",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f327a6c22905706288bfb7c560e152b16d8aa4f39d569057411c4d2a56676fc5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.136498287667065,
+          "checkedAt": "2026-12-18T01:13:13.088Z",
+          "recordingId": "apple_music:1355199972",
+          "artist": "DAF",
+          "song": "Der Mussolini",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/07/38/61/073861c7-e5c4-63c6-b2c7-64d3350bcfb9/mzaf_10443200597326507575.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5ef003a8c76395875d04cab342f2fe78a0db728332f608fb9b3085c3b37bc80c"
+        },
+        "appleArtistId": "155797907",
+        "appleArtistName": "DAF",
+        "appleTrackName": "Der Mussolini",
+        "appleGenre": "Electronic",
+        "appleDurationMillis": 234600,
+        "metadataSha256": "839ee8f08ab603abfe2ba9491825e17a56b3325d50c522d03849a26371fc3df6",
+        "matchBasis": "normalized artist and title, curated style, release review",
+        "priorDurationSec": null
+      }
+    },
+    {
+      "row": {
+        "style": "ebm",
+        "artist": "Front Line Assembly",
+        "song": "Mindphaser",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f8/aa/e4/f8aae41d-1aef-f547-23ad-207c75f1a937/mzaf_13349658343935781671.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/6d/db/d0/mzi.eoiqowtj.jpg/600x600bb.jpg",
+        "release_date": "1992-04-20",
+        "duration_sec": "304",
+        "artist_genre": "EBM / Electro-industrial",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/mindphaser/216663097?i=216663140&uo=4",
+        "source_url": "https://music.apple.com/us/album/mindphaser/216663097?i=216663140&uo=4",
+        "recording_id": "apple_music:216663140",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;catalog_edition_recovery_46;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ebm",
+        "artist": "Front Line Assembly",
+        "song": "Mindphaser",
+        "recordingUrl": "https://music.apple.com/us/album/mindphaser/216663097?i=216663140&uo=4",
+        "recordingId": "apple_music:216663140",
+        "provider": "apple_music",
+        "appleTrackId": "216663140",
+        "releaseTitle": "Tactical Neural Implant",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f8/aa/e4/f8aae41d-1aef-f547-23ad-207c75f1a937/mzaf_13349658343935781671.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/mindphaser/216663097?i=216663140&uo=4",
+        "evidenceLabel": "Sonic Search · EBM / Electro-industrial · techno_enrichment_v4_20260621.csv · Third Mind",
+        "evidenceKind": "existing_curated_style_recording",
+        "priorStyleSource": "techno_enrichment_v4_20260621.csv",
+        "priorStyleTags": "",
+        "priorRowSha256": "a3e48c6ed4df7e588069f71ec4f80e95f2208a36e34c90b0d2d326f913decc9c",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "catalog_edition_recovery_46",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "216663097",
+        "metadataUrl": "https://music.apple.com/us/album/mindphaser/216663097",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Front Line Assembly"
+          }
+        ],
+        "checkedAt": "2026-12-18T01:13:15.310Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f8/aa/e4/f8aae41d-1aef-f547-23ad-207c75f1a937/mzaf_13349658343935781671.plus.aac.p.m4a",
+          "sha256": "a14e15f09d8bbe84a96de236c2ffd3ce544f3b924d2e527d8b28eec97a10f5a6",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0a3542933a3d62f02fbe2f0a3cada947872d7fb0bf641806373d317cfdc2b73e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1405644996660262,
+          "checkedAt": "2026-12-18T01:13:15.310Z",
+          "recordingId": "apple_music:216663140",
+          "artist": "Front Line Assembly",
+          "song": "Mindphaser",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f8/aa/e4/f8aae41d-1aef-f547-23ad-207c75f1a937/mzaf_13349658343935781671.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "10d7702bf68de3c478080656385d38f23f8e57e037be729730a6c4816602c17b"
+        },
+        "appleArtistId": "6516319",
+        "appleArtistName": "Front Line Assembly",
+        "appleTrackName": "Mindphaser",
+        "appleGenre": "Industrial",
+        "appleDurationMillis": 303667,
+        "metadataSha256": "b657b47f4a70b69387d22fa738207a06eb04ee3fc2be45fc3c48c5dce8c83bbe",
+        "matchBasis": "normalized artist and title, curated style, release review",
+        "priorDurationSec": null
+      }
+    },
+    {
+      "row": {
+        "style": "ebm",
+        "artist": "Terence Fixmer",
+        "song": "Aktion Mekanik Theme",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview30/v4/c2/ca/84/c2ca8464-27b6-dc21-c91d-b8db40b4d800/mzaf_5743546803767844206.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music18/v4/35/dd/59/35dd59a8-1fab-cf13-b8e4-0017d7c2e609/8718723068550.jpg/600x600bb.jpg",
+        "release_date": "2003-01-01",
+        "duration_sec": "385",
+        "artist_genre": "EBM Techno / Electro Techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/aktion-mekanik-theme/1109424894?i=1109425007&uo=4",
+        "source_url": "https://music.apple.com/us/album/aktion-mekanik-theme/1109424894?i=1109425007&uo=4",
+        "recording_id": "apple_music:1109425007",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;catalog_edition_recovery_46;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ebm",
+        "artist": "Terence Fixmer",
+        "song": "Aktion Mekanik Theme",
+        "recordingUrl": "https://music.apple.com/us/album/aktion-mekanik-theme/1109424894?i=1109425007&uo=4",
+        "recordingId": "apple_music:1109425007",
+        "provider": "apple_music",
+        "appleTrackId": "1109425007",
+        "releaseTitle": "Aktion Mekanik Theme - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview30/v4/c2/ca/84/c2ca8464-27b6-dc21-c91d-b8db40b4d800/mzaf_5743546803767844206.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/aktion-mekanik-theme/1109424894?i=1109425007&uo=4",
+        "evidenceLabel": "Sonic Search · EBM Techno / Electro Techno · techno_enrichment_v3_20260621.csv · Gigolo",
+        "evidenceKind": "existing_curated_style_recording",
+        "priorStyleSource": "techno_enrichment_v3_20260621.csv",
+        "priorStyleTags": "",
+        "priorRowSha256": "0ab57765cde962ff6ec045aabb56b99fe386cfc1915f4e99d1b3e04c377d9501",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "catalog_edition_recovery_46",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1109424894",
+        "metadataUrl": "https://music.apple.com/us/album/aktion-mekanik-theme/1109424894",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Terence Fixmer"
+          }
+        ],
+        "checkedAt": "2026-12-18T01:13:14.619Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview30/v4/c2/ca/84/c2ca8464-27b6-dc21-c91d-b8db40b4d800/mzaf_5743546803767844206.plus.aac.p.m4a",
+          "sha256": "23a4f7d9e7532b92868ad8eb500ea30edff13c4ac7edda5fc6188408fc485268",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0776236a9cfa1b301500d109f9626778ca5c50929e3fd3b6f9dcfefb4aed4915",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1320852486641098,
+          "checkedAt": "2026-12-18T01:13:14.619Z",
+          "recordingId": "apple_music:1109425007",
+          "artist": "Terence Fixmer",
+          "song": "Aktion Mekanik Theme",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview30/v4/c2/ca/84/c2ca8464-27b6-dc21-c91d-b8db40b4d800/mzaf_5743546803767844206.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "37cb28f9c4f39c3c9f1ba53a9445a44e2b5b5ab872ac1cfb438716a83737608a"
+        },
+        "appleArtistId": "78708930",
+        "appleArtistName": "Terence Fixmer",
+        "appleTrackName": "Aktion Mekanik Theme",
+        "appleGenre": "Electronic",
+        "appleDurationMillis": 385160,
+        "metadataSha256": "583c517d5531ffbdac45161cec7064149a54354044a55f782e22d7b27f3a520f",
+        "matchBasis": "normalized artist and title, curated style, release review",
+        "priorDurationSec": null
       }
     }
   ],

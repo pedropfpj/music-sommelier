@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "deep_techno",
-  "checkedAt": "2026-12-17T20:07:55.817Z",
+  "checkedAt": "2026-12-18T01:13:58.285Z",
   "records": [
     {
       "row": {
@@ -1391,6 +1391,103 @@
           "extraPlayCalls": 0,
           "receiptSha256": "cf5b57f43e8d5646ed2c327b55f2ccab571b4e21e0e7e219598305afd42dae02"
         }
+      }
+    },
+    {
+      "row": {
+        "style": "deep_techno",
+        "artist": "Ness",
+        "song": "Trancemigration",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/6f/98/25/6f9825cc-2180-15f2-e536-2835f2814fca/mzaf_1686174656976527520.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/fb/9b/a4/fb9ba460-e993-efd8-1f83-253c3a1d2861/cover.jpg/600x600bb.jpg",
+        "release_date": "2021-05-25",
+        "duration_sec": "316",
+        "artist_genre": "Deep Techno / Mental Techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/trancemigration/1563516575?i=1563516756&uo=4",
+        "source_url": "https://music.apple.com/us/album/trancemigration/1563516575?i=1563516756&uo=4",
+        "recording_id": "apple_music:1563516756",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;catalog_edition_recovery_46;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deep_techno",
+        "artist": "Ness",
+        "song": "Trancemigration",
+        "recordingUrl": "https://music.apple.com/us/album/trancemigration/1563516575?i=1563516756&uo=4",
+        "recordingId": "apple_music:1563516756",
+        "provider": "apple_music",
+        "appleTrackId": "1563516756",
+        "releaseTitle": "Trancemigration LP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/6f/98/25/6f9825cc-2180-15f2-e536-2835f2814fca/mzaf_1686174656976527520.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/trancemigration/1563516575?i=1563516756&uo=4",
+        "evidenceLabel": "Sonic Search · Deep Techno / Mental Techno · techno_enrichment_v3_20260621.csv · The Gods Planet",
+        "evidenceKind": "existing_curated_style_recording",
+        "priorStyleSource": "techno_enrichment_v3_20260621.csv",
+        "priorStyleTags": "",
+        "priorRowSha256": "9ebb8cf799cc0860cb57ebf851a80ec23ce3283b8a5ebf1164bc3d31b1c5afb5",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "catalog_edition_recovery_46",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1563516575",
+        "metadataUrl": "https://music.apple.com/us/album/trancemigration/1563516575",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ness"
+          }
+        ],
+        "checkedAt": "2026-12-18T01:13:58.285Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/6f/98/25/6f9825cc-2180-15f2-e536-2835f2814fca/mzaf_1686174656976527520.plus.aac.p.m4a",
+          "sha256": "00124af6e5c5effe134da0974a15b722eb34ae2716bdc22e9704cb9e19b3ceeb",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9870720a726101bbd318c1af2af1a5ab32b373b3934b7b97f4440e6858da1310",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1905522773385178,
+          "checkedAt": "2026-12-18T01:13:58.285Z",
+          "recordingId": "apple_music:1563516756",
+          "artist": "Ness",
+          "song": "Trancemigration",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/6f/98/25/6f9825cc-2180-15f2-e536-2835f2814fca/mzaf_1686174656976527520.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a02354c0156ddfc6a0e01ff9c8f7ec01236a506eeee21d02ab58cfee119192fe"
+        },
+        "appleArtistId": "1878689063",
+        "appleArtistName": "Ness",
+        "appleTrackName": "Trancemigration",
+        "appleGenre": "Techno",
+        "appleDurationMillis": 316325,
+        "metadataSha256": "f9b0ea7bf6c392e745eab951f66f9d7dcec1cc11f9179951c15470a1792b3039",
+        "matchBasis": "normalized artist and title, curated style, release review",
+        "priorDurationSec": null
       }
     }
   ],

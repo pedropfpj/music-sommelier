@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "downtempo",
-  "checkedAt": "2026-12-17T20:08:17.792Z",
+  "checkedAt": "2026-12-18T01:13:31.547Z",
   "records": [
     {
       "row": {
@@ -1043,6 +1043,103 @@
           "extraPlayCalls": 0,
           "receiptSha256": "f32a570ab9312816a2db0238efd86c99264613a6be8d1d11736b7c37a8c9620b"
         }
+      }
+    },
+    {
+      "row": {
+        "style": "downtempo",
+        "artist": "Biosphere",
+        "song": "Laika",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bc/ee/f3/bceef3c8-398b-fc03-30d5-0b3e83a6d3be/mzaf_15569548668446757305.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/9b/dc/4e/9bdc4ea6-89dc-bd60-2252-63ec068eed66/5050580665347.png/600x600bb.jpg",
+        "release_date": "1997-07-12",
+        "duration_sec": "874",
+        "artist_genre": "downtempo",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/laika/1191753743?i=1191753934&uo=4",
+        "source_url": "https://music.apple.com/us/album/laika/1191753743?i=1191753934&uo=4",
+        "recording_id": "apple_music:1191753934",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;catalog_edition_recovery_46;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "downtempo",
+        "artist": "Biosphere",
+        "song": "Laika",
+        "recordingUrl": "https://music.apple.com/us/album/laika/1191753743?i=1191753934&uo=4",
+        "recordingId": "apple_music:1191753934",
+        "provider": "apple_music",
+        "appleTrackId": "1191753934",
+        "releaseTitle": "Substrata",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bc/ee/f3/bceef3c8-398b-fc03-30d5-0b3e83a6d3be/mzaf_15569548668446757305.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/laika/1191753743?i=1191753934&uo=4",
+        "evidenceLabel": "Sonic Search · downtempo · verified_deezer_expansion_v5 · Substrata + Man with a Movie Camera",
+        "evidenceKind": "existing_curated_style_recording",
+        "priorStyleSource": "verified_deezer_expansion_v5",
+        "priorStyleTags": "",
+        "priorRowSha256": "c962c58bb7c8a67a3cea187723b4ec26d0716bc033c5204f7c947f934624aea3",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "catalog_edition_recovery_46",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1191753743",
+        "metadataUrl": "https://music.apple.com/us/album/laika/1191753743",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Biosphere"
+          }
+        ],
+        "checkedAt": "2026-12-18T01:13:31.547Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bc/ee/f3/bceef3c8-398b-fc03-30d5-0b3e83a6d3be/mzaf_15569548668446757305.plus.aac.p.m4a",
+          "sha256": "996fe0c6d752bc039d97656e4079f36c4cd43c7a0b54f45b78187d1e02f7304a",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.022676,
+            "pcmBytes": 5300096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "79ab35b24627b024ab338edb47ca248154e1d70e44bf22b74eef01c4c4e6a0cd",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.163856084334174,
+          "checkedAt": "2026-12-18T01:13:31.547Z",
+          "recordingId": "apple_music:1191753934",
+          "artist": "Biosphere",
+          "song": "Laika",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bc/ee/f3/bceef3c8-398b-fc03-30d5-0b3e83a6d3be/mzaf_15569548668446757305.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "925cfb9d6b6720575beb8d3695634032e89d94fc2eb569ee3b6e0a0ba668c707"
+        },
+        "appleArtistId": "741110886",
+        "appleArtistName": "Biosphere",
+        "appleTrackName": "Laika",
+        "appleGenre": "Ambient",
+        "appleDurationMillis": 874000,
+        "metadataSha256": "8b1f13031a646b04cc5e3fe4b96bd3bd333311d102307ce557d6df1c27a87d3f",
+        "matchBasis": "normalized artist and title, curated style, release review, duration within 2.1s",
+        "priorDurationSec": 874
       }
     }
   ],

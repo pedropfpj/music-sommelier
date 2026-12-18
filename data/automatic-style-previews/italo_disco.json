@@ -1608,12 +1608,109 @@
           "receiptSha256": "f07ad6b28964e4c3eb4d7812580d9a29cca0a532d28cd187e7137f73fb90a41d"
         }
       }
+    },
+    {
+      "row": {
+        "style": "italo_disco",
+        "artist": "Klein & M.B.O.",
+        "song": "The MBO Theme",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/61/24/bb/6124bbd0-a7de-8f0c-4c11-f8e5c0ab4e5e/mzaf_14720056162267667064.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/29/b4/9b/29b49b9d-82b6-681e-7488-9288c7a18ac6/4012957002415_3000.jpg/600x600bb.jpg",
+        "release_date": "1983-01-01",
+        "duration_sec": "362",
+        "artist_genre": "Italo Disco",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/fr/album/the-mbo-theme/1451202067?i=1451202074&uo=4",
+        "source_url": "https://music.apple.com/fr/album/the-mbo-theme/1451202067?i=1451202074&uo=4",
+        "recording_id": "apple_music:1451202074",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;catalog_edition_recovery_46;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "italo_disco",
+        "artist": "Klein & M.B.O.",
+        "song": "The MBO Theme",
+        "recordingUrl": "https://music.apple.com/fr/album/the-mbo-theme/1451202067?i=1451202074&uo=4",
+        "recordingId": "apple_music:1451202074",
+        "provider": "apple_music",
+        "appleTrackId": "1451202074",
+        "releaseTitle": "The MBO Theme - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/61/24/bb/6124bbd0-a7de-8f0c-4c11-f8e5c0ab4e5e/mzaf_14720056162267667064.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/fr/album/the-mbo-theme/1451202067?i=1451202074&uo=4",
+        "evidenceLabel": "Sonic Search · Italo Disco · electronic_subgenre_expansion_v15_20260621 · Zanza Records",
+        "evidenceKind": "existing_curated_style_recording",
+        "priorStyleSource": "electronic_subgenre_expansion_v15_20260621",
+        "priorStyleTags": "italo_disco;Italo Disco;artist_depth_fallback;electronic_subgenre_expansion_v15_20260621",
+        "priorRowSha256": "394a7f438800f76179e3aebe7f6bd18b07f779f6a7c0b53ba9114ab67bc07236",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "catalog_edition_recovery_46",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1451202067",
+        "metadataUrl": "https://music.apple.com/fr/album/the-mbo-theme/1451202067",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Klein & M.B.O."
+          }
+        ],
+        "checkedAt": "2026-12-18T01:13:53.798Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/61/24/bb/6124bbd0-a7de-8f0c-4c11-f8e5c0ab4e5e/mzaf_14720056162267667064.plus.aac.p.m4a",
+          "sha256": "08435d21d7936656abd39f0af95f4c410d1789a8b8913f08b344cc3b3b462642",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "74ed9a2e7459bebb6e0cb76dbc0e5341002b3c3e99bf3f0ca09f1f0a9b02e136",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.142818781008457,
+          "checkedAt": "2026-12-18T01:13:53.798Z",
+          "recordingId": "apple_music:1451202074",
+          "artist": "Klein & M.B.O.",
+          "song": "The MBO Theme",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/61/24/bb/6124bbd0-a7de-8f0c-4c11-f8e5c0ab4e5e/mzaf_14720056162267667064.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "02d26b31b57793aafd3589d2f70de573bbfb5eff73f37e21c871404cd6d17b79"
+        },
+        "appleArtistId": "5610579",
+        "appleArtistName": "Klein & M.B.O.",
+        "appleTrackName": "The MBO Theme",
+        "appleGenre": "Disco",
+        "appleDurationMillis": 362325,
+        "metadataSha256": "107babe559e3054e44c68f5407467cdf1e40774e0ab94287b5c740b052adfbf7",
+        "matchBasis": "normalized artist and title, curated style, release review",
+        "priorDurationSec": null
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-17T22:06:15.519Z",
+  "checkedAt": "2026-12-18T01:13:53.798Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:364584609",

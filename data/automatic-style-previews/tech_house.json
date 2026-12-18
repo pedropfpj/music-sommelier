@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "tech_house",
-  "checkedAt": "2026-12-13T22:24:00.861Z",
+  "checkedAt": "2026-12-18T01:14:03.831Z",
   "records": [
     {
       "row": {
@@ -447,6 +447,394 @@
           "receiptSha256": "c2df2bb4bce88211abea0034e9280b96cd72c90370e2f2f9b0ca037f8ceec988",
           "approvedInputRecordSha256": "9841a4d6e9d25d3c11acabc283c724f1c1d0bba11335a0992ddb0115f4ef960c"
         }
+      }
+    },
+    {
+      "row": {
+        "style": "tech_house",
+        "artist": "Max Chapman",
+        "song": "La Fiesta",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/4a/ca/fa/4acafa57-3c23-8c5c-09ab-749d437c33a8/mzaf_6133516409552888608.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d4/9b/ef/d49bef60-9fd9-6bce-7ebf-42bc75e184e1/5060519683519.jpg/600x600bb.jpg",
+        "release_date": "2017-09-08",
+        "duration_sec": "469",
+        "artist_genre": "Tech House / Latin Tech House",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/la-fiesta/1677865371?i=1677865374&uo=4",
+        "source_url": "https://music.apple.com/us/album/la-fiesta/1677865371?i=1677865374&uo=4",
+        "recording_id": "apple_music:1677865374",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;catalog_edition_recovery_46;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "tech_house",
+        "artist": "Max Chapman",
+        "song": "La Fiesta",
+        "recordingUrl": "https://music.apple.com/us/album/la-fiesta/1677865371?i=1677865374&uo=4",
+        "recordingId": "apple_music:1677865374",
+        "provider": "apple_music",
+        "appleTrackId": "1677865374",
+        "releaseTitle": "La Fiesta - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/4a/ca/fa/4acafa57-3c23-8c5c-09ab-749d437c33a8/mzaf_6133516409552888608.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/la-fiesta/1677865371?i=1677865374&uo=4",
+        "evidenceLabel": "Sonic Search · Tech House / Latin Tech House · techno_enrichment_v4_20260621.csv · Hot Creations",
+        "evidenceKind": "existing_curated_style_recording",
+        "priorStyleSource": "techno_enrichment_v4_20260621.csv",
+        "priorStyleTags": "",
+        "priorRowSha256": "a34767f520a72c31669f89d71a42d73eabc9991611f4e38e499cb1807b74b685",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "catalog_edition_recovery_46",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1677865371",
+        "metadataUrl": "https://music.apple.com/us/album/la-fiesta/1677865371",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Max Chapman"
+          }
+        ],
+        "checkedAt": "2026-12-18T01:14:01.066Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/4a/ca/fa/4acafa57-3c23-8c5c-09ab-749d437c33a8/mzaf_6133516409552888608.plus.aac.p.m4a",
+          "sha256": "9e7337e9f687d8bd440f6567659d176028908bcf3f9507b809a48b8038a55670",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "12c05d12824bd4e3339399363f181369315300c286153622be9ed8088ca4258a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1560564690035586,
+          "checkedAt": "2026-12-18T01:14:01.066Z",
+          "recordingId": "apple_music:1677865374",
+          "artist": "Max Chapman",
+          "song": "La Fiesta",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/4a/ca/fa/4acafa57-3c23-8c5c-09ab-749d437c33a8/mzaf_6133516409552888608.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1b7c0f484345136c8c21bd3a76e479cf4027203c8de38715f4fafbfdd586196b"
+        },
+        "appleArtistId": "480681074",
+        "appleArtistName": "Max Chapman",
+        "appleTrackName": "La Fiesta",
+        "appleGenre": "Dance",
+        "appleDurationMillis": 469328,
+        "metadataSha256": "2680fe612eb8a03bc76e88d414f0dc3dc81ef855e7811d286377e71edc278c3f",
+        "matchBasis": "normalized artist and title, curated style, release review",
+        "priorDurationSec": null
+      }
+    },
+    {
+      "row": {
+        "style": "tech_house",
+        "artist": "Nic Fanciulli",
+        "song": "Movin' On",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/be/6b/98/be6b98a7-ef36-8b87-84d8-950c003fb083/mzaf_14557749165512470092.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/1a/10/4d/1a104d8d-ad09-aebb-9820-3ddb628d46d0/cover.jpg/600x600bb.jpg",
+        "release_date": "2010-10-01",
+        "duration_sec": "434",
+        "artist_genre": "Tech House / Club House",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/movin-on/1488974739?i=1488974740&uo=4",
+        "source_url": "https://music.apple.com/gb/album/movin-on/1488974739?i=1488974740&uo=4",
+        "recording_id": "apple_music:1488974740",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;catalog_edition_recovery_46;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "tech_house",
+        "artist": "Nic Fanciulli",
+        "song": "Movin' On",
+        "recordingUrl": "https://music.apple.com/gb/album/movin-on/1488974739?i=1488974740&uo=4",
+        "recordingId": "apple_music:1488974740",
+        "provider": "apple_music",
+        "appleTrackId": "1488974740",
+        "releaseTitle": "Movin' On - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/be/6b/98/be6b98a7-ef36-8b87-84d8-950c003fb083/mzaf_14557749165512470092.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/movin-on/1488974739?i=1488974740&uo=4",
+        "evidenceLabel": "Sonic Search · Tech House / Club House · techno_enrichment_v4_20260621.csv · Saved Records",
+        "evidenceKind": "existing_curated_style_recording",
+        "priorStyleSource": "techno_enrichment_v4_20260621.csv",
+        "priorStyleTags": "",
+        "priorRowSha256": "d3d29ed252e6d54addad3ea493568aad032f27a92bdfd02c3d193233a9ea38b8",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "catalog_edition_recovery_46",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1488974739",
+        "metadataUrl": "https://music.apple.com/gb/album/movin-on/1488974739",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Nic Fanciulli"
+          }
+        ],
+        "checkedAt": "2026-12-18T01:14:03.831Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/be/6b/98/be6b98a7-ef36-8b87-84d8-950c003fb083/mzaf_14557749165512470092.plus.aac.p.m4a",
+          "sha256": "f555d16c1e3ef7f8b80f0541ef0df01f78c716b1e1aa5fbb33beab0da89d8447",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "50edfd5dbdbd8923930ffb73e6b2a053224794ce55c6bcfbd21b82259184f0cc",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1912945053257453,
+          "checkedAt": "2026-12-18T01:14:03.831Z",
+          "recordingId": "apple_music:1488974740",
+          "artist": "Nic Fanciulli",
+          "song": "Movin' On",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/be/6b/98/be6b98a7-ef36-8b87-84d8-950c003fb083/mzaf_14557749165512470092.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e2a058eb14acdd65a792a523e1fcf897bcf9b8298011b517d425140539d3e26e"
+        },
+        "appleArtistId": "80020595",
+        "appleArtistName": "Nic Fanciulli",
+        "appleTrackName": "Movin' On",
+        "appleGenre": "House",
+        "appleDurationMillis": 433920,
+        "metadataSha256": "6615e1089ebc6b64992427c93a964001f9a56ae1046bac0297c43330aaf2d958",
+        "matchBasis": "normalized artist and title, curated style, release review",
+        "priorDurationSec": null
+      }
+    },
+    {
+      "row": {
+        "style": "tech_house",
+        "artist": "Steve Lawler",
+        "song": "House Record",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/22/ee/2c/22ee2c5f-13f5-2d51-2258-321d9b2c50e0/mzaf_5832303783699324271.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/20/dc/63/20dc634b-a5c9-45b1-17fc-8295298d5e61/5060376935707.jpg/600x600bb.jpg",
+        "release_date": "2015-01-19",
+        "duration_sec": "317",
+        "artist_genre": "Tech House / House",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/house-record/1678039860?i=1678039862&uo=4",
+        "source_url": "https://music.apple.com/gb/album/house-record/1678039860?i=1678039862&uo=4",
+        "recording_id": "apple_music:1678039862",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;catalog_edition_recovery_46;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "tech_house",
+        "artist": "Steve Lawler",
+        "song": "House Record",
+        "recordingUrl": "https://music.apple.com/gb/album/house-record/1678039860?i=1678039862&uo=4",
+        "recordingId": "apple_music:1678039862",
+        "provider": "apple_music",
+        "appleTrackId": "1678039862",
+        "releaseTitle": "House Record - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/22/ee/2c/22ee2c5f-13f5-2d51-2258-321d9b2c50e0/mzaf_5832303783699324271.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/house-record/1678039860?i=1678039862&uo=4",
+        "evidenceLabel": "Sonic Search · Tech House / House · techno_enrichment_v4_20260621.csv · Hot Creations",
+        "evidenceKind": "existing_curated_style_recording",
+        "priorStyleSource": "techno_enrichment_v4_20260621.csv",
+        "priorStyleTags": "",
+        "priorRowSha256": "f786e3be00053805699005722055f1fdcfcf18cfd8c4122d7492f165c45a67ad",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "catalog_edition_recovery_46",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1678039860",
+        "metadataUrl": "https://music.apple.com/gb/album/house-record/1678039860",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Steve Lawler"
+          }
+        ],
+        "checkedAt": "2026-12-18T01:14:02.457Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/22/ee/2c/22ee2c5f-13f5-2d51-2258-321d9b2c50e0/mzaf_5832303783699324271.plus.aac.p.m4a",
+          "sha256": "9ceb10e106caf503725cfd8dfb926b2454ba7fad526a1e5426279010b3764175",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "241d5bb425089147cf0a64007fa9ccbe227b4042170724f8b70996a174a85994",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1812948839899873,
+          "checkedAt": "2026-12-18T01:14:02.457Z",
+          "recordingId": "apple_music:1678039862",
+          "artist": "Steve Lawler",
+          "song": "House Record",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/22/ee/2c/22ee2c5f-13f5-2d51-2258-321d9b2c50e0/mzaf_5832303783699324271.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "99292dbd5ac89af1ab543372dfacfc565f9d91583b8d814fa64d7216484b19e9"
+        },
+        "appleArtistId": "78997973",
+        "appleArtistName": "Steve Lawler",
+        "appleTrackName": "House Record",
+        "appleGenre": "Dance",
+        "appleDurationMillis": 317123,
+        "metadataSha256": "76e97fb9a43e6bda9647b6be5f1ec33e3b17ea3524654efce2241158d00400ed",
+        "matchBasis": "normalized artist and title, curated style, release review",
+        "priorDurationSec": null
+      }
+    },
+    {
+      "row": {
+        "style": "tech_house",
+        "artist": "wAFF",
+        "song": "Jo Johnson",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/84/9b/93/849b9302-7a0d-87dc-debe-ba9092cccebe/mzaf_17015178709003519549.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/59/1e/5a/591e5a2b-7f14-da73-8217-02abab49916a/5060247384139.jpg/600x600bb.jpg",
+        "release_date": "2012-06-18",
+        "duration_sec": "594",
+        "artist_genre": "Tech House / Minimal Tech House",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/jo-johnson/1709127775?i=1709127790&uo=4",
+        "source_url": "https://music.apple.com/gb/album/jo-johnson/1709127775?i=1709127790&uo=4",
+        "recording_id": "apple_music:1709127790",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;catalog_edition_recovery_46;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "tech_house",
+        "artist": "wAFF",
+        "song": "Jo Johnson",
+        "recordingUrl": "https://music.apple.com/gb/album/jo-johnson/1709127775?i=1709127790&uo=4",
+        "recordingId": "apple_music:1709127790",
+        "provider": "apple_music",
+        "appleTrackId": "1709127790",
+        "releaseTitle": "Rainbows - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/84/9b/93/849b9302-7a0d-87dc-debe-ba9092cccebe/mzaf_17015178709003519549.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/jo-johnson/1709127775?i=1709127790&uo=4",
+        "evidenceLabel": "Sonic Search · Tech House / Minimal Tech House · techno_enrichment_v4_20260621.csv · Hot Creations",
+        "evidenceKind": "existing_curated_style_recording",
+        "priorStyleSource": "techno_enrichment_v4_20260621.csv",
+        "priorStyleTags": "",
+        "priorRowSha256": "34ba5cab163eec82783cb96aed7f2cfd1be79aee5a6c194680a5c5a5bc4e587e",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "catalog_edition_recovery_46",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1709127775",
+        "metadataUrl": "https://music.apple.com/gb/album/jo-johnson/1709127775",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "wAFF"
+          }
+        ],
+        "checkedAt": "2026-12-18T01:14:02.669Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/84/9b/93/849b9302-7a0d-87dc-debe-ba9092cccebe/mzaf_17015178709003519549.plus.aac.p.m4a",
+          "sha256": "79905b3b9d54ea9f1056b8ef52c46b708aaf3b46d04b53bd2098fd8a73d1fefb",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d445b724d0059d9ebcfaae0a431c2880ed152530806d069a9ace758131bf84fd",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1365746523357245,
+          "checkedAt": "2026-12-18T01:14:02.669Z",
+          "recordingId": "apple_music:1709127790",
+          "artist": "wAFF",
+          "song": "Jo Johnson",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/84/9b/93/849b9302-7a0d-87dc-debe-ba9092cccebe/mzaf_17015178709003519549.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c374ec645b0f7414dcee96f455b2ca3577cc978e0b628b5fa4a1130412d652a5"
+        },
+        "appleArtistId": "413558865",
+        "appleArtistName": "wAFF",
+        "appleTrackName": "Jo Johnson",
+        "appleGenre": "Dance",
+        "appleDurationMillis": 593920,
+        "metadataSha256": "540c40d9274425fe381deafab9aa1b4fb1254b26b6a27ba25a18628be6bb833e",
+        "matchBasis": "normalized artist and title, curated style, release review",
+        "priorDurationSec": null
       }
     }
   ],

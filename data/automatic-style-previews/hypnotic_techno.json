@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "hypnotic_techno",
-  "checkedAt": "2026-12-14T20:26:01.067Z",
+  "checkedAt": "2026-12-18T01:14:09.059Z",
   "records": [
     {
       "row": {
@@ -5625,6 +5625,103 @@
           "receiptSha256": "f5e62268a84067d0471e53e2a952206fc36a8124ccfc3e0f01f689e9dc440f0b",
           "approvedInputRecordSha256": "64f1da11be70359d3f8b82a03c107492a2da84919f9c8d12775060c0f29e783a"
         }
+      }
+    },
+    {
+      "row": {
+        "style": "hypnotic_techno",
+        "artist": "Donato Dozzy",
+        "song": "Cassandra",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/2d/0c/53/2d0c534d-bb89-ea7c-a850-07bf97ed1d5a/mzaf_14300527636767789058.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/ae/7b/cd/ae7bcd16-556d-5e9f-43c0-a696a24b3a5b/8790001176706.png/600x600bb.jpg",
+        "release_date": "2015-05-20",
+        "duration_sec": "449",
+        "artist_genre": "Hypnotic Techno / Deep Techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/cassandra/1040515062?i=1040515076&uo=4",
+        "source_url": "https://music.apple.com/gb/album/cassandra/1040515062?i=1040515076&uo=4",
+        "recording_id": "apple_music:1040515076",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;catalog_edition_recovery_46;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hypnotic_techno",
+        "artist": "Donato Dozzy",
+        "song": "Cassandra",
+        "recordingUrl": "https://music.apple.com/gb/album/cassandra/1040515062?i=1040515076&uo=4",
+        "recordingId": "apple_music:1040515076",
+        "provider": "apple_music",
+        "appleTrackId": "1040515076",
+        "releaseTitle": "Cassandra - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/2d/0c/53/2d0c534d-bb89-ea7c-a850-07bf97ed1d5a/mzaf_14300527636767789058.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/cassandra/1040515062?i=1040515076&uo=4",
+        "evidenceLabel": "Sonic Search · Hypnotic Techno / Deep Techno · techno_enrichment_v3_20260621.csv · Time To Express",
+        "evidenceKind": "existing_curated_style_recording",
+        "priorStyleSource": "techno_enrichment_v3_20260621.csv",
+        "priorStyleTags": "",
+        "priorRowSha256": "5f5f3caca9dc049405bdd7b2808d17b8a8f00e5184eb86e0c5bc58db28563cc6",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "catalog_edition_recovery_46",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1040515062",
+        "metadataUrl": "https://music.apple.com/gb/album/cassandra/1040515062",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Donato Dozzy"
+          }
+        ],
+        "checkedAt": "2026-12-18T01:14:09.059Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/2d/0c/53/2d0c534d-bb89-ea7c-a850-07bf97ed1d5a/mzaf_14300527636767789058.plus.aac.p.m4a",
+          "sha256": "ef622527f0a10f584d2ccc839bf18c74876d3cdbc02001a0e6e4af46e72c69c8",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b0b30bb737fd178c2ae8e7bb11cef6fa3f6ea594afec20b1e17304356d25eb09",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.128323815995226,
+          "checkedAt": "2026-12-18T01:14:09.059Z",
+          "recordingId": "apple_music:1040515076",
+          "artist": "Donato Dozzy",
+          "song": "Cassandra",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/2d/0c/53/2d0c534d-bb89-ea7c-a850-07bf97ed1d5a/mzaf_14300527636767789058.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7efcec49b175763e8793dcd88923b2c18d15628a76779e4848b4f271a4b35979"
+        },
+        "appleArtistId": "183046146",
+        "appleArtistName": "Donato Dozzy",
+        "appleTrackName": "Cassandra",
+        "appleGenre": "Techno",
+        "appleDurationMillis": 449032,
+        "metadataSha256": "3d04fac2785317be4fa96e3d0143b4129352ff080eabc2d2af3d7036150a4bc5",
+        "matchBasis": "normalized artist and title, curated style, release review",
+        "priorDurationSec": null
       }
     }
   ],

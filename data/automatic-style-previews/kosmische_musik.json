@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "kosmische_musik",
-  "checkedAt": "2026-12-17T20:07:44.324Z",
+  "checkedAt": "2026-12-18T01:13:33.405Z",
   "records": [
     {
       "row": {
@@ -1295,6 +1295,103 @@
           "extraPlayCalls": 0,
           "receiptSha256": "4a0ef611d3d618de29eb3e6f9f2a33d7eb148bf3e4b93082a2dd19e47984e00d"
         }
+      }
+    },
+    {
+      "row": {
+        "style": "kosmische_musik",
+        "artist": "Cluster",
+        "song": "Hollywood",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/75/b3/ff/75b3ffff-a559-8bde-8a29-b89195ec7a37/mzaf_18289954032422939867.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/15/3b/6a/153b6a6e-fb1b-2913-e28f-bf6206a5bab8/00731452756527.rgb.jpg/600x600bb.jpg",
+        "release_date": "1974-01-01",
+        "duration_sec": "286",
+        "artist_genre": "Kosmische Musik",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/hollywood/1443282938?i=1443283243&uo=4",
+        "source_url": "https://music.apple.com/us/album/hollywood/1443282938?i=1443283243&uo=4",
+        "recording_id": "apple_music:1443283243",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;catalog_edition_recovery_46;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "kosmische_musik",
+        "artist": "Cluster",
+        "song": "Hollywood",
+        "recordingUrl": "https://music.apple.com/us/album/hollywood/1443282938?i=1443283243&uo=4",
+        "recordingId": "apple_music:1443283243",
+        "provider": "apple_music",
+        "appleTrackId": "1443283243",
+        "releaseTitle": "Zuckerzeit",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/75/b3/ff/75b3ffff-a559-8bde-8a29-b89195ec7a37/mzaf_18289954032422939867.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/hollywood/1443282938?i=1443283243&uo=4",
+        "evidenceLabel": "Sonic Search · Kosmische Musik · electronic_subgenre_expansion_v15_20260621 · Brain",
+        "evidenceKind": "existing_curated_style_recording",
+        "priorStyleSource": "electronic_subgenre_expansion_v15_20260621",
+        "priorStyleTags": "kosmische_musik;Kosmische Musik;kosmische_anchor;electronic_subgenre_expansion_v15_20260621",
+        "priorRowSha256": "a7b553ea2685e9f4f915e7ec19274d2c4523131bea4ebc0a53573d2cc2c90713",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "catalog_edition_recovery_46",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1443282938",
+        "metadataUrl": "https://music.apple.com/us/album/hollywood/1443282938",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Cluster"
+          }
+        ],
+        "checkedAt": "2026-12-18T01:13:33.405Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/75/b3/ff/75b3ffff-a559-8bde-8a29-b89195ec7a37/mzaf_18289954032422939867.plus.aac.p.m4a",
+          "sha256": "ef9bb9b9cb53ac414a7eac8ec28e54a42a59026894d8f12f7d8ae936b85527e9",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "131aac9f72a80cedb69173d5711d655dd8f1848cae9ae1f12cbed3ffe429fb50",
+          "width": 600,
+          "height": 593,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.144001206666857,
+          "checkedAt": "2026-12-18T01:13:33.405Z",
+          "recordingId": "apple_music:1443283243",
+          "artist": "Cluster",
+          "song": "Hollywood",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/75/b3/ff/75b3ffff-a559-8bde-8a29-b89195ec7a37/mzaf_18289954032422939867.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6164cb5653f1bcb172d9e5e9b5ba32f3fa3a37094bc18ef33319bd5951dd0f9b"
+        },
+        "appleArtistId": "13139865",
+        "appleArtistName": "Cluster",
+        "appleTrackName": "Hollywood",
+        "appleGenre": "Rock",
+        "appleDurationMillis": 285933,
+        "metadataSha256": "c853c62e405bb47dc9a461385cb9752495312e441e78168e217a71efcb8baeab",
+        "matchBasis": "normalized artist and title, curated style, release review",
+        "priorDurationSec": null
       }
     }
   ],

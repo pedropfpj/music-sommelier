@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "industrial_techno",
-  "checkedAt": "2026-12-14T20:31:17.622Z",
+  "checkedAt": "2026-12-18T01:14:11.981Z",
   "records": [
     {
       "row": {
@@ -4727,6 +4727,103 @@
           "receiptSha256": "2cecc3434acbf83bf8b079e354756d8f858f4c99f2004113cb2bb90b3e6afdce",
           "approvedInputRecordSha256": "18e2dcfa77ab5a082f7cbe9b9bde458d36001805b476520a03517667e20765ca"
         }
+      }
+    },
+    {
+      "row": {
+        "style": "industrial_techno",
+        "artist": "SNTS",
+        "song": "Ancestral Reflection",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/c9/3a/7c/c93a7c42-9c2a-08b3-c2c1-4d4834459e15/mzaf_13737117336307453247.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/60/c8/4e/60c84ecb-fd8a-dbe8-be27-50f3707f8a4b/191515303639_cover.jpg/600x600bb.jpg",
+        "release_date": "2017-04-28",
+        "duration_sec": "429",
+        "artist_genre": "Industrial Techno / Dark Techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/ancestral-reflection/1701229092?i=1701229094&uo=4",
+        "source_url": "https://music.apple.com/us/album/ancestral-reflection/1701229092?i=1701229094&uo=4",
+        "recording_id": "apple_music:1701229094",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;catalog_edition_recovery_46;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "industrial_techno",
+        "artist": "SNTS",
+        "song": "Ancestral Reflection",
+        "recordingUrl": "https://music.apple.com/us/album/ancestral-reflection/1701229092?i=1701229094&uo=4",
+        "recordingId": "apple_music:1701229094",
+        "provider": "apple_music",
+        "appleTrackId": "1701229094",
+        "releaseTitle": "Across Another Dimension EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/c9/3a/7c/c93a7c42-9c2a-08b3-c2c1-4d4834459e15/mzaf_13737117336307453247.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/ancestral-reflection/1701229092?i=1701229094&uo=4",
+        "evidenceLabel": "Sonic Search · Industrial Techno / Dark Techno · techno_enrichment_v4_20260621.csv · SNTS",
+        "evidenceKind": "existing_curated_style_recording",
+        "priorStyleSource": "techno_enrichment_v4_20260621.csv",
+        "priorStyleTags": "",
+        "priorRowSha256": "0922e91f6ce0781c6ebc930152d7cfb966120e071367557a449852223a6bc136",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "catalog_edition_recovery_46",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1701229092",
+        "metadataUrl": "https://music.apple.com/us/album/ancestral-reflection/1701229092",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "SNTS"
+          }
+        ],
+        "checkedAt": "2026-12-18T01:14:11.981Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/c9/3a/7c/c93a7c42-9c2a-08b3-c2c1-4d4834459e15/mzaf_13737117336307453247.plus.aac.p.m4a",
+          "sha256": "134c676348bd506965549c7d0fe70060442362a875eb0f994200bc1c49cd9054",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3d8befeef6dd94fac2b4e6854285a101976d28e31852a3e5df9720b77607f3b3",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1460015200042433,
+          "checkedAt": "2026-12-18T01:14:11.981Z",
+          "recordingId": "apple_music:1701229094",
+          "artist": "SNTS",
+          "song": "Ancestral Reflection",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/c9/3a/7c/c93a7c42-9c2a-08b3-c2c1-4d4834459e15/mzaf_13737117336307453247.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1079f09e4f1ab37518484bcd0d66d295c59337e7d56c9203707007405b9c9b7e"
+        },
+        "appleArtistId": "942120574",
+        "appleArtistName": "SNTS",
+        "appleTrackName": "Ancestral Reflection",
+        "appleGenre": "Techno",
+        "appleDurationMillis": 429432,
+        "metadataSha256": "1f0a94d5849e7621920240fddfba3fea64db306e474a7c743e28796f17ad1e99",
+        "matchBasis": "normalized artist and title, curated style, release review",
+        "priorDurationSec": null
       }
     }
   ],

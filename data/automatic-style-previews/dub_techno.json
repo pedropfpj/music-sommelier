@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "dub_techno",
-  "checkedAt": "2026-12-13T22:23:42.426Z",
+  "checkedAt": "2026-12-18T01:14:06.532Z",
   "records": [
     {
       "row": {
@@ -453,6 +453,200 @@
           "receiptSha256": "b427c8c2d4f6d60c9b6deb63ec1f6b4f87a2c3cd14b010b4141abce69fcd1db1",
           "approvedInputRecordSha256": "09d4a21aeea8373f4e4ef779b5524737b4d701d1ee139c0221f5bad7d7e8b631"
         }
+      }
+    },
+    {
+      "row": {
+        "style": "dub_techno",
+        "artist": "Basic Channel",
+        "song": "Octaedre",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/52/42/94/52429434-3d44-a977-01a2-1eff27ec8c0a/mzaf_13441577372805466816.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/b0/81/b2/b081b278-62d0-0206-2202-25c622b50c61/827670742463.jpg/600x600bb.jpg",
+        "release_date": "1994-01-01",
+        "duration_sec": "792",
+        "artist_genre": "dub techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/octaedre/277092010?i=277092231&uo=4",
+        "source_url": "https://music.apple.com/gb/album/octaedre/277092010?i=277092231&uo=4",
+        "recording_id": "apple_music:277092231",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;catalog_edition_recovery_46;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dub_techno",
+        "artist": "Basic Channel",
+        "song": "Octaedre",
+        "recordingUrl": "https://music.apple.com/gb/album/octaedre/277092010?i=277092231&uo=4",
+        "recordingId": "apple_music:277092231",
+        "provider": "apple_music",
+        "appleTrackId": "277092231",
+        "releaseTitle": "Octagon",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/52/42/94/52429434-3d44-a977-01a2-1eff27ec8c0a/mzaf_13441577372805466816.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/octaedre/277092010?i=277092231&uo=4",
+        "evidenceLabel": "Sonic Search · dub techno · verified_deezer_expansion_v8_scene_depth · Octagon",
+        "evidenceKind": "existing_curated_style_recording",
+        "priorStyleSource": "verified_deezer_expansion_v8_scene_depth",
+        "priorStyleTags": "",
+        "priorRowSha256": "9e44e0cfe985de600e0c98e5bf8bb6ae8a4138d63e0beaecd419db8cedf4c2d3",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "catalog_edition_recovery_46",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "277092010",
+        "metadataUrl": "https://music.apple.com/gb/album/octaedre/277092010",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Basic Channel"
+          }
+        ],
+        "checkedAt": "2026-12-18T01:14:06.532Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/52/42/94/52429434-3d44-a977-01a2-1eff27ec8c0a/mzaf_13441577372805466816.plus.aac.p.m4a",
+          "sha256": "035daa0670eb1528d1fce7aff6382d012ee31d2faf082cbc0e24461326e16662",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8b8c4aeedb30ccfd283bb8114aa85d1fbb7fb5ce93c1ab8f7035ddd4136c4911",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.162681845658641,
+          "checkedAt": "2026-12-18T01:14:06.532Z",
+          "recordingId": "apple_music:277092231",
+          "artist": "Basic Channel",
+          "song": "Octaedre",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/52/42/94/52429434-3d44-a977-01a2-1eff27ec8c0a/mzaf_13441577372805466816.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a88dcaacf597ba6bca8a7090edf1023c6bfda432498c7470941bbbfac463aec6"
+        },
+        "appleArtistId": "47295960",
+        "appleArtistName": "Basic Channel",
+        "appleTrackName": "Octaedre",
+        "appleGenre": "Electronic",
+        "appleDurationMillis": 792106,
+        "metadataSha256": "312ceb425f7f1f452b8795db4979d14d59675617b3c3982b07929fe80969f31b",
+        "matchBasis": "normalized artist and title, curated style, release review, duration within 2.1s",
+        "priorDurationSec": 792
+      }
+    },
+    {
+      "row": {
+        "style": "dub_techno",
+        "artist": "Monolake",
+        "song": "Lantau",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1d/aa/28/1daa28bd-eb2c-2cb8-71a6-bd259deeb4c3/mzaf_3775785334406781100.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/9b/11/ae/mzi.lqrjutnw.jpg/600x600bb.jpg",
+        "release_date": "1997-12-15",
+        "duration_sec": "773",
+        "artist_genre": "dub techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/lantau/282384763?i=282384990&uo=4",
+        "source_url": "https://music.apple.com/gb/album/lantau/282384763?i=282384990&uo=4",
+        "recording_id": "apple_music:282384990",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;catalog_edition_recovery_46;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dub_techno",
+        "artist": "Monolake",
+        "song": "Lantau",
+        "recordingUrl": "https://music.apple.com/gb/album/lantau/282384763?i=282384990&uo=4",
+        "recordingId": "apple_music:282384990",
+        "provider": "apple_music",
+        "appleTrackId": "282384990",
+        "releaseTitle": "Hongkong Remastered",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1d/aa/28/1daa28bd-eb2c-2cb8-71a6-bd259deeb4c3/mzaf_3775785334406781100.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/lantau/282384763?i=282384990&uo=4",
+        "evidenceLabel": "Sonic Search · dub techno · verified_deezer_expansion_v8_scene_depth · Hongkong Remastered",
+        "evidenceKind": "existing_curated_style_recording",
+        "priorStyleSource": "verified_deezer_expansion_v8_scene_depth",
+        "priorStyleTags": "",
+        "priorRowSha256": "87772606fc4d26e45272a14b83be69ec53ffe011834e9412cd5b57fab9783e87",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "catalog_edition_recovery_46",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "282384763",
+        "metadataUrl": "https://music.apple.com/gb/album/lantau/282384763",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Monolake"
+          }
+        ],
+        "checkedAt": "2026-12-18T01:14:06.426Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1d/aa/28/1daa28bd-eb2c-2cb8-71a6-bd259deeb4c3/mzaf_3775785334406781100.plus.aac.p.m4a",
+          "sha256": "91b4a7f8f785d307385ccad1c4b7906571ed4338f25cfb8411681d850de91740",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.002902,
+            "pcmBytes": 5296608
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ca7b831c0caa13a802ec0073dec0b874a7980cf9f5f22e4813a49382455438e6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1418758953296284,
+          "checkedAt": "2026-12-18T01:14:06.426Z",
+          "recordingId": "apple_music:282384990",
+          "artist": "Monolake",
+          "song": "Lantau",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1d/aa/28/1daa28bd-eb2c-2cb8-71a6-bd259deeb4c3/mzaf_3775785334406781100.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0027a5b542ea48ddf1cec5bccba70ad65f4e87a6596baef0dd3b6387a41ba9e7"
+        },
+        "appleArtistId": "13765460",
+        "appleArtistName": "Monolake",
+        "appleTrackName": "Lantau",
+        "appleGenre": "Electronic",
+        "appleDurationMillis": 772818,
+        "metadataSha256": "8cf3403a3646286a5b6450bc9c777116072c3f7c4246216a9607e31ac9d968a0",
+        "matchBasis": "normalized artist and title, curated style, release review, duration within 2.1s",
+        "priorDurationSec": 773
       }
     }
   ],

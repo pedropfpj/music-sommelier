@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "dark_experimental",
-  "checkedAt": "2026-12-17T20:06:11.861Z",
+  "checkedAt": "2026-12-18T01:13:21.236Z",
   "records": [
     {
       "row": {
@@ -2850,6 +2850,394 @@
           "extraPlayCalls": 0,
           "receiptSha256": "e3edf8fa93c5ebd70747683050e27f5bf3970ad5551a3fa0a5b84652dd4ea185"
         }
+      }
+    },
+    {
+      "row": {
+        "style": "dark_experimental",
+        "artist": "Sectio Aurea",
+        "song": "E Il Cielo Dei Cieli",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/c4/f7/f5/c4f7f58b-5228-21cb-be2e-dfcacc4cef6d/mzaf_1368132800497387558.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/07/11/83/07118309-c19b-137a-f012-beb3f59c47ad/artwork.jpg/600x600bb.jpg",
+        "release_date": "2013-07-01",
+        "duration_sec": "807",
+        "artist_genre": "abstract psychedelic trance / avant-garde / dark experimental",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/e-il-cielo-dei-cieli/1469421369?i=1469421376&uo=4",
+        "source_url": "https://music.apple.com/us/album/e-il-cielo-dei-cieli/1469421369?i=1469421376&uo=4",
+        "recording_id": "apple_music:1469421376",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;catalog_edition_recovery_46;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_experimental",
+        "artist": "Sectio Aurea",
+        "song": "E Il Cielo Dei Cieli",
+        "recordingUrl": "https://music.apple.com/us/album/e-il-cielo-dei-cieli/1469421369?i=1469421376&uo=4",
+        "recordingId": "apple_music:1469421376",
+        "provider": "apple_music",
+        "appleTrackId": "1469421376",
+        "releaseTitle": "Ecco, Il Cielo!",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/c4/f7/f5/c4f7f58b-5228-21cb-be2e-dfcacc4cef6d/mzaf_1368132800497387558.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/e-il-cielo-dei-cieli/1469421369?i=1469421376&uo=4",
+        "evidenceLabel": "Sonic Search · abstract psychedelic trance / avant-garde / dark experimental · mop_brasil_2026_rage_stage_research · Sectio Aurea",
+        "evidenceKind": "existing_curated_style_recording",
+        "priorStyleSource": "mop_brasil_2026_rage_stage_research",
+        "priorStyleTags": "dark_experimental",
+        "priorRowSha256": "87482e6cf1dc2698785027cfd108a44de7feb50c6e6af792516d90f63c72ecf7",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "catalog_edition_recovery_46",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1469421369",
+        "metadataUrl": "https://music.apple.com/us/album/e-il-cielo-dei-cieli/1469421369",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sectio Aurea"
+          }
+        ],
+        "checkedAt": "2026-12-18T01:13:19.159Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/c4/f7/f5/c4f7f58b-5228-21cb-be2e-dfcacc4cef6d/mzaf_1368132800497387558.plus.aac.p.m4a",
+          "sha256": "c9bb08da37b28c590a12bb176066661180c7e9936bbbe0a153a9bed3b1316287",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b00cee03a476625d5506c7ec0a61102400dcc23f5c7c402bf74197b5d94874a7",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1482397883274227,
+          "checkedAt": "2026-12-18T01:13:19.159Z",
+          "recordingId": "apple_music:1469421376",
+          "artist": "Sectio Aurea",
+          "song": "E Il Cielo Dei Cieli",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/c4/f7/f5/c4f7f58b-5228-21cb-be2e-dfcacc4cef6d/mzaf_1368132800497387558.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4b926bea17f910335809557f1049afd439acf6f4a9cb87dccdc90bc767a67309"
+        },
+        "appleArtistId": "272370021",
+        "appleArtistName": "Sectio Aurea",
+        "appleTrackName": "...E Il Cielo Dei Cieli",
+        "appleGenre": "Trance",
+        "appleDurationMillis": 806707,
+        "metadataSha256": "a8814355398ac0a92facab4cbb97cd44a0506b2c64b9fd73fe52fa965385bca8",
+        "matchBasis": "normalized artist and title, curated style, release review, duration within 2.1s",
+        "priorDurationSec": 805
+      }
+    },
+    {
+      "row": {
+        "style": "dark_experimental",
+        "artist": "Ogoun",
+        "song": "Sobra do Vento",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/9b/42/87/9b428764-ff57-d94e-8aef-c92253e5226d/mzaf_11018542955640916389.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/5d/96/de/5d96de43-c064-7239-7ba5-e4e6ee7da448/cover.jpg/600x600bb.jpg",
+        "release_date": "2020-06-22",
+        "duration_sec": "860",
+        "artist_genre": "dark experimental psytrance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/sobra-do-vento/1519005618?i=1519005620&uo=4",
+        "source_url": "https://music.apple.com/us/album/sobra-do-vento/1519005618?i=1519005620&uo=4",
+        "recording_id": "apple_music:1519005620",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;catalog_edition_recovery_46;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_experimental",
+        "artist": "Ogoun",
+        "song": "Sobra do Vento",
+        "recordingUrl": "https://music.apple.com/us/album/sobra-do-vento/1519005618?i=1519005620&uo=4",
+        "recordingId": "apple_music:1519005620",
+        "provider": "apple_music",
+        "appleTrackId": "1519005620",
+        "releaseTitle": "The Secret - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/9b/42/87/9b428764-ff57-d94e-8aef-c92253e5226d/mzaf_11018542955640916389.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/sobra-do-vento/1519005618?i=1519005620&uo=4",
+        "evidenceLabel": "Sonic Search · dark experimental psytrance · verified_deezer_expansion_v9_psytrance_subgenres · Alice-D Records",
+        "evidenceKind": "existing_curated_style_recording",
+        "priorStyleSource": "verified_deezer_expansion_v9_psytrance_subgenres",
+        "priorStyleTags": "",
+        "priorRowSha256": "64a8a96d9d3a67dae8046d8682590a5486c4c337e418590b48e70b9cedc82fc3",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "catalog_edition_recovery_46",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1519005618",
+        "metadataUrl": "https://music.apple.com/us/album/sobra-do-vento/1519005618",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ogoun"
+          }
+        ],
+        "checkedAt": "2026-12-18T01:13:18.495Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/9b/42/87/9b428764-ff57-d94e-8aef-c92253e5226d/mzaf_11018542955640916389.plus.aac.p.m4a",
+          "sha256": "493fb3a405daa364289d220c3aefaccbac35abeda013db4c9a22b3bca29748fd",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3ff617405cf5dde6f0a9a50dbe01942465cfee6f1fa5872070c32700a31e6a54",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.167442098661216,
+          "checkedAt": "2026-12-18T01:13:18.495Z",
+          "recordingId": "apple_music:1519005620",
+          "artist": "Ogoun",
+          "song": "Sobra do Vento",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/9b/42/87/9b428764-ff57-d94e-8aef-c92253e5226d/mzaf_11018542955640916389.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "365c83a8f2da5a0b8d12597c91fbe6577a1adcc81209e1917fd0a6509262b1df"
+        },
+        "appleArtistId": "815604502",
+        "appleArtistName": "Ogoun",
+        "appleTrackName": "Sobra do Vento",
+        "appleGenre": "Trance",
+        "appleDurationMillis": 859937,
+        "metadataSha256": "7937a3d3b60bd2362de8877089b048ecbb24ad46e9f8a4fffe81edd0663d7699",
+        "matchBasis": "normalized artist and title, curated style, release review, duration within 2.1s",
+        "priorDurationSec": 859
+      }
+    },
+    {
+      "row": {
+        "style": "dark_experimental",
+        "artist": "Sectio Aurea",
+        "song": "Aurora",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a0/26/f6/a026f62c-2634-55a9-72a6-e58a74497485/mzaf_4378203405251060715.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/88/b6/df/88b6dff9-6dec-8490-e392-1b377dced59e/artwork.jpg/600x600bb.jpg",
+        "release_date": "2015-05-15",
+        "duration_sec": "769",
+        "artist_genre": "dark experimental psytrance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/aurora/1469028857?i=1469028859&uo=4",
+        "source_url": "https://music.apple.com/us/album/aurora/1469028857?i=1469028859&uo=4",
+        "recording_id": "apple_music:1469028859",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;catalog_edition_recovery_46;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_experimental",
+        "artist": "Sectio Aurea",
+        "song": "Aurora",
+        "recordingUrl": "https://music.apple.com/us/album/aurora/1469028857?i=1469028859&uo=4",
+        "recordingId": "apple_music:1469028859",
+        "provider": "apple_music",
+        "appleTrackId": "1469028859",
+        "releaseTitle": "Tritono",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a0/26/f6/a026f62c-2634-55a9-72a6-e58a74497485/mzaf_4378203405251060715.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/aurora/1469028857?i=1469028859&uo=4",
+        "evidenceLabel": "Sonic Search · dark experimental psytrance · verified_deezer_expansion_v9_psytrance_subgenres · ADMusic",
+        "evidenceKind": "existing_curated_style_recording",
+        "priorStyleSource": "verified_deezer_expansion_v9_psytrance_subgenres",
+        "priorStyleTags": "",
+        "priorRowSha256": "d15a3f489a71802edf90edbaf84ee13b09c8177c7926c93aeea4963cd6539824",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "catalog_edition_recovery_46",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1469028857",
+        "metadataUrl": "https://music.apple.com/us/album/aurora/1469028857",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sectio Aurea"
+          }
+        ],
+        "checkedAt": "2026-12-18T01:13:19.026Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a0/26/f6/a026f62c-2634-55a9-72a6-e58a74497485/mzaf_4378203405251060715.plus.aac.p.m4a",
+          "sha256": "0b87293682e972298bb02e59850a9cfa963d11c23b0537d1cb73096302424c4e",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "61a6544247d15a6fd0a49ac834500bb8061db5cfaf32dc63b35f362b845c02ff",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1876797853345185,
+          "checkedAt": "2026-12-18T01:13:19.026Z",
+          "recordingId": "apple_music:1469028859",
+          "artist": "Sectio Aurea",
+          "song": "Aurora",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a0/26/f6/a026f62c-2634-55a9-72a6-e58a74497485/mzaf_4378203405251060715.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "cbdf54f94d90518ace839fffbc378e1d48926931c445110814ff62cd8d41d445"
+        },
+        "appleArtistId": "272370021",
+        "appleArtistName": "Sectio Aurea",
+        "appleTrackName": "Aurora",
+        "appleGenre": "Trance",
+        "appleDurationMillis": 768599,
+        "metadataSha256": "a8814355398ac0a92facab4cbb97cd44a0506b2c64b9fd73fe52fa965385bca8",
+        "matchBasis": "normalized artist and title, curated style, release review, duration within 2.1s",
+        "priorDurationSec": 768
+      }
+    },
+    {
+      "row": {
+        "style": "dark_experimental",
+        "artist": "Sectio Aurea",
+        "song": "Deep Resonance",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d5/13/fd/d513fd44-24d8-fc36-39b0-78b8345c54d6/mzaf_7954549275293919769.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/06/d0/9a/06d09a0a-b338-cfcb-4ab9-eb5d06a01851/4061798203949_cover.jpg/600x600bb.jpg",
+        "release_date": "2019-02-13",
+        "duration_sec": "516",
+        "artist_genre": "abstract psychedelic trance / avant-garde / dark experimental",
+        "confidence": "high",
+        "genre_evidence_url": "https://meckoadn.bandcamp.com/track/sectio-aurea-deep-resonance-198-bpm",
+        "source_url": "https://music.apple.com/us/album/deep-resonance/1854437189?i=1854439236&uo=4",
+        "recording_id": "apple_music:1854439236",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;catalog_edition_recovery_46;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_experimental",
+        "artist": "Sectio Aurea",
+        "song": "Deep Resonance",
+        "recordingUrl": "https://music.apple.com/us/album/deep-resonance/1854437189?i=1854439236&uo=4",
+        "recordingId": "apple_music:1854439236",
+        "provider": "apple_music",
+        "appleTrackId": "1854439236",
+        "releaseTitle": "Research Of Harmony",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d5/13/fd/d513fd44-24d8-fc36-39b0-78b8345c54d6/mzaf_7954549275293919769.plus.aac.p.m4a",
+        "evidenceUrl": "https://meckoadn.bandcamp.com/track/sectio-aurea-deep-resonance-198-bpm",
+        "evidenceLabel": "Sonic Search · abstract psychedelic trance / avant-garde / dark experimental · mop_brasil_2026_rage_stage_research · Research of Harmony",
+        "evidenceKind": "existing_curated_style_recording",
+        "priorStyleSource": "mop_brasil_2026_rage_stage_research",
+        "priorStyleTags": "dark_experimental;198_bpm;not_hitech_by_default",
+        "priorRowSha256": "b27412a3d130238ae7017f791f91950d344656351add628685c727e681c777d9",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "catalog_edition_recovery_46",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1854437189",
+        "metadataUrl": "https://music.apple.com/us/album/deep-resonance/1854437189",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sectio Aurea"
+          }
+        ],
+        "checkedAt": "2026-12-18T01:13:21.236Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d5/13/fd/d513fd44-24d8-fc36-39b0-78b8345c54d6/mzaf_7954549275293919769.plus.aac.p.m4a",
+          "sha256": "dd5ebdfe9a588e4d4920fdf1d7e52b9b32c5290a581f7133714cd5b17e641cc7",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "34d55843712589da28ef86a6ea9b3d9170492c0d9248861917b049bf9fb27ff4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1770380040087955,
+          "checkedAt": "2026-12-18T01:13:21.236Z",
+          "recordingId": "apple_music:1854439236",
+          "artist": "Sectio Aurea",
+          "song": "Deep Resonance",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d5/13/fd/d513fd44-24d8-fc36-39b0-78b8345c54d6/mzaf_7954549275293919769.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "bef7560951eef3dcb62764ab82ee73527ade299715daba2281d868f40f92e542"
+        },
+        "appleArtistId": "272370021",
+        "appleArtistName": "Sectio Aurea",
+        "appleTrackName": "Deep Resonance",
+        "appleGenre": "Trance",
+        "appleDurationMillis": 516469,
+        "metadataSha256": "a8814355398ac0a92facab4cbb97cd44a0506b2c64b9fd73fe52fa965385bca8",
+        "matchBasis": "normalized artist and title, curated style, release review",
+        "priorDurationSec": null
       }
     }
   ],

@@ -1252,12 +1252,497 @@
           "receiptSha256": "abb75be3abda8797488f0c8fa06a03e58291a414e1825669909d55a860709a32"
         }
       }
+    },
+    {
+      "row": {
+        "style": "electroacoustic",
+        "artist": "Bernard Parmegiani",
+        "song": "De Natura Sonorum – Première Série (1975)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3a/e0/47/3ae047b9-d4a6-77f3-2ad7-27acf4847e62/mzaf_3126901008914058907.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/27/3d/69273d3d-07e1-a424-f17f-5ef157bbcaee/064837841694.png/600x600bb.jpg",
+        "release_date": "2024-05-08",
+        "duration_sec": "1690",
+        "artist_genre": "Electroacoustic",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/de-natura-sonorum-premi%C3%A8re-s%C3%A9rie-1975/1743057253?i=1743057254&uo=4",
+        "source_url": "https://music.apple.com/us/album/de-natura-sonorum-premi%C3%A8re-s%C3%A9rie-1975/1743057253?i=1743057254&uo=4",
+        "recording_id": "apple_music:1743057254",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;catalog_edition_recovery_46;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electroacoustic",
+        "artist": "Bernard Parmegiani",
+        "song": "De Natura Sonorum – Première Série (1975)",
+        "recordingUrl": "https://music.apple.com/us/album/de-natura-sonorum-premi%C3%A8re-s%C3%A9rie-1975/1743057253?i=1743057254&uo=4",
+        "recordingId": "apple_music:1743057254",
+        "provider": "apple_music",
+        "appleTrackId": "1743057254",
+        "releaseTitle": "Complete Works 04",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3a/e0/47/3ae047b9-d4a6-77f3-2ad7-27acf4847e62/mzaf_3126901008914058907.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/de-natura-sonorum-premi%C3%A8re-s%C3%A9rie-1975/1743057253?i=1743057254&uo=4",
+        "evidenceLabel": "Sonic Search · Electroacoustic · electronic_subgenre_expansion_v15_20260621 · Complete Works 04",
+        "evidenceKind": "existing_curated_style_recording",
+        "priorStyleSource": "electronic_subgenre_expansion_v15_20260621",
+        "priorStyleTags": "electroacoustic;Electroacoustic;electroacoustic_anchor;electronic_subgenre_expansion_v15_20260621",
+        "priorRowSha256": "c07608032008cd7277a4f5d5ae8d96b3cbd29e3d4fa4b652e66272041edbdc6a",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "catalog_edition_recovery_46",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1743057253",
+        "metadataUrl": "https://music.apple.com/us/album/de-natura-sonorum-premi%C3%A8re-s%C3%A9rie-1975/1743057253",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Bernard Parmegiani"
+          }
+        ],
+        "checkedAt": "2026-12-18T01:13:16.305Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3a/e0/47/3ae047b9-d4a6-77f3-2ad7-27acf4847e62/mzaf_3126901008914058907.plus.aac.p.m4a",
+          "sha256": "34354b39de405f229e096714f1a538214233c73ad4af6c07f77d74ef25d6ae6e",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f6604e33ce10d10b506640ecdb2abdf491eb24c808af40dee0aca44a3f86bf34",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1944738153321297,
+          "checkedAt": "2026-12-18T01:13:16.305Z",
+          "recordingId": "apple_music:1743057254",
+          "artist": "Bernard Parmegiani",
+          "song": "De Natura Sonorum – Première Série (1975)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3a/e0/47/3ae047b9-d4a6-77f3-2ad7-27acf4847e62/mzaf_3126901008914058907.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3bd2e4467af9aa49d3df62e140b9a0e7e085af89afdeffe42d194ee463c65b8e"
+        },
+        "appleArtistId": "214539079",
+        "appleArtistName": "Bernard Parmegiani",
+        "appleTrackName": "De Natura Sonorum – Première Série (1975)",
+        "appleGenre": "IDM/Experimental",
+        "appleDurationMillis": 1690407,
+        "metadataSha256": "d747f5e6162fe2508b8b536d1f49749e46c3dd8ac3572ca1eb64af3561a00b0e",
+        "matchBasis": "normalized artist and title, curated style, release review, duration within 2.1s",
+        "priorDurationSec": 1690
+      }
+    },
+    {
+      "row": {
+        "style": "electroacoustic",
+        "artist": "Bernard Parmegiani",
+        "song": "Violostries (1963)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/71/f6/f1/71f6f134-e101-7858-3e20-4cf15e73cc48/mzaf_7227437192139661287.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/47/75/bb/4775bb35-1cf7-f0f5-3458-554e318a9c21/064837959863.png/600x600bb.jpg",
+        "release_date": "2024-06-09",
+        "duration_sec": "999",
+        "artist_genre": "Electroacoustic",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/violostries-1963/1748212679?i=1748212680&uo=4",
+        "source_url": "https://music.apple.com/us/album/violostries-1963/1748212679?i=1748212680&uo=4",
+        "recording_id": "apple_music:1748212680",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;catalog_edition_recovery_46;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electroacoustic",
+        "artist": "Bernard Parmegiani",
+        "song": "Violostries (1963)",
+        "recordingUrl": "https://music.apple.com/us/album/violostries-1963/1748212679?i=1748212680&uo=4",
+        "recordingId": "apple_music:1748212680",
+        "provider": "apple_music",
+        "appleTrackId": "1748212680",
+        "releaseTitle": "Instrumental Works 01",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/71/f6/f1/71f6f134-e101-7858-3e20-4cf15e73cc48/mzaf_7227437192139661287.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/violostries-1963/1748212679?i=1748212680&uo=4",
+        "evidenceLabel": "Sonic Search · Electroacoustic · electronic_subgenre_expansion_v15_20260621 · Instrumental Works 01",
+        "evidenceKind": "existing_curated_style_recording",
+        "priorStyleSource": "electronic_subgenre_expansion_v15_20260621",
+        "priorStyleTags": "electroacoustic;Electroacoustic;artist_depth_fallback;electronic_subgenre_expansion_v15_20260621",
+        "priorRowSha256": "cbddb0904abc0930beaa3ba464c2b588692de154ac456c6bdaf1c19fdf2d2b9e",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "catalog_edition_recovery_46",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1748212679",
+        "metadataUrl": "https://music.apple.com/us/album/violostries-1963/1748212679",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Bernard Parmegiani"
+          }
+        ],
+        "checkedAt": "2026-12-18T01:13:17.496Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/71/f6/f1/71f6f134-e101-7858-3e20-4cf15e73cc48/mzaf_7227437192139661287.plus.aac.p.m4a",
+          "sha256": "45667df62f91c1745f47813aa9f463233a8dce084993b586be14a2eb9ff8bc03",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b6cc5ae3d843741f9cf793be1c4efc4e4df7923ffb9a96f0992b1a0f571fdfea",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1053229883317015,
+          "checkedAt": "2026-12-18T01:13:17.496Z",
+          "recordingId": "apple_music:1748212680",
+          "artist": "Bernard Parmegiani",
+          "song": "Violostries (1963)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/71/f6/f1/71f6f134-e101-7858-3e20-4cf15e73cc48/mzaf_7227437192139661287.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5ca5a946aee2845cf49669a000e800055d6bae688087b06c6ea5e9a41db4e7be"
+        },
+        "appleArtistId": "214539079",
+        "appleArtistName": "Bernard Parmegiani",
+        "appleTrackName": "Violostries (1963)",
+        "appleGenre": "IDM/Experimental",
+        "appleDurationMillis": 999146,
+        "metadataSha256": "d747f5e6162fe2508b8b536d1f49749e46c3dd8ac3572ca1eb64af3561a00b0e",
+        "matchBasis": "normalized artist and title, curated style, release review, duration within 2.1s",
+        "priorDurationSec": 999
+      }
+    },
+    {
+      "row": {
+        "style": "electroacoustic",
+        "artist": "Eliane Radigue",
+        "song": "Jetsun Mila Pt. 1",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/e6/af/ae/e6afae6f-182d-4190-48f4-2b6c3ac48d03/mzaf_4088185367943411209.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/56/a1/46/56a14618-b508-6eee-2dc3-878abd5bff34/LCD2003DI.jpg/600x600bb.jpg",
+        "release_date": "1987-01-01",
+        "duration_sec": "2665",
+        "artist_genre": "Electroacoustic",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/jetsun-mila-pt-1/1609972636?i=1609972637&uo=4",
+        "source_url": "https://music.apple.com/gb/album/jetsun-mila-pt-1/1609972636?i=1609972637&uo=4",
+        "recording_id": "apple_music:1609972637",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;catalog_edition_recovery_46;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electroacoustic",
+        "artist": "Eliane Radigue",
+        "song": "Jetsun Mila Pt. 1",
+        "recordingUrl": "https://music.apple.com/gb/album/jetsun-mila-pt-1/1609972636?i=1609972637&uo=4",
+        "recordingId": "apple_music:1609972637",
+        "provider": "apple_music",
+        "appleTrackId": "1609972637",
+        "releaseTitle": "Jetsun Mila",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/e6/af/ae/e6afae6f-182d-4190-48f4-2b6c3ac48d03/mzaf_4088185367943411209.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/jetsun-mila-pt-1/1609972636?i=1609972637&uo=4",
+        "evidenceLabel": "Sonic Search · Electroacoustic · electronic_subgenre_expansion_v15_20260621 · Jetsun Mila",
+        "evidenceKind": "existing_curated_style_recording",
+        "priorStyleSource": "electronic_subgenre_expansion_v15_20260621",
+        "priorStyleTags": "electroacoustic;Electroacoustic;artist_depth_fallback;electronic_subgenre_expansion_v15_20260621",
+        "priorRowSha256": "112d78853b8870cfc1e54ec7555ff00bb6a10e771ea10ac4def496043432659d",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "catalog_edition_recovery_46",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1609972636",
+        "metadataUrl": "https://music.apple.com/gb/album/jetsun-mila-pt-1/1609972636",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Eliane Radigue"
+          }
+        ],
+        "checkedAt": "2026-12-18T01:13:16.334Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/e6/af/ae/e6afae6f-182d-4190-48f4-2b6c3ac48d03/mzaf_4088185367943411209.plus.aac.p.m4a",
+          "sha256": "e06493f9005e038554d5422ad2469eb477dbbb17532ae3ee87bf8a9c98f4186b",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "45efebf92a81723e8618795d4cd564e1374293c8ff0b24c2b2b9690ad6962027",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.137672077331962,
+          "checkedAt": "2026-12-18T01:13:16.334Z",
+          "recordingId": "apple_music:1609972637",
+          "artist": "Eliane Radigue",
+          "song": "Jetsun Mila Pt. 1",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/e6/af/ae/e6afae6f-182d-4190-48f4-2b6c3ac48d03/mzaf_4088185367943411209.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "64fff29403b051731db1a60010d543fdc14323ed03f4c3e63697be44bd195894"
+        },
+        "appleArtistId": "201773797",
+        "appleArtistName": "Eliane Radigue",
+        "appleTrackName": "Jetsun Mila Pt. 1",
+        "appleGenre": "Classical",
+        "appleDurationMillis": 2664613,
+        "metadataSha256": "67d4bb8b88a32d881bc3615193c1e9cc82503fe58e7f4f414a815f4fc3a3314b",
+        "matchBasis": "normalized artist and title, curated style, release review, duration within 2.1s",
+        "priorDurationSec": 2664
+      }
+    },
+    {
+      "row": {
+        "style": "electroacoustic",
+        "artist": "Eliane Radigue",
+        "song": "Koume",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/67/e4/97/67e49759-f5f0-ff06-0ae4-221a94beeccc/mzaf_11863130623522168416.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f2/41/72/f241721e-6e9a-84f8-313e-2c6045018fe3/8720766364032.png/600x600bb.jpg",
+        "release_date": "1988-01-01",
+        "duration_sec": "3079",
+        "artist_genre": "Electroacoustic",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/koum%C3%A9/1665224598?i=1665224601&uo=4",
+        "source_url": "https://music.apple.com/gb/album/koum%C3%A9/1665224598?i=1665224601&uo=4",
+        "recording_id": "apple_music:1665224601",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;catalog_edition_recovery_46;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electroacoustic",
+        "artist": "Eliane Radigue",
+        "song": "Koume",
+        "recordingUrl": "https://music.apple.com/gb/album/koum%C3%A9/1665224598?i=1665224601&uo=4",
+        "recordingId": "apple_music:1665224601",
+        "provider": "apple_music",
+        "appleTrackId": "1665224601",
+        "releaseTitle": "Trilogie De La Mort",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/67/e4/97/67e49759-f5f0-ff06-0ae4-221a94beeccc/mzaf_11863130623522168416.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/koum%C3%A9/1665224598?i=1665224601&uo=4",
+        "evidenceLabel": "Sonic Search · Electroacoustic · electronic_subgenre_expansion_v15_20260621 · Trilogie De La Mort",
+        "evidenceKind": "existing_curated_style_recording",
+        "priorStyleSource": "electronic_subgenre_expansion_v15_20260621",
+        "priorStyleTags": "electroacoustic;Electroacoustic;artist_depth_fallback;electronic_subgenre_expansion_v15_20260621",
+        "priorRowSha256": "8b14f136eb6a42cff253c085b25e8f46b3713296c5077e458039088f05696cc5",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "catalog_edition_recovery_46",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1665224598",
+        "metadataUrl": "https://music.apple.com/gb/album/koum%C3%A9/1665224598",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Eliane Radigue"
+          }
+        ],
+        "checkedAt": "2026-12-18T01:13:18.550Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/67/e4/97/67e49759-f5f0-ff06-0ae4-221a94beeccc/mzaf_11863130623522168416.plus.aac.p.m4a",
+          "sha256": "4ac598574f53dc45ae1fbbceb68aa6f3a5d89d8345ff547ab2561e84a7da5b87",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a26420a941c3fd9631056d7f103a019013a2fb62749cf5aa60035c28c9b16f19",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.137681256668631,
+          "checkedAt": "2026-12-18T01:13:18.550Z",
+          "recordingId": "apple_music:1665224601",
+          "artist": "Eliane Radigue",
+          "song": "Koume",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/67/e4/97/67e49759-f5f0-ff06-0ae4-221a94beeccc/mzaf_11863130623522168416.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3bad744cbe5a59b0c79710ad3a648d9e077ae20da80acb39716c9d0586f493fe"
+        },
+        "appleArtistId": "201773797",
+        "appleArtistName": "Eliane Radigue",
+        "appleTrackName": "Koumé",
+        "appleGenre": "Electronic",
+        "appleDurationMillis": 3078720,
+        "metadataSha256": "67d4bb8b88a32d881bc3615193c1e9cc82503fe58e7f4f414a815f4fc3a3314b",
+        "matchBasis": "normalized artist and title, curated style, release review, duration within 2.1s",
+        "priorDurationSec": 3077
+      }
+    },
+    {
+      "row": {
+        "style": "electroacoustic",
+        "artist": "Eliane Radigue",
+        "song": "Adnos I",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/3b/ae/56/3bae56af-d34a-2cb6-ff6e-4874abb9d1af/mzaf_6005265058299506282.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/7d/c5/f5/7dc5f598-7195-6e7b-b19f-d7117463760d/3545020049860.png/600x600bb.jpg",
+        "release_date": "1974-01-01",
+        "duration_sec": "4288",
+        "artist_genre": "Electroacoustic",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/adnos-i/1664224606?i=1664224636&uo=4",
+        "source_url": "https://music.apple.com/gb/album/adnos-i/1664224606?i=1664224636&uo=4",
+        "recording_id": "apple_music:1664224636",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;catalog_edition_recovery_46;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electroacoustic",
+        "artist": "Eliane Radigue",
+        "song": "Adnos I",
+        "recordingUrl": "https://music.apple.com/gb/album/adnos-i/1664224606?i=1664224636&uo=4",
+        "recordingId": "apple_music:1664224636",
+        "provider": "apple_music",
+        "appleTrackId": "1664224636",
+        "releaseTitle": "Adnos",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/3b/ae/56/3bae56af-d34a-2cb6-ff6e-4874abb9d1af/mzaf_6005265058299506282.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/adnos-i/1664224606?i=1664224636&uo=4",
+        "evidenceLabel": "Sonic Search · Electroacoustic · electronic_subgenre_expansion_v15_20260621 · Important Records",
+        "evidenceKind": "existing_curated_style_recording",
+        "priorStyleSource": "electronic_subgenre_expansion_v15_20260621",
+        "priorStyleTags": "electroacoustic;Electroacoustic;electroacoustic_drone;electronic_subgenre_expansion_v15_20260621",
+        "priorRowSha256": "47160c7337508460fadd5a6bf028b0ce5885a2f58b57ec9b374701b078664f7a",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "catalog_edition_recovery_46",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1664224606",
+        "metadataUrl": "https://music.apple.com/gb/album/adnos-i/1664224606",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Eliane Radigue"
+          }
+        ],
+        "checkedAt": "2026-12-18T01:13:18.214Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/3b/ae/56/3bae56af-d34a-2cb6-ff6e-4874abb9d1af/mzaf_6005265058299506282.plus.aac.p.m4a",
+          "sha256": "74163661789503edce7dc71e77150550c2db6bb4e8d28d9b8169a61e2e5c2f7d",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4971e6d7896d15c9cc845c6090db565093bc72e1d6bf25c04dca72970c22877a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1405211480052944,
+          "checkedAt": "2026-12-18T01:13:18.214Z",
+          "recordingId": "apple_music:1664224636",
+          "artist": "Eliane Radigue",
+          "song": "Adnos I",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/3b/ae/56/3bae56af-d34a-2cb6-ff6e-4874abb9d1af/mzaf_6005265058299506282.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6b1dd7dde69e48c59d218aa923f1836c82c6b9ffcdcc7613c7d6c31309b45fe8"
+        },
+        "appleArtistId": "201773797",
+        "appleArtistName": "Eliane Radigue",
+        "appleTrackName": "Adnos I",
+        "appleGenre": "Electronic",
+        "appleDurationMillis": 4288053,
+        "metadataSha256": "67d4bb8b88a32d881bc3615193c1e9cc82503fe58e7f4f414a815f4fc3a3314b",
+        "matchBasis": "normalized artist and title, curated style, release review",
+        "priorDurationSec": null
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-17T22:05:44.006Z",
+  "checkedAt": "2026-12-18T01:13:18.550Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:1589249397",

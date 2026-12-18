@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "dark_psy",
-  "checkedAt": "2026-12-13T22:20:25.999Z",
+  "checkedAt": "2026-12-18T01:13:47.351Z",
   "records": [
     {
       "row": {
@@ -247,6 +247,297 @@
           "receiptSha256": "49a9238166afb5f757ddf030729c734c8b51f2bf437a4e0f3ced12395dd29917",
           "approvedInputRecordSha256": "a8ea208e3d9e4f124ab91ce8ee97504e4040858ce44e3b0cb737a35c8de4cd3e"
         }
+      }
+    },
+    {
+      "row": {
+        "style": "dark_psy",
+        "artist": "Ipotocaticac",
+        "song": "Mescalito",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/15/9c/eb/159ceb36-2cf5-6b7c-70ea-60c674055e32/mzaf_13153642230000365914.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/67/5d/2f/675d2fe1-8d2b-d1f6-b775-2c799275ab58/cover_10225044.jpg/600x600bb.jpg",
+        "release_date": "2022-06-10",
+        "duration_sec": "850",
+        "artist_genre": "darkpsy / forestpsy / psygressive",
+        "confidence": "high",
+        "genre_evidence_url": "https://atomesmusic.bandcamp.com/track/mescalito",
+        "source_url": "https://music.apple.com/us/album/mescalito/1626076933?i=1626076934&uo=4",
+        "recording_id": "apple_music:1626076934",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;catalog_edition_recovery_46;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_psy",
+        "artist": "Ipotocaticac",
+        "song": "Mescalito",
+        "recordingUrl": "https://music.apple.com/us/album/mescalito/1626076933?i=1626076934&uo=4",
+        "recordingId": "apple_music:1626076934",
+        "provider": "apple_music",
+        "appleTrackId": "1626076934",
+        "releaseTitle": "People from Somewhere",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/15/9c/eb/159ceb36-2cf5-6b7c-70ea-60c674055e32/mzaf_13153642230000365914.plus.aac.p.m4a",
+        "evidenceUrl": "https://atomesmusic.bandcamp.com/track/mescalito",
+        "evidenceLabel": "Sonic Search · darkpsy / forestpsy / psygressive · cosmic_crew_2026_research · People from Somewhere",
+        "evidenceKind": "existing_curated_style_recording",
+        "priorStyleSource": "cosmic_crew_2026_research",
+        "priorStyleTags": "darkpsy;forestpsy;psychedelic;discovery_preview_repair_v1",
+        "priorRowSha256": "d6db5fafb581f8075076c80295f995017c734d3c98a9efb4354bf2c05fe6ce6a",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "catalog_edition_recovery_46",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1626076933",
+        "metadataUrl": "https://music.apple.com/us/album/mescalito/1626076933",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ipotocaticac"
+          }
+        ],
+        "checkedAt": "2026-12-18T01:13:46.372Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/15/9c/eb/159ceb36-2cf5-6b7c-70ea-60c674055e32/mzaf_13153642230000365914.plus.aac.p.m4a",
+          "sha256": "9e3100749b16cbc6a1fd86bb9a2409c7894632c391ae28e8e71e16a6a601f212",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7e855a15e900a73645fdea66b4b2ce6cd9fa94d4b1838484a923821d2c4321bd",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1351780866654098,
+          "checkedAt": "2026-12-18T01:13:46.372Z",
+          "recordingId": "apple_music:1626076934",
+          "artist": "Ipotocaticac",
+          "song": "Mescalito",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/15/9c/eb/159ceb36-2cf5-6b7c-70ea-60c674055e32/mzaf_13153642230000365914.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "80058617016b7aabc857fe6e3bd3f1d94d566e3ac4e9eb6c9b42d98b727bb747"
+        },
+        "appleArtistId": "446044339",
+        "appleArtistName": "Ipotocaticac",
+        "appleTrackName": "Mescalito",
+        "appleGenre": "Trance",
+        "appleDurationMillis": 850091,
+        "metadataSha256": "1b88e6dfa7ffc8733d53d35b99a8b6c38e83f647e12633b217b90c1a5e37536e",
+        "matchBasis": "normalized artist and title, curated style, release review, duration within 2.1s",
+        "priorDurationSec": 850
+      }
+    },
+    {
+      "row": {
+        "style": "dark_psy",
+        "artist": "Osom",
+        "song": "Exorcisto",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/41/26/d0/4126d083-77d5-8267-6683-97f63db6472f/mzaf_447149623243715345.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/5b/dc/f4/5bdcf446-ee60-c1a5-9c78-9de23d15125a/mzi.sjxglycn.jpg/600x600bb.jpg",
+        "release_date": "2011-03-31",
+        "duration_sec": "993",
+        "artist_genre": "dark psy",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/exorcisto/428785007?i=428785012&uo=4",
+        "source_url": "https://music.apple.com/gb/album/exorcisto/428785007?i=428785012&uo=4",
+        "recording_id": "apple_music:428785012",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;catalog_edition_recovery_46;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_psy",
+        "artist": "Osom",
+        "song": "Exorcisto",
+        "recordingUrl": "https://music.apple.com/gb/album/exorcisto/428785007?i=428785012&uo=4",
+        "recordingId": "apple_music:428785012",
+        "provider": "apple_music",
+        "appleTrackId": "428785012",
+        "releaseTitle": "Midnight`s Shared Blossom",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/41/26/d0/4126d083-77d5-8267-6683-97f63db6472f/mzaf_447149623243715345.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/exorcisto/428785007?i=428785012&uo=4",
+        "evidenceLabel": "Sonic Search · dark psy · catalog_playable_depth_v16_20260622 · Midnight`s Shared Blossom",
+        "evidenceKind": "existing_curated_style_recording",
+        "priorStyleSource": "catalog_playable_depth_v16_20260622",
+        "priorStyleTags": "dark_psy;dark psy;playable_depth;catalog_playable_depth_v16_20260622",
+        "priorRowSha256": "9b505a25e26ef5852ca01236960df74962f54f1563b31f12f1b3b208ff37d889",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "catalog_edition_recovery_46",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "428785007",
+        "metadataUrl": "https://music.apple.com/gb/album/exorcisto/428785007",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Osom"
+          }
+        ],
+        "checkedAt": "2026-12-18T01:13:45.720Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/41/26/d0/4126d083-77d5-8267-6683-97f63db6472f/mzaf_447149623243715345.plus.aac.p.m4a",
+          "sha256": "1100cd5c9266c26ad2f976e965af32ff0adf6dd0982f5aec17f229d61cffb0f2",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ed1de83b4e12bc1959065603ff8c8bfd5208e109d298bdd513556f68169a2774",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.170509066657983,
+          "checkedAt": "2026-12-18T01:13:45.720Z",
+          "recordingId": "apple_music:428785012",
+          "artist": "Osom",
+          "song": "Exorcisto",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/41/26/d0/4126d083-77d5-8267-6683-97f63db6472f/mzaf_447149623243715345.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ef5500c8072975da58cb9a183addc86efe52b32c51c64ae4f733e3e283cc24fa"
+        },
+        "appleArtistId": "283329248",
+        "appleArtistName": "Osom",
+        "appleTrackName": "Exorcisto",
+        "appleGenre": "Trance",
+        "appleDurationMillis": 992933,
+        "metadataSha256": "aea964ce7f4ed4b988c969d36ee7a79bb1aeea390191afdb209459fb46b2956d",
+        "matchBasis": "normalized artist and title, curated style, release review, duration within 2.1s",
+        "priorDurationSec": 992
+      }
+    },
+    {
+      "row": {
+        "style": "dark_psy",
+        "artist": "Dark Whisper",
+        "song": "Yage Curandee",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/33/90/39/33903906-2ebf-af44-fa04-b555d30650bb/mzaf_12566746060537400930.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/52/86/20/52862047-7b28-4888-937e-7d4310df3faa/cover.jpg/600x600bb.jpg",
+        "release_date": "2019-04-12",
+        "duration_sec": "781",
+        "artist_genre": "dark psytrance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/yage-curandee/1459091986?i=1459092266&uo=4",
+        "source_url": "https://music.apple.com/gb/album/yage-curandee/1459091986?i=1459092266&uo=4",
+        "recording_id": "apple_music:1459092266",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;catalog_edition_recovery_46;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_psy",
+        "artist": "Dark Whisper",
+        "song": "Yage Curandee",
+        "recordingUrl": "https://music.apple.com/gb/album/yage-curandee/1459091986?i=1459092266&uo=4",
+        "recordingId": "apple_music:1459092266",
+        "provider": "apple_music",
+        "appleTrackId": "1459092266",
+        "releaseTitle": "The Trivium",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/33/90/39/33903906-2ebf-af44-fa04-b555d30650bb/mzaf_12566746060537400930.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/yage-curandee/1459091986?i=1459092266&uo=4",
+        "evidenceLabel": "Sonic Search · dark psytrance · verified_deezer_expansion_v9_psytrance_subgenres · Alice-D Records",
+        "evidenceKind": "existing_curated_style_recording",
+        "priorStyleSource": "verified_deezer_expansion_v9_psytrance_subgenres",
+        "priorStyleTags": "",
+        "priorRowSha256": "a51b1d9edf633aee83bf3fe564cf514b46bdb3f3e0e3177eb9b36887b8499791",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "catalog_edition_recovery_46",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1459091986",
+        "metadataUrl": "https://music.apple.com/gb/album/yage-curandee/1459091986",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dark Whisper"
+          }
+        ],
+        "checkedAt": "2026-12-18T01:13:47.351Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/33/90/39/33903906-2ebf-af44-fa04-b555d30650bb/mzaf_12566746060537400930.plus.aac.p.m4a",
+          "sha256": "35bc751f0a16eba3699b6596a552827f725fdc4848d098389f5122e81fb55266",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "797929a1e85066e4400680615f44266dd512a9dfea2c727da8e80c8b1eb0495b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1691714176620187,
+          "checkedAt": "2026-12-18T01:13:47.351Z",
+          "recordingId": "apple_music:1459092266",
+          "artist": "Dark Whisper",
+          "song": "Yage Curandee",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/33/90/39/33903906-2ebf-af44-fa04-b555d30650bb/mzaf_12566746060537400930.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "40eb9192a01e431a4a203b6bb0e23bd54d3aa20302d0c63b50c82c2fcb7b161a"
+        },
+        "appleArtistId": "330396122",
+        "appleArtistName": "Dark Whisper",
+        "appleTrackName": "Yage Curandee",
+        "appleGenre": "Trance",
+        "appleDurationMillis": 781373,
+        "metadataSha256": "aea964ce7f4ed4b988c969d36ee7a79bb1aeea390191afdb209459fb46b2956d",
+        "matchBasis": "normalized artist and title, curated style, release review, duration within 2.1s",
+        "priorDurationSec": 781
       }
     }
   ],
