@@ -173,7 +173,7 @@ const FIELD_ALIASES = {
   artist: ["artist", "artist_name", "name", "project", "dj", "act"],
   song: ["song", "track", "track_name", "title", "faixa", "music"],
   label: ["label", "record_label", "release_label", "album", "imprint"],
-  bpm: ["bpm_exact", "bpm", "tempo", "tempo_bpm", "track_bpm", "tempo_profile", "bpm_guide"],
+  bpm: ["bpm_exact", "bpm", "tempo", "tempo_bpm", "track_bpm"],
   preview_url: ["preview_url", "preview", "sample_url", "audio_preview"],
   spotify_track_url: ["spotify_track_url", "spotify_url", "spotify", "spotify_link"],
   youtube_track_url: ["youtube_track_url", "youtube_watch_url", "youtube_video_url", "youtube_url", "youtube"],

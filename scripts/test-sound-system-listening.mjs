@@ -7,6 +7,7 @@ import vm from "node:vm";
 const app = await readFile(new URL("../app.js", import.meta.url), "utf8");
 const functions = app.slice(app.indexOf("function soundSystemListeningStyle("), app.indexOf("function renderSpiritInsight("));
 const styleAction = app.slice(app.indexOf("async function runSwipeStyleRecommendation("), app.indexOf("async function runRecommendation("));
+const failureAction = app.slice(app.indexOf("function presentRecommendationFailure("), app.indexOf("async function retryRecommendationRecovery("));
 const labels = { tech_house: "Tech House", techno: "Techno", dark_psy: "Dark Psy" };
 const state = { entries: [], allowed: true, calls: [], language: "pt", tab: "profile", generate: null };
 const noop = () => {};
@@ -25,6 +26,20 @@ const context = vm.createContext({
   soundSystemHistoryText: { textContent: "" },
   soundSystemListeningBusy: false,
   recommendationRunBusy: false,
+  recommendationSessionGeneration: 1,
+  recommendationSessionIsCurrent: generation => generation === context.recommendationSessionGeneration,
+  isNativeAppRuntime: () => false,
+  isAppStoreRuntimeMode: () => false,
+  isWebVisualRefreshEnabled: () => true,
+  externalDatasetImportedStyles: new Set(),
+  updateBpmOptionsForSelectedStyle: noop,
+  recommendationRecoveryState: null,
+  recommendationBlockedByKnown: false,
+  pendingSwipeAdvance: null,
+  automaticDiscoveryPreviewRequired: () => false,
+  sessionProfileKey: () => "fixture",
+  renderRecommendationRecovery: noop,
+  window: { requestAnimationFrame: noop },
   canUseMusicDiscovery: () => state.allowed,
   showPremiumDiscoveryLimit: () => state.calls.push("access-limit"),
   setActiveAppTab: (tab) => { state.tab = tab; },
@@ -56,7 +71,7 @@ const context = vm.createContext({
   resultPanel: { classList: { remove: noop } },
   scrollResultPanelIntoView: noop, savePreferences: noop
 });
-vm.runInContext(`${functions}\n${styleAction}`, context);
+vm.runInContext(`${functions}\n${styleAction}\n${failureAction}`, context);
 const api = vm.runInContext("({ soundSystemListeningStyle, soundSystemHistoryEvidence, soundSystemHistoryCopy, renderSoundSystemListening, startSoundSystemListening })", context);
 const requests = () => state.calls.filter((call) => call?.prefs);
 
@@ -114,6 +129,8 @@ assert.equal(await pending, false);
 assert.equal(button.disabled, false);
 assert.equal(context.soundSystemListeningBusy, false);
 assert.ok(state.calls.includes("No matching track available"), "Reuse the existing recommendation failure feedback");
+assert.equal(context.recommendationRecoveryState.style, "tech_house");
+assert.equal(context.recommendationRecoveryState.generation, context.recommendationSessionGeneration);
 state.generate = () => { throw new Error("fixture failure"); };
 assert.equal(await api.startSoundSystemListening(), false);
 assert.equal(context.feedbackMessage.textContent, "feedbackError");

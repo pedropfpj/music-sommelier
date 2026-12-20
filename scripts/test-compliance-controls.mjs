@@ -113,6 +113,23 @@ assert.equal(receipt.statusCode, 201); assert.equal(receipt.body.request.status,
 assert.equal(JSON.parse(calls.at(-1).options.body).p_user_id, uuid, 'Body cannot choose another account');
 await invoke(privacy, request({}, 'GET'));
 assert.equal(new URL(calls.at(-1).url).searchParams.get('user_id'), `eq.${uuid}`, 'Listing is owner scoped');
+assert.equal(calls.at(-1).options.redirect, 'error');
+const readsBefore = calls.length;
+assert.equal((await invoke(privacy, request({ ...deletion, requestId: [uuid] }))).statusCode, 400);
+assert.equal(calls.length, readsBefore + 1, 'Invalid input stops after checking identity');
+const originalFetch = global.fetch;
+const publicRow = { id: uuid, kind: 'export', status: 'open', created_at: '2026-09-22T06:00:00Z' };
+const privateRow = { ...publicRow, contact_email: 'private@example.test', message: 'private', resolution_note: 'internal' };
+global.fetch = async (url, options) => {
+  assert.equal(options.redirect, 'error');
+  if (url.endsWith('/auth/v1/user')) return originalFetch(url, options);
+  return { ok: true, json: async () => url.includes('/rpc/') ? privateRow : [privateRow] };
+};
+assert.deepEqual((await invoke(privacy, request({ ...deletion, kind:'export' }))).body.request, publicRow);
+assert.deepEqual((await invoke(privacy, request({}, 'GET'))).body.requests, [publicRow]);
+privateRow.status = 'other';
+assert.equal((await invoke(privacy, request({}, 'GET'))).statusCode, 503);
+global.fetch = originalFetch;
 failStore = true;
 receipt = await invoke(privacy, request(deletion));
 assert.equal(receipt.statusCode, 503); assert.equal(receipt.body.ok, undefined); assert.ok(!receipt.text.includes('sensitive'));
@@ -146,8 +163,8 @@ console.log('PASS MusicBrainz supplementary gate and cache isolation; core ident
 // Evaluate the real billing module with provider SDKs replaced; no remote purchases.
 const billingCode = await fs.readFile(new URL('../lib/api/_billing-store.js', import.meta.url), 'utf8');
 class Stripe { constructor() { this.billingPortal = { sessions: { create: async () => ({ url: 'https://billing.example/manage' }) } }; } }
-const billingContext = vm.createContext({ module: { exports: {} }, process, URL, URLSearchParams, fetch: async () => ({ ok: true, json: async () => [{ provider: 'stripe', provider_customer_ref: 'customer-test' }] }),
-  require: name => name === 'stripe' ? Stripe : name === '@apple/app-store-server-library' ? {} : require(name) });
+const billingContext = vm.createContext({ module: { exports: {} }, process, URL, URLSearchParams, AbortSignal, fetch: async () => ({ ok: true, json: async () => [{ provider: 'stripe', provider_customer_ref: 'customer-test' }] }),
+  require: name => name === 'stripe' ? Stripe : name === '@apple/app-store-server-library' ? {} : createRequire(new URL('../lib/api/_billing-store.js', import.meta.url))(name) });
 vm.runInContext(billingCode, billingContext);
 const billing = billingContext.module.exports;
 Object.assign(process.env, { SONIC_BILLING_ENABLED: 'true', SONIC_COMMERCIAL_RELEASE_APPROVED: 'false', STRIPE_SECRET_KEY: 'test' });

@@ -773,3 +773,42 @@ test("a collaboration stays in order without two eligible, artist- and recording
   a.isrc = b.isrc = "USABC2600011";
   assert.equal(shouldDefer(a, b), false);
 });
+
+test("a stalled first byte can yield to a close, buffered match without lowering discovery safeguards", () => {
+  const { c, source, sameStyle, prepare, pick } = fixture();
+  const alternative = { ...sameStyle, artist: "Second Artist", song: "Second Song" };
+  prepare([source, sameStyle]);
+  c.preparedSwipeTracks = [sameStyle, alternative];
+  c.swipeFeedbackBusy = true;
+  const key = c.recommendationTrackKey(alternative);
+  const url = alternative.previewUrl;
+  assert.ok(url);
+  let margin = .5;
+  c.preparedSwipeVoteScore = track => track === sameStyle ? margin : 0;
+  const valid = c.preparedSwipeAllowed;
+  let blocked = false;
+  c.preparedSwipeAllowed = (...args) => args[0] === alternative ? !blocked : valid(...args);
+  c.automaticDiscoveryPlaybackSource = track => track.previewUrl;
+  const warm = { readyState: 4, paused: true, currentTime: 0, src: url, currentSrc: url };
+  c.prewarmedSwipeAudioByTrack.set(key,warm);
+  assert.equal(pick(), alternative);
+  blocked = true;
+  assert.equal(pick(), sameStyle);
+  blocked = false;
+  margin = 2;
+  assert.equal(pick(), sameStyle);
+  margin = .5;
+  for (const patch of [{error:{}},{readyState:1},{paused:false},{currentSrc:url+"?wrong"},{src:url+"?wrong"}]) {
+    c.prewarmedSwipeAudioByTrack.set(key,{...warm,...patch});
+    assert.equal(pick(), sameStyle);
+  }
+  c.prewarmedSwipeAudioByTrack.set(key,warm);
+  c.prewarmedSwipeAudioByTrack.set(c.recommendationTrackKey(sameStyle),warm);
+  assert.equal(pick(), sameStyle);
+  c.prewarmedSwipeAudioByTrack.delete(c.recommendationTrackKey(sameStyle));
+  c.swipeFeedbackBusy = false;
+  assert.equal(pick(), sameStyle);
+  c.swipeFeedbackBusy = true;
+  alternative.style = "techno";
+  assert.equal(pick(), sameStyle);
+});

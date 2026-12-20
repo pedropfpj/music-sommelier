@@ -45,7 +45,9 @@ function extractFunction(name) {
       else if (character === quote) quote = "";
       continue;
     }
-    if (character === "/" && next === "/") {
+    // An escaped slash immediately before the end of a URL regex is
+    // part of the pattern, even when a block opens on the same line.
+    if (character === "/" && next === "/" && appSource[index - 1] !== "\\") {
       lineComment = true;
       index += 1;
       continue;

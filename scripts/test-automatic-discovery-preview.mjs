@@ -199,9 +199,12 @@ await check('only exact players still fetching at readyState 1 or 2 can continue
  }
 });
 
-await check('staged media has no active identity, never displaces a playing source and cannot outlive promotion',()=>{
+await check('staged media has no active identity, never displaces a playing source and cannot outlive promotion',async()=>{
  const {c}=renderer([directRow]),track=c.catalog.find(t=>c.trackHasAutomaticDiscoveryPreview(t));
  const old=c.trackPreview,warm=node(),key=c.recommendationTrackKey(track);
+ const callbacks=new Map();
+ let registrations=0;
+ warm.addEventListener=(name,fn)=>{registrations++;callbacks.set(name,fn);};
  old.controls=true;old.id='trackPreview';old.isConnected=true;old.parentNode={};
  old.after=audio=>{audio.parentNode=old.parentNode;audio.isConnected=true;};
  old.remove=()=>{old.isConnected=false;old.parentNode=null;};
@@ -217,6 +220,11 @@ await check('staged media has no active identity, never displaces a playing sour
  c.stageSwipePlayers(batch);
  assert.ok(warm.inert && warm.isConnected && !warm.id && warm.paused);
  assert.equal(c.trackPreview,old);
+ const stagedRegistrations=registrations;
+ const owner=c.activePlayback;
+ assert.ok(callbacks.has('playing') && callbacks.has('pause'));
+ await callbacks.get('play')({target:warm});
+ assert.equal(c.activePlayback,owner);
  warm.remove();
  assert.equal(c.takePreparedSwipePlayer(track,key,track.previewUrl),null);
  c.stageSwipePlayers([]);
@@ -226,27 +234,36 @@ await check('staged media has no active identity, never displaces a playing sour
  assert.equal(c.trackPreview,warm);
  assert.ok(!old.isConnected && warm.isConnected && !warm.inert && !warm.getAttribute('aria-hidden'));
  assert.equal(warm.id,old.id);
+ assert.equal(registrations,stagedRegistrations,'remount and promotion must not rebind the player');
  assert.ok(!c.prewarmedSwipeAudioByTrack.has(key) && !c.stagedSwipePlayers.has(warm));
  c.stageSwipePlayers([]);
  assert.ok(warm.isConnected);
 });
 
 await check('a warm player starts once and a blocked promotion can retry only on its own unlocked predecessor',async()=>{
- for(const variant of ['play','blocked','both-blocked','later-vote','stale-session','hidden','other-owner','changed-source']){
+ for(const variant of ['play','blocked','both-blocked','later-vote','stale-session','hidden','other-owner','changed-source','stall']){
   const {c,boundaries}=renderer([directRow]),track=c.catalog.find(t=>c.trackHasAutomaticDiscoveryPreview(t));
   c.isWebVisualRefreshEnabled=()=>true;c.currentRecommendation=track;c.swipeFeedbackBusy=true;
   c.playbackGeneration=7;c.activePlayback={type:'none',generation:7,state:'stopped'};
   c.startTrackPreviewPlayback=boundaries.nativeStart;
-  c.watchDirectPreviewStart=()=>null;c.syncPreviewAudioState=noop;
+  if(variant!=='stall')c.watchDirectPreviewStart=()=>null;
+  c.syncPreviewAudioState=noop;
   c.restorePreviewSourceActions=noop;c.updateDirectPreviewStatus=noop;
   const key=c.recommendationTrackKey(track),old=c.trackPreview,warm=node(),calls=[],events={};
+  if(variant==='stall'){
+   Object.assign(warm,{readyState:1,networkState:2,buffered:{length:0},pause(){this.paused=true;}});
+   c.window.setTimeout=(fn,ms)=>{if(ms===2600)Promise.resolve().then(fn);return 1;};
+  }
   for(const player of [old,warm]){
+   player.removeEventListener=noop;
+   player.addEventListener=noop;
    player.isConnected=player===old;
    player.hasAttribute=k=>Boolean(player.getAttribute(k));
    player.replaceWith=other=>{assert.ok(player.isConnected&&!other.isConnected);other.isConnected=true;player.isConnected=false;};
    player.play=async()=>{
     assert.equal(player,c.trackPreview);assert.ok(player.isConnected);assert.equal(player.src,track.previewUrl);
     calls.push(player===old?'old':'warm');
+    if(variant==='stall'&&player===warm){player.paused=false;return new Promise(()=>{});}
     if(variant==='play'||(player===old&&variant!=='both-blocked')){player.paused=false;return;}
     if(variant==='later-vote')c.recommendationPreviewRenderToken++;
     if(variant==='stale-session')c.recommendationSessionGeneration++;
@@ -261,12 +278,12 @@ await check('a warm player starts once and a blocked promotion can retry only on
   warm.src=track.previewUrl;
   c.prewarmedSwipeAudioByTrack.set(key,warm);c.prewarmedSwipeTrackKeys.add(key);
   const ok=await c.renderPreview(track,{fast:true,requireAutomaticPlayback:true,stoppedGeneration:7,afterTouchGlide:true});
-  const retry=['blocked','both-blocked'].includes(variant);
-  assert.equal(ok,['play','blocked'].includes(variant),variant);
+  const retry=['blocked','both-blocked','stall'].includes(variant);
+  assert.equal(ok,['play','blocked','stall'].includes(variant),variant);
   assert.deepEqual(calls,retry?['warm','old']:['warm'],variant);
   assert.ok(!c.prewarmedSwipeAudioByTrack.has(key)&&!c.prewarmedSwipeTrackKeys.has(key));
   if(retry){
-   assert.equal(c.trackPreview,old);assert.equal(c.reusePreparedSwipeAudio,false);
+   assert.equal(c.trackPreview,old);assert.equal(c.reusePreparedSwipeAudio,variant==='stall');
    assert.equal(old.src,track.previewUrl);
    const owner=c.activePlayback;
    await events.pause({target:warm});await events.play({target:warm});
@@ -332,7 +349,7 @@ await check('a playing iOS glide commits the recording before paint and only the
   assert.equal(boundaries.commits.length,1);
   assert.equal(c.trackPreview.src,track.previewUrl);
   assert.equal(boundaries.direct.length,0);
-  assert.ok(delay>0&&delay<100);
+  assert.ok(delay>0&&delay<=18, 'A cold handoff must not wait for another full gesture after a missed frame');
   if(variant!=='no-frame'){
    paint();
    await Promise.resolve();
@@ -395,6 +412,31 @@ await check('a failed automatic start offers a manual retry only for the same ow
  c.trackPreview.dataset.previewRenderToken='stale-render';c.showAutomaticDiscoveryPreviewFailure(track,true);
  assert.equal(c.previewPlayBtn.classList.contains('hidden'),true,'A stale rendered source must not offer a retry');
  assert.equal(boundaries.embeds.length,0);assert.equal(boundaries.artistFallbacks,0);
+});
+await check('a metadata-only standby timer never retries after progress, pause or loss of ownership',async()=>{
+ for(const scenario of ['progress','buffered','paused','seeking','changed','generation','hidden','playing','cold','ready']){
+  const {c}=renderer([directRow]),track=c.catalog[0],audio=c.trackPreview;
+  c.currentRecommendation=track;
+  assert.ok(c.commitTrackPreviewSource(track,directRow.preview_url,c.recommendationPreviewRenderToken));
+  const generation=c.playbackGeneration,deadlines=[];
+  c.activePlayback={type:'preview',trackKey:c.recommendationTrackKey(track),player:audio,generation,state:'loading'};
+  c.window.setTimeout=(fn,ms)=>{deadlines.push({fn,ms});return deadlines.length;};
+  Object.assign(audio,{readyState:scenario==='ready'?4:1,currentTime:0,paused:false,addEventListener:noop,removeEventListener:noop});
+  const watch=c.watchDirectPreviewStart(audio,generation,{allowLoadGrace:true,preparedSwipe:scenario!=='cold'});
+  const standby=deadlines.find(d=>d.ms===2600);
+  assert.equal(!!standby,!['cold','ready'].includes(scenario),scenario);
+  if(scenario==='progress')audio.readyState=2;
+  if(scenario==='buffered')audio.buffered={length:1};
+  if(scenario==='paused')audio.paused=true;
+  if(scenario==='seeking')audio.seeking=true;
+  if(scenario==='changed')c.recommendationPreviewRenderToken++;
+  if(scenario==='generation')c.activePlayback={type:'dj',generation:generation+1};
+  if(scenario==='hidden')c.previewAutoplayRequested=()=>false;
+  if(scenario==='playing')c.activePlayback.state='playing';
+  standby?.fn();
+  watch.finish({ok:true});
+  assert.equal((await watch.promise).ok,true,scenario);
+ }
 });
 await check('late playing event cannot time out a running preview or validate a seek or stale source',async()=>{
  for(const scenario of ['advancing','seeking','replaced','at-resume-point','paused']){

@@ -195,6 +195,35 @@ try {
   await page.locator("#previewPlayBtn").click();
   await started(on.key);
   assert.equal((await read()).key, denied.key);
+  // Cold styles await the catalog. Browsers can withhold user activation
+  // after that await, even when the selected recording itself is healthy.
+  for (const style of ["full_on_morning", "slambient"]) {
+    const previous = await read();
+    await page.evaluate(() => { window.denyAutoplay = true; });
+    const generated = await page.evaluate(style => runSwipeStyleRecommendation(style), style);
+    const blocked = await read();
+    assert.equal(generated, true, "Keep a usable card when the browser requires a gesture");
+    assert.equal(blocked.style, style);
+    assert.equal(blocked.count, previous.count + 1, "No point cycling recordings on permission errors");
+    assert.equal(blocked.play.owner, blocked.key);
+    assert.equal(blocked.paused, true);
+    const retry = page.locator("#previewPlayBtn");
+    assert.equal(await retry.getAttribute("data-retry-reason"), "permission");
+    assert(await retry.isVisible());
+    await retry.click();
+    await page.waitForFunction(() => previewPlayBtn.dataset.retryReason === "permission");
+    assert(await retry.isVisible(), "Keep retry available after another denied request");
+    assert.equal((await read()).key, blocked.key);
+    await page.evaluate(() => { window.denyAutoplay = false; });
+    await retry.click();
+    await started(previous.key);
+    const recovered = await read();
+    assert.equal(recovered.key, blocked.key);
+    assert.equal(recovered.play.owner, blocked.key);
+    assert.equal(recovered.count, blocked.count + 2);
+    assert.equal(recovered.muted, false);
+    console.log("PASS permission retry", style, recovered.key, recovered.seconds);
+  }
   assert.deepEqual(errors, []);
   console.log("PASS", engine, "Techno, mouse release, reversal, autoplay, sound controls, permission retry");
 } catch (e) {

@@ -256,3 +256,32 @@ test("a delayed second control cannot attach after a new gesture or a change of 
     assert.equal(mounted.length, action === "normal" ? 2 : 1);
   }
 });
+
+test("Studio warms both outcomes without native controls and honors a browser-control request between mounts", () => {
+  for (const mode of ["wave", "request", "unmanaged"]) {
+    const c = setup(), jobs = [], mounted = [];
+    c.schedulePostBootIdleTask = fn => jobs.push(fn);
+    c.window.requestAnimationFrame = () => {};
+    c.swipePreviewStarting = () => false;
+    const dataset = mode === "unmanaged" ? {} : { studioTransport: "wave" };
+    c.trackPreview = { controls: false, parentNode: { dataset }, isConnected: true, after: el => mounted.push(el) };
+    const batch = c.catalog.filter(c.trackHasAutomaticDiscoveryPreview).slice(0, 2).map(track => {
+      const key = c.recommendationTrackKey(track);
+      c.prioritySwipeAudioKeys.add(key);
+      c.prewarmedSwipeAudioByTrack.set(key, { controls: true, ownerDocument: c.document, paused: true, setAttribute() {} });
+      return { track, knownPreview: track.previewUrl };
+    });
+    c.stageSwipePlayers(batch);
+    if (mode === "unmanaged") {
+      assert.equal(mounted.length, 0);
+      continue;
+    }
+    assert.equal(mounted[0].controls, false);
+    if (mode === "request") {
+      delete dataset.studioTransport;
+      c.trackPreview.controls = true;
+    }
+    jobs.shift()();
+    assert.equal(mounted[1].controls, mode === "request");
+  }
+});

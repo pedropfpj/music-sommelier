@@ -85,7 +85,7 @@ try {
 
   if (report.viewport.width <= 760) {
     const actions = await page.evaluate(() => {
-      const buttons = ["topSwipePassBtn", "topSwipeSurpriseBtn", "topSwipeLikeBtn"];
+      const buttons = ["topSwipePassBtn", "previewPlayBtn", "topSwipeLikeBtn", "topSwipeSurpriseBtn", "discoverFiltersBtn"];
       return buttons.map(id => {
         const button = document.getElementById(id);
         const { x, y, width, height } = button.getBoundingClientRect();
@@ -94,10 +94,11 @@ try {
     });
     for (const [i, action] of actions.entries()) {
       assert.ok(action.visible && action.height >= 44, action.id + " must remain reachable above navigation");
-      assert.ok(Math.abs(action.y - actions[0].y) < 1, action.id + " must stay on the decision row");
-      if (i) assert.ok(actions[i - 1].x + actions[i - 1].width <= action.x, action.id + " must not overlap");
+      assert.ok(Math.abs(action.y - actions[i < 3 ? 0 : 3].y) < 1, action.id + " must stay on its transport or toolbar row");
+      if (i && i !== 3) assert.ok(actions[i - 1].x + actions[i - 1].width <= action.x, action.id + " must not overlap");
     }
-    report.checks.push("all three mobile actions remain accessible in a single row");
+    assert.ok(actions[3].y + actions[3].height <= actions[0].y, "Skip is separate from the voting controls");
+    report.checks.push("all five mobile actions remain reachable on the two Estúdio rows");
   }
 
   await pointer("pointerdown", 11, 90, 250);

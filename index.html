@@ -13,7 +13,7 @@
         window.SONIC_SEARCH_LOCAL_FILE_MODE = true;
       }
     </script>
-    <script src="release-flags.js?v=20261110trust2"></script>
+    <script defer src="release-flags.js?v=20261110trust2"></script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <meta name="referrer" content="strict-origin-when-cross-origin" />
     <meta name="description" content="Discover music across Hip-Hop, Reggae, Rock, electronic styles and more, with swipe, previews and fewer repeats." />
@@ -69,7 +69,7 @@
         }
       } catch (_) {}
     </script>
-    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=Syne:wght@500;700;800&family=Public+Sans:wght@400;500;600&family=Sora:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=Syne:wght@500;700;800&family=Public+Sans:wght@400;500;600&family=Sora:wght@400;500;600&display=swap" rel="stylesheet" media="print" data-deferred-css />
     <style>
       html:not(.sonic-web-refresh) .sonic-credit { display: none; }
       #quizChallengeBubble,
@@ -83,13 +83,21 @@
     </style>
     <link rel="stylesheet" href="styles.min.css?v=20261208depth2" />
     <link rel="stylesheet" href="privacy-requests.css?v=20260922privacy1" />
-    <link rel="stylesheet" href="user-profile.css?v=20261105profiles1" />
-    <link rel="stylesheet" href="friends.css?v=20261201messages1" />
+    <link rel="stylesheet" href="user-profile.css?v=20261105profiles1" media="print" data-deferred-css />
+    <link rel="stylesheet" href="friends.css?v=20261201messages1" media="print" data-deferred-css />
     <link rel="stylesheet" href="universal-discovery.css?v=20261023recovery1" />
     <link rel="stylesheet" href="daily-djs.css?v=20260902radarcommerce1" />
     <link rel="stylesheet" href="daily-radar.css?v=20260917radaricons1" />
     <link rel="stylesheet" href="weekly-recommends.css?v=20261116weekly4" />
     <link rel="stylesheet" href="discovery-experience.css?v=20261208depth2" />
+    <script>
+      // Render discovery with system fonts while optional styles arrive.
+      // Preserve stylesheet order, including on an immediate cache hit.
+      for (const link of document.querySelectorAll("link[data-deferred-css]")) {
+        if (link.sheet) link.media = "all";
+        else link.addEventListener("load", () => { link.media = "all"; }, { once: true });
+      }
+    </script>
     <script src="privacy-controls.js?v=20260922privacy1"></script>
     <script>
       window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
@@ -155,10 +163,10 @@
       @media (max-width:760px){.swipe-preview-pulse{inset:auto 14% 9% 14%;height:28px}.swipe-status-badge{font-size:.66rem}}
     </style>
     <link rel="stylesheet" href="web-style-picker.css?v=20261217art1" />
-    <link rel="stylesheet" href="web-visual-refresh.css?v=20261217cbk42" />
-    <link rel="stylesheet" href="web-swipe.css?v=20261217pulse40" />
+    <link rel="stylesheet" href="web-visual-refresh.css?v=20261220studio53b" />
+    <link rel="stylesheet" href="web-swipe.css?v=20261220studio53b" />
     <link rel="stylesheet" href="dj-visual-refresh.css?v=20261209mobile4" />
-    <link rel="stylesheet" href="news-visual-refresh.css?v=20261217journal44" />
+    <link rel="stylesheet" href="news-visual-refresh.css?v=20261220studio53b" />
   </head>
   <body>
     <a class="skip-link" href="#appContent">Pular para o conteúdo principal</a>
@@ -462,8 +470,8 @@
       // Render inside the existing intro, before the deferred application loads.
       // Its normal exit dismisses this status without an extra splash or delay.
       (() => {
-        const { webAudience, sonicNativeApp } = document.documentElement.dataset;
-        if (webAudience !== "true" || sonicNativeApp === "true" || !/^https?:$/.test(location.protocol)) return;
+        const { sonicNativeApp } = document.documentElement.dataset;
+        if (sonicNativeApp === "true" || !/^https?:$/.test(location.protocol)) return;
         const intro = document.getElementById("introScreen");
         const status = document.createElement("div");
         status.className = "web-opening-status";
@@ -1401,8 +1409,10 @@
             <button id="recommendationRecoveryFilters" class="secondary" type="button">Ajustar filtros</button>
           </div>
         </aside>
+        <span id="topSwipeKeyboardHint" hidden>Direita para curtir, esquerda para passar. Esc cancela o arrasto.</span>
+        <span id="topSwipeAnnouncement" class="sr-only" role="status" aria-atomic="true"></span>
         <div class="swipe-start-stage">
-          <article id="topSwipeCard" class="swipe-track-card swipe-hero-card is-empty" role="group" aria-label="Arraste para direita para curtir ou esquerda para não curtir" aria-keyshortcuts="ArrowLeft ArrowRight Escape" tabindex="0">
+          <article id="topSwipeCard" class="swipe-track-card swipe-hero-card is-empty" role="group" aria-labelledby="topSwipeTitle topSwipeMeta" aria-describedby="topSwipeKeyboardHint" aria-keyshortcuts="ArrowLeft ArrowRight Escape" tabindex="0">
             <div class="swipe-hero-art" aria-hidden="true">
               <span class="swipe-stamp swipe-stamp-like">Curti</span>
               <span class="swipe-stamp swipe-stamp-pass">Não curti</span>
@@ -1641,13 +1651,14 @@
             <div>
               <span id="djActiveChoiceKicker">OUVINDO AGORA</span>
               <strong id="djActiveChoiceLabel">Me surpreenda</strong>
+              <small id="djActiveChoiceHint" class="muted" hidden></small>
             </div>
             <button id="djChangeIntentBtn" type="button">Trocar estilo</button>
           </div>
 
           <div class="dj-discovery-controls">
             <label id="djDiscoverySceneLabel" for="djDiscoverySceneFilter">Refinar a cena</label>
-            <select id="djDiscoverySceneFilter" aria-label="Refinar DJs por cena">
+            <select id="djDiscoverySceneFilter" aria-label="Refinar DJs por cena" aria-describedby="djActiveChoiceHint">
               <option value="">Todos os estilos</option>
               <optgroup data-dj-filter-group="psy" label="Psytrance">
                 <option value="psy_festival_lineups">Qualquer Psytrance</option>
@@ -2066,7 +2077,7 @@
           <div class="context-moment-copy">
             <p id="contextMomentKicker" class="section-kicker">Momento de escuta</p>
             <h4 id="contextMomentTitle">Para que momento é a faixa?</h4>
-            <p id="contextMomentHint" class="muted">O momento ajusta energia, pulso e clima antes do catálogo.</p>
+            <p id="contextMomentHint" class="muted">Cada atalho substitui os filtros e busca em todos os estilos. Para manter o subgênero, use o campo Contexto.</p>
           </div>
           <div id="smartPresetBar" class="smart-presets" aria-label="Atalhos de recomendação">
             <button id="presetFocusBtn" class="smart-preset-btn" type="button" data-preset="focus" aria-pressed="false">Foco</button>
@@ -2824,9 +2835,10 @@
           </div>
           <div id="librarySyncStatus" class="library-sync-status" data-state="local">
             <div role="status" aria-live="polite" aria-atomic="true">
-              <strong id="librarySyncTitle">Verificando suas faixas</strong>
+              <strong id="librarySyncTitle" role="status" aria-describedby="librarySyncHint">Verificando suas faixas</strong>
               <p id="librarySyncHint" class="muted">Conferindo a cópia deste aparelho e a conexão com sua conta.</p>
             </div>
+            <button id="libraryLocalRetryBtn" class="secondary" type="button" hidden>Tentar salvar de novo</button>
             <button id="librarySyncRetryBtn" class="secondary" type="button" hidden>Sincronizar agora</button>
           </div>
           <div id="libraryTransferPrompt" class="library-transfer-prompt" hidden>
@@ -3007,9 +3019,9 @@
             <p id="profileBackupHint" class="muted">Baixe uma cópia para usar em outro navegador.</p>
           </div>
           <div class="profile-backup-actions">
-            <p id="profileBackupStatus" class="profile-backup-status muted">Seu mapa fica salvo neste aparelho.</p>
+            <p id="profileBackupStatus" class="profile-backup-status muted" role="status">Verificando o perfil…</p>
             <div class="profile-backup-buttons">
-              <button id="profileBackupExportBtn" class="listen-btn" type="button">Salvar cópia do perfil</button>
+              <button id="profileBackupExportBtn" class="listen-btn" type="button">Baixar cópia do perfil</button>
               <button id="profileDeleteDataBtn" class="listen-btn secondary profile-delete-data-btn" type="button">Apagar dados deste aparelho</button>
             </div>
             <details class="profile-transfer-details">
@@ -3654,9 +3666,9 @@
     <script defer src="friends.js?v=20261201messages1"></script>
     <script defer src="weekly-recommends.js?v=20261116weekly4"></script>
     <script defer src="web-style-art.js?v=20261217discovery43"></script>
-    <script defer src="web-visual-refresh.js?v=20261217art1"></script>
+    <script defer src="web-visual-refresh.js?v=20261220studio53b"></script>
     <script defer src="web-style-picker.js?v=20261217art1"></script>
     <script defer src="discovery-experience.js?v=20261209mobile4"></script>
-    <script defer src="app.min.js?v=20261218depth49"></script>
+    <script defer src="app.min.js?v=20261220studio53b"></script>
   </body>
 </html>

@@ -34,6 +34,18 @@ assert.equal(denied.totalLikedSongs(),0);
 assert.equal(denied.socialState.localSaveState,'unavailable');
 assert.deepEqual([...backing],[...beforeDenial],'Denied browser storage must leave all account bytes untouched');
 
+// A browser can permit writes even when a prior read failed. Do not
+// overwrite the unseen history with an empty session on either retry.
+denyWrite=false;
+const partial=context();partial.currentAuthUser=account;partial.loadProgress();
+const beforeRetry=writes;
+partial.saveProgress();
+denyRead=false;
+partial.saveProgress();
+assert.equal(writes,beforeRetry);
+assert.equal(partial.socialState.localSaveState,'unavailable');
+assert.deepEqual([...backing],[...beforeDenial]);
+
 // Once read access returns, the same account key restores the previous history.
 denyRead=false;denyWrite=false;
 const restored=context();restored.currentAuthUser=restored.readStoredUserSession();restored.loadProgress();

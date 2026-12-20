@@ -28,7 +28,7 @@ function context(url = link) {
   const ctx = createAppRuntimeTestContext(), nodes = new Map();
   const node = id => { if (!nodes.has(id)) nodes.set(id, { hidden: true, value: '', focus() {}, select() {}, scrollIntoView() {} }); return nodes.get(id); };
   Object.assign(ctx, {
-    window: { SonicDiscoveryExperience: experience, setTimeout, clearTimeout },
+    window: { ...ctx.window, location: new URL(url), SonicDiscoveryExperience: experience, setTimeout, clearTimeout },
     navigator: {}, document: { getElementById: node }, currentLanguage: 'pt',
     currentRecommendation: null, recommendationRunBusy: false, currentAppUrl: () => new URL(url),
     profile: 'recipient', tab: 'discover', sessionProfileKey: () => ctx.profile, currentActiveAppTabName: () => ctx.tab,

@@ -17,7 +17,7 @@ const baseline = execFileSync("git", ["show", `${baseCommit}:app.js`], { cwd: ro
 const sha = value => createHash("sha256").update(value).digest("hex");
 const helpers = ["cancelSwipeVisualMotion", "finishSwipeVisualMotion", "swipeMotionFinished", "swipeAnimationCompletions",
   "clearSwipeVisualGhosts", "removeSwipeVisualGhost", "clearSwipeVisuals", "releaseSwipePointerState",
-  "animateSwipeAfterPaint", "animateTopSwipeEntry", "buildSwipeExitGhost", "animateTopSwipeExit", "resetSwipeElementPosition",
+  "animateSwipeAfterPaint", "animateTopSwipeEntry", "buildSwipeExitGhost", "buildSwipeReaction", "animateTopSwipeExit", "resetSwipeElementPosition",
   "clearSwipeReturnTimer", "returnSwipeElementToCenter", "swipeThresholds", "swipeGestureDecision",
   "shouldCancelSwipeForVerticalGesture", "setSwipeDragVisual", "updateSwipePointerIntent", "swipePointerReleaseVelocity", "finishSwipePointer", "handleSwipePointerMove",
   "shouldIgnoreSwipePointerStart", "beginSwipePointer"];
@@ -172,13 +172,13 @@ await test("first-frame-starts-once-native-finish-detaches", async () => {
   a.resolveNative(); await flush(); assert.equal(done.settled, true); assert.equal(a.effect, null);
   await f.advance(1200); assert.equal(a.plays, 1); clean(f);
 });
-await test("mouse-release-does-not-flush-the-held-layout", async () => {
+for (const pointerType of ["mouse", "touch"]) await test(pointerType + "-release-does-not-flush-the-held-layout", async () => {
   const f = setup();
-  f.pointer.pointerType = "mouse";
+  f.pointer.pointerType = pointerType;
   f.begin();
   f.move(110);
   const drag = f.c.swipeDragState;
-  const noLayout = () => { throw Error("Layout read on mouse release"); };
+  const noLayout = () => { throw Error("Layout read on " + pointerType + " release"); };
   for (const field of ["offsetParent", "offsetLeft", "offsetTop", "offsetWidth", "offsetHeight"]) {
     Object.defineProperty(f.card, field, { get: noLayout });
   }
@@ -198,13 +198,18 @@ await test("warm-exit-uses-the-current-gesture-without-cloning-on-release", asyn
   f.c.topSwipeImage = { getAttribute: () => "current.jpg" };
   f.c.topSwipeArtworkRequestIsCurrent = () => true;
   const ghost = f.c.buildSwipeExitGhost(f.card);
-  f.c.topSwipeArtworkRequest = { exitGhost: ghost, status: "loaded", exitLanguage: "pt", url: "current.jpg" };
+  const exitReactions = { like: f.c.buildSwipeReaction("like"), pass: f.c.buildSwipeReaction("pass") };
+  f.c.topSwipeArtworkRequest = { exitGhost: ghost, exitReactions, status: "loaded", exitLanguage: "pt", url: "current.jpg" };
+  f.c.document.createElementNS = () => { throw Error("Built SVG on release"); };
   f.card.cloneNode = () => { throw Error("Cloned at release"); };
   f.pointer.pointerType = "mouse"; f.begin(); f.move(-115);
   assert.equal(f.c.animateTopSwipeExit("pass", 0, f.c.swipeDragState), true);
   assert.equal(f.c.topSwipeArtworkRequest.exitGhost, null);
   assert.ok(f.host.children.includes(ghost));
   assert.ok(ghost.style.transform.includes("-115px"));
+  assert.ok(f.host.children.includes(exitReactions.pass));
+  assert.equal(exitReactions.like.isConnected, false);
+  assert.equal(f.c.topSwipeArtworkRequest.exitReactions, null);
   f.c.clearSwipeVisuals();
   await flush();
   clean(f);

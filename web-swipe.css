@@ -195,7 +195,7 @@ html.sonic-web-refresh #appContent #swipeStartPanel #topSwipeCard:not(.is-empty)
   html.sonic-web-refresh #appContent #swipeStartPanel #topSwipeCard:not(.is-empty) + .swipe-hero-actions #topSwipeSurpriseBtn {
     width: 100%; min-height: 44px; padding: 4px 2px; line-height: 1.15; white-space: normal;
   }
-  html.sonic-web-refresh #appContent #swipeStartPanel:has(#topSwipeCard:not(.is-empty)) #discoverFiltersBtn {
+  html.sonic-web-refresh #appContent #swipeStartPanel:not(.studio-live):has(#topSwipeCard:not(.is-empty)) #discoverFiltersBtn {
     border: 0; padding: 8px 0 8px 8px; color: #83dcd5; font-size: 13px;
   }
 }
@@ -352,4 +352,296 @@ html.sonic-web-refresh #appContent #swipeStartPanel #topSwipeCard.is-empty ~ #re
 #resumeDiscoveryBtn:focus-visible { outline: 2px solid #72ebdf; outline-offset: 3px; }
 @media (max-width:760px) {
   html.sonic-web-refresh #appContent #swipeStartPanel #topSwipeCard.is-empty ~ #resumeDiscoveryBtn:not([hidden]) { width: 100%; }
+}
+
+/* Estúdio. Keep the entire cover and its credit on one gesture surface.
+   The buttons and seek bar are siblings, never part of the exit clone. */
+html.sonic-web-refresh #appContent #swipeStartPanel.studio-live {
+  --cover: min(42.3%, max(300px, 100svh - var(--studio-header) - 185px));
+  --split: minmax(0,calc(var(--cover) * 1.14)) minmax(0,1fr);
+  --space: clamp(26px,6.5vw,94px);
+  --breath: clamp(24px,calc((100svh - var(--studio-header) - min(36.4vw,516px) - 113px)/2),120px);
+  --pad: clamp(58px,5.2vw,74px);
+  --pad-gap: 13px;
+  --wave: clamp(60px,6.25vw,90px);
+  --wave-gap: clamp(16px,2.5vw,36px);
+  --wave-foot: 21px;
+  grid-template-columns: minmax(0,1fr);
+  gap: 24px;
+  margin-top: 0;
+  padding: var(--breath) 0 0;
+}
+html.sonic-web-refresh #appContent #swipeStartPanel.studio-live > .swipe-start-head { display: none !important; }
+html.sonic-web-refresh #appContent #swipeStartPanel.studio-live > #discoverExplore {
+  grid-area: auto / 1 / auto / -1; padding: 28px 0 0; border: 0; border-top: 1px solid var(--studio-line);
+}
+html.sonic-web-refresh #appContent #swipeStartPanel.studio-live .swipe-start-stage {
+  grid-row: auto; display: grid; grid-template-columns: var(--split); grid-auto-rows: auto;
+  align-items: center; column-gap: var(--space); row-gap: 0; position: relative;
+}
+html.sonic-web-refresh #appContent #swipeStartPanel.studio-live .swipe-start-stage > :where(div,section,aside,p,button,details) { grid-column: 1 / -1; min-width: 0; }
+html.sonic-web-refresh #appContent #swipeStartPanel.studio-live .studio-tools {
+  grid-area: 1 / 2; align-self: start; z-index: 2; display: flex; align-items: center;
+  margin-top: 6px; gap: 12px; color: var(--studio-red);
+}
+html.sonic-web-refresh #appContent #swipeStartPanel.studio-live .studio-tools > span {
+  display: inline-flex; align-items: center; gap: 12px; margin-right: auto;
+  font: 600 11px/1.4 "SFMono-Regular",Menlo,monospace; letter-spacing: .15em; text-transform: uppercase;
+}
+html.sonic-web-refresh #appContent #swipeStartPanel.studio-live .studio-tools > span::before {
+  content: ""; width: 18px; height: 16px; flex: none; background:
+    linear-gradient(currentColor 0 0) left center/2px 25%,
+    linear-gradient(currentColor 0 0) 25% center/2px 95%,
+    linear-gradient(currentColor 0 0) 50% center/2px 55%,
+    linear-gradient(currentColor 0 0) 75% center/2px 100%,
+    linear-gradient(currentColor 0 0) right center/2px 36%;
+  background-repeat: no-repeat;
+}
+html.sonic-web-refresh #appContent #swipeStartPanel.studio-live .studio-tools :is(#discoverFiltersBtn,#topSwipeSurpriseBtn) {
+  display: inline-flex; align-items: center; justify-content: center; grid-area: auto;
+  flex: none; gap: 10px; min-width: 44px; min-height: 44px; margin: 0;
+  width: auto; padding: 0 15px; color: var(--studio-ink); border: 1px solid #fff3;
+  font: 400 14px/1.2 "Public Sans", sans-serif; border-radius: 7px;
+  background: #ffffff05; box-shadow: none; transform: none;
+}
+html.sonic-web-refresh #appContent #swipeStartPanel.studio-live .studio-tools #discoverFiltersBtn > span:not(.studio-style-label),
+html.sonic-web-refresh #appContent #swipeStartPanel.studio-live .studio-tools #topSwipeSurpriseBtn::after { display: none; }
+html.sonic-web-refresh #appContent #swipeStartPanel.studio-live .studio-tools #discoverFiltersBtn .web-nav-icon { width: 17px; height: 17px; }
+html.sonic-web-refresh #appContent #swipeStartPanel.studio-live .studio-tools #discoverFiltersBtn::after {
+  content: ""; width: 6px; height: 6px; margin: -3px 3px 0 3px; background: transparent;
+  border: solid currentColor; border-width: 0 1px 1px 0; transform: rotate(45deg);
+}
+html.sonic-web-refresh #appContent #swipeStartPanel.studio-live .studio-tools #topSwipeSurpriseBtn {
+  order: 0; font-size: 0; color: #d3ced0; background: transparent; border-color: transparent; padding: 0; gap: 0;
+}
+html.sonic-web-refresh #appContent #swipeStartPanel.studio-live .studio-tools #topSwipeSurpriseBtn::before {
+  display: block; content: ""; width: 16px; height: 16px; background: currentColor;
+  clip-path: polygon(4% 4%,78% 50%,4% 96%,4% 4%,82% 4%,96% 4%,96% 96%,82% 96%,82% 4%);
+}
+html.sonic-web-refresh #appContent #swipeStartPanel.studio-live :is(#topSwipeCard,.web-swipe-exit-ghost).swipe-hero-card:not(.is-empty) {
+  display: grid; grid-template: "art title" auto / var(--split); column-gap: var(--space);
+  width: 100%; min-width: 0; max-width: none; min-height: 0; margin: 0;
+  padding: 0; overflow: visible; text-align: left;
+}
+html.sonic-web-refresh #appContent #swipeStartPanel.studio-live #topSwipeCard { grid-area: 1 / 1 / 2 / -1; }
+html.sonic-web-refresh #appContent #swipeStartPanel.studio-live :is(#topSwipeCard,.web-swipe-exit-ghost).swipe-hero-card:not(.is-empty) .swipe-hero-art {
+  justify-self: start; width: calc(100% / 1.14); max-width: none; margin: 0; isolation: isolate; overflow: visible;
+}
+html.sonic-web-refresh #appContent #swipeStartPanel.studio-live :is(#topSwipeCard,.web-swipe-exit-ghost).swipe-hero-card:not(.is-empty) .swipe-hero-art::before {
+  display: block !important; content: ""; position: absolute; inset: 2% auto auto 18%; width: 96%;
+  height: 96%; z-index: -1; border-radius: 50%; opacity: 1; pointer-events: none;
+  animation: none; transform: none; filter: none;
+  background:
+    linear-gradient(90deg,#050507 50%,#06060970 88%,transparent 99%),
+    repeating-radial-gradient(closest-side,transparent 0 2px,#ffffff23 2.5px,#0007 3px,#0003 3.7px),
+    conic-gradient(from 25deg,#000,#0e0e11 20deg,#38383d 42deg,#111114 63deg,#020204 86deg,#0a0a0e 115deg,#37373a 135deg,#090911 158deg,#010105);
+  box-shadow: inset -1px 0 0 #fff3,inset -4px 0 0 #15151b,inset -5px 0 0 #fff2,4px 14px 42px #0006;
+}
+html.sonic-web-refresh #appContent #swipeStartPanel.studio-live :is(#topSwipeCard,.web-swipe-exit-ghost).swipe-hero-card:not(.is-empty) .swipe-hero-copy {
+  min-width: 0; padding: 70px 0 calc(var(--pad) + var(--wave) + var(--wave-gap) + var(--wave-foot) + 28px);
+  align-items: flex-start; text-align: left;
+}
+html.sonic-web-refresh #appContent #swipeStartPanel.studio-live :is(#topSwipeCard,.web-swipe-exit-ghost).swipe-hero-card:not(.is-empty) :is(#topSwipeTitle,[data-swipe-part="topSwipeTitle"]) {
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical;
+  width: 100%; overflow: hidden; overflow-wrap: anywhere; text-align: left; max-height: none;
+  font: 600 clamp(36px,4.83vw,70px)/1.09 "Sora",sans-serif; letter-spacing: -.055em; color: var(--studio-ink);
+}
+html.sonic-web-refresh #appContent #swipeStartPanel.studio-live :is(#topSwipeCard,.web-swipe-exit-ghost).swipe-hero-card:not(.is-empty) :is(#topSwipeMeta,[data-swipe-part="topSwipeMeta"]) {
+  width: 100%; margin: 12px 0 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; text-align: left;
+  font: 400 clamp(20px,2.2vw,31px)/1.25 "Sora",sans-serif; letter-spacing: -.042em; color: #c3bfc0;
+}
+html.sonic-web-refresh #appContent #swipeStartPanel.studio-live :is(#topSwipeCard,.web-swipe-exit-ghost).swipe-hero-card:not(.is-empty) .swipe-track-signals {
+  display: flex; width: 100%; align-items: center; justify-content: flex-start; gap: 4px 0; margin: 26px 0 0;
+}
+html.sonic-web-refresh #appContent #swipeStartPanel.studio-live :is(#topSwipeCard,.web-swipe-exit-ghost).swipe-hero-card:not(.is-empty) .swipe-track-signals::before { display: none; }
+html.sonic-web-refresh #appContent #swipeStartPanel.studio-live :is(#topSwipeCard,.web-swipe-exit-ghost).swipe-hero-card:not(.is-empty) .swipe-track-signals > span {
+  display: inline-flex; align-items: center; font: 400 15px/1.4 "Public Sans", sans-serif;
+  letter-spacing: 0; color: #c6c4c8; text-align: left; white-space: normal;
+}
+html.sonic-web-refresh #appContent #swipeStartPanel.studio-live :is(#topSwipeCard,.web-swipe-exit-ghost).swipe-hero-card:not(.is-empty) :is(#topSwipeStyleChip,[data-swipe-part="topSwipeStyleChip"]) { color: var(--studio-ink); font-weight: 500; }
+html.sonic-web-refresh #appContent #swipeStartPanel.studio-live :is(#topSwipeCard,.web-swipe-exit-ghost).swipe-hero-card:not(.is-empty) .swipe-track-signals > span + span::before {
+  display: block; content: ""; width: 3px; height: 3px; border-radius: 50%;
+  background: #79767c; margin-inline: clamp(8px,1vw,15px); flex: none;
+}
+html.sonic-web-refresh #appContent #swipeStartPanel.studio-live #topSwipeCard:not(.is-empty) + .swipe-hero-actions {
+  display: grid; grid-area: 1 / 2; align-self: end; z-index: 2;
+  grid-template: "wave wave wave" auto "pass play like" auto / minmax(0,1fr) calc(var(--pad)*1.1) minmax(0,1fr);
+  gap: var(--wave-gap) var(--pad-gap); margin: 0 0 6px; padding: 0;
+  background: none; width: 100%; position: relative; inset: auto; box-shadow: none;
+}
+html.sonic-web-refresh #appContent #swipeStartPanel.studio-live #topSwipeCard:not(.is-empty) + .swipe-hero-actions.studio-no-play {
+  grid-template: "wave wave" auto "pass like" auto / repeat(2,minmax(0,1fr));
+}
+html.sonic-web-refresh #appContent #swipeStartPanel.studio-live .swipe-hero-actions:not(.studio-direct) .studio-wave,
+html.sonic-web-refresh #appContent #swipeStartPanel.studio-live .swipe-hero-actions.studio-no-play #previewPlayBtn { display: none; }
+html.sonic-web-refresh #appContent #swipeStartPanel.studio-live #topSwipeCard:not(.is-empty) + .swipe-hero-actions :is(#topSwipePassBtn,#topSwipeLikeBtn,#previewPlayBtn) {
+  display: inline-flex; align-items: center; justify-content: center; gap: 12px;
+  height: var(--pad); min-height: 44px; min-width: 0; width: 100%; margin: 0; padding: 3px;
+  background: linear-gradient(#2b2b30,#222226); color: var(--studio-ink); border: 1px solid #ffffff20;
+  border-radius: 10px; box-shadow: 0 3px 0 #070709, inset 0 1px 0 #ffffff0a;
+  font: 500 16px/1.2 "Public Sans", sans-serif; text-transform: none; letter-spacing: 0;
+}
+html.sonic-web-refresh #appContent #swipeStartPanel.studio-live #topSwipeCard:not(.is-empty) + .swipe-hero-actions #topSwipeLikeBtn::before { background: var(--studio-red); }
+html.sonic-web-refresh #appContent #swipeStartPanel.studio-live #topSwipeCard:not(.is-empty) + .swipe-hero-actions #previewPlayBtn:not(.hidden) {
+  grid-area: play; background: var(--studio-red); border-color: #ff977e; font-size: 0; gap: 0;
+  box-shadow: 0 3px 0 #b13d29,inset 0 1px 0 #ffbd9f; color: #110e0d;
+}
+html.sonic-web-refresh #appContent #swipeStartPanel.studio-live .swipe-hero-actions #previewPlayBtn::before {
+  display: block; content: ""; background: currentColor; width: 19px; height: 20px;
+  clip-path: polygon(12% 0,100% 50%,12% 100%);
+}
+html.sonic-web-refresh #appContent #swipeStartPanel.studio-live .swipe-hero-actions #previewPlayBtn[data-playback-state="playing"]::before {
+  width: 16px; border-radius: 1px; clip-path: none;
+  background: linear-gradient(90deg,currentColor 35%,transparent 35% 65%,currentColor 65%);
+}
+html.sonic-web-refresh #appContent #swipeStartPanel.studio-live .swipe-hero-actions #previewPlayBtn[data-playback-state="loading"]::before {
+  clip-path: none; width: 18px; height: 18px; border-radius: 50%; background: none;
+  border: 2px solid #17131250; border-top-color: currentColor; animation: studio-wait .8s linear infinite;
+}
+@keyframes studio-wait { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) {
+  html.sonic-web-refresh #appContent #swipeStartPanel.studio-live .swipe-hero-actions #previewPlayBtn[data-playback-state="loading"]::before { animation: none; }
+}
+html.sonic-web-refresh #appContent #swipeStartPanel.studio-live #topSwipeCard:not(.is-empty) + .swipe-hero-actions #previewPlayBtn[data-playback-state="retry"] {
+  font-size: 12px; overflow-wrap: anywhere; white-space: normal;
+}
+html.sonic-web-refresh #appContent #swipeStartPanel.studio-live .swipe-hero-actions #previewPlayBtn[data-playback-state="retry"]::before { display: none; }
+html.sonic-web-refresh #appContent #swipeStartPanel.studio-live .swipe-hero-actions .swipe-like-count-wrap { display: flex; width: 100%; min-width: 0; grid-area: like; }
+html.sonic-web-refresh #appContent #swipeStartPanel.studio-live .swipe-hero-actions #topSwipePassBtn { grid-area: pass; }
+html.sonic-web-refresh #appContent #swipeStartPanel.studio-live :is(.studio-tools,.swipe-hero-actions) button:active:not(:disabled) { transform: translateY(2px); }
+@media (hover:hover) {
+  html.sonic-web-refresh #appContent #swipeStartPanel.studio-live :is(.studio-tools,.swipe-hero-actions) button:hover:not(:disabled) { filter: brightness(1.2); }
+}
+html.sonic-web-refresh #appContent #swipeStartPanel.studio-live .studio-wave { grid-area: wave; width: 100%; min-width: 0; }
+html.sonic-web-refresh #appContent #swipeStartPanel.studio-live .studio-scale { --played: 0%; position: relative; height: var(--wave); }
+html.sonic-web-refresh #appContent #swipeStartPanel.studio-live .studio-scale svg {
+  display: block; position: absolute; inset: 7% 0; width: 100%; height: 86%; color: #68676e;
+}
+html.sonic-web-refresh #appContent #swipeStartPanel.studio-live .studio-scale svg + svg { color: var(--studio-red); clip-path: inset(0 calc(100% - var(--played)) 0 0); }
+html.sonic-web-refresh #appContent #swipeStartPanel.studio-live .studio-scale i {
+  position: absolute; top: 0; bottom: 0; left: var(--played); width: 1px;
+  background: #fff3e8; box-shadow: 0 0 10px #ffa98770;
+}
+html.sonic-web-refresh #appContent #swipeStartPanel.studio-live .studio-scale i::before {
+  content: ""; position: absolute; left: -3.5px; top: 0;
+  border: solid transparent; border-width: 6px 4px 0; border-top-color: #fff3e8;
+}
+html.sonic-web-refresh #appContent #swipeStartPanel.studio-live .studio-seek {
+  position: absolute; inset: 0; width: 100%; height: 100%; min-height: 44px;
+  opacity: 0; cursor: pointer; margin: 0; padding: 0; touch-action: pan-y;
+}
+html.sonic-web-refresh #appContent #swipeStartPanel.studio-live .studio-scale:has(:focus-visible) { outline: 2px solid var(--studio-accent); outline-offset: 4px; }
+html.sonic-web-refresh #appContent #swipeStartPanel.studio-live .studio-clock {
+  display: flex; align-items: center; gap: 14px; padding-top: 7px; color: var(--studio-muted);
+  font: 500 12px/1.15 "SFMono-Regular",Menlo,monospace; letter-spacing: .05em;
+}
+html.sonic-web-refresh #appContent #swipeStartPanel.studio-live .studio-clock span:first-child { color: var(--studio-accent); }
+html.sonic-web-refresh #appContent #swipeStartPanel.studio-live .studio-clock b {
+  flex: 1; height: 7px; background: repeating-linear-gradient(90deg,#fff3 0 1px,transparent 1px 8px);
+}
+/* Keep the active media element mounted behind the Studio wave. */
+html.sonic-web-refresh #appContent #swipeStartPanel.studio-live #previewPanel[data-direct-audio="true"]:not(.studio-expanded) #trackPreview {
+  position: absolute; visibility: hidden; width: 1px; height: 1px; margin: 0; pointer-events: none;
+}
+html.sonic-web-refresh #appContent #swipeStartPanel.studio-live .studio-strip {
+  display: flex; align-items: center; justify-content: space-between; gap: 18px;
+  margin-top: var(--breath); padding: 29px 0; border-top: 1px solid var(--studio-line);
+}
+html.sonic-web-refresh #appContent #swipeStartPanel.studio-live .studio-keys, html.sonic-web-refresh #appContent #swipeStartPanel.studio-live .studio-next:not([hidden]), html.sonic-web-refresh #appContent #swipeStartPanel.studio-live .studio-next > div {
+  display: flex; align-items: center; gap: 26px; min-width: 0;
+}
+html.sonic-web-refresh #appContent #swipeStartPanel.studio-live .studio-next > strong { flex: none; color: var(--studio-muted); font: 600 11px "SFMono-Regular",Menlo,monospace; letter-spacing: .14em; text-transform: uppercase; }
+html.sonic-web-refresh #appContent #swipeStartPanel.studio-live .studio-next > div > div {
+  display: grid; grid-template: "picture name" auto "picture by" auto / auto minmax(0,1fr);
+  align-items: center; gap: 2px 12px; min-width: 0; max-width: 186px;
+}
+html.sonic-web-refresh #appContent #swipeStartPanel.studio-live .studio-next img { grid-area: picture; width: 46px; height: 46px; border-radius: 4px; object-fit: cover; }
+html.sonic-web-refresh #appContent #swipeStartPanel.studio-live .studio-next span, html.sonic-web-refresh #appContent #swipeStartPanel.studio-live .studio-next small { grid-column: 2; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; font-size: 14px; }
+html.sonic-web-refresh #appContent #swipeStartPanel.studio-live .studio-next small { color: var(--studio-muted); font-size: 13px; }
+html.sonic-web-refresh #appContent #swipeStartPanel.studio-live .studio-keys { margin-left: auto; gap: 10px; font-size: 13px; color: var(--studio-muted); flex: none; }
+html.sonic-web-refresh #appContent #swipeStartPanel.studio-live .studio-keys kbd { color: #e0dfe1; font: 500 11px "SFMono-Regular",Menlo,monospace; padding: 5px 7px; border-radius: 4px; border: 1px solid #ffffff20; background: #ffffff10; }
+@media (max-width: 1100px) {
+  html.sonic-web-refresh #appContent #swipeStartPanel.studio-live { --space: 34px; --pad-gap: 9px; --wave-gap: 18px; }
+  html.sonic-web-refresh #appContent #swipeStartPanel.studio-live :is(#topSwipeCard,.web-swipe-exit-ghost).swipe-hero-card:not(.is-empty) .swipe-track-signals > span { font-size: 13px; }
+  html.sonic-web-refresh #appContent #swipeStartPanel.studio-live #topSwipeCard:not(.is-empty) + .swipe-hero-actions :is(#topSwipeLikeBtn,#topSwipePassBtn) { gap: 7px; font-size: 14px; }
+}
+@media (max-width: 960px) {
+  html.sonic-web-refresh #appContent #swipeStartPanel.studio-live { --breath: 26px; --space: 24px; --wave: 52px; --pad: 54px; }
+  html.sonic-web-refresh #appContent #swipeStartPanel.studio-live .studio-strip { display: none; }
+  html.sonic-web-refresh #appContent #swipeStartPanel.studio-live .studio-tools { gap: 6px; }
+  html.sonic-web-refresh #appContent #swipeStartPanel.studio-live .studio-tools > span { font-size: 10px; gap: 8px; }
+  html.sonic-web-refresh #appContent #swipeStartPanel.studio-live .studio-tools #discoverFiltersBtn { gap: 8px; font-size: 13px; }
+  html.sonic-web-refresh #appContent #swipeStartPanel.studio-live :is(#topSwipeCard,.web-swipe-exit-ghost).swipe-hero-card:not(.is-empty) .swipe-track-signals { margin-top: 12px; }
+  html.sonic-web-refresh #appContent #swipeStartPanel.studio-live .swipe-start-stage { padding-bottom: 24px; }
+  html.sonic-web-refresh #appContent #swipeStartPanel.studio-live #topSwipeCard:not(.is-empty) + .swipe-hero-actions { margin-bottom: 8px; }
+}
+@media (max-width: 760px) {
+  html.sonic-web-refresh #appContent #swipeStartPanel.studio-live {
+    --breath: 0px; --pad: 60px; --wave: 58px; --wave-gap: 22px;
+    --available: calc(100svh - var(--studio-header) - var(--studio-nav));
+    --cover: min(calc(100% / 1.125), 400px, max(150px, var(--available) - 392px));
+  }
+  html.sonic-web-refresh #appContent #swipeStartPanel.studio-live .swipe-start-stage { display: flex; flex-direction: column; align-items: stretch; margin-inline: auto; width: min(100%,480px); }
+  html.sonic-web-refresh #appContent #swipeStartPanel.studio-live .studio-tools { align-self: stretch; margin: 17px 0 19px; }
+
+  html.sonic-web-refresh #appContent #swipeStartPanel.studio-live :is(#topSwipeCard,.web-swipe-exit-ghost).swipe-hero-card:not(.is-empty) { grid-template: "art" auto "title" auto / minmax(0,1fr); gap: 21px; min-height: 0; }
+  html.sonic-web-refresh #appContent #swipeStartPanel.studio-live :is(#topSwipeCard,.web-swipe-exit-ghost).swipe-hero-card:not(.is-empty) .swipe-hero-art {
+    width: var(--cover); margin-left: max(0px,calc((100% - var(--cover) * 1.14)/2));
+  }
+  html.sonic-web-refresh #appContent #swipeStartPanel.studio-live :is(#topSwipeCard,.web-swipe-exit-ghost).swipe-hero-card:not(.is-empty) .swipe-hero-copy { padding: 0; min-height: 0; }
+  html.sonic-web-refresh #appContent #swipeStartPanel.studio-live :is(#topSwipeCard,.web-swipe-exit-ghost).swipe-hero-card:not(.is-empty) :is(#topSwipeTitle,[data-swipe-part="topSwipeTitle"]) {
+    font-size: clamp(26px,8.85vw,36px); letter-spacing: -.055em; line-height: 1.13;
+  }
+  html.sonic-web-refresh #appContent #swipeStartPanel.studio-live :is(#topSwipeCard,.web-swipe-exit-ghost).swipe-hero-card:not(.is-empty) :is(#topSwipeMeta,[data-swipe-part="topSwipeMeta"]) { margin-top: 6px; font-size: 20px; }
+  html.sonic-web-refresh #appContent #swipeStartPanel.studio-live :is(#topSwipeCard,.web-swipe-exit-ghost).swipe-hero-card:not(.is-empty) .swipe-track-signals > span { font-size: 12px; }
+  html.sonic-web-refresh #appContent #swipeStartPanel.studio-live #topSwipeCard:not(.is-empty) + .swipe-hero-actions { margin: 17px 0 28px; align-self: stretch; }
+}
+@media (max-width: 760px) and (max-height: 760px), (max-width: 360px) {
+  html.sonic-web-refresh #appContent #swipeStartPanel.studio-live { --cover: min(calc(100% / 1.14), max(134px, var(--available) - 328px)); --pad: 50px; --wave: 44px; --wave-gap: 12px; --pad-gap: 7px; }
+  html.sonic-web-refresh #appContent #swipeStartPanel.studio-live .studio-tools { margin: 6px 0 10px; gap: 2px; }
+  html.sonic-web-refresh #appContent #swipeStartPanel.studio-live .studio-tools > span { letter-spacing: .06em; font-size: 9px; }
+  html.sonic-web-refresh #appContent #swipeStartPanel.studio-live :is(#topSwipeCard,.web-swipe-exit-ghost).swipe-hero-card:not(.is-empty) { gap: 14px; }
+  html.sonic-web-refresh #appContent #swipeStartPanel.studio-live :is(#topSwipeCard,.web-swipe-exit-ghost).swipe-hero-card:not(.is-empty) :is(#topSwipeTitle,[data-swipe-part="topSwipeTitle"]) { font-size: 26px; }
+  html.sonic-web-refresh #appContent #swipeStartPanel.studio-live :is(#topSwipeCard,.web-swipe-exit-ghost).swipe-hero-card:not(.is-empty) :is(#topSwipeMeta,[data-swipe-part="topSwipeMeta"]) { font-size: 17px; margin-top: 3px; }
+  html.sonic-web-refresh #appContent #swipeStartPanel.studio-live :is(#topSwipeCard,.web-swipe-exit-ghost).swipe-hero-card:not(.is-empty) .swipe-track-signals { margin-top: 7px; }
+  html.sonic-web-refresh #appContent #swipeStartPanel.studio-live #topSwipeCard:not(.is-empty) + .swipe-hero-actions { margin: 12px 0 22px; }
+  html.sonic-web-refresh #appContent #swipeStartPanel.studio-live #topSwipeCard:not(.is-empty) + .swipe-hero-actions :is(#topSwipePassBtn,#topSwipeLikeBtn) { gap: 4px; font-size: 12px; }
+}
+html.sonic-web-refresh #appContent #swipeStartPanel.studio-live .swipe-start-stage .studio-tools #discoverFiltersBtn {
+  order: 1; border: 1px solid #fff3; color: var(--studio-ink); padding: 0 14px;
+}
+html.sonic-web-refresh #appContent #swipeStartPanel.studio-live :is(#topSwipeEnergyChip,[data-swipe-part="topSwipeEnergyChip"]):not(.hidden,[hidden]) { display: inline-flex !important; }
+
+html.sonic-web-refresh #appContent #swipeStartPanel.studio-live #previewPanel .studio-native:not([hidden]) {
+  display: inline-flex; align-items: center; justify-self: start; padding: 0; min-height: 44px;
+  font: 500 13px/1.3 "Public Sans",sans-serif; text-transform: none;
+  letter-spacing: 0; background: transparent; color: var(--studio-accent);
+  border: 0; box-shadow: none; gap: 8px;
+}
+html.sonic-web-refresh #appContent #swipeStartPanel.studio-live .studio-native::before { content: "+"; font-size: 18px; }
+html.sonic-web-refresh #appContent #swipeStartPanel.studio-live .studio-native[aria-expanded="true"]::before { content: "−"; }
+html.sonic-web-refresh #appContent #swipeStartPanel.studio-live #previewPanel #previewStatus { color: var(--studio-muted); }
+html.sonic-web-refresh #appContent #swipeStartPanel.studio-live #previewPanel #previewIssueBtn { color: var(--studio-ink); }
+html.sonic-web-refresh #appContent #swipeStartPanel.studio-live .studio-strip { min-height: 105px; }
+html.sonic-web-refresh #appContent #swipeStartPanel.studio-live .studio-tools #discoverFiltersBtn .studio-style-label { display: inline; }
+html.sonic-web-refresh #appContent #swipeStartPanel.studio-live .swipe-hero-art > .swipe-stamp-like { background: #351d1aed; color: #ffac98; }
+html.sonic-web-refresh #appContent #swipeStartPanel.studio-live .swipe-hero-art > .swipe-stamp-pass { background: #24252bed; color: #faf8f3; }
+html.sonic-web-refresh #appContent #swipeStartPanel.studio-live #topSwipeCard .swipe-track-signals > span { max-width: 100%; }
+html.sonic-web-refresh #appContent #swipeStartPanel.studio-live :is(#topSwipeCard,.web-swipe-exit-ghost).swipe-hero-card:not(.is-empty) .swipe-hero-copy :is(#topSwipeTitle,[data-swipe-part="topSwipeTitle"])[data-size="medium"] { font-size: clamp(32px,3.25vw,46px); }
+html.sonic-web-refresh #appContent #swipeStartPanel.studio-live :is(#topSwipeCard,.web-swipe-exit-ghost).swipe-hero-card:not(.is-empty) .swipe-hero-copy :is(#topSwipeTitle,[data-swipe-part="topSwipeTitle"])[data-size="long"] { font-size: clamp(28px,2.5vw,36px); }
+@media (max-width: 760px) {
+  html.sonic-web-refresh #appContent #swipeStartPanel.studio-live :is(#topSwipeCard,.web-swipe-exit-ghost).swipe-hero-card:not(.is-empty) .swipe-hero-copy :is(#topSwipeTitle,[data-swipe-part="topSwipeTitle"])[data-size="medium"] { font-size: clamp(21px,6.1vw,28px); }
+  html.sonic-web-refresh #appContent #swipeStartPanel.studio-live :is(#topSwipeCard,.web-swipe-exit-ghost).swipe-hero-card:not(.is-empty) .swipe-hero-copy :is(#topSwipeTitle,[data-swipe-part="topSwipeTitle"])[data-size="long"] { font-size: clamp(18px,5.3vw,23px); }
+  html.sonic-web-refresh #appContent #swipeStartPanel.studio-live :is(#topSwipeCard,.web-swipe-exit-ghost).swipe-hero-card:not(.is-empty) .swipe-hero-copy { min-height: 99px; justify-content: flex-start; }
+  html.sonic-web-refresh #appContent #swipeStartPanel.studio-live :is(#topSwipeCard,.web-swipe-exit-ghost).swipe-hero-card:not(.is-empty) :is(#topSwipeTitle,[data-swipe-part="topSwipeTitle"]) { text-wrap: pretty; }
+  html.sonic-web-refresh #appContent #swipeStartPanel.studio-live .swipe-start-stage .studio-tools #discoverFiltersBtn { padding: 0 12px; }
+}
+@media (max-height:760px) and (max-width:760px), (max-width:360px) {
+  html.sonic-web-refresh #appContent #swipeStartPanel.studio-live :is(#topSwipeCard,.web-swipe-exit-ghost).swipe-hero-card:not(.is-empty) .swipe-hero-copy { min-height: 77px; }
+  html.sonic-web-refresh #appContent #swipeStartPanel.studio-live :is(#topSwipeCard,.web-swipe-exit-ghost).swipe-hero-card:not(.is-empty) .swipe-track-signals > span { font-size: 11px; }
+  html.sonic-web-refresh #appContent #swipeStartPanel.studio-live .swipe-start-stage .studio-tools #discoverFiltersBtn { padding: 0 8px; }
+}
+
+@media (max-width: 360px), (min-width: 450px) and (max-width: 760px) and (max-height: 820px) {
+  html.sonic-web-refresh #appContent #swipeStartPanel.studio-live .swipe-track-signals :is(#topSwipeEnergyChip,[data-swipe-part="topSwipeEnergyChip"]) { display: none !important; }
 }

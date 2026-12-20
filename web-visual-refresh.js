@@ -77,6 +77,7 @@
     const card = doc.getElementById("topSwipeCard");
     const title = doc.getElementById("swipeHeroTitle");
     const empty = card?.classList.contains("is-empty");
+    studio?.sync(empty);
     const titleParts = empty ? c.title : [c.active];
     if (title && (title.dataset.webHomeCopy !== titleParts.join("|") || title.textContent !== titleParts.join(""))) {
       title.replaceChildren(...titleParts.map((text, index) => {
@@ -191,6 +192,257 @@
     update();
   }
 
+  // Estúdio is a view over the current player. The transport never creates an
+  // audio object or claims playback, and the existing gesture surface stays intact.
+  let studio;
+  function mountStudio(panel, head) {
+    const card = doc.getElementById("topSwipeCard");
+    const filters = doc.getElementById("discoverFiltersBtn");
+    const next = doc.getElementById("topSwipeSurpriseBtn");
+    const status = doc.getElementById("previewStatus");
+    const preview = doc.getElementById("previewPanel");
+    const play = doc.getElementById("previewPlayBtn");
+    const actions = panel.querySelector(".swipe-hero-actions");
+    const like = actions?.querySelector(".swipe-like-count-wrap");
+    if (!card || !filters || !next || !preview || !status || !play || !like || studio) return;
+    const tools = doc.createElement("div");
+    tools.className = "studio-tools";
+    const state = doc.createElement("span");
+    tools.append(state);
+    const styleLabel = doc.createElement("span");
+    styleLabel.className = "studio-style-label";
+    const equalizer = navIcon("volume");
+    const wave = doc.createElement("div");
+    wave.className = "studio-wave";
+    // Decorative scale only. Position, elapsed time and duration come from the
+    // promoted media element. No cross-origin audio analysis or animation loop.
+    let bars = "";
+    for (let i = 0; i < 136; i++) {
+      const height = Math.round(5 + (0.5 + 0.5 * Math.sin(i * i * 13.13 + i)) *
+        (14 + 16 * Math.sin(i * 0.18) ** 2 + 6 * Math.cos(i * 0.8)));
+      bars += "M" + (1 + 4 * i) + " " + (44 - height) + "v" + (2 * height);
+    }
+    const scale = '<svg viewBox="0 0 544 88" preserveAspectRatio="none" aria-hidden="true"><path stroke="currentColor" stroke-width="2.6" d="' + bars + '"/></svg>';
+    wave.innerHTML = '<div class="studio-scale">' + scale + scale +
+      '<i></i><input class="studio-seek" type="range" min="0" max="1" step="0.1" value="0" disabled /></div>' +
+      '<div class="studio-clock" aria-hidden="true"><span>00:00</span><b></b><span>--:--</span></div>';
+    const seek = wave.querySelector("input");
+    const clock = wave.lastElementChild;
+    // Keep the original transport available, including platform-specific options.
+    const native = doc.createElement("button");
+    native.type = "button";
+    native.className = "studio-native";
+    native.setAttribute("aria-controls", "trackPreview");
+    native.setAttribute("aria-expanded", "false");
+    // Building hidden media controls for each standby costs a new
+    // WebKit control tree on every vote. Retain the original HTML fallback
+    // until the Studio transport is active. Once requested, keep the
+    // browser controls ready across collapse, track swaps and retries.
+    let nativeRequested = false;
+    function transport(waveOnly) {
+      const media = audio();
+      const controlled = preview.dataset.studioTransport === "wave";
+      if (waveOnly && !nativeRequested && media) {
+        if (!controlled) preview.dataset.studioTransport = "wave";
+        if (media.controls) media.controls = false;
+      } else if (controlled) {
+        delete preview.dataset.studioTransport;
+        if (media && !media.controls) media.controls = true;
+      }
+    }
+    native.addEventListener("click", () => {
+      nativeRequested = true;
+      transport(false);
+      const open = preview.classList.toggle("studio-expanded");
+      native.setAttribute("aria-expanded", String(open));
+    });
+    const strip = doc.createElement("div");
+    strip.className = "studio-strip";
+    strip.innerHTML = '<div class="studio-next" hidden><strong></strong><div></div></div>' +
+      '<div class="studio-keys" aria-hidden="true"><kbd>←</kbd><span></span><kbd></kbd><span></span><kbd>→</kbd><span></span></div>';
+    const upcoming = strip.firstElementChild;
+    const shortcuts = strip.lastElementChild.children;
+    // The app removes the swipe hint from chart previews, where voting
+    // is disabled. Track that change independently of the playback state.
+    function syncShortcuts() {
+      if (!live) return;
+      const votes = card.getAttribute("aria-describedby") === "topSwipeKeyboardHint";
+      const keys = votes ? "ArrowLeft ArrowRight Escape Space" : "Space";
+      if (card.getAttribute("aria-keyshortcuts") !== keys) card.setAttribute("aria-keyshortcuts", keys);
+      for (const i of [0, 1, 4, 5]) shortcuts[i].hidden = !votes;
+    }
+    new root.MutationObserver(syncShortcuts).observe(card, { attributeFilter: ["aria-describedby"] });
+    const audio = () => doc.getElementById("trackPreview");
+    const time = n => String(Math.floor(n / 60)).padStart(2, "0") + ":" + String(Math.floor(n % 60)).padStart(2, "0");
+    const label = (el, value) => { if (el.textContent !== value) el.textContent = value; };
+    let live = false, words, currentKey, lastPosition = "";
+    function draw(event) {
+      if (!live) return;
+      const media = audio();
+      if (event && event.target !== media) return;
+      const duration = media?.duration;
+      const ready = Number.isFinite(duration) && duration > 0 && media.readyState >= 1 &&
+        !media.error && media.dataset.previewTrackKey === currentKey;
+      const position = ready ? Math.min(media.currentTime, duration) : 0;
+      const disabled = !ready;
+      if (seek.disabled !== disabled) seek.disabled = disabled;
+      if (ready && Number(seek.max) !== duration) seek.max = String(duration);
+      const now = time(position), end = ready ? time(duration) : "--:--";
+      if (Math.abs(seek.valueAsNumber - position) > 0.05) seek.value = String(position);
+      const percent = ready ? (100 * position / duration).toFixed(2) + "%" : "0%";
+      if (percent !== lastPosition) {
+        wave.firstElementChild.style.setProperty("--played", percent);
+        lastPosition = percent;
+      }
+      if (clock.firstElementChild.textContent !== now || clock.lastElementChild.textContent !== end) {
+        label(clock.firstElementChild, now);
+        label(clock.lastElementChild, end);
+        seek.setAttribute("aria-valuetext", now + " / " + end);
+      }
+    }
+    function playback() {
+      if (!live) return;
+      const mode = play.dataset.playbackState || "ready";
+      const direct = preview.dataset.directAudio === "true";
+      const available = !preview.classList.contains("hidden");
+      const showButton = available && !play.classList.contains("hidden");
+      actions.classList.toggle("studio-no-play", !showButton);
+      actions.classList.toggle("studio-direct", available && direct);
+      transport(available && direct && showButton);
+      native.hidden = !direct;
+      label(state, showButton && mode === "playing" ? words.playing : showButton && mode === "loading" ? words.loading : words.current);
+      if (showButton && direct && mode === "playing") play.setAttribute("aria-label", words.pause);
+      else play.removeAttribute("aria-label");
+      play.title = play.getAttribute("aria-label") || play.textContent;
+      draw();
+    }
+    // Preloaded audio elements exchange roles. Observe the panel once, in
+    // capture phase, and ignore events from standby or retired recordings.
+    for (const name of ["timeupdate", "loadedmetadata", "durationchange", "emptied", "seeking", "playing", "error"]) {
+      preview.addEventListener(name, draw, true);
+    }
+    seek.addEventListener("input", () => {
+      const media = audio();
+      if (seek.disabled || !media || media.dataset.previewTrackKey !== currentKey || !Number.isFinite(media.duration)) return;
+      media.currentTime = Math.min(seek.valueAsNumber, media.duration);
+      draw();
+    });
+    card.addEventListener("keydown", e => {
+      if (e.target !== card || !live || e.defaultPrevented || e.key !== " " || e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return;
+      e.preventDefault();
+      if (!e.repeat && !play.disabled && !actions.classList.contains("studio-no-play")) play.click();
+    });
+    const statusObserver = new root.MutationObserver(playback);
+    statusObserver.observe(play, { attributeFilter: ["class", "data-playback-state"] });
+    statusObserver.observe(preview, { attributeFilter: ["class", "data-direct-audio"] });
+    const wide = root.matchMedia("(min-width: 961px)");
+    function reset() {
+      const key = card.dataset.swipeTrackKey;
+      if (key === currentKey) return;
+      currentKey = key;
+      const title = doc.getElementById("topSwipeTitle");
+      const text = title.textContent;
+      title.title = text;
+      title.dataset.size = text.length > 33 ? "long" : text.length > 15 ? "medium" : "short";
+      const artist = doc.getElementById("topSwipeMeta");
+      artist.title = artist.textContent;
+      if (!upcoming.hidden) upcoming.hidden = true;
+      draw();
+    }
+    new root.MutationObserver(reset).observe(card, { attributeFilter: ["data-swipe-track-key"] });
+    const copy = {
+      pt: {
+        playing: "Tocando agora", loading: "Carregando", current: "Faixa atual", pause: "Pausar",
+        styles: "Estilos", seek: "Posição da prévia", upcoming: "Na sequência",
+        space: "Espaço", toggle: "Play / pausa", skip: "Outra faixa",
+        hint: "Sugestões que podem mudar com sua escolha", native: "Controles do navegador"
+      },
+      en: {
+        playing: "Now playing", loading: "Loading", current: "Current track", pause: "Pause",
+        styles: "Styles", seek: "Preview position", upcoming: "Up next",
+        space: "Space", toggle: "Play / pause", skip: "Another track",
+        hint: "Suggestions may change with your choice", native: "Browser controls"
+      },
+      es: {
+        playing: "Sonando", loading: "Cargando", current: "Pista actual", pause: "Pausar",
+        styles: "Estilos", seek: "Posición del avance", upcoming: "A continuación",
+        space: "Espacio", toggle: "Reproducir / pausar", skip: "Otra pista",
+        hint: "Las sugerencias pueden cambiar con tu elección", native: "Controles del navegador"
+      }
+    };
+    function sync(empty) {
+      words = copy[doc.documentElement.lang.slice(0, 2)] || copy.en;
+      const active = !empty;
+      if (live !== active) {
+        live = active;
+        panel.classList.toggle("studio-live", live);
+        if (live) {
+          filters.append(equalizer, styleLabel);
+          tools.append(next, filters);
+          card.before(tools);
+          actions.prepend(wave);
+          like.before(play);
+          actions.after(strip);
+          status.after(native);
+          syncShortcuts();
+        } else {
+          styleLabel.remove();
+          equalizer.remove();
+          head.append(filters);
+          next.removeAttribute("title");
+          like.before(next);
+          (audio() || status).after(play);
+          play.removeAttribute("aria-label");
+          transport(false);
+          native.remove();
+          tools.remove();
+          wave.remove();
+          strip.remove();
+          card.removeAttribute("aria-keyshortcuts");
+        }
+      }
+      if (!live) return;
+      reset();
+      label(styleLabel, words.styles);
+      label(native, words.native);
+      seek.setAttribute("aria-label", words.seek);
+      label(upcoming.firstElementChild, words.upcoming);
+      upcoming.title = words.hint;
+      label(shortcuts[1], doc.getElementById("topSwipePassBtn").textContent);
+      label(shortcuts[2], words.space);
+      label(shortcuts[3], words.toggle);
+      label(shortcuts[5], doc.getElementById("topSwipeLikeBtn").textContent);
+      next.title = words.skip;
+      playback();
+    }
+    function showCandidates(key, rows, covers) {
+      if (!live || !wide.matches || !key || key !== currentKey) return;
+      const items = [];
+      for (const { track, url } of rows) {
+        if (items.length === 2) break;
+        const title = track.catalogMetadata?.recording_title || track.song;
+        if (!title || !track.artist) continue;
+        const item = doc.createElement("div");
+        const name = doc.createElement("span");
+        const by = doc.createElement("small");
+        name.textContent = title;
+        by.textContent = track.artist;
+        // Reuse the preloader's node. Do not initiate any new cover requests.
+        const cover = url && covers.get(url);
+        if (cover && !items.some(row => row.contains(cover))) {
+          cover.alt = "";
+          if (!cover.complete) cover.addEventListener("error", () => cover.remove(), { once: true });
+          item.append(cover);
+        }
+        item.append(name, by);
+        items.push(item);
+      }
+      upcoming.lastElementChild.replaceChildren(...items);
+      upcoming.hidden = !items.length;
+    }
+    studio = { sync, showCandidates };
+  }
+
   function mountDiscoveryHome() {
     if (!enabled()) return;
     const panel = doc.getElementById("swipeStartPanel");
@@ -203,6 +455,7 @@
     art.setAttribute("aria-hidden", "true");
     art.innerHTML = '<svg viewBox="0 0 320 320" fill="none"><rect class="signal-sleeve" x="54" y="54" width="212" height="212" rx="12" transform="rotate(-13 160 160)"/><circle class="signal-disc" cx="160" cy="160" r="126"/><g class="signal-grooves">' + [114,103,92,81,70,59].map(r => `<circle cx="160" cy="160" r="${r}"/>`).join("") + '</g><path class="signal-shine" d="M73 102a105 105 0 0 1 75-47m24 210a105 105 0 0 0 75-47"/><circle class="signal-label" cx="160" cy="160" r="40"/><path class="signal-wave" d="M141 161v-9m9 20v-33m10 42v-50m10 40v-27m9 18v-11"/><circle cx="160" cy="160" r="3" fill="#102b39"/></svg>';
     head.append(art);
+    mountStudio(panel, head);
     const section = doc.createElement("section");
     section.id = "discoverQuickGenres";
     section.className = "discover-quick-genres";
@@ -292,7 +545,7 @@
     mounted = true;
     doc.documentElement.classList.add("sonic-web-refresh");
     if (root.CSS?.supports?.("-webkit-touch-callout", "none")) doc.documentElement.classList.add("ios-swipe-surface");
-    doc.documentElement.dataset.webVisualVersion = "20261214iphone3";
+    doc.documentElement.dataset.webVisualVersion = "20261220studio53b";
     const actions = hero.querySelector(".hero-actions");
     hero.insertBefore(nav, actions || null);
     const volumeControl = doc.getElementById("audioVolumeControl");
@@ -305,8 +558,41 @@
       summary.append(navIcon("volume"));
       menu.append(summary, volumeControl);
       actions.append(menu);
+      const slider = volumeControl.querySelector('input[type="range"]');
+      // Mirror the native range; all audio state stays with the existing player.
+      if (slider) {
+        const paintVolume = () => {
+          const level = slider.value + "%";
+          if (summary.style.getPropertyValue("--studio-level") !== level) {
+            summary.style.setProperty("--studio-level", level);
+          }
+        };
+        paintVolume();
+        new MutationObserver(paintVolume).observe(slider, { attributeFilter: ["aria-valuenow"] });
+      }
+      // WebKit may skip a native range during Tab navigation. Bridge just
+      // this pair and let the browser decide where focus goes on either side.
+      menu.addEventListener("keydown", event => {
+        if (!menu.open || event.key !== "Tab" || event.altKey || event.ctrlKey || event.metaKey || event.defaultPrevented) return;
+        if (!slider || slider.disabled) return;
+        if (event.target === summary && !event.shiftKey) slider.focus({ preventScroll: true });
+        else if (event.target === slider && event.shiftKey) summary.focus({ preventScroll: true });
+        else {
+          // Let native Tab move focus before hiding the focused slider.
+          root.requestAnimationFrame(() => {
+            if (menu.open && !menu.contains(doc.activeElement)) menu.open = false;
+          });
+          return;
+        }
+        if (doc.activeElement !== event.target) event.preventDefault();
+      });
       doc.addEventListener("click", event => { if (menu.open && !menu.contains(event.target)) menu.open = false; });
-      doc.addEventListener("keydown", event => { if (event.key === "Escape" && menu.open) { menu.open = false; summary.focus(); event.preventDefault(); } });
+      doc.addEventListener("keydown", event => {
+        if (event.key !== "Escape" || event.isComposing || !menu.open) return;
+        menu.open = false;
+        summary.focus({ preventScroll: true });
+        event.preventDefault();
+      });
     }
     decorateNav();
     const observer = new MutationObserver(() => {
@@ -319,5 +605,6 @@
     refreshCopy();
     return true;
   }
-  root.SonicWebRefresh = { enabled, mount, refreshCopy, mountDiscoveryHome, dailySubgenre };
+  root.SonicWebRefresh = { enabled, mount, refreshCopy, mountDiscoveryHome, dailySubgenre,
+    showCandidates: (key, rows, covers) => studio?.showCandidates(key, rows, covers) };
 })(typeof window !== "undefined" ? window : globalThis);

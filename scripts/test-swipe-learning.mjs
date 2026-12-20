@@ -111,6 +111,26 @@ function testContext() {
   assert.equal(restored.seenTrackKeysMemory.has(restoredEntry.key), true);
 }
 
+// A cold start must transfer the existing media generation just like a
+// prepared swipe. Reusing a stopped player must never bypass a vote or BPM.
+for (const route of ["opening", "anchored", "global"]) {
+  const { context } = testContext();
+  context.pickPreparedSwipeTrack = () => null;
+  context.prefsFromManualControls = () => ({ bpm: "" });
+  context.explicitSwipeAnchorStyle = () => route === "global" ? "" : "house";
+  context.pickAuthorizedPreviewTrack = () => null;
+  context.pickWebOpeningSequenceTrack = () => route === "opening" ? first : null;
+  context.pickInstantPrimaryNextTrack = () => similar;
+  context.tryAdvanceSwipeInstantly = () => false;
+  context.tryPresentInteractionBudgetRecommendation = () => false;
+  let handoff;
+  context.presentInstantSwipeRecommendation = opts => { handoff = opts; return true; };
+  assert.equal(await context.advanceAfterSwipeFeedback({ likedTrack: liked, afterTouchGlide: true }, 37), true);
+  assert.equal(handoff.track, route === "opening" ? first : similar);
+  assert.equal(handoff.stoppedGeneration, 37, route);
+  assert.equal(handoff.afterTouchGlide, true, route);
+}
+
 {
   const { context } = testContext();
   context.swipeUserAnchoredStyle = "";
