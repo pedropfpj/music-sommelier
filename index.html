@@ -17,22 +17,22 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <meta name="referrer" content="strict-origin-when-cross-origin" />
     <meta name="description" content="Discover music across Hip-Hop, Reggae, Rock, electronic styles and more, with swipe, previews and fewer repeats." />
-    <meta name="theme-color" content="#11191e" />
+    <meta name="theme-color" content="#111114" />
     <meta property="og:site_name" content="Sonic Search" />
     <meta property="og:type" content="website" />
     <meta property="og:title" content="Sonic Search - discover your next track" />
     <meta property="og:description" content="Explore Hip-Hop, Reggae, Rock, electronic music and more with swipe, previews and fewer repeats." />
     <meta property="og:url" content="https://sonicsearch.app/" />
-    <meta property="og:image" content="https://sonicsearch.app/assets/image-bank/png/logos/sonic-search-logo-square-updated.png?v=20260609logo1" />
+    <meta property="og:image" content="https://sonicsearch.app/assets/image-bank/png/logos/sonic-search-studio.png?v=20261220studio53c" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Sonic Search - discover your next track" />
     <meta name="twitter:description" content="Explore Hip-Hop, Reggae, Rock, electronic music and more with swipe and previews." />
-    <meta name="twitter:image" content="https://sonicsearch.app/assets/image-bank/png/logos/sonic-search-logo-square-updated.png?v=20260609logo1" />
+    <meta name="twitter:image" content="https://sonicsearch.app/assets/image-bank/png/logos/sonic-search-studio.png?v=20261220studio53c" />
     <link rel="canonical" href="https://sonicsearch.app/" />
     <title>Sonic Search - Discover your next track</title>
-    <link rel="icon" type="image/png" sizes="512x512" href="assets/image-bank/png/logos/sonic-search-logo-square-updated.png?v=20260609logo1" />
-    <link rel="icon" type="image/svg+xml" href="assets/image-bank/logos/sonic-search-tab-icon.svg?v=20260618tabicon1" />
-    <link rel="apple-touch-icon" href="assets/image-bank/png/logos/sonic-search-logo-square-updated.png?v=20260609logo1" />
+    <link rel="icon" type="image/png" sizes="512x512" href="assets/image-bank/png/logos/sonic-search-studio.png?v=20261220studio53c" />
+    <link rel="icon" type="image/svg+xml" href="assets/image-bank/logos/sonic-search-tab-icon.svg?v=20261220studio53c" />
+    <link rel="apple-touch-icon" href="assets/image-bank/png/logos/sonic-search-studio.png?v=20261220studio53c" />
     <link rel="privacy-policy" href="privacy.html" />
     <link rel="terms-of-service" href="terms.html" />
     <link rel="preload" href="styles.min.css?v=20261208depth2" as="style" />
@@ -162,13 +162,25 @@
       .swipe-card-reason,.track-micro-reason{margin:.55rem 0 0;color:rgba(218,239,255,.78);font-size:.9rem;line-height:1.45}.track-status-badges{margin:.35rem 0 .7rem}.track-micro-reason{max-width:52rem;color:rgba(190,221,255,.8)}.main-track.is-saved,.swipe-track-card.is-saved{outline:1px solid rgba(144,255,175,.42);box-shadow:0 0 0 1px rgba(144,255,175,.16),0 22px 60px rgba(73,255,145,.08)}
       @media (max-width:760px){.swipe-preview-pulse{inset:auto 14% 9% 14%;height:28px}.swipe-status-badge{font-size:.66rem}}
     </style>
-    <link rel="stylesheet" href="web-style-picker.css?v=20261217art1" />
-    <link rel="stylesheet" href="web-visual-refresh.css?v=20261220studio53b" />
-    <link rel="stylesheet" href="web-swipe.css?v=20261220studio53b" />
-    <link rel="stylesheet" href="dj-visual-refresh.css?v=20261209mobile4" />
-    <link rel="stylesheet" href="news-visual-refresh.css?v=20261220studio53b" />
+    <link rel="stylesheet" href="web-style-picker.css?v=20261220studio53c" />
+    <link rel="stylesheet" href="web-visual-refresh.css?v=20261220studio53c" />
+    <link rel="stylesheet" href="web-swipe.css?v=20261220studio53c" />
+    <link rel="stylesheet" href="dj-visual-refresh.css?v=20261220studio53c" />
+    <link rel="stylesheet" href="news-visual-refresh.css?v=20261220studio53c" />
   </head>
   <body>
+    <!-- The original wordmark supplies the silhouette and waveform on all screens.
+         Re-map its two inks to Studio coral and ivory only in the web theme. -->
+    <svg width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute">
+      <defs>
+        <filter id="studio-wordmark" color-interpolation-filters="sRGB">
+          <feColorMatrix type="matrix" values="-.30 -.90 2.20 0 0
+                                              -.15 1.44 -.29 0 0
+                                              -.09 1.77 -.68 0 0
+                                               0    0    0   1 0" />
+        </filter>
+      </defs>
+    </svg>
     <a class="skip-link" href="#appContent">Pular para o conteúdo principal</a>
     <div class="floating-sonic-layer" aria-hidden="true">
       <span class="sonic-note note-a">♪</span>
@@ -3666,7 +3678,7 @@
     <script defer src="friends.js?v=20261201messages1"></script>
     <script defer src="weekly-recommends.js?v=20261116weekly4"></script>
     <script defer src="web-style-art.js?v=20261217discovery43"></script>
-    <script defer src="web-visual-refresh.js?v=20261220studio53b"></script>
+    <script defer src="web-visual-refresh.js?v=20261220studio53c"></script>
     <script defer src="web-style-picker.js?v=20261217art1"></script>
     <script defer src="discovery-experience.js?v=20261209mobile4"></script>
     <script defer src="app.min.js?v=20261220studio53b"></script>

@@ -1,11 +1,11 @@
 /* Web Journal: a quiet masthead, a strong headline, and the actual reporting.
    The native newsroom keeps its existing layout and rendering. */
 html.sonic-web-refresh #dailyNewsPanel {
-  --journal-ink: #edf6fa;
-  --journal-muted: #9fb4c0;
-  --journal-accent: #62dce4;
-  --journal-rule: rgba(110, 163, 188, .23);
-  --journal-paper: #0c1a25;
+  --journal-ink: var(--studio-ink);
+  --journal-muted: var(--studio-muted);
+  --journal-accent: var(--studio-accent);
+  --journal-rule: var(--studio-line);
+  --journal-paper: var(--studio-surface);
   color: var(--journal-ink);
   background: transparent !important;
   box-shadow: none !important;
@@ -90,7 +90,7 @@ html.sonic-web-refresh #dailyNewsPanel .sonic-editorial-card.is-lead {
   grid-template-rows: auto auto;
   width: 100%;
   border: 1px solid var(--journal-rule);
-  border-top: 2px solid #368fba;
+  border-top: 2px solid var(--studio-red);
   border-radius: 4px;
   background: var(--journal-paper);
   box-shadow: none;
@@ -100,7 +100,7 @@ html.sonic-web-refresh #dailyNewsPanel .sonic-editorial-image-wrap {
   min-height: 0;
   aspect-ratio: 16 / 9;
   border-bottom: 1px solid var(--journal-rule);
-  background: #102431;
+  background: var(--studio-surface);
 }
 html.sonic-web-refresh #dailyNewsPanel .sonic-editorial-image-wrap::after { content: none; }
 html.sonic-web-refresh #dailyNewsPanel .sonic-editorial-image-wrap img {
@@ -127,7 +127,7 @@ html.sonic-web-refresh #dailyNewsPanel .sonic-editorial-copy > p span {
   letter-spacing: .1em;
 }
 html.sonic-web-refresh #dailyNewsPanel .sonic-editorial-card:not(.is-sponsored) .sonic-editorial-copy > p b { display: none; }
-html.sonic-web-refresh #dailyNewsPanel .sonic-editorial-copy > p b { color: #c4d8e3; }
+html.sonic-web-refresh #dailyNewsPanel .sonic-editorial-copy > p b { color: #d2d0d6; }
 html.sonic-web-refresh #dailyNewsPanel .sonic-editorial-card.is-lead .sonic-editorial-copy h5 {
   color: var(--journal-ink);
   font: 600 clamp(29px, 4.3vw, 43px)/1.1 "Iowan Old Style", "Palatino Linotype", serif;
@@ -137,7 +137,7 @@ html.sonic-web-refresh #dailyNewsPanel .sonic-editorial-card.is-lead .sonic-edit
 }
 html.sonic-web-refresh #dailyNewsPanel .sonic-editorial-copy > span:not(.sonic-editorial-read-action) {
   display: block;
-  color: #bbccd5;
+  color: #d2d0d6;
   font: 400 15px/1.65 "Public Sans", sans-serif;
   -webkit-line-clamp: unset;
 }
@@ -167,8 +167,8 @@ html.sonic-web-refresh #dailyNewsPanel .sonic-editorial-event {
   margin: 0;
   padding: 14px;
   border-color: var(--journal-rule);
-  border-left-color: #368fba;
-  background: #0a1720;
+  border-left-color: var(--studio-red);
+  background: #111114;
 }
 html.sonic-web-refresh #dailyNewsPanel .sonic-editorial-event :is(dd,h6) {
   white-space: normal;
@@ -177,7 +177,7 @@ html.sonic-web-refresh #dailyNewsPanel .sonic-editorial-event :is(dd,h6) {
 }
 html.sonic-web-refresh #dailyNewsPanel :is(.sonic-editorial-card,.sonic-editorial-archive-card):hover {
   transform: none;
-  border-color: #478ca4;
+  border-color: #a96a5e;
   box-shadow: none;
 }
 html.sonic-web-refresh #dailyNewsPanel :is(button,summary,a,input):focus-visible {
@@ -204,7 +204,7 @@ html.sonic-web-refresh #dailyNewsPanel .sonic-editorial-archive-search {
   min-height: 46px;
   border-color: var(--journal-rule);
   border-radius: 4px;
-  background: #0a1720;
+  background: #111114;
 }
 html.sonic-web-refresh #dailyNewsPanel .sonic-editorial-archive-search input { font-size: 16px; }
 html.sonic-web-refresh #dailyNewsPanel .sonic-editorial-archive-month { margin: 22px 0 8px; border-color: var(--journal-rule); }
@@ -246,7 +246,7 @@ html.sonic-web-refresh #dailyNewsPanel[data-edition-pending] .sonic-editorial-li
   display: block;
   height: clamp(240px, 44svh, 380px);
   border-radius: 4px;
-  background: linear-gradient(110deg, #0c1a25, #142632 60%, #0c1a25);
+  background: linear-gradient(110deg, #111114, var(--studio-surface) 60%, #111114);
 }
 html.sonic-web-refresh #dailyNewsPanel .daily-news-list { grid-template-columns: minmax(0, 1fr); gap: 0; }
 html.sonic-web-refresh #dailyNewsPanel .daily-news-card { padding: 20px 0; border: 0; border-bottom: 1px solid var(--journal-rule); border-radius: 0; background: transparent; box-shadow: none; }
@@ -257,12 +257,12 @@ html.sonic-web-refresh #dailyNewsPanel .daily-news-sources a { min-height: 44px;
 
 /* The web dialog keeps its controls outside the scrollable reading column. */
 html.sonic-web-refresh #sonicNewsReader {
-  --paper: #0c1922;
-  --ink: #f1f8fb;
-  --copy: #dce8ee;
-  --muted: #aec6d1;
-  --teal: #64e1d5;
-  --rule: #29414f;
+  --paper: #151518;
+  --ink: var(--studio-ink);
+  --copy: #e4e3e5;
+  --muted: var(--studio-muted);
+  --teal: var(--studio-accent);
+  --rule: #38383e;
   --reading-size: clamp(1.0625rem, 1rem + .22vw, 1.1875rem);
   --gutter: clamp(18px, 5.3vw, 48px);
   width: min(840px, 94vw);
@@ -285,7 +285,7 @@ html.sonic-web-refresh #sonicNewsReaderTools {
   flex: none;
   gap: 8px;
   padding: calc(6px + env(safe-area-inset-top,0px)) 12px 6px 20px;
-  background: #10232d;
+  background: var(--studio-surface);
   border-bottom: 1px solid var(--rule);
 }
 html.sonic-web-refresh #sonicNewsReaderTools svg { color: var(--teal); flex: none; }
@@ -318,8 +318,8 @@ html.sonic-web-refresh #sonicNewsReaderTools #sonicNewsReaderSize {
   font: 600 1.15rem/1 "Sora", sans-serif;
 }
 html.sonic-web-refresh #sonicNewsReaderSize span:first-child { font-size: .75rem; }
-html.sonic-web-refresh #sonicNewsReaderTools button:is(:hover,[aria-pressed="true"]) { background: #1b3d47; color: var(--teal); }
-html.sonic-web-refresh #sonicNewsReaderTools #sonicNewsReaderClose { background: #1b3441; }
+html.sonic-web-refresh #sonicNewsReaderTools button:is(:hover,[aria-pressed="true"]) { background: #36211f; color: var(--teal); }
+html.sonic-web-refresh #sonicNewsReaderTools #sonicNewsReaderClose { background: #26262b; }
 html.sonic-web-refresh #sonicNewsReaderTools #sonicNewsReaderClose:focus-visible { outline-offset: -2px; }
 html.sonic-web-refresh #sonicNewsReaderTools button:focus:not(:focus-visible) { outline: none; }
 html.sonic-web-refresh #sonicNewsReader :is(button,a):focus-visible { outline: 2px solid var(--teal); outline-offset: 1px; }
@@ -442,7 +442,7 @@ html.sonic-web-refresh #sonicNewsReader .reader-index {
   color: var(--teal); font: 500 .88em/1 "Sora",sans-serif; font-variant-numeric: tabular-nums;
 }
 html.sonic-web-refresh #sonicNewsReader .reader-album {
-  grid-column: 2; font: 500 1.125rem/1.35 "Sora",sans-serif; letter-spacing: -.025em; color: #c9dce6;
+  grid-column: 2; font: 500 1.125rem/1.35 "Sora",sans-serif; letter-spacing: -.025em; color: #d2d0d6;
 }
 html.sonic-web-refresh #sonicNewsReader .reader-release p.reader-release-info {
   color: var(--muted); font-size: .87em; line-height: 1.48; margin: .85rem 0;
@@ -474,16 +474,16 @@ html.sonic-web-refresh #sonicNewsReader .sonic-news-reader-media { margin: 1.5re
 html.sonic-web-refresh #sonicNewsReader :is(.sonic-news-reader-credit,figcaption,figcaption small) { color: var(--muted); font-size: .875rem; }
 html.sonic-web-refresh #sonicNewsReader .sonic-news-reader-service { border-top: 1px solid var(--rule); }
 html.sonic-web-refresh #sonicNewsReader :is(.sonic-news-reader-lineup,.sonic-news-reader-lineup div) {
-  color: var(--ink); background: #142a36; border-color: var(--rule);
+  color: var(--ink); background: #26262b; border-color: var(--rule);
 }
 html.sonic-web-refresh #sonicNewsReader :is(.sonic-news-reader-lineup span,.sonic-news-reader-service > span,.sonic-news-reader-service dt) { color: var(--teal); }
 html.sonic-web-refresh #sonicNewsReader .sonic-news-reader-service :is(dt,dd) { border-color: var(--rule); font-size: .94rem; }
 html.sonic-web-refresh #sonicNewsReader .sonic-news-reader-service dd { color: var(--copy); }
 html.sonic-web-refresh #sonicNewsReader .sonic-news-reader-actions a {
-  min-width: 0; max-width: 100%; white-space: normal; color: #07151e; background: var(--teal);
+  min-width: 0; max-width: 100%; white-space: normal; color: #181413; background: var(--teal);
   border-color: var(--teal); border-radius: 10px; font-size: 1rem;
 }
-html.sonic-web-refresh #sonicNewsReader .sonic-news-reader-actions a.secondary { color: var(--ink); background: transparent; border-color: #476578; }
+html.sonic-web-refresh #sonicNewsReader .sonic-news-reader-actions a.secondary { color: var(--ink); background: transparent; border-color: #55545a; }
 @media (max-width: 720px) {
   html.sonic-web-refresh #sonicNewsReader { width: 100%; max-width: 100%; height: 100dvh; max-height: 100dvh; border: 0; border-radius: 0; }
   html.sonic-web-refresh #sonicNewsReader .sonic-news-reader-facts { grid-template-columns: minmax(0,1fr); grid-auto-flow: row; }

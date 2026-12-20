@@ -104,6 +104,42 @@ try {
   await page.evaluate(() => { styleEl.value = "techno"; });
   await next.click();
   const first = await started();
+  const brand = await page.locator("#webAppHeader .hero-logo-mark").evaluate(async logo => {
+    await logo.decode();
+    const style = getComputedStyle(logo);
+    return {
+      loaded: logo.naturalWidth > 0,
+      palette: style.filter.includes("#studio-wordmark") && !!document.getElementById("studio-wordmark"),
+      visible: logo.clientHeight <= logo.parentElement.clientHeight && logo.clientWidth > 0
+    };
+  });
+  assert.deepEqual(brand, { loaded: true, palette: true, visible: true });
+  const record = () => card.evaluate(node => {
+    const sleeve = node.querySelector(".swipe-hero-art");
+    const layer = getComputedStyle(sleeve, "::after");
+    const cover = node.querySelector(".swipe-hero-image");
+    return {
+      name: layer.animationName, state: layer.animationPlayState, display: layer.display,
+      spin: layer.transform, cover: getComputedStyle(cover).transform,
+      sleeve: getComputedStyle(sleeve).transform, source: cover.currentSrc
+    };
+  });
+  const verifyRotation = async () => {
+    const a = await record();
+    assert.equal(a.display, "block");
+    assert.equal(a.name, "studio-vinyl-turn");
+    assert.equal(a.state, "running");
+    await page.waitForTimeout(210);
+    const b = await record();
+    assert.notEqual(b.spin, a.spin, "The etched band must move during playback");
+    assert.equal(a.source, b.source);
+    for (const layer of [a,b]) {
+      assert.equal(layer.cover, "none");
+      assert.equal(layer.sleeve, "none");
+    }
+  };
+  await verifyRotation();
+
   assert(await play.isVisible());
   assert(await seek.isVisible());
   assert(await seek.getAttribute("aria-label"));
@@ -123,6 +159,12 @@ try {
   await play.click();
   await paused();
 
+  await page.waitForTimeout(500);
+  const stopped = await record();
+  assert.equal(stopped.state, "paused");
+  await page.waitForTimeout(180);
+  assert.equal((await record()).spin, stopped.spin);
+
   // Midpoint click and both arrow keys operate only the focused range.
   await seek.click();
   await page.waitForFunction(() => !trackPreview.seeking && trackPreview.currentTime > 20 && trackPreview.currentTime < 40);
@@ -136,6 +178,11 @@ try {
   assert.match(await seek.getAttribute("aria-valuetext"), /^00:[23]\d \/ 01:00$/);
   await play.click();
   await resumed(midpoint);
+  await verifyRotation();
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  assert.equal((await record()).name, "none");
+  assert(await page.evaluate(() => !trackPreview.paused));
+  await page.emulateMedia({ reducedMotion: "no-preference" });
   await card.press("Space");
   await paused();
   const position = await time();
@@ -150,6 +197,7 @@ try {
   assert.equal(liked.passes, first.passes);
   await card.press("ArrowLeft");
   const passed = await started(liked.key);
+  await verifyRotation();
   assert.equal(passed.likes, liked.likes);
   assert.equal(passed.passes, liked.passes + 1);
   await next.click();
@@ -182,7 +230,7 @@ try {
   assert.equal(await page.locator(".studio-keys kbd:not([hidden])").count(), 3);
   assert.deepEqual(await votes(), skipped);
   assert.deepEqual(errors, []);
-  console.log("PASS Estúdio", engine, width, height, "autoplay, pause, seek, resume, Space, votes, skip, filters");
+  console.log("PASS Estúdio", engine, width, height, "vinyl, fixed cover, reduced motion, autoplay, pause, seek, resume, Space, votes, skip, filters");
 } finally {
   await browser?.close();
   await server.stop();

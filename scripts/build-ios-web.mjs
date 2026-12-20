@@ -149,7 +149,7 @@ function buildIosIndexHtml(html) {
     .replace(/\n[ \t]*<script defer src="web-(?:visual-refresh|style-picker|style-art)\.js\?[^\"]+"><\/script>/g, "")
     .replace(/&family=Public\+Sans:[^&\"]+/g, "")
     .replace(/&family=Sora:[^&\"]+/g, "")
-    .replace('<meta name="theme-color" content="#11191e" />', '<meta name="theme-color" content="#06111f" />');
+    .replace('<meta name="theme-color" content="#111114" />', '<meta name="theme-color" content="#06111f" />');
 
   output = output.replace(
     /\s*<script defer src="\/_vercel\/insights\/script\.js"><\/script>/,

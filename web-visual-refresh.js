@@ -453,7 +453,7 @@
     const art = doc.createElement("div");
     art.className = "discover-signal-art";
     art.setAttribute("aria-hidden", "true");
-    art.innerHTML = '<svg viewBox="0 0 320 320" fill="none"><rect class="signal-sleeve" x="54" y="54" width="212" height="212" rx="12" transform="rotate(-13 160 160)"/><circle class="signal-disc" cx="160" cy="160" r="126"/><g class="signal-grooves">' + [114,103,92,81,70,59].map(r => `<circle cx="160" cy="160" r="${r}"/>`).join("") + '</g><path class="signal-shine" d="M73 102a105 105 0 0 1 75-47m24 210a105 105 0 0 0 75-47"/><circle class="signal-label" cx="160" cy="160" r="40"/><path class="signal-wave" d="M141 161v-9m9 20v-33m10 42v-50m10 40v-27m9 18v-11"/><circle cx="160" cy="160" r="3" fill="#102b39"/></svg>';
+    art.innerHTML = '<svg viewBox="0 0 320 320" fill="none"><rect class="signal-sleeve" x="54" y="54" width="212" height="212" rx="12" transform="rotate(-13 160 160)"/><circle class="signal-disc" cx="160" cy="160" r="126"/><g class="signal-grooves">' + [114,103,92,81,70,59].map(r => `<circle cx="160" cy="160" r="${r}"/>`).join("") + '</g><path class="signal-shine" d="M73 102a105 105 0 0 1 75-47m24 210a105 105 0 0 0 75-47"/><circle class="signal-label" cx="160" cy="160" r="40"/><path class="signal-wave" d="M141 161v-9m9 20v-33m10 42v-50m10 40v-27m9 18v-11"/><circle cx="160" cy="160" r="3" fill="#211618"/></svg>';
     head.append(art);
     mountStudio(panel, head);
     const section = doc.createElement("section");
@@ -545,7 +545,7 @@
     mounted = true;
     doc.documentElement.classList.add("sonic-web-refresh");
     if (root.CSS?.supports?.("-webkit-touch-callout", "none")) doc.documentElement.classList.add("ios-swipe-surface");
-    doc.documentElement.dataset.webVisualVersion = "20261220studio53b";
+    doc.documentElement.dataset.webVisualVersion = "20261220studio53c";
     const actions = hero.querySelector(".hero-actions");
     hero.insertBefore(nav, actions || null);
     const volumeControl = doc.getElementById("audioVolumeControl");

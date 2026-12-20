@@ -1,12 +1,12 @@
 :root {
-  --bg: #050814;
-  --panel: rgba(7, 15, 32, 0.88);
-  --panel-strong: rgba(10, 23, 50, 0.94);
-  --text: #eef7ff;
-  --muted: rgba(199, 220, 247, 0.76);
-  --line: rgba(126, 205, 255, 0.22);
-  --accent: #74ffdf;
-  --accent-2: #7dcfff;
+  --bg: #111114;
+  --panel: rgba(27, 27, 31, 0.88);
+  --panel-strong: rgba(34, 34, 38, 0.94);
+  --text: #faf8f3;
+  --muted: rgba(223, 222, 226, 0.76);
+  --line: rgba(210, 208, 214, 0.22);
+  --accent: #ff816b;
+  --accent-2: #ffb095;
 }
 
 * {
@@ -25,9 +25,9 @@ body {
   font-family: "Chakra Petch", system-ui, sans-serif;
   line-height: 1.6;
   background:
-    radial-gradient(circle at 12% 8%, rgba(116, 255, 223, 0.16), transparent 30%),
-    radial-gradient(circle at 86% 10%, rgba(125, 207, 255, 0.14), transparent 32%),
-    linear-gradient(160deg, #050814 0%, #091328 54%, #0d1630 100%);
+    radial-gradient(circle at 12% 8%, rgba(255, 101, 75, 0.16), transparent 30%),
+    radial-gradient(circle at 86% 10%, rgba(255, 167, 145, 0.14), transparent 32%),
+    linear-gradient(160deg, #111114 0%, #161619 54%, #111114 100%);
 }
 
 a {
@@ -86,8 +86,8 @@ a:focus-visible {
   padding: 8px 12px;
   border: 1px solid var(--line);
   border-radius: 999px;
-  background: rgba(3, 10, 24, 0.5);
-  color: rgba(230, 246, 255, 0.86);
+  background: rgba(10, 10, 13, 0.5);
+  color: rgba(250, 248, 243, 0.86);
   font-family: "Syne", system-ui, sans-serif;
   font-size: 0.78rem;
   font-weight: 800;
@@ -137,7 +137,7 @@ li {
 
 .legal-updated {
   margin: 0;
-  color: rgba(238, 247, 255, 0.72);
+  color: rgba(250, 248, 243, 0.72);
 }
 
 .legal-summary {
@@ -154,7 +154,7 @@ li {
   border-radius: 8px;
   background:
     linear-gradient(180deg, var(--panel-strong), var(--panel)),
-    radial-gradient(circle at 12% 20%, rgba(116, 255, 223, 0.08), transparent 34%);
+    radial-gradient(circle at 12% 20%, rgba(255, 101, 75, 0.08), transparent 34%);
   box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.035);
 }
 
@@ -205,9 +205,9 @@ li {
   grid-template-columns: minmax(140px, 0.5fr) minmax(0, 1fr);
   gap: 12px;
   padding: 12px;
-  border: 1px solid rgba(126, 205, 255, 0.14);
+  border: 1px solid rgba(210, 208, 214, 0.14);
   border-radius: 8px;
-  background: rgba(3, 10, 24, 0.42);
+  background: rgba(10, 10, 13, 0.42);
 }
 
 .legal-table-row strong {
@@ -238,7 +238,7 @@ li {
   justify-content: space-between;
   gap: 12px;
   margin-top: 32px;
-  color: rgba(199, 220, 247, 0.64);
+  color: rgba(223, 222, 226, 0.64);
   font-size: 0.86rem;
 }
 
