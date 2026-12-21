@@ -192,6 +192,353 @@
     update();
   }
 
+  // Tap a copy only when this recording permits it. Never change src/CORS,
+  // open a mic, connect to speakers or bind the player to a Web Audio graph.
+  function previewSpectrum(media) {
+    const capture = media.captureStream || media.mozCaptureStream;
+    if (!capture || !media.currentSrc || media.srcObject || media.mediaKeys) return null;
+    let stream, source;
+    function release() {
+      source?.disconnect();
+      stream?.getTracks().forEach(track => track.stop());
+    }
+    try {
+      if (!media.crossOrigin && new URL(media.currentSrc).origin !== root.location.origin) return null;
+      const context = root.studioWaveContext?.();
+      if (!context) return null;
+      stream = capture.call(media);
+      const channel = stream.getAudioTracks()[0];
+      if (!channel || channel.readyState !== "live") { release(); return null; }
+      const analyser = context.createAnalyser();
+      analyser.fftSize = 1024;
+      analyser.smoothingTimeConstant = 0.68;
+      source = context.createMediaStreamSource(stream);
+      source.connect(analyser);
+      const bins = new Uint8Array(analyser.frequencyBinCount);
+      // Log-spaced bins cover the full audible range.
+      const ends = new Uint16Array(waveColumns);
+      const high = Math.min(bins.length, Math.round(16000 * analyser.fftSize / context.sampleRate));
+      for (let i = 0; i < ends.length; i++) ends[i] = Math.ceil(high ** ((i + 1) / ends.length));
+      return {
+        release,
+        sample(levels, trace) {
+          if (channel.muted || channel.readyState !== "live" || context.state !== "running") return false;
+          analyser.getByteFrequencyData(bins);
+          analyser.getFloatTimeDomainData(trace);
+          for (let i = 0; i < levels.length; i++) {
+            let level = 0;
+            const start = Math.min(ends[i] - 1, ends[i - 1] || 0);
+            for (let j = start; j < ends[i]; j++) level = Math.max(level, bins[j]);
+            levels[i] = level / 255;
+          }
+          return true;
+        }
+      };
+    } catch (_) {
+      release();
+      return null;
+    }
+  }
+
+  // Safari does not expose captureStream on the preview. Decode only a readable
+  // copy of the current public preview. No microphone, speaker or player graph.
+  const waveColumns = 136;
+  const waveRuler = "linear-gradient(#68676e,#68676e) center / 100% 2px no-repeat";
+  const offlineAudio = root.OfflineAudioContext || root.webkitOfflineAudioContext;
+  let waveDecoder;
+  function readablePreview(src) {
+    if (!offlineAudio || !root.AbortController || !root.fetch || !src) return false;
+    const connection = root.navigator.connection;
+    if (connection?.saveData || /2g/.test(connection?.effectiveType)) return false;
+    const url = new URL(src, root.location.href);
+    return url.origin === "https://audio-ssl.itunes.apple.com" && !url.username && !url.password &&
+      !url.search && !url.hash && /^\/itunes-assets\/(?:AudioPreview\d+|Music\d*)\/(?:[\w-]+\/)+[\w.-]+\.m4a$/i.test(url.pathname);
+  }
+
+  async function readWave(src, duration, signal, busy) {
+    const response = await root.fetch(src, {
+      mode: "cors", credentials: "omit", cache: "force-cache", redirect: "error",
+      referrerPolicy: "no-referrer", priority: "low", signal
+    });
+    const limit = 3 * 1024 * 1024;
+    const length = Number(response.headers.get("content-length"));
+    if (signal.aborted || response.status !== 200 || !response.body?.getReader || length > limit) return;
+    const idle = async () => {
+      while (!signal.aborted && busy()) await new Promise(resolve => root.setTimeout(resolve, 60));
+    };
+    if (busy()) await idle();
+    if (signal.aborted) return;
+    // Use the final decoder buffer directly when the byte count is known.
+    // Streaming/encoded responses keep the same limit on actual bytes read.
+    const known = Number.isSafeInteger(length) && length > 0 && !response.headers.get("content-encoding");
+    let bytes = known ? new Uint8Array(length) : null;
+    const chunks = [];
+    const reader = response.body.getReader();
+    let size = 0;
+    for (;;) {
+      const { done, value } = await reader.read();
+      if (done) break;
+      if (busy()) await idle();
+      if (signal.aborted || size + value.byteLength > limit) return;
+      // A CORS response can expose the compressed length but hide its
+      // encoding. Bound the decoded stream independently of that hint.
+      if (bytes && size + value.byteLength > bytes.length) {
+        if (size) chunks.push(bytes.subarray(0, size));
+        bytes = null;
+      }
+      if (bytes) bytes.set(value, size);
+      else chunks.push(value);
+      size += value.byteLength;
+    }
+    if (!size) return;
+    if (busy()) await idle();
+    if (signal.aborted) return;
+    if (bytes && size < bytes.length) bytes = bytes.slice(0, size);
+    if (!bytes) {
+      bytes = new Uint8Array(size);
+      let offset = 0;
+      for (const chunk of chunks) {
+        bytes.set(chunk, offset);
+        offset += chunk.length;
+      }
+      chunks.length = 0;
+    }
+    // Keep a single, output-free decoder. Only the current recording
+    // retains samples, and older results cannot be promoted by a new vote.
+    if (!waveDecoder) waveDecoder = new offlineAudio(1, 1, 16000);
+    const buffer = await waveDecoder.decodeAudioData(bytes.buffer);
+    if (busy()) await idle();
+    if (signal.aborted || buffer.length < waveColumns || buffer.numberOfChannels > 2 ||
+        Math.abs(buffer.duration - duration) > 0.25) return;
+
+    // Combine energy, not signed channels. Out-of-phase stereo is not silence.
+    // Keep just the louder channel for a short, time-aligned oscilloscope trace.
+    const bars = new Float32Array(waveColumns);
+    const left = buffer.getChannelData(0);
+    const right = buffer.numberOfChannels > 1 ? buffer.getChannelData(1) : left;
+    let max = 0, lMax = 0, rMax = 0, start = 0;
+    let slice = root.performance.now();
+    for (let i = 0; i < bars.length; i++) {
+      if (i % 4 === 0 && (root.performance.now() - slice >= 2 || busy())) {
+        do {
+          await new Promise(resolve => root.setTimeout(resolve, busy() ? 60 : 0));
+          if (signal.aborted) return;
+        } while (busy());
+        slice = root.performance.now();
+      }
+      const end = Math.floor((i + 1) * left.length / bars.length);
+      let energy = 0, peakL = 0, peakR = 0;
+      for (let j = start; j < end; j++) {
+        const a = left[j], b = right[j];
+        peakL = Math.max(peakL, Math.abs(a));
+        peakR = Math.max(peakR, Math.abs(b));
+        energy += a * a + b * b;
+      }
+      const rms = Math.sqrt(energy / (2 * (end - start)));
+      bars[i] = 0.25 * Math.max(peakL, peakR) + 0.75 * rms;
+      max = Math.max(max, bars[i]);
+      lMax = Math.max(lMax, peakL);
+      rMax = Math.max(rMax, peakR);
+      start = end;
+    }
+    for (let i = 0; i < bars.length; i++) bars[i] /= Math.max(0.05, max);
+    return { bars, samples: rMax > lMax ? right : left };
+  }
+
+  // Only the visible, playing preview can own an analysis or a drawing loop.
+  function studioWave(scale, card, audio) {
+    const motion = root.matchMedia("(prefers-reduced-motion: reduce)");
+    const canvas = scale.querySelector("canvas");
+    const paths = scale.querySelectorAll("path");
+    const head = scale.querySelector("i");
+    // Keep timing independent of layout. ResizeObserver supplies the current
+    // seek width even across rotation, split view and opening the filters.
+    let seekWidth = 0;
+    if (root.ResizeObserver) {
+      new root.ResizeObserver(entries => {
+        seekWidth = entries[0]?.contentRect.width || 0;
+      }).observe(scale);
+    }
+    const levels = new Float32Array(waveColumns), trace = new Float32Array(1024);
+    let media, key, source, spectrum, ctx, frame = 0, lastDraw = 0;
+    let visible = !root.IntersectionObserver, pageOpen = true;
+    let request, attempted = false, wave, pending;
+    const busy = () => root.studioWaveBusy?.() ||
+      card.matches(".is-dragging,.is-gliding,.is-swipe-awaiting,.is-returning");
+
+    function analyze() {
+      if (attempted || request || wave || pending || media.mediaKeys || media.srcObject ||
+          !readablePreview(source) || media.duration < 1 || media.duration > 90) return;
+      attempted = true;
+      const job = request = new root.AbortController();
+      const timer = root.setTimeout(() => job.abort(), 8500);
+      readWave(source, media.duration, job.signal, busy).then(result => {
+        // An in-flight decode cannot be canceled. Ignore it after any handoff,
+        // including A -> B -> A. Only an idle paint may change the SVGs.
+        if (job === request && !job.signal.aborted) pending = result;
+      }).catch(() => {
+        // A blocked, partial or undecodable preview still plays natively.
+      }).finally(() => {
+        root.clearTimeout(timer);
+        job.abort();
+        if (job === request) request = null;
+      });
+    }
+
+    function showOverview() {
+      wave = pending;
+      pending = null;
+      let shape = "";
+      for (let i = 0; i < waveColumns; i++) {
+        const h = Math.round(wave.bars[i] * 40);
+        shape += "M" + (2 + 4 * i) + " " + (44 - h) + "v" + (2 * h);
+      }
+      for (const path of paths) path.setAttribute("d", shape);
+      scale.style.removeProperty("background");
+    }
+
+    function paint(time) {
+      const position = Math.min(1, time / media.duration);
+      const cursor = position * waveColumns;
+      let sampled = false;
+      if (spectrum) {
+        try { sampled = spectrum.sample(levels, trace); }
+        catch (_) { spectrum.release(); spectrum = null; }
+      }
+      if (!sampled && !attempted && !wave && !pending) analyze();
+      if (pending) showOverview();
+      const mode = sampled ? "spectrum" : wave ? "envelope" : "clock";
+      const samples = sampled ? trace : wave?.samples;
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      // The seek control already owns two identical, clipped SVGs for a
+      // decoded recording. Only a live spectrum needs new bars every tick.
+      if (sampled) {
+        let previousColor;
+        for (let i = 0; i < waveColumns; i++) {
+          const h = Math.round(80 * levels[i]);
+          const color = i < cursor ? "#c45140" : "#55545e";
+          if (color !== previousColor) ctx.fillStyle = previousColor = color;
+          ctx.fillRect(i * 8 + 1, 88 - h, 5.5, 2 * h);
+        }
+      }
+      if (samples) {
+        // A 34 ms window of the recording at the native playhead. No
+        // synthesized beat, style-based heights or motion during silence.
+        const from = sampled ? samples.length - 544 : Math.floor(position * samples.length) - 272;
+        // Bound work to one span per display column. Retain both extrema
+        // rather than discarding transients when two samples share a pixel.
+        ctx.fillStyle = "#ff9973";
+        let last = samples[from] || 0;
+        for (let i = 0; i < 544; i += 2) {
+          const a = samples[from + i] || 0, b = samples[from + i + 1] || 0;
+          const top = Math.round(82 * Math.max(last, a, b));
+          const bottom = Math.round(82 * Math.min(last, a, b));
+          ctx.fillRect(i * 2, 86 - top, 4, 4 + top - bottom);
+          last = b;
+        }
+      } else {
+        // No access to samples. Show only elapsed time, never fake audio.
+        ctx.fillStyle = "#ff654b";
+        ctx.fillRect(0, 85, position * canvas.width, 6);
+      }
+      if (scale.dataset.waveMode !== mode) scale.dataset.waveMode = mode;
+      if (seekWidth) {
+        if (head.style.left !== "0px") head.style.left = "0px";
+        head.style.transform = "translateX(" + (position * seekWidth).toFixed(2) + "px)";
+      } else {
+        head.style.removeProperty("transform");
+        head.style.left = (position * 100).toFixed(2) + "%";
+      }
+    }
+
+    function stop() {
+      if (frame) root.cancelAnimationFrame(frame);
+      frame = 0;
+      lastDraw = 0;
+      if (request) {
+        request.abort();
+        request = null;
+        attempted = false;
+      }
+      spectrum?.release();
+      spectrum = null;
+      if (scale.dataset.waveMode) {
+        delete scale.dataset.waveMode;
+        head.style.removeProperty("left");
+        head.style.removeProperty("transform");
+      }
+    }
+    function playing() {
+      return media && visible && pageOpen && !doc.hidden && !motion.matches &&
+        !media.paused && !media.ended && !media.seeking && !media.error && media.readyState >= 3 &&
+        media.dataset.previewTrackKey === key && media.currentSrc === source && media === audio();
+    }
+    function tick(now) {
+      // WebKit can synchronize with the media process even for getters.
+      // Never query it on skipped frames or while the sleeve is in motion.
+      if (now - lastDraw >= 32 && !busy()) {
+        if (!playing()) { stop(); return; }
+        try {
+          if (!lastDraw) spectrum = previewSpectrum(media);
+          lastDraw = now;
+          paint(media.currentTime);
+        } catch (_) {
+          // A detached stream or a lost canvas must leave the native seek usable.
+          stop();
+          ctx = null;
+          return;
+        }
+      }
+      frame = root.requestAnimationFrame(tick);
+    }
+    function sync() {
+      if (media && visible && pageOpen && !doc.hidden && !motion.matches && busy()) {
+        if (!frame) frame = root.requestAnimationFrame(() => { frame = 0; sync(); });
+        return;
+      }
+      if (!playing()) { stop(); return; }
+      if (frame) return;
+      if (ctx === undefined) {
+        try { ctx = canvas.getContext("2d"); } catch (_) { ctx = null; }
+      }
+      if (ctx) frame = root.requestAnimationFrame(tick);
+    }
+    if (root.IntersectionObserver) {
+      new root.IntersectionObserver(entries => {
+        visible = entries[entries.length - 1].isIntersecting;
+        sync();
+      }).observe(scale);
+    }
+    motion.addEventListener?.("change", sync);
+    doc.addEventListener("visibilitychange", sync);
+    root.addEventListener("pagehide", () => { pageOpen = false; stop(); });
+    root.addEventListener("pageshow", () => { pageOpen = true; sync(); });
+    return function update(player, id, prime = false) {
+      const src = player?.currentSrc;
+      if (media !== player || key !== id || src !== source) {
+        stop();
+        key = id;
+        media = player;
+        source = src;
+        attempted = false;
+        pending = null;
+        if (wave) {
+          wave = null;
+          for (const path of paths) path.removeAttribute("d");
+        }
+        scale.style.background = waveRuler;
+      }
+      // Safari has no captureStream. Start just the low-priority transfer
+      // on confirmed playback. readWave waits for motion to end before it
+      // reads the body or decodes it. The pending clock owns the first paint.
+      if (prime) {
+        if (playing()) analyze();
+        return;
+      }
+      sync();
+    };
+  }
+
   // Estúdio is a view over the current player. The transport never creates an
   // audio object or claims playback, and the existing gesture surface stays intact.
   let studio;
@@ -214,16 +561,9 @@
     const equalizer = navIcon("volume");
     const wave = doc.createElement("div");
     wave.className = "studio-wave";
-    // Decorative scale only. Position, elapsed time and duration come from the
-    // promoted media element. No cross-origin audio analysis or animation loop.
-    let bars = "";
-    for (let i = 0; i < 136; i++) {
-      const height = Math.round(5 + (0.5 + 0.5 * Math.sin(i * i * 13.13 + i)) *
-        (14 + 16 * Math.sin(i * 0.18) ** 2 + 6 * Math.cos(i * 0.8)));
-      bars += "M" + (1 + 4 * i) + " " + (44 - height) + "v" + (2 * height);
-    }
-    const scale = '<svg viewBox="0 0 544 88" preserveAspectRatio="none" aria-hidden="true"><path stroke="currentColor" stroke-width="2.6" d="' + bars + '"/></svg>';
+    const scale = '<svg viewBox="0 0 544 88" preserveAspectRatio="none" aria-hidden="true"><path stroke="currentColor" stroke-width="2.6"/></svg>';
     wave.innerHTML = '<div class="studio-scale">' + scale + scale +
+      '<canvas width="1088" height="176" aria-hidden="true"></canvas>' +
       '<i></i><input class="studio-seek" type="range" min="0" max="1" step="0.1" value="0" disabled /></div>' +
       '<div class="studio-clock" aria-hidden="true"><span>00:00</span><b></b><span>--:--</span></div>';
     const seek = wave.querySelector("input");
@@ -273,17 +613,50 @@
     }
     new root.MutationObserver(syncShortcuts).observe(card, { attributeFilter: ["aria-describedby"] });
     const audio = () => doc.getElementById("trackPreview");
+    const updateWave = studioWave(wave.firstElementChild, card, audio);
     const time = n => String(Math.floor(n / 60)).padStart(2, "0") + ":" + String(Math.floor(n % 60)).padStart(2, "0");
     const label = (el, value) => { if (el.textContent !== value) el.textContent = value; };
     let live = false, words, currentKey, lastPosition = "";
+    let pendingClock = 0, clockKey;
     function draw(event) {
       if (!live) return;
-      const media = audio();
-      if (event && event.target !== media) return;
+      if (event && event.target !== audio()) return;
+      // Several events can arrive together as preloaded players swap roles.
+      // Reset the outgoing clock once, then sample only the final player
+      // after the handoff. Never hold on to the media from an old event.
+      const moving = root.studioWaveBusy?.() || card.matches(".is-dragging,.is-returning");
+      if (moving) {
+        if (!pendingClock) pendingClock = root.requestAnimationFrame(() => { pendingClock = 0; draw(); });
+        if (clockKey === currentKey) {
+          if (event?.type === "playing" && currentKey && event.target.dataset.previewTrackKey === currentKey &&
+              preview.dataset.directAudio === "true" && !event.target.captureStream && !event.target.mozCaptureStream) {
+            // Touch playback follows the glide. Desktop play() runs inside
+            // pointerup, so let Safari present the new sleeve before the
+            // extra media reads and CORS request. Recheck after the yield.
+            if (doc.documentElement.classList.contains("ios-swipe-surface")) {
+              updateWave(event.target, currentKey, true);
+            } else {
+              const owner = event.target, key = currentKey;
+              root.requestAnimationFrame(() => root.setTimeout(() => {
+                if (live && !doc.hidden && key === currentKey && owner === audio() &&
+                    owner.dataset.previewTrackKey === key && preview.dataset.directAudio === "true" &&
+                    !card.matches(".is-dragging,.is-returning")) updateWave(owner, key, true);
+              }, 36));
+            }
+          }
+          return;
+        }
+      } else if (pendingClock) {
+        root.cancelAnimationFrame(pendingClock);
+        pendingClock = 0;
+      }
+      clockKey = currentKey;
+      const media = moving ? null : audio();
       const duration = media?.duration;
       const ready = Number.isFinite(duration) && duration > 0 && media.readyState >= 1 &&
         !media.error && media.dataset.previewTrackKey === currentKey;
       const position = ready ? Math.min(media.currentTime, duration) : 0;
+      updateWave(ready && preview.dataset.directAudio === "true" ? media : null, currentKey);
       const disabled = !ready;
       if (seek.disabled !== disabled) seek.disabled = disabled;
       if (ready && Number(seek.max) !== duration) seek.max = String(duration);
@@ -309,16 +682,18 @@
       actions.classList.toggle("studio-no-play", !showButton);
       actions.classList.toggle("studio-direct", available && direct);
       transport(available && direct && showButton);
-      native.hidden = !direct;
+      if (native.hidden !== !direct) native.hidden = !direct;
       label(state, showButton && mode === "playing" ? words.playing : showButton && mode === "loading" ? words.loading : words.current);
-      if (showButton && direct && mode === "playing") play.setAttribute("aria-label", words.pause);
-      else play.removeAttribute("aria-label");
-      play.title = play.getAttribute("aria-label") || play.textContent;
+      const pause = showButton && direct && mode === "playing";
+      if (pause && play.getAttribute("aria-label") !== words.pause) play.setAttribute("aria-label", words.pause);
+      if (!pause && play.hasAttribute("aria-label")) play.removeAttribute("aria-label");
+      const title = pause ? words.pause : play.textContent;
+      if (play.title !== title) play.title = title;
       draw();
     }
     // Preloaded audio elements exchange roles. Observe the panel once, in
     // capture phase, and ignore events from standby or retired recordings.
-    for (const name of ["timeupdate", "loadedmetadata", "durationchange", "emptied", "seeking", "playing", "error"]) {
+    for (const name of ["timeupdate", "loadedmetadata", "durationchange", "emptied", "seeking", "seeked", "playing", "waiting", "pause", "ended", "error"]) {
       preview.addEventListener(name, draw, true);
     }
     seek.addEventListener("input", () => {
@@ -396,6 +771,10 @@
           transport(false);
           native.remove();
           tools.remove();
+          if (pendingClock) root.cancelAnimationFrame(pendingClock);
+          pendingClock = 0;
+          clockKey = undefined;
+          updateWave(null, null);
           wave.remove();
           strip.remove();
           card.removeAttribute("aria-keyshortcuts");
@@ -545,7 +924,7 @@
     mounted = true;
     doc.documentElement.classList.add("sonic-web-refresh");
     if (root.CSS?.supports?.("-webkit-touch-callout", "none")) doc.documentElement.classList.add("ios-swipe-surface");
-    doc.documentElement.dataset.webVisualVersion = "20261220studio53c";
+    doc.documentElement.dataset.webVisualVersion = "20261220palette58";
     const actions = hero.querySelector(".hero-actions");
     hero.insertBefore(nav, actions || null);
     const volumeControl = doc.getElementById("audioVolumeControl");

@@ -149,7 +149,8 @@
       if (status) status.textContent = failed ? text.failed : count ? text.count(count, total) : text.empty;
       const clear = doc.getElementById("discoverGenreClear");
       if (clear) { clear.textContent = text.clear; clear.setAttribute("aria-label", text.clear); clear.hidden = !query; }
-      const selectedOption = Array.from(select.options).find(option => option.value && option.value === select.value);
+      const selectedValue = select.value;
+      const selectedOption = selectedValue ? select.options[select.selectedIndex] : null;
       selected.hidden = !selectedOption;
       selected.textContent = selectedOption ? text.selected(selectedOption.textContent.trim()) : "";
       const busy = pending || Boolean(adapter.busy?.());
@@ -158,10 +159,13 @@
         // Only decorate text-only nodes, leaving loaded and failed photos alone.
         const style = button.dataset.style || button.dataset.discoverStyle;
         if (!button.firstElementChild) root.SonicStyleArt?.attach?.(button, style);
-        attribute(button, "aria-pressed", style === select.value);
+        attribute(button, "aria-pressed", style === selectedValue);
         attribute(button, "aria-disabled", busy);
       }
       attribute(picker, "aria-busy", busy);
+      // The list is now in sync. Do not render all buttons a second time
+      // in response to our own aria-pressed/disabled changes.
+      observer.takeRecords?.();
     }
     function schedule() {
       if (scheduled || destroyed) return;

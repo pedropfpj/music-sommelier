@@ -43,8 +43,8 @@ for (const [group, ids] of expected) {
 }
 
 // Verify the RIFF size and actual image dimensions, including extended WebP.
-function checkImage(bytes, file) {
-  assert(bytes.length >= 256 && bytes.length <= 512 * 1024, file + ' unexpected bytes: ' + bytes.length);
+function checkImage(bytes, file, maxBytes = 512 * 1024) {
+  assert(bytes.length >= 256 && bytes.length <= maxBytes, file + ' unexpected bytes: ' + bytes.length);
   assert.equal(bytes.toString('latin1', 0, 4), 'RIFF', file);
   assert.equal(bytes.readUInt32LE(4), bytes.length - 8, file + ' truncated RIFF');
   assert.equal(bytes.toString('latin1', 8, 12), 'WEBP', file);
@@ -71,6 +71,7 @@ function checkImage(bytes, file) {
   }
   assert(width >= 64 && width <= 2048 && height >= 64 && height <= 2048,
     file + ' invalid WebP dimensions: ' + width + 'x' + height);
+  return { width, height };
 }
 
 const seen = new Map();
@@ -91,4 +92,20 @@ for (const variant of ['photo', 'ink']) {
   }
 }
 assert.equal(seen.size, EXPECTED_WEB_STYLE_IDS.length * 2);
+// The shipped thumbnail coordinates must describe the exact roster and file.
+const manifest = JSON.parse(script.match(/^  const thumbnails = (.+);$/m)?.[1] || 'null');
+assert(manifest, 'Missing web style thumbnail manifest');
+const ids = manifest.ids.split(' ');
+assert.deepEqual(ids, [...expected.values()].flat().sort(), 'Run node scripts/build-web-style-thumbnails.mjs');
+assert.match(manifest.url, /^web-style-art\/v1\/ink-thumbnails-[a-f0-9]{12}\.webp$/);
+const atlas = await readFile(new URL(manifest.url, root));
+assert(manifest.url.endsWith(createHash('sha256').update(atlas).digest('hex').slice(0, 12) + '.webp'));
+assert.equal(manifest.stride - manifest.gutter * 2, 44, 'Thumbnail size must match the picker');
+const cell = manifest.stride * manifest.scale;
+assert.deepEqual(checkImage(atlas, manifest.url, 800 * 1024), {
+  width: cell * manifest.columns,
+  height: cell * Math.ceil(ids.length / manifest.columns)
+});
+assert(atlas.length < sizes.ink / 5, 'Keep the gallery significantly smaller than the full illustrations');
+sizes.thumbnails = atlas.length;
 console.log('PASS web style art', { groups: expected.size, styles: EXPECTED_WEB_STYLE_IDS.length, uniqueImages: seen.size, bytes: sizes });

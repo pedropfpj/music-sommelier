@@ -285,3 +285,319 @@ test("Studio warms both outcomes without native controls and honors a browser-co
     assert.equal(mounted[1].controls, mode === "request");
   }
 });
+
+test("artist hints share one lookup pass, preserve eligibility and skip the catalog on cache hits", () => {
+  const c = setup();
+  const artists = Array.from({ length: 18 }, (_, i) => ({ name: "Artist " + i, style: "house" }));
+  c.discoveryCatalog = artists;
+  c.catalog = artists.flatMap(({ name }) => ["house", "deep", "rock", "hidden"].map(style =>
+    ({ artist: name, song: style, style })));
+  c.recentArtistSignals = new Map([
+    [1, { artist: "Artist 2", releaseDate: "2020-01-01" }],
+    [2, { artist: "ARTIST 2", releaseDate: "2022-01-01" }]
+  ]);
+  c.familyOf = style => style === "rock" ? "rock" : "house";
+  c.isTrackEligibleForRecommendation = track => track.style !== "hidden";
+  c.hasReliableBpmForTrack = c.isTrustedCuratedCatalogTrack = () => true;
+  c.trackHasPlayablePreviewExperience = track => track.style === "deep";
+  c.recommendationTrackKey = track => track.artist + track.song;
+  const seen = new Map();
+  let visits = 0;
+  const key = c.artistMatchKey;
+  c.artistMatchKey = name => { visits++; return key(name); };
+  c.discoveryArtistScore = (artist, prefs, known, main, batch) => {
+    const stats = c.discoveryArtistCatalogStats(artist, batch);
+    seen.set(artist.name, stats);
+    return stats.tracks;
+  };
+  const pick = () => c.pickDiscovery({ style: "house" }, new Set(), "");
+  pick();
+  assert.equal(seen.size, artists.length);
+  assert.ok(visits < c.catalog.length * 3, "must not scan the catalog per artist");
+  assert.equal(seen.get("Artist 2").tracks, 2);
+  assert.equal(seen.get("Artist 2").previewTracks, 1);
+  assert.equal(seen.get("Artist 2").recentSignal, c.parseReleaseDateSafe("2022-01-01").getTime());
+  const first = seen.get("Artist 2");
+  visits = 0;
+  pick();
+  assert.equal(seen.get("Artist 2"), first);
+  assert.ok(visits < c.catalog.length);
+  c.catalog.push({ artist: "Artist 2", song: "New", style: "house" });
+  pick();
+  assert.equal(seen.get("Artist 2").tracks, 3);
+});
+
+test("ready swipe updates yield in order, including after a failed secondary renderer", () => {
+  const c = setup(), timers = [], idle = [], calls = [];
+  c.schedulePostBootIdleTask = (cb, { delayMs } = {}) => (delayMs === 260 ? timers : idle).push(cb);
+  c.swipePreviewStarting = () => false;
+  c.swipeDragState = {};
+  for (let i = 0; i < 3; i++) c.scheduleSwipeUiUpdate(() => {
+    calls.push(i);
+    if (i === 1) throw new Error("detached panel");
+  });
+  timers.forEach(cb => cb());
+  assert.equal(idle.length, 1);
+  idle.shift()();
+  assert.deepEqual(calls, []);
+  c.swipeDragState = null;
+  idle.shift()();
+  assert.deepEqual(calls, [0]);
+  assert.throws(idle.shift(), /detached panel/);
+  idle.shift()();
+  assert.deepEqual(calls, [0, 1, 2]);
+  assert.equal(idle.length, 0);
+});
+
+test("only detached, retired covers can be recycled and late cleanup cannot steal a live sleeve", () => {
+  const c = setup();
+  let allocations = 0, draws = 0;
+  const ctx = { drawImage(image, x, y, w, h) {
+    assert.equal(this.globalCompositeOperation, "copy");
+    assert.equal(image, c.topSwipeImage);
+    assert.deepEqual([x, y, w, h], [0, 0, 600, 600]);
+    draws++;
+  } };
+  c.document.createElement = tag => {
+    assert.equal(tag, "canvas");
+    allocations++;
+    return { isConnected: false, remove() {}, getContext: () => ctx };
+  };
+  const prepare = token => {
+    const url = "cover" + token;
+    c.topSwipeImage = { complete: true, naturalWidth: 600, naturalHeight: 600, dataset: { artworkToken: String(token) }, getAttribute: () => url };
+    c.topSwipeArtworkRequestToken = token;
+    c.currentRecommendation = { song: "recording" + token };
+    c.topSwipeArtworkRequest = { status: "loaded", token, url, track: c.currentRecommendation };
+    return c.prepareSwipeExitArtwork(c.topSwipeArtworkRequest);
+  };
+  const retire = surface => {
+    const ghost = { surface, node: { remove() {}, contains: node => node === surface } };
+    c.swipeVisualGhosts.add(ghost);
+    c.removeSwipeVisualGhost(ghost);
+    return ghost;
+  };
+  const first = prepare(1);
+  retire(first);
+  assert.equal(c.spareSwipeSurface, null);
+  const second = prepare(2);
+  assert.notEqual(second, first);
+  const stale = retire(first);
+  const third = prepare(3);
+  assert.equal(third, first);
+  third.isConnected = true;
+  c.removeSwipeVisualGhost(stale);
+  retire(third);
+  assert.equal(c.spareSwipeSurface, null);
+  assert.equal(allocations, 2);
+  assert.equal(draws, 3);
+});
+
+test("live swipe warms two leading previews first, never resumes a superseded forecast", () => {
+  for (const action of ["finish", "new-player", "new-vote", "new-session", "new-ticket", "hidden", "during-reserve", "before-mount"]) {
+    const c = setup(), jobs = [], staged = [];
+    c.refreshGlobalDiscoveryExposure = () => {};
+    c.currentActiveAppTabName = () => "discover";
+    c.trackPreview = { ownerDocument: c.document };
+    c.stageSwipePlayers = batch => staged.push(batch.length);
+    c.Audio = class { addEventListener() {} load() {} };
+    c.window.requestAnimationFrame = () => {};
+    c.schedulePostBootIdleTask = fn => jobs.push(fn);
+    const tracks = c.catalog.filter(c.trackHasAutomaticDiscoveryPreview).slice(0, 5);
+    c.currentRecommendation = tracks[4];
+    c.prewarmPlaybackCandidates(tracks.slice(0, 4), { stageControls: true });
+    assert.equal(jobs.length, 1);
+    assert.equal(c.prioritySwipeAudioKeys.size, 4);
+    assert.equal(c.prewarmedSwipeAudioByTrack.size, 2);
+    assert.deepEqual([...c.prewarmedSwipeAudioByTrack.keys()], Array.from(tracks.slice(0, 2), t => c.recommendationTrackKey(t)));
+    if (action === "new-player") c.trackPreview = {};
+    if (action === "new-vote") c.currentRecommendation = tracks[0];
+    if (action === "new-session") c.recommendationSessionGeneration++;
+    if (action === "new-ticket") c.swipeControlMountTicket++;
+    if (action === "hidden") c.document.hidden = true;
+    jobs.shift()();
+    const continued = ["finish", "during-reserve", "before-mount"].includes(action);
+    assert.equal(c.prewarmedSwipeAudioByTrack.size, continued ? 3 : 2);
+    assert.deepEqual(staged, []);
+    if (continued) {
+      if (action === "during-reserve") c.currentRecommendation = tracks[1];
+      jobs.shift()();
+      assert.equal(c.prewarmedSwipeAudioByTrack.size, action === "during-reserve" ? 3 : 4);
+      assert.deepEqual(staged, []);
+      if (action === "before-mount") c.swipeControlMountTicket++;
+      if (action !== "during-reserve") jobs.shift()();
+    }
+    assert.equal(jobs.length, 0);
+    assert.deepEqual(staged, action === "finish" ? [4] : []);
+  }
+});
+
+test("long drag retains the latest 64 samples and a pause restarts its 120 ms window", () => {
+  const c = setup(), state = { locked: true, startedAt: 0, dx: 0 };
+  for (let i = 1; i <= 95; i++) {
+    c.updateSwipePointerIntent(state, i, i);
+    state.dx = i;
+  }
+  assert.equal(state.motionSamples.length, 64);
+  assert.equal(state.motionSamples[0].dx, 32);
+  assert.equal(c.swipePointerReleaseVelocity(state), 1);
+  c.updateSwipePointerIntent(state, 96, 215);
+  assert.equal(state.motionSamples[0].dx, 95);
+  c.updateSwipePointerIntent(state, 75, 600);
+  assert.equal(state.motionSamples.length, 2);
+  assert.equal(c.swipePointerReleaseVelocity(state), 0);
+  assert.ok(state.suppressFlick);
+});
+
+test("a retired decoder waits for idle and cannot clear a reclaimed player", async () => {
+  for (const reclaim of [false, true]) {
+    const c = setup(), jobs = [], calls = [];
+    c.queueMicrotask = queueMicrotask;
+    c.schedulePostBootIdleTask = fn => jobs.push(fn);
+    const old = c.trackPreview = { dataset: {}, isConnected: false, paused: false, networkState: 2,
+      hasAttribute: () => false, querySelector: () => null, removeAttribute() {},
+      pause: () => calls.push("pause"), load: () => calls.push("load") };
+    c.resetTrackPreviewElement(old, true);
+    c.trackPreview = {};
+    await Promise.resolve();
+    assert.deepEqual(calls, ["pause"]);
+    if (reclaim) c.trackPreview = old;
+    jobs.shift()();
+    assert.deepEqual(calls, reclaim ? ["pause"] : ["pause", "load"]);
+  }
+});
+
+test("detail renderers share the vote queue and yield to a new gesture between groups", async () => {
+  const c = setup(), jobs = [], calls = [];
+  c.currentRecommendation = { artist: "One", song: "First", style: "house" };
+  c.schedulePostBootIdleTask = fn => jobs.push(fn);
+  c.swipePreviewStarting = () => false;
+  c.swipeAnimationCompletions = () => [];
+  c.hydrateTrackCoverArt = c.hydrateSpotifyLinkForTrack = c.loadSocialComments = () => {};
+  c.socialCommentsState = {};
+  c.renderRecordingDetails = () => calls.push("recording");
+  c.renderRecommendationWhy = () => calls.push("why");
+  c.renderTrackCardSignals = () => calls.push("signals");
+  c.scheduleRecommendationDetailRender(c.currentRecommendation, {}, true, {});
+  await new Promise(resolve => setImmediate(resolve));
+  const details = jobs.shift();
+  c.scheduleSwipeUiUpdate(() => calls.push("vote"));
+  jobs.shift()();
+  details();
+  assert.deepEqual(calls, []);
+  jobs.shift()();
+  assert.deepEqual(calls, ["vote"]);
+  jobs.shift()();
+  assert.deepEqual(calls, ["vote", "recording"]);
+  c.swipeDragState = {};
+  jobs.shift()();
+  assert.equal(calls.length, 2);
+  c.swipeDragState = null;
+  jobs.shift()();
+  assert.deepEqual(calls, ["vote", "recording", "why", "signals"]);
+  c.currentRecommendation = null;
+  jobs.shift()();
+  assert.equal(jobs.length, 0);
+});
+
+test("a swipe reaction schedules five voices against one gain update and one audio clock", () => {
+  for (const kind of ["like", "dislike"]) {
+    const c = setup(), voices = [];
+    let gains = 0, reads = 0;
+    c.audioEnabled = c.audioUnlocked = true;
+    c.audioUnavailable = false;
+    c.audioFxGain = {};
+    c.audioContext = { get currentTime() { reads++; return 0; } };
+    c.ensureAudioReady = () => { gains++; return true; };
+    c.duckIntroAmbientForFx = () => {};
+    c.spawnUiTone = c.spawnUiTransient = ({when = 0}, time) => voices.push(time + when);
+    c.playUiSfx(kind);
+    assert.deepEqual(voices, kind === "like" ? [0, 0, .06, .12, .03] : [0, 0, .05, .11, .04]);
+    assert.equal(reads, 1);
+    assert.equal(gains, 1);
+    c.audioEnabled = false;
+    c.playUiSfx(kind);
+    assert.equal(voices.length, 5);
+    assert.equal(gains, 1);
+  }
+});
+
+test("a late animation completion cannot restart a superseded deck", async () => {
+  const c = setup(), jobs = [];
+  let complete;
+  c.currentActiveAppTabName = () => "discover";
+  c.window.requestAnimationFrame = () => {};
+  c.window.setTimeout = fn => jobs.push(fn);
+  c.currentRecommendation = c.catalog[0];
+  c.preparedSwipePreferences = () => ({ style: "techno" });
+  c.swipeVisualGhosts.add({ animation: { finished: new Promise(resolve => { complete = resolve; }) } });
+  c.schedulePreparedSwipeDeck();
+  jobs.shift()();
+  assert.equal(jobs.length, 0);
+  c.preparedSwipeJob = null;
+  complete();
+  await new Promise(resolve => setImmediate(resolve));
+  assert.equal(jobs.length, 0);
+});
+
+test("a background rail yields between groups and never publishes a superseded vote", () => {
+  for (const supersede of [false, true]) {
+    const c = setup(), jobs = [], scored = [], rendered = [];
+    const anchor = c.catalog[0];
+    const candidates = Array.from({ length: 12 }, (_, i) => ({ artist: "Person " + i, song: "Song " + i }));
+    c.window.requestAnimationFrame = () => {};
+    c.currentRecommendation = anchor;
+    c.lastPrefs = { style: "techno" };
+    c.preparedSwipePreferences = () => c.lastPrefs;
+    c.preparedSwipeTracks = candidates;
+    c.preparedSwipeContext = c.recommendationSessionGeneration + "|" + c.recommendationContextKey(c.lastPrefs);
+    c.swipePreviewStarting = () => false;
+    c.schedulePostBootIdleTask = f => jobs.push(f);
+    c.styleScopedEligibleTracks = (_, rows) => rows;
+    c.buildGlobalArtistExclusionSet = () => new Set();
+    c.recommendationScore = track => scored.push(track);
+    c.renderSuggestionQueue = () => rendered.push(c.suggestionQueueTracks);
+    c.prewarmSuggestionQueue = () => {};
+    c.buildSuggestionQueueFromPrefs = (_, current, rows, scores) => {
+      assert.equal(current, anchor);
+      assert.equal(scores.size, 12);
+      return [anchor, ...rows];
+    };
+    c.swipeUiJobs.push(() => {});
+    c.scheduleSuggestionQueueRefresh(c.lastPrefs, anchor);
+    jobs.shift()();
+    assert.equal(scored.length, 0, "Do not stack ranking on top of pending details");
+    assert.equal(c.swipeUiJobs.length, 2);
+    c.drainSwipeUiJobs();
+    jobs.shift()();
+    assert(scored.length > 0 && scored.length <= 4);
+    assert.equal(rendered.length, 0);
+    if (supersede) c.currentRecommendation = candidates[0];
+    for (let i = 0; i < 16 && jobs.length; i++) jobs.shift()();
+    assert.equal(rendered.length, supersede ? 0 : 1);
+    assert.equal(jobs.length, 0);
+    if (!supersede) assert.deepEqual(scored, candidates);
+  }
+});
+
+test("library replay prepares the next swipe without counting a new discovery", async () => {
+  const c = setup(), track = c.catalog[0];
+  const calls = [];
+  c.currentRecommendation = null;
+  c.prepareExplicitPreviewAudio = c.stopAllActivePlayback = c.setActiveAppTab = () => {};
+  c.sessionProfileKey = () => "local";
+  c.currentActiveAppTabName = () => "discover";
+  c.resolveCatalogReplayTrack = async () => track;
+  c.prepareCatalogReplayTrack = () => track;
+  c.restoreRecommendationSurfaceSnapshot = snapshot => { c.currentRecommendation = snapshot.track; };
+  c.registerRecommendationDelivery = () => calls.push("delivery");
+  c.setLibraryReplayStatus = state => calls.push(state);
+  c.schedulePreparedSwipeDeck = options => {
+    assert.equal(c.currentRecommendation, track);
+    calls.push(options.allowRefill);
+  };
+  c.trackRecommendationEvent = () => {};
+  c.discoveryExperienceCopy = () => ({ opening: "Loading", play: "Play" });
+  await c.openSavedLibraryTrack({ key: c.recommendationTrackKey(track) }, {});
+  assert.deepEqual(calls, ["loading", false, "ready"]);
+});

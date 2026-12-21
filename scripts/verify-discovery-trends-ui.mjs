@@ -71,9 +71,7 @@ function testPreviewAudio() {
   audio.writeUInt16LE(16, 34);
   audio.write("data", 36);
   audio.writeUInt32LE(dataSize, 40);
-  for (let sample = 0; sample < dataSize / 2; sample++) {
-    audio.writeInt16LE(Math.round(700 * Math.sin(2 * Math.PI * 440 * sample / sampleRate)), 44 + 2 * sample);
-  }
+  // Zero-filled PCM exercises the media clock and mute state silently.
   return audio;
 }
 
@@ -142,6 +140,8 @@ async function boot(page, baseUrl) {
   const essential = page.locator("#privacyEssentialBtn");
   if (await essential.isVisible()) await essential.click();
   await page.locator(section).waitFor();
+  // Guests should not need to scroll to start a cold request.
+  await page.waitForFunction(() => document.querySelector("[data-trends-results]")?.getAttribute("aria-busy") === "false");
   await page.locator(section).scrollIntoViewIfNeeded();
 }
 
@@ -327,6 +327,7 @@ try {
   const starterPeriod = await page.locator(`${section} [data-trends-period][aria-pressed="true"]`).getAttribute("data-trends-period");
   assert.ok(periods.includes(starterPeriod));
   await checkTrack(page, starterPeriod);
+  assert.equal(requests.length, 1, "Scrolling to a fresh chart must not fetch it twice");
 
   const [slow, fast] = periods.filter(period => period !== starterPeriod);
   pendingPeriod = slow;

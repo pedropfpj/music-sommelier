@@ -64,6 +64,9 @@ html[data-web-audience="true"] #appContent #webStylePicker :is(summary,button[da
   display: block; flex: none; width: 44px; height: 44px; border-radius: 8px; object-fit: cover;
   background-color: var(--picker-paper); pointer-events: none; user-select: none;
 }
+html[data-web-audience="true"] #appContent #webStylePicker button[data-web-picker-style] > img.sonic-style-photo[srcset]:not([hidden]) {
+  object-fit: none;
+}
 html[data-web-audience="true"] #appContent #webStylePicker .web-style-picker__group > summary > img.sonic-style-photo {
   width: 66px; height: 56px; border-radius: 11px;
 }

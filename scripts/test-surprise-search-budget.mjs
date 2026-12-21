@@ -32,6 +32,7 @@ function harness(tracks = []) {
     buildGlobalTrackExclusionSet: () => ({ keys: new Set(), titles: new Set() }),
     trackBlockedByKnownSignals: track => Boolean(track.seen),
     artistSetHasMatch: (set, artist) => set.has(artist),
+    reviewedCatalogArtistKeys: track => [track.artist],
     trackAllowedByTasteMaturity: () => true, trackAllowedForFriendlyFirstImpression: () => true,
     isTrackEligibleForRecommendation: () => true, hasReliableBpmForTrack: () => true,
     trackHasInstantPlaybackRoute: track => Boolean(track.ready),
@@ -44,7 +45,7 @@ function harness(tracks = []) {
     ensureStyleCoverageFast: async () => { hydration++; },
     waitForMainThreadBreath: async () => {}, t: key => key
   });
-  vm.runInContext(["waitForPromiseWithTimeout", "createSurpriseSearchBudget", "pickValidatedSurpriseTrack", "resolveEmergencySurpriseTrack"].map(extract).join("\n"), context);
+  vm.runInContext(["artistSetHasTrackMatch", "waitForPromiseWithTimeout", "createSurpriseSearchBudget", "pickValidatedSurpriseTrack", "resolveEmergencySurpriseTrack"].map(extract).join("\n"), context);
   return { context, stats: () => ({ now, lookups, hydration, timers: timers.size }) };
 }
 
@@ -76,7 +77,7 @@ assert.equal(switched.stats().timers, 0);
 
 let hide;
 const overlay = vm.createContext({
-  searchOverlayLocks: 1, searchProgressTimer: 0, searchProgressValue: 90,
+  searchOverlayLocks: 1, searchRevealTimer: null, searchProgressTimer: 0, searchProgressValue: 90,
   window: { clearInterval() {}, setTimeout: fn => { hide = fn; } },
   stopSearchAudioPulse() {}, setSearchProgress() {}, searchProgressFill: { style: {} },
   searchOverlay: { classList: { add() { throw new Error("New search must remain visible"); } } }

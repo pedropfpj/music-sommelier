@@ -24,6 +24,13 @@
   const known = new Set(Object.values(groups).flat());
   const imageURL = (edition, id) => "web-style-art/v1/" + edition + "/" + id + ".webp";
 
+  // Generated with node scripts/build-web-style-thumbnails.mjs. Keep a
+  // separate ID map so reordering families cannot shift any artwork.
+  const thumbnails = {"url":"web-style-art/v1/ink-thumbnails-fd6a7b9dba61.webp","columns":18,"stride":48,"gutter":2,"scale":2,"ids":"acid_techno acid_trance afro_house afrobeats alternative_hip_hop alternative_rock ambient ambient_dub ambient_house ambient_techno atmospheric_jungle balearic_trance ballroom_vogue_beats baltimore_club bass_house bassline batida bebop berlin_school big_beat big_room_house big_room_techno bleep_techno blues bossa_nova brazilian_funk breakbeat breakcore broken_techno brostep chicago_house chillout chillstep classic_rock classical coldwave complextro country crossbreed dancehall dark_ambient dark_experimental dark_progressive dark_psy darkstep darksynth darkwave deconstructed_club deep_house deep_techno detroit_techno disco_house downtempo dream_trance drum_and_bass drumfunk drumstep dub dub_techno dubstep ebm edm edm_trap electric_blues electro electro_house electroacoustic electronic_dance_pop euphoric_hardstyle eurodance experimental_bass extratone florida_breaks folk folk_rock footwork_juke forest_psy forro freeform french_house frenchcore full_on full_on_morning full_on_night funk_soul funky_house future_bass future_garage future_house futurepop gabber garage_house ghetto_house ghettotech glitch_hop goa_trance grunge halftime_bass hard_dance hard_rock hard_techno hard_trance hardcore hardgroove_techno hardstep hardstyle hardwave hi_nrg hi_tech hip_hop house hypnotic_techno idm indie_rock industrial_dance industrial_techno italo_disco jackin_house jazz jazz_vocal jersey_club jump_up jungle kosmische_musik kuduro_eletronico latin_house liquid_dnb lowercase mainstage_techno makina melodic_dubstep melodic_house melodic_techno metal microhouse microsound minimal_deep_tech minimal_techno minimal_wave mpb musique_concrete neo_soul neurofunk neurohop new_wave nu_skool_breaks organic_house outrun pagode peak_time_techno piano_house pop pop_punk post_dubstep post_punk progressive_edm progressive_house progressive_psy progressive_trance psy_comercial psybient psybreaks psychedelic_rock psycore psytrance punk ragga_jungle rap_brasileiro raw_techno rawstyle reggae reggaeton retrowave reverse_bass riddim rnb rock roots_reggae salsa samba sambass schranz sertanejo shangaan_electro shoegaze singeli ska slambient slap_house soul soul_jazz soulful_house space_ambient speedcore synthwave tech_house tech_trance techno techstep terrorcore thrash_metal trance_uplifting trap tribal_house tribal_techno trip_hop tropical_house twilight_psy uk_bass uk_garage uk_hardcore vocal_trance wave west_coast_hip_hop witch_house wonky"};
+  const slots = new Map(thumbnails.ids.split(" ").map((id, index) => [id, index]));
+  let atlasFailed = false;
+  const initiallyExpanded = root.matchMedia?.("(min-width: 761px)")?.matches;
+
   // Change the scene on each family's cover daily without changing the filter.
   function featured(id, today) {
     const styles = Object.prototype.hasOwnProperty.call(groups, id) && groups[id];
@@ -54,13 +61,21 @@
     img.dataset.art = src;
     img.alt = "";
     img.draggable = false;
-    img.loading = "lazy";
+    img.loading = isGroup || host.id === "dailySubgenre" ? "eager" : "lazy";
     img.decoding = "async";
-    img.fetchPriority = "low";
+    img.fetchPriority = host.id === "dailySubgenre" ? "auto" : "low";
+    const slot = host.dataset.webPickerStyle === style && !atlasFailed && "srcset" in img
+      ? slots.get(style) : undefined;
     img.addEventListener("error", () => {
       // Do not replace an official cover or re-insert a detached image.
       if (!img.parentNode) return;
-      if (img.getAttribute("src") === src) {
+      if (img.hasAttribute("srcset")) {
+        atlasFailed = true;
+        img.loading = "lazy";
+        img.removeAttribute("srcset");
+        img.style.removeProperty("object-position");
+        img.src = src;
+      } else if (img.getAttribute("src") === src) {
         img.src = imageURL(illustrated ? "photo" : "ink", style);
       } else {
         img.hidden = true;
@@ -68,7 +83,18 @@
     });
     current?.remove();
     host.prepend(img);
-    img.src = src;
+    if (slot === undefined) {
+      img.src = src;
+    } else {
+      // A single density candidate gives the same CSS crop at every DPR.
+      // No src here: a 1x candidate would load full-size art on desktops.
+      if (initiallyExpanded) img.loading = "eager";
+      const { columns, stride, gutter, url, scale } = thumbnails;
+      const x = slot % columns * stride + gutter;
+      const y = Math.floor(slot / columns) * stride + gutter;
+      img.style.objectPosition = `-${x}px -${y}px`;
+      img.srcset = `${url} ${scale}x`;
+    }
     return img;
   }
 

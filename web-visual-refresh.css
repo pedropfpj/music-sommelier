@@ -21,10 +21,13 @@
 }
 
 /* Estúdio • Web only. Shell dimensions include device insets. */
-html.sonic-web-refresh {
+html.sonic-web-refresh,
+#searchOverlay.studio-search {
   --studio-red: #ff654b;
   --studio-accent: #ff816b;
   --studio-ink: #faf8f3;
+}
+html.sonic-web-refresh {
   --studio-muted: #b0afb6;
   --studio-line: #ffffff20;
   --studio-surface: #1b1b1f;
@@ -1031,6 +1034,8 @@ html.sonic-web-refresh #appContent #dailyNewsPanel .daily-news-market {
   border-color: #45454a;
   color: var(--studio-ink);
 }
+/* Let radar links become clickable at their final position. */
+html.sonic-web-refresh #appContent #dailyNewsPanel { animation: none; }
 html.sonic-web-refresh #appContent #dailyNewsPanel .daily-news-market.br {
   background: #ff654b14;
   border-color: #ff816b5e;
@@ -1042,7 +1047,16 @@ html.sonic-web-refresh #appContent #swipeStartPanel:has(#topSwipeCard.is-empty) 
 html.sonic-web-refresh #appContent #swipeStartPanel:has(#topSwipeCard.is-empty) #swipeHeroKicker { color: var(--studio-accent); }
 html.sonic-web-refresh #appContent #swipeStartPanel #topSwipeCard.is-empty + .swipe-hero-actions #topSwipeSurpriseBtn {
   border-radius: 10px !important; background: var(--studio-red); color: #151110;
-  border: 1px solid #ff977e; box-shadow: 0 3px 0 #b13d29,inset 0 1px 0 #ffbd9f;
+  border: 1px solid #ff977e; box-shadow: inset 0 -2px 0 #b13d29, inset 0 1px 0 #ffbd9f;
+}
+/* The swipe viewport clips outer rings on full-width controls. Use the
+   foreground ink for contrast on both coral and charcoal pads. */
+html.sonic-web-refresh #appContent #swipeStartPanel :where(#trackPreview,#previewIssueBtn,#previewPlayBtn):focus-visible {
+  outline-color: var(--studio-accent);
+}
+html.sonic-web-refresh #appContent #swipeStartPanel .swipe-hero-actions button:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: -5px;
 }
 html.sonic-web-refresh #appContent #webStylePicker input::placeholder { color: #aeabb3; }
 html.sonic-web-refresh #appContent #webStylePicker :is(input,select) { color: #fcf9f7; background-color: #222226; border-color: #ffffff30; }
@@ -1152,3 +1166,117 @@ html.sonic-web-refresh #appContent #discoverTrends :is([data-trends-period][aria
 html.sonic-web-refresh #appContent #discoverTrends .discover-trends-play[data-playback-state="playing"]:hover { background: #ffb095; color: #181413; }
 html.sonic-web-refresh #appContent :is(#libraryLikedCount,#libraryDislikedCount,.discover-trends-preview-credit,.discovery-filter-summary small,.discovery-detail-drawer > summary,.listening-platforms > summary) { color: var(--studio-muted); }
 html.sonic-web-refresh #appContent .discover-trends-preview-credit a { color: var(--studio-accent); }
+
+/* Hold the space of the eight chart rows during a cold request. The live
+   status remains readable, and failed or empty charts collapse immediately. */
+html.sonic-web-refresh #discoverTrends:has([data-trends-results][aria-busy="true"]) [data-trends-status]::after {
+  content: "";
+  display: block;
+  --row: 62px;
+  margin-top: 1.25rem;
+  height: calc(8 * var(--row));
+  /* Rows are drawn with one static tile. */
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='62'%3E%3Cg fill='white' opacity='.08'%3E%3Crect y='10' width='42' height='42' rx='6'/%3E%3Crect x='56' y='15' width='148' height='10' rx='5'/%3E%3Crect x='56' y='35' width='96' height='8' rx='4' opacity='.6'/%3E%3C/g%3E%3C/svg%3E") left top / 320px var(--row) repeat-y;
+}
+@media (max-width: 440px) {
+  html.sonic-web-refresh #discoverTrends:has([data-trends-results][aria-busy="true"]) [data-trends-status]::after { --row: 111px; }
+}
+
+/* A web search can start before the rest of Studio has mounted.
+   Native searches retain their own overlay. */
+#searchOverlay.studio-search {
+  --cue: 25%; --needle: -4deg;
+  padding: max(16px, env(safe-area-inset-top)) 18px max(16px, env(safe-area-inset-bottom));
+  background: radial-gradient(ellipse min(90vw,480px) min(70vh,450px) at 50% 42%, #351c18fa, #131214f7 58%, #101012f2), #11111485;
+  backdrop-filter: none;
+  overflow: auto; overscroll-behavior: contain;
+  color: var(--studio-ink);
+  font-family: "Public Sans", system-ui, sans-serif;
+}
+#searchOverlay.studio-search[data-search-stage="2"] { --cue: 50%; --needle: 3deg; }
+#searchOverlay.studio-search[data-search-stage="3"] { --cue: 75%; --needle: 10deg; }
+#searchOverlay.studio-search[data-search-stage="4"] { --cue: 100%; --needle: 16deg; }
+#searchOverlay.studio-search .search-card {
+  width: min(100%,430px); padding: 0; background: none; border: 0;
+  border-radius: 0; box-shadow: none; animation: none;
+  grid-template-columns: minmax(0,1fr); justify-items: center;
+  gap: clamp(14px,4vh,30px); text-align: center;
+}
+#searchOverlay.studio-search :is(.search-visual,.search-stage-list,.search-progress-track),
+#searchOverlay.studio-search .search-card::before { display: none; }
+#searchOverlay.studio-search .studio-press {
+  display: block !important;
+  position: relative; width: min(100%, 42vh, 310px); aspect-ratio: 272/200;
+  color: var(--studio-red);
+}
+.studio-press .press-disc {
+  position: absolute; inset: 7% auto auto 18.38235%; width: 63.2353%; aspect-ratio: 1;
+  border-radius: 50%;
+  background:
+    radial-gradient(circle closest-side, transparent 0 42%, #ffffff22 42.5%, transparent 43% 66%, #ddd5 66.5%, transparent 67% 86%, #ffffff2e 86.5%, transparent 87%),
+    repeating-radial-gradient(circle closest-side,#0005 0 1px, #fff1 1.5px, transparent 2px 3px),
+    conic-gradient(from -23deg,#08080a 0deg, #464548 52deg, #171619 75deg, #08080a 113deg, #181719 179deg, #48464a 230deg, #141416 247deg, #08080a 295deg);
+  box-shadow: 0 7px 18px #0009, inset 0 0 0 1px #fff3, inset 0 0 0 4px #09090b;
+}
+.studio-press .press-disc::before {
+  content: ""; position: absolute; inset: 1%; border-radius: inherit;
+  background: conic-gradient(from 35deg, transparent 5deg,#f6e7d51c 18deg,transparent 35deg 137deg,#ff927f36 158deg, transparent 192deg);
+}
+.studio-press .press-disc::after {
+  content: ""; position: absolute; inset: 32%; border-radius: inherit;
+  background:
+    radial-gradient(circle closest-side,#141316 0 8%,#ffb19e 9% 11%, transparent 12% 71%,#38150e77 72% 73%,transparent 74%),
+    repeating-linear-gradient(112deg, #1b1010 0 2px, transparent 2px 4px) center 23% / 31% 15% no-repeat,
+    conic-gradient(from 110deg, #ff9976, #ff6246 35%, #ff7655 69%, #ffab85);
+  box-shadow: 0 0 0 4px #101011, inset 0 0 0 1px #ffb9a8;
+}
+.studio-press .press-arm { position: absolute; inset: 0; width: 100%; height: 100%; }
+.studio-press .press-needle { transform-origin: 235px 40px; transform: rotate(var(--needle)); }
+.studio-press .press-cue { clip-path: inset(0 calc(100% - var(--cue)) 0 0); }
+#searchOverlay.studio-search .search-copy {
+  width: 100%; display: grid; justify-items: center; align-content: start; min-height: 112px; gap: 9px;
+}
+#searchOverlay.studio-search .search-stage-label {
+  display: flex; align-items: center; gap: 12px;
+  font: 700 11px/1.4 "Public Sans",system-ui,sans-serif; letter-spacing: .16em; color: var(--studio-accent);
+}
+#searchOverlay.studio-search .search-stage-label::before,
+#searchOverlay.studio-search .search-stage-label::after {
+  content: ""; width: 42px; height: 16px;
+  background: repeating-linear-gradient(90deg, currentColor 0 2px, transparent 2px 4px);
+  clip-path: polygon(0 47%,23% 30%,36% 3%,44% 39%,60% 17%,72% 42%,84% 23%,100% 41%,100% 59%,84% 77%,72% 58%,60% 83%,44% 61%,36% 97%,23% 70%,0 53%);
+}
+#searchOverlay.studio-search .search-stage-label::after { scale: -1 1; }
+html.sonic-web-refresh #searchTitle {
+  max-width: 100%; font: 600 clamp(22px,6.6vw,30px)/1.14 "Sora",system-ui,sans-serif;
+  color: var(--studio-ink); letter-spacing: -.045em; text-wrap: balance; overflow-wrap: anywhere;
+}
+html.sonic-web-refresh #searchStatusText {
+  font: 400 15px/1.5 "Public Sans",system-ui,sans-serif; color: #cac5c4; text-wrap: balance;
+}
+@media (prefers-reduced-motion: no-preference) {
+  #searchOverlay.studio-search .press-disc::after { animation: studio-press-turn 2s linear infinite; }
+  #searchOverlay.studio-search .press-disc::before { animation: studio-press-turn 4s linear infinite; }
+  #searchOverlay.studio-search .press-needle { transition: transform .28s ease-out; }
+  #searchOverlay.studio-search .press-cue { transition: clip-path .28s ease-out; }
+  #searchOverlay.studio-search .search-stage-label::before,
+  #searchOverlay.studio-search .search-stage-label::after { animation: studio-press-wave .75s ease-in-out infinite alternate; }
+}
+@media (prefers-reduced-motion: reduce) {
+  #searchOverlay.studio-search :is(.press-needle,.press-cue) { transition: none !important; }
+}
+@keyframes studio-press-turn { to { transform: rotate(1turn); } }
+@keyframes studio-press-wave { from { transform: scaleY(.45); } to { transform: scaleY(1.08); } }
+html.sonic-web-refresh #usageGuideScreen .usage-guide-number { color: #1a1313; background: var(--studio-accent); }
+html.sonic-web-refresh #usageGuideScreen :is(.usage-guide-item p,#usageGuideDesc) { color: #ccc9cf; }
+
+/* Live Studio waveform shares the SVG scale and leaves the range on top. */
+html.sonic-web-refresh #appContent #swipeStartPanel.studio-live .studio-scale canvas {
+  display: none; position: absolute; inset: 7% 0; width: 100%; height: 86%; pointer-events: none;
+}
+@media (prefers-reduced-motion: no-preference) {
+  html.sonic-web-refresh #appContent #swipeStartPanel.studio-live .studio-scale[data-wave-mode] canvas { display: block; }
+  html.sonic-web-refresh #appContent #swipeStartPanel.studio-live .studio-scale:is([data-wave-mode="clock"],[data-wave-mode="spectrum"]) svg { visibility: hidden; }
+  html.sonic-web-refresh #appContent #swipeStartPanel.studio-live .studio-scale[data-wave-mode="envelope"] svg { color: #55545e; }
+  html.sonic-web-refresh #appContent #swipeStartPanel.studio-live .studio-scale[data-wave-mode="envelope"] svg + svg { color: #c45140; }
+}

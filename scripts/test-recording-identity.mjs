@@ -84,7 +84,7 @@ const names = ['webGenreStyle', 'normalize', 'normalizeTitle', 'strictTitleMatch
   'portableCatalogRecordingId', 'catalogTrackRecordingIds', 'catalogTrackMetadata', 'reviewedCatalogHttpsUrl', 'extractYouTubeVideoId',
   'recordingIdentityKeys', 'rememberRecordingIdentity', 'migrateExplicitKnownTrackTitles',
   'trackMatchesKnownTitle', 'trackBlockedByKnownSignals', 'markRecommendationPresented',
-  'likedTrackKeyFromEntry', 'tempoAffinityExactBpm', 'likedTrackHistoryEntry', 'canonicalArtistIdentity', 'artistMatchKey',
+  'likedTrackKeyFromEntry', 'parseDatasetBpm', 'resolveExactBpm', 'tempoAffinityExactBpm', 'likedTrackHistoryEntry', 'canonicalArtistIdentity', 'artistMatchKey',
   'artistCreditComponents', 'artistMatchingKeys', 'addArtistKeysToSet', 'artistSetHasMatch', 'reviewedCatalogArtistKeys',
   'artistsShareIdentity', 'parseKnownArtists'];
 // Load the actual provider-key dependency when testing the newer history code;

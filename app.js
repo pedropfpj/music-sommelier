@@ -5111,7 +5111,8 @@ const SURPRISE_FAST_TRACKS_PER_STYLE = 12;
 const SURPRISE_FAST_POOL_LIMIT = 96;
 const SURPRISE_SEARCH_BUDGET_MS = 8000;
 const SURPRISE_PREVIEW_LOOKUP_MS = 1200;
-const SONIC_APP_BUILD_ID = "20261220studio53b";
+const artistNameForms = new Map();
+const SONIC_APP_BUILD_ID = "20261220palette58";
 
 if (typeof window !== "undefined") {
   window.__sonicAppBuild = SONIC_APP_BUILD_ID;
@@ -10812,6 +10813,7 @@ let catalogMaintenanceTimer = 0;
 let catalogMaintenanceDone = false;
 let searchOverlayLocks = 0;
 let searchProgressTimer = 0;
+let searchRevealTimer = null;
 let searchProgressValue = 0;
 let youtubePreviewSearchAttempt = 0;
 let youtubePreviewTrackKey = "";
@@ -10866,6 +10868,7 @@ const swipeVisualLifecycles = new WeakMap();
 const swipeReturnTimers = new WeakMap();
 let topSwipeArtworkRequestToken = 0;
 let topSwipeArtworkRequest = null;
+let spareSwipeSurface = null;
 let swipeTouchGeometry = null;
 let swipeProfileStatsPending = false;
 let swipePreviewPriorityUntil = 0;
@@ -10893,6 +10896,10 @@ let suggestionQueueArtistStyleMatches = null;
 let suggestionQueueContextKey = "";
 const prewarmedSwipeAudioByTrack = new Map();
 let reusePreparedSwipeAudio = true;
+// Request readable audio only on an existing, unpromoted Apple prefetch.
+// Test just one while support is unknown. A refusal disables this optimization
+// for the session without changing eligibility, the current player, or autoplay.
+let studioSpectrumAccess = "unknown";
 let swipeControlMountTicket = 0;
 const stagedSwipePlayers = new Set();
 const boundPreviewPlayers = new WeakSet();
@@ -20252,7 +20259,7 @@ function scheduleExternalDatasetWarmup(delayMs = BACKGROUND_CATALOG_WARMUP_DELAY
       recommendationRunBusy ||
       swipeFeedbackBusy ||
       swipeInteractionActive() ||
-      (searchOverlay && !searchOverlay.classList.contains("hidden"))
+      (searchOverlayLocks > 0 || (searchOverlay && !searchOverlay.classList.contains("hidden")))
     ) {
       scheduleExternalDatasetWarmup(ACTIVE_DISCOVERY_WARMUP_RETRY_MS);
       return;
@@ -20286,7 +20293,7 @@ function scheduleCatalogMaintenance(delayMs = BACKGROUND_CATALOG_WARMUP_DELAY_MS
         recommendationRunBusy ||
         swipeFeedbackBusy ||
         swipeInteractionActive() ||
-        (searchOverlay && !searchOverlay.classList.contains("hidden"))
+        (searchOverlayLocks > 0 || (searchOverlay && !searchOverlay.classList.contains("hidden")))
       ) {
         scheduleCatalogMaintenance(ACTIVE_DISCOVERY_WARMUP_RETRY_MS);
         return;
@@ -21208,6 +21215,7 @@ function resetTrackPreviewElement(audioEl, deferEmptyLoad = false) {
     // load() with the source removed already resets the playback position.
     // Seeking the departing stream first adds a WebKit media-process round trip.
     audioEl.removeAttribute("src");
+    if (audioEl.crossOrigin) audioEl.removeAttribute("crossorigin");
     if (deferEmptyLoad && typeof queueMicrotask === "function") {
       // The next preview can claim this player synchronously in the
       // same trusted gesture. Do not interrupt it with an empty reload.
@@ -21222,9 +21230,10 @@ function resetTrackPreviewElement(audioEl, deferEmptyLoad = false) {
         // promoted player has already started. Defer only the discarded
         // decoder's empty load until after the two sleeves have settled.
         if (audioEl !== trackPreview && !audioEl.isConnected) {
-          window.setTimeout(() => {
+          // A second gesture can already be under way at cleanup time.
+          schedulePostBootIdleTask(() => {
             if (audioEl !== trackPreview && !audioEl.isConnected) releaseEmptyPlayer();
-          }, 240);
+          }, { delayMs: 240 });
         } else {
           releaseEmptyPlayer();
         }
@@ -22282,11 +22291,22 @@ function compactArtistIdentitySet(setRef) {
   compacted.forEach((value) => setRef.add(value));
 }
 
+// A vote compares the same names against many seeds. Cache only the two
+// pure string transforms. Aliases, catalog imports and blocks stay live.
+function artistForms(name) {
+  const hit = artistNameForms.get(name);
+  if (hit) return hit;
+  const forms = { plain: normalize(name), canonical: canonicalArtistIdentity(name) };
+  if (typeof name === "string" && name.length <= 160) {
+    if (artistNameForms.size >= 1024) artistNameForms.delete(artistNameForms.keys().next().value);
+    artistNameForms.set(name, forms);
+  }
+  return forms;
+}
+
 function isArtistMatch(candidateName, seedName) {
-  const candidate = normalize(candidateName || "");
-  const seed = normalize(seedName || "");
-  const candidateCanonical = canonicalArtistIdentity(candidateName || "");
-  const seedCanonical = canonicalArtistIdentity(seedName || "");
+  const { plain: candidate, canonical: candidateCanonical } = artistForms(candidateName || "");
+  const { plain: seed, canonical: seedCanonical } = artistForms(seedName || "");
   if (!candidate || !seed) return false;
   if (candidate === seed || candidateCanonical === seedCanonical) return true;
   if (!candidate.startsWith(seed) && (!seedCanonical || !candidateCanonical.startsWith(seedCanonical))) return false;
@@ -23350,8 +23370,9 @@ function sampleDirectPreviewListening() {
   const evidence = directPreviewListening;
   if (evidence.audibleSeconds >= MIN_DISCOVERY_AUDIBLE_SECONDS) return;
   let totalPlayed = 0;
-  for (let index = 0; index < audio.played.length; index += 1) {
-    totalPlayed += audio.played.end(index) - audio.played.start(index);
+  const ranges = audio.played;
+  for (let index = 0; index < ranges.length; index += 1) {
+    totalPlayed += ranges.end(index) - ranges.start(index);
   }
   if (evidence.lastPlayedSeconds !== null) {
     evidence.audibleSeconds += Math.max(0, totalPlayed - evidence.lastPlayedSeconds);
@@ -26395,7 +26416,7 @@ function swipeDiscoveryRailStyles({ expanded = swipeStyleRailExpanded } = {}) {
   return compactStyles.length ? compactStyles : allStyles.slice(0, SWIPE_STYLE_RAIL_COMPACT_LIMIT);
 }
 
-function renderSwipeStyleRail() {
+function renderSwipeStyleRail({ reuse = false } = {}) {
   renderDiscoveryFilterSummary();
   const selectedStyle = styleEl?.value || "";
   renderStyleSelectionCoverage(selectedStyle);
@@ -26439,11 +26460,23 @@ function renderSwipeStyleRail() {
     if (status.textContent !== message) status.textContent = message;
   }
 
+  // Same filter, same ordering. Preserve the loaded thumbnails, focus and
+  // scroll position instead of remounting up to an entire genre grid per vote.
+  if (reuse && swipeStyleRail.children?.length === styles.length &&
+      styles.every((style, index) => {
+        const button = swipeStyleRail.children[index];
+        return button.dataset.swipeStyle === style && button.dataset.swipeFamily === familyOf(style) &&
+          button.dataset.swipeLanguage === currentLanguage &&
+          button.disabled === Boolean(recommendationRunBusy) &&
+          button.getAttribute("aria-pressed") === String(selectedStyle === style);
+      })) return;
+
   styles.forEach((style) => {
     const button = document.createElement("button");
     button.type = "button";
     button.className = "swipe-style-pill";
     button.dataset.swipeStyle = style;
+    button.dataset.swipeLanguage = currentLanguage;
     button.dataset.swipeFamily = familyOf(style);
     button.disabled = recommendationRunBusy;
     button.setAttribute("aria-pressed", String(selectedStyle === style));
@@ -26789,7 +26822,8 @@ function discoverTrendsRow(track, index, provider, copy, period) {
   if (artwork) {
     const image = new Image(48, 48);
     image.alt = "";
-    image.loading = period === "quarter" ? "eager" : "lazy";
+    // At most eight small covers. Fetch alongside the list, behind the player.
+    image.fetchPriority = "low";
     image.decoding = "async";
     image.referrerPolicy = "no-referrer";
     image.addEventListener("error", () => {
@@ -26935,14 +26969,16 @@ function loadDiscoverTrends(period, { force = false } = {}) {
 function ensureDiscoverTrendsReady() {
   if (!discoverTrendsPanel || discoverTrendsObserved || isNativeAppRuntime() || isAppStoreRuntimeMode()) return;
   discoverTrendsObserved = true;
-  renderDiscoverTrends();
+  // Start the current chart when Discover opens. Only refresh on re-entry
+  // if a previously loaded chart has expired, never replay a failed request.
+  loadDiscoverTrends(discoverTrendsPeriod);
   if (typeof IntersectionObserver === "function") {
     const observer = new IntersectionObserver(entries => {
-      if (entries.some(entry => entry.isIntersecting)) loadDiscoverTrends(discoverTrendsPeriod);
-    }, { rootMargin: "180px" });
+      if (entries.some(entry => entry.isIntersecting) && discoverTrendsChart.get(discoverTrendsPeriod)?.data) {
+        loadDiscoverTrends(discoverTrendsPeriod);
+      }
+    }, { rootMargin: "700px" });
     observer.observe(discoverTrendsPanel);
-  } else {
-    loadDiscoverTrends(discoverTrendsPeriod);
   }
 }
 
@@ -27138,6 +27174,15 @@ function renderDiscoveryFilterSummary() {
   const summary = document.getElementById("discoveryFilterSummary");
   const chips = document.getElementById("discoveryFilterChips");
   if (!summary || !chips) return;
+  // No selection can change while a vote holds the lock. Do not read
+  // the whole form, rebuild chips or invalidate focus in pointerup.
+  if (lockingSwipe) {
+    if (summary.getAttribute("aria-busy") !== "true") summary.setAttribute("aria-busy", "true");
+    for (const button of chips.children) if (!button.disabled) button.disabled = true;
+    const clear = document.getElementById("discoveryFilterClear");
+    if (clear && !clear.disabled) clear.disabled = true;
+    return;
+  }
   const controls = discoveryFilterControls();
   // A vote locks and unlocks the same filters several times. Preserve the
   // nodes (and focus) unless their language or selection actually changed.
@@ -28583,10 +28628,10 @@ const I18N = {
     catalogUpdateProgress: "Refinando {style} em segundo plano.",
     searchOverlayTitle: "Preparando uma faixa para você",
     searchOverlayStage: "Etapa {current} de {total}",
-    searchOverlayPreparing: "Ligando momento e histórico...",
-    searchOverlayCatalog: "Escolhendo uma rota com material tocável...",
-    searchOverlayGenerating: "Fugindo do óbvio sem perder o subgênero...",
-    searchOverlayFinishing: "Abrindo player e contexto...",
+    searchOverlayPreparing: "Lendo suas preferências…",
+    searchOverlayCatalog: "Consultando o catálogo…",
+    searchOverlayGenerating: "Comparando faixas com seu histórico…",
+    searchOverlayFinishing: "Preparando a prévia…",
     newArtistsBtn: "Buscar artistas novos (< 2 anos)",
     newArtistsTitle: "Artistas novos no subgênero",
     newArtistsSelectStyle: "Escolha um subgênero para buscar artistas novos.",
@@ -29530,10 +29575,10 @@ const I18N = {
     catalogUpdateProgress: "Refining {style} in the background.",
     searchOverlayTitle: "Preparing a track for you",
     searchOverlayStage: "Step {current} of {total}",
-    searchOverlayPreparing: "Connecting moment and history...",
-    searchOverlayCatalog: "Choosing a route with playable material...",
-    searchOverlayGenerating: "Dodging the obvious without losing the subgenre...",
-    searchOverlayFinishing: "Opening player and context...",
+    searchOverlayPreparing: "Reading your preferences…",
+    searchOverlayCatalog: "Searching the catalog…",
+    searchOverlayGenerating: "Comparing tracks with your history…",
+    searchOverlayFinishing: "Preparing the preview…",
     newArtistsBtn: "Find new artists (< 2 years)",
     newArtistsTitle: "New artists in this subgenre",
     newArtistsSelectStyle: "Choose a subgenre to search for new artists.",
@@ -30477,10 +30522,10 @@ const I18N = {
     catalogUpdateProgress: "Refinando {style} en segundo plano.",
     searchOverlayTitle: "Preparando una pista para ti",
     searchOverlayStage: "Etapa {current} de {total}",
-    searchOverlayPreparing: "Conectando momento e historial...",
-    searchOverlayCatalog: "Eligiendo una ruta con material reproducible...",
-    searchOverlayGenerating: "Saliendo de lo obvio sin perder el subgénero...",
-    searchOverlayFinishing: "Abriendo player y contexto...",
+    searchOverlayPreparing: "Leyendo tus preferencias…",
+    searchOverlayCatalog: "Consultando el catálogo…",
+    searchOverlayGenerating: "Comparando pistas con tu historial…",
+    searchOverlayFinishing: "Preparando la vista previa…",
     newArtistsBtn: "Buscar artistas nuevos (< 2 años)",
     newArtistsTitle: "Artistas nuevos en el subgénero",
     newArtistsSelectStyle: "Elige un subgénero para buscar artistas nuevos.",
@@ -31142,8 +31187,9 @@ function renderStyleSelectionCoverage(style = "") {
   void hydrateExternalDatasetPackInBackground({ style }).then(update).catch(() => {});
 }
 
-function renderStyleInfoBubble(style, { reveal = false } = {}) {
-  renderStyleSelectionCoverage(styleEl?.value || "");
+function renderStyleInfoBubble(style, { reveal = false, refreshCoverage = true } = {}) {
+  // A staged swipe refreshes this once, with the style rail.
+  if (refreshCoverage) renderStyleSelectionCoverage(styleEl?.value || "");
   if (!styleInfoBubble || !styleInfoTitle || !styleInfoBpm || !styleInfoSummary || !styleInfoTip) return;
 
   if (!style || !STYLE_BPM_RULES[style]) {
@@ -36133,6 +36179,27 @@ function createAudioNoiseBuffer(ctx, duration = 1.8) {
   return buffer;
 }
 
+// Studio borrows a running context only. A visual effect must never unlock
+// audio, change gain or redirect the output of a promoted preview.
+function studioWaveContext() {
+  return audioContext?.state === "running" ? audioContext : null;
+}
+
+function studioWaveBusy() {
+  return Boolean(swipeDragState?.locked) || swipeFeedbackBusy || swipeVisualGhosts.size > 0 || swipeVisualMotions.has(topSwipeCard);
+}
+
+function studioWaveProfile(key) {
+  const track = currentRecommendation;
+  if (!track || recommendationTrackKey(track) !== key) return null;
+  const bpm = resolveExactBpm(track);
+  return {
+    style: track.style || "",
+    energy: track.energy,
+    bpm: bpm && bpmFitsStyle(track.style, bpm) && !perceivedHalfTimeBpm(track, bpm) ? bpm : 0
+  };
+}
+
 function initAudioEngine() {
   if (audioUnavailable) return false;
   if (audioContext && audioMasterGain && audioMusicGain && audioFxGain && audioLimiter) return true;
@@ -36639,11 +36706,11 @@ function spawnUiTone({
   slideTo = 0,
   pan = 0,
   filterFrequency = 2200
-} = {}) {
-  if (!ensureAudioReady() || !audioContext || !audioFxGain) return;
+} = {}, cueTime = null) {
+  if ((cueTime === null && !ensureAudioReady()) || !audioContext || !audioFxGain) return;
 
   const ctx = audioContext;
-  const start = ctx.currentTime + Math.max(0, when);
+  const start = (cueTime ?? ctx.currentTime) + Math.max(0, when);
   const end = start + Math.max(0.04, duration);
 
   const osc = ctx.createOscillator();
@@ -36690,12 +36757,12 @@ function spawnUiTransient({
   pan = 0,
   lowpass = 3200,
   highpass = 540
-} = {}) {
-  if (!ensureAudioReady() || !audioContext || !audioFxGain) return;
+} = {}, cueTime = null) {
+  if ((cueTime === null && !ensureAudioReady()) || !audioContext || !audioFxGain) return;
 
   const ctx = audioContext;
   const safeDuration = Math.max(0.04, duration);
-  const start = ctx.currentTime + Math.max(0, when);
+  const start = (cueTime ?? ctx.currentTime) + Math.max(0, when);
   const end = start + safeDuration;
 
   const source = ctx.createBufferSource();
@@ -36799,23 +36866,26 @@ function playUiSfx(type = "tap") {
     return;
   }
 
-  if (type === "like") {
-    duckIntroAmbientForFx(0.52, 0.22);
-    spawnUiTone({ frequency: 220, slideTo: 330, duration: 0.18, volume: 0.102, type: "sine", pan: -0.12, filterFrequency: 920 });
-    spawnUiTone({ frequency: 440, slideTo: 660, duration: 0.16, volume: 0.122, type: "triangle", pan: -0.1, filterFrequency: 1800 });
-    spawnUiTone({ frequency: 659.25, slideTo: 988, duration: 0.2, volume: 0.114, type: "sine", when: 0.06, pan: 0.16, filterFrequency: 2400 });
-    spawnUiTone({ frequency: 880, slideTo: 1174.66, duration: 0.18, volume: 0.082, type: "sine", when: 0.12, pan: 0.24, filterFrequency: 3000 });
-    spawnUiTransient({ duration: 0.14, volume: 0.044, when: 0.03, pan: 0.18, highpass: 700, lowpass: 4800 });
-    return;
-  }
-
-  if (type === "dislike") {
-    duckIntroAmbientForFx(0.5, 0.22);
-    spawnUiTone({ frequency: 176, slideTo: 98, duration: 0.24, volume: 0.102, type: "sine", pan: 0.08, filterFrequency: 520 });
-    spawnUiTone({ frequency: 320, slideTo: 228, duration: 0.24, volume: 0.112, type: "sawtooth", pan: 0.1, filterFrequency: 760 });
-    spawnUiTone({ frequency: 246.94, slideTo: 174.61, duration: 0.28, volume: 0.102, type: "triangle", when: 0.05, pan: -0.12, filterFrequency: 690 });
-    spawnUiTone({ frequency: 196, slideTo: 138.59, duration: 0.3, volume: 0.086, type: "triangle", when: 0.11, pan: -0.18, filterFrequency: 620 });
-    spawnUiTransient({ duration: 0.15, volume: 0.042, when: 0.04, pan: -0.14, highpass: 420, lowpass: 2100 });
+  // Each reaction is one chord. Refresh the master gain and read WebKit's
+  // audio clock once, rather than rescheduling the same gain for all five voices.
+  if (type === "like" || type === "dislike") {
+    if (!ensureAudioReady() || !audioContext || !audioFxGain) return;
+    const cueTime = audioContext.currentTime;
+    if (type === "like") {
+      duckIntroAmbientForFx(0.52, 0.22);
+      spawnUiTone({ frequency: 220, slideTo: 330, duration: 0.18, volume: 0.102, type: "sine", pan: -0.12, filterFrequency: 920 }, cueTime);
+      spawnUiTone({ frequency: 440, slideTo: 660, duration: 0.16, volume: 0.122, type: "triangle", pan: -0.1, filterFrequency: 1800 }, cueTime);
+      spawnUiTone({ frequency: 659.25, slideTo: 988, duration: 0.2, volume: 0.114, type: "sine", when: 0.06, pan: 0.16, filterFrequency: 2400 }, cueTime);
+      spawnUiTone({ frequency: 880, slideTo: 1174.66, duration: 0.18, volume: 0.082, type: "sine", when: 0.12, pan: 0.24, filterFrequency: 3000 }, cueTime);
+      spawnUiTransient({ duration: 0.14, volume: 0.044, when: 0.03, pan: 0.18, highpass: 700, lowpass: 4800 }, cueTime);
+    } else {
+      duckIntroAmbientForFx(0.5, 0.22);
+      spawnUiTone({ frequency: 176, slideTo: 98, duration: 0.24, volume: 0.102, type: "sine", pan: 0.08, filterFrequency: 520 }, cueTime);
+      spawnUiTone({ frequency: 320, slideTo: 228, duration: 0.24, volume: 0.112, type: "sawtooth", pan: 0.1, filterFrequency: 760 }, cueTime);
+      spawnUiTone({ frequency: 246.94, slideTo: 174.61, duration: 0.28, volume: 0.102, type: "triangle", when: 0.05, pan: -0.12, filterFrequency: 690 }, cueTime);
+      spawnUiTone({ frequency: 196, slideTo: 138.59, duration: 0.3, volume: 0.086, type: "triangle", when: 0.11, pan: -0.18, filterFrequency: 620 }, cueTime);
+      spawnUiTransient({ duration: 0.15, volume: 0.042, when: 0.04, pan: -0.14, highpass: 420, lowpass: 2100 }, cueTime);
+    }
     return;
   }
 
@@ -37773,27 +37843,42 @@ function syncSearchStage(progress = searchProgressValue) {
   }
 }
 
-function beginSearchOverlay(message = "") {
+function beginSearchOverlay(message = "", { style = "", artists = false } = {}) {
   searchOverlayLocks += 1;
   if (searchOverlayLocks > 1) {
     if (message) setSearchMessage(message);
     return;
   }
 
-  if (searchOverlay) searchOverlay.classList.remove("hidden");
-  if (searchTitle) searchTitle.textContent = t("searchOverlayTitle");
-  searchProgressValue = 7;
-  setSearchProgress(searchProgressValue);
-  syncSearchStage(searchProgressValue);
-  if (message) setSearchMessage(message);
+  const studio = isWebVisualRefreshEnabled();
+  searchOverlay?.classList.toggle("studio-search", studio);
+  if (searchTitle) {
+    searchTitle.textContent = studio && artists ? t("newArtistsTitle") :
+      studio && style ? styleLabelByValue(style) : t("searchOverlayTitle");
+  }
+  searchProgressValue = 0;
+  setSearchProgress(7);
+  setSearchMessage(message || t("searchOverlayPreparing"));
+  startSearchAudioPulse();
 
+  if (studio) {
+    // Delay only the visual. Playback still starts in the original gesture,
+    // and a quick selection never flashes a full-screen panel.
+    searchRevealTimer = window.setTimeout(() => {
+      if (!searchOverlayLocks || !searchOverlay) return;
+      searchOverlay.removeAttribute("aria-busy");
+      searchOverlay.classList.remove("hidden");
+    }, 140);
+    return;
+  }
+
+  if (searchOverlay) searchOverlay.classList.remove("hidden");
   window.clearInterval(searchProgressTimer);
   searchProgressTimer = window.setInterval(() => {
     if (searchProgressValue >= 90) return;
     const step = Math.random() * 5 + 1.5;
     setSearchProgress(searchProgressValue + step);
   }, 240);
-  startSearchAudioPulse();
 }
 
 function finishSearchOverlay() {
@@ -37802,6 +37887,13 @@ function finishSearchOverlay() {
 
   window.clearInterval(searchProgressTimer);
   stopSearchAudioPulse();
+  if (searchRevealTimer !== null) {
+    window.clearTimeout(searchRevealTimer);
+    searchRevealTimer = null;
+    searchOverlay?.classList.add("hidden");
+    searchProgressValue = 0;
+    return;
+  }
   setSearchProgress(100);
   window.setTimeout(() => {
     if (searchOverlayLocks > 0) return;
@@ -37843,8 +37935,8 @@ function sonicPerfMark(label, data = {}) {
   }
 }
 
-async function withSearchOverlay(initialMessage, worker) {
-  beginSearchOverlay(initialMessage);
+async function withSearchOverlay(initialMessage, worker, context) {
+  beginSearchOverlay(initialMessage, context);
   try {
     return await worker((progress, message = "") => {
       if (message) setSearchMessage(message);
@@ -41530,7 +41622,7 @@ async function searchNewArtistsByStyle() {
         return artist && !artistSetHasMatch(knownSet, artist);
       })
       .slice(0, 80);
-  });
+  }, { artists: true });
 
   if (artists === null) {
     if (feedbackMessage && newArtistsStatus?.textContent) feedbackMessage.textContent = newArtistsStatus.textContent;
@@ -42627,15 +42719,17 @@ function syncPreviewSourceActionsVisibility() {
 function setYouTubePreviewActionState({ visible = false, canToggle = false, canRetry = false, expanded = false } = {}) {
   if (youtubePreviewToggleBtn) {
     youtubePreviewToggleBtn.classList.toggle("hidden", !visible || !canToggle);
-    youtubePreviewToggleBtn.disabled = !canToggle;
-    youtubePreviewToggleBtn.textContent = expanded
+    if (youtubePreviewToggleBtn.disabled !== !canToggle) youtubePreviewToggleBtn.disabled = !canToggle;
+    const label = expanded
       ? t("previewYoutubeCloseInlineBtn")
       : t("previewYoutubeOpenInlineBtn");
+    if (youtubePreviewToggleBtn.textContent !== label) youtubePreviewToggleBtn.textContent = label;
   }
   if (youtubePreviewRetryBtn) {
     youtubePreviewRetryBtn.classList.toggle("hidden", !visible || !canRetry);
-    youtubePreviewRetryBtn.disabled = !canRetry;
-    youtubePreviewRetryBtn.textContent = t("previewYoutubeRetryBtn");
+    if (youtubePreviewRetryBtn.disabled !== !canRetry) youtubePreviewRetryBtn.disabled = !canRetry;
+    const label = t("previewYoutubeRetryBtn");
+    if (youtubePreviewRetryBtn.textContent !== label) youtubePreviewRetryBtn.textContent = label;
   }
   syncPreviewSourceActionsVisibility();
 }
@@ -42643,18 +42737,22 @@ function setYouTubePreviewActionState({ visible = false, canToggle = false, canR
 function setSoundCloudPreviewActionState({ visible = false, canToggle = false, canSearch = false, expanded = false, href = "" } = {}) {
   if (soundcloudPreviewToggleBtn) {
     soundcloudPreviewToggleBtn.classList.toggle("hidden", !visible || !canToggle);
-    soundcloudPreviewToggleBtn.disabled = !canToggle;
-    soundcloudPreviewToggleBtn.textContent = expanded
+    if (soundcloudPreviewToggleBtn.disabled !== !canToggle) soundcloudPreviewToggleBtn.disabled = !canToggle;
+    const label = expanded
       ? t("previewSoundcloudCloseInlineBtn")
       : t("previewSoundcloudOpenInlineBtn");
+    if (soundcloudPreviewToggleBtn.textContent !== label) soundcloudPreviewToggleBtn.textContent = label;
   }
   if (soundcloudPreviewSearchLink) {
     const safeHref = String(href || "").trim();
     soundcloudPreviewSearchLink.classList.toggle("hidden", !visible || !canSearch || !safeHref);
-    if (safeHref) soundcloudPreviewSearchLink.href = safeHref;
-    else soundcloudPreviewSearchLink.href = "#";
-    soundcloudPreviewSearchLink.textContent = t("previewSoundcloudSearchBtn");
-    soundcloudPreviewSearchLink.setAttribute("aria-disabled", safeHref ? "false" : "true");
+    if (soundcloudPreviewSearchLink.getAttribute?.("href") !== (safeHref || "#")) soundcloudPreviewSearchLink.href = safeHref || "#";
+    const label = t("previewSoundcloudSearchBtn");
+    if (soundcloudPreviewSearchLink.textContent !== label) soundcloudPreviewSearchLink.textContent = label;
+    const disabled = safeHref ? "false" : "true";
+    if (soundcloudPreviewSearchLink.getAttribute?.("aria-disabled") !== disabled) {
+      soundcloudPreviewSearchLink.setAttribute("aria-disabled", disabled);
+    }
   }
   syncPreviewSourceActionsVisibility();
 }
@@ -42662,10 +42760,11 @@ function setSoundCloudPreviewActionState({ visible = false, canToggle = false, c
 function setBandcampPreviewActionState({ visible = false, canToggle = false, expanded = false } = {}) {
   if (bandcampPreviewToggleBtn) {
     bandcampPreviewToggleBtn.classList.toggle("hidden", !visible || !canToggle);
-    bandcampPreviewToggleBtn.disabled = !canToggle;
-    bandcampPreviewToggleBtn.textContent = expanded
+    if (bandcampPreviewToggleBtn.disabled !== !canToggle) bandcampPreviewToggleBtn.disabled = !canToggle;
+    const label = expanded
       ? t("previewBandcampCloseInlineBtn")
       : t("previewBandcampOpenInlineBtn");
+    if (bandcampPreviewToggleBtn.textContent !== label) bandcampPreviewToggleBtn.textContent = label;
   }
   syncPreviewSourceActionsVisibility();
 }
@@ -56027,7 +56126,7 @@ function recommendationQualityScore(track, prefs = {}) {
   return score;
 }
 
-function recommendationScore(track, prefs) {
+function recommendationScore(track, prefs, temposByStyle = null) {
   prefs = normalizeRecommendationPrefs(prefs);
   const weights = getWeights();
   const preferenceCount = selectedPreferenceCount(prefs);
@@ -56060,9 +56159,10 @@ function recommendationScore(track, prefs) {
     score += track.vocals === prefs.vocals ? 1.45 * weights.vocals : -0.75 * weights.vocals;
   }
   if (track.previewUrl) score += 1.1;
-  if (trackHasPlayablePreviewExperience(track)) score += 1.15;
-  if (track.previewChecked && !track.previewUrl && !trackHasPlayablePreviewExperience(track)) score -= 1.65;
-  if (!trackHasPlayablePreviewExperience(track) && isDynamicSource(track.source) && !isTrustedCuratedCatalogTrack(track)) score -= 8.5;
+  const playable = trackHasPlayablePreviewExperience(track);
+  if (playable) score += 1.15;
+  if (track.previewChecked && !track.previewUrl && !playable) score -= 1.65;
+  if (!playable && isDynamicSource(track.source) && !isTrustedCuratedCatalogTrack(track)) score -= 8.5;
   score -= previewPenaltyForTrack(track);
   if (track.existenceVerified === false && !isTrustedCuratedCatalogTrack(track)) score -= 1000;
   if (track.existenceVerified === true || isTrustedCuratedCatalogTrack(track)) score += 0.8;
@@ -56080,7 +56180,7 @@ function recommendationScore(track, prefs) {
   score += hierarchicalStyleAffinityScore(track.style || "", prefs) * (prefs.style ? 0.18 : 0.92);
   score += artistDiscoveryConfidenceScore(track, prefs) * (prefs.style ? 0.72 : 0.88);
   score += clampScore(recommendationPrecisionScore(track, prefs), -8, 12) * (preferenceCount >= 2 ? 0.72 : 0.42);
-  score += getAdaptiveScore(track);
+  score += getAdaptiveScore(track, temposByStyle);
   score += Math.random() * (preferenceCount ? 0.015 : 0.06);
 
   return score;
@@ -56203,19 +56303,19 @@ function styleScopedEligibleTracks(prefs = {}, candidates = null) {
   });
 }
 
-function buildSuggestionQueueFromPrefs(prefs = {}, anchorTrack = null, candidates = null) {
+function buildSuggestionQueueFromPrefs(prefs = {}, anchorTrack = null, candidates = null, scores = null) {
   // Eligibility, scoring and diversity all consult the same overrides during
   // this synchronous pass. Dataset imports can change them between passes.
   const previousMatches = suggestionQueueArtistStyleMatches;
   suggestionQueueArtistStyleMatches = new Map();
   try {
-    return rankSuggestionQueue(prefs, anchorTrack, candidates);
+    return rankSuggestionQueue(prefs, anchorTrack, candidates, scores);
   } finally {
     suggestionQueueArtistStyleMatches = previousMatches;
   }
 }
 
-function rankSuggestionQueue(prefs, anchorTrack, candidates = null) {
+function rankSuggestionQueue(prefs, anchorTrack, candidates = null, scores = null) {
   prefs = normalizeRecommendationPrefs(prefs);
   const knownUnion = buildGlobalArtistExclusionSet();
   const knownTrackSignals = buildGlobalTrackExclusionSet();
@@ -56226,9 +56326,10 @@ function rankSuggestionQueue(prefs, anchorTrack, candidates = null) {
   const maybeAdd = (track, { isAnchor = false } = {}) => {
     if (!track) return false;
     if (prefs.style && track.style !== prefs.style) return false;
-    const bpmMatches = !prefs.bpm || trackMatchesBpmPreference(track, prefs.bpm);
-    if (!bpmMatches) return false;
-    if (!isTrackEligibleForRecommendation(track)) return false;
+    // All non-anchor entries came from styleScopedEligibleTracks in this
+    // synchronous pass, including when scores were computed in earlier slices.
+    if (isAnchor && ((prefs.bpm && !trackMatchesBpmPreference(track, prefs.bpm)) ||
+        !isTrackEligibleForRecommendation(track))) return false;
     if (!trackHasPlayablePreviewExperience(track) || !automaticDiscoveryCandidateAllowed(track)) return false;
     const artistKey = artistMatchKey(track.artist);
     const trackKey = recommendationTrackKey(track);
@@ -56250,10 +56351,13 @@ function rankSuggestionQueue(prefs, anchorTrack, candidates = null) {
   if (anchorTrack) maybeAdd(anchorTrack, { isAnchor: true });
 
   const eligible = styleScopedEligibleTracks(prefs, candidates);
+  // This synchronous queue sees one listening history. Do not rescan that
+  // history for each candidate of the same style, or cache it across votes.
+  const temposByStyle = new Map();
   const scoredUnknown = diversifyScoredRecommendationEntries(
     eligible
       .filter((track) => !artistSetHasTrackMatch(knownUnion, track))
-      .map((track) => ({ track, score: recommendationScore(track, prefs) })),
+      .map((track) => ({ track, score: scores?.get(track) ?? recommendationScore(track, prefs, temposByStyle) })),
     prefs
   );
 
@@ -56292,14 +56396,17 @@ function recommendationMetaLine(track) {
 
 function renderSuggestionQueue(prefs = lastPrefs) {
   if (!suggestionQueueCard || !suggestionQueueList) return;
-  if (!suggestionQueueTracks.length || !prefs) {
+  // Keep data and audio warm, but don't create dozens of invisible controls.
+  // A changed queue invalidates every index on the previous buttons.
+  const details = suggestionQueueCard.closest?.("#resultMoreDetails");
+  if (!suggestionQueueTracks.length || !prefs || (details && !details.open)) {
     suggestionQueueCard.classList.add("hidden");
-    suggestionQueueList.innerHTML = "";
+    if (suggestionQueueList.firstChild) suggestionQueueList.replaceChildren();
     return;
   }
 
   suggestionQueueCard.classList.remove("hidden");
-  suggestionQueueList.innerHTML = "";
+  const fragment = document.createDocumentFragment();
   const activeKey = recommendationTrackKey(currentRecommendation);
 
   suggestionQueueTracks.forEach((track, index) => {
@@ -56335,8 +56442,9 @@ function renderSuggestionQueue(prefs = lastPrefs) {
     action.disabled = isActive || recommendationRunBusy;
 
     card.append(top, trackLine, meta, action);
-    suggestionQueueList.appendChild(card);
+    fragment.appendChild(card);
   });
+  suggestionQueueList.replaceChildren(fragment);
 }
 
 function recommendationHasStrongFit(track) {
@@ -58780,7 +58888,7 @@ function prewarmPlaybackCandidates(candidates = [], { stageControls = false } = 
     }
   }
   prewarmSwipeCovers(batch.map(item => item.url), web && stageControls);
-  batch.forEach(({ track, knownPreview }) => {
+  const warm = ({ track, knownPreview }) => {
     const warmResolvedPreview = () => {
       const trackKey = recommendationTrackKey(track);
       const previewUrl = knownPreview || previewCandidatesForTrack(track)[0] || "";
@@ -58795,16 +58903,35 @@ function prewarmPlaybackCandidates(candidates = [], { stageControls = false } = 
       }
       const audio = new Audio();
       audio.preload = "auto";
+      if (web && reusePreparedSwipeAudio && (audio.captureStream || audio.mozCaptureStream) &&
+          (studioSpectrumAccess === "unknown" || studioSpectrumAccess === "allowed") &&
+          previewUrl.startsWith("https://audio-ssl.itunes.apple.com/") &&
+          !window.matchMedia?.("(prefers-reduced-motion: reduce)")?.matches) {
+        audio.crossOrigin = "anonymous";
+        if (studioSpectrumAccess === "unknown") studioSpectrumAccess = "checking";
+      }
       // Only the two players staged in the DOM need WebKit's native
       // control tree. Other predictions only need the media pipeline.
       const markReady = () => {
         if (prewarmedSwipeAudioByTrack.get(trackKey) === audio && !audio.error &&
             (!web || (audio.readyState >= 3 && normalizePreviewUrl(audio.currentSrc) === previewUrl))) {
+          if (audio.crossOrigin && studioSpectrumAccess === "checking") studioSpectrumAccess = "allowed";
           prewarmedSwipeTrackKeys.add(trackKey);
         }
       };
       const release = () => {
         if (prewarmedSwipeAudioByTrack.get(trackKey) === audio) {
+          if (audio.crossOrigin) {
+            studioSpectrumAccess = "denied";
+            // CORS rejection happens before metadata. Retry only this unused
+            // standby with the ordinary media request, never a playing track.
+            if (audio.error?.code === 4 && !audio.readyState && audio !== trackPreview) {
+              audio.removeAttribute("crossorigin");
+              audio.addEventListener("error", release, { once: true });
+              audio.load();
+              return;
+            }
+          }
           unstageSwipePlayer(audio);
           prewarmedSwipeAudioByTrack.delete(trackKey);
           prewarmedSwipeTrackKeys.delete(trackKey);
@@ -58841,28 +58968,37 @@ function prewarmPlaybackCandidates(candidates = [], { stageControls = false } = 
     void resolvePreviewForTrack(track)
       .then(() => warmResolvedPreview())
       .catch(() => {});
-  });
-  if (web && stageControls) {
-    // Start the downloads immediately, but do not build a native control
-    // tree in the same task as up to four decoder allocations. A newer
-    // ranking (even for the same song) supersedes the whole mount.
-    const owner = trackPreview;
-    if (!owner?.ownerDocument || !window.requestAnimationFrame) {
-      stageSwipePlayers(batch);
+  };
+  if (!web || !stageControls || !trackPreview?.ownerDocument || !window.requestAnimationFrame) {
+    batch.forEach(warm);
+    if (web && stageControls) stageSwipePlayers(batch);
+    return;
+  }
+  // Protect the full forecast in both caches immediately. Only the two
+  // leading branches need a media pipeline in this selection task.
+  const owner = trackPreview;
+  batch.slice(0, 2).forEach(warm);
+  const anchor = currentRecommendation, session = recommendationSessionGeneration;
+  const ticket = ++swipeControlMountTicket;
+  // Loading two more streams, attaching native controls and updating the
+  // forecast in one task competes with waveform decoding after the slide.
+  // Give each reserve its own turn and check ownership at every boundary.
+  let reserve = 2;
+  const prepareReserve = () => {
+    if (ticket !== swipeControlMountTicket || currentRecommendation !== anchor ||
+        owner !== trackPreview || !recommendationSessionIsCurrent(session) || document.hidden ||
+        currentActiveAppTabName() !== "discover") return;
+    if (reserve < batch.length) {
+      warm(batch[reserve++]);
+      schedulePostBootIdleTask(prepareReserve, { delayMs: 16, timeoutMs: 250 });
       return;
     }
-    const anchor = currentRecommendation, session = recommendationSessionGeneration;
-    const ticket = ++swipeControlMountTicket;
-    schedulePostBootIdleTask(() => {
-      if (ticket !== swipeControlMountTicket || currentRecommendation !== anchor ||
-          owner !== trackPreview || !recommendationSessionIsCurrent(session) || document.hidden ||
-          currentActiveAppTabName() !== "discover") return;
-      stageSwipePlayers(batch);
-      // Paint the forecast only after the audio queue is ready. The next
-      // vote still reranks both branches, and a stale session never paints.
-      if (anchor) window.SonicWebRefresh?.showCandidates?.(recommendationTrackKey(anchor), batch, prewarmedSwipeCovers);
-    }, { delayMs: 16, timeoutMs: 250 });
-  }
+    stageSwipePlayers(batch);
+    // Paint the forecast only after the audio queue is ready. The next
+    // vote still reranks both branches, and a stale session never paints.
+    if (anchor) window.SonicWebRefresh?.showCandidates?.(recommendationTrackKey(anchor), batch, prewarmedSwipeCovers);
+  };
+  schedulePostBootIdleTask(prepareReserve, { delayMs: 16, timeoutMs: 250 });
 }
 
 async function prewarmFriendlyOpeningTrack() {
@@ -59286,18 +59422,28 @@ function schedulePreparedSwipeDeck({ allowRefill = true } = {}) {
     }
   };
   const run = () => {
-    if (job !== preparedSwipeJob || source !== currentRecommendation || !recommendationSessionIsCurrent(generation) ||
-        context !== generation + "|" + recommendationContextKey(preparedSwipePreferences())) return;
+    if (job !== preparedSwipeJob || source !== currentRecommendation || !recommendationSessionIsCurrent(generation)) return;
     if (document.hidden || currentActiveAppTabName() !== "discover") {
       job.suspended = true;
       return;
     }
+    // Resume from the actual end of a card animation. A fixed poll can
+    // release all the decoder and detail work at the same deadline.
+    if (window.requestAnimationFrame && (swipeVisualGhosts.size || swipeVisualMotions.has(topSwipeCard))) {
+      void Promise.allSettled(swipeAnimationCompletions()).then(() => {
+        if (job === preparedSwipeJob) window.setTimeout(run, 12);
+      });
+      return;
+    }
     if (swipeDragState || swipeFeedbackBusy || firstRecommendationBusy || recommendationRunBusy ||
-        swipeVisualGhosts.size || swipeVisualMotions.has(topSwipeCard)) {
+        swipeVisualGhosts.size || swipeVisualMotions.has(topSwipeCard) || swipeReturnTimers.has(topSwipeCard)) {
       window.setTimeout(run, 80);
       return;
     }
+    if (context !== generation + "|" + recommendationContextKey(preparedSwipePreferences())) return;
     const started = performance.now();
+    // Preserve room for input on the same frame as a decoder callback.
+    const budget = window.requestAnimationFrame ? 2 : 4;
     if (!pool) {
       constraints = preparedSwipeConstraints(source);
       // Give less exposed styles a turn at the front, without moving the
@@ -59330,7 +59476,7 @@ function schedulePreparedSwipeDeck({ allowRefill = true } = {}) {
           pool = [];
         }
       }
-      if (performance.now() - started >= 4) {
+      if (performance.now() - started >= budget) {
         window.setTimeout(run, 12);
         return;
       }
@@ -59347,7 +59493,7 @@ function schedulePreparedSwipeDeck({ allowRefill = true } = {}) {
         const i = cursor++ - reserves.length;
         add(i < 0 ? reserves[i + reserves.length] : pool[(start + i * stride) % pool.length]);
       }
-      if (performance.now() - started >= 4) break;
+      if (performance.now() - started >= budget) break;
     }
     const complete = cursor >= limit || nextDeck.length >= 16;
     if (complete || nextDeck.length >= Math.min(8, preparedSwipeTracks.length)) preparedSwipeTracks = nextDeck;
@@ -59368,6 +59514,13 @@ function schedulePreparedSwipeDeck({ allowRefill = true } = {}) {
       if (swipePreviewStarting()) prewarmSwipeCovers(predictions.map(track => swipeCoverUrl(track, true)), true);
     }
     if (!warmed && predictions && !swipePreviewStarting()) {
+      // A full ranking slice can already have used its budget. Yield once,
+      // retaining the predictions, and revalidate the job on resumption.
+      if (!job.yieldedWarmup && performance.now() - started >= budget) {
+        job.yieldedWarmup = true;
+        window.setTimeout(run, 12);
+        return;
+      }
       warmed = true;
       prewarmPlaybackCandidates(predictions, { stageControls: true });
     }
@@ -59453,6 +59606,10 @@ function scheduleSuggestionQueueRefresh(prefs = lastPrefs, anchorTrack = current
   // The first preview can use the same bounded pool as later votes.
   const webSwipe = isWebVisualRefreshEnabled();
   let yieldedFullScan = false;
+  // Keep the optional suggestion rail off the media handoff. The swipe
+  // selector never consumes these partial scores. Final membership, filters
+  // and exclusions are checked again by rankSuggestionQueue before display.
+  let scoring = null;
   const refresh = () => {
     if (token !== fastSuggestionQueueRefreshToken || !recommendationSessionIsCurrent(generation)) return;
     if (!lastPrefs || recommendationContextKey(lastPrefs) !== contextKey) return;
@@ -59467,12 +59624,42 @@ function scheduleSuggestionQueueRefresh(prefs = lastPrefs, anchorTrack = current
       schedulePostBootIdleTask(refresh, { delayMs: 120 });
       return;
     }
+    // Interleave optional ranking with the detail panels instead of running
+    // both timers in a single paint. The active queue entry may run now.
+    if (webSwipe && swipeUiJobs.length && swipeUiJobs[0] !== refresh) {
+      swipeUiJobs.push(refresh);
+      return;
+    }
     // The web deck has already found a small pool while the user listened.
     // Re-rank it against live filters/history. Use the full catalog if the
     // active anchor and all four prewarm slots cannot be supplied.
     if (webSwipe && preparedSwipeContext === generation + "|" + contextKey &&
         recommendationContextKey(preparedSwipePreferences()) === contextKey && preparedSwipeTracks.length >= 4) {
-      const queue = buildSuggestionQueueFromPrefs(prefs, anchorTrack, preparedSwipeTracks.slice(0, 16));
+      const candidates = preparedSwipeTracks.slice(0, 16);
+      if (window.requestAnimationFrame && !yieldedFullScan) {
+        if (!scoring) {
+          const known = buildGlobalArtistExclusionSet();
+          scoring = {
+            remaining: styleScopedEligibleTracks(prefs, candidates).filter(t => !artistSetHasTrackMatch(known, t)),
+            weights: JSON.stringify(getWeights()),
+            scores: new Map()
+          };
+        }
+        if (scoring.remaining.length) {
+          const started = performance.now();
+          const tempos = new Map();
+          for (let i = 0; i < 4 && scoring.remaining.length; i++) {
+            const track = scoring.remaining.shift();
+            scoring.scores.set(track, recommendationScore(track, prefs, tempos));
+            if (performance.now() - started >= 2) break;
+          }
+          schedulePostBootIdleTask(refresh, { delayMs: 12, timeoutMs: 250 });
+          return;
+        }
+      }
+      const scores = scoring && !yieldedFullScan && scoring.weights === JSON.stringify(getWeights())
+        ? scoring.scores : null;
+      const queue = buildSuggestionQueueFromPrefs(prefs, anchorTrack, candidates, scores);
       if (queue[0] === anchorTrack && queue.length >= 5) {
         fastSuggestionQueueRefreshToken += 1;
         suggestionQueueTracks = queue;
@@ -59956,7 +60143,7 @@ function pickRecommendation(
   });
 }
 
-function discoveryArtistCatalogStats(discovery = {}) {
+function discoveryArtistCatalogStats(discovery = {}, batch = { artists: [discovery] }) {
   const artistKey = artistMatchKey(discovery?.name || "");
   const style = discovery?.style || "";
   const cacheKey = `${style}::${artistKey}::${catalog.length}::${recentArtistSignals.size}`;
@@ -59974,17 +60161,31 @@ function discoveryArtistCatalogStats(discovery = {}) {
     discoveryArtistStatsCache.set(cacheKey, emptyStats);
     return emptyStats;
   }
-  const tracks = catalog.filter((track) => {
-    if (!track?.artist || artistMatchKey(track.artist) !== artistKey) return false;
+  // One index per scoring pass, built only on the first cache miss. Keep
+  // references only for candidate artists and never reuse a stale catalog.
+  if (!batch.byArtist) {
+    const byArtist = batch.byArtist = new Map();
+    for (const artist of batch.artists) {
+      const key = artistMatchKey(artist?.name || "");
+      if (key) byArtist.set(key, { tracks: [], newest: null });
+    }
+    const keys = new Map();
+    for (const track of catalog) {
+      if (!track?.artist) continue;
+      if (!keys.has(track.artist)) keys.set(track.artist, artistMatchKey(track.artist));
+      byArtist.get(keys.get(track.artist))?.tracks.push(track);
+    }
+    for (const entry of recentArtistSignals.values()) {
+      const bucket = byArtist.get(artistMatchKey(entry?.artist || ""));
+      if (bucket) bucket.newest = Math.max(bucket.newest ?? -Infinity, parseReleaseDateSafe(entry.releaseDate)?.getTime() || 0);
+    }
+  }
+  const bucket = batch.byArtist.get(artistKey);
+  const tracks = bucket.tracks.filter((track) => {
     if (style && track.style !== style && familyOf(track.style) !== familyOf(style)) return false;
     return isTrackEligibleForRecommendation(track);
   });
-  const recentSignals = Array.from(recentArtistSignals.values()).filter(
-    (entry) => artistMatchKey(entry?.artist || "") === artistKey
-  );
-  const newestSignal = recentSignals
-    .map((entry) => parseReleaseDateSafe(entry.releaseDate)?.getTime() || 0)
-    .sort((a, b) => b - a)[0] || 0;
+  const newestSignal = bucket.newest ?? 0;
   const stats = {
     tracks: new Set(tracks.map((track) => recommendationTrackKey(track)).filter(Boolean)).size,
     reliableTracks: tracks.filter((track) => hasReliableBpmForTrack(track)).length,
@@ -59997,7 +60198,7 @@ function discoveryArtistCatalogStats(discovery = {}) {
   return stats;
 }
 
-function discoveryArtistScore(discovery = {}, prefs = {}, knownArtists = new Set(), mainArtist = "") {
+function discoveryArtistScore(discovery = {}, prefs = {}, knownArtists = new Set(), mainArtist = "", batch) {
   if (!discovery?.name) return -1000000;
   const weights = getWeights();
   const artistKey = artistMatchKey(discovery.name);
@@ -60005,7 +60206,7 @@ function discoveryArtistScore(discovery = {}, prefs = {}, knownArtists = new Set
   const style = discovery.style || "";
   const selectedStyle = prefs.style || "";
   const bio = String(discovery.bio || "").trim();
-  const stats = discoveryArtistCatalogStats(discovery);
+  const stats = discoveryArtistCatalogStats(discovery, batch);
   let score = 0;
 
   if (!artistKey) return -1000000;
@@ -60080,8 +60281,9 @@ function pickDiscovery(prefs, knownArtists, mainArtist, excludedDiscoveryNames =
   const pool = filtered.length ? filtered : styleScoped.filter((artist) => !excludedDiscoveryNames.has(normalize(artist.name)));
   const finalPool = pool.length ? pool : styleScoped;
 
+  const batch = { artists: finalPool };
   const scored = finalPool
-    .map((artist) => ({ artist, score: discoveryArtistScore(artist, prefs, knownArtists, mainArtist) }))
+    .map((artist) => ({ artist, score: discoveryArtistScore(artist, prefs, knownArtists, mainArtist, batch) }))
     .sort((a, b) => b.score - a.score);
 
   return pickWeightedDiscovery(scored) || finalPool[Math.floor(Math.random() * finalPool.length)];
@@ -60123,9 +60325,17 @@ function clearSwipeVisualGhosts() {
 }
 
 function removeSwipeVisualGhost(ghost) {
-  swipeVisualGhosts.delete(ghost);
+  if (!swipeVisualGhosts.delete(ghost)) return;
   try { ghost.node.remove(); } catch (_) {
     try { ghost.node?.parentNode?.removeChild(ghost.node); } catch (_) {}
+  }
+  // An interrupted animation may finish again after a newer vote. Recycle
+  // at most one detached bitmap, never the current or a still-visible cover.
+  const surface = ghost.surface;
+  if (surface && !surface.isConnected && surface !== topSwipeArtworkRequest?.surface &&
+      ghost.node.contains(surface)) {
+    surface.remove();
+    spareSwipeSurface = surface;
   }
 }
 
@@ -60261,12 +60471,18 @@ function prepareSwipeExitArtwork(request) {
       topSwipeImage.getAttribute("src") !== request.url) return null;
   if (request.surface && !request.surface.isConnected) return request.surface;
   try {
-    const surface = document.createElement("canvas");
+    const surface = spareSwipeSurface || document.createElement("canvas");
+    spareSwipeSurface = null;
     const scale = Math.min(1, 768 / Math.max(topSwipeImage.naturalWidth, topSwipeImage.naturalHeight));
-    surface.width = Math.max(1, Math.round(topSwipeImage.naturalWidth * scale));
-    surface.height = Math.max(1, Math.round(topSwipeImage.naturalHeight * scale));
+    const width = Math.max(1, Math.round(topSwipeImage.naturalWidth * scale));
+    const height = Math.max(1, Math.round(topSwipeImage.naturalHeight * scale));
+    if (surface.width !== width) surface.width = width;
+    if (surface.height !== height) surface.height = height;
     surface.className = topSwipeImage.className;
-    surface.getContext("2d").drawImage(topSwipeImage, 0, 0, surface.width, surface.height);
+    const ctx = surface.getContext("2d");
+    // Transparent pixels must replace, never reveal, the previous sleeve.
+    ctx.globalCompositeOperation = "copy";
+    ctx.drawImage(topSwipeImage, 0, 0, width, height);
     request.surface = surface;
     return surface;
   } catch (_) {
@@ -60376,7 +60592,7 @@ function animateTopSwipeExit(direction, speed = 0, gesture = null) {
     ghost.remove();
     throw error;
   }
-  const context = { node: ghost, animation, clock };
+  const context = { node: ghost, animation, clock, surface };
   swipeVisualGhosts.add(context);
   swipeMotionFinished(animation).then(() => removeSwipeVisualGhost(context));
   const reaction = (prepared && request.exitReactions?.[direction]) || buildSwipeReaction(direction);
@@ -60987,17 +61203,23 @@ function setSwipeDragVisual(dx = 0, element = swipeDragState?.element || swipeTr
   const reducedMotion = typeof swipeMotionPreference !== "undefined" ? swipeMotionPreference?.matches :
     typeof window !== "undefined" && window.matchMedia?.("(prefers-reduced-motion: reduce)")?.matches;
   const verticalDrift = reducedMotion ? 0 : Math.max(-18, Math.min(18, dy * 0.14));
-  element.style.setProperty("--swipe-x", `${dx}px`);
-  element.style.setProperty("--swipe-y", `${verticalDrift}px`);
+  // The gesture owns one surface. Reuse the mode captured on pointerdown
+  // and write only coordinates that changed, even on a high-rate pointer.
+  const held = swipeDragState?.element === element ? swipeDragState : null;
+  if (held?.paintX !== dx) element.style.setProperty("--swipe-x", `${dx}px`);
+  if (held?.paintY !== verticalDrift) element.style.setProperty("--swipe-y", `${verticalDrift}px`);
   // Once a side is fully lit only the position changes. Keep following the
   // finger, including a reversal, without restyling the whole sleeve.
-  if (swipeDragState?.element === element) {
-    if (swipeDragState.renderedProgress === progress && swipeDragState.reducedMotion === reducedMotion) return;
-    swipeDragState.renderedProgress = progress;
-    swipeDragState.reducedMotion = reducedMotion;
+  if (held) {
+    held.paintX = dx;
+    held.paintY = verticalDrift;
+    if (held.renderedProgress === progress && held.reducedMotion === reducedMotion) return;
+    held.renderedProgress = progress;
+    held.reducedMotion = reducedMotion;
   }
   element.style.setProperty("--swipe-rotate", `${reducedMotion ? 0 : progress * 7}deg`);
-  const scale = element === topSwipeCard && isWebVisualRefreshEnabled()
+  const studio = held?.studio ?? (element === topSwipeCard && isWebVisualRefreshEnabled());
+  const scale = studio
     ? 1.008 - intensity * 0.008
     : 1 - intensity * 0.018;
   element.style.setProperty("--swipe-scale", String(reducedMotion ? 1 : scale));
@@ -61227,17 +61449,33 @@ function swipePreviewStarting() {
     !trackPreview.error && !trackPreview.ended;
 }
 
+// A vote schedules several updates at the same deadline. On WebKit the
+// idle fallback may run all of them before one paint. Drain ready jobs in
+// order, one per slice, without combining or dropping individual feedback.
+const swipeUiJobs = [];
+function drainSwipeUiJobs() {
+  if (swipeDragState || swipeFeedbackBusy || swipeVisualGhosts.size ||
+      swipeVisualMotions.has(topSwipeCard) || swipeReturnTimers.has(topSwipeCard) || swipePreviewStarting()) {
+    schedulePostBootIdleTask(drainSwipeUiJobs, { delayMs: 64 });
+    return;
+  }
+  const run = swipeUiJobs[0];
+  try {
+    run();
+  } finally {
+    swipeUiJobs.shift();
+    if (swipeUiJobs.length) schedulePostBootIdleTask(drainSwipeUiJobs, { delayMs: 16 });
+  }
+}
+
 function scheduleSwipeUiUpdate(callback, delayMs = 260) {
-  const run = () => {
-    if (isWebVisualRefreshEnabled() && (swipeDragState || swipeFeedbackBusy || swipePreviewStarting() ||
-        swipeVisualGhosts.size || swipeVisualMotions.has(topSwipeCard))) {
-      window.setTimeout(run, 80);
-      return;
-    }
-    callback();
-  };
-  // Leave room to present the final frame after WebKit resolves finished.
-  schedulePostBootIdleTask(run, { delayMs, timeoutMs: 5000 });
+  if (!isWebVisualRefreshEnabled()) {
+    schedulePostBootIdleTask(callback, { delayMs, timeoutMs: 5000 });
+    return;
+  }
+  schedulePostBootIdleTask(() => {
+    if (swipeUiJobs.push(callback) === 1) schedulePostBootIdleTask(drainSwipeUiJobs, { timeoutMs: 5000 });
+  }, { delayMs, timeoutMs: 5000 });
 }
 
 function presentInstantSwipeRecommendation({
@@ -61327,7 +61565,12 @@ function presentInstantSwipeRecommendation({
     renderDiscovery(currentDiscovery);
   };
   if (swipeFeedbackBusy && isWebVisualRefreshEnabled()) scheduleSwipeUiUpdate(refreshDiscovery);
-  else window.setTimeout(refreshDiscovery, 0);
+  else window.setTimeout(() => {
+    // A user can already be dragging the first recommendation.
+    if (isWebVisualRefreshEnabled() && (swipeDragState || studioWaveBusy() || swipePreviewStarting())) {
+      scheduleSwipeUiUpdate(refreshDiscovery);
+    } else refreshDiscovery();
+  }, 0);
   registerRecommendationDelivery(track, finalPrefs);
   const currentTrackKey = recommendationTrackKey(track);
   if (Array.isArray(suggestionQueueTracks) && suggestionQueueTracks.length) {
@@ -61336,6 +61579,7 @@ function presentInstantSwipeRecommendation({
       .slice(0, SUGGESTION_QUEUE_TARGET);
     suggestionQueueContextKey = recommendationContextKey(finalPrefs);
     if (!swipeFeedbackBusy || !isWebVisualRefreshEnabled()) renderSuggestionQueue(finalPrefs);
+    else if (suggestionQueueList?.firstChild) renderSuggestionQueue(null);
   }
   // The prepared deck already owns the next swipe. Give it the first idle
   // slices and coalesce secondary queue work across bursts of votes.
@@ -62846,15 +63090,19 @@ async function passCurrentTrackFromSwipe(triggerEl = swipePassBtn, handoff = nul
   return generated;
 }
 
-function animateSwipeCommit(element, direction = "like", heldWidth = 0) {
+function animateSwipeCommit(element, direction = "like", heldWidth = 0, studio = false) {
   if (!element) return;
-  const width = heldWidth || swipeThresholds(element).width;
-  const sign = direction === "like" ? 1 : -1;
-  const exitX = sign * Math.max(width * 1.28, 390);
-  element.style.setProperty("--swipe-exit-x", `${exitX}px`);
-  element.style.setProperty("--swipe-exit-y", "-18px");
-  element.style.setProperty("--swipe-exit-rotate", `${sign * 18}deg`);
-  element.style.setProperty("--swipe-progress", "1");
+  // Studio owns its transform via the slide/ghost. Avoid a layout read
+  // and writes to legacy keyframe properties on the live sleeve.
+  if (!studio) {
+    const width = heldWidth || swipeThresholds(element).width;
+    const sign = direction === "like" ? 1 : -1;
+    const exitX = sign * Math.max(width * 1.28, 390);
+    element.style.setProperty("--swipe-exit-x", `${exitX}px`);
+    element.style.setProperty("--swipe-exit-y", "-18px");
+    element.style.setProperty("--swipe-exit-rotate", `${sign * 18}deg`);
+    element.style.setProperty("--swipe-progress", "1");
+  }
   element.style.setProperty("--swipe-like-opacity", direction === "like" ? "1" : "0");
   element.style.setProperty("--swipe-pass-opacity", direction === "pass" ? "1" : "0");
 }
@@ -62897,7 +63145,7 @@ async function completeSwipeFeedback(direction, triggerEl = swipeTrackCard, { re
     runSwipeFeedbackUiEffect(() => renderDiscoveryFilterSummary());
     const decorated = runSwipeFeedbackUiEffect(() => {
       animatedEl.classList.remove("is-dragging", "is-returning");
-      animateSwipeCommit(animatedEl, direction, gesture?.width);
+      animateSwipeCommit(animatedEl, direction, gesture?.width, animatedEl === topSwipeCard && isWebVisualRefreshEnabled());
       if (!retry) handoff = glidePlayingSwipe(animatedEl, direction, gesture);
       if (handoff) return;
       // A paused or unopened player must still start in this gesture.
@@ -62987,10 +63235,14 @@ function updateSwipePointerIntent(state, dx, now) {
     // Time spent listening with the finger held down is not swipe velocity.
     samples = [{ at: now - 16, dx: Number(state.dx || 0) }];
   } else {
-    samples = samples.filter(sample => sample.at >= now - 120);
+    // Keep the same 120 ms / 64 point velocity window without allocating
+    // two arrays for every pointermove.
+    let drop = Math.max(0, samples.length - 63);
+    while (drop < samples.length && samples[drop].at < now - 120) drop++;
+    if (drop) samples.splice(0, drop);
   }
   samples.push({ at: now, dx });
-  state.motionSamples = samples.slice(-64);
+  state.motionSamples = samples;
 }
 
 function swipePointerReleaseVelocity(state) {
@@ -63109,7 +63361,7 @@ function handleSwipePointerMove(event) {
     return;
   }
   if (!swipeDragState.locked) {
-    const slop = swipeDragState.element === topSwipeCard && isWebVisualRefreshEnabled() ? 7 : 10;
+    const slop = swipeDragState.studio ? 7 : 10;
     if (Math.hypot(dx, dy) < slop || Math.abs(dx) <= Math.abs(dy) * 1.15) return;
     swipeDragState.locked = true;
     swipeDragState.element.classList.add("is-dragging");
@@ -63168,7 +63420,8 @@ function beginSwipePointer(event, element) {
   if (event.isPrimary === false) return;
   if (typeof event.button === "number" && event.button > 0) return;
   if (shouldIgnoreSwipePointerStart(event)) return;
-  const positioned = element === topSwipeCard && event.pointerType === "touch" && isWebVisualRefreshEnabled() &&
+  const studio = element === topSwipeCard && isWebVisualRefreshEnabled();
+  const positioned = studio && event.pointerType === "touch" &&
     window.CSS?.supports?.("-webkit-touch-callout", "none");
   // Claim an accepted contact before any layout work. WebKit may have
   // implicitly captured this pointer on the sleeve already.
@@ -63178,10 +63431,9 @@ function beginSwipePointer(event, element) {
   } catch (_) {}
   const measured = positioned && typeof swipeTouchGeometry !== "undefined" && swipeTouchGeometry;
   const artCenter = measured?.artCenter || null;
-  const webMouse = event.pointerType === "mouse" && element === topSwipeCard && isWebVisualRefreshEnabled();
+  const webMouse = event.pointerType === "mouse" && studio;
   const width = Math.max(1, measured?.width || element.offsetWidth || 320);
-  const transformOnly = webMouse || (!positioned && event.pointerType === "touch" &&
-    element === topSwipeCard && isWebVisualRefreshEnabled());
+  const transformOnly = webMouse || (!positioned && event.pointerType === "touch" && studio);
   const exitBox = transformOnly ? {
     host: element.offsetParent || element.parentElement, parent: element.parentElement,
     offsetLeft: element.offsetLeft, offsetTop: element.offsetTop, offsetWidth: width, offsetHeight: element.offsetHeight,
@@ -63195,7 +63447,7 @@ function beginSwipePointer(event, element) {
     element,
     pointerId: event.pointerId,
     pointerType: event.pointerType,
-    webMouse,
+    studio, webMouse,
     zeroButtonCapture: webMouse && event.button === 0 && event.buttons === 0,
     desktopMouse: webMouse && window.matchMedia?.("(pointer: fine)")?.matches,
     track: currentRecommendation,
@@ -63213,7 +63465,7 @@ function beginSwipePointer(event, element) {
     dx: 0,
     dy: 0
   };
-  if (element === topSwipeCard && isWebVisualRefreshEnabled()) {
+  if (studio) {
     // Mobile WebKit can keep the cover's accelerated transform frozen while
     // the finger is down. Keep the same coordinate system through recoil.
     element.parentElement?.querySelector?.(".web-swipe-glide-reaction")?.remove();
@@ -63237,8 +63489,9 @@ function renderRecordingDetails(track, signals, displayLabel) {
 function scheduleRecommendationDetailRender(track, prefs, afterWebSwipe = false, details = null) {
   const trackKey = recommendationTrackKey(track);
   const token = ++recommendationDetailRenderToken;
-  // A swipe only needs the sleeve and audio in its release task. On a
-  // loaded device give subsequent gestures a chance between detail groups.
+  // The very first card can be swiped while its secondary panels hydrate.
+  // Split that work too, without delaying the cover or duplicating details.
+  const sliced = afterWebSwipe || isWebVisualRefreshEnabled();
   // Validate the original token again at each yield, even for the same song.
   const recording = () => {
     if (afterWebSwipe) {
@@ -63246,23 +63499,27 @@ function scheduleRecommendationDetailRender(track, prefs, afterWebSwipe = false,
       void hydrateSpotifyLinkForTrack(track);
       void loadSocialComments({ targetType: socialCommentsState.targetType, silent: true });
     }
+  };
+  const context = () => {
     renderRecommendationWhy(track, prefs);
     renderTrackCardSignals(track, prefs);
+  };
+  const guide = () => {
     renderGenreGuide(track);
-    if (afterWebSwipe) renderStyleInfoBubble(styleEl?.value || "", { reveal: Boolean(styleEl?.value) });
+    if (afterWebSwipe) renderStyleInfoBubble(styleEl?.value || "", { reveal: Boolean(styleEl?.value), refreshCoverage: false });
   };
   const artist = () => {
     renderArtistVisualFallback(track);
     void hydrateArtistVisual(track);
-    if (!afterWebSwipe) void hydrateTrackCoverArt(track);
+    if (!sliced) void hydrateTrackCoverArt(track);
     resetRadioBrowserPanel(track);
     void revealListeningNarrative(track, prefs);
     applyGenreVibeTheme(track.style);
   };
   const filters = () => {
-    renderSwipeStyleRail();
+    renderSwipeStyleRail({ reuse: afterWebSwipe });
     if (generatedBadge) generatedBadge.textContent = t("generatedNow");
-    if (primaryTrackCard && !afterWebSwipe) {
+    if (primaryTrackCard && !sliced) {
       primaryTrackCard.classList.remove("fresh");
       void primaryTrackCard.offsetWidth;
       primaryTrackCard.classList.add("fresh");
@@ -63278,12 +63535,15 @@ function scheduleRecommendationDetailRender(track, prefs, afterWebSwipe = false,
     renderTopListeners(track);
     renderTrackInsightPanel(track, prefs);
   };
-  const groups = [recording, artist, filters, insight];
+  // Keep the first batch small. Metadata, taste explanations and genre
+  // hints all touch separate sections and can yield to a new pointerdown.
+  const groups = afterWebSwipe ? [recording, context, guide, artist, filters, insight]
+    : [context, guide, artist, filters, insight];
   let next = 0;
   const run = () => {
     if (token !== recommendationDetailRenderToken) return;
     if (trackKey && recommendationTrackKey(currentRecommendation) !== trackKey) return;
-    if (!afterWebSwipe) {
+    if (!sliced) {
       for (const render of groups) render();
       return;
     }
@@ -63291,15 +63551,28 @@ function scheduleRecommendationDetailRender(track, prefs, afterWebSwipe = false,
       schedulePostBootIdleTask(run, { delayMs: 80 });
       return;
     }
+    // When the vote queue is draining, share its time slices. Independent
+    // WebKit timers can otherwise deliver two panel groups in the same frame.
+    if (swipeUiJobs.length && swipeUiJobs[0] !== run) {
+      swipeUiJobs.push(run);
+      return;
+    }
     groups[next++]();
-    if (next < groups.length) schedulePostBootIdleTask(run, { delayMs: 16 });
+    if (next < groups.length) {
+      if (swipeUiJobs.length) swipeUiJobs.push(run);
+      else schedulePostBootIdleTask(run, { delayMs: 16 });
+    }
   };
 
-  if (afterWebSwipe) {
+  if (sliced) {
     // Start missing artwork immediately. Secondary panels can wait until the
     // outgoing card and the incoming card have both finished or been canceled.
     void hydrateTrackCoverArt(track);
-    void Promise.allSettled(swipeAnimationCompletions()).then(() => schedulePostBootIdleTask(run, { delayMs: 80 }));
+    if (afterWebSwipe) {
+      void Promise.allSettled(swipeAnimationCompletions()).then(() => schedulePostBootIdleTask(run, { delayMs: 80 }));
+    } else {
+      schedulePostBootIdleTask(run, { delayMs: 16 });
+    }
     return;
   }
   window.requestAnimationFrame(() => {
@@ -63344,7 +63617,9 @@ function renderRecommendation(track, prefs, { exactEdition = false, onSwipeCardR
   // deck was already prepared. Keep the deck's "Agora" slot anchored to the
   // track the listener is actually seeing, so a stale card is never presented
   // as current or reused by the next swipe.
-  if (!chartPreview && Array.isArray(suggestionQueueTracks) && suggestionQueueTracks.length) {
+  // The instant presenter removes the selected recording before scheduling
+  // its new queue. Do not prepend it only to scan and remove it again.
+  if (!(webSwipe && onSwipeCardReady) && !chartPreview && Array.isArray(suggestionQueueTracks) && suggestionQueueTracks.length) {
     const renderedTrackKey = recommendationTrackKey(track);
     const queueAnchorKey = recommendationTrackKey(suggestionQueueTracks[0]);
     if (renderedTrackKey && renderedTrackKey !== queueAnchorKey) {
@@ -64775,7 +65050,7 @@ function quizOfferStateReady() {
   if (publicVisitorMode || sharedSpiritViewMode) return false;
   if (preAppScreensVisible()) return false;
   if (appContent?.classList.contains("hidden")) return false;
-  if (searchOverlay && !searchOverlay.classList.contains("hidden")) return false;
+  if (searchOverlayLocks > 0 || (searchOverlay && !searchOverlay.classList.contains("hidden"))) return false;
   if (recommendationRunBusy) return false;
   return true;
 }
@@ -65465,6 +65740,7 @@ function upsertProfileArtistCandidate(candidates, data = {}, targetStyles = [], 
 
 function buildProfileArtistRecommendationCandidates(targetStyles = [], excludedArtists = new Set()) {
   const candidates = new Map();
+  const batch = { artists: discoveryCatalog };
 
   discoveryCatalog.forEach((artist) => {
     if (!artist?.name || !artist?.style) return;
@@ -65479,7 +65755,7 @@ function buildProfileArtistRecommendationCandidates(targetStyles = [], excludedA
       soundcloudUrl: artist.soundcloudUrl,
       bandcampUrl: artist.bandcampUrl,
       source: "discovery",
-      score: discoveryArtistScore(artist, { style: artist.style }, excludedArtists, "") + affinity * 0.6,
+      score: discoveryArtistScore(artist, { style: artist.style }, excludedArtists, "", batch) + affinity * 0.6,
       support: 1.4
     }, targetStyles, excludedArtists);
   });
@@ -66704,6 +66980,11 @@ async function openSavedLibraryTrack(entry, button) {
     stopAllActivePlayback({ reason: "saved_library_replay" });
     setActiveAppTab("discover");
     restoreRecommendationSurfaceSnapshot({ track, prefs: { style: track.style }, discovery: null });
+    // Replaying a saved recording bypasses registerRecommendationDelivery.
+    // Warm its first swipe without counting a discovery or changing the edition.
+    if (currentRecommendation === track && recommendationSessionIsCurrent(sessionGeneration)) {
+      runSwipeFeedbackUiEffect(() => schedulePreparedSwipeDeck({ allowRefill: false }));
+    }
     setLibraryReplayStatus("ready");
     trackRecommendationEvent("saved_track_replayed", track, lastPrefs || {}, { source: "library" });
     document.getElementById("swipeStartPanel")?.scrollIntoView({ block: "start", behavior: "auto" });
@@ -70529,6 +70810,7 @@ async function generateRecommendationFromPrefs(
     avoidArtistName = "",
     allowKnownFallback = false,
     preferReadyStylePreview = false,
+    onSearchProgress,
     sessionGeneration = recommendationSessionGeneration,
     searchBudget = createSurpriseSearchBudget()
   } = {}
@@ -70539,6 +70821,7 @@ async function generateRecommendationFromPrefs(
   try {
     prefs = normalizeRecommendationPrefs(prefs);
     if (resetRejected) rejectedArtists = new Set();
+    onSearchProgress?.(32, t("searchOverlayCatalog"));
     const authorizedCatalogRequest = loadAuthorizedPreviewCatalog();
     if (authorizedCatalogRequest) {
       await authorizedCatalogRequest;
@@ -70572,6 +70855,7 @@ async function generateRecommendationFromPrefs(
         knownTracksText || quickSurpriseKnownTracksEl?.value || "",
         ...(Array.isArray(avoidTrackTitles) ? avoidTrackTitles : [])
       ].join(",")));
+      onSearchProgress?.(64, t("searchOverlayGenerating"));
       const track = pickReviewedStyleRecommendation(prefs, { avoidArtistName, excludedTrackKeys, excludedTrackTitles });
       if (!track) {
         // Distinguish exhausted history/exclusions from an empty filter range or
@@ -70579,6 +70863,7 @@ async function generateRecommendationFromPrefs(
         recommendationBlockedByKnown = reviewedStylePlaybackCandidates(prefs).length > 0;
         return false;
       }
+      onSearchProgress?.(86, t("searchOverlayFinishing"));
       recommendationCommitted = await presentDiscoveryRecommendationWithPlayback({ track, prefs });
       return recommendationCommitted;
     }
@@ -70586,6 +70871,7 @@ async function generateRecommendationFromPrefs(
       // Load verified clips before trying legacy provider IDs for an explicit style.
       await waitForSelectedStyle(prefs.style, searchBudget);
       assertRecommendationSessionCurrent(sessionGeneration);
+      onSearchProgress?.(64, t("searchOverlayGenerating"));
       const track = pickInteractionBudgetTrack({
         prefs, sourceTrack: previousSurfaceSnapshot?.track, avoidArtistName, preferRepairedPreview: true
       });
@@ -70616,6 +70902,7 @@ async function generateRecommendationFromPrefs(
         prewarmPlaybackCandidates(eligible.filter(track => automaticDiscoveryPreviewCandidates(track).length > 0).slice(0, 4));
         return false;
       }
+      onSearchProgress?.(86, t("searchOverlayFinishing"));
       const ready = await presentDiscoveryRecommendationWithPlayback({ track: candidate, prefs });
       assertRecommendationSessionCurrent(sessionGeneration);
       if (currentRecommendation !== candidate) return false;
@@ -71421,13 +71708,14 @@ async function generateRecommendationWithOverlay(prefs, options = {}, mode = "de
   if (manageBusyUi) setRecommendationRunBusy(true);
   try {
     const generated = await withSearchOverlay(t("searchOverlayPreparing"), async (update) => {
-      if (mode === "catalog") update(18, t("searchOverlayCatalog"));
+      if (isWebVisualRefreshEnabled()) recommendationOptions.onSearchProgress = update;
+      else if (mode === "catalog") update(18, t("searchOverlayCatalog"));
       else update(24, t("searchOverlayGenerating"));
       const generatedResult = await generateRecommendationFromPrefs(prefs, recommendationOptions);
       assertRecommendationSessionCurrent(sessionGeneration);
       update(92, t("searchOverlayFinishing"));
       return generatedResult;
-    });
+    }, { style: prefs.style });
     assertRecommendationSessionCurrent(sessionGeneration);
     if (generated) {
       playUiSfx("search-done");
@@ -71858,10 +72146,13 @@ async function runRecommendation() {
         }
       }
       if (blockedByCoverage) return;
-      update(74, t("searchOverlayGenerating"));
-      recommendationGenerated = await generateRecommendationFromPrefs(prefs, { resetRejected: false });
+      const studio = isWebVisualRefreshEnabled();
+      if (!studio) update(74, t("searchOverlayGenerating"));
+      recommendationGenerated = await generateRecommendationFromPrefs(prefs, {
+        resetRejected: false, onSearchProgress: studio ? update : undefined
+      });
       update(94, t("searchOverlayFinishing"));
-    });
+    }, { style: prefs.style });
     if (blockedByCoverage) {
       playUiSfx("notice");
       if (surfaceSnapshot?.track) {
@@ -72957,6 +73248,13 @@ bind(trackAiRefreshBtn, "click", async () => {
     showToast(t("trackAiUpdatedToast"));
   });
 });
+bind(document.getElementById("resultMoreDetails"), "toggle", (event) => {
+  if (event.target.open && !suggestionQueueList?.firstChild && suggestionQueueTracks.length &&
+      recommendationTrackKey(suggestionQueueTracks[0]) === recommendationTrackKey(currentRecommendation)) {
+    renderSuggestionQueue();
+  }
+});
+
 bind(suggestionQueueList, "click", async (event) => {
   const target = event.target instanceof Element ? event.target.closest("button[data-queue-index]") : null;
   if (!target) return;

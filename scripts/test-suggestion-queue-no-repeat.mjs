@@ -323,6 +323,47 @@ await check("Queue ranking preserves ordering and scopes artist overrides to the
   assert.equal(ctx.isArtistMatch("AlphaBeta and Duo", "Alpha"), false);
 });
 
+await check("Collapsed suggestions retain recordings without building stale controls", () => {
+  const { ctx, first, second } = fixture();
+  const details = { open: false };
+  const children = [];
+  ctx.suggestionQueueCard = { closest: () => details, classList: { add() {}, remove() {} } };
+  ctx.suggestionQueueList = {
+    firstChild: {}, replaceChildren(fragment) { this.firstChild = fragment?.children[0]; }
+  };
+  ctx.currentRecommendation = second;
+  ctx.suggestionQueueTracks = [second, first];
+  const prefs = { style: "house" };
+  ctx.renderSuggestionQueue(prefs); // No createElement while closed
+  assert.equal(ctx.suggestionQueueList.firstChild, undefined);
+  assert.equal(ctx.suggestionQueueTracks[0], second);
+  ctx.document.createDocumentFragment = () => ({ children, appendChild(node) { children.push(node); } });
+  ctx.document.createElement = () => ({
+    classList: { add() {} }, dataset: {}, append(...items) { this.items = items; }
+  });
+  details.open = true;
+  ctx.renderSuggestionQueue(prefs);
+  assert.equal(children.length, 2);
+  assert.equal(children[0].items[1].textContent, second.song + " • " + second.artist);
+  assert.equal(children[0].items.at(-1).disabled, true);
+  assert.equal(children[1].items.at(-1).dataset.queueIndex, "1");
+});
+
+await check("Only immutable name forms are reused, within a bounded cache", () => {
+  const { ctx } = fixture();
+  const normalize = ctx.normalize;
+  let calls = 0;
+  ctx.normalize = value => { calls++; return normalize(value); };
+  for (let i = 0; i < 20; i++) {
+    assert(ctx.isArtistMatch("Écho (Live) feat Duo", "Echo"));
+    assert(!ctx.isArtistMatch("Échobase feat Duo", "Echo"));
+  }
+  assert(calls <= 6);
+  for (let i = 0; i < 1100; i++) ctx.isArtistMatch("Name " + i, "Name");
+  assert(ctx.artistNameForms.size <= 1024);
+  assert(ctx.isArtistMatch("Écho (Live) feat Duo", "Echo"));
+});
+
 await check("a short queue scores each available recording at most once", () => {
   const { ctx, first, second } = fixture();
   const visits = [];

@@ -37,6 +37,7 @@
     <link rel="terms-of-service" href="terms.html" />
     <link rel="preload" href="styles.min.css?v=20261208depth2" as="style" />
     <link rel="preload" href="assets/image-bank/png/logos/sonic-search-logo-horizontal-updated.png?v=20260713fluid1" as="image" type="image/png" />
+    <link rel="preload" href="app.min.js?v=20261220palette58" as="script" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="preconnect" href="https://w.soundcloud.com" crossorigin />
@@ -162,8 +163,8 @@
       .swipe-card-reason,.track-micro-reason{margin:.55rem 0 0;color:rgba(218,239,255,.78);font-size:.9rem;line-height:1.45}.track-status-badges{margin:.35rem 0 .7rem}.track-micro-reason{max-width:52rem;color:rgba(190,221,255,.8)}.main-track.is-saved,.swipe-track-card.is-saved{outline:1px solid rgba(144,255,175,.42);box-shadow:0 0 0 1px rgba(144,255,175,.16),0 22px 60px rgba(73,255,145,.08)}
       @media (max-width:760px){.swipe-preview-pulse{inset:auto 14% 9% 14%;height:28px}.swipe-status-badge{font-size:.66rem}}
     </style>
-    <link rel="stylesheet" href="web-style-picker.css?v=20261220studio53c" />
-    <link rel="stylesheet" href="web-visual-refresh.css?v=20261220studio53c" />
+    <link rel="stylesheet" href="web-style-picker.css?v=20261220fluid54" />
+    <link rel="stylesheet" href="web-visual-refresh.css?v=20261220palette58" />
     <link rel="stylesheet" href="web-swipe.css?v=20261220studio53c" />
     <link rel="stylesheet" href="dj-visual-refresh.css?v=20261220studio53c" />
     <link rel="stylesheet" href="news-visual-refresh.css?v=20261220studio53c" />
@@ -266,6 +267,35 @@
     </section>
     <section id="searchOverlay" class="search-overlay hidden" aria-live="polite" aria-busy="true">
       <div class="search-card">
+        <div class="studio-press" aria-hidden="true" hidden>
+          <div class="press-disc"></div>
+          <svg class="press-arm" viewBox="0 0 272 200" fill="none" focusable="false">
+            <defs>
+              <linearGradient id="pressChrome" x1="0" y1="0" x2="1" y2=".25">
+                <stop stop-color="#525056"/><stop offset=".26" stop-color="#fcf7ed"/>
+                <stop offset=".66" stop-color="#928e8a"/><stop offset="1" stop-color="#373638"/>
+              </linearGradient>
+            </defs>
+            <circle cx="136" cy="100" r="96" stroke="#fff" stroke-opacity=".22" stroke-width="4" stroke-dasharray="1 4.0265"/>
+            <circle class="press-cue" cx="136" cy="100" r="96" stroke="currentColor" stroke-width="4" stroke-dasharray="1.7 3.3265"/>
+            <circle cx="235" cy="40" r="17" fill="#141416" stroke="#555256"/>
+            <circle cx="235" cy="40" r="13" fill="url(#pressChrome)"/>
+            <circle cx="235" cy="40" r="10" fill="#202023"/>
+            <g class="press-needle">
+              <path d="M235 24v64q0 12-8 19l-27 23" stroke="#000" stroke-width="7" opacity=".65" transform="translate(2 3)"/>
+              <path d="M235 24v64q0 12-8 19l-27 23" stroke="#6c6866" stroke-width="5"/>
+              <path d="M234 24v64q0 12-8 19l-27 23" stroke="#ebe7e0" stroke-width="2"/>
+              <rect x="229" y="14" width="12" height="14" rx="2" fill="url(#pressChrome)"/>
+              <circle cx="235" cy="40" r="6" fill="url(#pressChrome)"/>
+              <circle cx="235" cy="40" r="2.5" fill="#131315"/>
+              <g transform="translate(199 130) rotate(-41)">
+                <rect x="-10" y="-5" width="21" height="11" rx="2" fill="#1c1b1f" stroke="#7c7677"/>
+                <path d="M-7-4v9" stroke="currentColor" stroke-width="5"/>
+                <path d="M4-4V-16" stroke="#e9e6e1" stroke-linecap="round" stroke-width="2.5"/>
+              </g>
+            </g>
+          </svg>
+        </div>
         <div class="search-visual" aria-hidden="true">
           <div class="search-icon"></div>
           <div class="search-rings">
@@ -3365,7 +3395,7 @@
             <span lang="en">A product of</span>
             <span lang="es">Un producto de</span>
           </span>
-          <img class="sonic-credit-logo" src="assets/image-bank/png/logos/cbk-labs.png" width="440" height="179" alt="CBK Labs" loading="lazy" decoding="async" />
+          <img class="sonic-credit-logo" src="assets/image-bank/png/logos/cbk-labs.png" width="440" height="179" alt="CBK Labs" fetchpriority="low" decoding="async" />
           <svg class="sonic-credit-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
             <path d="M3.5 12.5l9-9m-7 0h7v7"/>
           </svg>
@@ -3677,10 +3707,10 @@
     <script defer src="friend-messages.js?v=20261207review1"></script>
     <script defer src="friends.js?v=20261201messages1"></script>
     <script defer src="weekly-recommends.js?v=20261116weekly4"></script>
-    <script defer src="web-style-art.js?v=20261217discovery43"></script>
-    <script defer src="web-visual-refresh.js?v=20261220studio53c"></script>
-    <script defer src="web-style-picker.js?v=20261217art1"></script>
+    <script defer src="web-style-art.js?v=20261220fluid54"></script>
+    <script defer src="web-visual-refresh.js?v=20261220palette58"></script>
+    <script defer src="web-style-picker.js?v=20261220fluid54"></script>
     <script defer src="discovery-experience.js?v=20261209mobile4"></script>
-    <script defer src="app.min.js?v=20261220studio53b"></script>
+    <script defer src="app.min.js?v=20261220palette58"></script>
   </body>
 </html>
