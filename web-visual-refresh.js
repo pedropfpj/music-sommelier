@@ -568,21 +568,12 @@
       '<div class="studio-clock" aria-hidden="true"><span>00:00</span><b></b><span>--:--</span></div>';
     const seek = wave.querySelector("input");
     const clock = wave.lastElementChild;
-    // Keep the original transport available, including platform-specific options.
-    const native = doc.createElement("button");
-    native.type = "button";
-    native.className = "studio-native";
-    native.setAttribute("aria-controls", "trackPreview");
-    native.setAttribute("aria-expanded", "false");
-    // Building hidden media controls for each standby costs a new
-    // WebKit control tree on every vote. Retain the original HTML fallback
-    // until the Studio transport is active. Once requested, keep the
-    // browser controls ready across collapse, track swaps and retries.
-    let nativeRequested = false;
+    // One active transport. Leave the HTML fallback in place until the
+    // wave and playback button can control the same media element.
     function transport(waveOnly) {
       const media = audio();
       const controlled = preview.dataset.studioTransport === "wave";
-      if (waveOnly && !nativeRequested && media) {
+      if (waveOnly && media) {
         if (!controlled) preview.dataset.studioTransport = "wave";
         if (media.controls) media.controls = false;
       } else if (controlled) {
@@ -590,12 +581,53 @@
         if (media && !media.controls) media.controls = true;
       }
     }
-    native.addEventListener("click", () => {
-      nativeRequested = true;
-      transport(false);
-      const open = preview.classList.toggle("studio-expanded");
-      native.setAttribute("aria-expanded", String(open));
-    });
+    const platforms = panel.querySelector(".listening-platforms");
+    // WebKit can hand music.apple.com to an installed app without creating
+    // a tab. Leave that navigation native. If the listener stays here,
+    // offer the exact recording URL without a second navigation or player.
+    const apple = doc.getElementById("appleMusicLink");
+    if (platforms && apple) {
+      let pending, fallback;
+      const clear = () => {
+        root.clearTimeout(pending);
+        fallback?.remove();
+        fallback = null;
+      };
+      new root.MutationObserver(clear).observe(apple, { attributeFilter: ["hidden", "href"] });
+      root.addEventListener("blur", clear);
+      doc.addEventListener("visibilitychange", clear);
+      apple.addEventListener("click", () => {
+        clear();
+        const url = apple.href;
+        pending = root.setTimeout(() => {
+          if (doc.hidden || !doc.hasFocus() || !live || apple.hidden || apple.href !== url) return;
+          const copy = doc.createElement("button");
+          copy.type = "button";
+          copy.className = "studio-apple-copy";
+          const lang = doc.documentElement.lang.slice(0, 2);
+          copy.textContent = lang === "pt" ? "Copiar link do Apple Music" :
+            lang === "es" ? "Copiar enlace de Apple Music" : "Copy Apple Music link";
+          copy.addEventListener("click", async () => {
+            if (apple.hidden || apple.href !== url) return clear();
+            try {
+              await root.navigator.clipboard.writeText(url);
+              copy.textContent = lang === "pt" ? "Link copiado" : lang === "es" ? "Enlace copiado" : "Link copied";
+            } catch {
+              if (!copy.isConnected) return;
+              const field = doc.createElement("input");
+              field.readOnly = true;
+              field.value = url;
+              field.setAttribute("aria-label", copy.textContent);
+              copy.replaceWith(field);
+              fallback = field;
+              field.select();
+            }
+          });
+          fallback = copy;
+          platforms.append(copy);
+        }, 1250);
+      });
+    }
     const strip = doc.createElement("div");
     strip.className = "studio-strip";
     strip.innerHTML = '<div class="studio-next" hidden><strong></strong><div></div></div>' +
@@ -682,7 +714,6 @@
       actions.classList.toggle("studio-no-play", !showButton);
       actions.classList.toggle("studio-direct", available && direct);
       transport(available && direct && showButton);
-      if (native.hidden !== !direct) native.hidden = !direct;
       label(state, showButton && mode === "playing" ? words.playing : showButton && mode === "loading" ? words.loading : words.current);
       const pause = showButton && direct && mode === "playing";
       if (pause && play.getAttribute("aria-label") !== words.pause) play.setAttribute("aria-label", words.pause);
@@ -730,19 +761,19 @@
         playing: "Tocando agora", loading: "Carregando", current: "Faixa atual", pause: "Pausar",
         styles: "Estilos", seek: "Posição da prévia", upcoming: "Na sequência",
         space: "Espaço", toggle: "Play / pausa", skip: "Outra faixa",
-        hint: "Sugestões que podem mudar com sua escolha", native: "Controles do navegador"
+        hint: "Sugestões que podem mudar com sua escolha"
       },
       en: {
         playing: "Now playing", loading: "Loading", current: "Current track", pause: "Pause",
         styles: "Styles", seek: "Preview position", upcoming: "Up next",
         space: "Space", toggle: "Play / pause", skip: "Another track",
-        hint: "Suggestions may change with your choice", native: "Browser controls"
+        hint: "Suggestions may change with your choice"
       },
       es: {
         playing: "Sonando", loading: "Cargando", current: "Pista actual", pause: "Pausar",
         styles: "Estilos", seek: "Posición del avance", upcoming: "A continuación",
         space: "Espacio", toggle: "Reproducir / pausar", skip: "Otra pista",
-        hint: "Las sugerencias pueden cambiar con tu elección", native: "Controles del navegador"
+        hint: "Las sugerencias pueden cambiar con tu elección"
       }
     };
     function sync(empty) {
@@ -757,8 +788,7 @@
           card.before(tools);
           actions.prepend(wave);
           like.before(play);
-          actions.after(strip);
-          status.after(native);
+          (platforms || actions).after(strip);
           syncShortcuts();
         } else {
           styleLabel.remove();
@@ -769,7 +799,6 @@
           (audio() || status).after(play);
           play.removeAttribute("aria-label");
           transport(false);
-          native.remove();
           tools.remove();
           if (pendingClock) root.cancelAnimationFrame(pendingClock);
           pendingClock = 0;
@@ -783,7 +812,6 @@
       if (!live) return;
       reset();
       label(styleLabel, words.styles);
-      label(native, words.native);
       seek.setAttribute("aria-label", words.seek);
       label(upcoming.firstElementChild, words.upcoming);
       upcoming.title = words.hint;

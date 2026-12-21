@@ -140,6 +140,32 @@ try {
     assert.equal(await play.count(), 1);
     assert.equal(await page.locator(".studio-clock span").last().textContent(), "01:00");
     assert(Number(await seek.inputValue()) < 15, "The next song must not inherit the previous seek position");
+    // These are siblings of the controls, not a disclosure, the swipe
+    // ghost, or part of the lazy queue. Check the new destinations each time.
+    const group = page.locator(".studio-live .swipe-hero-actions + section.listening-platforms");
+    assert.equal(await page.locator(".studio-native,details.listening-platforms").count(), 0);
+    assert.equal(await page.locator("#trackPreview").count(), 1);
+    assert(await group.isVisible());
+    assert(await group.evaluate(section => {
+      const links = Array.from(section.querySelectorAll("a"));
+      const expected = [
+        buildSpotifyTrackLink(currentRecommendation), buildSpotifyArtistLink(currentRecommendation),
+        appleMusicRecordingLink(currentRecommendation), buildYouTubeTrackLink(currentRecommendation),
+        buildSoundCloudTrackLink(currentRecommendation),
+        bandcampLinkTrusted(currentRecommendation) ? buildBandcampTrackLink(currentRecommendation) : ""
+      ];
+      const top = section.previousElementSibling.getBoundingClientRect().bottom;
+      return links.length === expected.length && !section.closest("details") &&
+        section.getBoundingClientRect().top >= top - 1 &&
+        links.every((a, i) => {
+          const r = a.getBoundingClientRect();
+          if (!expected[i]) return a.hidden && !a.hasAttribute("href") && !r.width;
+          return a.href === new URL(expected[i]).href && a.target === "_blank" &&
+            a.relList.contains("noopener") && a.relList.contains("noreferrer") &&
+            r.height >= 44 && r.width >= 44 && r.left >= 0 && r.right <= innerWidth + 1 &&
+            a.getAttribute("aria-label")?.startsWith(a.dataset.lookup === "search" ? "Buscar" : "Abrir");
+        });
+    }), "Visible platform shortcuts must match this track");
     return votes();
   };
   const paused = () => page.waitForFunction(() =>
@@ -320,18 +346,9 @@ try {
   assert(await seek.isVisible());
   assert(await seek.getAttribute("aria-label"));
   assert(await play.getAttribute("aria-label"));
-  const native = page.locator(".studio-native");
+  assert.equal(await page.locator("#trackPreview").isVisible(), false);
   assert(await page.locator("#trackPreview").evaluate(el =>
     !el.controls && el.parentNode.dataset.studioTransport === "wave" && !el.paused));
-  await native.click();
-  assert(await page.locator("#trackPreview").evaluate(el =>
-    el.controls && !el.parentNode.dataset.studioTransport && !el.paused));
-  assert.equal(await native.getAttribute("aria-expanded"), "true");
-  assert(await page.locator("#trackPreview").isVisible());
-  await native.click();
-  assert.equal(await native.getAttribute("aria-expanded"), "false");
-  assert.equal(await page.locator("#trackPreview").isVisible(), false);
-  assert(await page.locator("#trackPreview").evaluate(el => el.controls && !el.paused));
   await play.click();
   await paused();
 
@@ -374,7 +391,7 @@ try {
 
   await card.press("ArrowRight");
   const liked = await started(first.key);
-  assert(await page.locator("#trackPreview").evaluate(el => el.controls && !el.paused));
+  assert(await page.locator("#trackPreview").evaluate(el => !el.controls && !el.paused));
   await moving(liked.key);
   assert.equal(liked.likes, first.likes + 1);
   assert.equal(liked.passes, first.passes);
@@ -412,10 +429,30 @@ try {
   await card.waitFor();
   assert.deepEqual(await votes(), skipped);
   assert.equal(await seek.count(), 1);
+  // Let the browser open a real tab but intercept navigation locally.
+  // The new destination must not consume a vote or lose the preview on return.
+  await context.route(/^https:\/\/(?:[a-z0-9-]+\.)*(?:spotify\.com|music\.apple\.com|youtube\.com|soundcloud\.com|bandcamp\.com)\//, route =>
+    route.fulfill({ contentType: "text/html", body: "<title>Local platform test</title>" }));
+  const outbound = page.locator(".listening-platforms a:visible").first();
+  const target = await outbound.getAttribute("href");
+  const beforeOpen = await time();
+  const [tab] = await Promise.all([context.waitForEvent("page"), outbound.click()]);
+  await tab.waitForURL(target);
+  assert.equal(await tab.evaluate(() => window.opener === null), true);
+  await tab.close();
+  await page.bringToFront();
+  await paused();
+  assert.deepEqual(await votes(), skipped);
+  assert(await time() >= beforeOpen - .1, "Leave the paused track ready to resume");
+  await play.click();
+  await resumed(beforeOpen);
+
   // Chart previews can be played but do not accept votes. Check both
   // entering Studio on such a track and switching back to discovery.
   await page.evaluate(() => updateSwipeFeedbackCard(null));
   await page.waitForFunction(() => !document.querySelector(".studio-live"));
+  assert(!(await page.locator(".listening-platforms").isVisible()));
+  assert(await page.locator("#trackPreview").evaluate(el => el.controls));
   await page.evaluate(() => {
     discoverTrendsTrackDetails.set(currentRecommendation, {});
     updateSwipeFeedbackCard(currentRecommendation);
@@ -521,6 +558,19 @@ try {
   });
   assert.deepEqual(queueTest, [0, 2, true, false, 1]);
   assert.deepEqual(await page.evaluate(() => window.waveRejections), []);
+  const guards = await page.evaluate(() => {
+    const bandcamp = document.getElementById("bandcampLink");
+    const old = bandcamp.getAttribute("href");
+    const results = [];
+    for (const url of ["https://music.bandcamp.com/track/test","https://bandcamp.com.example.org/track/test",
+      "https://user@music.bandcamp.com/","javascript:void(0)", ""]) {
+      setPlatformLink(bandcamp, url);
+      results.push(!bandcamp.hidden && !!bandcamp.getAttribute("href"));
+    }
+    setPlatformLink(bandcamp, old);
+    return results;
+  });
+  assert.deepEqual(guards, [true, false, false, false, false]);
   // WebKit also reports the intentionally refused network request through
   // pageerror. Match only that diagnostic for an exact denied fixture URL.
   const expectedDenials = new Set();
@@ -532,7 +582,7 @@ try {
     }
   }
   assert.deepEqual(errors.filter(message => !expectedDenials.has(message)), []);
-  console.log("PASS Estúdio", engine, width, height, "reactive wave, vinyl, fixed cover, reduced motion, autoplay, pause, seek, resume, Space, votes, skip, filters");
+  console.log("PASS Estúdio", engine, width, height, "reactive wave, vinyl, fixed cover, reduced motion, autoplay, pause, seek, resume, Space, votes, skip, filters, platform shortcuts and return");
 } finally {
   await browser?.close();
   await server.stop();

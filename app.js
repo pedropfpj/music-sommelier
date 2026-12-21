@@ -5112,7 +5112,7 @@ const SURPRISE_FAST_POOL_LIMIT = 96;
 const SURPRISE_SEARCH_BUDGET_MS = 8000;
 const SURPRISE_PREVIEW_LOOKUP_MS = 1200;
 const artistNameForms = new Map();
-const SONIC_APP_BUILD_ID = "20261220palette58";
+const SONIC_APP_BUILD_ID = "20261221links62";
 
 if (typeof window !== "undefined") {
   window.__sonicAppBuild = SONIC_APP_BUILD_ID;
@@ -10913,8 +10913,7 @@ function unstageSwipePlayer(audio) {
   }
 }
 
-// Direct playback in Studio uses the wave until the listener chooses
-// browser controls. Keep the same prepared media pipeline in both modes.
+// The Studio wave and the native fallback share the same prepared media pipeline.
 function canStageSwipePlayer(player) {
   return player?.isConnected && (player.controls || player.parentNode?.dataset?.studioTransport === "wave");
 }
@@ -32142,13 +32141,9 @@ function applyLanguage() {
   setText("#quizNextBtn", q("nextBtn"));
   setText("#quizRetryBtn", q("retryBtn"));
   setText("#quizCloseBtn", q("closeBtn"));
-  setText("#spotifyLink", currentLanguage === "en" ? "Listen on Spotify" : currentLanguage === "es" ? "Escuchar en Spotify" : "Ouvir no Spotify");
-  setText("#spotifyArtistLink", currentLanguage === "en" ? "Open artist" : currentLanguage === "es" ? "Abrir artista" : "Abrir artista");
-  syncSpotifyActionLabels(currentRecommendation || {});
-  setText("#youtubeLink", currentLanguage === "en" ? "Listen on YouTube" : currentLanguage === "es" ? "Escuchar en YouTube" : "Ouvir no YouTube");
-  setText("#soundcloudLink", currentLanguage === "en" ? "Listen on SoundCloud" : currentLanguage === "es" ? "Escuchar en SoundCloud" : "Ouvir no SoundCloud");
-  setText("#bandcampLink", currentLanguage === "en" ? "Listen on Bandcamp" : currentLanguage === "es" ? "Escuchar en Bandcamp" : "Ouvir no Bandcamp");
-  setText("#appleMusicLink", sonicTinyCopy("Abrir no Apple Music", "Open in Apple Music", "Abrir en Apple Music"));
+  for (const link of [spotifyLink, spotifyArtistLink, appleMusicLink, youtubeLink, soundcloudLink, bandcampLink]) {
+    if (link && !link.hidden) syncPlatformLabel(link);
+  }
   if (youtubePreviewFrame) {
     youtubePreviewFrame.title = currentLanguage === "en" ? "YouTube preview player" : currentLanguage === "es" ? "Player de preview YouTube" : "Player de preview YouTube";
   }
@@ -41793,15 +41788,9 @@ function renderGenreGuide(track) {
 }
 
 function hasSpotifyHost(rawUrl = "") {
-  const value = String(rawUrl || "").trim();
-  if (!value) return false;
-  try {
-    const parsed = new URL(value);
-    const host = normalize(parsed.hostname || "");
-    return host.includes("spotify.com") || host.includes("spotify.link");
-  } catch (_err) {
-    return false;
-  }
+  if (!rawUrl) return false;
+  const url = reviewedCatalogHttpsUrl(rawUrl);
+  return !!url && /(^|\.)spotify\.(com|link)$/.test(url.hostname);
 }
 
 function spotifyUrlPathIncludes(rawUrl = "", segment = "") {
@@ -41838,18 +41827,6 @@ function buildSpotifyArtistLink(track) {
   return artist ? spotifySearchUrl(artist) : "";
 }
 
-function spotifyTrackActionLabel(track) {
-  const href = buildSpotifyTrackLink(track);
-  const directTrack = spotifyUrlPathIncludes(href, "track");
-  if (directTrack && track?.spotifyVerified === true) {
-    return sonicTinyCopy("Abrir faixa no Spotify", "Open track on Spotify", "Abrir pista en Spotify");
-  }
-  if (directTrack) {
-    return sonicTinyCopy("Abrir no Spotify", "Open on Spotify", "Abrir en Spotify");
-  }
-  return sonicTinyCopy("Buscar faixa no Spotify", "Search track on Spotify", "Buscar pista en Spotify");
-}
-
 function spotifyArtistActionLabel(track) {
   const href = buildSpotifyArtistLink(track);
   if (!href) return sonicTinyCopy("Abrir artista", "Open artist", "Abrir artista");
@@ -41858,9 +41835,53 @@ function spotifyArtistActionLabel(track) {
     : sonicTinyCopy("Buscar artista no Spotify", "Search artist on Spotify", "Buscar artista en Spotify");
 }
 
-function syncSpotifyActionLabels(track) {
-  if (spotifyLink) spotifyLink.textContent = spotifyTrackActionLabel(track);
-  if (spotifyArtistLink) spotifyArtistLink.textContent = spotifyArtistActionLabel(track);
+// Keep the same six anchors through every handoff. A search must never
+// look like a verified recording, including after late provider resolution.
+const platformHosts = {
+  spotifyLink: /(^|\.)spotify\.(com|link)$/,
+  spotifyArtistLink: /(^|\.)spotify\.(com|link)$/,
+  youtubeLink: /(^|\.)(youtube\.com|youtu\.be|youtube-nocookie\.com)$/,
+  soundcloudLink: /(^|\.)(soundcloud\.com|snd\.sc)$/,
+  bandcampLink: /(^|\.)bandcamp\.com$/,
+  appleMusicLink: /^music\.apple\.com$/
+};
+
+function syncPlatformLabel(link) {
+  const artist = link === spotifyArtistLink;
+  const caption = link.querySelector("span");
+  if (artist) caption.textContent = sonicTinyCopy("Artista", "Artist", "Artista");
+  const service = artist ? "Spotify" : caption.textContent;
+  const kind = artist ? sonicTinyCopy("artista", "artist", "artista") : sonicTinyCopy("faixa", "track", "pista");
+  const action = link.dataset.lookup === "search"
+    ? sonicTinyCopy("Buscar", "Search", "Buscar")
+    : sonicTinyCopy("Abrir", "Open", "Abrir");
+  const label = [action, kind, sonicTinyCopy("no", "on", "en"), service].join(" ");
+  link.title = label;
+  link.setAttribute("aria-label", label);
+}
+
+function setPlatformLink(link, href) {
+  if (!link) return;
+  const url = href && reviewedCatalogHttpsUrl(href);
+  if (!url || !platformHosts[link.id]?.test(url.hostname)) {
+    link.hidden = true;
+    link.removeAttribute("href");
+    link.setAttribute("aria-disabled", "true");
+    link.removeAttribute("aria-label");
+    link.removeAttribute("title");
+    delete link.dataset.lookup;
+    return;
+  }
+  link.href = url.href;
+  link.dataset.lookup = /^\/(?:intl-[a-z]+\/)?(?:search|results)(?:\/|$)/i.test(url.pathname) ? "search" : "open";
+  link.removeAttribute("aria-disabled");
+  syncPlatformLabel(link);
+  link.hidden = false;
+}
+
+function renderSpotifyLinks(track) {
+  setPlatformLink(spotifyLink, buildSpotifyTrackLink(track));
+  setPlatformLink(spotifyArtistLink, buildSpotifyArtistLink(track));
 }
 
 function spotifyApiTrackCacheKey(track) {
@@ -41949,20 +41970,7 @@ async function hydrateSpotifyLinkForTrack(track) {
   if (!spotifyLink || !track || !trackStillActive(track)) return;
   const resolved = await resolveSpotifyTrackFromApi(track);
   if (!resolved || !trackStillActive(track)) return;
-  const href = buildSpotifyTrackLink(track);
-  setListenLinkState(spotifyLink, {
-    href,
-    enabled: Boolean(href && href !== "#"),
-    title: ""
-  });
-  const artistHref = buildSpotifyArtistLink(track);
-  setListenLinkState(spotifyArtistLink, {
-    href: artistHref,
-    enabled: Boolean(artistHref),
-    title: ""
-  });
-  syncSpotifyActionLabels(track);
-  spotifyLink.classList.toggle("unverified-link", false);
+  renderSpotifyLinks(track);
 }
 
 function buildYouTubeTrackLink(track) {
@@ -47025,6 +47033,7 @@ function availableExternalPlatforms() {
   if (youtubeLink?.getAttribute("aria-disabled") !== "true") platforms.push("YouTube");
   if (soundcloudLink?.getAttribute("aria-disabled") !== "true") platforms.push("SoundCloud");
   if (bandcampLink?.getAttribute("aria-disabled") !== "true") platforms.push("Bandcamp");
+  if (appleMusicLink && !appleMusicLink.hidden) platforms.push("Apple Music");
   return platforms;
 }
 
@@ -63641,51 +63650,12 @@ function renderRecommendation(track, prefs, { exactEdition = false, onSwipeCardR
     matchReason.textContent = `${t("match")}: ${selectedStyle} | ${context} | ${energy}`;
   }
 
-  const spotifyHref = buildSpotifyTrackLink(track);
-  const spotifyEnabled = Boolean(spotifyHref && spotifyHref !== "#");
-  setListenLinkState(spotifyLink, {
-    href: spotifyHref,
-    enabled: spotifyEnabled,
-    title: track.spotifyVerified === false ? t("spotifyUnverified") : ""
-  });
-  if (spotifyLink) {
-    spotifyLink.classList.toggle("unverified-link", track.spotifyVerified === false && spotifyEnabled);
-  }
-  const spotifyArtistHref = buildSpotifyArtistLink(track);
-  setListenLinkState(spotifyArtistLink, {
-    href: spotifyArtistHref,
-    enabled: Boolean(spotifyArtistHref),
-    title: spotifyUrlPathIncludes(spotifyArtistHref, "artist") ? "" : t("spotifyArtistSearchHint")
-  });
-  syncSpotifyActionLabels(track);
+  renderSpotifyLinks(track);
   if (!webSwipe) void hydrateSpotifyLinkForTrack(track);
-  const youtubeHref = buildYouTubeTrackLink(track);
-  const youtubeEnabled = youtubeLinkTrusted(track);
-  setListenLinkState(youtubeLink, {
-    href: youtubeHref,
-    enabled: youtubeEnabled,
-    title: youtubeEnabled ? "" : t("youtubeUnverified")
-  });
-  const soundcloudHref = track.soundcloudTrackUrl || track.soundcloudUrl || buildSoundCloudTrackLink(track);
-  const soundcloudEnabled = soundCloudLinkTrusted(track);
-  setListenLinkState(soundcloudLink, {
-    href: soundcloudHref,
-    enabled: soundcloudEnabled,
-    title: soundcloudEnabled ? "" : t("soundcloudUnverified")
-  });
-  const bandcampHref = buildBandcampTrackLink(track);
-  const bandcampEnabled = bandcampLinkTrusted(track);
-  setListenLinkState(bandcampLink, {
-    href: bandcampHref,
-    enabled: bandcampEnabled,
-    title: bandcampEnabled ? "" : t("bandcampUnverified")
-  });
-  if (appleMusicLink) {
-    const appleMusicHref = !isNativeAppRuntime() && !isAppStoreRuntimeMode() ? appleMusicRecordingLink(track) : "";
-    appleMusicLink.hidden = !appleMusicHref;
-    appleMusicLink.classList.toggle("hidden", !appleMusicHref);
-    setListenLinkState(appleMusicLink, { href: appleMusicHref, enabled: Boolean(appleMusicHref) });
-  }
+  setPlatformLink(youtubeLink, buildYouTubeTrackLink(track));
+  setPlatformLink(soundcloudLink, buildSoundCloudTrackLink(track));
+  setPlatformLink(bandcampLink, bandcampLinkTrusted(track) ? buildBandcampTrackLink(track) : "");
+  setPlatformLink(appleMusicLink, !isNativeAppRuntime() && !isAppStoreRuntimeMode() ? appleMusicRecordingLink(track) : "");
   if (knownArtistPrompt) knownArtistPrompt.classList.add("hidden");
   if (noveltyEnjoyPrompt) noveltyEnjoyPrompt.classList.add("hidden");
   renderTrackRating(track);
@@ -63963,11 +63933,7 @@ async function renderPreview(track, options = {}) {
   void resolveYouTubeVideoFromApi(track)
     .then((resolvedYoutube) => {
       if (!resolvedYoutube || !youtubeLink || !isStillCurrentPreviewTrack()) return;
-      setListenLinkState(youtubeLink, {
-        href: buildYouTubeTrackLink(track),
-        enabled: true,
-        title: ""
-      });
+      setPlatformLink(youtubeLink, buildYouTubeTrackLink(track));
       syncYouTubePreviewAttemptForTrack(track);
       setYouTubePreviewActionState({
         visible: true,
@@ -73730,6 +73696,8 @@ bind(djPreviewNativeBtn, "click", async () => {
 
 [
   spotifyLink,
+  spotifyArtistLink,
+  appleMusicLink,
   youtubeLink,
   soundcloudLink,
   bandcampLink,
@@ -73737,6 +73705,18 @@ bind(djPreviewNativeBtn, "click", async () => {
   djPreviewOpenLink
 ].forEach((link) => {
   bind(link, "click", () => {
+    if (link.hidden || !link.hasAttribute("href") || link.getAttribute("aria-disabled") === "true") return;
+    const fromTrack = link !== djSwipeSourceLink && link !== djPreviewOpenLink;
+    if (fromTrack && previewPanel?.dataset.directAudio === "true" &&
+        ownedTrackPreviewSource(currentRecommendation, trackPreview)) {
+      // Opening a platform is a pause, not a vote. Keep the decoded media,
+      // recording owner and playhead for a one-tap return from the other tab.
+      previewRecoveryToken += 1;
+      previewRecoveryBusy = false;
+      cancelDirectPreviewStartWatch();
+      trackPreview.pause();
+      return;
+    }
     stopAllActivePlayback({ reason: "external_player_opened" });
   });
 });
