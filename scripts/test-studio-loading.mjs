@@ -10,31 +10,42 @@ try {
   browser = await pw[engine].launch({ args: engine === "chromium" ? ["--mute-audio"] : [] });
   const mobile = engine === "webkit";
   const viewport = mobile ? { width: 393, height: 852 } : { width: 1366, height: 880 };
-  const context = await browser.newContext({ viewport, deviceScaleFactor: mobile ? 2 : 1,
-    isMobile: mobile, hasTouch: mobile, locale: "pt-BR", serviceWorkers: "block" });
   const errors = [], hits = [];
   const origin = new URL(server.baseUrl).origin;
-  await context.route("**/*", route => {
-    const req = route.request(), url = new URL(req.url());
-    if (url.origin !== origin || req.resourceType() === "media") return route.abort();
-    hits.push(url.pathname);
-    if (url.pathname.startsWith("/api/")) {
-      return route.fulfill({ json: { ok: true, enabled: false, items: [], tracks: [], count: 0,
-        period: "day", source: "apple_music", updatedAt: new Date().toISOString() } });
-    }
-    return route.continue();
-  });
-  await context.addInitScript(() => {
-    const connect = AudioNode.prototype.connect;
-    AudioNode.prototype.connect = function (destination, ...args) {
-      if (destination !== this.context.destination) return connect.call(this, destination, ...args);
-      return destination;
-    };
-  });
-  const page = await context.newPage();
-  page.setDefaultTimeout(12000);
-  page.on("pageerror", err => errors.push(err.message));
-  await page.goto(server.baseUrl + "/?qa=1&lang=pt&recommendation=0", { waitUntil: "domcontentloaded" });
+  // A reload can reuse a preloaded stylesheet in Safari, bypassing the fault injection.
+  async function newTestPage(blockedAsset = "") {
+    let blocked = false;
+    const context = await browser.newContext({ viewport, deviceScaleFactor: mobile ? 2 : 1,
+      isMobile: mobile, hasTouch: mobile, locale: "pt-BR", serviceWorkers: "block" });
+    await context.route("**/*", route => {
+      const req = route.request(), url = new URL(req.url());
+      if (url.origin !== origin || req.resourceType() === "media") return route.abort();
+      if (blockedAsset && url.pathname === "/" + blockedAsset) {
+        blocked = true;
+        return route.abort();
+      }
+      hits.push(url.pathname);
+      if (url.pathname.startsWith("/api/")) {
+        return route.fulfill({ json: { ok: true, enabled: false, items: [], tracks: [], count: 0,
+          period: "day", source: "apple_music", updatedAt: new Date().toISOString() } });
+      }
+      return route.continue();
+    });
+    await context.addInitScript(() => {
+      const connect = AudioNode.prototype.connect;
+      AudioNode.prototype.connect = function (destination, ...args) {
+        if (destination !== this.context.destination) return connect.call(this, destination, ...args);
+        return destination;
+      };
+    });
+    const page = await context.newPage();
+    page.setDefaultTimeout(12000);
+    page.on("pageerror", err => errors.push(err.message));
+    await page.goto(server.baseUrl + "/?qa=1&lang=pt&recommendation=0", { waitUntil: "domcontentloaded" });
+    if (blockedAsset) assert.ok(blocked, blockedAsset);
+    return page;
+  }
+  const page = await newTestPage();
   const privacy = page.locator("#privacyEssentialBtn");
   if (await privacy.isVisible()) await privacy.click();
   await page.locator("#topSwipeSurpriseBtn").waitFor();
@@ -63,14 +74,14 @@ try {
   await overlay.waitFor();
   assert.equal(await overlay.getAttribute("data-search-stage"), "1");
   assert.match(await page.locator("#searchTitle").textContent(), /Full.On Morning/i);
-  async function checkStudioPalette() {
+  async function checkStudioPalette(panel = overlay) {
     for (const selector of [".search-progress-track", ".search-visual", ".search-stage-list"]) {
-      assert.equal(await overlay.locator(selector).isVisible(), false, selector);
+      assert.equal(await panel.locator(selector).isVisible(), false, selector);
     }
-    const disc = overlay.locator(".studio-press");
+    const disc = panel.locator(".studio-press");
     assert.ok(await disc.isVisible());
     assert.equal(await disc.evaluate(el => getComputedStyle(el).color), "rgb(255, 101, 75)");
-    assert.equal(await overlay.locator(".search-stage-label").evaluate(el => getComputedStyle(el).color), "rgb(255, 129, 107)");
+    assert.equal(await panel.locator(".search-stage-label").evaluate(el => getComputedStyle(el).color), "rgb(255, 129, 107)");
   }
   await checkStudioPalette();
   // The web loader should also work independently of the deferred shell.
@@ -130,6 +141,36 @@ try {
   assert.deepEqual(await icon.evaluate(n => [n.naturalWidth, getComputedStyle(n).objectFit, n.width]), [864, "none", 44]);
   assert.equal(hits.filter(url => url.includes("ink-thumbnails-")).length, 1);
   assert.ok(hits.filter(url => url.includes("/v1/ink/")).length <= 1, "Only the daily pick can require a full illustration");
+  // A late shell or a missing stylesheet must not expose the native search UI.
+  for (const asset of ["release-flags.js", "styles.min.css", "web-visual-refresh.css", "web-visual-refresh.js", "discovery-experience.js"]) {
+    const page = await newTestPage(asset);
+    const overlay = page.locator("#searchOverlay");
+    assert.equal(await overlay.isVisible(), false, "Search must stay hidden at startup without " + asset);
+    const brand = await page.locator("#heroLogoBtn .hero-logo-mark").evaluate(el => getComputedStyle(el).filter);
+    assert.ok(brand.includes("studio-wordmark"), asset);
+    if (asset === "release-flags.js") {
+      const flags = await page.evaluate(() => {
+        const { socialV2, premiumPromotion, publicProfiles, friends } = document.documentElement.dataset;
+        return [socialV2, premiumPromotion, publicProfiles, friends];
+      });
+      assert.deepEqual(flags, ["false", "false", "false", "false"]);
+    }
+    await page.waitForFunction(() => typeof withSearchOverlay === "function");
+    await page.evaluate(() => {
+      window.searchTest = withSearchOverlay("Test", () => new Promise(resolve => { window.endTest = resolve; }));
+    });
+    await overlay.waitFor();
+    await checkStudioPalette(overlay);
+    const centered = await overlay.evaluate(el => {
+      const { left, right, top, bottom } = el.querySelector(".studio-press").getBoundingClientRect();
+      return getComputedStyle(el).position === "fixed" && left >= 0 && top >= 0 &&
+        right <= innerWidth + 1 && bottom <= innerHeight + 1 && Math.abs((left + right) / 2 - innerWidth / 2) < 2;
+    });
+    assert.ok(centered, "Keep the record visible and centered without " + asset);
+    await page.evaluate(async () => { window.endTest(); await window.searchTest; });
+    await overlay.waitFor({ state: "hidden" });
+    await page.context().close();
+  }
   assert.deepEqual(errors, []);
   console.log(engine, "PASS: instant/slow/nested searches, Studio colors and focus, real phases, reduced motion, gallery, first-scroll assets");
 } finally {

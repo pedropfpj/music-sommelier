@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-web-audience="true" data-social-v2="false" data-premium-promotion="false" data-public-profiles="false" data-friends="false">
   <head>
     <meta charset="UTF-8" />
     <base id="sonicDocumentBase" href="/" />
@@ -164,7 +164,153 @@
       @media (max-width:760px){.swipe-preview-pulse{inset:auto 14% 9% 14%;height:28px}.swipe-status-badge{font-size:.66rem}}
     </style>
     <link rel="stylesheet" href="web-style-picker.css?v=20261220fluid54" />
-    <link rel="stylesheet" href="web-visual-refresh.css?v=20261220palette58" />
+    <style id="studio-critical">
+      /* Visibility and the search layer must also work if the base stylesheet fails. */
+      :where(html[data-web-audience="true"]) .hidden,
+      :where(html[data-web-audience="true"]) .app-tab-panel:not(.active) { display: none !important; }
+      :where(html[data-web-audience="true"]) body { margin: 0; }
+      :where(html[data-web-audience="true"]) * { box-sizing: border-box; }
+      :where(#introScreen.web-opening) { min-height: 100vh; min-height: 100dvh; display: grid; place-items: center; }
+      :where(#introScreen.web-opening .intro-card) { display: grid; }
+      /* The first paint must work before the application script and fonts arrive. */
+      #introScreen.web-opening { background: #111114; }
+      #introScreen.web-opening .intro-card {
+        min-width: 0; width: min(100%, 300px); padding: 0; justify-items: center;
+        border: 0; background: transparent; box-shadow: none; gap: 16px;
+      }
+      #introScreen.web-opening :is(.intro-card,.intro-logo-wrap)::before,
+      #introScreen.web-opening :is(.intro-symbol-cloud,.intro-eq,.intro-logo-system > span) { display: none; }
+      #introScreen.web-opening :is(.intro-grid,.intro-visual,.intro-logo-system,.intro-logo-wrap) {
+        width: 100%; min-height: 0; aspect-ratio: auto; gap: 0; transform: none;
+        opacity: 1; animation: none; box-shadow: none;
+      }
+      #introScreen.web-opening .intro-logo-mark { width: min(62vw, 220px); height: 76px; filter: url("#studio-wordmark"); transform: none; animation: none; }
+      .web-opening-status {
+        display: flex; align-items: center; gap: 10px;
+        font: 500 14px/1.5 system-ui, sans-serif; color: #d2d0d6;
+      }
+      .web-opening-status + button {
+        padding: 12px 20px; color: #ff816b; font: 500 14px/1.5 system-ui, sans-serif; border: 0; background: transparent;
+        text-decoration: underline; text-underline-offset: 4px;
+      }
+
+
+      #introScreen.web-opening .intro-logo-fallback { color: #ff654b; text-shadow: none; }
+
+      /* Privacy choices are available before any deferred scripts run. */
+      html[data-web-audience="true"]:not(.sonic-ios-app):not(.app-store-mode) :is(#privacyConsentBanner,#signatureBar,.signature-legal-links) {
+        background: #1b1b1f; border-color: #ffffff29; color: #faf8f3; box-shadow: none;
+      }
+      html[data-web-audience="true"]:not(.sonic-ios-app):not(.app-store-mode) #privacyConsentBanner .privacy-consent-title { color: #faf8f3; }
+      html[data-web-audience="true"]:not(.sonic-ios-app):not(.app-store-mode) #privacyConsentBanner .privacy-consent-copy { color: #ccc9cf; }
+      html[data-web-audience="true"]:not(.sonic-ios-app):not(.app-store-mode) :is(#privacyConsentBanner a,#signatureBar .signature-legal-links a,#signatureBar .signature-legal-links button) {
+        color: #ffad9d; background: transparent; box-shadow: none;
+      }
+      html[data-web-audience="true"]:not(.sonic-ios-app):not(.app-store-mode) #privacyConsentBanner :is(#privacyEssentialBtn,#privacyAnalyticsBtn) {
+        background: #ff816b; border: 1px solid #ff977e; border-radius: 8px;
+        color: #151110; box-shadow: none; font-weight: 600;
+      }
+      html[data-web-audience="true"]:not(.sonic-ios-app):not(.app-store-mode) #privacyConsentBanner :is(#privacyEssentialBtn,#privacyAnalyticsBtn):hover { background: #ff977e; }
+      html[data-web-audience="true"]:not(.sonic-ios-app):not(.app-store-mode) #privacyConsentBanner :focus-visible { outline: 2px solid #ffad9d; outline-offset: 2px; }
+      html[data-web-audience="true"]:not(.sonic-ios-app):not(.app-store-mode) #appContent #swipeStartPanel #topSwipeCard.is-empty + .swipe-hero-actions #topSwipeSurpriseBtn {
+        background: #ff654b; color: #151110; border: 1px solid #ff977e;
+        box-shadow: inset 0 -2px 0 #b13d29, inset 0 1px 0 #ffbd9f;
+      }
+      html[data-web-audience="true"]:not(.sonic-ios-app):not(.app-store-mode) #appContent #topSwipeSurpriseBtn:focus-visible { outline: 2px solid currentColor; outline-offset: -5px; }
+      html[data-web-audience="true"]:not(.sonic-ios-app):not(.app-store-mode) :is(#appContent #heroLogoBtn .hero-logo-mark,.brand-logo) { filter: url("#studio-wordmark"); transition: none; }
+      :where(html[data-web-audience="true"]:not(.sonic-ios-app):not(.app-store-mode)) .web-nav-icon { width: 22px; height: 22px; }
+
+      /* A web search can start before the rest of Studio has mounted.
+         Native searches retain their own overlay. */
+      #searchOverlay.studio-search {
+        --studio-red: #ff654b; --studio-accent: #ff816b; --studio-ink: #faf8f3;
+        --cue: 25%; --needle: -4deg;
+        position: fixed; inset: 0; z-index: 9997; display: grid; place-items: center;
+        padding: max(16px, env(safe-area-inset-top)) 18px max(16px, env(safe-area-inset-bottom));
+        background: radial-gradient(ellipse min(90vw,480px) min(70vh,450px) at 50% 42%, #351c18fa, #131214f7 58%, #101012f2), #11111485;
+        backdrop-filter: none;
+        overflow: auto; overscroll-behavior: contain;
+        color: var(--studio-ink);
+        font-family: "Public Sans", system-ui, sans-serif;
+      }
+      #searchOverlay.studio-search[data-search-stage="2"] { --cue: 50%; --needle: 3deg; }
+      #searchOverlay.studio-search[data-search-stage="3"] { --cue: 75%; --needle: 10deg; }
+      #searchOverlay.studio-search[data-search-stage="4"] { --cue: 100%; --needle: 16deg; }
+      #searchOverlay.studio-search :where(h4,p) { margin: 0; }
+      #searchOverlay.studio-search .search-card {
+        display: grid; position: relative;
+        width: min(100%,430px); padding: 0; background: none; border: 0;
+        border-radius: 0; box-shadow: none; animation: none;
+        grid-template-columns: minmax(0,1fr); justify-items: center;
+        gap: clamp(14px,4vh,30px); text-align: center;
+      }
+      #searchOverlay.studio-search :is(.search-visual,.search-stage-list,.search-progress-track),
+      #searchOverlay.studio-search .search-card::before { display: none; }
+      #searchOverlay.studio-search .studio-press {
+        display: block !important;
+        position: relative; width: min(100%, 42vh, 310px); aspect-ratio: 272/200;
+        color: var(--studio-red);
+      }
+      .studio-press .press-disc {
+        position: absolute; inset: 7% auto auto 18.38235%; width: 63.2353%; aspect-ratio: 1;
+        border-radius: 50%;
+        background:
+          radial-gradient(circle closest-side, transparent 0 42%, #ffffff22 42.5%, transparent 43% 66%, #ddd5 66.5%, transparent 67% 86%, #ffffff2e 86.5%, transparent 87%),
+          repeating-radial-gradient(circle closest-side,#0005 0 1px, #fff1 1.5px, transparent 2px 3px),
+          conic-gradient(from -23deg,#08080a 0deg, #464548 52deg, #171619 75deg, #08080a 113deg, #181719 179deg, #48464a 230deg, #141416 247deg, #08080a 295deg);
+        box-shadow: 0 7px 18px #0009, inset 0 0 0 1px #fff3, inset 0 0 0 4px #09090b;
+      }
+      .studio-press .press-disc::before {
+        content: ""; position: absolute; inset: 1%; border-radius: inherit;
+        background: conic-gradient(from 35deg, transparent 5deg,#f6e7d51c 18deg,transparent 35deg 137deg,#ff927f36 158deg, transparent 192deg);
+      }
+      .studio-press .press-disc::after {
+        content: ""; position: absolute; inset: 32%; border-radius: inherit;
+        background:
+          radial-gradient(circle closest-side,#141316 0 8%,#ffb19e 9% 11%, transparent 12% 71%,#38150e77 72% 73%,transparent 74%),
+          repeating-linear-gradient(112deg, #1b1010 0 2px, transparent 2px 4px) center 23% / 31% 15% no-repeat,
+          conic-gradient(from 110deg, #ff9976, #ff6246 35%, #ff7655 69%, #ffab85);
+        box-shadow: 0 0 0 4px #101011, inset 0 0 0 1px #ffb9a8;
+      }
+      .studio-press .press-arm { position: absolute; inset: 0; width: 100%; height: 100%; }
+      .studio-press .press-needle { transform-origin: 235px 40px; transform: rotate(var(--needle)); }
+      .studio-press .press-cue { clip-path: inset(0 calc(100% - var(--cue)) 0 0); }
+      #searchOverlay.studio-search .search-copy {
+        width: 100%; display: grid; justify-items: center; align-content: start; min-height: 112px; gap: 9px;
+      }
+      #searchOverlay.studio-search .search-stage-label {
+        display: flex; align-items: center; gap: 12px;
+        font: 700 11px/1.4 "Public Sans",system-ui,sans-serif; letter-spacing: .16em; color: var(--studio-accent);
+      }
+      #searchOverlay.studio-search .search-stage-label::before,
+      #searchOverlay.studio-search .search-stage-label::after {
+        content: ""; width: 42px; height: 16px;
+        background: repeating-linear-gradient(90deg, currentColor 0 2px, transparent 2px 4px);
+        clip-path: polygon(0 47%,23% 30%,36% 3%,44% 39%,60% 17%,72% 42%,84% 23%,100% 41%,100% 59%,84% 77%,72% 58%,60% 83%,44% 61%,36% 97%,23% 70%,0 53%);
+      }
+      #searchOverlay.studio-search .search-stage-label::after { scale: -1 1; }
+      #searchOverlay.studio-search #searchTitle {
+        max-width: 100%; font: 600 clamp(22px,6.6vw,30px)/1.14 "Sora",system-ui,sans-serif;
+        color: var(--studio-ink); letter-spacing: -.045em; text-wrap: balance; overflow-wrap: anywhere;
+      }
+      #searchOverlay.studio-search #searchStatusText {
+        font: 400 15px/1.5 "Public Sans",system-ui,sans-serif; color: #cac5c4; text-wrap: balance;
+      }
+      @media (prefers-reduced-motion: no-preference) {
+        #searchOverlay.studio-search .press-disc::after { animation: studio-press-turn 2s linear infinite; }
+        #searchOverlay.studio-search .press-disc::before { animation: studio-press-turn 4s linear infinite; }
+        #searchOverlay.studio-search .press-needle { transition: transform .28s ease-out; }
+        #searchOverlay.studio-search .press-cue { transition: clip-path .28s ease-out; }
+        #searchOverlay.studio-search .search-stage-label::before,
+        #searchOverlay.studio-search .search-stage-label::after { animation: studio-press-wave .75s ease-in-out infinite alternate; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        #searchOverlay.studio-search :is(.press-needle,.press-cue) { transition: none !important; }
+      }
+      @keyframes studio-press-turn { to { transform: rotate(1turn); } }
+      @keyframes studio-press-wave { from { transform: scaleY(.45); } to { transform: scaleY(1.08); } }
+    </style>
+    <link rel="stylesheet" href="web-visual-refresh.css?v=studio58loading1" />
     <link rel="stylesheet" href="web-swipe.css?v=20261220studio53c" />
     <link rel="stylesheet" href="dj-visual-refresh.css?v=20261220studio53c" />
     <link rel="stylesheet" href="news-visual-refresh.css?v=20261220studio53c" />

@@ -1,33 +1,8 @@
-/* The first paint must work before the application script and fonts arrive. */
-#introScreen.web-opening { background: #111114; }
-#introScreen.web-opening .intro-card {
-  min-width: 0; width: min(100%, 300px); padding: 0; justify-items: center;
-  border: 0; background: transparent; box-shadow: none; gap: 16px;
-}
-#introScreen.web-opening :is(.intro-card,.intro-logo-wrap)::before,
-#introScreen.web-opening :is(.intro-symbol-cloud,.intro-eq,.intro-logo-system > span) { display: none; }
-#introScreen.web-opening :is(.intro-grid,.intro-visual,.intro-logo-system,.intro-logo-wrap) {
-  width: 100%; min-height: 0; aspect-ratio: auto; gap: 0; transform: none;
-  opacity: 1; animation: none; box-shadow: none;
-}
-#introScreen.web-opening .intro-logo-mark { width: min(62vw, 220px); height: 76px; filter: none; transform: none; animation: none; }
-.web-opening-status {
-  display: flex; align-items: center; gap: 10px;
-  font: 500 14px/1.5 system-ui, sans-serif; color: #d2d0d6;
-}
-.web-opening-status + button {
-  padding: 12px 20px; color: #ff816b; font: 500 14px/1.5 system-ui, sans-serif; border: 0; background: transparent;
-  text-decoration: underline; text-underline-offset: 4px;
-}
-
 /* Estúdio • Web only. Shell dimensions include device insets. */
-html.sonic-web-refresh,
-#searchOverlay.studio-search {
+html.sonic-web-refresh {
   --studio-red: #ff654b;
   --studio-accent: #ff816b;
   --studio-ink: #faf8f3;
-}
-html.sonic-web-refresh {
   --studio-muted: #b0afb6;
   --studio-line: #ffffff20;
   --studio-surface: #1b1b1f;
@@ -1067,7 +1042,6 @@ html.sonic-web-refresh #appContent #swipeStartPanel.studio-live:not(:has(#topSwi
 }
 
 /* Same wordmark, including before the deferred player boots. */
-#introScreen.web-opening .intro-logo-mark,
 html.sonic-web-refresh :is(.brand-logo,.beta-gate-logo,.intro-logo-mark) {
   filter: url("#studio-wordmark");
 }
@@ -1089,10 +1063,10 @@ html.sonic-web-refresh .sonic-friends {
 html.sonic-web-refresh #appContent #precisionFiltersSummary::after,
 html.sonic-web-refresh #appContent :is(.privacy-requests-card a,
   #swipeStyleSelection,#swipeStyleSelectedLabel,.discovery-filter-dismiss) { color: var(--studio-accent); }
-html.sonic-web-refresh #appContent :is(.privacy-requests-card,.taste-calibration-options) :focus-visible { outline-color: var(--studio-accent); }
+html.sonic-web-refresh :is(.privacy-requests-card,.taste-calibration-options) :focus-visible { outline-color: var(--studio-accent); }
 html.sonic-web-refresh #appContent :is(#swipeStyleSearchLabel,#swipeStyleGroupLabel,#precisionFiltersSummary) { color: var(--studio-ink); }
-html.sonic-web-refresh #appContent :is(#swipeStyleSearchStatus,.taste-calibration-progress-label) { color: var(--studio-muted); }
-html.sonic-web-refresh #appContent :is(#surpriseBtn,.taste-calibration-options button.selected) {
+html.sonic-web-refresh :is(#swipeStyleSearchStatus,.taste-calibration-progress-label) { color: var(--studio-muted); }
+html.sonic-web-refresh :is(#surpriseBtn,.taste-calibration-options button.selected) {
   color: var(--studio-accent); border-color: #ff816b85; background: #ff654b14; box-shadow: none;
 }
 html.sonic-web-refresh #appContent #swipeStartPanel #topSwipeCard.is-preview-playing ~ #previewPanel #previewStatus::before,
@@ -1182,91 +1156,6 @@ html.sonic-web-refresh #discoverTrends:has([data-trends-results][aria-busy="true
   html.sonic-web-refresh #discoverTrends:has([data-trends-results][aria-busy="true"]) [data-trends-status]::after { --row: 111px; }
 }
 
-/* A web search can start before the rest of Studio has mounted.
-   Native searches retain their own overlay. */
-#searchOverlay.studio-search {
-  --cue: 25%; --needle: -4deg;
-  padding: max(16px, env(safe-area-inset-top)) 18px max(16px, env(safe-area-inset-bottom));
-  background: radial-gradient(ellipse min(90vw,480px) min(70vh,450px) at 50% 42%, #351c18fa, #131214f7 58%, #101012f2), #11111485;
-  backdrop-filter: none;
-  overflow: auto; overscroll-behavior: contain;
-  color: var(--studio-ink);
-  font-family: "Public Sans", system-ui, sans-serif;
-}
-#searchOverlay.studio-search[data-search-stage="2"] { --cue: 50%; --needle: 3deg; }
-#searchOverlay.studio-search[data-search-stage="3"] { --cue: 75%; --needle: 10deg; }
-#searchOverlay.studio-search[data-search-stage="4"] { --cue: 100%; --needle: 16deg; }
-#searchOverlay.studio-search .search-card {
-  width: min(100%,430px); padding: 0; background: none; border: 0;
-  border-radius: 0; box-shadow: none; animation: none;
-  grid-template-columns: minmax(0,1fr); justify-items: center;
-  gap: clamp(14px,4vh,30px); text-align: center;
-}
-#searchOverlay.studio-search :is(.search-visual,.search-stage-list,.search-progress-track),
-#searchOverlay.studio-search .search-card::before { display: none; }
-#searchOverlay.studio-search .studio-press {
-  display: block !important;
-  position: relative; width: min(100%, 42vh, 310px); aspect-ratio: 272/200;
-  color: var(--studio-red);
-}
-.studio-press .press-disc {
-  position: absolute; inset: 7% auto auto 18.38235%; width: 63.2353%; aspect-ratio: 1;
-  border-radius: 50%;
-  background:
-    radial-gradient(circle closest-side, transparent 0 42%, #ffffff22 42.5%, transparent 43% 66%, #ddd5 66.5%, transparent 67% 86%, #ffffff2e 86.5%, transparent 87%),
-    repeating-radial-gradient(circle closest-side,#0005 0 1px, #fff1 1.5px, transparent 2px 3px),
-    conic-gradient(from -23deg,#08080a 0deg, #464548 52deg, #171619 75deg, #08080a 113deg, #181719 179deg, #48464a 230deg, #141416 247deg, #08080a 295deg);
-  box-shadow: 0 7px 18px #0009, inset 0 0 0 1px #fff3, inset 0 0 0 4px #09090b;
-}
-.studio-press .press-disc::before {
-  content: ""; position: absolute; inset: 1%; border-radius: inherit;
-  background: conic-gradient(from 35deg, transparent 5deg,#f6e7d51c 18deg,transparent 35deg 137deg,#ff927f36 158deg, transparent 192deg);
-}
-.studio-press .press-disc::after {
-  content: ""; position: absolute; inset: 32%; border-radius: inherit;
-  background:
-    radial-gradient(circle closest-side,#141316 0 8%,#ffb19e 9% 11%, transparent 12% 71%,#38150e77 72% 73%,transparent 74%),
-    repeating-linear-gradient(112deg, #1b1010 0 2px, transparent 2px 4px) center 23% / 31% 15% no-repeat,
-    conic-gradient(from 110deg, #ff9976, #ff6246 35%, #ff7655 69%, #ffab85);
-  box-shadow: 0 0 0 4px #101011, inset 0 0 0 1px #ffb9a8;
-}
-.studio-press .press-arm { position: absolute; inset: 0; width: 100%; height: 100%; }
-.studio-press .press-needle { transform-origin: 235px 40px; transform: rotate(var(--needle)); }
-.studio-press .press-cue { clip-path: inset(0 calc(100% - var(--cue)) 0 0); }
-#searchOverlay.studio-search .search-copy {
-  width: 100%; display: grid; justify-items: center; align-content: start; min-height: 112px; gap: 9px;
-}
-#searchOverlay.studio-search .search-stage-label {
-  display: flex; align-items: center; gap: 12px;
-  font: 700 11px/1.4 "Public Sans",system-ui,sans-serif; letter-spacing: .16em; color: var(--studio-accent);
-}
-#searchOverlay.studio-search .search-stage-label::before,
-#searchOverlay.studio-search .search-stage-label::after {
-  content: ""; width: 42px; height: 16px;
-  background: repeating-linear-gradient(90deg, currentColor 0 2px, transparent 2px 4px);
-  clip-path: polygon(0 47%,23% 30%,36% 3%,44% 39%,60% 17%,72% 42%,84% 23%,100% 41%,100% 59%,84% 77%,72% 58%,60% 83%,44% 61%,36% 97%,23% 70%,0 53%);
-}
-#searchOverlay.studio-search .search-stage-label::after { scale: -1 1; }
-html.sonic-web-refresh #searchTitle {
-  max-width: 100%; font: 600 clamp(22px,6.6vw,30px)/1.14 "Sora",system-ui,sans-serif;
-  color: var(--studio-ink); letter-spacing: -.045em; text-wrap: balance; overflow-wrap: anywhere;
-}
-html.sonic-web-refresh #searchStatusText {
-  font: 400 15px/1.5 "Public Sans",system-ui,sans-serif; color: #cac5c4; text-wrap: balance;
-}
-@media (prefers-reduced-motion: no-preference) {
-  #searchOverlay.studio-search .press-disc::after { animation: studio-press-turn 2s linear infinite; }
-  #searchOverlay.studio-search .press-disc::before { animation: studio-press-turn 4s linear infinite; }
-  #searchOverlay.studio-search .press-needle { transition: transform .28s ease-out; }
-  #searchOverlay.studio-search .press-cue { transition: clip-path .28s ease-out; }
-  #searchOverlay.studio-search .search-stage-label::before,
-  #searchOverlay.studio-search .search-stage-label::after { animation: studio-press-wave .75s ease-in-out infinite alternate; }
-}
-@media (prefers-reduced-motion: reduce) {
-  #searchOverlay.studio-search :is(.press-needle,.press-cue) { transition: none !important; }
-}
-@keyframes studio-press-turn { to { transform: rotate(1turn); } }
-@keyframes studio-press-wave { from { transform: scaleY(.45); } to { transform: scaleY(1.08); } }
 html.sonic-web-refresh #usageGuideScreen .usage-guide-number { color: #1a1313; background: var(--studio-accent); }
 html.sonic-web-refresh #usageGuideScreen :is(.usage-guide-item p,#usageGuideDesc) { color: #ccc9cf; }
 
@@ -1280,3 +1169,33 @@ html.sonic-web-refresh #appContent #swipeStartPanel.studio-live .studio-scale ca
   html.sonic-web-refresh #appContent #swipeStartPanel.studio-live .studio-scale[data-wave-mode="envelope"] svg { color: #55545e; }
   html.sonic-web-refresh #appContent #swipeStartPanel.studio-live .studio-scale[data-wave-mode="envelope"] svg + svg { color: #c45140; }
 }
+
+/* Status messages during playback, empty searches and first use. */
+html.sonic-web-refresh :is(#libraryReplayStatus,#sharedTrackStatus,.usage-guide-note,#recommendationRecovery,.share-link-fallback) {
+  background: var(--studio-surface); border-color: var(--studio-line); border-left-color: var(--studio-accent);
+  color: var(--studio-ink); box-shadow: none;
+}
+html.sonic-web-refresh #libraryReplayStatus[data-tone="error"] { border-color: var(--danger); color: #ffccc5; }
+html.sonic-web-refresh #recommendationRecovery h4 { color: var(--studio-ink); font-family: "Sora",system-ui,sans-serif; }
+html.sonic-web-refresh #recommendationRecovery :is(.recommendation-recovery-mark,.recommendation-recovery-style) {
+  color: var(--studio-accent); border-color: #ff816b66;
+}
+html.sonic-web-refresh :is(#recommendationRecoveryFilters,.share-link-fallback input,.share-link-fallback button) {
+  color: var(--studio-ink); background: #28282d; border-color: #ffffff45;
+}
+html.sonic-web-refresh :is(.legal-inline-note a,.usage-guide-note a) { color: #ffad9d; }
+html.sonic-web-refresh :is(.share-link-fallback,#recommendationRecovery,.liked-track-actions) :focus-visible {
+  outline: 2px solid var(--studio-accent); outline-offset: 2px;
+}
+html.sonic-web-refresh #usageGuideScreen .usage-guide-note p { color: #ccc9cf; }
+html.sonic-web-refresh #dailyNewsPanel .daily-news-status.is-loading { box-shadow: none; }
+html.sonic-web-refresh #tasteCalibrationScreen .taste-calibration-body { scrollbar-color: #ff816b88 transparent; }
+html.sonic-web-refresh #tasteCalibrationScreen .taste-calibration-options button:not(.selected) {
+  color: var(--studio-ink); background: var(--studio-surface); border-color: var(--studio-line); box-shadow: none;
+}
+html.sonic-web-refresh #tasteCalibrationScreen .taste-calibration-options button:hover { border-color: var(--studio-accent); }
+html.sonic-web-refresh #tasteCalibrationScreen .taste-calibration-options button.selected::after {
+  background: var(--studio-red); color: #151110; box-shadow: none;
+}
+html.sonic-web-refresh #tasteCalibrationScreen :is(.taste-calibration-options span,.taste-calibration-tap-hint,.taste-calibration-help) { color: #ccc9cf; }
+html.sonic-web-refresh #tasteCalibrationScreen .taste-calibration-tap-hint.is-preparing { color: var(--studio-accent); }
