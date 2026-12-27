@@ -48,6 +48,15 @@ module.exports = async function handler(req, res) {
     allowGlobalFallback: false
   })) return;
 
+  // A browser PKCE client needs only the public app identifier. Keep the
+  // catalog search secret and the sign-in provider configuration separate.
+  if (req.query?.feature === "spotify-playlist") {
+    const id = envText("SONIC_SPOTIFY_PLAYLIST_CLIENT_ID") || envText("SPOTIFY_CLIENT_ID") || envText("SONIC_SPOTIFY_CLIENT_ID");
+    const enabled = envFlag("SONIC_SPOTIFY_ENABLED", true) &&
+      envFlag("SONIC_SPOTIFY_PLAYLIST_ENABLED", true) && /^[a-zA-Z0-9]{32}$/.test(id);
+    return sendJson(req, res, 200, enabled ? { enabled, clientId: id } : { enabled }, methods);
+  }
+
   const supabaseUrl = cleanBaseUrl(envText("SUPABASE_URL"));
   const supabaseAuthUrl = cleanSupabaseAuthUrl(envText("SUPABASE_AUTH_URL"), supabaseUrl);
   const supabaseAnonKey = envText("SUPABASE_ANON_KEY") || envText("NEXT_PUBLIC_SUPABASE_ANON_KEY");

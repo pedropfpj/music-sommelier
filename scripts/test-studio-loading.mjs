@@ -171,8 +171,79 @@ try {
     await overlay.waitFor({ state: "hidden" });
     await page.context().close();
   }
+  // Check the streaming first paint before the intro's status script and shell.
+  await page.evaluate(() => {
+    document.documentElement.classList.remove("sonic-web-refresh");
+    document.getElementById("introScreen").classList.remove("web-opening", "hidden");
+  });
+  const css = (p, selector, property, pseudo = null) =>
+    p.locator(selector).evaluate((el, [key, pseudo]) => getComputedStyle(el, pseudo)[key], [property, pseudo]);
+  assert.equal(await css(page, "body", "backgroundColor"), "rgb(17, 17, 20)");
+  assert.equal(await css(page, ".floating-sonic-layer", "display"), "none");
+  assert.equal(await css(page, "#introScreen .intro-card", "backgroundImage"), "none");
+  assert.match(await css(page, "#introScreen .intro-logo-mark", "filter"), /studio-wordmark/);
+  await page.context().close();
+
+  const accent = "rgb(255, 129, 107)";
+  for (const missing of ["", "news-visual-refresh.css", "dj-visual-refresh.css"]) {
+    const tabPage = await newTestPage(missing);
+    const consent = tabPage.locator("#privacyEssentialBtn");
+    if (await consent.isVisible()) await consent.click();
+    await tabPage.locator("#topSwipeSurpriseBtn").waitFor();
+    let release;
+    const gate = new Promise(resolve => { release = resolve; });
+    await tabPage.route("**/api/news-editor**", async route => {
+      await gate;
+      await route.fulfill({ json: { ok: true, articles: [] } });
+    });
+    try {
+      for (const tab of ["library", "djs", "news", "profile", "discover"]) {
+        const selector = '#appTabBar [data-app-tab-target="' + tab + '"]';
+        const control = tabPage.locator(selector);
+        if (mobile) await control.tap();
+        else await control.click();
+        assert.equal(await control.getAttribute("aria-pressed"), "true", tab);
+        assert.match(await css(tabPage, selector, "webkitTapHighlightColor"), /^rgba\(255, 129, 107, /, tab);
+        const panels = await tabPage.locator("#appContent > .app-tab-panel.active:visible").evaluateAll(rows =>
+          rows.map(el => ({ id: el.id, opacity: getComputedStyle(el).opacity, animation: getComputedStyle(el).animationName })));
+        assert.ok(panels.length && panels.every(o => o.opacity === "1" && !o.animation.includes("fade-up")), JSON.stringify(panels));
+        if (tab === "djs") {
+          await tabPage.evaluate(() => setDjPreviewRecovery({ visible: true, tone: "loading" }));
+          assert.equal(await css(tabPage, "#djPreviewRecovery", "backgroundImage"), "none");
+          assert.equal(await css(tabPage, "#djPreviewRecovery .dj-preview-recovery-pulse", "borderTopColor"), accent);
+          await tabPage.evaluate(() => setDjPreviewRecovery({ visible: false }));
+        }
+        if (tab === "news") {
+          await tabPage.locator("#dailyNewsPanel[data-edition-pending]").waitFor();
+          assert.equal(await css(tabPage, "#sonicEditorialStatus", "color"), accent);
+          assert.equal(await css(tabPage, "#dailyNewsProgressFill", "backgroundColor"), accent);
+          assert.equal(await css(tabPage, "#dailyNewsProgressFill", "backgroundImage"), "none");
+          assert.equal(await css(tabPage, "#dailyNewsPanel", "content", "::before"), "none");
+          assert.equal(await tabPage.locator("#dailyNewsList").isVisible(), false);
+          release();
+          await tabPage.locator("#dailyNewsPanel[data-edition-pending]").waitFor({ state: "detached" });
+        }
+        if (tab === "profile") {
+          for (const selector of ["#spiritCollectibleGenerationFill", "#weeklyHighlightsProgress"]) {
+            assert.equal(await css(tabPage, selector, "backgroundColor"), accent);
+            assert.equal(await css(tabPage, selector, "backgroundImage"), "none");
+          }
+        }
+      }
+      await tabPage.evaluate(() => {
+        document.getElementById("networkStatusBanner").classList.add("is-online");
+        document.getElementById("authGoogleBtn").classList.add("is-primary-provider");
+      });
+      for (const selector of ["#networkStatusBanner", "#authGoogleBtn", "#authAppleBtn"]) {
+        assert.equal(await css(tabPage, selector, "backgroundImage"), "none", selector);
+      }
+    } finally {
+      release();
+      await tabPage.context().close();
+    }
+  }
   assert.deepEqual(errors, []);
-  console.log(engine, "PASS: instant/slow/nested searches, Studio colors and focus, real phases, reduced motion, gallery, first-scroll assets");
+  console.log(engine, "PASS: instant/slow/nested searches, Studio colors and focus, real phases, reduced motion, gallery, first-scroll assets, five tabs, pending news and DJ player, login and profile");
 } finally {
   await browser?.close();
   await server.stop();

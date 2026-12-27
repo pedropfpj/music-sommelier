@@ -107,6 +107,8 @@ try {
     serviceWorkers: "block", locale: "pt-BR"
   });
   await offline(context, server.baseUrl);
+  const appleTest = process.argv[5] === "apple" ? await import("./test-apple-catalog-studio.mjs") : null;
+  if (appleTest) await appleTest.stubCatalog(context);
   const page = await context.newPage();
   page.setDefaultTimeout(12000);
   const errors = [];
@@ -117,6 +119,10 @@ try {
     if (await page.locator(sel).isVisible()) await page.locator(sel).click();
   }
 
+  if (appleTest) {
+    await appleTest.checkCatalog(page, errors);
+    console.log("Apple Music queue OK", engine, width);
+  } else {
   const card = page.locator(".studio-live #topSwipeCard");
   const play = page.locator(".studio-live #previewPlayBtn");
   const seek = page.locator('.studio-live input.studio-seek[type="range"]');
@@ -176,6 +182,19 @@ try {
     trackPreview.currentTime > from + 0.2, position, { timeout: 8000 });
 
   await next.waitFor();
+  const surprise = page.locator("#studioSurpriseBtn");
+  const checkSurprise = async parent => {
+    assert.equal(await surprise.count(), 1);
+    assert.equal(await surprise.textContent(), "Surpreenda-me");
+    assert(await surprise.isVisible());
+    assert(await surprise.evaluate((el, selector) => {
+      const r = el.getBoundingClientRect();
+      return el.parentElement.matches(selector) && el.querySelector("svg") &&
+        r.height >= 44 && r.left >= 0 && r.right <= innerWidth && el.scrollWidth <= el.clientWidth + 1;
+    }, parent), "Keep the surprise action visible and reachable without clipping");
+  };
+  await checkSurprise(".studio-choices");
+  assert(!(await page.locator(".listening-platforms").isVisible()));
   await page.evaluate(() => { styleEl.value = "techno"; });
   await next.click();
   const first = await started();
@@ -321,7 +340,7 @@ try {
     const layer = getComputedStyle(sleeve, "::after");
     const cover = node.querySelector(".swipe-hero-image");
     return {
-      name: layer.animationName, state: layer.animationPlayState, display: layer.display,
+      name: layer.animationName, state: layer.animationPlayState, display: layer.display, duration: layer.animationDuration,
       spin: layer.transform, cover: getComputedStyle(cover).transform,
       sleeve: getComputedStyle(sleeve).transform, source: cover.currentSrc
     };
@@ -330,6 +349,7 @@ try {
     const a = await record();
     assert.equal(a.display, "block");
     assert.equal(a.name, "studio-vinyl-turn");
+    assert.equal(a.duration, "1.8s");
     assert.equal(a.state, "running");
     await page.waitForTimeout(210);
     const b = await record();
@@ -341,6 +361,7 @@ try {
     }
   };
   await verifyRotation();
+  await checkSurprise(".studio-tools");
 
   assert(await play.isVisible());
   assert(await seek.isVisible());
@@ -429,24 +450,6 @@ try {
   await card.waitFor();
   assert.deepEqual(await votes(), skipped);
   assert.equal(await seek.count(), 1);
-  // Let the browser open a real tab but intercept navigation locally.
-  // The new destination must not consume a vote or lose the preview on return.
-  await context.route(/^https:\/\/(?:[a-z0-9-]+\.)*(?:spotify\.com|music\.apple\.com|youtube\.com|soundcloud\.com|bandcamp\.com)\//, route =>
-    route.fulfill({ contentType: "text/html", body: "<title>Local platform test</title>" }));
-  const outbound = page.locator(".listening-platforms a:visible").first();
-  const target = await outbound.getAttribute("href");
-  const beforeOpen = await time();
-  const [tab] = await Promise.all([context.waitForEvent("page"), outbound.click()]);
-  await tab.waitForURL(target);
-  assert.equal(await tab.evaluate(() => window.opener === null), true);
-  await tab.close();
-  await page.bringToFront();
-  await paused();
-  assert.deepEqual(await votes(), skipped);
-  assert(await time() >= beforeOpen - .1, "Leave the paused track ready to resume");
-  await play.click();
-  await resumed(beforeOpen);
-
   // Chart previews can be played but do not accept votes. Check both
   // entering Studio on such a track and switching back to discovery.
   await page.evaluate(() => updateSwipeFeedbackCard(null));
@@ -558,6 +561,39 @@ try {
   });
   assert.deepEqual(queueTest, [0, 2, true, false, 1]);
   assert.deepEqual(await page.evaluate(() => window.waveRejections), []);
+  // A deliberate surprise must respect a chosen style, even if a deck is
+  // already prepared. Keyboard activation starts a new preview without a vote.
+  await page.evaluate(() => { styleEl.value = "techno"; });
+  const beforeSurprise = await votes();
+  await surprise.focus();
+  await page.keyboard.press("Enter");
+  const surprised = await started(beforeSurprise.key);
+  assert.equal(surprised.likes, beforeSurprise.likes);
+  assert.equal(surprised.passes, beforeSurprise.passes);
+  assert.deepEqual(await page.evaluate(() => [styleEl.value, currentRecommendation.style]), ["techno", "techno"]);
+  // Let the browser open a real tab but intercept navigation locally.
+  // The new destination must not consume a vote or lose the preview on return.
+  await context.route(/^https:\/\/(?:[a-z0-9-]+\.)*(?:spotify\.com|music\.apple\.com|youtube\.com|soundcloud\.com|bandcamp\.com)\//, route =>
+    route.fulfill({ contentType: "text/html", body: "<title>Local platform test</title>" }));
+  const outbound = page.locator(".listening-platforms a:visible").first();
+  const target = await outbound.getAttribute("href");
+  const beforeOpen = await time();
+  const [tab] = await Promise.all([context.waitForEvent("page"), outbound.click()]);
+  await tab.waitForURL(target);
+  assert.equal(await tab.evaluate(() => window.opener === null), true);
+  await tab.close();
+  await page.bringToFront();
+  await paused();
+  assert.equal(await outbound.getAttribute("id"), "spotifyLink");
+  const copySpotify = page.locator("#copySpotifyQuery");
+  assert(await copySpotify.isVisible());
+  assert.equal(await copySpotify.getAttribute("data-query"),
+    await page.evaluate(() => [currentRecommendation.artist, currentRecommendation.song].join(" ")));
+  assert.deepEqual(await votes(), surprised);
+  assert(await time() >= beforeOpen - .1, "Leave the paused track ready to resume");
+  await play.click();
+  await resumed(beforeOpen);
+
   const guards = await page.evaluate(() => {
     const bandcamp = document.getElementById("bandcampLink");
     const old = bandcamp.getAttribute("href");
@@ -582,7 +618,8 @@ try {
     }
   }
   assert.deepEqual(errors.filter(message => !expectedDenials.has(message)), []);
-  console.log("PASS Estúdio", engine, width, height, "reactive wave, vinyl, fixed cover, reduced motion, autoplay, pause, seek, resume, Space, votes, skip, filters, platform shortcuts and return");
+  console.log("PASS Estúdio", engine, width, height, "reactive wave, vinyl, fixed cover, reduced motion, autoplay, pause, seek, resume, Space, votes, skip, filters, surprise, platform shortcuts and return");
+  }
 } finally {
   await browser?.close();
   await server.stop();

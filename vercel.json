@@ -80,6 +80,7 @@
     { "source": "/api/news-translate", "destination": "/api/music?route=news-translate" },
     { "source": "/api/opening-slot", "destination": "/api/music?route=opening-slot" },
     { "source": "/api/radio-browser", "destination": "/api/music?route=radio-browser" },
+    { "source": "/api/apple-music-search", "destination": "/api/music?route=apple-music-search" },
     { "source": "/api/spotify-search", "destination": "/api/music?route=spotify-search" },
     { "source": "/api/track-metadata", "destination": "/api/music?route=track-metadata" },
     { "source": "/api/universal-catalog", "destination": "/api/music?route=universal-catalog" },

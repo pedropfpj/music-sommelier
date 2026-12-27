@@ -4,6 +4,7 @@ const { rateLimitClientKey } = require("../lib/api/_request-security");
 const handlers = {
   "access-context": require("../lib/api/_access-context"),
   "admin-analytics": require("../lib/api/_admin-analytics"),
+  "apple-music-search": require("../lib/api/_apple-music-search"),
   "artist-profile": require("../lib/api/_artist-profile"),
   "authorized-audio": require("../lib/api/_authorized-audio"),
   "authorized-catalog": require("../lib/api/_authorized-catalog"),
@@ -37,6 +38,7 @@ const handlers = {
 // Keep short bursts isolated per instance and route, alongside the durable
 // feature quotas. Discovery, playback, public feeds and preflight stay out.
 const burstRules = new Map([
+  ["apple-music-search", { methods: ["POST"], limit: 10 }],
   ["admin-analytics", { methods: ["GET"], limit: 12 }],
   ["news-editor", { methods: ["POST", "PATCH"], limit: 12 }],
   ["beta-access", { methods: ["POST"], limit: 6 }],

@@ -37,7 +37,7 @@
     <link rel="terms-of-service" href="terms.html" />
     <link rel="preload" href="styles.min.css?v=20261208depth2" as="style" />
     <link rel="preload" href="assets/image-bank/png/logos/sonic-search-logo-horizontal-updated.png?v=20260713fluid1" as="image" type="image/png" />
-    <link rel="preload" href="app.min.js?v=20261221links62" as="script" />
+    <link rel="preload" href="app.min.js?v=20261227groove71" as="script" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="preconnect" href="https://w.soundcloud.com" crossorigin />
@@ -170,21 +170,29 @@
       :where(html[data-web-audience="true"]) .app-tab-panel:not(.active) { display: none !important; }
       :where(html[data-web-audience="true"]) body { margin: 0; }
       :where(html[data-web-audience="true"]) * { box-sizing: border-box; }
-      :where(#introScreen.web-opening) { min-height: 100vh; min-height: 100dvh; display: grid; place-items: center; }
-      :where(#introScreen.web-opening .intro-card) { display: grid; }
+      /* The parser may pause before the status script following the intro. */
+      html[data-web-audience="true"]:not(.sonic-ios-app,.app-store-mode,[data-sonic-local-file]):not(.sonic-web-refresh),
+      html[data-web-audience="true"]:not(.sonic-ios-app,.app-store-mode,[data-sonic-local-file]):not(.sonic-web-refresh) body {
+        color-scheme: dark; color: #faf8f3; background: #111114; transition: none;
+      }
+      html[data-web-audience="true"]:not(.sonic-ios-app,.app-store-mode,[data-sonic-local-file]) .floating-sonic-layer,
+      html[data-web-audience="true"]:not(.sonic-ios-app,.app-store-mode,[data-sonic-local-file]) body::before,
+      html[data-web-audience="true"]:not(.sonic-ios-app,.app-store-mode,[data-sonic-local-file]) body::after { display: none; }
+      :where(html[data-web-audience="true"]:not(.sonic-ios-app,.app-store-mode,[data-sonic-local-file]) #introScreen) { min-height: 100vh; min-height: 100dvh; display: grid; place-items: center; }
+      :where(html[data-web-audience="true"]:not(.sonic-ios-app,.app-store-mode,[data-sonic-local-file]) #introScreen .intro-card) { display: grid; }
       /* The first paint must work before the application script and fonts arrive. */
-      #introScreen.web-opening { background: #111114; }
-      #introScreen.web-opening .intro-card {
+      html[data-web-audience="true"]:not(.sonic-ios-app,.app-store-mode,[data-sonic-local-file]) #introScreen { background: #111114; }
+      html[data-web-audience="true"]:not(.sonic-ios-app,.app-store-mode,[data-sonic-local-file]) #introScreen .intro-card {
         min-width: 0; width: min(100%, 300px); padding: 0; justify-items: center;
         border: 0; background: transparent; box-shadow: none; gap: 16px;
       }
-      #introScreen.web-opening :is(.intro-card,.intro-logo-wrap)::before,
-      #introScreen.web-opening :is(.intro-symbol-cloud,.intro-eq,.intro-logo-system > span) { display: none; }
-      #introScreen.web-opening :is(.intro-grid,.intro-visual,.intro-logo-system,.intro-logo-wrap) {
+      html[data-web-audience="true"]:not(.sonic-ios-app,.app-store-mode,[data-sonic-local-file]) #introScreen :is(.intro-card,.intro-logo-wrap)::before,
+      html[data-web-audience="true"]:not(.sonic-ios-app,.app-store-mode,[data-sonic-local-file]) #introScreen :is(.intro-symbol-cloud,.intro-eq,.intro-logo-system > span) { display: none; }
+      html[data-web-audience="true"]:not(.sonic-ios-app,.app-store-mode,[data-sonic-local-file]) #introScreen :is(.intro-grid,.intro-visual,.intro-logo-system,.intro-logo-wrap) {
         width: 100%; min-height: 0; aspect-ratio: auto; gap: 0; transform: none;
         opacity: 1; animation: none; box-shadow: none;
       }
-      #introScreen.web-opening .intro-logo-mark { width: min(62vw, 220px); height: 76px; filter: url("#studio-wordmark"); transform: none; animation: none; }
+      html[data-web-audience="true"]:not(.sonic-ios-app,.app-store-mode,[data-sonic-local-file]) #introScreen .intro-logo-mark { width: min(62vw, 220px); height: 76px; filter: url("#studio-wordmark"); transform: none; animation: none; }
       .web-opening-status {
         display: flex; align-items: center; gap: 10px;
         font: 500 14px/1.5 system-ui, sans-serif; color: #d2d0d6;
@@ -195,7 +203,7 @@
       }
 
 
-      #introScreen.web-opening .intro-logo-fallback { color: #ff654b; text-shadow: none; }
+      html[data-web-audience="true"]:not(.sonic-ios-app,.app-store-mode,[data-sonic-local-file]) #introScreen .intro-logo-fallback { color: #ff654b; text-shadow: none; }
 
       /* Privacy choices are available before any deferred scripts run. */
       html[data-web-audience="true"]:not(.sonic-ios-app):not(.app-store-mode) :is(#privacyConsentBanner,#signatureBar,.signature-legal-links) {
@@ -310,8 +318,8 @@
       @keyframes studio-press-turn { to { transform: rotate(1turn); } }
       @keyframes studio-press-wave { from { transform: scaleY(.45); } to { transform: scaleY(1.08); } }
     </style>
-    <link rel="stylesheet" href="web-visual-refresh.css?v=studio58loading1" />
-    <link rel="stylesheet" href="web-swipe.css?v=20261221links62" />
+    <link rel="stylesheet" href="web-visual-refresh.css?v=20261221palette61" />
+    <link rel="stylesheet" href="web-swipe.css?v=20261227groove71" />
     <link rel="stylesheet" href="dj-visual-refresh.css?v=20261220studio53c" />
     <link rel="stylesheet" href="news-visual-refresh.css?v=20261220studio53c" />
   </head>
@@ -515,8 +523,8 @@
             <span id="betaGateDescThree">DJs, selectors e fãs intensos têm prioridade.</span>
           </p>
           <div id="betaGateMetrics" class="beta-gate-metrics" aria-label="Sinais atuais do produto">
-            <span><strong id="betaCatalogTitlesCount" data-catalog-count="20245">20.245</strong> <span id="betaMetricCatalogTitles">faixas catalogadas</span></span>
-            <span><strong id="betaCatalogStylesCount" data-catalog-count="216">216</strong> <span id="betaMetricStyles">subgêneros</span></span>
+            <span><strong id="betaCatalogTitlesCount" data-catalog-count="21931">21.931</strong> <span id="betaMetricCatalogTitles">faixas catalogadas</span></span>
+            <span><strong id="betaCatalogStylesCount" data-catalog-count="229">229</strong> <span id="betaMetricStyles">subgêneros</span></span>
           </div>
           <p id="betaCatalogScope" class="muted">Catálogo desta versão. A confirmação de estilo e áudio varia por faixa.</p>
           <div id="betaProofGrid" class="beta-proof-grid" aria-label="Por que testar agora">
@@ -950,6 +958,10 @@
               <label id="audioVolumeLabel" for="audioVolumeSlider">Volume</label>
               <input id="audioVolumeSlider" type="range" min="0" max="100" step="1" value="80" aria-valuemin="0" aria-valuemax="100" aria-valuenow="80" />
               <span id="audioVolumeValue">80%</span>
+              <label class="studio-effects-option" for="uiEffectsToggle">
+                <span id="uiEffectsLabel">Sons da interface</span>
+                <input id="uiEffectsToggle" type="checkbox" checked />
+              </label>
             </div>
           </div>
         </div>
@@ -1604,6 +1616,7 @@
             <div class="swipe-hero-art" aria-hidden="true">
               <span class="swipe-stamp swipe-stamp-like">Curti</span>
               <span class="swipe-stamp swipe-stamp-pass">Não curti</span>
+              <canvas id="studioVinylReflection" width="6" height="12" hidden></canvas>
               <img id="topSwipeImage" class="swipe-hero-image hidden" alt="" loading="lazy" />
               <span id="topSwipeFallback" class="swipe-hero-fallback">SS</span>
               <div id="topSwipePulse" class="swipe-preview-pulse" aria-hidden="true">
@@ -1664,11 +1677,20 @@
                 <span>Bandcamp</span>
               </a>
             </div>
+            <button type="button" id="copySpotifyQuery" hidden></button>
           </section>
           <button id="resumeDiscoveryBtn" type="button" aria-controls="topSwipeCard" hidden>
             <strong></strong><small></small>
             <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
           </button>
+          <form id="appleCatalogSearch" role="search" aria-labelledby="appleCatalogLabel" hidden>
+            <label id="appleCatalogLabel" for="appleCatalogTerm">Buscar no Apple Music</label>
+            <input id="appleCatalogTerm" type="search" placeholder="Música ou artista" minlength="2" maxlength="120" required autocomplete="off" />
+            <button type="submit">Buscar</button>
+            <small id="appleCatalogStatus" role="status" aria-atomic="true"></small>
+            <button id="appleCatalogPlay" type="button" hidden></button>
+            <button id="appleCatalogExit" type="button" hidden>Sair da busca</button>
+          </form>
           <div id="previewPanel" class="preview-panel hidden">
             <p id="previewStatus" class="muted" role="status" aria-live="polite" aria-atomic="true">Procurando um preview tocável...</p>
             <audio id="trackPreview" class="auto-audio" controls preload="none" aria-label="Prévia da faixa"></audio>
@@ -2426,7 +2448,7 @@
                 <option value="drumstep">Drumstep</option>
                 <option value="halftime_bass">Halftime Bass</option>
                 <option value="footwork_juke">Footwork / Juke</option>
-                <option value="trap">Trap</option>
+                <option value="trap">Trap eletrônico</option>
                 <option value="future_bass">Future Bass</option>
                 <option value="riddim">Riddim</option>
                 <option value="experimental_bass">Experimental Bass</option>
@@ -3865,8 +3887,8 @@
     </dialog>
     <script defer src="user-profile.js?v=20261109weekly3"></script>
     <script defer src="privacy-requests.js?v=20260922privacy1"></script>
-    <script defer src="web-genres.js?v=20261217discovery43"></script>
-    <script defer src="catalog-runtime.min.js?v=20261218depth49"></script>
+    <script defer src="web-genres.js?v=20261227scenes70"></script>
+    <script defer src="catalog-runtime.min.js?v=20261227scenes70"></script>
     <script defer src="daily-djs.js?v=20260911sonicstart1"></script>
     <script defer src="daily-djs-ui.js?v=20260911sonicstart1"></script>
     <script defer src="daily-radar.js?v=20260911sonicstart1"></script>
@@ -3874,10 +3896,10 @@
     <script defer src="friend-messages.js?v=20261207review1"></script>
     <script defer src="friends.js?v=20261201messages1"></script>
     <script defer src="weekly-recommends.js?v=20261116weekly4"></script>
-    <script defer src="web-style-art.js?v=20261220fluid54"></script>
-    <script defer src="web-visual-refresh.js?v=20261221links62"></script>
+    <script defer src="web-style-art.js?v=20261227scenes70"></script>
+    <script defer src="web-visual-refresh.js?v=20261226sound67"></script>
     <script defer src="web-style-picker.js?v=20261220fluid54"></script>
     <script defer src="discovery-experience.js?v=20261209mobile4"></script>
-    <script defer src="app.min.js?v=20261221links62"></script>
+    <script defer src="app.min.js?v=20261227groove71"></script>
   </body>
 </html>

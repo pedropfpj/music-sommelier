@@ -106,6 +106,12 @@ vm.runInContext(`
   var prioritySwipeAudioKeys = new Set();
   var prioritySwipeCoverUrls = new Set();
   var recentSwipeStyles = [];
+  var recentHeardPasses = new Map([["house", { remaining: 6 }]]);
+  var appleCatalogQueue = { active: true };
+  var appleCatalogArtistIds = new Set(["prior"]);
+  var appleSearchPanel = null;
+  var appleSearchInput = { value: "prior query" };
+  ${extractFunction("exitAppleCatalog")}
   var activeRecommendationSessionIdentity = "";
   var firstRecommendationPromise = { pending: true };
   var firstRecommendationCompleted = true;
@@ -193,6 +199,10 @@ assert.notEqual(
 );
 
 context.beginRecommendationSession(googleA);
+assert.equal(context.recentHeardPasses.size, 0);
+assert.equal(context.appleCatalogArtistIds.size, 0);
+assert.equal(context.appleSearchInput.value, "");
+assert.equal(context.appleCatalogQueue, null);
 assert.equal(context.resumeDiscoveryOffer, null);
 assert.equal(context.resumeDiscoveryBtn.hidden, true);
 assert.equal(context.resumeDiscoveryBtn.labels.strong.textContent, "");

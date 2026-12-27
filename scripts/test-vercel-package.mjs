@@ -17,6 +17,7 @@ const deployed = new Set(files().filter(file => !ignored.has(file)));
 const requireFile = (file, from) => assert.ok(deployed.has(file), from + ' requires ' + file);
 
 for (const file of ['index.html', 'iphone.html', 'app.min.js', 'catalog-runtime.min.js',
+  'spotify-playlist.js', 'spotify-match.js', 'spotify-playlist.css', 'spotify-callback.html', 'spotify-callback.js',
   'styles.min.css', 'assets/marketing/discovery-mobile.png', 'data/event_radar_goabase_upcoming_latest.json']) {
   requireFile(file, 'Web app');
 }

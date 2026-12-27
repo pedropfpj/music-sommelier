@@ -500,25 +500,45 @@ test("detail renderers share the vote queue and yield to a new gesture between g
   assert.equal(jobs.length, 0);
 });
 
-test("a swipe reaction schedules five voices against one gain update and one audio clock", () => {
-  for (const kind of ["like", "dislike"]) {
+test("interface sounds use one soft voice, without overlapping media or repeated actions", () => {
+  for (const kind of ["like", "dislike", "confirm", "notice", "error"]) {
     const c = setup(), voices = [];
-    let gains = 0, reads = 0;
-    c.audioEnabled = c.audioUnlocked = true;
+    c.audioEnabled = c.audioUnlocked = c.uiEffectsEnabled = true;
     c.audioUnavailable = false;
+    c.audioVolume = .8;
     c.audioFxGain = {};
-    c.audioContext = { get currentTime() { reads++; return 0; } };
-    c.ensureAudioReady = () => { gains++; return true; };
-    c.duckIntroAmbientForFx = () => {};
-    c.spawnUiTone = c.spawnUiTransient = ({when = 0}, time) => voices.push(time + when);
+    c.audioContext = { state: "running", currentTime: 1 };
+    c.trackPreview = { paused: true };
+    c.activePlayback = { type: "none" };
+    c.spawnUiTone = (cue, time) => voices.push({ cue, time });
+    c.spawnUiTransient = () => assert.fail("no noise bursts");
+    for (const silent of ["tap", "swap", "search-start", "search-done"]) c.playUiSfx(silent);
+    assert.equal(voices.length, 0);
     c.playUiSfx(kind);
-    assert.deepEqual(voices, kind === "like" ? [0, 0, .06, .12, .03] : [0, 0, .05, .11, .04]);
-    assert.equal(reads, 1);
-    assert.equal(gains, 1);
+    c.playUiSfx(kind);
+    assert.equal(voices.length, 1);
+    assert.equal(voices[0].time, 1);
+    assert.equal(voices[0].cue.type, "sine");
+    assert.ok(voices[0].cue.duration < .1 && voices[0].cue.volume <= .022);
+    c.audioContext.currentTime = 2;
+    c.trackPreview.paused = false;
+    c.playUiSfx(kind);
+    c.trackPreview.paused = true;
+    c.activePlayback = { type: "youtube", state: "playing" };
+    c.playUiSfx(kind);
+    c.activePlayback = { type: "none" };
+    c.uiEffectsEnabled = false;
+    c.playUiSfx(kind);
+    c.uiEffectsEnabled = true;
     c.audioEnabled = false;
     c.playUiSfx(kind);
-    assert.equal(voices.length, 5);
-    assert.equal(gains, 1);
+    c.audioEnabled = true;
+    c.audioContext.state = "suspended";
+    c.playUiSfx(kind);
+    assert.equal(voices.length, 1);
+    c.audioContext.state = "running";
+    c.playUiSfx(kind);
+    assert.equal(voices.length, 2);
   }
 });
 
@@ -600,4 +620,31 @@ test("library replay prepares the next swipe without counting a new discovery", 
   c.discoveryExperienceCopy = () => ({ opening: "Loading", play: "Play" });
   await c.openSavedLibraryTrack({ key: c.recommendationTrackKey(track) }, {});
   assert.deepEqual(calls, ["loading", false, "ready"]);
+});
+
+test("vinyl uses the current decoded sleeve once, never a late cover or an artist photo", () => {
+  const c = setup();
+  const track = c.currentRecommendation = { artist: "A", song: "S" };
+  const request = c.topSwipeArtworkRequest = { track, token: 1, status: "loaded", url: "cover" };
+  c.topSwipeArtworkRequestToken = 1;
+  c.topSwipeImage = { naturalWidth: 600, src: "cover", currentSrc: "cover",
+    dataset: { artworkToken: "1" }, getAttribute: () => "cover" };
+  const draws = [];
+  const ctx = { drawImage: (...args) => draws.push(args) };
+  const tint = c.studioVinylReflection = { width: 6, height: 12, hidden: true, getContext: () => ctx };
+  c.tintStudioVinyl(request);
+  assert.deepEqual(draws, [[c.topSwipeImage, 0, 0, 6, 12]]);
+  assert.equal(ctx.globalCompositeOperation, "copy");
+  assert.equal(tint.hidden, false);
+  tint.hidden = true;
+  request.artistImage = true;
+  c.tintStudioVinyl(request);
+  request.artistImage = false;
+  c.topSwipeImage.currentSrc = "other";
+  c.tintStudioVinyl(request);
+  c.topSwipeImage.currentSrc = "cover";
+  c.topSwipeArtworkRequestToken++;
+  c.tintStudioVinyl(request);
+  assert.equal(draws.length, 1);
+  assert.equal(tint.hidden, true);
 });

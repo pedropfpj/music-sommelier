@@ -17,6 +17,7 @@
     return true;
   }
   const paths = {
+    dice: ["M4 6.5 15.5 3a2 2 0 0 1 2.5 1.3l3 11.2a2 2 0 0 1-1.4 2.5L8 21a2 2 0 0 1-2.4-1.4L2.5 9A2 2 0 0 1 4 6.5Z", "M7 9h.25m5.9-1.7h.25m-1.6 4.6h.25M9 16.6h.25m6-1.7h.25"],
     discover: ["M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18Z", "m16 8-2.7 5.3L8 16l2.7-5.3L16 8Z"],
     library: ["M5 4v16M9 4v16M13 5l5-1 3 15-5 1-3-15Z"],
     djs: ["M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18Z", "M12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6ZM6 9l2 1m8 4 2 1"],
@@ -368,7 +369,23 @@
 
     function analyze() {
       if (attempted || request || wave || pending || media.mediaKeys || media.srcObject ||
-          !readablePreview(source) || media.duration < 1 || media.duration > 90) return;
+          media.duration < 1 || media.duration > 90 || !Number.isFinite(media.duration)) return;
+      // Some WebKit builds play AAC but cannot decode it through Web Audio.
+      // Prefer measured RMS where available, without a second media request.
+      const packed = root.studioPreviewEnvelope?.(key, source, media.duration);
+      if (packed) {
+        const raw = root.atob(packed);
+        const bars = new Float32Array(waveColumns);
+        for (let i = 0; i < waveColumns; i++) {
+          const j = i * 4;
+          bars[i] = Math.max(raw.charCodeAt(j), raw.charCodeAt(j+1),
+            raw.charCodeAt(j+2), raw.charCodeAt(j+3)) / 255;
+        }
+        pending = { bars, rms: raw };
+        attempted = true;
+        return;
+      }
+      if (!readablePreview(source)) return;
       attempted = true;
       const job = request = new root.AbortController();
       const timer = root.setTimeout(() => job.abort(), 8500);
@@ -436,6 +453,13 @@
           ctx.fillRect(i * 2, 86 - top, 4, 4 + top - bottom);
           last = b;
         }
+      } else if (wave?.rms) {
+        // Highlight the measured level at the actual playhead. Seeking and
+        // resuming use the same clock as the audio; there is no beat timer.
+        const bin = Math.min(wave.rms.length - 1, Math.floor(position * wave.rms.length));
+        const h = Math.round(80 * wave.rms.charCodeAt(bin) / 255);
+        ctx.fillStyle = "#ff9973";
+        if (h) ctx.fillRect(Math.floor(bin / 4) * 8 + 1, 88 - h, 6, 2 * h);
       } else {
         // No access to samples. Show only elapsed time, never fake audio.
         ctx.fillStyle = "#ff654b";
@@ -556,6 +580,23 @@
     tools.className = "studio-tools";
     const state = doc.createElement("span");
     tools.append(state);
+    // One keyboard target moves between the welcome screen and the player.
+    const choices = doc.createElement("div");
+    choices.className = "studio-choices";
+    const surprise = doc.createElement("button");
+    surprise.type = "button";
+    surprise.id = "studioSurpriseBtn";
+    const surpriseLabel = doc.createElement("span");
+    surprise.append(navIcon("dice"), surpriseLabel);
+    surprise.addEventListener("click", event => {
+      root.activateDiscoveryAction(event, root.runStudioSurprise);
+    });
+    filters.before(choices);
+    choices.append(filters, surprise);
+    // Follow the transport's existing busy state, including first play.
+    const syncBusy = () => { surprise.disabled = next.disabled; };
+    new root.MutationObserver(syncBusy).observe(next, { attributeFilter: ["disabled"] });
+    syncBusy();
     const styleLabel = doc.createElement("span");
     styleLabel.className = "studio-style-label";
     const equalizer = navIcon("volume");
@@ -760,31 +801,32 @@
       pt: {
         playing: "Tocando agora", loading: "Carregando", current: "Faixa atual", pause: "Pausar",
         styles: "Estilos", seek: "Posição da prévia", upcoming: "Na sequência",
-        space: "Espaço", toggle: "Play / pausa", skip: "Outra faixa",
+        space: "Espaço", toggle: "Play / pausa", skip: "Outra faixa", surprise: "Surpreenda-me",
         hint: "Sugestões que podem mudar com sua escolha"
       },
       en: {
         playing: "Now playing", loading: "Loading", current: "Current track", pause: "Pause",
         styles: "Styles", seek: "Preview position", upcoming: "Up next",
-        space: "Space", toggle: "Play / pause", skip: "Another track",
+        space: "Space", toggle: "Play / pause", skip: "Another track", surprise: "Surprise me",
         hint: "Suggestions may change with your choice"
       },
       es: {
         playing: "Sonando", loading: "Cargando", current: "Pista actual", pause: "Pausar",
         styles: "Estilos", seek: "Posición del avance", upcoming: "A continuación",
-        space: "Espacio", toggle: "Reproducir / pausar", skip: "Otra pista",
+        space: "Espacio", toggle: "Reproducir / pausar", skip: "Otra pista", surprise: "Sorpréndeme",
         hint: "Las sugerencias pueden cambiar con tu elección"
       }
     };
     function sync(empty) {
       words = copy[doc.documentElement.lang.slice(0, 2)] || copy.en;
+      label(surpriseLabel, words.surprise);
       const active = !empty;
       if (live !== active) {
         live = active;
         panel.classList.toggle("studio-live", live);
         if (live) {
           filters.append(equalizer, styleLabel);
-          tools.append(next, filters);
+          tools.append(surprise, next, filters);
           card.before(tools);
           actions.prepend(wave);
           like.before(play);
@@ -793,7 +835,7 @@
         } else {
           styleLabel.remove();
           equalizer.remove();
-          head.append(filters);
+          choices.append(filters, surprise);
           next.removeAttribute("title");
           like.before(next);
           (audio() || status).after(play);
@@ -860,7 +902,7 @@
     const art = doc.createElement("div");
     art.className = "discover-signal-art";
     art.setAttribute("aria-hidden", "true");
-    art.innerHTML = '<svg viewBox="0 0 320 320" fill="none"><rect class="signal-sleeve" x="54" y="54" width="212" height="212" rx="12" transform="rotate(-13 160 160)"/><circle class="signal-disc" cx="160" cy="160" r="126"/><g class="signal-grooves">' + [114,103,92,81,70,59].map(r => `<circle cx="160" cy="160" r="${r}"/>`).join("") + '</g><path class="signal-shine" d="M73 102a105 105 0 0 1 75-47m24 210a105 105 0 0 0 75-47"/><circle class="signal-label" cx="160" cy="160" r="40"/><path class="signal-wave" d="M141 161v-9m9 20v-33m10 42v-50m10 40v-27m9 18v-11"/><circle cx="160" cy="160" r="3" fill="#211618"/></svg>';
+    art.innerHTML = '<svg viewBox="0 0 320 320" fill="none"><rect class="signal-sleeve" x="54" y="54" width="212" height="212" rx="12" transform="rotate(-13 160 160)"/><circle class="signal-disc" cx="160" cy="160" r="126"/><g class="signal-rotor"><g class="signal-grooves">' + [114,103,92,81,70,59].map(r => `<circle cx="160" cy="160" r="${r}"/>`).join("") + '</g><path class="signal-shine" d="M73 102a105 105 0 0 1 75-47m24 210a105 105 0 0 0 75-47"/><circle class="signal-label" cx="160" cy="160" r="40"/><path class="signal-wave" d="M141 161v-9m9 20v-33m10 42v-50m10 40v-27m9 18v-11"/><circle cx="160" cy="160" r="3" fill="#211618"/></g></svg>';
     head.append(art);
     mountStudio(panel, head);
     const section = doc.createElement("section");
@@ -944,6 +986,62 @@
     root.addEventListener("sonic:profile-changed", () => root.queueMicrotask(refreshHome));
     refreshHome();
   }
+  function mountPlaylistExport() {
+    const clear = doc.getElementById("summaryLikedTracksClearBtn");
+    const views = doc.getElementById("libraryViews");
+    const liked = views?.querySelector('[data-library-view="liked"]');
+    if (!clear || !liked) return;
+    const trigger = doc.createElement("button");
+    const title = doc.createElement("span");
+    const hint = doc.createElement("p");
+    trigger.id = "spotifyExportBtn";
+    trigger.type = "button";
+    trigger.setAttribute("aria-haspopup", "dialog");
+    hint.hidden = true;
+    hint.setAttribute("role", "status");
+    trigger.append(navIcon("library"), title, navIcon("arrow"));
+    views.after(trigger, hint);
+    const lang = () => doc.documentElement.lang.slice(0, 2);
+    const sync = () => {
+      title.textContent = ({ pt: "Criar playlist no Spotify", es: "Crear playlist en Spotify" })[lang()] || "Create Spotify playlist";
+      trigger.hidden = clear.disabled || liked.getAttribute("aria-pressed") !== "true";
+      hint.hidden = true;
+    };
+    const watcher = new root.MutationObserver(sync);
+    watcher.observe(clear, { attributeFilter: ["disabled"] });
+    watcher.observe(liked, { attributeFilter: ["aria-pressed"] });
+    root.addEventListener("sonic:language-changed", sync);
+    sync();
+    let styles;
+    trigger.addEventListener("click", async () => {
+      if (trigger.disabled || !likedTrackHistory.length) return;
+      const generation = recommendationSessionGeneration, profile = sessionProfileKey();
+      const current = () => recommendationSessionIsCurrent(generation) && sessionProfileKey() === profile;
+      trigger.disabled = true;
+      hint.hidden = true;
+      try {
+        // Keep the player and swipe startup free of Spotify connections and code.
+        styles ||= new Promise((resolve, reject) => {
+          const link = doc.createElement("link");
+          link.rel = "stylesheet";
+          link.href = "/spotify-playlist.css";
+          link.onload = resolve;
+          link.onerror = () => { styles = null; link.remove(); reject(new Error("stylesheet")); };
+          doc.head.append(link);
+        });
+        const [playlist] = await Promise.all([import("./spotify-playlist.js"), styles]);
+        if (!current() || !trigger.getClientRects().length) return;
+        const tracks = likedTrackHistory.map(({ song, artist, isrc, spotifyUrl }) => ({ song, artist, isrc, spotifyUrl }));
+        trigger.disabled = false;
+        trigger.focus({ preventScroll: true });
+        playlist.openSpotifyPlaylist(tracks, current);
+      } catch {
+        hint.hidden = !current();
+        hint.textContent = ({ pt: "Não foi possível abrir a exportação. Tente de novo.", es: "No se pudo abrir la exportación. Inténtalo de nuevo." })[lang()] || "Could not open export. Please try again.";
+      } finally { trigger.disabled = false; }
+    });
+  }
+
   function mount() {
     if (mounted || !enabled()) return false;
     const hero = doc.querySelector("#appContent > .hero");
@@ -952,7 +1050,7 @@
     mounted = true;
     doc.documentElement.classList.add("sonic-web-refresh");
     if (root.CSS?.supports?.("-webkit-touch-callout", "none")) doc.documentElement.classList.add("ios-swipe-surface");
-    doc.documentElement.dataset.webVisualVersion = "20261220palette58";
+    doc.documentElement.dataset.webVisualVersion = "20261221studio60";
     const actions = hero.querySelector(".hero-actions");
     hero.insertBefore(nav, actions || null);
     const volumeControl = doc.getElementById("audioVolumeControl");
@@ -978,12 +1076,15 @@
         new MutationObserver(paintVolume).observe(slider, { attributeFilter: ["aria-valuenow"] });
       }
       // WebKit may skip a native range during Tab navigation. Bridge just
-      // this pair and let the browser decide where focus goes on either side.
+      // these controls and let the browser decide where focus goes on either side.
+      const effectsToggle = volumeControl.querySelector("#uiEffectsToggle");
       menu.addEventListener("keydown", event => {
         if (!menu.open || event.key !== "Tab" || event.altKey || event.ctrlKey || event.metaKey || event.defaultPrevented) return;
         if (!slider || slider.disabled) return;
         if (event.target === summary && !event.shiftKey) slider.focus({ preventScroll: true });
         else if (event.target === slider && event.shiftKey) summary.focus({ preventScroll: true });
+        else if (effectsToggle && event.target === slider) effectsToggle.focus({ preventScroll: true });
+        else if (effectsToggle && event.target === effectsToggle && event.shiftKey) slider.focus({ preventScroll: true });
         else {
           // Let native Tab move focus before hiding the focused slider.
           root.requestAnimationFrame(() => {
@@ -1001,6 +1102,7 @@
         event.preventDefault();
       });
     }
+    mountPlaylistExport();
     decorateNav();
     const observer = new MutationObserver(() => {
       observer.disconnect();

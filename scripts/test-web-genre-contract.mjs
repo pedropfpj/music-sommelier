@@ -3,19 +3,27 @@ import fs from 'node:fs/promises';
 import vm from 'node:vm';
 import {createRequire} from 'node:module';
 import genres from '../web-genres.js';
-import {WEB_GENRE_STYLES,WEB_GENRE_SOURCES,WEB_GENRE_CATALOG_SOURCE,WEB_GENRE_CATALOG_TAGS,REVIEWED_RUNTIME_SOURCES,REVIEWED_DEPTH_SOURCES,CATALOG_RUNTIME_SOURCE_FILES} from './catalog-runtime-sources.mjs';
+import {WEB_GENRE_STYLES,WEB_GENRE_SOURCES,WEB_GENRE_CATALOG_SOURCE,REVIEWED_RUNTIME_SOURCES,REVIEWED_DEPTH_SOURCES,CATALOG_RUNTIME_SOURCE_FILES} from './catalog-runtime-sources.mjs';
 import {LEGACY_STYLE_IDS,EXPECTED_WEB_STYLE_IDS,EXPECTED_WEB_GROUP_COUNT,assertStyleCatalogContract,isCompleteStyleSelection} from './style-catalog-contract.mjs';
 import {mergeRows,runtimeCoreTracksForStyle} from './build-runtime-catalog.mjs';
 import {isReviewedWebGenreRow} from './web-genre-catalog-validation.mjs';
 const require=createRequire(import.meta.url);
 const {readCatalog}=require('../web-style-picker.js');
-assert.equal(genres.groups.length,10);assert.equal(WEB_GENRE_STYLES.size,36);assert.equal(LEGACY_STYLE_IDS.length,180);
-assert.equal(EXPECTED_WEB_STYLE_IDS.length,216);assert.equal(EXPECTED_WEB_GROUP_COUNT,18);
-assert.equal(new Set(EXPECTED_WEB_STYLE_IDS).size,216);assert.equal(REVIEWED_DEPTH_SOURCES.size,13,'The legacy13-style depth gate is separate');
+assert.equal(genres.groups.length,10);assert.equal(WEB_GENRE_STYLES.size,49);assert.equal(LEGACY_STYLE_IDS.length,180);
+assert.equal(EXPECTED_WEB_STYLE_IDS.length,229);assert.equal(EXPECTED_WEB_GROUP_COUNT,18);
+assert.equal(new Set(EXPECTED_WEB_STYLE_IDS).size,229);assert.equal(REVIEWED_DEPTH_SOURCES.size,13,'The legacy13-style depth gate is separate');
 assertStyleCatalogContract(EXPECTED_WEB_STYLE_IDS);
 const additions = ["west_coast_hip_hop","alternative_hip_hop","ska","neo_soul","bebop","electric_blues","soul_jazz","jazz_vocal","pagode","folk_rock","thrash_metal","pop_punk"];
 assert.deepEqual([...WEB_GENRE_STYLES.values()].filter(style => style.catalogPath.endsWith('-20261217.json')).map(style => style.id).sort(), additions.sort());
-for (const id of additions) assert.ok(genres.related[id]?.length >= 2, id + ': missing style neighbors');
+const rapTrap = ["trap_brasileiro", "trap_rap"];
+assert.deepEqual([...WEB_GENRE_STYLES.values()].filter(style => style.catalogPath.endsWith('-20261221.json')).map(style => style.id).sort(), rapTrap);
+assert.ok(genres.groups.find(group => group.id === 'hip_hop_rap').styles.filter(style => rapTrap.includes(style.id)).length === 2);
+for (const id of rapTrap) {
+  assert.equal(WEB_GENRE_STYLES.get(id).universe, 'hip_hop_rap');
+  assert.ok(genres.related[id].includes(rapTrap.find(other => other !== id)));
+  assert.ok(!genres.related[id].some(style => style === 'trap' || style === 'edm_trap'));
+}
+for (const id of [...additions, ...rapTrap]) assert.ok(genres.related[id]?.length >= 2, id + ': missing style neighbors');
 for (const [id, neighbors] of Object.entries(genres.related)) {
   assert.ok(EXPECTED_WEB_STYLE_IDS.includes(id));
   assert.ok(Object.isFrozen(neighbors));
@@ -31,7 +39,7 @@ for(const [id,style] of WEB_GENRE_STYLES){
   assert.equal(WEB_GENRE_SOURCES.get(style.catalogPath),id);assert.equal(REVIEWED_RUNTIME_SOURCES.get(style.catalogPath),id);
   assert.equal(CATALOG_RUNTIME_SOURCE_FILES.filter(file=>file===style.catalogPath).length,1);
   for(const lang of ['pt','en','es'])assert.ok(style.labels[lang]&&style.descriptions[lang]);
-  const row={style:id,universe:style.universe,artist:'Reviewed Artist',song:'Exact Version',recording_id:'apple_music:123',source:WEB_GENRE_CATALOG_SOURCE,source_tags:WEB_GENRE_CATALOG_TAGS.join(';'),preview_url:'https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/sample.m4a'};
+  const row={style:id,universe:style.universe,artist:'Reviewed Artist',song:'Exact Version',recording_id:'apple_music:123',source:WEB_GENRE_CATALOG_SOURCE,source_tags:style.requiredTags.join(';'),preview_url:'https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/sample.m4a'};
   const legacy={...row,source:'legacy',source_tags:'',recording_id:'deezer:999',deezer_track_id:'999',preview_url:'https://old.example/other-master.mp3',bpm:'128'};
   assert.equal(isReviewedWebGenreRow(row),true);
   for(const result of [mergeRows(row,legacy),mergeRows(legacy,row)]){assert.deepEqual(result,row);assert.equal(result.bpm,undefined);assert.equal(result.deezer_track_id,undefined);}
@@ -56,4 +64,4 @@ assert.ok(cacheVersion, 'The app must declare its external dataset cache version
 assert.equal(runtime.window.SonicCatalogRuntime.version,cacheVersion);
 await runtime.window.SonicCatalogRuntime.loadStyle('hip-hop');
 assert.ok(requests.length >= 2 && requests.every(url=>url.endsWith('?v='+cacheVersion)), 'The app and its manifest/shards must use the same cache version');
-console.log('Web genre contract passed: legacy180 retained, config36 exact,18groups, exclusive source, atomic snapshots, no new core rows, passive native config, stable group IDs and versioned runtime. No build or provider calls.');
+console.log('Web genre contract passed: legacy180 retained, config49 exact,18groups, exclusive source, atomic snapshots, no new core rows, passive native config, stable group IDs and versioned runtime. No build or provider calls.');

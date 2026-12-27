@@ -1,0 +1,18 @@
+* { box-sizing: border-box }
+:root { color-scheme: dark; background: #101013; color: #fff9f5; font: 16px/1.5 system-ui, sans-serif }
+main { max-width: 39rem; margin: 5vh auto; padding: 1rem }
+small, summary, a { color: #ff977e }
+small { letter-spacing: .16em; font-weight: 700 }
+h1 { font-size: clamp(2rem, 6vw, 3rem); line-height: 1.05; letter-spacing: -.055em; margin: 1rem 0 }
+h2 { font-size: 1.2rem; margin: .2rem 0 }
+p, li { color: #cecbd1; margin: .7rem 0; overflow-wrap: anywhere }
+section { margin-top: 1.6rem; background: #1b1b20; padding: 1.25rem; border-radius: 1rem }
+label { display: block; font-weight: 600; margin: 1.1rem 0 .4rem }
+input { width: 100%; font: inherit }
+input::file-selector-button { font: inherit; border: 1px solid #625e62; border-radius: .5rem; padding: .6rem; background: #303035; color: #fff9f5 }
+button, #connect { padding: .9rem; color: #1a1110; background: #ff795f; border-radius: .75rem; font: 650 1rem system-ui; text-decoration: none; border: 0; display: block; width: 100%; text-align: center; cursor: pointer }
+button:disabled { background: #343339; color: #b8b5bd; cursor: default }
+summary { cursor: pointer; padding: .55rem 0 }
+[role=status] { color: #ffb19e; font-weight: 550 }
+[hidden], p:empty { display: none !important }
+:focus-visible { outline: 2px solid #ff977e; outline-offset: 3px }

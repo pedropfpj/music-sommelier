@@ -267,6 +267,23 @@ test("pending callbacks and populated decks cannot cross filter or session chang
   }
 });
 
+test("a surprise can explore on demand without a vote or breaking explicit filters", () => {
+  const { c, source, sameStyle, other, prepare } = fixture();
+  c.crossFamilyExplorationDue = () => false;
+  const surprise = () => c.pickPreparedSwipeTrack(source, false, "surprise", source.artist)?.track;
+  prepare([sameStyle, other]);
+  assert.equal(surprise(), other);
+  assert.equal(c.recentSwipeTaste({}).explore, false);
+  c.swipeUserAnchoredStyle = "house";
+  assert.equal(surprise(), undefined, "Stale deck cannot bypass the new filter");
+  prepare();
+  assert.equal(surprise(), sameStyle);
+  c.bpmEl.value = "180-200";
+  prepare();
+  assert.equal(surprise(), undefined);
+  assert.equal(c.likedTrackHistory.length + c.dislikedTrackHistory.length, 0);
+});
+
 test("an inferred style permits exploration while explicit style and tempo stay strict", () => {
   const { c, sameStyle, other, prepare, pick } = fixture();
   prepare([sameStyle, other]);
@@ -745,7 +762,10 @@ test("a filtered deck can serve both independent artists instead of consuming th
   const find = (artist, title) => pool.find(t => t.artist === artist && t.song === title);
   const a = find("Blastoyz", "Mandala"), b = find("Upgrade", "Spanish"), joint = find("Upgrade", "The Light");
   assert.ok(a && b && joint && c.reviewedCatalogArtistKeys(joint).has("blastoyz"));
-  prepare([joint, a, b]);
+  // A large number of rows does not imply a large pool of artists.
+  // Pad beyond the former 96-row cutoff with already blocked credits.
+  const blocked = Array.from({ length: 95 }, (_, i) => ({ ...a, song: "Unavailable " + i, artist: source.artist }));
+  prepare([joint, ...blocked, a, b]);
   assert.deepEqual(new Set(c.preparedSwipeTracks), new Set([a, b]));
   assert.ok(warmed.includes(a) && warmed.includes(b));
   c.preparedSwipeSharedCredits = () => assert.fail("No credit scan on release");
@@ -811,4 +831,137 @@ test("a stalled first byte can yield to a close, buffered match without lowering
   c.swipeFeedbackBusy = true;
   alternative.style = "techno";
   assert.equal(pick(), sameStyle);
+});
+
+test("exploration prefers an unheard curated bridge and respects negative feedback and exclusions", () => {
+  const { c, source, other, prepare, pick, warmed } = fixture();
+  const bridge = c.catalog.find(t => t.style === "uk_garage" && c.trackHasAutomaticDiscoveryPreview(t));
+  assert.ok(bridge && c.STYLE_FAMILY_DISCOVERY_BRIDGES.house.includes(bridge.style));
+  c.userStats.swipeTrainingSignals = 5;
+  prepare([other, bridge]);
+  assert.equal(pick(), other, "outside exploration the existing order is preserved on a tie");
+  assert.ok(warmed.includes(bridge), "the hypothetical next vote prepares the bridge in advance");
+  c.userStats.swipeTrainingSignals++;
+  assert.equal(pick(), bridge);
+  c.swipeStyleExposureCounts.set(bridge.style, 1);
+  assert.equal(pick(), other, "a repeated style loses its discovery bonus");
+  c.swipeStyleExposureCounts.clear();
+
+  const pass = { style: bridge.style, source: "unheard_pass", likedAt: new Date().toISOString() };
+  c.dislikedTrackHistory = [pass];
+  assert.equal(pick(), bridge, "an inaudible preview cannot teach a rejection");
+  pass.source = "swipe_pass";
+  assert.equal(pick(), other);
+  pass.style = "dubstep";
+  assert.equal(pick(), other, "a fresh rejection in the destination family vetoes the bonus");
+  c.dislikedTrackHistory = [];
+  c.adaptiveModel.dislikedStyles.set(bridge.style, 1);
+  assert.equal(pick(), other);
+  c.adaptiveModel.dislikedStyles.clear();
+  assert.equal(pick(), bridge);
+  c.markRecommendationPresented(bridge, { persist: false });
+  assert.equal(pick(), other, "a previous delivery cannot win again");
+});
+
+test("sample across artist clusters with full coverage even for multiples of 31", () => {
+  const { c } = fixture();
+  for (const size of [1, 2, 3, 12, 31, 60, 62, 70, 72, 93, 124, 160, 480]) {
+    const stride = c.swipeSampleStride(size);
+    const picks = new Set(Array.from({ length: size }, (_, i) => (9 + i * stride) % size));
+    assert.equal(picks.size, size);
+    if (size >= 31) assert.ok(stride > 1 && stride < size - 1);
+  }
+});
+
+function trapFixture() {
+  const { c } = fixture();
+  const style = "trap";
+  c.styleEl = { value: style, options: [{ value: style, text: "Trap eletrônico" }, { value: "edm_trap", text: "EDM Trap" }] };
+  c.document.createElement = () => ({ dataset: {}, children: [], append(item) { this.children.push(item); } });
+  c.styleEl.querySelector = () => null;
+  c.styleEl.append = group => c.styleEl.options.push(...group.children);
+  c.configureWebGenreDiscovery();
+  return c;
+}
+
+test("Festival Trap evidence stays electronic and a compilation cannot monopolize equal scores", async () => {
+  const c = trapFixture();
+  const style = "trap";
+  const filters = ["trap", "edm_trap", "trap_rap", "trap_brasileiro"];
+  assert.equal(c.normalizeRecommendationPrefs({ style: "trap_rap" }).style, "trap_rap");
+  for (const query of ["festival trap", "trap eletronico", "electronic trap"]) {
+    assert.deepEqual(Array.from(c.matchSwipeStyles(filters, query)), [style]);
+  }
+  assert.deepEqual(Array.from(c.matchSwipeStyles(filters, "edm trap")), ["edm_trap"]);
+  const data = JSON.parse(await readFile(new URL("../data/automatic-style-previews/trap.json", import.meta.url), "utf8"));
+  c.mergeExternalDatasetRows(c.registerReviewedStyleCatalog(style, data), "dataset_local_runtime_trap");
+  const find = name => c.catalogTracksForStyle(style).find(t => t.artist === name && c.reviewedCatalogRecording(t));
+  const a = find("KLVMP"), b = find("ZipZap"), other = find("ARIUS");
+  assert.ok(a && b && other);
+  assert.match(c.recommendationStyleDisplayLabel(a), /álbum|album/i);
+  assert.equal(c.recommendationStyleDisplayLabel(other), "Trap eletrônico");
+  for (const r of [a, b, other]) {
+    for (const style of ["trap_rap", "trap_brasileiro"]) assert.equal(c.trackMatchesRequestedSubgenreEvidence(r, { style }), false);
+  }
+  c.currentRecommendation = a;
+  const prefs = { style };
+  assert.ok(c.recentLabelDiversityPenalty(b, prefs) > c.recentLabelDiversityPenalty(other, prefs));
+  assert.ok(c.preparedSwipeAllowed(b, prefs, a, c.preparedSwipeConstraints(a)), "A shared album alone must not block the last artist");
+  c.currentRecommendation = other;
+  assert.equal(c.recentLabelDiversityPenalty(b, prefs), 0);
+});
+
+test("the measured Trap wave belongs only to the playing recording and duration", async () => {
+  const c = trapFixture();
+  const data = JSON.parse(await readFile(new URL("../data/trap-brasileiro-genre-reviewed-20261221.json", import.meta.url), "utf8"));
+  const style = data.style;
+  c.mergeExternalDatasetRows(c.registerReviewedStyleCatalog(style, data), "dataset_local_runtime_" + style);
+  const [track, next] = c.catalogTracksForStyle(style).filter(t => c.reviewedCatalogRecording(t));
+  assert.ok(track && next);
+  const { rms544, durationMs } = c.reviewedCatalogRecording(track).previewCheck.envelope;
+  c.currentRecommendation = track;
+  const key = c.recommendationTrackKey(track);
+  const seconds = durationMs / 1000;
+  assert.equal(c.studioPreviewEnvelope(key, track.previewUrl, seconds), rms544);
+  assert.equal(c.studioPreviewEnvelope(key, next.previewUrl, seconds), null);
+  assert.equal(c.studioPreviewEnvelope(key, track.previewUrl, seconds + 2), null);
+  assert.equal(c.studioPreviewEnvelope(c.recommendationTrackKey(next), track.previewUrl, seconds), null);
+  c.currentRecommendation = next;
+  assert.equal(c.studioPreviewEnvelope(key, track.previewUrl, seconds), null);
+});
+
+test("indexed selection keeps title exclusions symmetric and refreshes dislikes between decisions", () => {
+  const { c, source, sameStyle } = fixture();
+  const titles = new Set(["VÉNTURA (feat. Mira)", "Late night drive", "X", ""]);
+  const index = c.indexKnownTitles(titles);
+  for (const song of ["ventura", "Ventura II", "Ventura extended", "Late Night", "Late night drives", "X", ""]) {
+    const expected = [...titles].some(title => c.strictTitleMatch(song, title) || c.strictTitleMatch(title, song));
+    assert.equal(c.trackMatchesKnownTitle({ song }, titles, index), expected, song);
+    assert.equal(c.trackMatchesKnownTitle({ song }, titles), expected, song);
+  }
+  const key = c.recommendationTrackKey(sameStyle);
+  const constraints = c.preparedSwipeConstraints(source);
+  const blocked = snapshot => c.trackBlockedByKnownSignals(sameStyle, snapshot.excludedTrackKeys,
+    snapshot.excludedTrackTitles, snapshot.history);
+  assert.equal(blocked(constraints), false);
+  c.dislikedTrackHistory = [{ key }];
+  assert.equal(blocked(constraints), true);
+  const after = c.preparedSwipeConstraints(source);
+  assert.equal(blocked(after), true);
+  c.dislikedTrackHistory = [{ key: "another recording" }];
+  assert.equal(blocked(after), false);
+  assert.equal(blocked(c.preparedSwipeConstraints(source)), false);
+});
+
+test("recording proof reuse is confined to a single synchronous selection, even after a failure", () => {
+  const { c } = fixture();
+  const original = c.reviewedCatalogRecording.batch;
+  assert.throws(() => c.withReviewedRecordingBatch(() => {
+    const outer = c.reviewedCatalogRecording.batch;
+    assert.ok(outer);
+    c.withReviewedRecordingBatch(() => assert.notEqual(c.reviewedCatalogRecording.batch, outer));
+    assert.equal(c.reviewedCatalogRecording.batch, outer);
+    throw new Error("selection interrupted");
+  }), /selection interrupted/);
+  assert.equal(c.reviewedCatalogRecording.batch, original);
 });

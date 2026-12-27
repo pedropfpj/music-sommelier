@@ -41,7 +41,7 @@ function context() {
   return c;
 }
 const initial = context();
-assert.equal(initial.WEB_GENRE_STYLES.size, 36);
+assert.equal(initial.WEB_GENRE_STYLES.size, 49);
 assert.equal(initial.WEB_GENRE_GROUPS.length, 10);
 for (const style of initial.WEB_GENRE_STYLES.values()) {
   assert.equal(initial.musicUniverseOfStyle(style.id), style.universe);
@@ -51,6 +51,19 @@ for (const style of initial.WEB_GENRE_STYLES.values()) {
   for (const alias of style.aliases) assert.equal(initial.normalizeDatasetStyle(alias), style.id, `Alias ${alias}`);
 }
 assert.equal(initial.normalizeDatasetStyle("trap"), "trap");
+const sceneFilters = ["indie_brasileiro", "rock_brasileiro", "indie_folk", "lofi_beats"];
+for (const [query, style] of [["independente", "indie_brasileiro"], ["rock nacional", "rock_brasileiro"], ["folk indie", "indie_folk"], ["lofi", "lofi_beats"],
+  ["pop coreano", "kpop"], ["indiepop", "indie_pop"], ["bachata", "bachata"], ["cumbia", "cumbia"],
+  ["ama piano", "amapiano"], ["blackmetal", "black_metal"], ["deathmetal", "death_metal"]]) {
+  assert.equal(initial.matchSwipeStyles(initial.getAllSelectableStyles(), query)[0], style, query);
+  assert.ok(initial.similarFallbackStylesFor(style).length >= 2, style + ": continuation requires neighbors");
+}
+assert.deepEqual(new Set(initial.matchSwipeStyles(sceneFilters, "indie")), new Set(["indie_brasileiro", "indie_folk"]));
+const trapFilters = ["trap", "edm_trap", "trap_brasileiro", "trap_rap"];
+for (const [query, expected] of [["trap nacional", "trap_brasileiro"], ["trap br", "trap_brasileiro"], ["trap gringo", "trap_rap"], ["trap americano", "trap_rap"]]) {
+  assert.deepEqual([...initial.matchSwipeStyles(trapFilters, query)], [expected], query + ": show only the requested rap scene");
+}
+assert.deepEqual(new Set(initial.matchSwipeStyles(trapFilters, "trap")), new Set(trapFilters), "Both rap scenes and both electronic filters remain discoverable");
 assert.equal(initial.normalizeDatasetStyle("brazilian_funk"), "brazilian_funk");
 assert.equal(initial.normalizeDatasetStyle("dub_techno"), "dub_techno");
 for (const language of ["pt", "en", "es"]) {
@@ -111,7 +124,7 @@ for (const [style, payload] of payloads) {
   for (const [field, value] of [["artist", "Other Artist"], ["song", "Other Recording"], ["recording_id", "apple_music:1"], ["preview_url", "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview/other.m4a"], ["universe", "electronic"], ["source", "untrusted"]]) {
     assert.equal(c.reviewedCatalogRowMatches({ ...row, [field]: value }, proof), false, `${style}: tampered ${field}`);
   }
-  for (const tag of c.SONIC_WEB_GENRES.requiredTags) {
+  for (const tag of c.WEB_GENRE_STYLES.get(style).requiredTags) {
     assert.equal(c.reviewedCatalogRowMatches({ ...row, source_tags: row.source_tags.split(";").filter(item => item !== tag).join(";") }, proof), false, `${style}: missing ${tag}`);
   }
   const track = tracks[0];

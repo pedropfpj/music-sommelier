@@ -217,3 +217,142 @@ test("one shared recording stays excluded across style changes and a guest reloa
     }
   }
 });
+
+test("Lo-Fi Beats excludes the same artist across solo and featured recordings", async () => {
+  const app = webGuest();
+  const style = "lofi_beats";
+  const pack = await data(app.REVIEWED_STYLE_CATALOG_PATHS[style]);
+  const rows = app.registerReviewedStyleCatalog(style, pack);
+  app.mergeExternalDatasetRows(rows, "dataset_local_runtime_" + style);
+  const tracks = app.catalogTracksForStyle(style);
+  const credits = tracks.filter(t => t.artist === "Philanthrope" || /feat\. Philanthrope\b/i.test(t.song));
+  assert.equal(credits.length, 3);
+  for (const first of credits) {
+    const constraints = app.preparedSwipeConstraints(first);
+    for (const next of credits) {
+      if (first === next) continue;
+      assert.ok(app.trackHasAutomaticDiscoveryPreview(next));
+      assert.ok(app.recommendationArtistBlockedForPresentation(next, first));
+      assert.equal(app.preparedSwipeAllowed(next, { style }, first, constraints), false);
+    }
+    assert.ok(tracks.some(t => app.preparedSwipeAllowed(t, { style }, first, constraints)));
+  }
+});
+
+test("the December artist expansion adds playable routes without reusing previous artists or proofs", async () => {
+  const app = webGuest();
+  const manifest = await data("data/runtime-catalog-v1/manifest.json");
+  const marker = "artist_expansion_20261227";
+  const normalize = name => name.normalize("NFKD").toLowerCase().replace(/[^a-z0-9]/g, "");
+  const artists = new Set(), ids = new Set(), previews = new Set(), providerArtists = new Set();
+  const added = new Map();
+  for (const [style, path] of Object.entries(manifest.styles)) {
+    for (const row of await data("data/runtime-catalog-v1/" + path)) {
+      if (row.source_tags?.split(";").includes(marker)) {
+        if (!added.has(style)) added.set(style, []);
+        added.get(style).push(row);
+      } else {
+        artists.add(normalize(row.artist));
+        ids.add(row.recording_id);
+        previews.add(row.preview_url);
+      }
+    }
+  }
+  for (const genre of app.WEB_GENRE_STYLES.values()) {
+    for (const { proof } of (await data(genre.catalogPath)).records) {
+      if (!proof.requiredTags.includes(marker)) providerArtists.add(proof.artistExternalId);
+    }
+  }
+
+  const participants = new Set();
+  for (const [style, rows] of added) {
+    const pack = await data(app.REVIEWED_STYLE_CATALOG_PATHS[style]);
+    const before = pack.records.find(item => !item.proof.requiredTags.includes(marker));
+    const addition = pack.records.find(item => item.proof.requiredTags.includes(marker));
+    assert.ok(before && addition);
+    const { row, proof } = addition;
+    assert.equal(app.reviewedCatalogRowMatches(row, { ...proof, previewCheck: null }), false);
+    assert.equal(app.reviewedCatalogRowMatches(row, { ...proof, coverCheck: null }), false);
+    assert.equal(app.reviewedCatalogRowMatches({ ...row, source_tags: row.source_tags + ";audio_browser_verified" }, proof), false);
+    // Copy the new header receipts onto a previously decoded recording.
+    // This ID must still require the original, stronger evidence.
+    assert.equal(app.reviewedCatalogRowMatches({ ...before.row, source_tags: row.source_tags }, {
+      ...before.proof, requiredTags: proof.requiredTags, previewCheck: proof.previewCheck,
+      coverCheck: proof.coverCheck, providerMetadata: { coverArtUrl: before.row.cover_art_url }
+    }), false);
+
+    app.mergeExternalDatasetRows(app.registerReviewedStyleCatalog(style, pack), "dataset_local_runtime_" + style);
+    const pool = new Map(app.catalogTracksForStyle(style).map(t => [t.catalogMetadata.recording_id, t]));
+    for (const item of rows) {
+      const track = pool.get(item.recording_id);
+      const receipt = app.reviewedCatalogRecording(track);
+      assert.ok(receipt?.requiredTags.includes(marker), item.recording_id);
+      assert.ok(app.isTrackEligibleForRecommendation(track), item.artist);
+      assert.ok(app.trackMatchesRequestedSubgenreEvidence(track, { style }), item.artist);
+      assert.equal(app.automaticDiscoveryPlaybackSource(track), item.preview_url);
+      for (const [set, value] of [[artists, normalize(item.artist)], [ids, item.recording_id],
+        [previews, item.preview_url], [providerArtists, receipt.artistExternalId]]) {
+        assert.ok(value && !set.has(value), item.artist + " already present");
+        set.add(value);
+      }
+      for (const participant of app.reviewedCatalogArtistKeys(track)) {
+        assert.ok(!participants.has(participant), item.artist + " repeats " + participant);
+        participants.add(participant);
+      }
+    }
+  }
+  assert.equal(added.size, 19);
+  assert.equal([...added.values()].flat().length, 438);
+});
+
+test("the seven new styles keep distinct performers, artwork and exact preview bindings", async () => {
+  const app = webGuest();
+  const expected = { amapiano: 48, bachata: 50, cumbia: 85, indie_pop: 66, kpop: 112, black_metal: 112, death_metal: 71 };
+  const participants = new Set();
+  for (const [style, count] of Object.entries(expected)) {
+    const pack = await data(app.REVIEWED_STYLE_CATALOG_PATHS[style]);
+    assert.equal(pack.records.length, count);
+    const rows = app.registerReviewedStyleCatalog(style, pack);
+    app.mergeExternalDatasetRows(rows, "dataset_local_runtime_" + style);
+    const pool = new Map(app.catalogTracksForStyle(style).map(t => [t.catalogMetadata.recording_id, t]));
+    assert.equal(pool.size, count);
+    for (const { row, proof } of pack.records) {
+      const track = pool.get(row.recording_id);
+      assert.ok(app.isTrackEligibleForRecommendation(track), row.artist);
+      assert.ok(app.trackMatchesRequestedSubgenreEvidence(track, { style }), row.artist);
+      assert.equal(app.automaticDiscoveryPlaybackSource(track), row.preview_url);
+      assert.equal(track.catalogMetadata.cover_art_url, proof.providerMetadata.coverArtUrl);
+      const keys = app.reviewedCatalogArtistKeys(track);
+      assert.ok(keys.size, row.artist);
+      for (const key of keys) {
+        assert.ok(!participants.has(key), row.artist + " repeats " + key);
+        participants.add(key);
+      }
+    }
+  }
+});
+
+test("one exclusion snapshot per deck, then fresh artist blocks on release", async () => {
+  const app = webGuest();
+  const style = "kpop";
+  const pack = await data(app.REVIEWED_STYLE_CATALOG_PATHS[style]);
+  app.mergeExternalDatasetRows(app.registerReviewedStyleCatalog(style, pack), "dataset_local_runtime_" + style);
+  app.styleEl.value = app.swipeUserAnchoredStyle = style;
+  const [source, ...tracks] = app.catalogTracksForStyle(style);
+  app.currentRecommendation = source;
+  app.preparedSwipeTracks = tracks.slice(0, 16);
+  const prefs = app.preparedSwipePreferences();
+  app.preparedSwipeContext = app.recommendationSessionGeneration + "|" + app.recommendationContextKey(prefs);
+  const original = app.buildGlobalArtistExclusionSet;
+  let builds = 0;
+  app.buildGlobalArtistExclusionSet = (...args) => { builds++; return original(...args); };
+  const constraints = app.preparedSwipeConstraints(source);
+  for (const track of app.preparedSwipeTracks) assert.ok(app.preparedSwipeAllowed(track, prefs, source, constraints));
+  assert.equal(builds, 1);
+  const first = app.pickPreparedSwipeTrack(source, false, "unheard_pass").track;
+  assert.equal(builds, 2);
+  app.addArtistKeysToSet(app.blockedArtistsMemory, first.artist);
+  const next = app.pickPreparedSwipeTrack(source, false, "unheard_pass").track;
+  assert.equal(builds, 3);
+  assert.ok(next && !app.artistsShareIdentity(next.artist, first.artist));
+});

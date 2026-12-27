@@ -88,7 +88,10 @@ function send(res, statusCode, body, headers = {}) {
 }
 
 function safeStaticPath(urlPath = "/") {
-  const cleanPath = decodeURIComponent(urlPath.split("?")[0] || "/");
+  let cleanPath;
+  try { cleanPath = decodeURIComponent(urlPath.split("?")[0] || "/"); } catch { return ""; }
+  // Local credentials (including MusicKit) are server-only, even in preview.
+  if (cleanPath.includes("\0") || cleanPath.split("/").some(part => part.startsWith(".") && part !== ".well-known")) return "";
   const relativePath = cleanPath === "/" ? "index.html" : cleanPath.replace(/^\/+/, "");
   const resolved = path.resolve(staticRoot, relativePath);
   if (!resolved.startsWith(staticRoot + path.sep) && resolved !== staticRoot) return "";

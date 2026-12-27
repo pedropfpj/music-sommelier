@@ -5978,6 +5978,489 @@
           }
         }
       }
+    },
+    {
+      "row": {
+        "universe": "brazilian",
+        "style": "sertanejo",
+        "artist": "Matheus & Kauan",
+        "song": "Deus Perdoa (Ao Vivo)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/21/3d/8e/213d8e89-f137-50a5-aa35-109e10d8da9c/mzaf_6165484491189391739.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b3/56/55/b35655cb-ca58-6e08-029a-ae752f874072/25UM2IM06727.rgb.jpg/600x600bb.jpg",
+        "release_date": "2025-12-19",
+        "duration_sec": "182",
+        "artist_genre": "sertanejo",
+        "genre_evidence_url": "https://music.apple.com/br/playlist/sertanejo-sucessos-recentes/pl.b87edd8354884c78a9ccdd00dd7e4ad6",
+        "source_url": "https://music.apple.com/br/album/deus-perdoa-ao-vivo/1861996520?i=1861996521",
+        "recording_id": "apple_music:1861996521",
+        "source_tags": "web_genres_v1;recording_identity_verified;editorial_membership_verified;provider_headers_checked;artist_expansion_20261227;bpm_unknown;vocals_unknown",
+        "source": "web_genres_reviewed_20261209"
+      },
+      "proof": {
+        "style": "sertanejo",
+        "artist": "Matheus & Kauan",
+        "song": "Deus Perdoa (Ao Vivo)",
+        "recordingId": "apple_music:1861996521",
+        "recordingUrl": "https://music.apple.com/br/album/deus-perdoa-ao-vivo/1861996520?i=1861996521",
+        "provider": "apple_music",
+        "evidenceUrl": "https://music.apple.com/br/playlist/sertanejo-sucessos-recentes/pl.b87edd8354884c78a9ccdd00dd7e4ad6",
+        "appleTrackId": "1861996521",
+        "appleCollectionId": "1861996520",
+        "artistExternalId": "503248802",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/21/3d/8e/213d8e89-f137-50a5-aa35-109e10d8da9c/mzaf_6165484491189391739.plus.aac.p.m4a",
+        "requiredTags": [
+          "web_genres_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_headers_checked",
+          "artist_expansion_20261227"
+        ],
+        "checkedAt": "2026-12-27T18:35:42.227Z",
+        "editorialMembership": {
+          "playlistId": "pl.b87edd8354884c78a9ccdd00dd7e4ad6",
+          "playlistName": "Sertanejo: sucessos recentes",
+          "author": "Apple Music: sertanejo",
+          "recordingId": "apple_music:1861996521",
+          "recordingUrl": "https://music.apple.com/br/song/deus-perdoa-ao-vivo/1861996521",
+          "position": 16,
+          "htmlSha256": "1eb2ef4ec2ce1c72c8f9d85ac40033549d0f634037c10f0e59fd99f05e6cd058",
+          "checkedAt": "2026-12-27T18:34:37.262Z"
+        },
+        "providerMetadata": {
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b3/56/55/b35655cb-ca58-6e08-029a-ae752f874072/25UM2IM06727.rgb.jpg/600x600bb.jpg",
+          "originalArtworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b3/56/55/b35655cb-ca58-6e08-029a-ae752f874072/25UM2IM06727.rgb.jpg/100x100bb.jpg",
+          "copyright": "℗ 2025 Mundo Paralelo Produções Artísticas Ltda, sob licença exclusiva para Universal Music Ltda",
+          "primaryGenreName": "Sertanejo"
+        },
+        "previewCheck": {
+          "method": "HEAD",
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "contentLength": 1011113,
+          "checkedAt": "2026-12-27T18:35:42.227Z"
+        },
+        "coverCheck": {
+          "method": "HEAD",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "contentLength": 106108,
+          "checkedAt": "2026-12-27T18:35:42.334Z"
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "brazilian",
+        "style": "sertanejo",
+        "artist": "Zé Felipe",
+        "song": "Mentes Tão Bem (Mientes Tan Bien)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7f/35/e8/7f35e8c7-d4bd-7c6c-a77e-855b238eb0e4/mzaf_10419814195372105165.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9e/2c/49/9e2c49b7-ca73-1859-f6f2-e0d711eb6453/196873783765.jpg/600x600bb.jpg",
+        "release_date": "2025-11-13",
+        "duration_sec": "221",
+        "artist_genre": "sertanejo",
+        "genre_evidence_url": "https://music.apple.com/br/playlist/sertanejo-sucessos-recentes/pl.b87edd8354884c78a9ccdd00dd7e4ad6",
+        "source_url": "https://music.apple.com/br/album/mentes-t%C3%A3o-bem-mientes-tan-bien/1850779760?i=1850779979",
+        "recording_id": "apple_music:1850779979",
+        "source_tags": "web_genres_v1;recording_identity_verified;editorial_membership_verified;provider_headers_checked;artist_expansion_20261227;bpm_unknown;vocals_unknown",
+        "source": "web_genres_reviewed_20261209"
+      },
+      "proof": {
+        "style": "sertanejo",
+        "artist": "Zé Felipe",
+        "song": "Mentes Tão Bem (Mientes Tan Bien)",
+        "recordingId": "apple_music:1850779979",
+        "recordingUrl": "https://music.apple.com/br/album/mentes-t%C3%A3o-bem-mientes-tan-bien/1850779760?i=1850779979",
+        "provider": "apple_music",
+        "evidenceUrl": "https://music.apple.com/br/playlist/sertanejo-sucessos-recentes/pl.b87edd8354884c78a9ccdd00dd7e4ad6",
+        "appleTrackId": "1850779979",
+        "appleCollectionId": "1850779760",
+        "artistExternalId": "297270052",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7f/35/e8/7f35e8c7-d4bd-7c6c-a77e-855b238eb0e4/mzaf_10419814195372105165.plus.aac.p.m4a",
+        "requiredTags": [
+          "web_genres_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_headers_checked",
+          "artist_expansion_20261227"
+        ],
+        "checkedAt": "2026-12-27T18:35:42.481Z",
+        "editorialMembership": {
+          "playlistId": "pl.b87edd8354884c78a9ccdd00dd7e4ad6",
+          "playlistName": "Sertanejo: sucessos recentes",
+          "author": "Apple Music: sertanejo",
+          "recordingId": "apple_music:1850779979",
+          "recordingUrl": "https://music.apple.com/br/song/mentes-t%C3%A3o-bem-mientes-tan-bien/1850779979",
+          "position": 18,
+          "htmlSha256": "1eb2ef4ec2ce1c72c8f9d85ac40033549d0f634037c10f0e59fd99f05e6cd058",
+          "checkedAt": "2026-12-27T18:34:37.262Z"
+        },
+        "providerMetadata": {
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9e/2c/49/9e2c49b7-ca73-1859-f6f2-e0d711eb6453/196873783765.jpg/600x600bb.jpg",
+          "originalArtworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9e/2c/49/9e2c49b7-ca73-1859-f6f2-e0d711eb6453/196873783765.jpg/100x100bb.jpg",
+          "copyright": "℗ 2025 Som Livre sob licença exclusiva de Talismã.",
+          "primaryGenreName": "Sertanejo"
+        },
+        "previewCheck": {
+          "method": "HEAD",
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "contentLength": 1006670,
+          "checkedAt": "2026-12-27T18:35:42.481Z"
+        },
+        "coverCheck": {
+          "method": "HEAD",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "contentLength": 185956,
+          "checkedAt": "2026-12-27T18:35:42.581Z"
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "brazilian",
+        "style": "sertanejo",
+        "artist": "Clayton & Romário",
+        "song": "Opa Cadê Eu (Ao Vivo)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a3/78/6d/a3786ddd-b021-6314-8e6d-2be59b6ed1c1/mzaf_15043758084709098801.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6d/d1/70/6dd1703b-c042-441b-f270-43f7fbbb1f01/5021732624116.jpg/600x600bb.jpg",
+        "release_date": "2025-02-06",
+        "duration_sec": "155",
+        "artist_genre": "sertanejo",
+        "genre_evidence_url": "https://music.apple.com/br/playlist/sertanejo-sucessos-recentes/pl.b87edd8354884c78a9ccdd00dd7e4ad6",
+        "source_url": "https://music.apple.com/br/album/opa-cad%C3%AA-eu-ao-vivo/1792007192?i=1792007193",
+        "recording_id": "apple_music:1792007193",
+        "source_tags": "web_genres_v1;recording_identity_verified;editorial_membership_verified;provider_headers_checked;artist_expansion_20261227;bpm_unknown;vocals_unknown",
+        "source": "web_genres_reviewed_20261209"
+      },
+      "proof": {
+        "style": "sertanejo",
+        "artist": "Clayton & Romário",
+        "song": "Opa Cadê Eu (Ao Vivo)",
+        "recordingId": "apple_music:1792007193",
+        "recordingUrl": "https://music.apple.com/br/album/opa-cad%C3%AA-eu-ao-vivo/1792007192?i=1792007193",
+        "provider": "apple_music",
+        "evidenceUrl": "https://music.apple.com/br/playlist/sertanejo-sucessos-recentes/pl.b87edd8354884c78a9ccdd00dd7e4ad6",
+        "appleTrackId": "1792007193",
+        "appleCollectionId": "1792007192",
+        "artistExternalId": "885882717",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a3/78/6d/a3786ddd-b021-6314-8e6d-2be59b6ed1c1/mzaf_15043758084709098801.plus.aac.p.m4a",
+        "requiredTags": [
+          "web_genres_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_headers_checked",
+          "artist_expansion_20261227"
+        ],
+        "checkedAt": "2026-12-27T18:35:42.916Z",
+        "editorialMembership": {
+          "playlistId": "pl.b87edd8354884c78a9ccdd00dd7e4ad6",
+          "playlistName": "Sertanejo: sucessos recentes",
+          "author": "Apple Music: sertanejo",
+          "recordingId": "apple_music:1792007193",
+          "recordingUrl": "https://music.apple.com/br/song/opa-cad%C3%AA-eu-ao-vivo/1792007193",
+          "position": 19,
+          "htmlSha256": "1eb2ef4ec2ce1c72c8f9d85ac40033549d0f634037c10f0e59fd99f05e6cd058",
+          "checkedAt": "2026-12-27T18:34:37.262Z"
+        },
+        "providerMetadata": {
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6d/d1/70/6dd1703b-c042-441b-f270-43f7fbbb1f01/5021732624116.jpg/600x600bb.jpg",
+          "originalArtworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6d/d1/70/6dd1703b-c042-441b-f270-43f7fbbb1f01/5021732624116.jpg/100x100bb.jpg",
+          "copyright": "℗ 2025 Warner Music Brasil Ltda.",
+          "primaryGenreName": "Brasileira"
+        },
+        "previewCheck": {
+          "method": "HEAD",
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "contentLength": 1027331,
+          "checkedAt": "2026-12-27T18:35:42.916Z"
+        },
+        "coverCheck": {
+          "method": "HEAD",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "contentLength": 142593,
+          "checkedAt": "2026-12-27T18:35:43.004Z"
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "brazilian",
+        "style": "sertanejo",
+        "artist": "Zé Neto & Cristiano",
+        "song": "Pulando o Muro (Ao Vivo)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/11/90/09/11900946-74bd-e63e-360c-9e89af9c8b8d/mzaf_15942563388188756433.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1c/6b/00/1c6b009c-2529-e4d5-42e5-e0ffec89151a/196872718591.jpg/600x600bb.jpg",
+        "release_date": "2024-08-29",
+        "duration_sec": "152",
+        "artist_genre": "sertanejo",
+        "genre_evidence_url": "https://music.apple.com/br/playlist/sertanejo-sucessos-recentes/pl.b87edd8354884c78a9ccdd00dd7e4ad6",
+        "source_url": "https://music.apple.com/br/album/pulando-o-muro-ao-vivo/1783200196?i=1783200421",
+        "recording_id": "apple_music:1783200421",
+        "source_tags": "web_genres_v1;recording_identity_verified;editorial_membership_verified;provider_headers_checked;artist_expansion_20261227;bpm_unknown;vocals_unknown",
+        "source": "web_genres_reviewed_20261209"
+      },
+      "proof": {
+        "style": "sertanejo",
+        "artist": "Zé Neto & Cristiano",
+        "song": "Pulando o Muro (Ao Vivo)",
+        "recordingId": "apple_music:1783200421",
+        "recordingUrl": "https://music.apple.com/br/album/pulando-o-muro-ao-vivo/1783200196?i=1783200421",
+        "provider": "apple_music",
+        "evidenceUrl": "https://music.apple.com/br/playlist/sertanejo-sucessos-recentes/pl.b87edd8354884c78a9ccdd00dd7e4ad6",
+        "appleTrackId": "1783200421",
+        "appleCollectionId": "1783200196",
+        "artistExternalId": "883302536",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/11/90/09/11900946-74bd-e63e-360c-9e89af9c8b8d/mzaf_15942563388188756433.plus.aac.p.m4a",
+        "requiredTags": [
+          "web_genres_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_headers_checked",
+          "artist_expansion_20261227"
+        ],
+        "checkedAt": "2026-12-27T18:35:42.900Z",
+        "editorialMembership": {
+          "playlistId": "pl.b87edd8354884c78a9ccdd00dd7e4ad6",
+          "playlistName": "Sertanejo: sucessos recentes",
+          "author": "Apple Music: sertanejo",
+          "recordingId": "apple_music:1783200421",
+          "recordingUrl": "https://music.apple.com/br/song/pulando-o-muro-ao-vivo/1783200421",
+          "position": 43,
+          "htmlSha256": "1eb2ef4ec2ce1c72c8f9d85ac40033549d0f634037c10f0e59fd99f05e6cd058",
+          "checkedAt": "2026-12-27T18:34:37.262Z"
+        },
+        "providerMetadata": {
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1c/6b/00/1c6b009c-2529-e4d5-42e5-e0ffec89151a/196872718591.jpg/600x600bb.jpg",
+          "originalArtworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1c/6b/00/1c6b009c-2529-e4d5-42e5-e0ffec89151a/196872718591.jpg/100x100bb.jpg",
+          "copyright": "℗ 2024 Som Livre",
+          "primaryGenreName": "Sertanejo"
+        },
+        "previewCheck": {
+          "method": "HEAD",
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "contentLength": 1013670,
+          "checkedAt": "2026-12-27T18:35:42.900Z"
+        },
+        "coverCheck": {
+          "method": "HEAD",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "contentLength": 95777,
+          "checkedAt": "2026-12-27T18:35:42.966Z"
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "brazilian",
+        "style": "sertanejo",
+        "artist": "João Gustavo e Murilo",
+        "song": "Campari e Calmante (Ao Vivo)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/97/ff/07/97ff0749-6ac4-faee-5746-5cbe276c2575/mzaf_16492330996426176311.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3f/e5/fc/3fe5fc97-d8ee-08d0-6766-9fbeca50a69b/196874155981.jpg/600x600bb.jpg",
+        "release_date": "2026-03-12",
+        "duration_sec": "153",
+        "artist_genre": "sertanejo",
+        "genre_evidence_url": "https://music.apple.com/br/playlist/sertanejo-sucessos-recentes/pl.b87edd8354884c78a9ccdd00dd7e4ad6",
+        "source_url": "https://music.apple.com/br/album/campari-e-calmante-ao-vivo/1880715242?i=1880715607",
+        "recording_id": "apple_music:1880715607",
+        "source_tags": "web_genres_v1;recording_identity_verified;editorial_membership_verified;provider_headers_checked;artist_expansion_20261227;bpm_unknown;vocals_unknown",
+        "source": "web_genres_reviewed_20261209"
+      },
+      "proof": {
+        "style": "sertanejo",
+        "artist": "João Gustavo e Murilo",
+        "song": "Campari e Calmante (Ao Vivo)",
+        "recordingId": "apple_music:1880715607",
+        "recordingUrl": "https://music.apple.com/br/album/campari-e-calmante-ao-vivo/1880715242?i=1880715607",
+        "provider": "apple_music",
+        "evidenceUrl": "https://music.apple.com/br/playlist/sertanejo-sucessos-recentes/pl.b87edd8354884c78a9ccdd00dd7e4ad6",
+        "appleTrackId": "1880715607",
+        "appleCollectionId": "1880715242",
+        "artistExternalId": "1077470187",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/97/ff/07/97ff0749-6ac4-faee-5746-5cbe276c2575/mzaf_16492330996426176311.plus.aac.p.m4a",
+        "requiredTags": [
+          "web_genres_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_headers_checked",
+          "artist_expansion_20261227"
+        ],
+        "checkedAt": "2026-12-27T18:35:42.247Z",
+        "editorialMembership": {
+          "playlistId": "pl.b87edd8354884c78a9ccdd00dd7e4ad6",
+          "playlistName": "Sertanejo: sucessos recentes",
+          "author": "Apple Music: sertanejo",
+          "recordingId": "apple_music:1880715607",
+          "recordingUrl": "https://music.apple.com/br/song/campari-e-calmante-ao-vivo/1880715607",
+          "position": 45,
+          "htmlSha256": "1eb2ef4ec2ce1c72c8f9d85ac40033549d0f634037c10f0e59fd99f05e6cd058",
+          "checkedAt": "2026-12-27T18:34:37.262Z"
+        },
+        "providerMetadata": {
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3f/e5/fc/3fe5fc97-d8ee-08d0-6766-9fbeca50a69b/196874155981.jpg/600x600bb.jpg",
+          "originalArtworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3f/e5/fc/3fe5fc97-d8ee-08d0-6766-9fbeca50a69b/196874155981.jpg/100x100bb.jpg",
+          "copyright": "℗ 2026 Som Livre sob licença exclusiva de João Gustavo e Murilo",
+          "primaryGenreName": "Sertanejo"
+        },
+        "previewCheck": {
+          "method": "HEAD",
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "contentLength": 1090480,
+          "checkedAt": "2026-12-27T18:35:42.247Z"
+        },
+        "coverCheck": {
+          "method": "HEAD",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "contentLength": 113828,
+          "checkedAt": "2026-12-27T18:35:42.313Z"
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "brazilian",
+        "style": "sertanejo",
+        "artist": "Fred & Fabrício",
+        "song": "Te Amar É Meu Talento (Ao Vivo)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/27/70/77/27707759-55ed-b5bd-0ac6-3680e4c696aa/mzaf_15672270354977319504.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/44/86/a3448621-4403-00d5-ba1d-b17e14720795/196874093078.jpg/600x600bb.jpg",
+        "release_date": "2026-02-19",
+        "duration_sec": "163",
+        "artist_genre": "sertanejo",
+        "genre_evidence_url": "https://music.apple.com/br/playlist/sertanejo-sucessos-recentes/pl.b87edd8354884c78a9ccdd00dd7e4ad6",
+        "source_url": "https://music.apple.com/br/album/te-amar-%C3%A9-meu-talento-ao-vivo/1875073071?i=1875073089",
+        "recording_id": "apple_music:1875073089",
+        "source_tags": "web_genres_v1;recording_identity_verified;editorial_membership_verified;provider_headers_checked;artist_expansion_20261227;bpm_unknown;vocals_unknown",
+        "source": "web_genres_reviewed_20261209"
+      },
+      "proof": {
+        "style": "sertanejo",
+        "artist": "Fred & Fabrício",
+        "song": "Te Amar É Meu Talento (Ao Vivo)",
+        "recordingId": "apple_music:1875073089",
+        "recordingUrl": "https://music.apple.com/br/album/te-amar-%C3%A9-meu-talento-ao-vivo/1875073071?i=1875073089",
+        "provider": "apple_music",
+        "evidenceUrl": "https://music.apple.com/br/playlist/sertanejo-sucessos-recentes/pl.b87edd8354884c78a9ccdd00dd7e4ad6",
+        "appleTrackId": "1875073089",
+        "appleCollectionId": "1875073071",
+        "artistExternalId": "1596957492",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/27/70/77/27707759-55ed-b5bd-0ac6-3680e4c696aa/mzaf_15672270354977319504.plus.aac.p.m4a",
+        "requiredTags": [
+          "web_genres_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_headers_checked",
+          "artist_expansion_20261227"
+        ],
+        "checkedAt": "2026-12-27T18:35:43.117Z",
+        "editorialMembership": {
+          "playlistId": "pl.b87edd8354884c78a9ccdd00dd7e4ad6",
+          "playlistName": "Sertanejo: sucessos recentes",
+          "author": "Apple Music: sertanejo",
+          "recordingId": "apple_music:1875073089",
+          "recordingUrl": "https://music.apple.com/br/song/te-amar-%C3%A9-meu-talento-ao-vivo/1875073089",
+          "position": 63,
+          "htmlSha256": "1eb2ef4ec2ce1c72c8f9d85ac40033549d0f634037c10f0e59fd99f05e6cd058",
+          "checkedAt": "2026-12-27T18:34:37.262Z"
+        },
+        "providerMetadata": {
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/44/86/a3448621-4403-00d5-ba1d-b17e14720795/196874093078.jpg/600x600bb.jpg",
+          "originalArtworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/44/86/a3448621-4403-00d5-ba1d-b17e14720795/196874093078.jpg/100x100bb.jpg",
+          "copyright": "℗ 2026 Som Livre",
+          "primaryGenreName": "Sertanejo"
+        },
+        "previewCheck": {
+          "method": "HEAD",
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "contentLength": 1093013,
+          "checkedAt": "2026-12-27T18:35:43.117Z"
+        },
+        "coverCheck": {
+          "method": "HEAD",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "contentLength": 132182,
+          "checkedAt": "2026-12-27T18:35:43.166Z"
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "brazilian",
+        "style": "sertanejo",
+        "artist": "Fiorella",
+        "song": "Caixinha (Ao Vivo)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/db/e0/92/dbe092b0-a033-c53c-a514-f1fc43c73815/mzaf_16441069877717415807.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/85/57/15/855715f7-0891-5b47-8e22-053c179293fa/196872866735.jpg/600x600bb.jpg",
+        "release_date": "2025-02-19",
+        "duration_sec": "178",
+        "artist_genre": "sertanejo",
+        "genre_evidence_url": "https://music.apple.com/br/playlist/sertanejo-sucessos-recentes/pl.b87edd8354884c78a9ccdd00dd7e4ad6",
+        "source_url": "https://music.apple.com/br/album/caixinha-ao-vivo/1795573463?i=1795573464",
+        "recording_id": "apple_music:1795573464",
+        "source_tags": "web_genres_v1;recording_identity_verified;editorial_membership_verified;provider_headers_checked;artist_expansion_20261227;bpm_unknown;vocals_unknown",
+        "source": "web_genres_reviewed_20261209"
+      },
+      "proof": {
+        "style": "sertanejo",
+        "artist": "Fiorella",
+        "song": "Caixinha (Ao Vivo)",
+        "recordingId": "apple_music:1795573464",
+        "recordingUrl": "https://music.apple.com/br/album/caixinha-ao-vivo/1795573463?i=1795573464",
+        "provider": "apple_music",
+        "evidenceUrl": "https://music.apple.com/br/playlist/sertanejo-sucessos-recentes/pl.b87edd8354884c78a9ccdd00dd7e4ad6",
+        "appleTrackId": "1795573464",
+        "appleCollectionId": "1795573463",
+        "artistExternalId": "1683618553",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/db/e0/92/dbe092b0-a033-c53c-a514-f1fc43c73815/mzaf_16441069877717415807.plus.aac.p.m4a",
+        "requiredTags": [
+          "web_genres_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_headers_checked",
+          "artist_expansion_20261227"
+        ],
+        "checkedAt": "2026-12-27T18:35:42.491Z",
+        "editorialMembership": {
+          "playlistId": "pl.b87edd8354884c78a9ccdd00dd7e4ad6",
+          "playlistName": "Sertanejo: sucessos recentes",
+          "author": "Apple Music: sertanejo",
+          "recordingId": "apple_music:1795573464",
+          "recordingUrl": "https://music.apple.com/br/song/caixinha-ao-vivo/1795573464",
+          "position": 74,
+          "htmlSha256": "1eb2ef4ec2ce1c72c8f9d85ac40033549d0f634037c10f0e59fd99f05e6cd058",
+          "checkedAt": "2026-12-27T18:34:37.262Z"
+        },
+        "providerMetadata": {
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/85/57/15/855715f7-0891-5b47-8e22-053c179293fa/196872866735.jpg/600x600bb.jpg",
+          "originalArtworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/85/57/15/855715f7-0891-5b47-8e22-053c179293fa/196872866735.jpg/100x100bb.jpg",
+          "copyright": "℗ 2025 Sony Music Entertainment Brasil ltda. sob licença exclusiva de NASH MUSIC PRODUÇÕES ARTÍSTICAS LTDA",
+          "primaryGenreName": "Sertanejo"
+        },
+        "previewCheck": {
+          "method": "HEAD",
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "contentLength": 1021259,
+          "checkedAt": "2026-12-27T18:35:42.491Z"
+        },
+        "coverCheck": {
+          "method": "HEAD",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "contentLength": 131167,
+          "checkedAt": "2026-12-27T18:35:42.569Z"
+        }
+      }
     }
   ],
   "identityAliases": [],

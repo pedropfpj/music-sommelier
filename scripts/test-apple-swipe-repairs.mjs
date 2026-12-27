@@ -104,6 +104,8 @@ test('all published bindings have verified provider URLs and preserve the bundle
   const newStyles = new Set(readdirSync(new URL('../data/', import.meta.url))
     .filter(file => file.endsWith('-genre-reviewed-20261217.json')).map(file => JSON.parse(text(file)).style));
   assert.equal(newStyles.size, 12);
+  const rapStyles = new Set(['trap_brasileiro','trap_rap']);
+  const rapIds = new Set(), indieIds = new Set();
   const prior = new Set();
   const packs = readdirSync(new URL('../data/automatic-style-previews/', import.meta.url))
     .filter(file => file.endsWith('.json')).map(file => 'automatic-style-previews/' + file);
@@ -123,6 +125,21 @@ test('all published bindings have verified provider URLs and preserve the bundle
       const title = token(track.artist) + '::' + token(track.song);
       expanded.add(title);
       const tags = track.source_tags?.split(';') || [];
+      if (tags.includes('artist_expansion_20261227') ||
+          ['indie_brasileiro','rock_brasileiro','lofi_beats','indie_folk',
+           'amapiano','bachata','indie_pop','cumbia','death_metal','black_metal','kpop'].includes(track.style)) {
+        assert.ok(tags.includes('provider_headers_checked') && tags.includes('editorial_membership_verified'));
+        assert.ok(track.recording_id && !indieIds.has(track.recording_id));
+        indieIds.add(track.recording_id);
+        continue;
+      }
+      if (rapStyles.has(track.style)) {
+        assert.equal(track.universe, 'hip_hop_rap');
+        assert.ok(tags.includes('editorial_membership_verified') && tags.includes('provider_preview_verified'));
+        assert.ok(track.recording_id && !rapIds.has(track.recording_id), track.recording_id);
+        rapIds.add(track.recording_id);
+        continue;
+      }
       if (tags.includes('automatic_variety_20261218c') ||
           tags.includes('automatic_variety_20261218b') || tags.includes('rock_editorial_20261218b')) {
         assert.ok(!tags.includes('apple_swipe_audio_verified'));
@@ -170,6 +187,10 @@ test('all published bindings have verified provider URLs and preserve the bundle
   assert.equal(releaseIds.size, 1587);
   assert.equal(depthIds.size, 3642 + 774);
   for (const id of depthIds) assert.ok(!releaseIds.has(id), id);
-  assert.equal(expanded.size, previousCatalog.size + releaseIds.size + depthIds.size);
+  assert.equal(rapIds.size, 144);
+  for (const id of rapIds) assert.ok(!releaseIds.has(id) && !depthIds.has(id), id);
+  assert.ok(indieIds.size >= 11 * 48);
+  for (const id of indieIds) assert.ok(!rapIds.has(id) && !releaseIds.has(id) && !depthIds.has(id), id);
+  assert.equal(expanded.size, previousCatalog.size + releaseIds.size + depthIds.size + rapIds.size + indieIds.size);
   assert.equal(manifest.catalogSummary.titleCount, expanded.size);
 });

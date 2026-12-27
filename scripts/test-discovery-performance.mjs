@@ -82,7 +82,7 @@ assert.match(
 );
 assert.match(
   appSource,
-  /async function runPrimaryRecommendationAction[\s\S]*?!firstRecommendationCompleted && !currentRecommendation[\s\S]*?tryRunInstantPrimaryRecommendation\(\)[\s\S]*?catalogState: "instant_local"/,
+  /async function runPrimaryRecommendationAction[\s\S]*?!firstRecommendationCompleted && !currentRecommendation[\s\S]*?tryRunInstantPrimaryRecommendation\(source\)[\s\S]*?catalogState: "instant_local"/,
   "the first anonymous card must use the playable local fast path before full catalog hydration"
 );
 assert.match(

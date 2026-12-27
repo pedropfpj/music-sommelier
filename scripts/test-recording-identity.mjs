@@ -80,7 +80,7 @@ const ctx = {
   musicUniverseOfTrack: () => 'electronic', firstSafeExternalUrl: () => '',
   buildSpotifyTrackLink: () => '', buildYouTubeTrackLink: () => '', buildSoundCloudTrackLink: () => ''
 };
-const names = ['webGenreStyle', 'normalize', 'normalizeTitle', 'strictTitleMatch', 'recommendationTrackKey',
+const names = ['webGenreStyle', 'normalize', 'normalizeTitle', 'normalizedTitlesMatch', 'strictTitleMatch', 'recommendationTrackKey',
   'portableCatalogRecordingId', 'catalogTrackRecordingIds', 'catalogTrackMetadata', 'reviewedCatalogHttpsUrl', 'extractYouTubeVideoId',
   'recordingIdentityKeys', 'rememberRecordingIdentity', 'migrateExplicitKnownTrackTitles',
   'trackMatchesKnownTitle', 'trackBlockedByKnownSignals', 'markRecommendationPresented',
@@ -156,6 +156,10 @@ const route = {firstRecommendationPromise: null, firstRecommendationCompleted: t
   normalizeRecommendationPrefs: p => p, recommendationContextKey: p => JSON.stringify(p),
   hasReviewedStyleCatalog: () => false,
   selectableSwipeStyle: s => s, explicitSwipeAnchorStyle: () => route.anchor,
+  appleCatalogQueue: null, isWebVisualRefreshEnabled: () => true,
+  discoveryActionBusy: () => false, canUseMusicDiscovery: () => true, swipePassRun: null,
+  pickPreparedSwipeTrack: () => null, presentStyleContinuation: () => false,
+  externalDatasetImportedStyles: new Set(['minimal_deep_tech']), webFeedbackSelections: new Set(),
   anchor: 'minimal_deep_tech', filtered: 0, surprise: 0,
   tryRunInstantPrimaryRecommendation: () => false,
   runManualFilterSurprise: async () => { route.filtered++; return false; },
@@ -163,6 +167,7 @@ const route = {firstRecommendationPromise: null, firstRecommendationCompleted: t
 };
 vm.createContext(route); vm.runInContext(functionSource('runPrimaryRecommendationAction'), route);
 assert.equal(await route.runPrimaryRecommendationAction(), false);
+assert.equal(route.webFeedbackSelections.size, 0);
 assert.equal(route.filtered, 1, 'An exhausted explicit style must stay in the filtered flow');
 assert.equal(route.surprise, 0, 'No cross-genre surprise after the filtered flow reports exhaustion');
 route.anchor = '';

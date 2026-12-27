@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Teste local de playlists · Sonic Search</title>
+  <link rel="stylesheet" href="/spotify-local.css">
+  <script src="/spotify-local.js" type="module"></script>
+</head>
+<body>
+<main>
+  <small>SONIC SEARCH &nbsp; / &nbsp; TESTE LOCAL</small>
+  <h1>Músicas curtidas<br>no Sonic Search</h1>
+  <p>Dois envios separados. Cada um cria uma playlist privada real. As playlists ficam na sua conta.</p>
+  <section>
+    <h2>1. Carregar curtidas</h2>
+    <p>Em Perfil, use “Baixar cópia do perfil” no aparelho que contém as curtidas. Selecione a cópia aqui. Ela será lida neste navegador, sem restaurar o perfil.</p>
+    <label for="source">Cópia do Sonic Search (.json)</label>
+    <input id="source" type="file" accept="application/json,.json">
+    <p id="info" role="status"></p>
+  </section>
+  <section>
+    <h2>2. Conferir no Spotify</h2>
+    <p>O teste usa o nome, o artista e os códigos das músicas para buscar as faixas. A permissão de leitura serve para conferir as duas playlists criadas aqui.</p>
+    <a id="connect" hidden target="_blank" rel="noopener noreferrer">Autorizar no Spotify ↗</a>
+    <p id="message" role="status"></p>
+    <details hidden id="details"><summary></summary><ol></ol></details>
+    <details hidden id="missing"><summary></summary><ul></ul></details>
+  </section>
+  <section>
+    <h2>3. Criar e verificar</h2>
+    <p>Cada botão faz um envio. A verificação compara privacidade, nome, conta, quantidade e ordem das faixas. Depois do segundo envio, a primeira lista é conferida de novo.</p>
+    <button id="create" disabled>Criar primeira playlist privada</button>
+    <ol id="receipts"></ol>
+    <p id="result" role="status"></p>
+    <button id="check" hidden>Conferir novamente sem criar</button>
+  </section>
+</main>
+</body>
+</html>

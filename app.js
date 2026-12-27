@@ -5013,7 +5013,7 @@ const VIBE_THEME_CONFIG = {
   hard: { density: 28, minSize: 1.04, maxSize: 1.84, minDuration: 7.8, maxDuration: 14.2 }
 };
 
-const EXTERNAL_DATASET_CACHE_VERSION = "20261218depth49";
+const EXTERNAL_DATASET_CACHE_VERSION = "20261227scenes70";
 const EXTERNAL_DATASET_RUNTIME_CORE_PATH = "data/runtime-catalog-v1/core.json";
 const EXTERNAL_DATASET_RUNTIME_STYLE_PATH = "data/runtime-catalog-v1/styles";
 const AUTOMATIC_REVIEWED_CATALOG_SOURCE = "style_depth_reviewed_20261210";
@@ -5068,6 +5068,9 @@ const WEB_ROCK_WAVE_REVIEWED_CATALOG_PATHS = Object.fromEntries(
 );
 const REVIEWED_CATALOG_SOURCE_PREFIX = "dynamic_dataset_local_reviewed_";
 const reviewedStyleCatalogs = new Map();
+// Only validated imports can contribute release hints. Do not parse proof
+// URLs or rescan the catalog in the swipe handler.
+const reviewedReleaseHints = new WeakMap();
 const alternateCatalogRecordings = new Map();
 const reviewedCatalogMembershipsByStyle = new Map();
 const catalogRecordingPlayback = new WeakMap();
@@ -5112,7 +5115,7 @@ const SURPRISE_FAST_POOL_LIMIT = 96;
 const SURPRISE_SEARCH_BUDGET_MS = 8000;
 const SURPRISE_PREVIEW_LOOKUP_MS = 1200;
 const artistNameForms = new Map();
-const SONIC_APP_BUILD_ID = "20261221links62";
+const SONIC_APP_BUILD_ID = "20261227groove71";
 
 if (typeof window !== "undefined") {
   window.__sonicAppBuild = SONIC_APP_BUILD_ID;
@@ -6738,9 +6741,11 @@ const DATASET_STYLE_ALIASES = {
   footwork: "footwork_juke",
   juke: "footwork_juke",
   footworkjuke: "footwork_juke",
-  edmtrap: "trap",
-  electronictrap: "edm_trap",
-  festivaltrap: "edm_trap",
+  edmtrap: "edm_trap",
+  electronictrap: "trap",
+  trapelectronico: "trap",
+  trapeletronico: "trap",
+  festivaltrap: "trap",
   futurebass: "future_bass",
   riddim: "riddim",
   experimentalbass: "experimental_bass",
@@ -10410,6 +10415,7 @@ const swipeStyleRail = document.getElementById("swipeStyleRail");
 const swipeHeroSurpriseBtn = document.getElementById("swipeHeroSurpriseBtn");
 const topSwipeCard = document.getElementById("topSwipeCard");
 const topSwipeImage = document.getElementById("topSwipeImage");
+const studioVinylReflection = document.getElementById("studioVinylReflection");
 const topSwipeFallback = document.getElementById("topSwipeFallback");
 const topSwipeKicker = document.getElementById("topSwipeKicker");
 const topSwipeCount = document.getElementById("topSwipeCount");
@@ -10799,6 +10805,11 @@ const artistCountByIndexedStyle = new WeakMap();
 let preparedSwipeTracks = [];
 let preparedSwipeContext = "";
 let preparedSwipeJob = null;
+let swipePassRun = null;
+// A short session window also catches rejections interleaved with other genres.
+const recentHeardPasses = new Map();
+let swipeContinuation = null;
+let recentStyleExits = new Map();
 let recommendationMemory = new Set();
 let recentTrackHistoryByStyle = new Map();
 let recommendationMemoryQueue = [];
@@ -11259,6 +11270,10 @@ let introAmbientArpTimer = 0;
 let audioUnavailable = false;
 let audioUnlocked = false;
 let audioEnabled = true;
+let uiEffectsEnabled = true;
+let nextUiCueTime = -1;
+const UI_EFFECTS_KEY = "sonic:interface-sounds:v1";
+const uiEffectsToggle = document.getElementById("uiEffectsToggle");
 let audioVolume = 0.8;
 let audioVolumePanelCloseTimer = 0;
 let audioUnlockPromise = null;
@@ -11633,7 +11648,7 @@ let apiHealthCheckedOnce = false;
 const soundCloudApiCache = new Map();
 const spotifyApiCache = new Map();
 const youtubeApiCache = new Map();
-let spotifyApiAvailable = true;
+let spotifyRetryAfter = 0;
 let youtubeApiAvailable = true;
 const SOUNDCLOUD_PREVIEW_REFRESH_STYLES = new Set([
   "psycore",
@@ -12008,7 +12023,8 @@ const STYLE_SIMILAR_FALLBACKS = {
   dubstep: ["riddim", "halftime_bass", "experimental_bass", "trap"],
   halftime_bass: ["experimental_bass", "neurofunk", "dubstep", "trap"],
   footwork_juke: ["jungle", "breakcore", "halftime_bass", "experimental_bass"],
-  trap: ["future_bass", "wave", "experimental_bass", "bass_house"],
+  trap: ["edm_trap", "future_bass", "wave", "experimental_bass", "bass_house"],
+  edm_trap: ["trap", "future_bass", "experimental_bass", "bass_house"],
   future_bass: ["trap", "wave", "electro_house", "chillout"],
   riddim: ["dubstep", "experimental_bass", "halftime_bass", "hardcore"],
   experimental_bass: ["halftime_bass", "dubstep", "wave", "breakbeat"],
@@ -19533,9 +19549,18 @@ function reviewedCatalogRowMatches(row, proof) {
       (Number(row.bpm) || 0) !== (Number(proof.bpmExact) || 0)) return false;
   const tags = new Set(Array.isArray(row.source_tags) ? row.source_tags : String(row.source_tags || "").split(";"));
   const genre = webGenreStyle(row.style);
+  const required = genre && SONIC_WEB_GENRES.recordingTags(genre, row.recording_id);
   if (genre && (row.source !== SONIC_WEB_GENRES.source || row.universe !== genre.universe ||
-      !Array.isArray(SONIC_WEB_GENRES.requiredTags) || !SONIC_WEB_GENRES.requiredTags.length ||
-      !SONIC_WEB_GENRES.requiredTags.every(tag => tags.has(tag) && proof.requiredTags?.includes(tag)))) return false;
+      !Array.isArray(required) || !required.length ||
+      !required.every(tag => tags.has(tag) && proof.requiredTags?.includes(tag)))) return false;
+  if (required?.includes("provider_headers_checked")) {
+    const check = proof.previewCheck;
+    const cover = proof.coverCheck;
+    if (proof.provider !== "apple_music" || tags.has("audio_browser_verified") || tags.has("provider_preview_verified") ||
+        check?.method !== "HEAD" || check.httpStatus !== 200 || !(check.contentLength > 0) || !/^audio\//.test(check.contentType) ||
+        cover?.method !== "HEAD" || cover.httpStatus !== 200 || !(cover.contentLength > 0) || !/^image\//.test(cover.contentType) ||
+        row.cover_art_url !== proof.providerMetadata?.coverArtUrl || !/^https:\/\/is[0-9]+-ssl\.mzstatic\.com\/image\//.test(row.cover_art_url)) return false;
+  }
   // Provider and editorial proof is distinct from an observed browser playback.
   // Existing catalogs continue to require their original browser-audio proof.
   if (!tags.has("recording_identity_verified") || (!genre && !tags.has("audio_browser_verified")) ||
@@ -19615,10 +19640,12 @@ function registerReviewedStyleCatalog(style, payload) {
 
 function reviewedCatalogRecording(track) {
   if (!track || track.source !== `${REVIEWED_CATALOG_SOURCE_PREFIX}${track.style}`) return null;
+  const batch = reviewedCatalogRecording.batch;
+  if (batch?.has(track)) return batch.get(track);
   const metadata = catalogTrackMetadata(track);
   const proof = reviewedStyleCatalogs.get(track.style)?.records.get(metadata.recording_id);
   if (!proof) return null;
-  return reviewedCatalogRowMatches({
+  const result = reviewedCatalogRowMatches({
     ...metadata,
     artist: track.artist,
     song: track.song,
@@ -19629,6 +19656,8 @@ function reviewedCatalogRecording(track) {
     soundcloud_track_url: track.soundcloudTrackUrl ?? metadata.soundcloud_track_url,
     soundcloud_track_id: track.soundcloudTrackId ?? metadata.soundcloud_track_id
   }, proof) ? proof : null;
+  batch?.set(track, result);
+  return result;
 }
 
 // Keep the historic primary-artist key for likes and listening history.
@@ -19841,6 +19870,13 @@ function mergeExternalDatasetRows(rows = [], sourceTag = "dataset_external") {
     }
 
     if (boundAppleReview) appleCatalogReviews.set(catalogMetadata, appleReview);
+    if (reviewed && reviewedProof.provider === "apple_music" && /^[1-9]\d+$/.test(reviewedProof.appleCollectionId)) {
+      reviewedReleaseHints.set(catalogMetadata, {
+        album: "release " + reviewedProof.appleCollectionId,
+        fromAlbum: style === "trap" && reviewedProof.evidenceKind === "release_or_recording_style_context" &&
+          /\btrap\b/i.test(reviewedProof.releaseTitle) && !/\btrap\b/i.test(resolvedSong)
+      });
+    }
     const added = addDynamicTrackToCatalog(
       {
         style,
@@ -21581,6 +21617,7 @@ function curatedTrackMetadataOverride(track = {}) {
 }
 
 function applyCuratedTrackMetadata(track) {
+  if (appleCatalogDetails.has(track)) return track;
   if (!track) return track;
   if (track.source === AUTHORIZED_PREVIEW_SOURCE) return track;
   const trackOverride = curatedTrackMetadataOverride(track);
@@ -22025,8 +22062,10 @@ function titleConfidence(baseTitle, candidateTitle) {
 }
 
 function strictTitleMatch(baseTitle, candidateTitle) {
-  const a = normalizeTitle(baseTitle);
-  const b = normalizeTitle(candidateTitle);
+  return normalizedTitlesMatch(normalizeTitle(baseTitle), normalizeTitle(candidateTitle));
+}
+
+function normalizedTitlesMatch(a, b) {
   if (!a || !b) return false;
   if (a === b) return true;
   const shortest = Math.min(a.length, b.length);
@@ -22185,7 +22224,7 @@ function rememberRecentlyPresentedArtist(artistName = "") {
 
 function recommendationLabelKey(track = {}) {
   const label = sanitizeLabel(track.label, track.artist, track.song);
-  if (!isCountableLabel(label) || isUnknownLabel(label)) return "";
+  if (!isCountableLabel(label) || isUnknownLabel(label)) return reviewedReleaseHints.get(track.catalogMetadata)?.album || "";
   return normalize(label).slice(0, 120);
 }
 
@@ -22209,6 +22248,11 @@ function rememberRecentlyPresentedLabel(track) {
 function recentLabelDiversityPenalty(track, prefs = {}) {
   const label = recommendationLabelKey(track);
   if (!label) return 0;
+  // Keep multi-artist releases apart without exhausting all the other
+  // records up front. A shared release is never a block, even in tiny pools.
+  if (reviewedReleaseHints.get(track.catalogMetadata)?.album === label) {
+    return reviewedReleaseHints.get(currentRecommendation?.catalogMetadata)?.album === label ? 3.6 : 0;
+  }
   let penalty = 0;
   recentPresentedLabels.forEach((entry, index) => {
     if (entry.label !== label || (prefs.style && entry.style !== prefs.style)) return;
@@ -22235,13 +22279,14 @@ function artistWasRecentlyPresented(artistName = "", windowSize = RECENT_PRESENT
   return artistSetHasMatch(buildRecentArtistExclusionSet([], windowSize), artistName);
 }
 
-function recommendationArtistBlockedForPresentation(track, currentTrack = currentRecommendation, { allowPreviouslyPresented = false } = {}) {
+function recommendationArtistBlockedForPresentation(track, currentTrack = currentRecommendation,
+  { allowPreviouslyPresented = false, participantsChecked = false } = {}) {
   const candidateArtist = String(track?.artist || "").trim();
   if (!candidateArtist) return true;
   const namedGuest = /\b(?:feat(?:uring)?|ft)\b/i;
-  if ((track.source && isReviewedCatalogSource(track.source) && reviewedCatalogRecording(track)) ||
+  if (!participantsChecked && ((track.source && isReviewedCatalogSource(track.source) && reviewedCatalogRecording(track)) ||
       ((track.catalogMetadata?.recording_credit || currentTrack?.catalogMetadata?.recording_credit ||
-        namedGuest.test(track.song) || namedGuest.test(currentTrack?.song)) && isWebVisualRefreshEnabled())) {
+        namedGuest.test(track.song) || namedGuest.test(currentTrack?.song)) && isWebVisualRefreshEnabled()))) {
     const blocked = buildGlobalArtistExclusionSet(currentTrack?.artist || "", { includePreviouslyPresented: !allowPreviouslyPresented });
     for (const key of reviewedCatalogArtistKeys(currentTrack)) blocked.add(key);
     if ([...reviewedCatalogArtistKeys(track)].some(key => blocked.has(key))) return true;
@@ -24204,6 +24249,7 @@ function resolveTrackDurationSeconds(track) {
 }
 
 function isTrackEligibleForRecommendation(track) {
+  if (appleCatalogDetails.has(track)) return isWebVisualRefreshEnabled() && Boolean(appleMusicRecordingLink(track)) && trackHasAutomaticDiscoveryPreview(track);
   if (!track) return false;
   if (catalogTrackMetadataList(track, "source_tags").includes(AUTOMATIC_REVIEWED_CATALOG_SOURCE) &&
       (isNativeAppRuntime() || isAppStoreRuntimeMode() || !isWebVisualRefreshEnabled())) return false;
@@ -26521,6 +26567,16 @@ function matchSwipeStyles(styles, query) {
   const terms = query.split(" ");
   const alias = ["dnb", "db", "drumbass", "drumnbass"].includes(compact) ? "drum_and_bass"
     : DATASET_STYLE_ALIASES[compact] || DATASET_STYLE_ALIASES[query.replaceAll(" ", "_")];
+  // Keep the saved electronic ID intact. A broad search also exposes both
+  // rap scenes; it never changes a selection or combines their recordings.
+  if (compact === "trap") {
+    const order = ["trap_brasileiro", "trap_rap", "trap", "edm_trap"];
+    return order.filter(style => styles.includes(style));
+  }
+  // "Nacional" is also a substring of "internacional".
+  if (alias === "trap_brasileiro" || alias === "trap_rap") {
+    return styles.includes(alias) ? [alias] : [];
+  }
   return styles.map(style => {
     const rockLabels = webGenreStyle(style)?.labels || WEB_ROCK_WAVE_STYLES[style]?.labels;
     const labels = rockLabels ? Object.values(rockLabels) : [];
@@ -26715,6 +26771,194 @@ const DISCOVER_TRENDS_SOURCES = {
   listenbrainz: { host: "listenbrainz.org", label: "listenbrainz", url: "https://listenbrainz.org/stats/" }
 };
 const discoverTrendsChart = new Map();
+// A catalog search is a separate, opt-in queue. A term is not evidence of a
+// subgenre or tempo. These results must never enter the reviewed style packs.
+const appleCatalogDetails = new WeakMap();
+const appleCatalogArtistIds = new Set();
+let appleCatalogQueue = null;
+const appleSearchPanel = document.getElementById("appleCatalogSearch");
+const appleSearchInput = document.getElementById("appleCatalogTerm");
+const appleSearchPlay = document.getElementById("appleCatalogPlay");
+const appleSearchExit = document.getElementById("appleCatalogExit");
+
+function appleCatalogTrack(row) {
+  if (!row?.artist || !row.song || !Array.isArray(row.artistIds) || !/^[1-9]\d{0,19}$/.test(row.id) ||
+      !/^https:\/\/is\d+(-ssl)?\.mzstatic\.com\//.test(row.cover) ||
+      !/^https:\/\/audio-ssl\.itunes\.apple\.com\/itunes-assets\/AudioPreview/.test(row.preview)) return null;
+  const recordingId = "apple_music:" + row.id;
+  const track = {
+    artist: row.artist, song: row.song, source: "apple_music_search", style: "", label: "",
+    energy: "unknown", vocals: "unknown", bpm: "", context: [], vibe: "",
+    recordingId, isrc: row.isrc || "", coverArtUrl: row.cover,
+    previewUrl: row.preview, previewChecked: true, previewCandidates: [row.preview],
+    catalogMetadata: { recording_id: recordingId, recording_credit: row.artist, source_url: row.link }
+  };
+  if (!appleMusicRecordingLink(track) || !trackHasAutomaticDiscoveryPreview(track)) return null;
+  appleCatalogDetails.set(track, row);
+  return track;
+}
+
+async function fetchAppleCatalog(body) {
+  const endpoint = resolveAppApiEndpoint("/api/apple-music-search");
+  if (!endpoint) throw new Error("catalog_unavailable");
+  const response = await fetchWithTimeout(endpoint, body ? {
+    method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body)
+  } : {}, 7000);
+  if (!response.ok) throw new Error(response.status === 429 ? "quota" : "catalog_unavailable");
+  return response.json();
+}
+
+function appleCatalogStatus(message) {
+  const status = document.getElementById("appleCatalogStatus");
+  if (status) status.textContent = message;
+}
+
+function exitAppleCatalog(message = "") {
+  appleCatalogQueue = null;
+  if (!appleSearchPanel) return;
+  appleSearchPlay.hidden = appleSearchExit.hidden = true;
+  appleSearchPlay.textContent = "";
+  appleSearchPanel.removeAttribute("aria-busy");
+  appleCatalogStatus(message);
+}
+
+function appleCatalogAllowed(track, constraints) {
+  const row = appleCatalogDetails.get(track);
+  return row && !row.artistIds.some(id => appleCatalogArtistIds.has(id)) &&
+    ![...reviewedCatalogArtistKeys(track)].some(key => constraints.blockedArtists.has(key)) &&
+    !trackBlockedByKnownSignals(track, constraints.excludedTrackKeys, constraints.excludedTrackTitles) &&
+    trackHasAutomaticDiscoveryPreview(track);
+}
+
+function queueAppleSongs(queue, rows) {
+  const constraints = preparedSwipeConstraints(currentRecommendation || {});
+  for (const row of rows) {
+    const track = appleCatalogTrack(row);
+    if (!track || !appleCatalogAllowed(track, constraints)) continue;
+    const keys = [...reviewedCatalogArtistKeys(track), ...row.artistIds.map(id => "artist:" + id),
+      "song:" + row.id, "credit:" + recommendationTrackKey(track), ...recordingIdentityKeys(track)];
+    if (keys.some(key => queue.keys.has(key))) continue;
+    keys.forEach(key => queue.keys.add(key));
+    queue.tracks.push(track);
+  }
+}
+
+async function refillAppleCatalog(queue) {
+  if (queue !== appleCatalogQueue || queue.loading || queue.next === null || queue.tracks.length > 5) return;
+  queue.loading = true;
+  appleSearchPanel.setAttribute("aria-busy", "true");
+  try {
+    // Bound sparse searches, including terms that only return one artist.
+    for (let page = 0; page < 3 && queue.next !== null && queue.tracks.length < 6; page++) {
+      const offset = queue.next;
+      const { tracks, next } = await fetchAppleCatalog({ term: queue.term, offset });
+      if (queue !== appleCatalogQueue) return;
+      queueAppleSongs(queue, tracks);
+      queue.next = Number.isInteger(next) && next > offset && next <= 975 ? next : null;
+      if (queue.tracks.length) break;
+    }
+  } catch (error) {
+    if (queue !== appleCatalogQueue) return;
+    queue.next = null;
+    queue.error = error.message === "quota"
+      ? sonicTinyCopy("Limite de buscas atingido. Tente mais tarde.", "Search limit reached. Try later.", "Límite de búsquedas alcanzado. Inténtalo más tarde.")
+      : sonicTinyCopy("Apple Music indisponível. Tente novamente.", "Apple Music unavailable. Try again.", "Apple Music no disponible. Inténtalo de nuevo.");
+  } finally {
+    queue.loading = false;
+    if (queue === appleCatalogQueue) appleSearchPanel.removeAttribute("aria-busy");
+  }
+  if (queue !== appleCatalogQueue) return;
+  if (!queue.active) {
+    const first = queue.tracks[0];
+    if (!first) {
+      exitAppleCatalog(queue.error || sonicTinyCopy("Nenhuma prévia nova com capa nesta busca. Tente outro termo.", "No new previews with artwork. Try another search.", "Sin nuevas muestras con portada. Prueba otra búsqueda."));
+      return;
+    }
+    appleSearchPlay.textContent = sonicTinyCopy("Tocar ", "Play ", "Reproducir ") + first.song + " · " + first.artist;
+    appleSearchPlay.hidden = false;
+    appleCatalogStatus(sonicTinyCopy("Ao tocar, a busca substitui os filtros atuais.", "Playing replaces the current filters.", "Al reproducir, la búsqueda sustituye los filtros."));
+  }
+  prewarmSwipeCovers(queue.tracks.slice(0, 3).map(track => track.coverArtUrl));
+}
+
+function advanceAppleCatalog(source, handoff = {}) {
+  const queue = appleCatalogQueue;
+  if (!queue || queue.current !== source || source !== currentRecommendation) return false;
+  if (queue.active && queue.context !== recommendationContextKey(prefsFromManualControls())) {
+    exitAppleCatalog();
+    return false;
+  }
+  const constraints = preparedSwipeConstraints(source || {});
+  while (queue.tracks.length) {
+    const track = queue.tracks.shift();
+    if (!appleCatalogAllowed(track, constraints)) continue;
+    queue.presenting = track;
+    try {
+      if (!presentInstantSwipeRecommendation({ ...handoff, track, prefs: {} })) continue;
+    } finally {
+      queue.presenting = null;
+    }
+    queue.current = track;
+    queue.active = true;
+    queue.context = recommendationContextKey(prefsFromManualControls());
+    appleSearchPlay.hidden = true;
+    appleCatalogStatus(sonicTinyCopy("Busca ativa", "Searching", "Búsqueda activa") + " · " + queue.term);
+    // The next gesture never waits for a page or a second media player.
+    window.setTimeout(() => {
+      if (queue !== appleCatalogQueue || queue.current !== track) return;
+      if (queue.tracks.length) prewarmPlaybackCandidates(queue.tracks.slice(0, 2));
+      void refillAppleCatalog(queue);
+    }, 0);
+    return true;
+  }
+  const message = queue.error || sonicTinyCopy("Sem mais prévias prontas. Voltando à descoberta.", "No more previews ready. Back to discovery.", "Sin más muestras listas. Volviendo al descubrimiento.");
+  exitAppleCatalog(message);
+  showToast(message);
+  return false;
+}
+
+async function initAppleCatalogSearch() {
+  if (!appleSearchPanel || !appleSearchPanel.hidden || !isWebVisualRefreshEnabled()) return;
+  const generation = recommendationSessionGeneration;
+  try {
+    if (!(await fetchAppleCatalog()).enabled || !recommendationSessionIsCurrent(generation)) return;
+  } catch { return; }
+  appleSearchPanel.hidden = false;
+  appleSearchInput.placeholder = sonicTinyCopy("Música ou artista", "Song or artist", "Canción o artista");
+  appleSearchPanel.querySelector("label").textContent = sonicTinyCopy("Buscar no Apple Music", "Search Apple Music", "Buscar en Apple Music");
+  appleSearchPanel.querySelector("button").textContent = sonicTinyCopy("Buscar", "Search", "Buscar");
+  appleSearchExit.textContent = sonicTinyCopy("Sair da busca", "Exit search", "Salir de la búsqueda");
+  appleSearchPanel.addEventListener("submit", event => {
+    event.preventDefault();
+    const term = appleSearchInput.value.trim();
+    if (term.length < 2 || discoveryActionBusy()) return;
+    if (!canUseMusicDiscovery()) return showPremiumDiscoveryLimit();
+    exitAppleCatalog();
+    appleCatalogQueue = { term, tracks: [], keys: new Set(), next: 0, current: currentRecommendation };
+    appleSearchExit.hidden = false;
+    appleCatalogStatus(sonicTinyCopy("Buscando prévias…", "Finding previews…", "Buscando muestras…"));
+    void refillAppleCatalog(appleCatalogQueue);
+  });
+  appleSearchInput.addEventListener("input", () => {
+    if (appleCatalogQueue && !appleCatalogQueue.active && appleSearchInput.value.trim() !== appleCatalogQueue.term) exitAppleCatalog();
+  });
+  appleSearchExit.addEventListener("click", () => {
+    exitAppleCatalog();
+    appleSearchInput.value = "";
+    appleSearchInput.focus();
+  });
+  appleSearchPlay.addEventListener("click", () => {
+    if (!appleCatalogQueue || discoveryActionBusy() || currentActiveAppTabName() !== "discover") return;
+    if (!canUseMusicDiscovery()) return showPremiumDiscoveryLimit();
+    prepareExplicitPreviewAudio();
+    if (advanceAppleCatalog(currentRecommendation)) {
+      topSwipeCard?.scrollIntoView({ block: "start" });
+      topSwipeCard?.focus({ preventScroll: true });
+    }
+  });
+}
+
+
 const discoverTrendsTrackDetails = new WeakMap();
 const discoverTrendsButtonTracks = new WeakMap();
 const discoverTrendsPanel = document.getElementById("discoverTrends");
@@ -30897,8 +31141,7 @@ function recommendationRecoveryCopy() {
     kept: automatic[currentLanguage] || automatic.pt, exhaustedHint: automatic[currentLanguage] || automatic.pt };
 }
 
-// Only an exhausted, explicitly selected style can offer this detour. A normal
-// swipe does no additional catalog work and never changes the listener's style.
+// Manual recovery remains available when automatic discovery is off or no reserve was ready.
 function recoveryStyleStillCurrent(state) {
   return recommendationRecoveryState === state && recommendationSessionIsCurrent(state.generation) &&
     state.profileKey === sessionProfileKey() && state.source === currentRecommendation &&
@@ -30960,6 +31203,7 @@ async function continueInRecoveryStyle(state) {
 
 function clearRecommendationRecovery() {
   recommendationRecoveryState?.button?.remove();
+  recommendationRecoveryState?.tempoButton?.remove();
   recommendationRecoveryState = null;
   recommendationRecoveryRetryBusy = false;
   recommendationRecoveryRetryToken++;
@@ -31017,7 +31261,24 @@ function renderRecommendationRecovery() {
     state.button.remove();
     state.button = null;
   }
-  retry.className = state.nextStyle ? "secondary" : "primary";
+  const offerTempo = state.tempo && !state.nextStyle && discoveryModeEl?.checked !== false;
+  if (offerTempo) {
+    if (!state.tempoButton) {
+      const button = document.createElement("button");
+      button.id = "recommendationRecoveryWithoutTempo";
+      button.className = "primary";
+      button.type = "button";
+      button.addEventListener("click", event => activateDiscoveryAction(event, retryWithoutTempo));
+      retry.before(button);
+      state.tempoButton = button;
+    }
+    state.tempoButton.disabled = Boolean(busy);
+    state.tempoButton.textContent = sonicTinyCopy("Continuar sem filtro de BPM", "Continue without BPM filter", "Seguir sin filtro de BPM");
+  } else if (state.tempoButton) {
+    state.tempoButton.remove();
+    state.tempoButton = null;
+  }
+  retry.className = state.nextStyle || offerTempo ? "secondary" : "primary";
   const filters = document.getElementById("recommendationRecoveryFilters");
   filters.textContent = copy.filters;
   filters.disabled = Boolean(busy);
@@ -31046,6 +31307,7 @@ function presentRecommendationFailure({ message = recommendationFailureMessage()
     if (previewStatus) previewStatus.textContent = recommendationRecoveryCopy().empty;
   }
   recommendationRecoveryState?.button?.remove();
+  recommendationRecoveryState?.tempoButton?.remove();
   const state = { generation, profileKey: sessionProfileKey(), style: styleEl?.value || "", tempo, exhausted: Boolean(recommendationBlockedByKnown && firstRecommendationCompleted) };
   recommendationRecoveryState = state;
   if (state.style && state.style === currentRecommendation?.style && isWebVisualRefreshEnabled() &&
@@ -31061,6 +31323,14 @@ function presentRecommendationFailure({ message = recommendationFailureMessage()
     document.getElementById("recommendationRecovery")?.scrollIntoView({ block: "nearest", behavior: "auto" });
   });
   return false;
+}
+
+function retryWithoutTempo() {
+  const state = recommendationRecoveryState;
+  if (!state?.tempo || state.tempo !== bpmEl?.value || !recommendationSessionIsCurrent(state.generation) ||
+      state.profileKey !== sessionProfileKey() || recommendationRecoveryRetryBusy || discoveryActionBusy() ||
+      !canUseMusicDiscovery() || !removeDiscoveryFilter("bpm")) return false;
+  return retryRecommendationRecovery();
 }
 
 async function retryRecommendationRecovery() {
@@ -31099,6 +31369,11 @@ function styleLabelByValue(styleValue) {
 }
 
 function styleInfoSummaryByLanguage(style) {
+  if (style === "trap" && STYLE_BPM_RULES.trap_rap) return sonicTinyCopy(
+    "Trap eletrônico, do bass ao Festival Trap. Para ouvir rap, procure Trap BR ou Trap internacional.",
+    "Electronic bass and festival trap. For rap, look for Brazilian Trap or International Trap.",
+    "Trap electrónico, del bass al festival trap. Para escuchar rap, busca trap brasileño o internacional."
+  );
   if (!style) return "";
   const humanInfo = STYLE_HUMAN_INFO[currentLanguage] || STYLE_HUMAN_INFO.pt;
   const humanFallback = STYLE_HUMAN_INFO.pt;
@@ -31427,6 +31702,7 @@ function localizeOptionLabels() {
     if (option) option.textContent = text;
   };
   setOption(styleEl, "", labels.styleFirst);
+  setOption(styleEl, "trap", sonicTinyCopy("Trap eletrônico", "Electronic Trap", "Trap electrónico"));
   setOption(contextEl, "", labels.contextFirst);
   setOption(energyEl, "", labels.energyFirst);
   setOption(bpmEl, "", labels.bpmFirst);
@@ -33801,6 +34077,9 @@ function isRecommendationSessionChangedError(error) {
 }
 
 function beginRecommendationSession(session) {
+  exitAppleCatalog();
+  appleCatalogArtistIds.clear();
+  if (appleSearchInput) appleSearchInput.value = "";
   const nextIdentity = recommendationSessionIdentityKey(session);
   const identityChanged = nextIdentity !== activeRecommendationSessionIdentity;
   activeRecommendationSessionIdentity = nextIdentity;
@@ -33812,6 +34091,10 @@ function beginRecommendationSession(session) {
   prioritySwipeAudioKeys.clear();
   prioritySwipeCoverUrls.clear();
   recentSwipeStyles = [];
+  swipePassRun = null;
+  swipeContinuation = null;
+  recentStyleExits = new Map();
+  recentHeardPasses.clear();
   clearRecommendationRecovery();
 
   firstRecommendationPromise = null;
@@ -34763,6 +35046,10 @@ function resetSessionStateInMemory() {
   servedArtistCycleByStyle = new Map();
   swipeStyleExposureCounts = new Map();
   recentSwipeStyles = [];
+  swipePassRun = null;
+  swipeContinuation = null;
+  recentStyleExits = new Map();
+  recentHeardPasses.clear();
   lastRejectedTrackKey = "";
   recommendationBlockedByKnown = false;
   recommendationStyleFallbackInfo = null;
@@ -34951,6 +35238,7 @@ function activateUserSession(session) {
   if (weeklyHighlightsCloudSyncTimer) window.clearTimeout(weeklyHighlightsCloudSyncTimer);
   weeklyHighlightsCloudSyncTimer = 0;
   beginRecommendationSession(normalizedSession);
+  void initAppleCatalogSearch();
   currentAuthUser = normalizedSession;
   if (typeof window.dispatchEvent === "function" && typeof window.CustomEvent === "function") {
     window.dispatchEvent(new window.CustomEvent("sonic:profile-changed"));
@@ -36077,6 +36365,8 @@ function updateAudioVolumeUi() {
     audioVolumeSlider.title = `${volumeText}: ${percent}%`;
   }
   if (audioVolumeLabel) audioVolumeLabel.textContent = volumeText;
+  const effectsLabel = document.getElementById("uiEffectsLabel");
+  if (effectsLabel) effectsLabel.textContent = sonicTinyCopy("Sons da interface", "Interface sounds", "Sonidos de interfaz");
   if (audioVolumeValue) audioVolumeValue.textContent = `${percent}%`;
   if (audioVolumeControl) audioVolumeControl.classList.toggle("muted", percent === 0 || !audioEnabled || audioUnavailable);
 }
@@ -36182,6 +36472,20 @@ function studioWaveContext() {
 
 function studioWaveBusy() {
   return Boolean(swipeDragState?.locked) || swipeFeedbackBusy || swipeVisualGhosts.size > 0 || swipeVisualMotions.has(topSwipeCard);
+}
+
+// Bind the overview to the actual preview (a provider fallback can change
+// its URL), not just to an artist or song name. No player or history writes.
+function studioPreviewEnvelope(key, src, duration) {
+  const track = currentRecommendation;
+  if (!track || !isReviewedCatalogSource(track.source) || track.previewUrl !== src ||
+      !Number.isFinite(duration) || recommendationTrackKey(track) !== key) return null;
+  const proof = reviewedCatalogRecording(track);
+  const envelope = proof?.previewCheck?.envelope;
+  if (proof?.previewUrl !== src || !Number.isFinite(envelope?.durationMs) ||
+      Math.abs(duration * 1000 - envelope.durationMs) > 250 ||
+      typeof envelope.rms544 !== "string" || !/^[A-Za-z0-9+/]{726}==$/.test(envelope.rms544)) return null;
+  return envelope.rms544;
 }
 
 function studioWaveProfile(key) {
@@ -36812,93 +37116,26 @@ function duckIntroAmbientForFx(amount = 0.66, hold = 0.16) {
   bus.gain.setTargetAtTime(normal, releaseAt, 0.09);
 }
 
-function playUiSfx(type = "tap") {
-  if (!audioEnabled || !audioUnlocked || audioUnavailable) return;
+// Quiet, single-voice feedback. Never compete with a preview or queue an
+// effect to be heard later when a suspended audio context wakes up.
+const uiCues = new Map([
+  ["like",    { frequency: 540, slideTo: 645, duration: .088, volume: .020 }],
+  ["dislike", { frequency: 355, slideTo: 300, duration: .066, volume: .016 }],
+  ["confirm", { frequency: 475, slideTo: 520, duration: .074, volume: .017 }],
+  ["notice",  { frequency: 420, slideTo: 410, duration: .058, volume: .013 }],
+  ["error",   { frequency: 290, slideTo: 238, duration: .097, volume: .022 }]
+]);
 
-  if (type === "tap") {
-    spawnUiTone({ frequency: 560, slideTo: 450, duration: 0.09, volume: 0.07, type: "triangle", pan: -0.08, filterFrequency: 2200 });
-    spawnUiTransient({ duration: 0.055, volume: 0.016, pan: 0.04, highpass: 1300, lowpass: 5200 });
-    return;
-  }
-
-  if (type === "confirm") {
-    duckIntroAmbientForFx(0.62, 0.15);
-    spawnUiTone({ frequency: 245, slideTo: 310, duration: 0.16, volume: 0.086, type: "sine", pan: -0.04, filterFrequency: 980 });
-    spawnUiTone({ frequency: 490, slideTo: 620, duration: 0.14, volume: 0.1, type: "triangle", pan: -0.14, filterFrequency: 2300 });
-    spawnUiTone({ frequency: 730, slideTo: 920, duration: 0.16, volume: 0.088, type: "sine", when: 0.05, pan: 0.14, filterFrequency: 2600 });
-    spawnUiTransient({ duration: 0.09, volume: 0.026, when: 0.02, pan: 0.1, highpass: 900, lowpass: 4400 });
-    return;
-  }
-
-  if (type === "search-start") {
-    if (SEARCH_AUDIO_STANDBY) return;
-    duckIntroAmbientForFx(0.52, 0.2);
-    spawnTechnoKick({ frequency: 54, volume: 0.19, click: true });
-    spawnTechnoKick({ frequency: 58, volume: 0.13, when: 0.23, click: false });
-    spawnTechnoHat({ when: 0.12, volume: 0.03, pan: 0.22 });
-    spawnUiTone({ frequency: 98, slideTo: 130.81, duration: 0.28, volume: 0.074, type: "sawtooth", pan: -0.08, filterFrequency: 520 });
-    spawnUiTone({ frequency: 196, slideTo: 261.63, duration: 0.2, volume: 0.052, type: "triangle", when: 0.08, pan: 0.14, filterFrequency: 1200 });
-    spawnUiTone({ frequency: 523.25, slideTo: 659.25, duration: 0.16, volume: 0.034, type: "sine", when: 0.16, pan: 0.24, filterFrequency: 2800 });
-    return;
-  }
-
-  if (type === "search-done") {
-    if (SEARCH_AUDIO_STANDBY) return;
-    duckIntroAmbientForFx(0.54, 0.2);
-    spawnTechnoKick({ frequency: 58, volume: 0.15, click: true });
-    spawnTechnoHat({ when: 0.08, volume: 0.026, pan: -0.18 });
-    spawnTechnoHat({ when: 0.18, volume: 0.022, pan: 0.2 });
-    spawnUiTone({ frequency: 220, slideTo: 329.63, duration: 0.16, volume: 0.066, type: "triangle", pan: -0.12, filterFrequency: 1100 });
-    spawnUiTone({ frequency: 329.63, slideTo: 440, duration: 0.16, volume: 0.07, type: "triangle", when: 0.035, pan: 0.06, filterFrequency: 1500 });
-    spawnUiTone({ frequency: 659.25, slideTo: 880, duration: 0.2, volume: 0.05, type: "sine", when: 0.09, pan: 0.2, filterFrequency: 2800 });
-    return;
-  }
-
-  if (type === "swap") {
-    spawnUiTone({ frequency: 680, slideTo: 430, duration: 0.16, volume: 0.088, type: "triangle", pan: 0.1, filterFrequency: 1650 });
-    spawnUiTone({ frequency: 520, slideTo: 350, duration: 0.18, volume: 0.078, type: "triangle", when: 0.04, pan: -0.1, filterFrequency: 1400 });
-    spawnUiTransient({ duration: 0.09, volume: 0.024, when: 0.02, pan: -0.08, highpass: 980, lowpass: 3600 });
-    return;
-  }
-
-  // Each reaction is one chord. Refresh the master gain and read WebKit's
-  // audio clock once, rather than rescheduling the same gain for all five voices.
-  if (type === "like" || type === "dislike") {
-    if (!ensureAudioReady() || !audioContext || !audioFxGain) return;
-    const cueTime = audioContext.currentTime;
-    if (type === "like") {
-      duckIntroAmbientForFx(0.52, 0.22);
-      spawnUiTone({ frequency: 220, slideTo: 330, duration: 0.18, volume: 0.102, type: "sine", pan: -0.12, filterFrequency: 920 }, cueTime);
-      spawnUiTone({ frequency: 440, slideTo: 660, duration: 0.16, volume: 0.122, type: "triangle", pan: -0.1, filterFrequency: 1800 }, cueTime);
-      spawnUiTone({ frequency: 659.25, slideTo: 988, duration: 0.2, volume: 0.114, type: "sine", when: 0.06, pan: 0.16, filterFrequency: 2400 }, cueTime);
-      spawnUiTone({ frequency: 880, slideTo: 1174.66, duration: 0.18, volume: 0.082, type: "sine", when: 0.12, pan: 0.24, filterFrequency: 3000 }, cueTime);
-      spawnUiTransient({ duration: 0.14, volume: 0.044, when: 0.03, pan: 0.18, highpass: 700, lowpass: 4800 }, cueTime);
-    } else {
-      duckIntroAmbientForFx(0.5, 0.22);
-      spawnUiTone({ frequency: 176, slideTo: 98, duration: 0.24, volume: 0.102, type: "sine", pan: 0.08, filterFrequency: 520 }, cueTime);
-      spawnUiTone({ frequency: 320, slideTo: 228, duration: 0.24, volume: 0.112, type: "sawtooth", pan: 0.1, filterFrequency: 760 }, cueTime);
-      spawnUiTone({ frequency: 246.94, slideTo: 174.61, duration: 0.28, volume: 0.102, type: "triangle", when: 0.05, pan: -0.12, filterFrequency: 690 }, cueTime);
-      spawnUiTone({ frequency: 196, slideTo: 138.59, duration: 0.3, volume: 0.086, type: "triangle", when: 0.11, pan: -0.18, filterFrequency: 620 }, cueTime);
-      spawnUiTransient({ duration: 0.15, volume: 0.042, when: 0.04, pan: -0.14, highpass: 420, lowpass: 2100 }, cueTime);
-    }
-    return;
-  }
-
-  if (type === "notice") {
-    duckIntroAmbientForFx(0.62, 0.12);
-    spawnUiTone({ frequency: 330, slideTo: 294, duration: 0.13, volume: 0.05, type: "sine", pan: -0.08, filterFrequency: 1200 });
-    spawnUiTone({ frequency: 440, slideTo: 392, duration: 0.14, volume: 0.044, type: "triangle", when: 0.04, pan: 0.1, filterFrequency: 1600 });
-    spawnUiTransient({ duration: 0.06, volume: 0.012, when: 0.03, pan: 0.02, highpass: 900, lowpass: 3000 });
-    return;
-  }
-
-  if (type === "error") {
-    duckIntroAmbientForFx(0.48, 0.24);
-    spawnUiTone({ frequency: 184, slideTo: 128, duration: 0.24, volume: 0.114, type: "sawtooth", pan: -0.04, filterFrequency: 560 });
-    spawnUiTone({ frequency: 160, slideTo: 110, duration: 0.24, volume: 0.11, type: "square", when: 0.04, pan: 0.04, filterFrequency: 520 });
-    spawnUiTransient({ duration: 0.18, volume: 0.048, when: 0.03, pan: -0.02, highpass: 360, lowpass: 1700 });
-    return;
-  }
+function playUiSfx(type) {
+  const cue = uiCues.get(type);
+  if (!cue || !uiEffectsEnabled || !audioEnabled || !audioUnlocked || audioUnavailable ||
+      audioVolume <= 0 || document.hidden || trackPreview?.paused === false ||
+      (activePlayback?.type && activePlayback.type !== "none" && activePlayback.state !== "stopped")) return;
+  if (!audioContext || !audioFxGain || audioContext.state !== "running") return;
+  const now = audioContext.currentTime;
+  if (now < nextUiCueTime) return;
+  nextUiCueTime = now + .14;
+  spawnUiTone({ ...cue, filterFrequency: cue.frequency, type: "sine" }, now);
 }
 
 function setAudioEnabled(nextEnabled, { persist = true, fromUser = false } = {}) {
@@ -36960,6 +37197,8 @@ function registerAudioUnlockGestures() {
 function bootstrapAudio() {
   audioEnabled = readStoredAudioPreference();
   audioVolume = readStoredAudioVolume();
+  try { uiEffectsEnabled = localStorage.getItem(UI_EFFECTS_KEY) !== "off"; } catch {}
+  if (uiEffectsToggle) uiEffectsToggle.checked = uiEffectsEnabled;
   if (audioVolume > 0.001) lastAudibleVolume = audioVolume;
   updateAudioToggleUi();
   registerAudioUnlockGestures();
@@ -37650,51 +37889,11 @@ function syncDiscoveryFromSeeds() {
   });
 }
 
-function hasDedicatedClickSfxControl(el) {
-  if (!el) return false;
-  const controls = [
-    introContinueBtn,
-    recommendBtn,
-    rerollBtn,
-    surpriseBtn,
-    floatingSurpriseBtn,
-    knownYesBtn,
-    knownNoBtn,
-    previewLikeBtn,
-    previewIssueBtn,
-    previewDislikeBtn,
-    styleIssueBtn,
-    bpmIssueBtn,
-    imageIssueBtn,
-    noveltyLikedBtn,
-    noveltyNotYetBtn,
-    likeSongBtn,
-    likeArtistBtn,
-    blockArtistBtn,
-    likeDiscoveryBtn,
-    newDiscoveryBtn,
-    skipBtn,
-    adaptiveSurpriseBtn,
-    artistEventsBtn,
-    quizStartBtn,
-    quizLaterBtn,
-    quizSubmitBtn,
-    quizNextBtn,
-    quizRetryBtn,
-    quizCloseBtn,
-    audioVolumeSlider
-  ];
-  return controls.includes(el);
-}
-
 function bind(el, eventName, handler) {
   if (!el) return;
   if (eventName === "click") el.dataset.bound = "1";
   el.addEventListener(eventName, async (event) => {
     try {
-      if (eventName === "click" && el !== audioToggleBtn && !hasDedicatedClickSfxControl(el)) {
-        playUiSfx("tap");
-      }
       await handler(event);
     } catch (error) {
       console.error(error);
@@ -37702,17 +37901,6 @@ function bind(el, eventName, handler) {
       showToast(t("toastError"));
       if (feedbackMessage) feedbackMessage.textContent = t("feedbackError");
     }
-  });
-}
-
-function ensureAllButtonsHaveAction() {
-  document.querySelectorAll("button").forEach((button) => {
-    if (button.dataset.bound === "1") return;
-    button.dataset.bound = "1";
-    button.addEventListener("click", (event) => {
-      if (event.defaultPrevented || button.disabled) return;
-      playUiSfx("tap");
-    });
   });
 }
 
@@ -40089,6 +40277,13 @@ function explicitSwipeAnchorStyle() {
 function registerSwipeStyleExposure(style = "") {
   const styleKey = selectableSwipeStyle(style);
   if (!styleKey) return;
+  for (const [id, pass] of recentHeardPasses) {
+    if (--pass.remaining <= 0) recentHeardPasses.delete(id);
+  }
+  for (const [left, remaining] of recentStyleExits) {
+    if (remaining <= 1 || left === styleKey) recentStyleExits.delete(left);
+    else recentStyleExits.set(left, remaining - 1);
+  }
   recentSwipeStyles = [...recentSwipeStyles.slice(-1), styleKey];
   swipeStyleExposureCounts.set(styleKey, Number(swipeStyleExposureCounts.get(styleKey) || 0) + 1);
   hierarchicalStyleScoreCache.clear();
@@ -40559,7 +40754,10 @@ function interleaveOpeningRotationFamilies(tracks) {
   return deck;
 }
 
-function pickOpeningSurpriseTrack({ blockedArtists = new Set(), blockedTrackKeys = new Set(), blockedTrackTitles = new Set(), requireInstantPlayback = false } = {}) {
+function pickOpeningSurpriseTrack({
+  blockedArtists = new Set(), blockedTrackKeys = new Set(), blockedTrackTitles = new Set(),
+  requireInstantPlayback = false, surprise = false
+} = {}) {
   const openingHistory = readAnonymousOpeningHistory();
   const recentTrackKeys = new Set(openingHistory.map((entry) => entry.trackKey).filter(Boolean));
   const recentArtistKeys = new Set(openingHistory.slice(0, 10).map((entry) => entry.artistKey).filter(Boolean));
@@ -40644,11 +40842,14 @@ function pickOpeningSurpriseTrack({ blockedArtists = new Set(), blockedTrackKeys
       ...rotationDeck.slice(startIndex),
       ...rotationDeck.slice(0, startIndex)
     ];
-    const styleFreshCandidate = rotatedDeck.find((track) => {
-      const recentRank = recentStyleRank.get(normalizeDatasetStyle(track.style || ""));
-      return !Number.isFinite(recentRank) || recentRank >= 3;
-    });
-    return styleFreshCandidate || rotatedDeck[0];
+    const freshStyle = track => (recentStyleRank.get(normalizeDatasetStyle(track.style || "")) ?? Infinity) >= 3;
+    const primary = rotatedDeck.find(freshStyle) || rotatedDeck[0];
+    if (!surprise) return primary;
+    // Choose within the same screened cohort, preserving the visitor's
+    // rotation slot and the normal opening when no alternative is ready.
+    const family = familyOf(primary.style);
+    return rotatedDeck.find(track => familyOf(track.style) !== family && freshStyle(track) &&
+      !recentArtistKeys.has(artistMatchKey(track.artist))) || primary;
   }
 
   const bestScore = styleEntries[0].score;
@@ -41067,14 +41268,28 @@ function parseKnownTrackTitles(value) {
   return titles;
 }
 
-function trackMatchesKnownTitle(track, knownTrackTitles = new Set()) {
+// Prefix matches must share the first character. Build this only for a
+// fixed batch of titles, never keep a user's history across decisions.
+function indexKnownTitles(titles) {
+  const byInitial = new Map();
+  for (const value of titles) {
+    const title = normalizeTitle(value);
+    if (!title) continue;
+    let bucket = byInitial.get(title[0]);
+    if (!bucket) byInitial.set(title[0], bucket = []);
+    bucket.push(title);
+  }
+  return byInitial;
+}
+
+function trackMatchesKnownTitle(track, knownTrackTitles = new Set(), byInitial = null) {
   if (!track || !knownTrackTitles || !knownTrackTitles.size) return false;
   const title = normalizeTitle(track.song || "");
   if (!title) return false;
   if (knownTrackTitles.has(title)) return true;
+  if (byInitial) return byInitial.get(title[0])?.some(other => normalizedTitlesMatch(title, other)) ?? false;
   for (const knownTitle of knownTrackTitles) {
-    if (!knownTitle) continue;
-    if (strictTitleMatch(title, knownTitle) || strictTitleMatch(knownTitle, title)) return true;
+    if (knownTitle && normalizedTitlesMatch(title, normalizeTitle(knownTitle))) return true;
   }
   return false;
 }
@@ -41082,8 +41297,9 @@ function trackMatchesKnownTitle(track, knownTrackTitles = new Set()) {
 function collectTrackKeysByKnownTitles(knownTrackTitles = new Set()) {
   const keys = new Set();
   if (!knownTrackTitles || !knownTrackTitles.size) return keys;
+  const byInitial = indexKnownTitles(knownTrackTitles);
   catalog.forEach((track) => {
-    if (!trackMatchesKnownTitle(track, knownTrackTitles)) return;
+    if (!trackMatchesKnownTitle(track, knownTrackTitles, byInitial)) return;
     const trackKey = recommendationTrackKey(track);
     if (trackKey) keys.add(trackKey);
   });
@@ -41168,20 +41384,24 @@ function migrateExplicitKnownTrackTitles(progress = {}) {
   });
 }
 
-function trackBlockedByKnownSignals(track, excludedTrackKeys = new Set(), excludedTrackTitles = new Set()) {
+function trackBlockedByKnownSignals(track, excludedTrackKeys = new Set(), excludedTrackTitles = new Set(), history = null) {
   if (!track) return true;
   const trackKey = recommendationTrackKey(track);
   const trackTitle = normalizeTitle(track.song || "");
-  if (
-    trackKey &&
-    dislikedTrackHistory.some((entry) => likedTrackKeyFromEntry(entry) === trackKey)
-  ) return true;
+  if (trackKey) {
+    // A draft queue may span several frames. Recheck the live history if
+    // a vote or import replaced it while the queue was being prepared.
+    if (history && history.dislikes === dislikedTrackHistory && history.count === dislikedTrackHistory.length) {
+      history.keys ??= new Set(dislikedTrackHistory.map(likedTrackKeyFromEntry));
+      if (history.keys.has(trackKey)) return true;
+    } else if (dislikedTrackHistory.some(entry => likedTrackKeyFromEntry(entry) === trackKey)) return true;
+  }
   if (anonymousTrackWasRecentlyExposed(track)) return true;
   if (trackKey && seenTrackKeysMemory.has(trackKey)) return true;
   if (recordingIdentityKeys(track).some(key => seenRecordingIdsMemory.has(key) || excludedTrackKeys.has(key))) return true;
   if (trackTitle && knownTrackTitlesMemory.has(trackTitle)) return true;
   if (trackKey && excludedTrackKeys.has(trackKey)) return true;
-  return trackMatchesKnownTitle(track, excludedTrackTitles);
+  return trackMatchesKnownTitle(track, excludedTrackTitles, history?.byInitial);
 }
 
 function buildGlobalArtistExclusionSet(extraArtists = [], { includePreviouslyPresented = true } = {}) {
@@ -41517,7 +41737,7 @@ function renderNewArtistsResults(style, artists) {
     const strong = document.createElement("strong");
     strong.textContent = item.artist;
     const spotifyAnchor = document.createElement("a");
-    spotifyAnchor.href = item.spotifyUrl;
+    spotifyAnchor.href = buildSpotifyArtistLink(item);
     spotifyAnchor.target = "_blank";
     spotifyAnchor.rel = "noopener noreferrer";
     spotifyAnchor.textContent = "Spotify";
@@ -41787,44 +42007,45 @@ function renderGenreGuide(track) {
   genreGuideText.textContent = text;
 }
 
-function hasSpotifyHost(rawUrl = "") {
-  if (!rawUrl) return false;
-  const url = reviewedCatalogHttpsUrl(rawUrl);
-  return !!url && /(^|\.)spotify\.(com|link)$/.test(url.hostname);
+// Normalize shared links, localized URLs and Spotify URIs. A provider
+// homepage, old search or link for another resource is never a track.
+function spotifyResourceLink(kind, ...values) {
+  let target = "";
+  for (const value of values) {
+    const raw = String(value || "").trim();
+    const match = raw.match(/^spotify:(track|artist):([a-zA-Z0-9]{22})$/i) ||
+      raw.match(/^https:\/\/open\.spotify\.com\/(?:intl-[a-z]{2}\/)?(track|artist)\/([a-zA-Z0-9]{22})\/?(?:[?#][^\s]*)?$/i);
+    if (!match || match[1].toLowerCase() !== kind) continue;
+    const link = "https://open.spotify.com/" + kind + "/" + match[2];
+    if (target && target !== link) return "";
+    target = link;
+  }
+  return target;
 }
 
-function spotifyUrlPathIncludes(rawUrl = "", segment = "") {
-  if (!hasSpotifyHost(rawUrl)) return false;
-  try {
-    return String(new URL(rawUrl).pathname || "").toLowerCase().includes(`/${segment}/`);
-  } catch (_err) {
-    return false;
-  }
+function spotifyUrlPathIncludes(rawUrl, kind) {
+  return Boolean(spotifyResourceLink(kind, rawUrl));
 }
 
 function spotifySearchUrl(query = "") {
-  const cleanQuery = String(query || "").trim() || "electronic music";
-  return `https://open.spotify.com/search/${encodeURIComponent(cleanQuery)}`;
+  const text = String(query || "").replace(/\s+/g, " ").trim();
+  return text && !/^\.{1,2}$/.test(text) ? "https://open.spotify.com/search/" + encodeURIComponent(text) : "";
+}
+
+function spotifyQuery(track, artistOnly = false) {
+  const artist = String(track?.artist || track?.name || "").trim();
+  const song = String(track?.song || track?.title || "").trim();
+  return artistOnly ? artist : [artist, song].filter(Boolean).join(" ");
 }
 
 function buildSpotifyTrackLink(track) {
-  const strictQuery = `track:\"${track?.song || ""}\" artist:\"${track?.artist || ""}\"`.trim();
-  const artistQuery = String(track?.artist || "").trim();
-  const fallbackQuery = strictQuery || artistQuery || "electronic music";
-  const fallbackSearchUrl = spotifySearchUrl(fallbackQuery);
-
-  if (hasSpotifyHost(track?.spotifyTrackUrl)) return String(track.spotifyTrackUrl).trim();
-  if (hasSpotifyHost(track?.spotifyUrl) && !spotifyUrlPathIncludes(track.spotifyUrl, "artist")) return String(track.spotifyUrl).trim();
-  return fallbackSearchUrl;
+  return spotifyResourceLink("track", track?.spotifyTrackUrl, track?.spotifyUrl) ||
+    spotifySearchUrl(spotifyQuery(track));
 }
 
 function buildSpotifyArtistLink(track) {
-  const artist = String(track?.artist || track?.name || "").trim();
-  const candidate = String(track?.spotifyArtistUrl || track?.artistSpotifyUrl || "").trim();
-  const legacyCandidate = String(track?.spotifyUrl || "").trim();
-  if (spotifyUrlPathIncludes(candidate, "artist")) return candidate;
-  if (spotifyUrlPathIncludes(legacyCandidate, "artist")) return legacyCandidate;
-  return artist ? spotifySearchUrl(artist) : "";
+  return spotifyResourceLink("artist", track?.spotifyArtistUrl, track?.artistSpotifyUrl, track?.spotifyUrl) ||
+    spotifySearchUrl(spotifyQuery(track, true));
 }
 
 function spotifyArtistActionLabel(track) {
@@ -41880,6 +42101,8 @@ function setPlatformLink(link, href) {
 }
 
 function renderSpotifyLinks(track) {
+  const fallback = document.getElementById("copySpotifyQuery");
+  if (fallback && fallback.dataset.key !== recommendationTrackKey(track)) fallback.hidden = true;
   setPlatformLink(spotifyLink, buildSpotifyTrackLink(track));
   setPlatformLink(spotifyArtistLink, buildSpotifyArtistLink(track));
 }
@@ -41888,26 +42111,30 @@ function spotifyApiTrackCacheKey(track) {
   return recommendationTrackKey(track) || normalize(`${track?.artist || ""}::${track?.song || track?.title || ""}`);
 }
 
-function spotifyApiCandidateMatchesTrack(candidate = {}, track = {}) {
-  const artist = String(track?.artist || "").trim();
-  const song = String(track?.song || track?.title || "").trim();
-  const candidateArtist = String(candidate.artist || "").trim();
-  const candidateTitle = String(candidate.song || candidate.title || "").trim();
-  if (artist && candidateArtist && !isArtistMatch(candidateArtist, artist)) return false;
-  if (!song || !candidateTitle) return Boolean(candidate?.spotifyTrackUrl || candidate?.spotifyUrl);
-  if (hasUnrequestedAlternateVersion(song, candidateTitle)) return false;
-  return titleConfidence(song, candidateTitle) >= 0.78 || strictTitleMatch(song, candidateTitle);
+function spotifyApiCandidateMatchesTrack(candidate, track) {
+  const link = spotifyResourceLink("track", candidate?.spotifyTrackUrl, candidate?.spotifyUrl, candidate?.trackUrl);
+  if (!link || candidate.is_playable === false || (candidate.id && !link.endsWith("/" + candidate.id))) return false;
+  const known = spotifyResourceLink("track", track?.spotifyTrackUrl, track?.spotifyUrl);
+  if (known && link !== known) return false;
+  const song = track?.song || track?.title;
+  const title = candidate.song || candidate.title;
+  // Preserve version names. A common prefix is not a recording match.
+  const key = text => String(text || "").normalize("NFKD").toLowerCase()
+    .replace(/\p{M}/gu, "").replace(/[^\p{L}\p{N}]+/gu, " ").trim();
+  const credit = text => key(String(text || "").replace(/\s+(?:&|feat\.?|ft\.?)\s+/gi, ", "));
+  if (!key(song) || key(song) !== key(title) || !credit(track.artist) ||
+      credit(track.artist) !== credit(candidate.artist)) return false;
+  return !track.durationSec || !candidate.durationSec ||
+    Math.abs(Number(track.durationSec) - Number(candidate.durationSec)) <= 5;
 }
 
-function applySpotifyApiTrack(track, candidate = {}) {
-  if (!track || !candidate) return false;
-  const url = String(candidate.spotifyTrackUrl || candidate.spotifyUrl || candidate.trackUrl || "").trim();
-  if (!url || !/spotify\.(com|link)/i.test(url)) return false;
-  if (!spotifyApiCandidateMatchesTrack(candidate, track)) return false;
-  const artistUrl = String(candidate.spotifyArtistUrl || candidate.artistUrl || "").trim();
+function applySpotifyApiTrack(track, candidate) {
+  if (!track || !spotifyApiCandidateMatchesTrack(candidate, track)) return false;
+  const url = spotifyResourceLink("track", candidate.spotifyTrackUrl, candidate.spotifyUrl, candidate.trackUrl);
+  const artistUrl = spotifyResourceLink("artist", candidate.spotifyArtistUrl, candidate.artistUrl);
   track.spotifyTrackUrl = url;
   track.spotifyUrl = url;
-  if (spotifyUrlPathIncludes(artistUrl, "artist")) track.spotifyArtistUrl = artistUrl;
+  if (artistUrl) track.spotifyArtistUrl = artistUrl;
   track.spotifyVerified = true;
   track.existenceVerified = true;
   if (candidate.previewUrl) promotePreviewCandidate(track, candidate.previewUrl);
@@ -41922,7 +42149,7 @@ function applySpotifyApiTrack(track, candidate = {}) {
 }
 
 async function resolveSpotifyTrackFromApi(track) {
-  if (!track || !spotifyApiAvailable || !track.artist || !(track.song || track.title)) return false;
+  if (!track || Date.now() < spotifyRetryAfter || !track.artist || !(track.song || track.title)) return false;
   const endpoint = resolveMusicApiEndpoint("SONIC_SPOTIFY_SEARCH_API_URL", "/api/spotify-search");
   if (!endpoint) return false;
   const cacheKey = spotifyApiTrackCacheKey(track);
@@ -41947,8 +42174,10 @@ async function resolveSpotifyTrackFromApi(track) {
       })
     }, FAST_OPTIONAL_API_TIMEOUT_MS);
     if (!response.ok) {
-      if ([403, 404, 503].includes(response.status)) spotifyApiAvailable = false;
-      if (cacheKey) spotifyApiCache.set(cacheKey, null);
+      if ([403, 404, 429, 503].includes(response.status)) {
+        const wait = Number(response.headers?.get("Retry-After"));
+        spotifyRetryAfter = Date.now() + Math.max(60, wait || 0) * 1000;
+      }
       return false;
     }
     const payload = await response.json();
@@ -41961,7 +42190,6 @@ async function resolveSpotifyTrackFromApi(track) {
     if (cacheKey) spotifyApiCache.set(cacheKey, best);
     return applySpotifyApiTrack(track, best);
   } catch (_err) {
-    if (cacheKey) spotifyApiCache.set(cacheKey, null);
     return false;
   }
 }
@@ -41969,7 +42197,7 @@ async function resolveSpotifyTrackFromApi(track) {
 async function hydrateSpotifyLinkForTrack(track) {
   if (!spotifyLink || !track || !trackStillActive(track)) return;
   const resolved = await resolveSpotifyTrackFromApi(track);
-  if (!resolved || !trackStillActive(track)) return;
+  if (!resolved || currentRecommendation !== track || !trackStillActive(track)) return;
   renderSpotifyLinks(track);
 }
 
@@ -43922,7 +44150,7 @@ function artistBioApiSourceCandidates(track) {
     { name: "SoundCloud", url: artist ? `https://soundcloud.com/search?q=${artist}` : "" },
     { name: "YouTube", url: artist ? `https://www.youtube.com/results?search_query=${artist}` : "" }
   ];
-  if (track?.spotifyUrl) candidates.push({ name: "Spotify", url: track.spotifyUrl });
+  if (track?.spotifyArtistUrl || track?.spotifyUrl) candidates.push({ name: "Spotify", url: buildSpotifyArtistLink(track) });
   if (track?.bandcampUrl || track?.bandcampTrackUrl) candidates.push({ name: "Bandcamp", url: track.bandcampTrackUrl || track.bandcampUrl });
   return candidates.filter((source) => source.name);
 }
@@ -51261,7 +51489,7 @@ function spiritVisualFamilyKey(spirit) {
   if (has("tech_house", "house", "deep_house", "afro_house", "organic_house", "bass_house", "progressive_house", "electro_house")) return "house";
   if (has("drum_and_bass", "liquid_dnb", "neurofunk", "jump_up", "jungle", "dubstep", "riddim", "halftime_bass")) return "bass";
   if (has("breakbeat", "uk_garage", "future_garage", "footwork_juke", "wave")) return "breaks";
-  if (has("trap", "future_bass", "experimental_bass", "brazilian_funk")) return "bass";
+  if (has("trap", "edm_trap", "future_bass", "experimental_bass", "brazilian_funk")) return "bass";
   if (has("idm", "electro", "uk_garage", "future_garage")) return "experimental";
   return "hybrid";
 }
@@ -54473,9 +54701,14 @@ function trackStyleCertainty(track = null) {
 }
 
 function recommendationStyleDisplayLabel(track = null, { allowProbable = false, certainty = trackStyleCertainty(track) } = {}) {
+  if (appleCatalogDetails.has(track)) return appleCatalogDetails.get(track).genre || "Apple Music";
   const style = normalizeDatasetStyle(track?.style || "");
   if (!style) return t("freeStyle");
-  if (certainty === "confirmed") return styleLabelByValue(style);
+  if (certainty === "confirmed") {
+    const name = styleLabelByValue(style);
+    return reviewedReleaseHints.get(track?.catalogMetadata)?.fromAlbum
+      ? name + sonicTinyCopy(" (álbum)", " (album)", " (álbum)") : name;
+  }
   if (allowProbable && certainty === "probable") {
     return `${styleLabelByValue(style)} ${sonicTinyCopy("(provavel)", "(probable)", "(probable)")}`;
   }
@@ -59075,7 +59308,15 @@ async function prewarmFriendlyOpeningTrack() {
 // inferred style describes the current song, not necessarily the user's filter.
 function preparedSwipePreferences() {
   const prefs = prefsFromManualControls();
-  return { ...prefs, style: explicitSwipeAnchorStyle() || prefs.style || calibratedStyleForManualPrefs(prefs) };
+  const calibrated = calibratedStyleForManualPrefs(prefs);
+  return { ...prefs, style: explicitSwipeAnchorStyle() || prefs.style || (recentStyleExits.has(calibrated) ? "" : calibrated) };
+}
+
+function indexSelectionHistory(excludedTrackTitles) {
+  return {
+    dislikes: dislikedTrackHistory, count: dislikedTrackHistory.length,
+    byInitial: excludedTrackTitles.size ? indexKnownTitles(excludedTrackTitles) : null
+  };
 }
 
 function preparedSwipeConstraints(source, avoidArtistName = "") {
@@ -59086,15 +59327,28 @@ function preparedSwipeConstraints(source, avoidArtistName = "") {
   const excludedTrackTitles = parseKnownTrackTitles(quickSurpriseKnownTracksEl?.value || "");
   for (const title of knownTrackTitlesMemory) excludedTrackTitles.add(title);
   const excludedTrackKeys = new Set([recommendationTrackKey(source), ...recordingIdentityKeys(source)]);
-  return { blockedArtists, excludedTrackTitles, excludedTrackKeys };
+  const history = indexSelectionHistory(excludedTrackTitles);
+  return { blockedArtists, excludedTrackTitles, excludedTrackKeys, history, participantSource: source };
 }
 
 function preparedSwipeAllowed(track, prefs, source, constraints) {
   if (!track || track === source || (prefs.style && track.style !== prefs.style)) return false;
+  if (!prefs.style && recentStyleExits.has(track.style)) return false;
+  if (isReviewedCatalogSource(track.source)) {
+    return withReviewedRecordingBatch(() => matchesPreparedSwipe(track, prefs, source, constraints));
+  }
+  return matchesPreparedSwipe(track, prefs, source, constraints);
+}
+
+function matchesPreparedSwipe(track, prefs, source, constraints) {
   if (hasReviewedStyleCatalog(prefs.style) && !reviewedCatalogRecording(track)) return false;
   // The web fallback already checks automatic audio, blocked artists, and
   // evidence for an explicit style. Only a free search needs a second style.
-  return interactionFallbackTrackAllowed(track, prefs, source, "", constraints) &&
+  // An explicitly requested tempo can span unfamiliar genres. A confirmed
+  // match can enter the open deck without weakening the exact BPM test.
+  const tempoMatch = !prefs.style && prefs.bpm && styleMaturityTier(track.style) !== "extreme";
+  return interactionFallbackTrackAllowed(track, prefs, source, "",
+    tempoMatch ? { ...constraints, allowMatureStyle: true } : constraints) &&
     (Boolean(prefs.style) || trackMatchesRequestedSubgenreEvidence(track, { ...prefs, style: track.style }));
 }
 
@@ -59174,6 +59428,16 @@ function preparedSwipeReaction(style, sourceStyle, positive, reason, taste, expl
   const same = style === sourceStyle;
   // A silent pass can vary the queue without teaching a dislike.
   const novelty = (explore || !positive ? 6 : 3) / (1 + exposures);
+  // On the scheduled cross-family turn the source family has already
+  // been excluded. Use the same curated links as the full selector, with
+  // a bounded bonus only for unplayed destinations. Recent rejection of
+  // the style, a clear family reversal or a negative prior veto the bonus.
+  if (explore) {
+    if (exposures || !STYLE_FAMILY_DISCOVERY_BRIDGES[familyOf(sourceStyle)]?.includes(style) ||
+        taste.styles.get(style) < 0 || taste.families.get(familyOf(style)) <= -1 ||
+        taste.model.dislikedStyles.get(style) > (taste.model.likedStyles.get(style) || 0)) return novelty;
+    return novelty + 3;
+  }
   if (!positive) return novelty - (reason === "taste_mismatch" && same ? 4 : 0);
 
   // A single like favors continuity. Once the listener has confirmed a
@@ -59270,6 +59534,19 @@ function preparedSwipeBranches(sourceStyle, taste, styles, favorite, best) {
   return rotated.slice(0, confident ? 6 : 3);
 }
 
+// Step across artist/album clusters even when there are exactly 31, 62,
+// etc. tracks. A coprime step visits every row once without a shuffle.
+function swipeSampleStride(length) {
+  if (length <= 2) return 1;
+  let step = Math.floor(length * 0.618);
+  for (; step > 1; step--) {
+    let a = length, b = step;
+    while (b) { const remainder = a % b; a = b; b = remainder; }
+    if (a === 1) return step;
+  }
+  return 1;
+}
+
 // Reserve at most two of the eight slots for continuity and recent taste.
 // Yield individual attempts to the regular sliced, duplicate-safe selector.
 // A sparse style must not hold up the rest of the deck.
@@ -59319,12 +59596,13 @@ function* preparedSwipeSeeds(sourceStyle, taste, styles) {
   for (const targets of [[sourceStyle], [...new Set(alternatives)].slice(0, 9)]) {
     for (const style of targets) {
       if (!style || (taste.styles.get(style) || 0) < -0.5 || styleStronglyDisliked(style)) continue;
-      if (styles.has(style)) break;
+      if (styles.has(style)) continue;
       const rows = catalogTracksByStyle.get(style);
       if (!rows?.length) continue;
       const start = Math.floor(Math.random() * rows.length);
+      const stride = swipeSampleStride(rows.length);
       for (let i = 0; i < Math.min(12, rows.length) && !styles.has(style); i++) {
-        yield rows[(start + i) % rows.length];
+        yield rows[(start + i * stride) % rows.length];
       }
       if (styles.has(style)) break;
     }
@@ -59386,12 +59664,249 @@ function* preparedSwipeSharedCredits(pool, prefs, source, constraints, defer) {
   }
 }
 
+// This is short-lived navigation intent, not a second taste model. In
+// particular a quick, unheard pass must never train a lasting dislike.
+function recordStylePass(track, reason) {
+  if (!isWebVisualRefreshEnabled() || !track?.style || discoveryModeEl?.checked === false ||
+      !["taste_mismatch", "unheard_pass"].includes(reason)) {
+    swipePassRun = null;
+    return;
+  }
+  const context = recommendationContextKey(prefsFromManualControls());
+  const style = track.style;
+  const prior = swipePassRun?.style === style && swipePassRun.context === context ? swipePassRun : null;
+  const keys = [recommendationTrackKey(track), ...recordingIdentityKeys(track)].filter(Boolean);
+  if (prior && (prior.track === track || keys.some(k => prior.keys.has(k)))) return;
+  const distinct = prior?.keys || new Set();
+  for (const key of keys) distinct.add(key);
+  let heard = prior?.heard || 0;
+  if (reason === "taste_mismatch") {
+    const previous = recentHeardPasses.get(style);
+    if (previous?.context === context && !keys.some(k => previous.keys.has(k))) heard = 2;
+    else if (!heard) heard = 1;
+    recentHeardPasses.set(style, { keys: new Set(keys), context, remaining: 7 });
+  }
+  swipePassRun = { style, track, context, count: (prior?.count || 0) + 1, keys: distinct, heard };
+}
+
+function swipeContinuationStyles(from, changingTaste, prefs, taste = recentSwipeTaste(prefs), neighbors = similarFallbackStylesFor(from)) {
+  const family = familyOf(from);
+  const bridges = STYLE_FAMILY_DISCOVERY_BRIDGES[family] || [];
+  const favorites = new Set(currentProfileMusicStyles() || []);
+  const tempo = parseBpmRangeValue(prefs.bpm);
+  const ranked = [];
+  for (const style of getAllSelectableStyles()) {
+    if (!style || style === from || styleStronglyDisliked(style) ||
+        (tempo && !bpmRangesOverlap(STYLE_BPM_RULES[style], tempo))) continue;
+    const related = neighbors.indexOf(style);
+    const sibling = family !== "outros" && familyOf(style) === family;
+    const net = (adaptiveModel.likedStyles.get(style) || 0) - (adaptiveModel.dislikedStyles.get(style) || 0);
+    // When a good playlist runs out, stay close. After a string of passes,
+    // a proven favorite or a curated bridge beats another near-identical style.
+    let score = related >= 0 ? (changingTaste ? 4 : 14) - related / 4 : sibling ? 2 : 0;
+    if (bridges.includes(style)) score += changingTaste ? 6 : 2;
+    if (favorites.has(style)) score += 4;
+    score += Math.max(-6, Math.min(6, net * 2));
+    score -= Math.min(5, swipeStyleExposureCounts.get(style) || 0);
+    if (changingTaste) {
+      // Let recent, heard preferences outweigh a stale favorite. A short
+      // run of skips changes direction without penalizing a whole family.
+      const familySignal = taste.families.get(familyOf(style)) || 0;
+      score += Math.max(-5, Math.min(5, (taste.styles.get(style) || 0) * 4));
+      score += Math.max(-4, Math.min(3, familySignal * 2));
+      if (recentHeardPasses.has(style)) score -= 4;
+    }
+    if (recentStyleExits.has(style)) score -= 20;
+    ranked.push({ style, score });
+  }
+  return ranked.sort((a, b) => b.score - a.score).map(row => row.style);
+}
+
+// Check rows in time slices. Only the current song and filter context may
+// consume the reserve. Loading a pack alone never switches a card or votes.
+async function prepareStyleContinuation(source, prefs, changingTaste, exhausted) {
+  const generation = recommendationSessionGeneration;
+  const context = recommendationContextKey(prefs);
+  const from = prefs.style || source?.style;
+  if (changingTaste && source?.style !== from) return;
+  const tab = currentActiveAppTabName();
+  const reserve = { generation, context, source, from, exhausted, tab, tracks: [] };
+  swipeContinuation = reserve;
+  const current = () => swipeContinuation === reserve && recommendationSessionIsCurrent(generation) &&
+    currentRecommendation === source && currentActiveAppTabName() === tab &&
+    recommendationContextKey(preparedSwipePreferences()) === context;
+  const taste = recentSwipeTaste(prefs);
+  const related = similarFallbackStylesFor(from);
+  const styles = swipeContinuationStyles(from, changingTaste, prefs, taste, related);
+  const constraints = preparedSwipeConstraints(source || {});
+  let start = performance.now();
+  const neighbors = new Set(related);
+  const scan = async (style, preferred = false) => {
+    const target = { ...prefs, style };
+    let best, high = -Infinity, checked = 0;
+    for (const track of catalogTracksForStyle(style)) {
+      if (performance.now() - start >= 2) {
+        await new Promise(resolve => window.setTimeout(resolve, 12));
+        if (!current() || document.hidden || swipeDragState) return;
+        start = performance.now();
+      }
+      if (!preparedSwipeAllowed(track, target, source, constraints)) continue;
+      const score = preparedSwipeScore(track, target, 0, taste);
+      if (score > high) { best = track; high = score; }
+      if (++checked === 4) break;
+    }
+    if (!best || !current()) return;
+    if (preferred) {
+      reserve.tracks.unshift(best);
+      reserve.tracks.length = Math.min(reserve.tracks.length, 3);
+    } else reserve.tracks.push(best);
+  };
+  let refill = "", preferred = "", requestedPack = false;
+  for (const style of styles) {
+    if (performance.now() - start >= 2) {
+      await new Promise(resolve => window.setTimeout(resolve, 12));
+      start = performance.now();
+    }
+    if (!current() || document.hidden || swipeDragState) return;
+    const neighbor = !changingTaste && neighbors.has(style) && styleMaturityTier(style) !== "extreme";
+    if (!neighbor && (!prefs.bpm || styleMaturityTier(style) === "extreme") &&
+        shouldDeferStyleForTasteMaturity(style, { ...prefs, style: "" })) continue;
+    // The small starter catalog is biased toward a few genres. Get one
+    // related pack before the last card rather than jumping to those genres.
+    if (!requestedPack && !reserve.tracks.length && neighbor &&
+        !externalDatasetImportedStyles.has(style) && window.SonicCatalogRuntime?.loadStyle) {
+      requestedPack = true;
+      try { await hydrateExternalDatasetPackInBackground({ style }); } catch { /* use the local pool */ }
+      if (!current() || document.hidden || swipeDragState) return;
+      start = performance.now();
+    }
+    await scan(style);
+    // The starter pool skews electronic. When an intentional destination
+    // is missing, keep scanning for an immediate local backup first.
+    if (changingTaste && !preferred && !reserve.tracks.length &&
+        !externalDatasetImportedStyles.has(style) && !recentStyleExits.has(style) &&
+        (neighbors.has(style) || taste.styles.get(style) > 0 ||
+         adaptiveModel.likedStyles.get(style) > 0 || currentProfileMusicStyles()?.includes(style))) {
+      preferred = style;
+    }
+    if (reserve.tracks.length >= 3) break;
+    if (!refill && !externalDatasetImportedStyles.has(style)) refill = style;
+  }
+  // Only speculate while listening. A quick release can consume the local
+  // reserve immediately, even if the preferred request never completes.
+  if (preferred && reserve.tracks.length && current() && window.SonicCatalogRuntime?.loadStyle &&
+      !swipeFeedbackBusy && !swipeDragState && !document.hidden && !navigator.connection?.saveData) {
+    if (!swipePreviewStarting()) prewarmPlaybackCandidates([reserve.tracks[0]]);
+    try { await hydrateExternalDatasetPackInBackground({ style: preferred }); } catch { return; }
+    if (!current() || swipeFeedbackBusy || swipeDragState || document.hidden) return;
+    start = performance.now();
+    await scan(preferred, true);
+    if (reserve.tracks[0]?.style !== preferred) return;
+  }
+  // No trusted local clip survived. Try a neighboring reviewed pack once,
+  // keeping the previous card and filters intact on a network failure.
+  if (!reserve.tracks.length && refill && !requestedPack && current() && window.SonicCatalogRuntime?.loadStyle) {
+    await hydrateExternalDatasetPackInBackground({ style: refill });
+    if (current()) await scan(refill);
+  }
+  if (current() && reserve.tracks.length && !swipeFeedbackBusy && !swipeDragState && !swipePreviewStarting()) {
+    prewarmPlaybackCandidates([reserve.tracks[0]]);
+  }
+}
+
+function presentStyleContinuation(source, { stoppedGeneration, afterTouchGlide, changingTaste = false } = {}) {
+  const reserve = swipeContinuation;
+  if (!reserve?.tracks.length || reserve.source !== source || source !== currentRecommendation ||
+      reserve.tab !== currentActiveAppTabName() ||
+      !recommendationSessionIsCurrent(reserve.generation) || !isWebVisualRefreshEnabled() ||
+      discoveryModeEl?.checked === false || !canUseMusicDiscovery() || document.hidden) return false;
+  const prefs = preparedSwipePreferences();
+  if (reserve.context !== recommendationContextKey(prefs) || (!changingTaste && !reserve.exhausted) ||
+      (changingTaste && source?.style !== reserve.from)) return false;
+  const constraints = preparedSwipeConstraints(source || {});
+  for (const track of reserve.tracks) {
+    const target = { ...prefs, style: track.style };
+    if (styleStronglyDisliked(track.style) || !preparedSwipeAllowed(track, target, source, constraints)) continue;
+    const from = styleLabelByValue(reserve.from), to = styleLabelByValue(track.style);
+    const message = changingTaste
+      ? sonicTinyCopy(`Vamos variar de ${from} para ${to}.`, `Switching from ${from} to ${to}.`, `Cambiamos de ${from} a ${to}.`)
+      : sonicTinyCopy(`Fim da seleção de ${from}. Agora, ${to}.`, `End of the ${from} selection. Now playing ${to}.`, `Fin de la selección de ${from}. Ahora, ${to}.`);
+    // Keep a related station going on exhaustion. A rejection streak
+    // returns to adaptive discovery instead of pinning another style.
+    const anchor = swipeUserAnchoredStyle, selected = styleEl.value;
+    const follow = !changingTaste && selected && externalDatasetImportedStyles.has(track.style);
+    swipeUserAnchoredStyle = follow ? track.style : "";
+    styleEl.value = swipeUserAnchoredStyle;
+    // The new deck can start inside presentation. Do not let calibration
+    // silently put the just-rejected style back into that first deck.
+    const previousExit = recentStyleExits.get(reserve.from);
+    recentStyleExits.set(reserve.from, 8);
+    let presented = false;
+    try {
+      presented = presentInstantSwipeRecommendation({ track, prefs: target, message, stoppedGeneration, afterTouchGlide });
+    } finally {
+      if (!presented) {
+        swipeUserAnchoredStyle = anchor;
+        styleEl.value = selected;
+        if (previousExit) recentStyleExits.set(reserve.from, previousExit);
+        else recentStyleExits.delete(reserve.from);
+      }
+    }
+    if (!presented) continue;
+    recentHeardPasses.delete(reserve.from);
+    recentStyleExits.set(reserve.from, 8);
+    swipePassRun = null;
+    recommendationBlockedByKnown = false;
+    updateBpmOptionsForSelectedStyle({ resetInvalid: false });
+    renderDiscoveryFilterSummary();
+    showToast(message);
+    return true;
+  }
+  return false;
+}
+
+// Slow path only. Never interpret a failed download, changed filter or
+// discarded request as evidence that a genre has run out.
+async function continueAfterStyleExhaustion(source, prefs, handoff = {}) {
+  if (!isWebVisualRefreshEnabled() || !prefs?.style || discoveryModeEl?.checked === false ||
+      !externalDatasetImportedStyles.has(prefs.style) || currentRecommendation !== source ||
+      recommendationContextKey(prefs) !== recommendationContextKey(preparedSwipePreferences()) ||
+      !canUseMusicDiscovery() || document.hidden) return false;
+  if (presentStyleContinuation(source, handoff)) return true;
+  const constraints = preparedSwipeConstraints(source || {});
+  if (recoveryStyleHasPreview(prefs.style, source, prefs, constraints)) return false;
+  if (recommendationRunBusy) return false;
+  const generation = recommendationSessionGeneration;
+  recommendationRunBusy = true;
+  try {
+    await prepareStyleContinuation(source, prefs, false, true).catch(() => {});
+  } finally {
+    if (recommendationSessionIsCurrent(generation)) recommendationRunBusy = false;
+  }
+  return recommendationSessionIsCurrent(generation) && presentStyleContinuation(source, handoff);
+}
+
+// A random core sample can miss every recording in a narrow BPM range.
+// Shortlist by metadata, then use normal ingestion and exact playback checks.
+async function refillTempoDeck(source, prefs, current) {
+  const range = parseBpmRangeValue(prefs.bpm);
+  if (!range || !window.SonicCatalogRuntime?.loadCore || externalDatasetImportDone) return false;
+  const rows = await loadExternalDatasetRuntimeRows();
+  if (!current() || externalDatasetImportDone) return false;
+  const loaded = new Set(catalog.map(track => track.previewUrl).filter(Boolean));
+  const matches = rows.filter(row => row.bpm >= range.min && row.bpm <= range.max &&
+    !loaded.has(row.preview_url) && !externalDatasetImportedStyles.has(row.style));
+  return importWebOpeningRows(matches, source, current);
+}
+
 function schedulePreparedSwipeDeck({ allowRefill = true } = {}) {
   if (!isWebVisualRefreshEnabled() || !currentRecommendation) return;
   const source = currentRecommendation;
   const generation = recommendationSessionGeneration;
   const prefs = preparedSwipePreferences();
   const context = generation + "|" + recommendationContextKey(prefs);
+  swipeContinuation = null;
+  if (swipePassRun && swipePassRun.style !== source.style) swipePassRun = null;
   const retained = context === preparedSwipeContext ? preparedSwipeTracks.filter(track => track !== source) : [];
   const job = { suspended: false };
   preparedSwipeJob = job;
@@ -59467,13 +59982,13 @@ function schedulePreparedSwipeDeck({ allowRefill = true } = {}) {
       ].map(outcome => ({ ...outcome, count: 0, high: -Infinity, best: null }));
       pool = prefs.style ? catalogTracksForStyle(prefs.style) : catalog;
       if (!prefs.style) seeds = preparedSwipeSeeds(source.style, taste, styles);
-      else if (pool.length <= 96) {
+      else if (pool.length <= 160) {
         defer = new Set();
         scan = preparedSwipeSharedCredits(pool, prefs, source, constraints, defer);
       }
       start = Math.floor(Math.random() * pool.length);
       // Visit all rows once, interleaving style clusters without shuffling the catalog.
-      stride = pool.length % 31 === 0 ? 1 : 31;
+      stride = prefs.style || pool.length % 31 === 0 ? swipeSampleStride(pool.length) : 31;
     }
     while (scan) {
       if (scan.next().done) {
@@ -59537,6 +60052,22 @@ function schedulePreparedSwipeDeck({ allowRefill = true } = {}) {
       window.setTimeout(run, complete ? 60 : 12);
     } else {
       preparedSwipeJob = null;
+      // Predict an exit separately. A reserve must never compete with an
+      // eligible exact match during ordinary listening.
+      const changingTaste = recentHeardPasses.has(source.style) ||
+        (swipePassRun?.style === source.style && swipePassRun.count >= 2);
+      const low = prefs.style === source.style && externalDatasetImportedStyles.has(prefs.style) && nextDeck.length < 4;
+      const emptyOpenDeck = !prefs.style && !nextDeck.length && externalDatasetImportDone;
+      if ((changingTaste || low || emptyOpenDeck) && discoveryModeEl?.checked !== false) {
+        void prepareStyleContinuation(source, prefs, changingTaste, emptyOpenDeck || (low && !nextDeck.length)).catch(() => {});
+      }
+      if (allowRefill && prefs.bpm && nextDeck.length < 4 && discoveryModeEl?.checked !== false) {
+        const current = () => source === currentRecommendation && recommendationSessionIsCurrent(generation) &&
+          context === generation + "|" + recommendationContextKey(preparedSwipePreferences());
+        void refillTempoDeck(source, prefs, current).then(added => {
+          if (added && current()) schedulePreparedSwipeDeck({ allowRefill: false });
+        }).catch(() => {});
+      }
       // Refuel while the current song is still playing. Even a fresh session
       // can consume the starter catalog faster than the delayed full warmup.
       if (allowRefill && preparedSwipeTracks.length < 10 && !prefs.style && window.SonicCatalogRuntime?.loadCore) {
@@ -59557,6 +60088,9 @@ function pickPreparedSwipeTrack(source, positive, feedbackReason, avoidArtistNam
   if (preparedSwipeContext !== recommendationSessionGeneration + "|" + recommendationContextKey(prefs)) return null;
   const constraints = preparedSwipeConstraints(source, avoidArtistName);
   const taste = recentSwipeTaste(prefs);
+  // A deliberate surprise may request a cross-family pick without recording
+  // a pass or changing the automatic exploration schedule.
+  if (feedbackReason === "surprise" && !prefs.style) taste.explore = true;
   const explore = taste.explore;
   // Rank the prepared window using the current vote, then revalidate in
   // score order. Usually only one track needs the expensive source, credit
@@ -59708,6 +60242,7 @@ function markRecommendationPresented(track, { persist = true } = {}) {
 }
 
 function registerRecommendationDelivery(track, prefs) {
+  for (const id of appleCatalogDetails.get(track)?.artistIds || []) appleCatalogArtistIds.add(id);
   if (!track || !prefs || !isTrackEligibleForRecommendation(track)) return;
   schedulePreparedSwipeDeck();
   if (!swipeFeedbackBusy) pendingSwipeAdvance = null;
@@ -59981,7 +60516,24 @@ function reviewedStylePlaybackCandidates(prefs) {
   );
 }
 
-function pickReviewedStyleRecommendation(prefs, {
+function withReviewedRecordingBatch(select) {
+  // Eligibility, playback, credits and scoring consult the same recording
+  // many times. Only reuse proof during this synchronous, read-only pass.
+  // Never cache a playback URL, a vote or a result across two selections.
+  const previous = reviewedCatalogRecording.batch;
+  reviewedCatalogRecording.batch = new WeakMap();
+  try {
+    return select();
+  } finally {
+    reviewedCatalogRecording.batch = previous;
+  }
+}
+
+function pickReviewedStyleRecommendation(prefs, options) {
+  return withReviewedRecordingBatch(() => selectReviewedStyleTrack(prefs, options));
+}
+
+function selectReviewedStyleTrack(prefs, {
   sourceTrack = currentRecommendation,
   freshArtistsOnly = false,
   avoidArtistName = "",
@@ -59992,9 +60544,10 @@ function pickReviewedStyleRecommendation(prefs, {
   const extraArtists = [sourceTrack?.artist, avoidArtistName, ...additionalArtistExclusions];
   const sourceArtistKeys = reviewedCatalogArtistKeys(sourceTrack);
   const sourceKey = recommendationTrackKey(sourceTrack);
+  const history = indexSelectionHistory(excludedTrackTitles);
   const candidates = reviewedStylePlaybackCandidates(prefs).filter(track =>
     recommendationTrackKey(track) !== sourceKey &&
-    !trackBlockedByKnownSignals(track, excludedTrackKeys, excludedTrackTitles)
+    !trackBlockedByKnownSignals(track, excludedTrackKeys, excludedTrackTitles, history)
   ).map(track => ({ track, keys: reviewedCatalogArtistKeys(track) }));
   const tracksOutside = (blocked) => candidates
     .filter(({ keys }) => ![...keys].some(key => blocked.has(key) || sourceArtistKeys.has(key)))
@@ -60054,81 +60607,26 @@ function pickRecommendation(
     const artistKey = artistMatchKey(track.artist);
     return Boolean(artistKey) && !artistSetHasTrackMatch(excludedArtists, track) && !artistSetHasTrackMatch(knownArtists, track);
   };
-  const trackAllowed = (track) => !trackBlockedByKnownSignals(track, excludedTrackKeys, excludedTrackTitles);
-  const styleLockedPool = eligibleCatalog;
-  const familyScopedPool = eligibleCatalog;
-  const styleLockedAllowedPool = styleLockedPool.filter((track) => artistAllowed(track));
-  const familyScopedAllowedPool = familyScopedPool.filter((track) => artistAllowed(track));
-  const eligibleAllowedCatalog = eligibleCatalog.filter((track) => artistAllowed(track));
-  const trackKeyOf = (track) => normalize(`${track.artist}::${track.song}`);
-  const strictFresh = (track) =>
-    artistAllowed(track) &&
-    trackAllowed(track) &&
-    !recommendationMemory.has(trackKeyOf(track)) &&
+  // All freshness tiers share the same artist, recording and title blocks.
+  // Filter those once, then relax cycle preferences only if needed.
+  const history = indexSelectionHistory(excludedTrackTitles);
+  const allowed = eligibleCatalog.filter(artistAllowed);
+  const unheard = allowed.filter(track =>
+    !trackBlockedByKnownSignals(track, excludedTrackKeys, excludedTrackTitles, history));
+  const trackKeyOf = track => normalize(`${track.artist}::${track.song}`);
+  const outsideCycle = unheard.filter(track =>
     !recentHistory.has(trackKeyOf(track)) &&
     !servedCycle.has(trackKeyOf(track)) &&
-    !servedArtistCycle.has(artistMatchKey(track.artist));
-  const mediumFresh = (track) =>
-    artistAllowed(track) &&
-    trackAllowed(track) &&
-    !recentHistory.has(trackKeyOf(track)) &&
-    !servedArtistCycle.has(artistMatchKey(track.artist));
-  const looseFresh = (track) =>
-    artistAllowed(track) &&
-    trackAllowed(track);
-  const isUnknown = (track) => artistAllowed(track);
-
-  // Regra crítica: estilo selecionado é estrito; nunca cruzar para outro estilo.
-  const candidatesInOrder = prefs.style
-    ? [
-        styleLockedAllowedPool.filter((track) => isUnknown(track) && strictFresh(track)),
-        styleLockedAllowedPool.filter((track) => strictFresh(track)),
-        styleLockedAllowedPool.filter((track) => isUnknown(track) && mediumFresh(track)),
-        styleLockedAllowedPool.filter((track) => mediumFresh(track)),
-        styleLockedAllowedPool.filter((track) => isUnknown(track) && looseFresh(track)),
-        styleLockedAllowedPool.filter((track) => looseFresh(track)),
-        styleLockedAllowedPool
-      ]
-    : [
-        familyScopedAllowedPool.filter((track) => isUnknown(track) && strictFresh(track)),
-        familyScopedAllowedPool.filter((track) => strictFresh(track)),
-        familyScopedAllowedPool.filter((track) => isUnknown(track) && mediumFresh(track)),
-        familyScopedAllowedPool.filter((track) => mediumFresh(track)),
-        eligibleAllowedCatalog.filter((track) => isUnknown(track)),
-        eligibleAllowedCatalog
-      ];
-
-  let finalPool = candidatesInOrder.find((pool) => pool.length > 0) || [];
-  if (!finalPool.length && prefs.style) {
+    !servedArtistCycle.has(artistMatchKey(track.artist)));
+  let finalPool = outsideCycle.filter(track => !recommendationMemory.has(trackKeyOf(track)));
+  if (!finalPool.length) finalPool = outsideCycle.length ? outsideCycle : unheard;
+  if (!allowed.length && prefs.style) {
     resetServedCycleIfExhausted(prefs.style);
     resetServedArtistCycleIfExhausted(prefs.style);
     clearRecentHistoryIfExhausted(prefs.style);
-    const refreshedRecent = new Set(getRecentTrackHistory(prefs.style));
-    const refreshedServed = new Set(getServedCycle(prefs.style));
-    const refreshedArtistCycle = new Set(getServedArtistCycle(prefs.style));
-    finalPool = styleLockedAllowedPool.filter(
-      (track) =>
-        !refreshedRecent.has(trackKeyOf(track)) &&
-        !refreshedServed.has(trackKeyOf(track)) &&
-        !refreshedArtistCycle.has(artistMatchKey(track.artist))
-    );
-    if (!finalPool.length && refreshedArtistCycle.size) {
-      servedArtistCycleByStyle.set(prefs.style, []);
-      finalPool = styleLockedAllowedPool.filter(
-        (track) => !refreshedRecent.has(trackKeyOf(track)) && !refreshedServed.has(trackKeyOf(track))
-      );
-    }
+    if (getServedArtistCycle(prefs.style).length) servedArtistCycleByStyle.set(prefs.style, []);
   }
-  if (!finalPool.length && prefs.style) finalPool = styleLockedAllowedPool;
-  // Regra rígida: com subgênero selecionado, nunca faz fallback para outro estilo.
-  if (!finalPool.length && prefs.style) return null;
-  if (!finalPool.length) finalPool = eligibleAllowedCatalog;
-  if (prefs.style && finalPool.length) {
-    finalPool = finalPool.filter((track) => track.style === prefs.style);
-  }
-  if (finalPool.length) {
-    finalPool = finalPool.filter((track) => trackAllowed(track));
-  }
+  if (prefs.style) finalPool = finalPool.filter(track => track.style === prefs.style);
   finalPool = applyUndergroundIntentPoolFilter(finalPool, prefs);
   if (!finalPool.length) return null;
   const playableFinalPool = finalPool.filter((track) => trackHasPlayablePreviewExperience(track));
@@ -60461,11 +60959,13 @@ function animateTopSwipeEntry(track) {
     // paint. Otherwise a busy release task can consume the entire entry
     // while the outgoing sleeve is still at its held position. The direct
     // touch glide and first card have no clone and can start immediately.
-    const clock = swipeVisualGhosts.size ? swipeVisualGhosts.values().next().value.clock : "immediate";
+    const outgoing = swipeVisualGhosts.values().next().value;
+    const clock = outgoing?.clock || "immediate";
+    const offset = outgoing?.direction === "like" ? -12 : outgoing?.direction === "pass" ? 12 : 0;
     motion = animateSwipeAfterPaint(topSwipeCard, [
-      { transform: "translateY(3px) scale(.995)", opacity: 0.68 },
-      { transform: "translateY(0) scale(1)", opacity: 1 }
-    ], { duration: 96, easing: "cubic-bezier(.2,.72,.3,1)", fill: "backwards" }, clock);
+      { transform: `translate3d(${offset}px,8px,0) scale(.966)`, opacity: .78 },
+      { transform: "translate3d(0,0,0) scale(1)", opacity: 1 }
+    ], { duration: 128, easing: "cubic-bezier(.17,.8,.25,1)", fill: "backwards" }, clock);
   } catch (_) { return; }
   swipeVisualMotions.set(topSwipeCard, motion);
   swipeMotionFinished(motion).then(() => {
@@ -60505,6 +61005,12 @@ function buildSwipeExitGhost(element, surface = null) {
   ghost.removeAttribute("tabindex");
   ghost.querySelectorAll("audio,video,iframe,.swipe-preview-pulse,.swipe-kicker,.swipe-status-badges,.recommendation-trust-panel,.swipe-card-reason").forEach(node => node.remove());
   for (const node of ghost.querySelectorAll("[id]")) {
+    // cloneNode does not copy a canvas bitmap. Keep the departing
+    // sleeve's tiny reflection independent from the next decoded cover.
+    if (node.id === "studioVinylReflection" && !node.hidden) {
+      try { node.getContext("2d").drawImage(studioVinylReflection, 0, 0); }
+      catch { node.hidden = true; }
+    }
     node.setAttribute("data-swipe-part", node.id);
     node.removeAttribute("id");
     if (node.tagName === "IMG" && node.classList.contains("swipe-hero-image")) {
@@ -60601,7 +61107,7 @@ function animateTopSwipeExit(direction, speed = 0, gesture = null) {
     ghost.remove();
     throw error;
   }
-  const context = { node: ghost, animation, clock, surface };
+  const context = { node: ghost, animation, clock, surface, direction };
   swipeVisualGhosts.add(context);
   swipeMotionFinished(animation).then(() => removeSwipeVisualGhost(context));
   const reaction = (prepared && request.exitReactions?.[direction]) || buildSwipeReaction(direction);
@@ -60612,9 +61118,10 @@ function animateTopSwipeExit(direction, speed = 0, gesture = null) {
   let reward;
   try {
     reward = animateSwipeAfterPaint(reaction, [
-      { opacity: 0, transform: "translate(-50%,-35%) scale(.7)" },
-      { opacity: 1, transform: "translate(-50%,-50%) scale(1)", offset: 0.35 },
-      { opacity: 0, transform: "translate(-50%,-70%) scale(.94)" }
+      { opacity: 0, transform: `translate(-50%,-38%) scale(.62) rotate(${-sign * 12}deg)` },
+      { opacity: 1, transform: "translate(-50%,-50%) scale(1.09) rotate(0deg)", offset: .33 },
+      { opacity: .96, transform: "translate(-50%,-54%) scale(1) rotate(0deg)", offset: .56 },
+      { opacity: 0, transform: "translate(-50%,-72%) scale(.91) rotate(0deg)" }
     ], { duration: 196, easing: "ease-out" }, clock);
   } catch (error) {
     reaction.remove(); removeSwipeVisualGhost(context);
@@ -60649,6 +61156,7 @@ function clearSwipeReturnTimer(element) {
   if (!pending) return;
   swipeReturnTimers.delete(element);
   window.clearTimeout(pending.timer);
+  if (pending.end) element.removeEventListener?.("transitionend", pending.end);
 }
 
 function returnSwipeElementToCenter(element) {
@@ -60664,13 +61172,23 @@ function returnSwipeElementToCenter(element) {
   element.style.setProperty("--swipe-progress", "0");
   element.style.setProperty("--swipe-like-opacity", "0");
   element.style.setProperty("--swipe-pass-opacity", "0");
-  const pending = { timer: 0 };
-  swipeReturnTimers.set(element, pending);
-  pending.timer = window.setTimeout(() => {
+  const pending = { timer: 0, end: null };
+  const finish = () => {
     if (swipeReturnTimers.get(element) !== pending) return;
-    swipeReturnTimers.delete(element);
+    clearSwipeReturnTimer(element);
     element.classList.remove("is-returning", "is-positioned-swipe");
-  }, 420);
+  };
+  swipeReturnTimers.set(element, pending);
+  // Resume background preparation as soon as the sleeve settles. A child
+  // stamp, or a late callback from another drag, cannot finish this return.
+  if (element === topSwipeCard && isWebVisualRefreshEnabled()) {
+    if (window.matchMedia?.("(prefers-reduced-motion: reduce)")?.matches) return finish();
+    pending.end = event => {
+      if (event.target === element && event.propertyName === "transform" && !event.pseudoElement) finish();
+    };
+    element.addEventListener?.("transitionend", pending.end);
+  }
+  pending.timer = window.setTimeout(finish, 420);
 }
 
 function resetSwipeCardPosition() {
@@ -60705,7 +61223,25 @@ function topSwipeArtworkUrl(value = "") {
   return original;
 }
 
+// A coarse print of the decoded sleeve colors the translucent grooves.
+// Never read pixels back, fetch a second image or draw in the animation loop.
+function tintStudioVinyl(request) {
+  if (!studioVinylReflection || !request || request.artistImage || request.status !== "loaded" ||
+      !topSwipeArtworkRequestIsCurrent(request) || !topSwipeImage?.naturalWidth ||
+      topSwipeImage.dataset.artworkToken !== String(request.token) || topSwipeImage.getAttribute("src") !== request.url ||
+      (topSwipeImage.currentSrc && topSwipeImage.currentSrc !== topSwipeImage.src)) return;
+  try {
+    const ctx = studioVinylReflection.getContext("2d");
+    ctx.globalCompositeOperation = "copy";
+    ctx.drawImage(topSwipeImage, 0, 0, studioVinylReflection.width, studioVinylReflection.height);
+    studioVinylReflection.hidden = false;
+  } catch {
+    studioVinylReflection.hidden = true;
+  }
+}
+
 function showTopSwipeArtworkFallback() {
+  if (studioVinylReflection) studioVinylReflection.hidden = true;
   topSwipeImage?.classList.add("hidden");
   topSwipeImage?.removeAttribute("src");
   if (topSwipeImage) topSwipeImage.alt = "";
@@ -60744,6 +61280,7 @@ function loadNextTopSwipeArtwork(request) {
     request.status = "loaded";
     request.url = candidate.url;
     request.artistImage = candidate.artistImage;
+    if (studioVinylReflection) studioVinylReflection.hidden = true;
     topSwipeImage.dataset.artworkToken = String(request.token);
     topSwipeImage.src = candidate.url;
     topSwipeImage.alt = topSwipeArtworkDescription(request.track, candidate.artistImage);
@@ -60984,6 +61521,7 @@ function syncSwipeFeedbackControls(track = currentRecommendation, { busy = false
 }
 
 function updateSwipeFeedbackCard(track, prefs = lastPrefs) {
+  if (appleCatalogQueue && track !== appleCatalogQueue.current && track !== appleCatalogQueue.presenting) exitAppleCatalog();
   renderTrackDataReview(track);
   const previousPresentation = topSwipeCard?.dataset.swipeTrackKey || "";
   resetSwipeCardPosition();
@@ -61215,6 +61753,7 @@ function setSwipeDragVisual(dx = 0, element = swipeDragState?.element || swipeTr
   // The gesture owns one surface. Reuse the mode captured on pointerdown
   // and write only coordinates that changed, even on a high-rate pointer.
   const held = swipeDragState?.element === element ? swipeDragState : null;
+  const previous = held?.renderedProgress;
   if (held?.paintX !== dx) element.style.setProperty("--swipe-x", `${dx}px`);
   if (held?.paintY !== verticalDrift) element.style.setProperty("--swipe-y", `${verticalDrift}px`);
   // Once a side is fully lit only the position changes. Keep following the
@@ -61233,11 +61772,15 @@ function setSwipeDragVisual(dx = 0, element = swipeDragState?.element || swipeTr
     : 1 - intensity * 0.018;
   element.style.setProperty("--swipe-scale", String(reducedMotion ? 1 : scale));
   element.style.setProperty("--swipe-progress", String(intensity));
-  element.style.setProperty("--swipe-like-opacity", String(Math.max(0, progress)));
-  element.style.setProperty("--swipe-pass-opacity", String(Math.max(0, -progress)));
-  element.classList.toggle("is-like", progress > 0.16);
-  element.classList.toggle("is-pass", progress < -0.16);
-  element.classList.toggle("is-ready", intensity >= 1);
+  // Most move events stay on one side. Reset the opposite stamp once
+  // on crossing the center, and touch the classes only at their thresholds.
+  if (previous == null || progress > 0 || previous > 0)
+    element.style.setProperty("--swipe-like-opacity", String(Math.max(0, progress)));
+  if (previous == null || progress < 0 || previous < 0)
+    element.style.setProperty("--swipe-pass-opacity", String(Math.max(0, -progress)));
+  if (previous == null || (previous > .16) !== (progress > .16)) element.classList.toggle("is-like", progress > .16);
+  if (previous == null || (previous < -.16) !== (progress < -.16)) element.classList.toggle("is-pass", progress < -.16);
+  if (previous == null || (Math.abs(previous) >= 1) !== (intensity >= 1)) element.classList.toggle("is-ready", intensity >= 1);
 }
 
 function swipeAdaptiveNextMessage(plan, finalStyle = "", fallbackMessage = "") {
@@ -61509,6 +62052,10 @@ function presentInstantSwipeRecommendation({
   if (recommendationArtistBlockedForPresentation(track, currentRecommendation, {
     allowPreviouslyPresented: reviewedStyleAllowsTrackDepth(requestedPrefs.style)
   })) return false;
+  if (appleCatalogDetails.has(track) && (explicitSwipeAnchorStyle() || styleEl?.value)) {
+    swipeUserAnchoredStyle = "";
+    resetStyleControlForSurprise();
+  }
   recommendationStyleFallbackInfo = null;
   recommendationBpmFallbackInfo = false;
   const finalPrefs = normalizeRecommendationPrefs({
@@ -61642,9 +62189,10 @@ async function presentDiscoveryRecommendationWithPlayback(options = {}) {
     previewPlayBtn.dataset.playbackState === "retry" && canRetryDiscoveryPermission(options.track, renderToken)));
 }
 
-function pickInstantOpeningTrack() {
+function pickInstantOpeningTrack({ surprise = false } = {}) {
   const knownTrackSignals = buildGlobalTrackExclusionSet([...recommendationMemory]);
   const openingTrack = pickOpeningSurpriseTrack({
+    surprise,
     blockedArtists: buildGlobalArtistExclusionSet(),
     blockedTrackKeys: knownTrackSignals.keys,
     blockedTrackTitles: knownTrackSignals.titles,
@@ -61695,6 +62243,7 @@ function pickWebOpeningSequenceTrack(prefs = {}, sourceTrack = null, { reaction 
   // reshuffling a provider-backed suggestion queue must not pick the next card.
   for (const track of catalogTracksForStyle(prefs.style)) {
     if (!styles.has(track.style) || !trackHasVerifiedImmediateAudioPreview(track)) continue;
+    if (!prefs.style && recentStyleExits.has(track.style)) continue;
     // Eligibility applies curated style/BPM corrections used by the score.
     if (!isEligibleInteractionFallbackTrack(track, sourceTrack)) continue;
     const styleFit = hierarchicalStyleAffinityScore(track.style, prefs);
@@ -61759,6 +62308,7 @@ function pickInstantPrimaryNextTrack(
     const trackKey = recommendationTrackKey(track);
     if (!trackKey || trackKey === sourceKey) return false;
     if (artistSetHasTrackMatch(blockedArtists, track)) return false;
+    if (!lockedStyle && recentStyleExits.has(track.style)) return false;
     if (lockedStyle && selectableSwipeStyle(track.style || "") !== lockedStyle) return false;
     if (!isTrackEligibleForRecommendation(track)) return false;
     if (!automaticDiscoveryCandidateAllowed(track)) return false;
@@ -61804,7 +62354,7 @@ function pickInstantPrimaryNextTrack(
   return null;
 }
 
-function tryRunInstantPrimaryRecommendation() {
+function tryRunInstantPrimaryRecommendation(source = "manual") {
   if (recommendationRunBusy || !canUseMusicDiscovery()) return false;
   const interactionStartedAt = discoveryInteractionNow();
 
@@ -61839,7 +62389,7 @@ function tryRunInstantPrimaryRecommendation() {
   }
 
   const authorized = pickAuthorizedPreviewTrack(normalizeRecommendationPrefs({}), null);
-  const opening = authorized ? null : pickInstantOpeningTrack();
+  const opening = authorized ? null : pickInstantOpeningTrack({ surprise: source === "surprise" });
   const fallbackTrack = authorized || opening?.track || pickInteractionBudgetTrack({
     prefs: { style: "", context: "", energy: "", bpm: "", vocals: "" },
     sourceTrack: null,
@@ -61995,7 +62545,7 @@ function runInitialRecommendation({ source = "manual", initialRunner = null, loc
       // prefetch. The primary tap still has its synchronous audio path below.
       await openingSlotRequest;
       assertRecommendationSessionCurrent(sessionGeneration);
-      if (!localMiss && typeof initialRunner !== "function" && tryRunInstantPrimaryRecommendation()) {
+      if (!localMiss && typeof initialRunner !== "function" && tryRunInstantPrimaryRecommendation(source)) {
         firstRecommendationCompleted = true;
         trackFirstRecommendationEvent("first_recommendation_ready", source, {
           catalogState: "instant_curated"
@@ -62022,7 +62572,7 @@ function runInitialRecommendation({ source = "manual", initialRunner = null, loc
       // The first tap can arrive before the deferred local catalog hydration
       // finishes. Retry the zero-network path now that the local seeds are
       // ready, instead of entering the slower provider-validation pipeline.
-      if (typeof initialRunner !== "function" && tryRunInstantPrimaryRecommendation()) {
+      if (typeof initialRunner !== "function" && tryRunInstantPrimaryRecommendation(source)) {
         firstRecommendationCompleted = true;
         trackFirstRecommendationEvent("first_recommendation_ready", source, {
           catalogState: `${readiness.status}_instant_local`
@@ -62100,8 +62650,30 @@ function runInitialRecommendation({ source = "manual", initialRunner = null, loc
 }
 
 async function runPrimaryRecommendationAction({ source = "manual", initialRunner = null, preferReadyStylePreview = false } = {}) {
+  if (source === "manual" && !initialRunner && !preferReadyStylePreview && appleCatalogQueue?.active &&
+      !firstRecommendationPromise && !discoveryActionBusy() && canUseMusicDiscovery() && advanceAppleCatalog(currentRecommendation)) return true;
   if (firstRecommendationPromise) return firstRecommendationPromise;
   const manualPrefs = prefsFromManualControls();
+  if (source === "manual" && !initialRunner && !preferReadyStylePreview && currentRecommendation &&
+      (!manualPrefs.style || manualPrefs.style === currentRecommendation.style) &&
+      explicitSwipeAnchorStyle() === manualPrefs.style && isWebVisualRefreshEnabled() && !discoveryActionBusy() &&
+      canUseMusicDiscovery()) {
+    swipePassRun = null;
+    const pick = pickPreparedSwipeTrack(currentRecommendation, false, "", currentRecommendation.artist);
+    if (pick && presentInstantSwipeRecommendation({ ...pick, message: t("exploratoryGenerated") })) return true;
+    if (!pick && presentStyleContinuation(currentRecommendation)) return true;
+    // Rapid Next taps can overtake the prepared deck. Keep the same
+    // participant exclusions as a swipe through the asynchronous fallback.
+    if (manualPrefs.style && externalDatasetImportedStyles.has(manualPrefs.style)) {
+      const selection = {};
+      webFeedbackSelections.add(selection);
+      try {
+        return await runManualFilterSurprise();
+      } finally {
+        webFeedbackSelections.delete(selection);
+      }
+    }
+  }
   if (preferReadyStylePreview && manualPrefs.style) return runManualFilterSurprise({ preferReadyStylePreview: true });
   if (manualPrefsAreActive(manualPrefs)) {
     const currentPrefs = normalizeRecommendationPrefs(lastPrefs || {});
@@ -62121,7 +62693,7 @@ async function runPrimaryRecommendationAction({ source = "manual", initialRunner
     // Prefetch normally resolves before this gesture. If the listener taps
     // earlier, synchronous local playback wins and its slot is then frozen.
     void ensureOpeningRotationSlot();
-    if (typeof initialRunner !== "function" && tryRunInstantPrimaryRecommendation()) {
+    if (typeof initialRunner !== "function" && tryRunInstantPrimaryRecommendation(source)) {
       firstRecommendationCompleted = true;
       firstRecommendationRetryAvailable = false;
       trackFirstRecommendationEvent("first_recommendation_ready", source, {
@@ -62510,7 +63082,7 @@ function interactionFallbackTrackMatchesPrefs(
   track,
   prefs,
   sourceTrack,
-  { allowSeen = false, allowMatureStyle = false, blockedArtists = new Set(), excludedTrackKeys = new Set(), excludedTrackTitles = new Set() } = {}
+  { allowSeen = false, allowMatureStyle = false, blockedArtists = new Set(), excludedTrackKeys = new Set(), excludedTrackTitles = new Set(), history, participantSource } = {}
 ) {
   if (prefs.style && track.style !== prefs.style) return false;
   if (!trackMatchesRequestedSubgenreEvidence(track, prefs)) return false;
@@ -62521,8 +63093,11 @@ function interactionFallbackTrackMatchesPrefs(
   const bpmValue = Number(track.bpmExact);
   if (prefs.style && Number.isFinite(bpmValue) && bpmValue > 0 && !bpmFitsStyle(prefs.style, bpmValue)) return false;
   if (artistSetHasTrackMatch(blockedArtists, track)) return false;
-  if (recommendationArtistBlockedForPresentation(track, sourceTrack)) return false;
-  if (!allowSeen && trackBlockedByKnownSignals(track, excludedTrackKeys, excludedTrackTitles)) return false;
+  // preparedSwipeConstraints already includes the source's entire credit
+  // and global exclusions. Each release takes a fresh snapshot before ranking.
+  const participantsChecked = Boolean(participantSource && participantSource === sourceTrack);
+  if (recommendationArtistBlockedForPresentation(track, sourceTrack, { participantsChecked })) return false;
+  if (!allowSeen && trackBlockedByKnownSignals(track, excludedTrackKeys, excludedTrackTitles, history)) return false;
   return true;
 }
 
@@ -62748,8 +63323,28 @@ async function selectAfterSwipeFeedback({
     showPremiumDiscoveryLimit();
     return false;
   }
+  const handoff = { stoppedGeneration, afterTouchGlide };
+  if (appleCatalogQueue?.active && advanceAppleCatalog(likedTrack, { ...handoff, message })) return true;
+  const changingTaste = !positive && (swipePassRun?.heard >= 2 || swipePassRun?.count >= 3) &&
+    swipePassRun.track === likedTrack &&
+    swipePassRun.context === recommendationContextKey(prefsFromManualControls());
+  if (changingTaste && discoveryModeEl?.checked !== false && isWebVisualRefreshEnabled()) {
+    const pivot = { ...handoff, changingTaste: true };
+    if (presentStyleContinuation(likedTrack, pivot)) return true;
+    // A burst can outrun background preparation. Keep the last card until
+    // a replacement is verified, and abandon work if the user navigates.
+    const prefs = preparedSwipePreferences();
+    if (!prefs.style || prefs.style === likedTrack.style) {
+      const tab = currentActiveAppTabName();
+      await prepareStyleContinuation(likedTrack, prefs, true, false).catch(() => {});
+      if (!recommendationSessionIsCurrent(recoveryGeneration) || currentRecommendation !== likedTrack ||
+          tab !== currentActiveAppTabName() || recommendationContextKey(prefs) !== recommendationContextKey(preparedSwipePreferences())) return false;
+      if (presentStyleContinuation(likedTrack, pivot)) return true;
+    }
+  }
   const prepared = pickPreparedSwipeTrack(likedTrack, positive, feedbackReason, avoidArtistName);
   if (prepared && presentInstantSwipeRecommendation({ ...prepared, message, stoppedGeneration, afterTouchGlide })) return true;
+  if (!prepared && presentStyleContinuation(likedTrack, handoff)) return true;
   if (prefsFromManualControls().bpm) {
     // A tempo selection remains strict even with no style anchor and an
     // exhausted queue. In particular, never use the unfiltered swipe ladder.
@@ -62870,6 +63465,7 @@ async function selectAfterSwipeFeedback({
   });
   if (!recommendationSessionIsCurrent(recoveryGeneration)) return false;
   if (!generated) {
+    if (anchoredStyle && await continueAfterStyleExhaustion(likedTrack, earlyPrefs, handoff)) return true;
     presentRecommendationFailure({ generation: recoveryGeneration });
     return false;
   }
@@ -62991,6 +63587,7 @@ function glidePlayingSwipe(element, direction, gesture) {
 }
 
 function playSwipeReaction(type, generation) {
+  if (!uiEffectsEnabled) return;
   if (!isWebVisualRefreshEnabled() || !window.requestAnimationFrame) return playUiSfx(type);
   // Creating the Web Audio graph must not compete with the new sleeve's
   // first paint. A rapid subsequent vote supersedes this short effect.
@@ -63013,6 +63610,8 @@ function playSwipeReaction(type, generation) {
 async function likeCurrentTrackFromSwipe(triggerEl = swipeLikeBtn, handoff = null) {
   if (!currentRecommendation) return false;
   const likedTrack = currentRecommendation;
+  swipePassRun = null;
+  recentHeardPasses.delete(likedTrack.style);
   const feedbackGeneration = recommendationSessionGeneration;
   const heard = hasConfirmedRecommendationListening(likedTrack);
   userStats.likedSongs += 1;
@@ -63063,6 +63662,7 @@ async function passCurrentTrackFromSwipe(triggerEl = swipePassBtn, handoff = nul
   const rejectedTrack = currentRecommendation;
   const feedbackGeneration = recommendationSessionGeneration;
   const feedbackReason = inferNegativeFeedbackReason(rejectedTrack);
+  recordStylePass(rejectedTrack, feedbackReason);
   userStats.skipped += 1;
   registerTrackFeedback(rejectedTrack, false, {
     source: "swipe_pass", reason: feedbackReason, heard: feedbackReason === "taste_mismatch", deferEffects: true
@@ -63091,7 +63691,7 @@ async function passCurrentTrackFromSwipe(triggerEl = swipePassBtn, handoff = nul
   if (!recommendationSessionIsCurrent(feedbackGeneration)) return false;
   if (!generated && isWebVisualRefreshEnabled()) runSwipeFeedbackUiEffect(() => syncQuickKnownDecision(null));
   runSwipeFeedbackUiEffect(() => playSwipeReaction("dislike", feedbackGeneration));
-  if (generated) runSwipeFeedbackUiEffect(() => showToast(t("toastSwapped")));
+  if (generated && !recentStyleExits.has(rejectedTrack.style)) runSwipeFeedbackUiEffect(() => showToast(t("toastSwapped")));
   runSwipeFeedbackUiEffect(() => scheduleSwipeUiUpdate(() => {
     if (!recommendationSessionIsCurrent(feedbackGeneration)) return;
     updateStats({ fromSwipe: true });
@@ -63158,7 +63758,8 @@ async function completeSwipeFeedback(direction, triggerEl = swipeTrackCard, { re
       if (!retry) handoff = glidePlayingSwipe(animatedEl, direction, gesture);
       if (handoff) return;
       // A paused or unopened player must still start in this gesture.
-      const webMotion = animatedEl === topSwipeCard && animateTopSwipeExit(direction, 0, gesture);
+      const speed = Math.min(1, (gesture?.releaseVelocity || 0) / 1.8);
+      const webMotion = animatedEl === topSwipeCard && animateTopSwipeExit(direction, speed, gesture);
       animatedEl.classList.add(webMotion ? "is-swipe-awaiting" : direction === "like" ? "is-accepted" : "is-rejected");
     });
     if (!decorated) {
@@ -64232,6 +64833,7 @@ async function recoverCurrentPreviewAfterPlaybackIssue(reason = "error") {
     const recovered = await renderPreview(track, { exactRecordingOnly: exactCatalogReplay || requireAutomaticPlayback, requireAutomaticPlayback });
     if (requireAutomaticPlayback && !recovered) {
       if (!recoveryContextIsCurrent() || !trackStillActive(track)) return;
+      if (appleCatalogQueue?.active && !discoveryActionBusy() && canUseMusicDiscovery() && advanceAppleCatalog(track)) return;
       const replacement = lastPrefs ? pickInteractionBudgetTrack({
         prefs: lastPrefs, sourceTrack: track, freshArtistsOnly: true,
         excludedTrackKeys: new Set(trackKey ? [trackKey] : [])
@@ -64311,7 +64913,7 @@ function renderDiscovery(discovery) {
   }
   const discoveryQuery = `${discovery.name} ${styleLabelByValue(discovery.style)}`.trim();
   if (discoverySpotifyLink) {
-    const href = discovery.spotifyUrl || spotifySearchUrl(discoveryQuery);
+    const href = buildSpotifyArtistLink(discovery);
     setListenLinkState(discoverySpotifyLink, {
       href,
       enabled: Boolean(href),
@@ -65735,7 +66337,7 @@ function buildProfileArtistRecommendationCandidates(targetStyles = [], excludedA
       name: track.artist,
       style: track.style,
       bio: track.artistBio,
-      spotifyUrl: track.spotifyUrl,
+      spotifyUrl: track.spotifyArtistUrl || track.artistSpotifyUrl || track.spotifyUrl,
       youtubeUrl: track.youtubeUrl,
       soundcloudUrl: track.soundcloudTrackUrl || track.soundcloudUrl,
       bandcampUrl: track.bandcampUrl || track.bandcampTrackUrl,
@@ -65896,7 +66498,7 @@ function renderProfileArtistRecommendations() {
 
     const query = `${candidate.name} ${styleLabelByValue(candidate.style || "")}`.trim();
     const links = [
-      { label: "Spotify", url: candidate.spotifyUrl || `https://open.spotify.com/search/${encodeURIComponent(query)}` },
+      { label: "Spotify", url: buildSpotifyArtistLink(candidate) },
       { label: "YouTube", url: candidate.youtubeUrl || `https://www.youtube.com/results?search_query=${encodeURIComponent(query)}` }
     ];
     if (candidate.soundcloudUrl) links.push({ label: "SoundCloud", url: candidate.soundcloudUrl });
@@ -65989,7 +66591,7 @@ function likedTrackHistoryEntry(track, source = "liked", likedAt = new Date().to
       ? String(track.isrc || track.recordingIsrc).replace(/[-\s]/g, "").toUpperCase() : "",
     recordingMusicBrainzId: identities.some(key => key.startsWith("__recording_mbid__"))
       ? String(track.recordingMusicBrainzId).toLowerCase() : "",
-    spotifyUrl: firstSafeExternalUrl(base.spotifyTrackUrl, base.spotifyUrl) || buildSpotifyTrackLink(normalizedTrack),
+    spotifyUrl: buildSpotifyTrackLink(normalizedTrack),
     youtubeUrl: firstSafeExternalUrl(base.youtubeTrackUrl, base.youtubeUrl) || buildYouTubeTrackLink(normalizedTrack),
     soundcloudUrl: firstSafeExternalUrl(base.soundcloudTrackUrl, base.soundcloudUrl) || buildSoundCloudTrackLink(normalizedTrack),
     likedAt: parsedDate && !Number.isNaN(parsedDate.getTime()) ? parsedDate.toISOString() : "",
@@ -66276,6 +66878,15 @@ function findCatalogReplayTrack(entry) {
 }
 
 async function resolveCatalogReplayTrack(entry, timeoutMs = 8000) {
+  if (!entry.style && isWebVisualRefreshEnabled() && /^apple_music:[1-9]\d{0,19}$/.test(entry.recordingId)) {
+    const id = entry.recordingId.split(":")[1];
+    try {
+      const page = await fetchAppleCatalog({ id });
+      const row = page.tracks.find(item => item.id === id);
+      const replay = appleCatalogTrack(row);
+      if (replay) return replay;
+    } catch { /* Existing local recordings can still play offline. */ }
+  }
   const authorizedCatalogRequest = loadAuthorizedPreviewCatalog();
   if (authorizedCatalogRequest) await authorizedCatalogRequest;
   const candidate = findCatalogReplayTrack(entry);
@@ -66300,6 +66911,11 @@ async function resolveCatalogReplayTrack(entry, timeoutMs = 8000) {
 }
 
 function prepareCatalogReplayTrack(track, recordingId = "") {
+  if (appleCatalogDetails.has(track)) {
+    automaticDiscoveryPreviewTracks.delete(track);
+    catalogRecordingPlayback.set(track, track.recordingId);
+    return track;
+  }
   // An explicit Library/shared recording open starts a manual playback context.
   automaticDiscoveryPreviewTracks.delete(track);
   if (authorizedPreviewDetails.has(track)) return track;
@@ -67030,7 +67646,7 @@ function renderLikedTrackHistory() {
     share.addEventListener("click", () => void shareCatalogTrack(entry, share));
     actions.appendChild(share);
     [
-      { label: t("summaryLikedTrackOpenSpotify"), url: entry.spotifyUrl },
+      { label: t("summaryLikedTrackOpenSpotify"), url: buildSpotifyTrackLink(entry) },
       { label: t("summaryLikedTrackOpenYoutube"), url: entry.youtubeUrl },
       { label: t("summaryLikedTrackOpenSoundcloud"), url: entry.soundcloudUrl }
     ].forEach((linkData) => {
@@ -67160,7 +67776,7 @@ function renderDislikedTrackHistory() {
     const actions = document.createElement("div");
     actions.className = "liked-track-actions";
     [
-      { label: t("summaryLikedTrackOpenSpotify"), url: entry.spotifyUrl },
+      { label: t("summaryLikedTrackOpenSpotify"), url: buildSpotifyTrackLink(entry) },
       { label: t("summaryLikedTrackOpenYoutube"), url: entry.youtubeUrl },
       { label: t("summaryLikedTrackOpenSoundcloud"), url: entry.soundcloudUrl }
     ].forEach((linkData) => {
@@ -71952,6 +72568,8 @@ async function runSwipeStyleRecommendation(style = "") {
     vocals: ""
   };
 
+  swipePassRun = null;
+  recentHeardPasses.clear();
   swipeUserAnchoredStyle = safeStyle;
   if (styleEl) styleEl.value = prefs.style;
   if (contextEl) contextEl.value = "";
@@ -72000,6 +72618,7 @@ async function runSwipeStyleRecommendation(style = "") {
   );
 
   if (!generated) {
+    if (recommendationSessionIsCurrent(recoveryGeneration) && await continueAfterStyleExhaustion(previousTrack, prefs)) return true;
     presentRecommendationFailure({ generation: recoveryGeneration });
     return false;
   }
@@ -72283,6 +72902,8 @@ async function runManualFilterSurprise({ preferReadyStylePreview = false } = {})
   if (!requestIsCurrent()) return false;
 
   if (!generated || !hasCommittedRecommendationSince(previousTrackKey, sessionGeneration)) {
+    if (await continueAfterStyleExhaustion(previousTrack, prefs)) return true;
+    if (!requestIsCurrent()) return false;
     presentRecommendationFailure({ generation: recoveryGeneration });
     return false;
   }
@@ -72650,6 +73271,9 @@ function bindPreferenceAutosave() {
 
   controls.forEach((control) => {
     bind(control, "change", () => {
+      swipePassRun = null;
+      recentHeardPasses.clear();
+      swipeContinuation = null;
       if (control === styleEl) swipeUserAnchoredStyle = selectableSwipeStyle(styleEl?.value || "");
       if ((control === bpmEl || control === styleEl) && !styleEl?.value && parseBpmRangeValue(bpmEl?.value) &&
           !isNativeAppRuntime() && !isAppStoreRuntimeMode()) {
@@ -72751,8 +73375,10 @@ bind(audioVolumeSlider, "input", () => {
   setAudioVolume(Number.isFinite(percent) ? percent / 100 : audioVolume, { persist: true, fromUser: true });
 });
 
-bind(audioVolumeSlider, "change", () => {
-  playUiSfx("tap");
+bind(uiEffectsToggle, "change", () => {
+  uiEffectsEnabled = uiEffectsToggle.checked;
+  try { localStorage.setItem(UI_EFFECTS_KEY, uiEffectsEnabled ? "on" : "off"); } catch {}
+  if (uiEffectsEnabled) playUiSfx("confirm");
 });
 
 supportAmountButtons.forEach((button) => {
@@ -72761,7 +73387,6 @@ supportAmountButtons.forEach((button) => {
     if (supportCustomAmount) supportCustomAmount.value = "";
     supportAmountButtons.forEach((item) => item.classList.toggle("active", item === button));
     renderSupportPanel();
-    playUiSfx("tap");
   });
 });
 
@@ -72829,6 +73454,10 @@ bind(artistPhoto, "error", () => {
 });
 
 bind(topSwipeImage, "load", () => {
+  if (studioVinylReflection && isWebVisualRefreshEnabled()) {
+    const artwork = topSwipeArtworkRequest;
+    scheduleSwipeUiUpdate(() => tintStudioVinyl(artwork), 0);
+  }
   // Only the current recording retains a surface. Positioned touch glides
   // use the original image, so they do not need a backup copy.
   if (!isWebVisualRefreshEnabled() || window.matchMedia?.("(prefers-reduced-motion: reduce)")?.matches) return;
@@ -73706,6 +74335,18 @@ bind(djPreviewNativeBtn, "click", async () => {
 ].forEach((link) => {
   bind(link, "click", () => {
     if (link.hidden || !link.hasAttribute("href") || link.getAttribute("aria-disabled") === "true") return;
+    if ((link === spotifyLink || link === spotifyArtistLink) && currentRecommendation) {
+      const fallback = document.getElementById("copySpotifyQuery");
+      if (fallback) {
+        const artistOnly = link === spotifyArtistLink;
+        fallback.dataset.key = recommendationTrackKey(currentRecommendation);
+        fallback.dataset.query = spotifyQuery(currentRecommendation, artistOnly);
+        fallback.textContent = artistOnly
+          ? sonicTinyCopy("Copiar nome do artista", "Copy artist name", "Copiar nombre del artista")
+          : sonicTinyCopy("Copiar artista e faixa", "Copy artist and song", "Copiar artista y canción");
+        fallback.hidden = !fallback.dataset.query;
+      }
+    }
     const fromTrack = link !== djSwipeSourceLink && link !== djPreviewOpenLink;
     if (fromTrack && previewPanel?.dataset.directAudio === "true" &&
         ownedTrackPreviewSource(currentRecommendation, trackPreview)) {
@@ -73719,6 +74360,17 @@ bind(djPreviewNativeBtn, "click", async () => {
     }
     stopAllActivePlayback({ reason: "external_player_opened" });
   });
+});
+
+bind(document.getElementById("copySpotifyQuery"), "click", async event => {
+  const { key, query } = event.currentTarget.dataset;
+  if (!query || !currentRecommendation || key !== recommendationTrackKey(currentRecommendation)) return;
+  try {
+    await writeTextToClipboard(query);
+    showToast(sonicTinyCopy("Cole na busca do Spotify.", "Paste in Spotify search.", "Pega en la búsqueda de Spotify."));
+  } catch {
+    showToast(query);
+  }
 });
 
 bind(recommendBtn, "click", event => activateDiscoveryAction(event, runRecommendation));
@@ -74340,6 +74992,31 @@ async function activateDiscoveryAction(event, action, trigger = event.currentTar
   } else {
     trigger.focus({ preventScroll: true });
   }
+}
+
+function runStudioSurprise() {
+  if (!isWebVisualRefreshEnabled() || discoveryActionBusy() || swipeDragState || firstRecommendationPromise) return false;
+  const prefs = prefsFromManualControls();
+  // A typed filter is authoritative even when a deck from the previous
+  // search is still ready. Never clear the form or turn a request into a vote.
+  const filtered = manualPrefsAreActive(prefs);
+  const source = currentRecommendation;
+  const sameFilter = !filtered || (prefs.style === explicitSwipeAnchorStyle() &&
+    recommendationContextKey(prefs) === recommendationContextKey({ ...lastPrefs, style: prefs.style }));
+  if (source && sameFilter && canUseMusicDiscovery()) {
+    const startedAt = discoveryInteractionNow();
+    const pick = pickPreparedSwipeTrack(source, false, "surprise", source.artist);
+    if (pick && presentInstantSwipeRecommendation({
+      ...pick, message: t("exploratoryGenerated"),
+      interactionAction: "surprise", interactionStartedAt: startedAt
+    })) {
+      reportDiscoveryInteractionLatency("surprise", startedAt, true);
+      return true;
+    }
+  }
+  if (filtered) return runManualFilterSurprise();
+  // Also owns first play, an empty deck, limits and the retry UI.
+  return runPrimaryRecommendationAction({ source: "surprise" });
 }
 
 bind(topSwipeSurpriseBtn, "click", event => activateDiscoveryAction(event, runPrimaryRecommendationAction));
@@ -75209,7 +75886,6 @@ async function bootSonicSearch() {
   updateSwipeFeedbackCard(currentRecommendation);
   renderSwipeStyleRail();
   bindPreferenceAutosave();
-  ensureAllButtonsHaveAction();
   applyGenreVibeTheme("", { force: true });
   weeklyRecommendsController = window.SonicWeeklyRecommends?.mount(document.getElementById("weeklyRecommendsPanel"), {
     getLanguage: () => currentLanguage,

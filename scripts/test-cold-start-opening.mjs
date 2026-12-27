@@ -154,6 +154,16 @@ await check("the six-second boot job yields to an active web deck and runs once 
   assert.equal(jobs.length, 0);
 });
 
+await check("an opening surprise explores the playable cohort without consuming the normal rotation", () => {
+  const ctx = fresh("studio-surprise", 2);
+  const regular = ctx.pickInstantOpeningTrack().track;
+  const surprise = ctx.pickInstantOpeningTrack({ surprise: true }).track;
+  assert.notEqual(ctx.familyOf(surprise.style), ctx.familyOf(regular.style));
+  assert.ok(ctx.trackHasInstantPlaybackRoute(surprise));
+  assert.equal(recording(ctx.pickInstantOpeningTrack().track), recording(regular));
+  assert.equal(ctx.openingRotationSlot, 2);
+});
+
 await check("ready recordings form the rotation deck before slot selection", () => {
   const ctx = fresh("new-listener", 0);
   const cohort = observeCohort(ctx);

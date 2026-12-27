@@ -40,6 +40,19 @@ async function request(handler, query, status, headers = {}) {
 }
 
 try {
+  const playlist = { feature: "spotify-playlist" };
+  assert.deepEqual((await request(config, playlist, 200)).body, { enabled: false });
+  process.env.SPOTIFY_CLIENT_ID = "1".repeat(32);
+  process.env.SPOTIFY_CLIENT_SECRET = "server-only";
+  assert.deepEqual((await request(config, playlist, 200)).body, { enabled: true, clientId: "1".repeat(32) });
+  process.env.SONIC_SPOTIFY_PLAYLIST_CLIENT_ID = "2".repeat(32);
+  assert.deepEqual((await request(config, playlist, 200)).body, { enabled: true, clientId: "2".repeat(32) });
+  for (const key of ["SONIC_SPOTIFY_ENABLED", "SONIC_SPOTIFY_PLAYLIST_ENABLED"]) {
+    process.env[key] = "false";
+    assert.deepEqual((await request(config, playlist, 200)).body, { enabled: false });
+    delete process.env[key];
+  }
+  assert.equal(calls.length, 0);
   const web = root + "/?lang=pt&tab=search&track=abc#comments";
   const { body } = await request(oauth, { redirect_to: web }, 200);
   assert.deepEqual(body, { ok: true, provider: "google", url: google });

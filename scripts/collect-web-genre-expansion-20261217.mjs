@@ -18,7 +18,11 @@ const {reserveProviderResearchSlot, pauseProviderResearch} = await import(
   pathToFileURL(path.resolve('scripts/research-provider-throttle.mjs'))
 );
 const exec = promisify(execFile);
-const cache = '.vercel/genre-expansion-20261217';
+// Pass --trap after the operation to use the two rap selections. Do not
+// change the source set or the output of the December 17 release.
+const trap = process.argv.includes('--trap');
+const release = trap ? '20261221' : '20261217';
+const cache = '.vercel/genre-expansion-'+release;
 const sha = b => createHash('sha256').update(b).digest('hex');
 const norm = s => String(s).normalize('NFKC').trim().toLowerCase().replace(/\s+/g,' ');
 const fromApple = value => {
@@ -28,7 +32,12 @@ const fromApple = value => {
       return u.searchParams.get('i') || u.pathname.split('/').at(-1);
   } catch {}
 };
-const genres = [
+const genres = (trap ? [
+  ['trap_brasileiro', 'hip_hop_rap', 'trap-stars-brasil', '9b1b842f97254ed6a8bcbcba73f48643'],
+  ['trap_rap', 'hip_hop_rap', 'best-of-trap-music', 'cb04e91f6ca14ab4bc5ba6703224b326'],
+  ['trap_rap', 'hip_hop_rap', 'trap-kingz', '5030c32a73e9459d82fae6f7b046d3ec'],
+  ['trap_rap', 'hip_hop_rap', 'atlanta-hip-hop-essentials', 'de1a43425bce45149b9f0bb1b6c1eb7f'],
+] : [
   ['ska', 'reggae_dub', 'classic-ska-essentials', 'c0b3613192a04f46881bfede20c8d475'],
   ['pagode', 'brazilian', 'pagode-essentials', '71d4464ae80d4bc7a9daf1d1bd31c1d4'],
   ['neo_soul', 'rnb_soul_funk', 'neo-soul-essentials', '01b52f2c73494c9a9e05c8aa6682e6f2'],
@@ -43,7 +52,7 @@ const genres = [
   ['soul_jazz', 'jazz_blues', 'soul-jazz-essentials', 'eef34de394f14df0a4c027ba3efefddf'],
   ['jazz_vocal', 'jazz_blues', 'jazz-vocal-essentials', '3143b27695214335a331ab93afc361e7'],
   ['folk_rock', 'folk_country_traditional', 'folk-rock-essentials', '59e1f98bd0a04136b7177224aa043104'],
-].map(([style,universe,slug,id])=>({
+]).map(([style,universe,slug,id])=>({
   style, universe, slug, playlistId: 'pl.'+id, url:'https://music.apple.com/us/playlist/'+slug+'/pl.'+id
 }));
 const read = async file => JSON.parse(await fs.readFile(file,'utf8'));
@@ -160,6 +169,17 @@ for(const filename of (await fs.readdir(runtime)).sort()) {
 for(const filename of (await fs.readdir('data')).filter(name=>name.endsWith('-genre-reviewed-20261209.json'))){
   for(const t of (await read(path.join('data',filename))).records)used.audio.add(t.proof?.previewCheck?.sha256);
 }
+// Atlanta Hip-Hop is a broader playlist. Only these individually selected
+// recordings belong here; never import by artist or playlist position.
+const atlantaTrap = new Set([
+  '1017055092','1445283827','1437955726','1615496274','1440887515',
+  '342397538','1258976267','1017055104','1646233573','1240363526',
+  '923167970','1444889033','1017551228','1440811146','393789588',
+  '1146718345','497543105','1457014751','1416330944','1282013709',
+  '1303426039','1440907429','1102577421','1446038287','1445309527',
+  '511136467','1440929293','1095065281','1615496282','573271527',
+  '1288346566','1133782372','393789890','1511936348','1476636943'
+]);
 function candidatesFor(style) {
   const ids=new Set(),songs=new Set(),artists=new Map(),eligible=[];
   for(const {c,p} of playlists.filter(x=>x.c.style===style)){
@@ -170,6 +190,12 @@ function candidatesFor(style) {
         !t.artistName || !t.trackName || !t.previewUrl || !t.artworkUrl100 || !(t.trackTimeMillis>60000) ||
         !/^https:\/\/audio-ssl\.itunes\.apple\.com\/itunes-assets\/AudioPreview/.test(t.previewUrl) ||
         !/^https:\/\/is\d+-ssl\.mzstatic\.com\/image\//.test(t.artworkUrl100)) continue;
+      if (trap) {
+        if(c.slug==='atlanta-hip-hop-essentials' && !atlantaTrap.has(candidate.id)) continue;
+        if(!/^(?:Hip-Hop(?:\/Rap)?|(?:Alternative |Gangsta |Latin |Underground )?Rap|Dirty South)$/i.test(t.primaryGenreName) &&
+            !(c.slug==='trap-kingz' && /^(?:Urbano latino|Latin)$/i.test(t.primaryGenreName)) &&
+            !(c.slug==='trap-stars-brasil' && t.primaryGenreName==='Brazilian' && /^(?:Kayblack|Brandão85)\b/i.test(t.artistName))) continue;
+      }
       const song=title(t.trackName), credit=short(t.artistName), key=keyOfSong(t.artistName,t.trackName);
       if(!song || !credit || ['variousartists','variosartistas','unknownartist'].includes(credit) ||
         ids.has(t.trackId) || used.ids.has('apple_music:'+t.trackId) || used.links.has(t.previewUrl) ||
@@ -180,7 +206,8 @@ function candidatesFor(style) {
       eligible.push({candidate,row:t,playlist:p,config:c,metadataCheckedAt:m.checkedAt,depth:n,credit,key});
     }
   }
-  return eligible.sort((a,b)=>a.depth-b.depth || Number(used.artists.has(a.credit))-Number(used.artists.has(b.credit)) ||
+  return eligible.sort((a,b)=>Number(a.config.slug==='trap-kingz')-Number(b.config.slug==='trap-kingz') ||
+    a.depth-b.depth || Number(used.artists.has(a.credit))-Number(used.artists.has(b.credit)) ||
     a.candidate.position-b.candidate.position);
 }
 if(command==='--inventory') {
@@ -190,8 +217,43 @@ if(command==='--inventory') {
   }
   process.exit(0);
 }
+// A 30 s clip becomes 544 unsigned RMS measurements (four per column).
+// No audio, channel samples, or inferred tempo are written to the catalog.
+function rmsEnvelope(wav) {
+  assert.equal(wav.toString('ascii',0,4),'RIFF');
+  assert.equal(wav.toString('ascii',8,12),'WAVE');
+  let channels, rate, data;
+  for (let i = 12; i + 8 <= wav.length;) {
+    const type = wav.toString('ascii',i,i+4), bytes = wav.readUInt32LE(i+4);
+    assert.ok(bytes <= wav.length - i - 8);
+    if (type === 'fmt ') {
+      const fmt = wav.readUInt16LE(i+8);
+      assert.ok(fmt===1 || (fmt===65534 && bytes>=40 && wav.readUInt16LE(i+32)===1));
+      channels = wav.readUInt16LE(i+10);
+      rate = wav.readUInt32LE(i+12);
+      assert.equal(wav.readUInt16LE(i+22),16);
+    }
+    if (type === 'data') data = wav.subarray(i+8,i+8+bytes);
+    i += 8 + bytes + (bytes & 1);
+  }
+  assert.ok(data && [1,2].includes(channels) && rate>=8000);
+  const frames = data.length / (channels * 2);
+  assert.ok(Number.isInteger(frames) && frames > 544);
+  const values = new Float32Array(544);
+  for(let i=0; i<values.length; i++) {
+    const a = Math.floor(i * frames / values.length) * channels;
+    const b = Math.floor((i+1) * frames / values.length) * channels;
+    let squares = 0;
+    for (let j=a; j<b; j++) squares += wav.readInt16LE(j*2) ** 2;
+    values[i] = Math.sqrt(squares / (b-a));
+  }
+  const high = Math.max(100, ...values);
+  return { rms544: Buffer.from(values.map(v => Math.round(255*v/high))).toString('base64'),
+    durationMs: Math.round(1000 * frames/rate) };
+}
+
 async function media(url,audio) {
-  const item=await receipt((audio?'audio-':'cover-')+sha(url),()=>get(url,null,async({file,dir,bytes,type,status,checkedAt})=>{
+  const item=await receipt((audio ? (trap ? 'rms-audio-' : 'audio-') : 'cover-')+sha(url),()=>get(url,null,async({file,dir,bytes,type,status,checkedAt})=>{
     const info={url,httpStatus:status,contentType:type,bytes:bytes.length,sha256:sha(bytes),checkedAt};
     const out=path.join(dir,audio?'decoded.wav':'decoded.png');
     const opts={timeout:15000,maxBuffer:65536};
@@ -203,7 +265,9 @@ async function media(url,audio) {
       await exec('/usr/bin/afconvert',[file,out,'-f','WAVE','-d','LEI16'],opts);
       const decodedBytes=(await fs.stat(out)).size;
       assert.ok(decodedBytes>44000);
-      return {...info,decode:{method:'macOS afinfo + afconvert to PCM (temporary files deleted)',durationSec,decodedBytes,succeeded:true},browserPlaybackVerified:false};
+      const envelope=trap ? rmsEnvelope(await fs.readFile(out)) : null;
+      if(trap) assert.ok(Math.abs(envelope.durationMs - durationSec*1000)<250);
+      return {...info,...(trap ? {envelope} : {}),decode:{method:'macOS afinfo + afconvert to PCM (temporary files deleted)',durationSec,decodedBytes,succeeded:true},browserPlaybackVerified:false};
     }
     assert.ok(/^image\//i.test(type));
     const metadata=await exec('/usr/bin/sips',['-g','pixelWidth','-g','pixelHeight',file],opts);
@@ -285,6 +349,7 @@ function recordFor({item,preview,cover}){
   };
   const {url:previewUrl,checkedAt,...previewCheck}=preview;
   const proof={
+    ...(trap ? { appleCollectionId:String(t.collectionId), releaseTitle:t.collectionName } : {}),
     style, artist:row.artist, song:row.song, recordingUrl:row.source_url,
     evidenceUrl:p.url, recordingId, provider:'apple_music',
     evidenceLabel:'Recording selected by '+p.author+' in '+p.name,
@@ -313,7 +378,7 @@ if(command==='--write'){
   const {validateReviewedWebGenreCatalog}=await import(pathToFileURL(path.resolve('scripts/web-genre-catalog-validation.mjs')));
   const output=[];
   for(const [style,selected] of groups){
-    const file='data/'+style.replaceAll('_','-')+'-genre-reviewed-20261217.json';
+    const file='data/'+style.replaceAll('_','-')+'-genre-reviewed-'+release+'.json';
     const payload=payloadFor(style,selected);
     validateReviewedWebGenreCatalog(payload,style,file);
     output.push({file,payload});

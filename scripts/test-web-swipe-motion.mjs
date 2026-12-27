@@ -911,7 +911,12 @@ try {
   for (const width of [320, 393, 1440]) {
     await page.setViewportSize({ width, height: 1100 });
     await present(width === 393 ? 0 : 1);
-    const geometry = await page.evaluate(() => {
+    let coverRequests = 0;
+    const onRequest = request => {
+      if (new URL(request.url()).pathname === "/__motion_cover.svg") coverRequests++;
+    };
+    page.on("request", onRequest);
+    const geometry = await page.evaluate(async () => {
       const bounds = el => { const r = el.getBoundingClientRect(); return { x: r.x, y: r.y, width: r.width, height: r.height }; };
       const before = { card: bounds(topSwipeCard), art: bounds(topSwipeCard.querySelector(".swipe-hero-art")), copy: bounds(topSwipeCard.querySelector(".swipe-hero-copy")) };
       const start = performance.now(); animateTopSwipeExit("like");
@@ -919,8 +924,15 @@ try {
       const after = { card: bounds(ghost), art: bounds(ghost.querySelector(".swipe-hero-art")), copy: bounds(ghost.querySelector(".swipe-hero-copy")) };
       const result = { before, after, elapsedMs, inert: ghost.inert, media: ghost.querySelectorAll("audio,video,iframe").length, duplicateIds: ghost.querySelectorAll("[id]").length };
       const copyOpacity = card => Number(getComputedStyle(card.querySelector(".swipe-hero-copy")).opacity);
-      const cover = ghost.querySelector("canvas.swipe-hero-image");
-      result.hasDecodedCover = Boolean(cover && cover.width && cover.height && cover.getBoundingClientRect().width > 0);
+      // The context emulates a touch device even at desktop width.
+      // Coarse pointers reuse the loaded IMG, fine pointers cache a bitmap.
+      const fine = matchMedia("(pointer: fine)").matches;
+      const cover = ghost.querySelector(fine ? "canvas.swipe-hero-image" : "img.swipe-hero-image");
+      const retained = () => Boolean(cover && cover.getBoundingClientRect().width > 0 && (fine
+        ? cover.width && cover.height && cover === topSwipeArtworkRequest.surface
+        : cover.complete && cover.naturalWidth > 0 && cover.naturalHeight > 0 &&
+          cover.currentSrc === topSwipeImage.currentSrc && cover.src === topSwipeImage.src));
+      result.hasDecodedCover = retained();
       result.incomingTextDuringExit = copyOpacity(topSwipeCard);
       result.departingTextDuringExit = copyOpacity(ghost);
       const credit = topSwipeCard.querySelector(".swipe-hero-copy").getAnimations().find(a => a.animationName === "swipe-credit-in");
@@ -934,11 +946,16 @@ try {
       if (duration > 150) throw new Error("Exit must complete within 150ms");
       exit.pause(); exit.currentTime = duration * .8;
       result.overflow = document.documentElement.scrollWidth - document.documentElement.clientWidth;
+      await new Promise(resolve => requestAnimationFrame(resolve));
+      result.retainedOnFrame = retained();
       clearSwipeVisualGhosts();
       result.incomingTextAfterExit = copyOpacity(topSwipeCard);
       return result;
     });
-    report.geometry.push({ width, ...geometry });
+    page.off("request", onRequest);
+    report.geometry.push({ width, coverRequests, ...geometry });
+    assert.equal(coverRequests, 0, "Cloning the sleeve must not refetch the cover");
+    assert.equal(geometry.retainedOnFrame, true, "The same decoded cover must still be present at paint");
     assert.equal(geometry.inert, true); assert.equal(geometry.media, 0); assert.equal(geometry.duplicateIds, 0);
     assert.equal(geometry.hasDecodedCover, true, "Exit must retain the decoded sleeve without a new image request");
     assert.equal(geometry.incomingTextDuringExit, 0);

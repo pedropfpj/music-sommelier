@@ -17,6 +17,12 @@ try {
     if(process.env.TEST_VOLUME_OVERRIDE && url.pathname==="/web-visual-refresh.js")return r.fulfill({contentType:"application/javascript",body:await readFile(process.env.TEST_VOLUME_OVERRIDE)});
     return r.continue();
   });
+  await ctx.addInitScript(() => {
+    const connect = AudioNode.prototype.connect;
+    AudioNode.prototype.connect = function (dest, ...args) {
+      return dest === this.context.destination && !(this.context instanceof OfflineAudioContext) ? dest : connect.call(this, dest, ...args);
+    };
+  });
   const p=await ctx.newPage();
   const errors=[];
   p.on("pageerror",e=>errors.push(e.message));
@@ -69,6 +75,17 @@ try {
   for(let i=0;i<20;i++)await key("ArrowLeft");
   assert.equal((await state()).level, "80");
   await key("Tab");
+  assert.equal((await state()).focus, "uiEffectsToggle");
+  const beforeEffects = await state();
+  await key("Space");
+  assert.equal(await p.locator("#uiEffectsToggle").isChecked(), false);
+  assert.equal(await p.evaluate(() => localStorage.getItem("sonic:interface-sounds:v1")), "off");
+  assert.equal((await state()).muted, beforeEffects.muted);
+  assert.equal((await state()).level, beforeEffects.level);
+  await key("Shift+Tab");
+  assert.equal((await state()).focus, "audioVolumeSlider");
+  await key("Tab");
+  await key("Tab");
   await p.waitForFunction(()=>!document.querySelector(".web-volume-menu").open);
   assert.equal((await state()).open, false);
   assert.notEqual((await state()).focus, "audioVolumeSlider");
@@ -85,6 +102,40 @@ try {
   await summary.click();
   await p.mouse.click(8,8);
   assert.equal((await state()).open,false);
+  await p.setViewportSize({width:393,height:852});
+  await summary.click();
+  const effects = p.locator("#uiEffectsToggle");
+  const box = await effects.boundingBox();
+  assert(box && box.x >= 0 && box.x + box.width <= 393 && box.y + box.height <= 852);
+  await effects.click();
+  assert.equal(await effects.isChecked(), true);
+  assert.equal((await state()).muted, "off");
+  assert.equal(await p.evaluate(() => localStorage.getItem("sonic:interface-sounds:v1")), "on");
+  // Exercise the actual production envelope at maximum volume. Offline audio
+  // has no output device. The live context stays disconnected throughout.
+  const peaks = await p.evaluate(async () => {
+    const levels = {};
+    const originalContext = audioContext, originalFx = audioFxGain;
+    try {
+      for (const [name, cue] of uiCues) {
+        const ctx = new OfflineAudioContext(2, 9600, 48000);
+        audioContext = ctx;
+        audioFxGain = ctx.createGain();
+        audioFxGain.gain.value = AUDIO_GAIN_PROFILE.fxBusGain * AUDIO_GAIN_PROFILE.masterTarget;
+        audioFxGain.connect(ctx.destination);
+        spawnUiTone({ ...cue, filterFrequency: cue.frequency, type: "sine" }, 0);
+        const data = (await ctx.startRendering()).getChannelData(0);
+        const peak = data.reduce((n, v) => Math.max(n, Math.abs(v)), 0);
+        levels[name] = { peak, quiet: data.slice(6000).every(v => Math.abs(v) < .00001) };
+      }
+    } finally { audioContext = originalContext; audioFxGain = originalFx; }
+    return levels;
+  });
+  assert.equal(Object.keys(peaks).length, 5);
+  for (const {peak, quiet} of Object.values(peaks)) {
+    assert.ok(peak > 0 && peak < .1 && quiet, JSON.stringify(peaks));
+  }
+  console.log("Offline interface peaks", JSON.stringify(peaks));
   assert.deepEqual(errors,[]);
   console.log(engine,"PASS volume keyboard, Escape, focus return, outside click, mute and level preserved");
 }finally{await browser.close();await preview.stop()}

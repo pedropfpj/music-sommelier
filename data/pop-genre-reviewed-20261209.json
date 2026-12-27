@@ -5978,6 +5978,696 @@
           }
         }
       }
+    },
+    {
+      "row": {
+        "universe": "pop",
+        "style": "pop",
+        "artist": "Demi Lovato",
+        "song": "Cool for the Summer",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/db/b8/0d/dbb80dba-e3f0-5ed3-75ea-601174a60c3d/mzaf_14720804861765548653.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/9c/a0/d2/9ca0d230-3dba-8373-bc8c-c303150a3502/00050087335090.rgb.jpg/600x600bb.jpg",
+        "release_date": "2015-07-01",
+        "duration_sec": "215",
+        "artist_genre": "pop",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/pop-hits-2015/pl.0492d7a40c224b5285f5770c428f0ccb",
+        "source_url": "https://music.apple.com/us/album/cool-for-the-summer/1440807736?i=1440807741",
+        "recording_id": "apple_music:1440807741",
+        "source_tags": "web_genres_v1;recording_identity_verified;editorial_membership_verified;provider_headers_checked;artist_expansion_20261227;bpm_unknown;vocals_unknown",
+        "source": "web_genres_reviewed_20261209"
+      },
+      "proof": {
+        "style": "pop",
+        "artist": "Demi Lovato",
+        "song": "Cool for the Summer",
+        "recordingId": "apple_music:1440807741",
+        "recordingUrl": "https://music.apple.com/us/album/cool-for-the-summer/1440807736?i=1440807741",
+        "provider": "apple_music",
+        "evidenceUrl": "https://music.apple.com/us/playlist/pop-hits-2015/pl.0492d7a40c224b5285f5770c428f0ccb",
+        "appleTrackId": "1440807741",
+        "appleCollectionId": "1440807736",
+        "artistExternalId": "280215821",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/db/b8/0d/dbb80dba-e3f0-5ed3-75ea-601174a60c3d/mzaf_14720804861765548653.plus.aac.p.m4a",
+        "requiredTags": [
+          "web_genres_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_headers_checked",
+          "artist_expansion_20261227"
+        ],
+        "checkedAt": "2026-12-27T18:36:40.940Z",
+        "editorialMembership": {
+          "playlistId": "pl.0492d7a40c224b5285f5770c428f0ccb",
+          "playlistName": "Pop Hits: 2015",
+          "author": "Apple Music Pop",
+          "recordingId": "apple_music:1440807741",
+          "recordingUrl": "https://music.apple.com/us/song/cool-for-the-summer/1440807741",
+          "position": 9,
+          "htmlSha256": "dfec61bfacf1119c7d9dbc48e47c6cdea7465f013a56489b41aa247ba2d078ae",
+          "checkedAt": "2026-12-27T18:34:33.093Z"
+        },
+        "providerMetadata": {
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/9c/a0/d2/9ca0d230-3dba-8373-bc8c-c303150a3502/00050087335090.rgb.jpg/600x600bb.jpg",
+          "originalArtworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/9c/a0/d2/9ca0d230-3dba-8373-bc8c-c303150a3502/00050087335090.rgb.jpg/100x100bb.jpg",
+          "copyright": "℗ 2015 Hollywood Records, Inc. & Island Records, a division of UMG Recordings, Inc.",
+          "primaryGenreName": "Pop"
+        },
+        "previewCheck": {
+          "method": "HEAD",
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "contentLength": 1005533,
+          "checkedAt": "2026-12-27T18:36:40.940Z"
+        },
+        "coverCheck": {
+          "method": "HEAD",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "contentLength": 71338,
+          "checkedAt": "2026-12-27T18:36:40.990Z"
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "pop",
+        "style": "pop",
+        "artist": "Rachel Platten",
+        "song": "Fight Song",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7c/24/06/7c240614-6114-36e2-dcca-cad022234713/mzaf_13280580700522004774.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/06/3d/34/063d3412-0487-f0c5-39c2-8013f6669f9a/886445624960.jpg/600x600bb.jpg",
+        "release_date": "2015-02-19",
+        "duration_sec": "204",
+        "artist_genre": "pop",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/pop-hits-2015/pl.0492d7a40c224b5285f5770c428f0ccb",
+        "source_url": "https://music.apple.com/us/album/fight-song/1061182666?i=1061182684",
+        "recording_id": "apple_music:1061182684",
+        "source_tags": "web_genres_v1;recording_identity_verified;editorial_membership_verified;provider_headers_checked;artist_expansion_20261227;bpm_unknown;vocals_unknown",
+        "source": "web_genres_reviewed_20261209"
+      },
+      "proof": {
+        "style": "pop",
+        "artist": "Rachel Platten",
+        "song": "Fight Song",
+        "recordingId": "apple_music:1061182684",
+        "recordingUrl": "https://music.apple.com/us/album/fight-song/1061182666?i=1061182684",
+        "provider": "apple_music",
+        "evidenceUrl": "https://music.apple.com/us/playlist/pop-hits-2015/pl.0492d7a40c224b5285f5770c428f0ccb",
+        "appleTrackId": "1061182684",
+        "appleCollectionId": "1061182666",
+        "artistExternalId": "431528675",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7c/24/06/7c240614-6114-36e2-dcca-cad022234713/mzaf_13280580700522004774.plus.aac.p.m4a",
+        "requiredTags": [
+          "web_genres_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_headers_checked",
+          "artist_expansion_20261227"
+        ],
+        "checkedAt": "2026-12-27T18:36:41.184Z",
+        "editorialMembership": {
+          "playlistId": "pl.0492d7a40c224b5285f5770c428f0ccb",
+          "playlistName": "Pop Hits: 2015",
+          "author": "Apple Music Pop",
+          "recordingId": "apple_music:1061182684",
+          "recordingUrl": "https://music.apple.com/us/song/fight-song/1061182684",
+          "position": 11,
+          "htmlSha256": "dfec61bfacf1119c7d9dbc48e47c6cdea7465f013a56489b41aa247ba2d078ae",
+          "checkedAt": "2026-12-27T18:34:33.093Z"
+        },
+        "providerMetadata": {
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/06/3d/34/063d3412-0487-f0c5-39c2-8013f6669f9a/886445624960.jpg/600x600bb.jpg",
+          "originalArtworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/06/3d/34/063d3412-0487-f0c5-39c2-8013f6669f9a/886445624960.jpg/100x100bb.jpg",
+          "copyright": "℗ 2015 Columbia Records, a Division of Sony Music Entertainment",
+          "primaryGenreName": "Pop"
+        },
+        "previewCheck": {
+          "method": "HEAD",
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "contentLength": 1046006,
+          "checkedAt": "2026-12-27T18:36:41.184Z"
+        },
+        "coverCheck": {
+          "method": "HEAD",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "contentLength": 94262,
+          "checkedAt": "2026-12-27T18:36:41.257Z"
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "pop",
+        "style": "pop",
+        "artist": "Andy Grammer",
+        "song": "Honey, I'm Good",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a5/d5/dc/a5d5dc11-744e-9372-d095-d05e1fdf6dff/mzaf_3520319746849796393.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/58/fc/72/58fc726b-bd24-b38e-f52b-3b7d42514e29/0807315161057.jpg/600x600bb.jpg",
+        "release_date": "2014-08-05",
+        "duration_sec": "199",
+        "artist_genre": "pop",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/pop-hits-2015/pl.0492d7a40c224b5285f5770c428f0ccb",
+        "source_url": "https://music.apple.com/us/album/honey-im-good/1780516370?i=1780516397",
+        "recording_id": "apple_music:1780516397",
+        "source_tags": "web_genres_v1;recording_identity_verified;editorial_membership_verified;provider_headers_checked;artist_expansion_20261227;bpm_unknown;vocals_unknown",
+        "source": "web_genres_reviewed_20261209"
+      },
+      "proof": {
+        "style": "pop",
+        "artist": "Andy Grammer",
+        "song": "Honey, I'm Good",
+        "recordingId": "apple_music:1780516397",
+        "recordingUrl": "https://music.apple.com/us/album/honey-im-good/1780516370?i=1780516397",
+        "provider": "apple_music",
+        "evidenceUrl": "https://music.apple.com/us/playlist/pop-hits-2015/pl.0492d7a40c224b5285f5770c428f0ccb",
+        "appleTrackId": "1780516397",
+        "appleCollectionId": "1780516370",
+        "artistExternalId": "395772279",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a5/d5/dc/a5d5dc11-744e-9372-d095-d05e1fdf6dff/mzaf_3520319746849796393.plus.aac.p.m4a",
+        "requiredTags": [
+          "web_genres_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_headers_checked",
+          "artist_expansion_20261227"
+        ],
+        "checkedAt": "2026-12-27T18:36:41.267Z",
+        "editorialMembership": {
+          "playlistId": "pl.0492d7a40c224b5285f5770c428f0ccb",
+          "playlistName": "Pop Hits: 2015",
+          "author": "Apple Music Pop",
+          "recordingId": "apple_music:1780516397",
+          "recordingUrl": "https://music.apple.com/us/song/honey-im-good/1780516397",
+          "position": 15,
+          "htmlSha256": "dfec61bfacf1119c7d9dbc48e47c6cdea7465f013a56489b41aa247ba2d078ae",
+          "checkedAt": "2026-12-27T18:34:33.093Z"
+        },
+        "providerMetadata": {
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/58/fc/72/58fc726b-bd24-b38e-f52b-3b7d42514e29/0807315161057.jpg/600x600bb.jpg",
+          "originalArtworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/58/fc/72/58fc726b-bd24-b38e-f52b-3b7d42514e29/0807315161057.jpg/100x100bb.jpg",
+          "copyright": "℗ 2014 S-Curve Records",
+          "primaryGenreName": "Pop"
+        },
+        "previewCheck": {
+          "method": "HEAD",
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "contentLength": 1032915,
+          "checkedAt": "2026-12-27T18:36:41.267Z"
+        },
+        "coverCheck": {
+          "method": "HEAD",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "contentLength": 80314,
+          "checkedAt": "2026-12-27T18:36:41.340Z"
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "pop",
+        "style": "pop",
+        "artist": "Shawn Mendes",
+        "song": "Stitches",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/59/35/6d/59356d4e-04b4-5ff1-d1ce-0a3b4b979cba/mzaf_12736065020926255157.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/fc/97/89/fc97898b-ba54-c008-b523-40715c06c8b9/15UMGIM06402.rgb.jpg/600x600bb.jpg",
+        "release_date": "2015-04-14",
+        "duration_sec": "207",
+        "artist_genre": "pop",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/pop-hits-2015/pl.0492d7a40c224b5285f5770c428f0ccb",
+        "source_url": "https://music.apple.com/us/album/stitches/1440849711?i=1440849718",
+        "recording_id": "apple_music:1440849718",
+        "source_tags": "web_genres_v1;recording_identity_verified;editorial_membership_verified;provider_headers_checked;artist_expansion_20261227;bpm_unknown;vocals_unknown",
+        "source": "web_genres_reviewed_20261209"
+      },
+      "proof": {
+        "style": "pop",
+        "artist": "Shawn Mendes",
+        "song": "Stitches",
+        "recordingId": "apple_music:1440849718",
+        "recordingUrl": "https://music.apple.com/us/album/stitches/1440849711?i=1440849718",
+        "provider": "apple_music",
+        "evidenceUrl": "https://music.apple.com/us/playlist/pop-hits-2015/pl.0492d7a40c224b5285f5770c428f0ccb",
+        "appleTrackId": "1440849718",
+        "appleCollectionId": "1440849711",
+        "artistExternalId": "890403665",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/59/35/6d/59356d4e-04b4-5ff1-d1ce-0a3b4b979cba/mzaf_12736065020926255157.plus.aac.p.m4a",
+        "requiredTags": [
+          "web_genres_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_headers_checked",
+          "artist_expansion_20261227"
+        ],
+        "checkedAt": "2026-12-27T18:36:41.401Z",
+        "editorialMembership": {
+          "playlistId": "pl.0492d7a40c224b5285f5770c428f0ccb",
+          "playlistName": "Pop Hits: 2015",
+          "author": "Apple Music Pop",
+          "recordingId": "apple_music:1440849718",
+          "recordingUrl": "https://music.apple.com/us/song/stitches/1440849718",
+          "position": 24,
+          "htmlSha256": "dfec61bfacf1119c7d9dbc48e47c6cdea7465f013a56489b41aa247ba2d078ae",
+          "checkedAt": "2026-12-27T18:34:33.093Z"
+        },
+        "providerMetadata": {
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/fc/97/89/fc97898b-ba54-c008-b523-40715c06c8b9/15UMGIM06402.rgb.jpg/600x600bb.jpg",
+          "originalArtworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/fc/97/89/fc97898b-ba54-c008-b523-40715c06c8b9/15UMGIM06402.rgb.jpg/100x100bb.jpg",
+          "copyright": "℗ 2016 Island Records, a division of UMG Recordings, Inc.",
+          "primaryGenreName": "Pop"
+        },
+        "previewCheck": {
+          "method": "HEAD",
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "contentLength": 1089999,
+          "checkedAt": "2026-12-27T18:36:41.401Z"
+        },
+        "coverCheck": {
+          "method": "HEAD",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "contentLength": 65764,
+          "checkedAt": "2026-12-27T18:36:41.463Z"
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "pop",
+        "style": "pop",
+        "artist": "Artemas",
+        "song": "i like the way you kiss me",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cc/49/c1/cc49c165-07b1-fd9e-1092-07fb1d3bd484/mzaf_11754248539941798058.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b6/1e/ac/b61eaceb-b493-0909-abfe-0930b7e53d9f/810129998306.jpg/600x600bb.jpg",
+        "release_date": "2024-02-09",
+        "duration_sec": "143",
+        "artist_genre": "pop",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/pop-hits-2024/pl.f2ced88c99434a1785a2e343c7e116da",
+        "source_url": "https://music.apple.com/us/album/i-like-the-way-you-kiss-me/1736426868?i=1736426869",
+        "recording_id": "apple_music:1736426869",
+        "source_tags": "web_genres_v1;recording_identity_verified;editorial_membership_verified;provider_headers_checked;artist_expansion_20261227;bpm_unknown;vocals_unknown",
+        "source": "web_genres_reviewed_20261209"
+      },
+      "proof": {
+        "style": "pop",
+        "artist": "Artemas",
+        "song": "i like the way you kiss me",
+        "recordingId": "apple_music:1736426869",
+        "recordingUrl": "https://music.apple.com/us/album/i-like-the-way-you-kiss-me/1736426868?i=1736426869",
+        "provider": "apple_music",
+        "evidenceUrl": "https://music.apple.com/us/playlist/pop-hits-2024/pl.f2ced88c99434a1785a2e343c7e116da",
+        "appleTrackId": "1736426869",
+        "appleCollectionId": "1736426868",
+        "artistExternalId": "1300620186",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cc/49/c1/cc49c165-07b1-fd9e-1092-07fb1d3bd484/mzaf_11754248539941798058.plus.aac.p.m4a",
+        "requiredTags": [
+          "web_genres_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_headers_checked",
+          "artist_expansion_20261227"
+        ],
+        "checkedAt": "2026-12-27T18:36:41.139Z",
+        "editorialMembership": {
+          "playlistId": "pl.f2ced88c99434a1785a2e343c7e116da",
+          "playlistName": "Pop Hits: 2024",
+          "author": "Apple Music Pop",
+          "recordingId": "apple_music:1736426869",
+          "recordingUrl": "https://music.apple.com/us/song/i-like-the-way-you-kiss-me/1736426869",
+          "position": 34,
+          "htmlSha256": "a0a9dd2920e41e40862e483b515b39adde1bf6aff34876ca63f7ef1b570df98b",
+          "checkedAt": "2026-12-27T18:34:32.368Z"
+        },
+        "providerMetadata": {
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b6/1e/ac/b61eaceb-b493-0909-abfe-0930b7e53d9f/810129998306.jpg/600x600bb.jpg",
+          "originalArtworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b6/1e/ac/b61eaceb-b493-0909-abfe-0930b7e53d9f/810129998306.jpg/100x100bb.jpg",
+          "copyright": "℗ 2024 Artemas",
+          "primaryGenreName": "Pop"
+        },
+        "previewCheck": {
+          "method": "HEAD",
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "contentLength": 1004599,
+          "checkedAt": "2026-12-27T18:36:41.139Z"
+        },
+        "coverCheck": {
+          "method": "HEAD",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "contentLength": 112055,
+          "checkedAt": "2026-12-27T18:36:41.189Z"
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "pop",
+        "style": "pop",
+        "artist": "Nick Jonas",
+        "song": "Jealous",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9a/fb/01/9afb0124-31c8-235e-ff59-01e9c9ac3866/mzaf_4454391532710787105.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/c9/dd/2c/c9dd2c29-0226-d18d-ffdf-f820e1037bb7/14UMGIM43238.rgb.jpg/600x600bb.jpg",
+        "release_date": "2014-09-05",
+        "duration_sec": "223",
+        "artist_genre": "pop",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/pop-hits-2015/pl.0492d7a40c224b5285f5770c428f0ccb",
+        "source_url": "https://music.apple.com/us/album/jealous/1440813311?i=1440813456",
+        "recording_id": "apple_music:1440813456",
+        "source_tags": "web_genres_v1;recording_identity_verified;editorial_membership_verified;provider_headers_checked;artist_expansion_20261227;bpm_unknown;vocals_unknown",
+        "source": "web_genres_reviewed_20261209"
+      },
+      "proof": {
+        "style": "pop",
+        "artist": "Nick Jonas",
+        "song": "Jealous",
+        "recordingId": "apple_music:1440813456",
+        "recordingUrl": "https://music.apple.com/us/album/jealous/1440813311?i=1440813456",
+        "provider": "apple_music",
+        "evidenceUrl": "https://music.apple.com/us/playlist/pop-hits-2015/pl.0492d7a40c224b5285f5770c428f0ccb",
+        "appleTrackId": "1440813456",
+        "appleCollectionId": "1440813311",
+        "artistExternalId": "286541773",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9a/fb/01/9afb0124-31c8-235e-ff59-01e9c9ac3866/mzaf_4454391532710787105.plus.aac.p.m4a",
+        "requiredTags": [
+          "web_genres_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_headers_checked",
+          "artist_expansion_20261227"
+        ],
+        "checkedAt": "2026-12-27T18:36:41.353Z",
+        "editorialMembership": {
+          "playlistId": "pl.0492d7a40c224b5285f5770c428f0ccb",
+          "playlistName": "Pop Hits: 2015",
+          "author": "Apple Music Pop",
+          "recordingId": "apple_music:1440813456",
+          "recordingUrl": "https://music.apple.com/us/song/jealous/1440813456",
+          "position": 34,
+          "htmlSha256": "dfec61bfacf1119c7d9dbc48e47c6cdea7465f013a56489b41aa247ba2d078ae",
+          "checkedAt": "2026-12-27T18:34:33.093Z"
+        },
+        "providerMetadata": {
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/c9/dd/2c/c9dd2c29-0226-d18d-ffdf-f820e1037bb7/14UMGIM43238.rgb.jpg/600x600bb.jpg",
+          "originalArtworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/c9/dd/2c/c9dd2c29-0226-d18d-ffdf-f820e1037bb7/14UMGIM43238.rgb.jpg/100x100bb.jpg",
+          "copyright": "℗ 2014 Island Records, a division of UMG Recordings, Inc.",
+          "primaryGenreName": "Pop"
+        },
+        "previewCheck": {
+          "method": "HEAD",
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "contentLength": 1036710,
+          "checkedAt": "2026-12-27T18:36:41.353Z"
+        },
+        "coverCheck": {
+          "method": "HEAD",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "contentLength": 136580,
+          "checkedAt": "2026-12-27T18:36:41.422Z"
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "pop",
+        "style": "pop",
+        "artist": "Charlie Puth",
+        "song": "One Call Away",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0a/a1/ed/0aa1ed3e-b8be-2d68-f7af-3b406af8bdf3/mzaf_10569100302993733747.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/7e/05/fd/7e05fd3e-597b-db52-5d87-3ed146d2e2bb/mzm.omtrmqdi.jpg/600x600bb.jpg",
+        "release_date": "2015-08-05",
+        "duration_sec": "194",
+        "artist_genre": "pop",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/pop-hits-2015/pl.0492d7a40c224b5285f5770c428f0ccb",
+        "source_url": "https://music.apple.com/us/album/one-call-away/1031416178?i=1031416179",
+        "recording_id": "apple_music:1031416179",
+        "source_tags": "web_genres_v1;recording_identity_verified;editorial_membership_verified;provider_headers_checked;artist_expansion_20261227;bpm_unknown;vocals_unknown",
+        "source": "web_genres_reviewed_20261209"
+      },
+      "proof": {
+        "style": "pop",
+        "artist": "Charlie Puth",
+        "song": "One Call Away",
+        "recordingId": "apple_music:1031416179",
+        "recordingUrl": "https://music.apple.com/us/album/one-call-away/1031416178?i=1031416179",
+        "provider": "apple_music",
+        "evidenceUrl": "https://music.apple.com/us/playlist/pop-hits-2015/pl.0492d7a40c224b5285f5770c428f0ccb",
+        "appleTrackId": "1031416179",
+        "appleCollectionId": "1031416178",
+        "artistExternalId": "336249253",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0a/a1/ed/0aa1ed3e-b8be-2d68-f7af-3b406af8bdf3/mzaf_10569100302993733747.plus.aac.p.m4a",
+        "requiredTags": [
+          "web_genres_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_headers_checked",
+          "artist_expansion_20261227"
+        ],
+        "checkedAt": "2026-12-27T18:36:41.871Z",
+        "editorialMembership": {
+          "playlistId": "pl.0492d7a40c224b5285f5770c428f0ccb",
+          "playlistName": "Pop Hits: 2015",
+          "author": "Apple Music Pop",
+          "recordingId": "apple_music:1031416179",
+          "recordingUrl": "https://music.apple.com/us/song/one-call-away/1031416179",
+          "position": 38,
+          "htmlSha256": "dfec61bfacf1119c7d9dbc48e47c6cdea7465f013a56489b41aa247ba2d078ae",
+          "checkedAt": "2026-12-27T18:34:33.093Z"
+        },
+        "providerMetadata": {
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/7e/05/fd/7e05fd3e-597b-db52-5d87-3ed146d2e2bb/mzm.omtrmqdi.jpg/600x600bb.jpg",
+          "originalArtworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/7e/05/fd/7e05fd3e-597b-db52-5d87-3ed146d2e2bb/mzm.omtrmqdi.jpg/100x100bb.jpg",
+          "copyright": "℗ 2016 Artist Partners for the United States and WEA International Inc. for the world outside of the United States. A Warner Music Group Company.",
+          "primaryGenreName": "Pop"
+        },
+        "previewCheck": {
+          "method": "HEAD",
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "contentLength": 982021,
+          "checkedAt": "2026-12-27T18:36:41.871Z"
+        },
+        "coverCheck": {
+          "method": "HEAD",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "contentLength": 64043,
+          "checkedAt": "2026-12-27T18:36:41.931Z"
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "pop",
+        "style": "pop",
+        "artist": "Mark Ambor",
+        "song": "Belong Together",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b8/69/a5/b869a548-d715-2764-b85b-b9cd311b24da/mzaf_7509861625630347065.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/82/ee/3c/82ee3cbf-2f77-13f5-a1fc-23df0cb52d87/193436370950_Cover.jpg/600x600bb.jpg",
+        "release_date": "2024-02-16",
+        "duration_sec": "148",
+        "artist_genre": "pop",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/pop-hits-2024/pl.f2ced88c99434a1785a2e343c7e116da",
+        "source_url": "https://music.apple.com/us/album/belong-together/1732802336?i=1732802340",
+        "recording_id": "apple_music:1732802340",
+        "source_tags": "web_genres_v1;recording_identity_verified;editorial_membership_verified;provider_headers_checked;artist_expansion_20261227;bpm_unknown;vocals_unknown",
+        "source": "web_genres_reviewed_20261209"
+      },
+      "proof": {
+        "style": "pop",
+        "artist": "Mark Ambor",
+        "song": "Belong Together",
+        "recordingId": "apple_music:1732802340",
+        "recordingUrl": "https://music.apple.com/us/album/belong-together/1732802336?i=1732802340",
+        "provider": "apple_music",
+        "evidenceUrl": "https://music.apple.com/us/playlist/pop-hits-2024/pl.f2ced88c99434a1785a2e343c7e116da",
+        "appleTrackId": "1732802340",
+        "appleCollectionId": "1732802336",
+        "artistExternalId": "1459754985",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b8/69/a5/b869a548-d715-2764-b85b-b9cd311b24da/mzaf_7509861625630347065.plus.aac.p.m4a",
+        "requiredTags": [
+          "web_genres_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_headers_checked",
+          "artist_expansion_20261227"
+        ],
+        "checkedAt": "2026-12-27T18:36:41.014Z",
+        "editorialMembership": {
+          "playlistId": "pl.f2ced88c99434a1785a2e343c7e116da",
+          "playlistName": "Pop Hits: 2024",
+          "author": "Apple Music Pop",
+          "recordingId": "apple_music:1732802340",
+          "recordingUrl": "https://music.apple.com/us/song/belong-together/1732802340",
+          "position": 39,
+          "htmlSha256": "a0a9dd2920e41e40862e483b515b39adde1bf6aff34876ca63f7ef1b570df98b",
+          "checkedAt": "2026-12-27T18:34:32.368Z"
+        },
+        "providerMetadata": {
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/82/ee/3c/82ee3cbf-2f77-13f5-a1fc-23df0cb52d87/193436370950_Cover.jpg/600x600bb.jpg",
+          "originalArtworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/82/ee/3c/82ee3cbf-2f77-13f5-a1fc-23df0cb52d87/193436370950_Cover.jpg/100x100bb.jpg",
+          "copyright": "℗ 2024 Mark Ambor, LLC in partnership with Hundred Days Records",
+          "primaryGenreName": "Pop"
+        },
+        "previewCheck": {
+          "method": "HEAD",
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "contentLength": 1013806,
+          "checkedAt": "2026-12-27T18:36:41.014Z"
+        },
+        "coverCheck": {
+          "method": "HEAD",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "contentLength": 78167,
+          "checkedAt": "2026-12-27T18:36:41.065Z"
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "pop",
+        "style": "pop",
+        "artist": "One Direction",
+        "song": "Drag Me Down",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/be/1a/ae/be1aaef9-4493-ad7a-3dfa-d84f0d095dc6/mzaf_15552895106210973679.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/45/ac/db/45acdb3d-1a85-52e3-43d5-195f8f58067d/mzm.qyfviqnb.jpg/600x600bb.jpg",
+        "release_date": "2015-11-13",
+        "duration_sec": "192",
+        "artist_genre": "pop",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/pop-hits-2015/pl.0492d7a40c224b5285f5770c428f0ccb",
+        "source_url": "https://music.apple.com/us/album/drag-me-down/1040170924?i=1040171616",
+        "recording_id": "apple_music:1040171616",
+        "source_tags": "web_genres_v1;recording_identity_verified;editorial_membership_verified;provider_headers_checked;artist_expansion_20261227;bpm_unknown;vocals_unknown",
+        "source": "web_genres_reviewed_20261209"
+      },
+      "proof": {
+        "style": "pop",
+        "artist": "One Direction",
+        "song": "Drag Me Down",
+        "recordingId": "apple_music:1040171616",
+        "recordingUrl": "https://music.apple.com/us/album/drag-me-down/1040170924?i=1040171616",
+        "provider": "apple_music",
+        "evidenceUrl": "https://music.apple.com/us/playlist/pop-hits-2015/pl.0492d7a40c224b5285f5770c428f0ccb",
+        "appleTrackId": "1040171616",
+        "appleCollectionId": "1040170924",
+        "artistExternalId": "396754057",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/be/1a/ae/be1aaef9-4493-ad7a-3dfa-d84f0d095dc6/mzaf_15552895106210973679.plus.aac.p.m4a",
+        "requiredTags": [
+          "web_genres_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_headers_checked",
+          "artist_expansion_20261227"
+        ],
+        "checkedAt": "2026-12-27T18:36:41.617Z",
+        "editorialMembership": {
+          "playlistId": "pl.0492d7a40c224b5285f5770c428f0ccb",
+          "playlistName": "Pop Hits: 2015",
+          "author": "Apple Music Pop",
+          "recordingId": "apple_music:1040171616",
+          "recordingUrl": "https://music.apple.com/us/song/drag-me-down/1040171616",
+          "position": 40,
+          "htmlSha256": "dfec61bfacf1119c7d9dbc48e47c6cdea7465f013a56489b41aa247ba2d078ae",
+          "checkedAt": "2026-12-27T18:34:33.093Z"
+        },
+        "providerMetadata": {
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/45/ac/db/45acdb3d-1a85-52e3-43d5-195f8f58067d/mzm.qyfviqnb.jpg/600x600bb.jpg",
+          "originalArtworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/45/ac/db/45acdb3d-1a85-52e3-43d5-195f8f58067d/mzm.qyfviqnb.jpg/100x100bb.jpg",
+          "copyright": "℗ 2015 Simco Limited under exclusive licence to Sony Music Entertainment UK Limited",
+          "primaryGenreName": "Pop"
+        },
+        "previewCheck": {
+          "method": "HEAD",
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "contentLength": 1020194,
+          "checkedAt": "2026-12-27T18:36:41.617Z"
+        },
+        "coverCheck": {
+          "method": "HEAD",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "contentLength": 153349,
+          "checkedAt": "2026-12-27T18:36:41.750Z"
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "pop",
+        "style": "pop",
+        "artist": "Ava Max",
+        "song": "My Oh My",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3a/19/90/3a19907f-74f7-bfac-fbb7-e0cbcae44a27/mzaf_9804051129975874128.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8b/54/66/8b54664e-c47a-20fc-f111-f7884e38cf56/075679652836.jpg/600x600bb.jpg",
+        "release_date": "2024-04-04",
+        "duration_sec": "156",
+        "artist_genre": "pop",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/pop-hits-2024/pl.f2ced88c99434a1785a2e343c7e116da",
+        "source_url": "https://music.apple.com/us/album/my-oh-my/1738946443?i=1738946972",
+        "recording_id": "apple_music:1738946972",
+        "source_tags": "web_genres_v1;recording_identity_verified;editorial_membership_verified;provider_headers_checked;artist_expansion_20261227;bpm_unknown;vocals_unknown",
+        "source": "web_genres_reviewed_20261209"
+      },
+      "proof": {
+        "style": "pop",
+        "artist": "Ava Max",
+        "song": "My Oh My",
+        "recordingId": "apple_music:1738946972",
+        "recordingUrl": "https://music.apple.com/us/album/my-oh-my/1738946443?i=1738946972",
+        "provider": "apple_music",
+        "evidenceUrl": "https://music.apple.com/us/playlist/pop-hits-2024/pl.f2ced88c99434a1785a2e343c7e116da",
+        "appleTrackId": "1738946972",
+        "appleCollectionId": "1738946443",
+        "artistExternalId": "1265164818",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3a/19/90/3a19907f-74f7-bfac-fbb7-e0cbcae44a27/mzaf_9804051129975874128.plus.aac.p.m4a",
+        "requiredTags": [
+          "web_genres_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_headers_checked",
+          "artist_expansion_20261227"
+        ],
+        "checkedAt": "2026-12-27T18:36:41.323Z",
+        "editorialMembership": {
+          "playlistId": "pl.f2ced88c99434a1785a2e343c7e116da",
+          "playlistName": "Pop Hits: 2024",
+          "author": "Apple Music Pop",
+          "recordingId": "apple_music:1738946972",
+          "recordingUrl": "https://music.apple.com/us/song/my-oh-my/1738946972",
+          "position": 50,
+          "htmlSha256": "a0a9dd2920e41e40862e483b515b39adde1bf6aff34876ca63f7ef1b570df98b",
+          "checkedAt": "2026-12-27T18:34:32.368Z"
+        },
+        "providerMetadata": {
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8b/54/66/8b54664e-c47a-20fc-f111-f7884e38cf56/075679652836.jpg/600x600bb.jpg",
+          "originalArtworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8b/54/66/8b54664e-c47a-20fc-f111-f7884e38cf56/075679652836.jpg/100x100bb.jpg",
+          "copyright": "℗ 2024 Atlantic Records Group LLC",
+          "primaryGenreName": "Pop"
+        },
+        "previewCheck": {
+          "method": "HEAD",
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "contentLength": 995468,
+          "checkedAt": "2026-12-27T18:36:41.323Z"
+        },
+        "coverCheck": {
+          "method": "HEAD",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "contentLength": 60311,
+          "checkedAt": "2026-12-27T18:36:41.389Z"
+        }
+      }
     }
   ],
   "identityAliases": [],
