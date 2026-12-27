@@ -1,0 +1,15 @@
+{
+  "id": "/",
+  "name": "Sonic Search",
+  "short_name": "Sonic Search",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "theme_color": "#111114",
+  "background_color": "#111114",
+  "icons": [
+    { "src": "assets/image-bank/png/logos/sonic-search-vinyl-touch.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "assets/image-bank/png/logos/sonic-search-vinyl-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/image-bank/png/logos/sonic-search-vinyl-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

@@ -22,6 +22,28 @@ for (const file of ['index.html', 'iphone.html', 'app.min.js', 'catalog-runtime.
   requireFile(file, 'Web app');
 }
 
+// Safari can request the root icon even when the page specifies one.
+requireFile('apple-touch-icon.png', 'iOS fallback');
+requireFile('sonic-app.json', 'Home Screen manifest');
+const shortcut = JSON.parse(read('sonic-app.json'));
+assert.equal(shortcut.name, 'Sonic Search');
+assert.equal(shortcut.short_name, shortcut.name);
+assert.match(read('index.html'), /<link rel="manifest" href="sonic-app\.json"/);
+for (const page of ['index.html', 'iphone.html']) {
+  const html = read(page);
+  assert.ok(html.includes('name="apple-mobile-web-app-title" content="' + shortcut.name + '"'));
+  const touch = html.match(/<link rel="apple-touch-icon"[^>]*href="([^"]+)"/)?.[1];
+  requireFile(touch, page);
+  assert.deepEqual(readFileSync(root + touch), readFileSync(root + 'apple-touch-icon.png'));
+  assert.ok(shortcut.icons.some(icon => icon.sizes === '180x180' && icon.src === touch));
+}
+for (const icon of shortcut.icons) {
+  requireFile(icon.src, 'sonic-app.json');
+  const png = readFileSync(root + icon.src);
+  assert.equal(png.toString('ascii', 1, 4), 'PNG');
+  assert.equal(icon.sizes, png.readUInt32BE(16) + 'x' + png.readUInt32BE(20));
+}
+
 const runtime = 'data/runtime-catalog-v1/';
 const manifestPath = runtime + 'manifest.json';
 requireFile(manifestPath, 'Catalog');
