@@ -104,6 +104,20 @@ try {
   assert.doesNotMatch(result.unverifiedBio, /Atlantis|1973|headlined/i, 'Unverified imported prose cannot become biographical facts');
   assert.match(result.knownLabel, /Parvati/, 'Preserve existing known label profiles');
   assert.doesNotMatch(result.legacyLabelBio, /use a gravadora como uma trilha/i, 'Cached generated label prose cannot restore a false role');
+  const dubstep = JSON.parse(await fs.readFile(new URL('../data/runtime-catalog-v1/styles/dubstep.json', import.meta.url)));
+  const single = dubstep.find(row => row.artist === 'Modestep' && row.song === 'To the Stars');
+  const chips = await page.evaluate(row => {
+    currentLanguage = 'pt';
+    mergeExternalDatasetRows([row], 'dataset_local_runtime_dubstep');
+    const single = catalog.find(t => t.artist === row.artist && t.song === row.song);
+    updateSwipeFeedbackCard(single, {});
+    return {
+      style: topSwipeStyleChip.textContent, bpm: topSwipeBpmChip.textContent,
+      accessibleTempo: topSwipeBpmChip.getAttribute('aria-label'),
+      vocal: topSwipeEnergyChip.hidden ? '' : topSwipeEnergyChip.textContent
+    };
+  }, single);
+  assert.deepEqual(chips, {style: 'Dubstep', bpm: 'BPM não verificado', accessibleTempo: 'BPM não verificado', vocal: 'Com vocal'});
   assert.deepEqual(errors, []);
   console.log('Recommendation metadata truth passed: real runtime builder/import, editorial fields, missing evidence, score, cached reloads and PT/EN/ES rendered biographies. No external providers or accounts.');
 } finally { await browser.close(); await preview.stop(); }

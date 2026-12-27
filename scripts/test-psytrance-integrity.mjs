@@ -4,6 +4,7 @@ import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import path from "node:path";
 import vm from "node:vm";
+import { createAppRuntimeTestContext } from "./app-runtime-test-harness.mjs";
 import { fileURLToPath } from "node:url";
 
 const rootDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -14,60 +15,6 @@ const migrationSource = await readFile(
   path.join(rootDir, "supabase", "migrations", "20260805000100_quarantine_psytrance_homonym_collisions.sql"),
   "utf8"
 );
-
-function functionSource(source, name) {
-  const marker = `function ${name}`;
-  const start = source.indexOf(marker);
-  assert.ok(start >= 0, `Missing function: ${name}`);
-  const signatureEnd = source.slice(start).match(/\)\s*\{/);
-  assert.ok(signatureEnd, `Missing function body: ${name}`);
-  const bodyStart = start + signatureEnd.index + signatureEnd[0].lastIndexOf("{");
-  let depth = 0;
-  let quote = "";
-  let escaped = false;
-  let lineComment = false;
-  let blockComment = false;
-
-  for (let index = bodyStart; index < source.length; index += 1) {
-    const character = source[index];
-    const next = source[index + 1];
-    if (lineComment) {
-      if (character === "\n") lineComment = false;
-      continue;
-    }
-    if (blockComment) {
-      if (character === "*" && next === "/") {
-        blockComment = false;
-        index += 1;
-      }
-      continue;
-    }
-    if (quote) {
-      if (escaped) escaped = false;
-      else if (character === "\\") escaped = true;
-      else if (character === quote) quote = "";
-      continue;
-    }
-    if (character === "/" && next === "/") {
-      lineComment = true;
-      index += 1;
-      continue;
-    }
-    if (character === "/" && next === "*") {
-      blockComment = true;
-      index += 1;
-      continue;
-    }
-    if (character === "\"" || character === "'" || character === "`") {
-      quote = character;
-      continue;
-    }
-    if (character === "{") depth += 1;
-    if (character === "}") depth -= 1;
-    if (depth === 0) return source.slice(start, index + 1);
-  }
-  throw new Error(`Unclosed function: ${name}`);
-}
 
 const apiSandbox = {
   require: () => ({
@@ -136,24 +83,11 @@ assert.equal(
   "An electronic trance release must remain eligible"
 );
 
-const conflictSandbox = {
-  normalize: (value = "") => String(value || "")
-    .normalize("NFD")
-    .replace(/[\u0300-\u036f]/g, "")
-    .toLowerCase()
-    .replace(/&/g, " and ")
-    .replace(/[^a-z0-9]+/g, " ")
-    .trim()
-    .replace(/\s+/g, " "),
-  catalogTrackMetadataText: (track = {}, key = "") => String(track?.metadata?.[key] || ""),
-  hasReliableBpmForTrack: (track = {}) => Number(track.bpmExact) > 0
-};
-vm.runInNewContext(
-  `${functionSource(appSource, "hasNonElectronicReleaseConflict")}; this.hasConflict = hasNonElectronicReleaseConflict;`,
-  conflictSandbox
-);
+// Use the real normalizer and metadata reader. Punctuation in album genre lists
+// is significant, and extracting source by counting braces misreads regex literals.
+const app = createAppRuntimeTestContext(appSource);
 assert.equal(
-  conflictSandbox.hasConflict({
+  app.hasNonElectronicReleaseConflict({
     style: "dark_psy",
     artist: "Furious",
     song: "Hang Your Head",
@@ -164,7 +98,7 @@ assert.equal(
   "The catalog gate must quarantine verified rock genre evidence"
 );
 assert.equal(
-  conflictSandbox.hasConflict({
+  app.hasNonElectronicReleaseConflict({
     style: "dark_psy",
     artist: "Furious",
     song: "Something Special",
@@ -185,10 +119,15 @@ assert.match(
   /DYNAMIC_CATALOG_CACHE_KEY\s*=\s*"neonpulse:dynamicCatalog:v21"/,
   "The unsafe v20 dynamic catalog cache must be invalidated"
 );
-assert.match(
-  functionSource(appSource, "requiresExactBpmForDynamic"),
-  /supabasecatalogextra[\s\S]*isTrustedSourceForFineStyle\(source\)[\s\S]*return false/,
+assert.equal(
+  app.requiresExactBpmForDynamic("dark_psy", "dynamic_supabase_catalog_extra:verified_deezer_expansion"),
+  false,
   "A recording-level Catalog Extra gate must not be discarded only because BPM is unavailable"
+);
+assert.equal(
+  app.requiresExactBpmForDynamic("dark_psy", "dynamic_verified_deezer_expansion"),
+  true,
+  "The same source without the Catalog Extra gate still requires a verified tempo"
 );
 for (const field of ["deezer_album_id", "album_title", "album_genres"]) {
   assert.match(

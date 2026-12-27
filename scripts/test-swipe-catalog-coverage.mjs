@@ -4,6 +4,7 @@ import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { createRequire } from 'node:module';
 import { createAppRuntimeTestContext } from './app-runtime-test-harness.mjs';
+import { reviews } from './recording-style-reviews.mjs';
 
 const data = async file => JSON.parse(await readFile(new URL('../data/' + file, import.meta.url), 'utf8'));
 const manifest = await data('runtime-catalog-v1/manifest.json');
@@ -62,6 +63,25 @@ for (const [id, [style]] of quarantined) {
   assert.ok(binding && expected.delete(key(binding)), id);
   assert.ok(app.trackBlockedForStyle(style, { recording_id: id }));
 }
+// Keep the original audio receipt, but demand its exact ID, preview and
+// credits under the reviewed style. Only explicit holds can leave the deck.
+let held = quarantined.size;
+for (const review of reviews) {
+  const oldKey = key({ ...review, style:review.from });
+  const binding = expected.get(oldKey);
+  if (!binding) continue;
+  assert.equal('apple_music:' + binding.id, review.id);
+  assert.ok(app.trackBlockedForStyle(review.from, { ...binding, recording_id:review.id }));
+  expected.delete(oldKey);
+  if (review.to) {
+    const newKey = key({ ...binding, style:review.to });
+    assert.ok(!expected.has(newKey));
+    expected.set(newKey, binding);
+  } else {
+    assert.ok(review.note && review.evidence);
+    held++;
+  }
+}
 // Count playable choices independently of the display credit. A collaboration
 // consumes every participant and a second edition can share a recording key.
 function independentChoices(tracks) {
@@ -92,6 +112,7 @@ for (const style of styles) {
     assert.equal(track.style, style);
     const id = app.catalogTrackRecordingIds(track)[0];
     assert.notEqual(quarantined.get(id)?.[0], style, id);
+    assert.ok(!reviews.some(r => r.from === style && r.id === id), 'Stale membership: ' + id);
     assert.ok(id && !ids.has(id), 'Duplicate or missing recording ID in ' + style);
     ids.add(id);
     assert.ok(!urls.has(track.previewUrl), 'Duplicate audio in ' + style);
@@ -133,7 +154,7 @@ for (const style of styles) {
 assert.equal(styles.length, manifest.catalogSummary.styleCount);
 assert.equal(expected.size, 0, 'Unreachable verified bindings: ' + [...expected.keys()].slice(0, 8).join(', '));
 console.log(JSON.stringify({
-  styles: styles.length, withThirtyChoices, memberships: all.length, verifiedBindings: bindings.length - quarantined.size, quarantined: quarantined.size,
+  styles: styles.length, withThirtyChoices, memberships: all.length, verifiedBindings: bindings.length - held, quarantined: held,
   artistCredits: new Set(all.map(track => app.artistMatchKey(track.artist))).size,
   artistAndTitle: automaticTitles.size, recordingIds: recordings.size, stylesWithThirtyCredits: atLeastThirty,
   scope: 'automatic playback eligibility across all loaded styles, no media requests'

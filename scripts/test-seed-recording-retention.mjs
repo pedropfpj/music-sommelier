@@ -18,6 +18,16 @@ const results = [];
 for (const [style, artist, title] of cases) {
   const rows = JSON.parse(await readFile(new URL(`../data/runtime-catalog-v1/styles/${style}.json`, import.meta.url), 'utf8'));
   const row = rows.find(row => row.artist === artist && row.song === title); assert.ok(row);
+  // These formerly replay-only recordings also have a same-style preview repair.
+  // Exercise both paths with the same actual recording, varying just that proof.
+  const tags = row.source_tags.split(';');
+  assert.ok(tags.includes('discovery_preview_repair_v1'));
+  verifyRetention(style, artist, title, row, true);
+  verifyRetention(style, artist, title, {
+    ...row, source_tags: tags.filter(tag => tag !== 'discovery_preview_repair_v1').join(';')
+  }, false);
+}
+function verifyRetention(style, artist, title, row, repaired) {
   const c = context(), key = c.recommendationTrackKey({ artist, song: title });
   const seed = c.catalog.find(track => track.style === style && c.recommendationTrackKey(track) === key); assert.ok(seed);
   const before = copy(seed), originalCount = c.catalog.length, titleCount = c.catalog.filter(track => c.recommendationTrackKey(track) === key).length;
@@ -34,7 +44,14 @@ for (const [style, artist, title] of cases) {
   assert.equal(c.findCatalogReplayTrack({ key, style, recordingId: 'apple_music:1' }), null, 'An unknown edition cannot fall back to the seed');
   assert.equal(c.findCatalogReplayTrack({ key, style: style === 'acid_techno' ? 'acid_trance' : 'house', recordingId }), null, 'An explicit replay cannot change style');
   c.mergeExternalDatasetRows([copy(row)], `dataset_local_runtime_${style}`);
-  assert.equal(c.alternateCatalogRecordings.get(key).size, 1, 'Repeated hydration remains idempotent');
+  const reloaded = c.findCatalogReplayTrack({ key, style, artist, song: title, recordingId });
+  assert.ok(reloaded && reloaded.catalogMetadata.preview_url === row.preview_url);
+  assert.equal(c.alternateCatalogRecordings.get(key)?.size || 0, repaired ? 0 : 1,
+    'Repeated hydration must never add another copy of a recording');
+  assert.equal(c.catalog.includes(seed), !repaired, 'Only a verified repair can replace this unidentified seed');
+  assert.equal(c.catalog.includes(reloaded), repaired, 'A repaired preview must be available directly in discovery');
+  if (repaired) assert.equal(c.trackHasAutomaticDiscoveryPreview(reloaded), true);
+  assert.deepEqual(copy(seed), before);
   assert.equal(c.catalog.length, originalCount);
   for (const mode of ['quarantine', 'invalid-exact-bpm']) {
     const blocked = context();
@@ -44,6 +61,6 @@ for (const [style, artist, title] of cases) {
     assert.equal(blocked.alternateCatalogRecordings.get(key)?.size || 0, 0, `Retention cannot bypass ${mode}`);
     assert.equal(blocked.findCatalogReplayTrack({ key, style, recordingId }), null);
   }
-  results.push({ style, artist, title, recordingId, retainedForExactReplay: true, globalSeedUnchanged: true });
+  results.push({ style, artist, title, recordingId, retainedForExactReplay: true, replacedSeed: repaired });
 }
 console.log(JSON.stringify({ passed: true, cases: results, evidence: 'Actual frozen rows and real merge/replay/eligibility helpers; no network/browser/audio, no source identity inferred for the seed' }));

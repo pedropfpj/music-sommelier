@@ -8,11 +8,36 @@ const option=name=>process.argv.find(a=>a.startsWith('--'+name+'='))?.slice(name
 const source=await readFile(option('app-source')||new URL('../app.js',import.meta.url),'utf8');
 const packPath='data/automatic-style-previews/schranz.json',packBytes=await readFile(new URL('../'+packPath,import.meta.url)),payload=JSON.parse(packBytes);
 const sha=b=>createHash('sha256').update(b).digest('hex'),copy=x=>JSON.parse(JSON.stringify(x));
-const tag='style_depth_reviewed_20261210',records=payload.records.filter(r=>r.row.source===tag);assert.equal(records.length,12,'The actual approved Schranz cohort must contain all12 recordings');
+const tag='style_depth_reviewed_20261210';
+// Only the original twelve recordings use the Music directory exception.
+// Later additions must pass the ordinary AudioPreview rules, even with the same source tag.
+const legacyIds=new Set([
+  '969019976','969019981','969019982','969019983','969020016','969020018',
+  '969020019','969020021','969020022','969020024','969020025','969020027'
+].map(id=>'apple_music:'+id));
+const records=payload.records.filter(r=>legacyIds.has(r.row.recording_id));
+assert.equal(new Set(payload.records.map(r=>r.row.recording_id)).size,payload.records.length,'Repeated Schranz recording');
+assert.equal(records.length,legacyIds.size,'Missing original approved Schranz recordings');
 const discovery=createRequire(import.meta.url)('../discovery-experience.js');
 function context(){const c=createAppRuntimeTestContext(source);c.window.SonicDiscoveryExperience=discovery;c.window.location.protocol='http:';c.document.documentElement.dataset.webAudience='true';c.saveDynamicCatalogCache=()=>{};c.saveProgress=()=>{};c.fetch=async()=>{throw Error('Provider requests forbidden in offline transport regression');};return c;}
 function trackFor(c,record){const mini={...copy(payload),records:[copy(record)],identityAliases:[],performerMemberships:[],recordingParticipants:[]};const rows=c.registerReviewedStyleCatalog('schranz',mini);c.mergeExternalDatasetRows(rows,'dataset_local_runtime_schranz');return c.styleScopedEligibleTracks({style:'schranz',bpm:''}).find(t=>c.catalogTrackRecordingIds(t).includes(record.row.recording_id));}
 const accepted=[],negativeResults=[];
+const app=context();
+for(const {row,proof} of payload.records){
+  assert.equal(row.style,'schranz');
+  assert.equal(row.source,tag);
+  assert.ok(app.reviewedCatalogRowMatches(row,proof),'Invalid reviewed recording: '+row.recording_id);
+  if(legacyIds.has(row.recording_id)) continue;
+  const url=new URL(row.preview_url);
+  assert.match(url.pathname,/^\/itunes-assets\/AudioPreview\d*\/.+\.m4a$/);
+  assert.equal(url.search+url.hash+url.username+url.password,'');
+  assert.equal(proof.previewCheck.decode.succeeded,true);
+  assert.equal(proof.previewCheck.finalUrl,row.preview_url);
+  assert.equal(proof.browserPlayback.sourceBound,true);
+  assert.equal(proof.browserPlayback.recordingId,row.recording_id);
+  assert.equal(proof.browserPlayback.previewUrl,row.preview_url);
+  assert.ok(proof.browserPlayback.minimumObservedSeconds>=3);
+}
 for(const record of records){
  const{row,proof}=record,u=new URL(row.preview_url);assert.equal(u.origin,'https://audio-ssl.itunes.apple.com');assert.match(u.pathname,/^\/itunes-assets\/Music[135]\/v4\/.+\.m4a$/);assert.equal(u.search+u.hash,'');assert.equal(row.preview_url,proof.previewUrl);assert.equal(row.recording_id,proof.recordingId);assert.equal(proof.previewCheck.status,'available_http_decoded');assert.equal(proof.previewCheck.decode.succeeded,true);assert.equal(proof.previewCheck.finalUrl,row.preview_url);assert.equal(proof.browserPlayback.sourceBound,true);assert.equal(proof.browserPlayback.previewUrl,row.preview_url);assert.equal(proof.browserPlayback.recordingId,row.recording_id);assert.ok(proof.browserPlayback.minimumObservedSeconds>=3);
  const c=context(),t=trackFor(c,record);assert.ok(t,'Actual published own edition must reach the strict style pool: '+row.recording_id);assert.deepEqual([...c.automaticDiscoveryPreviewCandidates(t)],[row.preview_url],'The original legacy Apple URL must be admitted without rewriting it');assert.equal(c.trackHasAutomaticDiscoveryPreview(t),true,'Actual proved recording must be ready automatically: '+row.recording_id);assert.equal(c.trackMatchesBpmPreference(t,'125-145'),false,'Unknown tempo is not fabricated');accepted.push(row.recording_id);

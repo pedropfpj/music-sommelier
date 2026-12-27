@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import { reviews, matchesRecording } from './recording-style-reviews.mjs';
 import { assertStyleCatalogContract } from './style-catalog-contract.mjs';
 import { readFileSync, readdirSync } from 'node:fs';
 import test from 'node:test';
@@ -159,7 +160,10 @@ test('all published bindings have verified provider URLs and preserve the bundle
         if (!added.has(track.recording_id)) original.add(title);
       }
       if (!track.source_tags?.split(';').includes('apple_swipe_audio_verified')) continue;
-      const binding = byKey.get(key(track));
+      // The verified audio stays bound to its original edition after a style correction.
+      const placement = reviews.find(r => r.to === track.style && matchesRecording(track, r));
+      const originalKey = key(placement ? { ...track, style: placement.from } : track);
+      const binding = byKey.get(originalKey);
       assert.ok(binding, 'unbound audio in ' + file);
       assert.ok(binding.proof.playedMs >= 3000 && binding.proof.pcmMs >= 3000);
       if (binding.proof.collaboration) assert.equal(track.recording_credit, binding.proof.collaboration.fullCredit);
@@ -177,7 +181,7 @@ test('all published bindings have verified provider URLs and preserve the bundle
       const previous = audio.get(binding.id);
       if (previous) assert.equal(previous, binding.proof.audioSha256);
       audio.set(binding.id, binding.proof.audioSha256);
-      byKey.delete(key(track));
+      byKey.delete(originalKey);
     }
   }
   assert.equal(byKey.size, 0);

@@ -29,7 +29,9 @@ function context(source, mode, storage = new Map()) {
   c.loadProgress(); return { c, storage, requests };
 }
 for (const [name, source] of [...(base ? [['baseline', base]] : []), ['subject', candidate]]) {
-  for (const [style, first, second, song] of [['dark_psy', 'Bethad', 'Tetraktyz', 'Anima'], ['psy_comercial', 'Sajanka', 'Mystical Complex', 'Synergia']]) {
+  // Both credits must still carry the same provider ID. Synergia now has
+  // independent Apple and Deezer bindings after the catalog repair.
+  for (const [style, first, second, song] of [['dark_psy', 'Bethad', 'Tetraktyz', 'Anima'], ['psy_comercial', 'Ranji', 'Berg', 'Lay Me Down']]) {
     for (const mode of ['guest', 'login']) {
       const { c, storage, requests } = context(source, mode); c.styleEl = { value: style, options: [] };
       const prefs = c.lastPrefs = { style, context: '', energy: '', bpm: '', vocals: '' };

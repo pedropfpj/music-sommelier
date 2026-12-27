@@ -50,7 +50,9 @@ assert.ok(wave, 'The independently valid Apple Wave row survives an earlier Hard
 assert.notEqual(wave, preferred);
 assert.equal(wave.style, 'wave');
 assert.deepEqual([...app.catalogTrackRecordingIds(wave)], ['apple_music:1355898339']);
-assert.equal(wave.bpmExact, 134);
+assert.equal(Number(originalWave.bpm), 133.8, 'The repaired Apple edition has a fractional tempo');
+assert.equal(wave.bpmExact, Number(originalWave.bpm), 'Keep the declared tempo exactly, including fractional beats');
+assert.equal(app.trackMatchesBpmPreference(wave, '134-145'), false, 'Do not round into a filter at its lower edge');
 assert.equal(wave.catalogMetadata.source_url, originalWave.source_url);
 assert.equal(wave.catalogMetadata.preview_url, originalWave.preview_url);
 assert.equal(app.trackHasAutomaticDiscoveryPreview(wave), true);
@@ -76,12 +78,20 @@ assert.equal(wavePool(reverse)[0].catalogMetadata.recording_id, originalWave.rec
 
 const negatives = [
   ['invalid BPM', row => ({...row, bpm: '999'})],
+  ['invalid decimal BPM', row => ({...row, bpm: '999,2 BPM'})],
+  ['out-of-style BPM', row => ({...row, bpm: '240'})],
   ['no declared recording identity', row => ({...row, recording_id: '', source_url: ''})],
   ['manual embed only', row => ({...row, preview_url: '', recording_id: 'bandcamp:123', bandcamp_track_id: '123', bandcamp_track_url: 'https://artist.bandcamp.com/track/manual'})]
 ];
 for (const [label, alter] of negatives) {
   const c = context(); merge(c, originalHardwave); merge(c, alter(copy(originalWave)));
   assert.equal(wavePool(c).length, 0, `Retention must not bypass ${label}`);
+}
+for (const bpm of ['', '120-140', 'unknown']) {
+  const c = context(); merge(c, originalHardwave); merge(c, {...originalWave, bpm});
+  const [withoutTempo] = wavePool(c);
+  assert.ok(withoutTempo, 'Missing or descriptive tempo is not a contradictory numeric claim');
+  assert.ok(!withoutTempo.bpmExact);
 }
 const generic = context();
 merge(generic, originalHardwave);
@@ -92,4 +102,4 @@ merge(quarantined, originalHardwave);
 quarantined.TRACK_STYLE_BLOCKLIST.push({style: 'wave', ...identity, reason: 'Explicit negative classification'});
 merge(quarantined, originalWave);
 assert.equal(wavePool(quarantined).length, 0, 'A negative style classification still rejects retention');
-console.log(JSON.stringify({passed: true, cases: 12, recordingIds: ['deezer:469359522', 'apple_music:1355898339'], evidence: 'Actual published local rows, real merge/style/replay/exclusion helpers and portable identity module; offline only, no provider or media request'}));
+console.log(JSON.stringify({passed: true, cases: 17, recordingIds: ['deezer:469359522', 'apple_music:1355898339'], evidence: 'Actual published local rows, real merge/style/replay/exclusion helpers and portable identity module; offline only, no provider or media request'}));

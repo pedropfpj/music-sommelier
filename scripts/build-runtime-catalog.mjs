@@ -1,3 +1,4 @@
+import { reviews, reviewPlacement } from "./recording-style-reviews.mjs";
 import { mkdir, readFile, stat, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -376,7 +377,7 @@ export function selectCoreTracks(rows, limit = CORE_TRACKS_PER_STYLE) {
 
 export function runtimeCoreTracksForStyle(style, rows) {
   if (new Set([...WEB_ROCK_SUBGENRE_SOURCES.values(), ...WEB_GENRE_SOURCES.values()]).has(style)) return [];
-  return selectCoreTracks(rows.filter(row => row.source !== "style_depth_reviewed_20261208" && row.source !== AUTOMATIC_REVIEWED_CATALOG_SOURCE));
+  return selectCoreTracks(rows.filter(row => !row.source_tags?.includes("excluded_style_review") && row.source !== "style_depth_reviewed_20261208" && row.source !== AUTOMATIC_REVIEWED_CATALOG_SOURCE));
 }
 
 export function runtimeRowKey(row) {
@@ -479,6 +480,19 @@ export async function buildRuntimeCatalog() {
     beforeAudioRepair.set(fixed, original);
     deduped.set(key, fixed);
     repairedTracks.add(key);
+  }
+
+  for (const review of reviews) {
+    const key = runtimeRowKey({ ...review, style: review.from });
+    const row = deduped.get(key);
+    if (!row) throw new Error("Missing recording for style review: " + key);
+    const fixed = reviewPlacement(row, review);
+    if (fixed === row) throw new Error("Style review no longer matches its recording: " + key);
+    const newKey = runtimeRowKey(fixed);
+    if (newKey !== key && deduped.has(newKey)) throw new Error("Duplicate destination: " + newKey);
+    deduped.delete(key);
+    deduped.set(newKey, fixed);
+    if (beforeAudioRepair.has(row)) beforeAudioRepair.set(fixed, beforeAudioRepair.get(row));
   }
 
   const byStyle = new Map();
