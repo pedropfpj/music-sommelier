@@ -81,7 +81,44 @@ assert.match(appSource, /https:\/\/www\.youtube\.com\/iframe_api/);
 assert.match(appSource, /\[2, 5, 100, 101, 150, 153\]/);
 assert.match(appSource, /unavailableDjPreviewKeys\.add\(key\)/);
 assert.match(appSource, /availableElectronicSeeds = electronicSeeds\.filter/);
-assert.match(appSource, /animateSwipeCommit\(djSwipeCard, direction\)/);
+// The gesture can start on either the card or its preview. Exercise the
+// actual commit and verify the target, vote and cleanup on both surfaces.
+for (const direction of ["like", "pass"]) {
+  for (const target of ["card", "preview", "button"]) {
+    const element = () => ({classList: {add(){}, remove(){}}});
+    const card = element(), preview = element(), seed = {name: "test"};
+    const trigger = target === "card" ? card : target === "preview" ? preview : element();
+    const expected = target === "preview" ? preview : card;
+    const commits = [], votes = [], resets = [], selections = [];
+    const ctx = vm.createContext({
+      djSwipeCard:card, djPreviewPanel:preview, currentDjRecommendation:seed,
+      djSwipeBusy:false, djIntentBusy:false, djSwipeDragState:null, currentDjIntent:{},
+      djSwipePassBtn:{}, djSwipeLikeBtn:{}, djSwipeStatus:null,
+      currentDjRecommendationSource:"test", djRecommendationKey:()=>"outgoing",
+      likedDjRecommendationKeys:new Set(), passedDjRecommendationKeys:new Set(),
+      window:{matchMedia:()=>({matches:true})}, currentActiveAppTabName:()=>"djs",
+      consumeDailyLike:()=>true, isWebVisualRefreshEnabled:()=>true,
+      stopAllActivePlayback(){}, clearSwipeReturnTimer(){}, playUiSfx(){},
+      animateSwipeCommit:(surface,action)=>commits.push([surface,action]),
+      recordDjRecommendationActivity:(track,action)=>votes.push([track,action]),
+      pickDjRecommendation:({avoidKey})=>{assert.equal(avoidKey,"outgoing");return "next";},
+      selectDjRecommendation:next=>selections.push(next),
+      resetSwipeElementPosition:surface=>resets.push(surface)
+    });
+    vm.runInContext(sourceBetween("async function completeDjSwipe", "function finishDjSwipePointer"),ctx);
+    await ctx.completeDjSwipe(direction,trigger);
+    assert.equal(commits.length,1);
+    assert.equal(commits[0][0],expected);
+    assert.equal(commits[0][1],direction);
+    assert.deepEqual(votes,[[seed,direction]]);
+    assert.deepEqual(selections,["next"]);
+    assert.equal(resets.length,1);
+    assert.equal(resets[0],expected);
+    assert.equal(ctx.djSwipeBusy,false);
+    assert.equal(ctx.djSwipePassBtn.disabled,false);
+    assert.equal(ctx.djSwipeLikeBtn.disabled,false);
+  }
+}
 assert.match(indexSource, /id="djPreviewYoutubeMount"/);
 assert.match(indexSource, /id="djSwipeGestureHint"/);
 

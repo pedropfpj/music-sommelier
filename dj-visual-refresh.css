@@ -37,74 +37,71 @@ html.sonic-web-refresh #appContent #djDiscoveryPanel .dj-intent-panel {
   overflow: visible;
 }
 
-html.sonic-web-refresh #appContent #djDiscoveryPanel .dj-intent-copy {
-  gap: 7px;
+html.sonic-web-refresh #appContent #djDiscoveryPanel { scroll-margin-top: calc(var(--studio-header, 92px) + 12px); }
+html.sonic-web-refresh #appContent #djDiscoveryPanel[data-intent-state="results"] .dj-discovery-head,
+html.sonic-web-refresh #appContent #djDiscoveryPanel #djIntentPanel[data-refining="true"] :is(#djIntentFamilyOptions, .dj-intent-copy, #djIntentSurpriseBtn),
+html.sonic-web-refresh #appContent #djDiscoveryPanel :is(#djIntentStep, #djIntentHint, #djIntentAccuracy, #djIntentStatus:empty, .dj-intent-family-kicker) {
+  display: none;
 }
-
 html.sonic-web-refresh #appContent #djDiscoveryPanel .dj-intent-copy h4 {
-  max-width: none;
-  font: 500 clamp(1.3rem, 2.3vw, 1.65rem)/1.3 "Sora", sans-serif;
+  margin: 6px 0 -8px;
+  font: 550 17px/1.4 "Sora", sans-serif;
   letter-spacing: -.035em;
-  text-transform: none;
 }
-
-html.sonic-web-refresh #appContent #djDiscoveryPanel :is(.dj-intent-copy .muted, .dj-intent-accuracy) {
-  max-width: 70ch;
-  margin: 0;
-  padding: 0;
-  border: 0;
-  border-radius: 0;
-  color: var(--dj-muted);
-  background: transparent;
-  font: 400 13px/1.65 "Public Sans", sans-serif;
-}
-
-html.sonic-web-refresh #appContent #djDiscoveryPanel .dj-intent-accuracy {
-  font-size: 11px;
-  color: var(--studio-muted);
-}
-
 html.sonic-web-refresh #appContent #djDiscoveryPanel .dj-intent-family-grid {
-  gap: 12px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
 }
+html.sonic-web-refresh #appContent #djDiscoveryPanel [data-dj-intent-family="psy"] { --scene: url("web-style-art/v1/photo/psytrance.webp"); }
+html.sonic-web-refresh #appContent #djDiscoveryPanel [data-dj-intent-family="techno"] { --scene: url("web-style-art/v1/photo/techno.webp"); }
+html.sonic-web-refresh #appContent #djDiscoveryPanel [data-dj-intent-family="other"] { --scene: url("web-style-art/v1/photo/italo_disco.webp"); }
 
 html.sonic-web-refresh #appContent #djDiscoveryPanel .dj-intent-family-btn {
-  min-height: 132px;
-  align-content: start;
-  gap: 10px;
-  padding: 20px;
-  border: 1px solid transparent;
+  position: relative;
+  min-height: clamp(175px, 18vw, 228px);
+  align-content: end;
+  gap: 5px;
+  padding: 18px;
+  border: 1px solid #ffffff20;
   border-radius: 14px;
-  color: var(--dj-ink);
-  background: var(--dj-surface);
+  text-align: left;
+  color: #fff;
+  background: linear-gradient(0deg, #0b090afc, #100d11b8 42%, #120f1312 95%),
+    var(--scene) center 42% / cover, var(--dj-surface);
   box-shadow: none;
   transform: none;
-  transition: background-color 160ms ease, border-color 160ms ease;
+  transition: border-color .16s;
 }
-
 html.sonic-web-refresh #appContent #djDiscoveryPanel .dj-intent-family-btn::before {
-  content: none;
+  content: "";
+  position: absolute;
+  inset: 17px 18px auto auto;
+  width: 9px;
+  height: 9px;
+  background: none;
+  border: solid white;
+  border-width: 2px 2px 0 0;
+  transform: rotate(45deg);
+  box-shadow: 2px -2px 3px #0004;
 }
-
 html.sonic-web-refresh #appContent #djDiscoveryPanel .dj-intent-family-btn strong {
-  font: 500 clamp(1rem, 1.8vw, 1.3rem)/1.3 "Sora", sans-serif;
-  letter-spacing: -.03em;
+  font: 600 clamp(18px, 1.65vw, 23px)/1.2 "Sora", sans-serif;
+  color: inherit;
+  letter-spacing: -.035em;
 }
-
 html.sonic-web-refresh #appContent #djDiscoveryPanel .dj-intent-family-btn small {
-  color: var(--dj-muted);
-  font: 400 12px/1.6 "Public Sans", sans-serif;
+  font: 400 13px/1.4 "Public Sans", sans-serif;
+  color: #f2eeee;
 }
-
-html.sonic-web-refresh #appContent #djDiscoveryPanel .dj-intent-family-btn:is(:hover, :focus-visible, [aria-expanded="true"]) {
-  border-color: #a96a5e;
-  background: var(--dj-surface-hover);
+html.sonic-web-refresh #appContent #djDiscoveryPanel .dj-intent-family-btn:is(:hover,:focus-visible) {
+  border-color: var(--studio-accent);
   box-shadow: none;
   transform: none;
 }
-
-html.sonic-web-refresh #appContent #djDiscoveryPanel .dj-intent-family-btn[aria-expanded="true"] .dj-intent-family-kicker {
-  color: var(--dj-aqua);
+html.sonic-web-refresh #appContent #djDiscoveryPanel #dailyDjPanel:not([hidden]) {
+  margin-top: 26px;
+  padding-top: 24px;
+  border-top: 1px solid var(--dj-line);
 }
 
 html.sonic-web-refresh #appContent #djDiscoveryPanel .dj-intent-refinement {
@@ -153,55 +150,78 @@ html.sonic-web-refresh #appContent #djDiscoveryPanel .dj-intent-style-btn:is(:ho
   transform: none;
 }
 
-html.sonic-web-refresh #appContent #djDiscoveryPanel .dj-intent-surprise-btn {
-  width: fit-content;
-  max-width: 100%;
-  min-height: 66px;
-  grid-template-columns: 28px minmax(0, 1fr);
-  gap: 13px;
-  padding: 12px 18px;
-  border: 1px solid var(--dj-line);
+html.sonic-web-refresh #appContent #djDiscoveryPanel #djIntentSurpriseBtn {
+  width: 100%;
+  min-height: 72px;
+  grid-template-columns: 38px minmax(0,1fr) 14px;
+  gap: 14px;
+  padding: 12px 20px;
+  color: #1b1110;
+  border: 0;
   border-radius: 12px;
-  color: var(--dj-ink);
-  background: transparent;
-  box-shadow: none;
+  background: var(--studio-accent);
+  box-shadow: inset 0 1px 0 #ffffff52, inset 0 -2px 0 #0003;
   filter: none;
   transform: none;
+  transition: background-color .15s;
 }
-
-html.sonic-web-refresh #appContent #djDiscoveryPanel .dj-intent-surprise-btn strong {
-  font: 500 14px/1.5 "Public Sans", sans-serif;
+html.sonic-web-refresh #appContent #djDiscoveryPanel #djIntentSurpriseBtn::after {
+  content: "";
+  width: 14px;
+  height: 16px;
+  background: currentColor;
+  clip-path: polygon(0 0,100% 50%,0 100%);
 }
-
-html.sonic-web-refresh #appContent #djDiscoveryPanel .dj-intent-surprise-btn small {
-  color: var(--dj-muted);
-  font: 400 11px/1.5 "Public Sans", sans-serif;
+html.sonic-web-refresh #appContent #djDiscoveryPanel #djIntentSurpriseTitle {
+  color: inherit;
+  font: 650 17px/1.3 "Sora", sans-serif;
+  letter-spacing: -.025em;
 }
-
-html.sonic-web-refresh #appContent #djDiscoveryPanel .dj-intent-surprise-btn:is(:hover, :focus-visible) {
-  background: var(--dj-surface);
-  border-color: #a96a5e;
-  box-shadow: none;
-  filter: none;
-  transform: none;
+html.sonic-web-refresh #appContent #djDiscoveryPanel #djIntentSurpriseHint {
+  color: #371b16;
+  font: 450 13px/1.4 "Public Sans", sans-serif;
 }
-
+html.sonic-web-refresh #appContent #djDiscoveryPanel #djIntentSurpriseBtn:is(:hover,:focus-visible) { background: #ff8269; }
+html.sonic-web-refresh #appContent #djDiscoveryPanel #djIntentSurpriseBtn:active { background: #f95c42; }
 html.sonic-web-refresh #appContent #djDiscoveryPanel .dj-intent-surprise-mark {
-  width: 27px;
-  height: 27px;
-  border: 1px solid #a96a5e;
-  background: transparent;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 0;
+  background: repeating-radial-gradient(circle, #171416 0 2px, #3f3535 2px 3px);
 }
-
 html.sonic-web-refresh #appContent #djDiscoveryPanel .dj-intent-surprise-mark::before {
-  inset: 5px;
-  border: 1px solid #a96a5e;
+  inset: 12px;
+  border: 0;
+  background: var(--studio-accent);
 }
-
 html.sonic-web-refresh #appContent #djDiscoveryPanel .dj-intent-surprise-mark::after {
-  inset: 10px;
-  background: var(--dj-aqua);
+  inset: 17px;
+  background: #171416;
   box-shadow: none;
+}
+html.sonic-web-refresh #appContent #djDiscoveryPanel .dj-active-choice-bar {
+  display: grid;
+  grid-template-columns: minmax(0,1fr) auto auto;
+  align-items: center;
+  gap: 10px;
+}
+html.sonic-web-refresh #appContent #djDiscoveryPanel #djExploreOtherBtn {
+  min-height: 44px;
+  width: auto;
+  padding: 9px 14px;
+  font: 600 13px/1.4 "Public Sans", sans-serif;
+  border: 1px solid #a85042;
+  border-radius: 24px;
+  color: #ff9b87;
+  background: #ff664b0e;
+  box-shadow: none;
+}
+html.sonic-web-refresh #appContent #djDiscoveryPanel #djExploreOtherBtn::before { content: "⇄"; font-size: 16px; margin-right: 6px; }
+html.sonic-web-refresh #appContent #djDiscoveryPanel #djExploreOtherBtn:is(:hover,:focus-visible) { background: #ff664b20; }
+html.sonic-web-refresh #appContent #djDiscoveryPanel :is(#djIntentPanel, .dj-active-choice-bar) button:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
 }
 
 html.sonic-web-refresh #appContent #djDiscoveryPanel .dj-discovery-results {
@@ -693,15 +713,21 @@ html.sonic-web-refresh #appContent #djDiscoveryPanel :is(button, a, select, summ
   html.sonic-web-refresh #appContent #djDiscoveryPanel .dj-discovery-head {
     margin-bottom: 20px;
   }
+}
 
+@media (max-width: 820px) {
   html.sonic-web-refresh #appContent #djDiscoveryPanel .dj-intent-family-grid {
-    gap: 8px;
+    grid-template-columns: minmax(0,1fr);
+    gap: 10px;
   }
 
   html.sonic-web-refresh #appContent #djDiscoveryPanel .dj-intent-family-btn {
-    min-height: 112px;
-    gap: 7px;
-    padding: 16px;
+    min-height: 104px;
+    gap: 4px;
+    padding: 14px max(40px, 20%) 14px 16px;
+    align-content: center;
+    background: linear-gradient(90deg, #100e12 23%, #100e12cf 49%, #100e1224 96%),
+      var(--scene) right 42% / 76% auto no-repeat, var(--dj-surface);
   }
 
   html.sonic-web-refresh #appContent #djDiscoveryPanel .dj-intent-refinement-head {
@@ -709,12 +735,23 @@ html.sonic-web-refresh #appContent #djDiscoveryPanel :is(button, a, select, summ
     align-items: center;
   }
 
-  html.sonic-web-refresh #appContent #djDiscoveryPanel .dj-intent-surprise-btn {
-    width: 100%;
+  html.sonic-web-refresh #appContent #djDiscoveryPanel #djIntentSurpriseBtn {
+    padding: 12px 14px;
+    gap: 10px;
   }
 
+  html.sonic-web-refresh #appContent #djDiscoveryPanel .dj-active-choice-bar > div {
+    grid-column: 1 / -1;
+  }
+  html.sonic-web-refresh #appContent #djDiscoveryPanel :is(#djActiveChoiceKicker,#djActiveChoiceLabel) {
+    position: absolute;
+    clip-path: inset(50%);
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+  }
   html.sonic-web-refresh #appContent #djDiscoveryPanel .dj-active-choice-bar {
-    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-columns: repeat(2,minmax(0,1fr));
     align-items: center;
     gap: 10px;
   }
@@ -777,4 +814,131 @@ html.sonic-web-refresh #appContent #djDiscoveryPanel :is(button, a, select, summ
   html.sonic-web-refresh #appContent #djDiscoveryPanel :is(.dj-intent-family-btn, .dj-intent-style-btn, .dj-intent-surprise-btn) {
     transition: none;
   }
+}
+
+/* The set poster is self-contained. Keep play and gesture targets above
+   the extended information, including in split-screen windows. */
+.dj-contours { display: none; }
+html.sonic-web-refresh #appContent #djDiscoveryPanel #djDiscoveryResults {
+  background: transparent; border: 0; gap: 14px; overflow: visible;
+  scroll-margin-top: calc(var(--studio-header, 92px) + 12px);
+}
+html.sonic-web-refresh #appContent #djDiscoveryPanel .dj-active-choice-bar {
+  padding: 0; border: none;
+}
+html.sonic-web-refresh #appContent #djDiscoveryPanel #djActiveChoiceKicker,
+html.sonic-web-refresh #appContent #djDiscoveryPanel #djPreviewKicker {
+  font: 650 11px/1.4 "Public Sans", sans-serif; letter-spacing: .09em;
+  color: #ff927d; text-transform: uppercase;
+}
+html.sonic-web-refresh #appContent #djDiscoverySceneLabel {
+  position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%);
+}
+html.sonic-web-refresh #appContent #djDiscoveryPanel .dj-discovery-controls {
+  grid-template-columns: minmax(0,1fr) auto; gap: 8px;
+}
+html.sonic-web-refresh #appContent #djDiscoveryPanel #djDiscoverySceneFilter {
+  appearance: auto; padding: 0 12px; min-width: 0; border-color: #45454d;
+}
+html.sonic-web-refresh #appContent #djDiscoveryPanel .dj-discovery-grid {
+  grid-template-columns: minmax(0,1.35fr) minmax(300px,1fr); gap: clamp(16px, 2.8vw, 38px);
+}
+html.sonic-web-refresh #appContent #djDiscoveryPanel .dj-swipe-column {
+  align-content: start; gap: 8px;
+}
+html.sonic-web-refresh #appContent #djDiscoveryPanel .dj-swipe-gesture-hint {
+  min-height: 44px; font-size: 12px; font-weight: 550;
+}
+html.sonic-web-refresh #appContent #djDiscoveryPanel #djSwipeGestureHint strong,
+html.sonic-web-refresh #appContent #djDiscoveryPanel #djPreviewDrag { font-size: 12px; }
+html.sonic-web-refresh #appContent #djDiscoveryPanel #djSwipeCard {
+  --poster-pad: clamp(18px, 2vw, 28px);
+  position: relative; display: grid; grid-template-columns: minmax(0,1fr) auto;
+  align-items: center; align-content: start; gap: 6px 10px;
+  min-height: 0; padding: 10px var(--poster-pad) 0;
+  background: radial-gradient(ellipse at 85% 112%,#832b22 0%,transparent 55%),
+    linear-gradient(130deg,#292428 0%,#1c1b20 50%,#241b1c 100%);
+  border: 0; border-radius: 18px;
+}
+html.sonic-web-refresh #appContent #djDiscoveryPanel #djSwipeKicker {
+  grid-area: 1/1; display: flex; align-items: center; gap: 9px;
+  font: 650 11px/1.4 "Public Sans",sans-serif; text-transform: uppercase;
+  letter-spacing: .09em; color: #ff9b86; margin: 0;
+}
+html.sonic-web-refresh #appContent #djSwipeKicker::before {
+  content: ""; flex: 0 0 19px; height: 19px;
+  border-radius: 50%; background: radial-gradient(circle,#22181a 8%,#ff9079 10% 25%,#22181a 28% 38%,#ff9079 40% 100%);
+}
+html.sonic-web-refresh #appContent #djDiscoveryPanel #djSwipeSourceLink {
+  grid-area: 1/2; display: inline-flex; align-items: center; gap: 5px;
+  min-height: 44px; padding: 0; width: auto; color: #eee7e4 !important;
+  font: 550 13px/1.4 "Public Sans",sans-serif;
+}
+html.sonic-web-refresh #appContent #djDiscoveryPanel #djSwipeName {
+  grid-column: 1/-1; color: #fff9f4; text-align: left;
+  font: 620 clamp(28px,3.2vw,48px)/1.1 "Sora",sans-serif; letter-spacing: -.055em;
+  text-wrap: balance; overflow-wrap: anywhere;
+}
+html.sonic-web-refresh #appContent #djDiscoveryPanel #djSwipeMeta {
+  grid-column: 1/-1; font-size: 14px; line-height: 1.45; color: #e1d9d9; overflow-wrap: anywhere;
+}
+html.sonic-web-refresh #appContent #djDiscoveryPanel #djSwipeCard .dj-contours {
+  grid-column: 1/-1; display: block; pointer-events: none; margin: 0 calc(-1 * var(--poster-pad));
+  width: calc(100% + 2 * var(--poster-pad)); max-width: none; height: clamp(90px, 16svh, 175px);
+}
+html.sonic-web-refresh #appContent #djDiscoveryPanel .dj-swipe-actions .swipe-action-btn {
+  display: flex; align-items: center; justify-content: center; gap: 9px;
+  font-size: 15px; min-height: 50px; border-radius: 12px !important;
+}
+html.sonic-web-refresh #appContent #djDiscoveryPanel .dj-swipe-actions .swipe-action-btn::before {
+  content: ""; width: 21px; height: 21px; background: currentColor;
+  -webkit-mask: var(--swipe-intent-icon) center / contain no-repeat;
+  mask: var(--swipe-intent-icon) center / contain no-repeat;
+}
+html.sonic-web-refresh #appContent #djDiscoveryPanel #djSwipePassBtn { color: #f5f1ee; background: #252529; }
+html.sonic-web-refresh #appContent #djDiscoveryPanel #djSwipeLikeBtn { color: #211414; background: #ff795f; }
+html.sonic-web-refresh #appContent #djDiscoveryPanel #djSetInfo { min-width: 0; }
+html.sonic-web-refresh #appContent #djDiscoveryPanel #djSetInfoLabel {
+  display: flex; justify-content: space-between; align-items: center; min-height: 44px;
+  cursor: pointer; font: 550 14px/1.4 "Public Sans",sans-serif; color: #f2eeee;
+}
+#djSetInfoLabel::-webkit-details-marker { display: none; }
+#djSetInfoLabel::after { content: "+"; font-size: 22px; color: #ff9781; }
+#djSetInfo[open] #djSetInfoLabel::after { content: "−"; }
+html.sonic-web-refresh #appContent #djDiscoveryPanel #djSetInfo :is(#djSwipeReason,.dj-context-pill span) {
+  font-size: 14px; line-height: 1.5; overflow-wrap: anywhere;
+}
+html.sonic-web-refresh #appContent #djDiscoveryPanel #djSetInfo #djSwipeContext:not(.hidden) { display: grid; }
+html.sonic-web-refresh #appContent #djSetInfo #djSwipeBadges { margin: 14px 0; }
+html.sonic-web-refresh #appContent #djDiscoveryPanel #djSwipeStatus { margin: 0; font-size: 12px; }
+@media (min-width: 940px) {
+  html.sonic-web-refresh #appContent #djDiscoveryPanel #djDiscoveryResults {
+    display: grid; grid-template-columns: minmax(0,1fr) minmax(340px,43%); align-items: center; gap: 24px 36px;
+  }
+  html.sonic-web-refresh #appContent #djDiscoveryPanel #djDiscoveryResults[hidden] { display: none; }
+  html.sonic-web-refresh #appContent #djDiscoveryResults :is(.dj-discovery-grid,.dj-radar-strip) { grid-column: 1/-1; }
+}
+@media (max-width: 939px) {
+  html.sonic-web-refresh #appContent #djDiscoveryPanel .dj-discovery-grid { grid-template-columns: minmax(0,1fr); }
+  html.sonic-web-refresh #appContent #djDiscoveryPanel .dj-swipe-column { order: -1; gap: 5px; }
+  html.sonic-web-refresh #appContent #djDiscoveryPanel #djSwipeName { font-size: clamp(28px,8vw,42px); }
+  html.sonic-web-refresh #appContent #djDiscoveryPanel #djSwipeCard .dj-contours { height: clamp(68px,10svh,110px); }
+  html.sonic-web-refresh #appContent #djDiscoveryPanel #djDiscoveryResults { gap: 8px; scroll-margin-top: 80px; }
+  html.sonic-web-refresh #appContent #djDiscoveryPanel #djDiscoveryShuffleBtn { padding-inline: 13px; }
+}
+html.sonic-web-refresh #appContent #djDiscoveryPanel #djSwipeCard.long-name #djSwipeName {
+  font-size: clamp(23px, 2.35vw, 32px);
+}
+html.sonic-web-refresh #appContent #djDiscoveryPanel #djSwipeStatus:empty { display: none; }
+html.sonic-web-refresh #appContent #djDiscoveryPanel #djSwipeSourceLink::after,
+html.sonic-web-refresh #appContent #djDiscoveryPanel #djPreviewOpenLink::after {
+  content: "↗"; font: 17px/1 Arial,sans-serif;
+}
+html.sonic-web-refresh #appContent #djDiscoveryPanel #djPreviewRecovery[data-tone="loading"] {
+  background: radial-gradient(ellipse at 50% 120%, #502920, transparent 70%), #1a191c !important;
+}
+@media (max-width: 380px) {
+  html.sonic-web-refresh #appContent #djDiscoveryPanel #djSwipeKicker { font-size: 10px; letter-spacing: .035em; }
+  html.sonic-web-refresh #appContent #djDiscoveryPanel #djSwipeCard { --poster-pad: 14px; }
+  html.sonic-web-refresh #appContent #djDiscoveryPanel #djSwipeMeta { font-size: 13px; }
 }

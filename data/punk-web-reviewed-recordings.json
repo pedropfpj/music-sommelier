@@ -2614,6 +2614,558 @@
           "seconds": 3.1993122730126555
         }
       }
+    },
+    {
+      "row": {
+        "style": "punk",
+        "artist": "Johnny Thunders",
+        "song": "London Boys",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b9/ce/30/b9ce3011-2b9b-0224-f420-7a9918f24c5d/mzaf_11084183942690769485.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/44/27/ac/4427aca5-432f-6a47-f926-1e31e74901f9/mzi.coqpuvub.jpg/600x600bb.jpg",
+        "release_date": "1978-01-01",
+        "duration_sec": "170",
+        "artist_genre": "punk",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/punk-deep-cuts/pl.5f1a74f29d4a406e854f2544319b58aa",
+        "source_url": "https://music.apple.com/us/album/london-boys/285601659?i=285601916",
+        "recording_id": "apple_music:285601916",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;editorial_membership_verified;provider_headers_checked;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201",
+        "universe": "rock_metal"
+      },
+      "proof": {
+        "genreBasis": "playlist",
+        "style": "punk",
+        "artist": "Johnny Thunders",
+        "song": "London Boys",
+        "recordingId": "apple_music:285601916",
+        "recordingUrl": "https://music.apple.com/us/album/london-boys/285601659?i=285601916",
+        "evidenceUrl": "https://music.apple.com/us/playlist/punk-deep-cuts/pl.5f1a74f29d4a406e854f2544319b58aa",
+        "provider": "apple_music",
+        "appleTrackId": "285601916",
+        "appleCollectionId": "285601659",
+        "artistExternalId": "3184311",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b9/ce/30/b9ce3011-2b9b-0224-f420-7a9918f24c5d/mzaf_11084183942690769485.plus.aac.p.m4a",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_headers_checked"
+        ],
+        "checkedAt": "2026-12-28T15:56:03+00:00",
+        "editorialMembership": {
+          "playlistId": "pl.5f1a74f29d4a406e854f2544319b58aa",
+          "recordingId": "apple_music:285601916",
+          "recordingUrl": "https://music.apple.com/us/album/london-boys/285601659?i=285601916",
+          "position": 28,
+          "htmlSha256": "2d0056298091bc16ce2e5d584b28ae6d206dd3be032a1492f3f6c92a711bc5b0",
+          "checkedAt": "2026-12-28T15:43:17+00:00"
+        },
+        "providerMetadata": {
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/44/27/ac/4427aca5-432f-6a47-f926-1e31e74901f9/mzi.coqpuvub.jpg/600x600bb.jpg",
+          "originalArtworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/44/27/ac/4427aca5-432f-6a47-f926-1e31e74901f9/mzi.coqpuvub.jpg/100x100bb.jpg",
+          "primaryGenreName": "Rock",
+          "collectionName": "So Alone"
+        },
+        "previewCheck": {
+          "method": "HEAD",
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "contentLength": 992383,
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b9/ce/30/b9ce3011-2b9b-0224-f420-7a9918f24c5d/mzaf_11084183942690769485.plus.aac.p.m4a",
+          "checkedAt": "2026-12-28T15:56:02+00:00"
+        },
+        "coverCheck": {
+          "method": "HEAD",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "contentLength": 100413,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/44/27/ac/4427aca5-432f-6a47-f926-1e31e74901f9/mzi.coqpuvub.jpg/600x600bb.jpg",
+          "checkedAt": "2026-12-28T15:56:03+00:00"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "punk",
+        "artist": "Johnny Moped",
+        "song": "Incendiary Device",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/24/2f/9c/242f9c00-3682-ecf2-401e-42a7e9aecda5/mzaf_4991045618743565893.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/92/a2/81/92a2815e-34c6-6a32-4b8b-b6c1223e1dde/196626770028.jpg/600x600bb.jpg",
+        "release_date": "1978-05-01",
+        "duration_sec": "132",
+        "artist_genre": "punk",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/punk-deep-cuts/pl.5f1a74f29d4a406e854f2544319b58aa",
+        "source_url": "https://music.apple.com/us/album/incendiary-device/1621456151?i=1621457004",
+        "recording_id": "apple_music:1621457004",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;editorial_membership_verified;provider_headers_checked;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201",
+        "universe": "rock_metal"
+      },
+      "proof": {
+        "genreBasis": "playlist",
+        "style": "punk",
+        "artist": "Johnny Moped",
+        "song": "Incendiary Device",
+        "recordingId": "apple_music:1621457004",
+        "recordingUrl": "https://music.apple.com/us/album/incendiary-device/1621456151?i=1621457004",
+        "evidenceUrl": "https://music.apple.com/us/playlist/punk-deep-cuts/pl.5f1a74f29d4a406e854f2544319b58aa",
+        "provider": "apple_music",
+        "appleTrackId": "1621457004",
+        "appleCollectionId": "1621456151",
+        "artistExternalId": "3184481",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/24/2f/9c/242f9c00-3682-ecf2-401e-42a7e9aecda5/mzaf_4991045618743565893.plus.aac.p.m4a",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_headers_checked"
+        ],
+        "checkedAt": "2026-12-28T15:56:04+00:00",
+        "editorialMembership": {
+          "playlistId": "pl.5f1a74f29d4a406e854f2544319b58aa",
+          "recordingId": "apple_music:1621457004",
+          "recordingUrl": "https://music.apple.com/us/album/incendiary-device/1621456151?i=1621457004",
+          "position": 32,
+          "htmlSha256": "2d0056298091bc16ce2e5d584b28ae6d206dd3be032a1492f3f6c92a711bc5b0",
+          "checkedAt": "2026-12-28T15:43:17+00:00"
+        },
+        "providerMetadata": {
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/92/a2/81/92a2815e-34c6-6a32-4b8b-b6c1223e1dde/196626770028.jpg/600x600bb.jpg",
+          "originalArtworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/92/a2/81/92a2815e-34c6-6a32-4b8b-b6c1223e1dde/196626770028.jpg/100x100bb.jpg",
+          "primaryGenreName": "Punk",
+          "collectionName": "Cycledelic Plus the Singles"
+        },
+        "previewCheck": {
+          "method": "HEAD",
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "contentLength": 1179873,
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/24/2f/9c/242f9c00-3682-ecf2-401e-42a7e9aecda5/mzaf_4991045618743565893.plus.aac.p.m4a",
+          "checkedAt": "2026-12-28T15:56:03+00:00"
+        },
+        "coverCheck": {
+          "method": "HEAD",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "contentLength": 100593,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/92/a2/81/92a2815e-34c6-6a32-4b8b-b6c1223e1dde/196626770028.jpg/600x600bb.jpg",
+          "checkedAt": "2026-12-28T15:56:04+00:00"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "punk",
+        "artist": "The Radiators from Space",
+        "song": "Enemies",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/06/b4/4a/06b44a1d-46ba-3c6d-5c16-83d620c928df/mzaf_727262387968259105.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/80/e4/d1/80e4d17f-4127-3ea1-64a4-964b91dec29b/196626684967.jpg/600x600bb.jpg",
+        "release_date": "1977-01-01",
+        "duration_sec": "162",
+        "artist_genre": "punk",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/punk-deep-cuts/pl.5f1a74f29d4a406e854f2544319b58aa",
+        "source_url": "https://music.apple.com/us/album/enemies/1621403138?i=1621403969",
+        "recording_id": "apple_music:1621403969",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;editorial_membership_verified;provider_headers_checked;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201",
+        "universe": "rock_metal"
+      },
+      "proof": {
+        "genreBasis": "playlist",
+        "style": "punk",
+        "artist": "The Radiators from Space",
+        "song": "Enemies",
+        "recordingId": "apple_music:1621403969",
+        "recordingUrl": "https://music.apple.com/us/album/enemies/1621403138?i=1621403969",
+        "evidenceUrl": "https://music.apple.com/us/playlist/punk-deep-cuts/pl.5f1a74f29d4a406e854f2544319b58aa",
+        "provider": "apple_music",
+        "appleTrackId": "1621403969",
+        "appleCollectionId": "1621403138",
+        "artistExternalId": "202065726",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/06/b4/4a/06b44a1d-46ba-3c6d-5c16-83d620c928df/mzaf_727262387968259105.plus.aac.p.m4a",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_headers_checked"
+        ],
+        "checkedAt": "2026-12-28T15:56:05+00:00",
+        "editorialMembership": {
+          "playlistId": "pl.5f1a74f29d4a406e854f2544319b58aa",
+          "recordingId": "apple_music:1621403969",
+          "recordingUrl": "https://music.apple.com/us/album/enemies/1621403138?i=1621403969",
+          "position": 34,
+          "htmlSha256": "2d0056298091bc16ce2e5d584b28ae6d206dd3be032a1492f3f6c92a711bc5b0",
+          "checkedAt": "2026-12-28T15:43:17+00:00"
+        },
+        "providerMetadata": {
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/80/e4/d1/80e4d17f-4127-3ea1-64a4-964b91dec29b/196626684967.jpg/600x600bb.jpg",
+          "originalArtworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/80/e4/d1/80e4d17f-4127-3ea1-64a4-964b91dec29b/196626684967.jpg/100x100bb.jpg",
+          "primaryGenreName": "Punk",
+          "collectionName": "Tv Tube Heart"
+        },
+        "previewCheck": {
+          "method": "HEAD",
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "contentLength": 1178006,
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/06/b4/4a/06b44a1d-46ba-3c6d-5c16-83d620c928df/mzaf_727262387968259105.plus.aac.p.m4a",
+          "checkedAt": "2026-12-28T15:56:05+00:00"
+        },
+        "coverCheck": {
+          "method": "HEAD",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "contentLength": 105012,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/80/e4/d1/80e4d17f-4127-3ea1-64a4-964b91dec29b/196626684967.jpg/600x600bb.jpg",
+          "checkedAt": "2026-12-28T15:56:05+00:00"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "punk",
+        "artist": "Sham 69",
+        "song": "I Dont Wanna",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/22/58/b4/2258b415-59ba-ab11-07ae-d997f03a61cd/mzaf_7198163391432884322.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/5f/7e/e4/5f7ee489-785b-200f-c42d-7ea7336ef449/887396742383.jpg/600x600bb.jpg",
+        "release_date": "1996-01-01",
+        "duration_sec": "101",
+        "artist_genre": "punk",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/punk-deep-cuts/pl.5f1a74f29d4a406e854f2544319b58aa",
+        "source_url": "https://music.apple.com/us/album/i-dont-wanna/581149040?i=581149580",
+        "recording_id": "apple_music:581149580",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;editorial_membership_verified;provider_headers_checked;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201",
+        "universe": "rock_metal"
+      },
+      "proof": {
+        "genreBasis": "playlist",
+        "style": "punk",
+        "artist": "Sham 69",
+        "song": "I Dont Wanna",
+        "recordingId": "apple_music:581149580",
+        "recordingUrl": "https://music.apple.com/us/album/i-dont-wanna/581149040?i=581149580",
+        "evidenceUrl": "https://music.apple.com/us/playlist/punk-deep-cuts/pl.5f1a74f29d4a406e854f2544319b58aa",
+        "provider": "apple_music",
+        "appleTrackId": "581149580",
+        "appleCollectionId": "581149040",
+        "artistExternalId": "3183954",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/22/58/b4/2258b415-59ba-ab11-07ae-d997f03a61cd/mzaf_7198163391432884322.plus.aac.p.m4a",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_headers_checked"
+        ],
+        "checkedAt": "2026-12-28T15:56:06+00:00",
+        "editorialMembership": {
+          "playlistId": "pl.5f1a74f29d4a406e854f2544319b58aa",
+          "recordingId": "apple_music:581149580",
+          "recordingUrl": "https://music.apple.com/us/album/i-dont-wanna/581149040?i=581149580",
+          "position": 36,
+          "htmlSha256": "2d0056298091bc16ce2e5d584b28ae6d206dd3be032a1492f3f6c92a711bc5b0",
+          "checkedAt": "2026-12-28T15:43:17+00:00"
+        },
+        "providerMetadata": {
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/5f/7e/e4/5f7ee489-785b-200f-c42d-7ea7336ef449/887396742383.jpg/600x600bb.jpg",
+          "originalArtworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/5f/7e/e4/5f7ee489-785b-200f-c42d-7ea7336ef449/887396742383.jpg/100x100bb.jpg",
+          "primaryGenreName": "Punk",
+          "collectionName": "The Best of Sham 69"
+        },
+        "previewCheck": {
+          "method": "HEAD",
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "contentLength": 1083358,
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/22/58/b4/2258b415-59ba-ab11-07ae-d997f03a61cd/mzaf_7198163391432884322.plus.aac.p.m4a",
+          "checkedAt": "2026-12-28T15:56:06+00:00"
+        },
+        "coverCheck": {
+          "method": "HEAD",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "contentLength": 100530,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/5f/7e/e4/5f7ee489-785b-200f-c42d-7ea7336ef449/887396742383.jpg/600x600bb.jpg",
+          "checkedAt": "2026-12-28T15:56:06+00:00"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "punk",
+        "artist": "Cock Sparrer",
+        "song": "Runnin' Riot",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7a/b3/2e/7ab32eae-79b7-ba2a-6aa6-8a68d3275d31/mzaf_16557489149463508561.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2a/d4/08/2ad40855-6a75-88f4-29f3-3aaefeffb88e/192562104880.jpg/600x600bb.jpg",
+        "release_date": "1984-10-08",
+        "duration_sec": "192",
+        "artist_genre": "punk",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/punk-deep-cuts/pl.5f1a74f29d4a406e854f2544319b58aa",
+        "source_url": "https://music.apple.com/us/album/runnin-riot/6802759624?i=6802759626",
+        "recording_id": "apple_music:6802759626",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;editorial_membership_verified;provider_headers_checked;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201",
+        "universe": "rock_metal"
+      },
+      "proof": {
+        "genreBasis": "playlist",
+        "style": "punk",
+        "artist": "Cock Sparrer",
+        "song": "Runnin' Riot",
+        "recordingId": "apple_music:6802759626",
+        "recordingUrl": "https://music.apple.com/us/album/runnin-riot/6802759624?i=6802759626",
+        "evidenceUrl": "https://music.apple.com/us/playlist/punk-deep-cuts/pl.5f1a74f29d4a406e854f2544319b58aa",
+        "provider": "apple_music",
+        "appleTrackId": "6802759626",
+        "appleCollectionId": "6802759624",
+        "artistExternalId": "41731915",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7a/b3/2e/7ab32eae-79b7-ba2a-6aa6-8a68d3275d31/mzaf_16557489149463508561.plus.aac.p.m4a",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_headers_checked"
+        ],
+        "checkedAt": "2026-12-28T15:56:07+00:00",
+        "editorialMembership": {
+          "playlistId": "pl.5f1a74f29d4a406e854f2544319b58aa",
+          "recordingId": "apple_music:6802759626",
+          "recordingUrl": "https://music.apple.com/us/album/runnin-riot/6802759624?i=6802759626",
+          "position": 37,
+          "htmlSha256": "2d0056298091bc16ce2e5d584b28ae6d206dd3be032a1492f3f6c92a711bc5b0",
+          "checkedAt": "2026-12-28T15:43:17+00:00"
+        },
+        "providerMetadata": {
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2a/d4/08/2ad40855-6a75-88f4-29f3-3aaefeffb88e/192562104880.jpg/600x600bb.jpg",
+          "originalArtworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2a/d4/08/2ad40855-6a75-88f4-29f3-3aaefeffb88e/192562104880.jpg/100x100bb.jpg",
+          "primaryGenreName": "Rock",
+          "collectionName": "40 Years"
+        },
+        "previewCheck": {
+          "method": "HEAD",
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "contentLength": 1150947,
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7a/b3/2e/7ab32eae-79b7-ba2a-6aa6-8a68d3275d31/mzaf_16557489149463508561.plus.aac.p.m4a",
+          "checkedAt": "2026-12-28T15:56:07+00:00"
+        },
+        "coverCheck": {
+          "method": "HEAD",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "contentLength": 167492,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2a/d4/08/2ad40855-6a75-88f4-29f3-3aaefeffb88e/192562104880.jpg/600x600bb.jpg",
+          "checkedAt": "2026-12-28T15:56:07+00:00"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "punk",
+        "artist": "The Business",
+        "song": "Harry May",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/74/79/fe/7479fe55-a85a-0b08-021a-888fef005709/mzaf_13203335041898276230.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/fb/a0/fd/fba0fd18-0a77-d066-8125-794b845adba6/191773652562.jpg/600x600bb.jpg",
+        "release_date": "1983-05-01",
+        "duration_sec": "134",
+        "artist_genre": "punk",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/punk-deep-cuts/pl.5f1a74f29d4a406e854f2544319b58aa",
+        "source_url": "https://music.apple.com/us/album/harry-may/1583233409?i=1583233731",
+        "recording_id": "apple_music:1583233731",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;editorial_membership_verified;provider_headers_checked;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201",
+        "universe": "rock_metal"
+      },
+      "proof": {
+        "genreBasis": "playlist",
+        "style": "punk",
+        "artist": "The Business",
+        "song": "Harry May",
+        "recordingId": "apple_music:1583233731",
+        "recordingUrl": "https://music.apple.com/us/album/harry-may/1583233409?i=1583233731",
+        "evidenceUrl": "https://music.apple.com/us/playlist/punk-deep-cuts/pl.5f1a74f29d4a406e854f2544319b58aa",
+        "provider": "apple_music",
+        "appleTrackId": "1583233731",
+        "appleCollectionId": "1583233409",
+        "artistExternalId": "32393318",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/74/79/fe/7479fe55-a85a-0b08-021a-888fef005709/mzaf_13203335041898276230.plus.aac.p.m4a",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_headers_checked"
+        ],
+        "checkedAt": "2026-12-28T15:56:08+00:00",
+        "editorialMembership": {
+          "playlistId": "pl.5f1a74f29d4a406e854f2544319b58aa",
+          "recordingId": "apple_music:1583233731",
+          "recordingUrl": "https://music.apple.com/us/album/harry-may/1583233409?i=1583233731",
+          "position": 46,
+          "htmlSha256": "2d0056298091bc16ce2e5d584b28ae6d206dd3be032a1492f3f6c92a711bc5b0",
+          "checkedAt": "2026-12-28T15:43:17+00:00"
+        },
+        "providerMetadata": {
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/fb/a0/fd/fba0fd18-0a77-d066-8125-794b845adba6/191773652562.jpg/600x600bb.jpg",
+          "originalArtworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/fb/a0/fd/fba0fd18-0a77-d066-8125-794b845adba6/191773652562.jpg/100x100bb.jpg",
+          "primaryGenreName": "Rock",
+          "collectionName": "Suburban Rebels"
+        },
+        "previewCheck": {
+          "method": "HEAD",
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "contentLength": 1103099,
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/74/79/fe/7479fe55-a85a-0b08-021a-888fef005709/mzaf_13203335041898276230.plus.aac.p.m4a",
+          "checkedAt": "2026-12-28T15:56:08+00:00"
+        },
+        "coverCheck": {
+          "method": "HEAD",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "contentLength": 130614,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/fb/a0/fd/fba0fd18-0a77-d066-8125-794b845adba6/191773652562.jpg/600x600bb.jpg",
+          "checkedAt": "2026-12-28T15:56:08+00:00"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "punk",
+        "artist": "X-Ray Spex",
+        "song": "I Am a Poseur",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b0/08/da/b008daa9-4868-4468-42f5-69df0a407e97/mzaf_11084845077660206605.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6a/59/60/6a59603c-2a20-b746-5dae-7f82595c2a48/859753382280.png/600x600bb.jpg",
+        "release_date": "1978-01-01",
+        "duration_sec": "153",
+        "artist_genre": "punk",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/punk-deep-cuts/pl.5f1a74f29d4a406e854f2544319b58aa",
+        "source_url": "https://music.apple.com/us/album/i-am-a-poseur/1760319043?i=1760319233",
+        "recording_id": "apple_music:1760319233",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;editorial_membership_verified;provider_headers_checked;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201",
+        "universe": "rock_metal"
+      },
+      "proof": {
+        "genreBasis": "playlist",
+        "style": "punk",
+        "artist": "X-Ray Spex",
+        "song": "I Am a Poseur",
+        "recordingId": "apple_music:1760319233",
+        "recordingUrl": "https://music.apple.com/us/album/i-am-a-poseur/1760319043?i=1760319233",
+        "evidenceUrl": "https://music.apple.com/us/playlist/punk-deep-cuts/pl.5f1a74f29d4a406e854f2544319b58aa",
+        "provider": "apple_music",
+        "appleTrackId": "1760319233",
+        "appleCollectionId": "1760319043",
+        "artistExternalId": "3184330",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b0/08/da/b008daa9-4868-4468-42f5-69df0a407e97/mzaf_11084845077660206605.plus.aac.p.m4a",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_headers_checked"
+        ],
+        "checkedAt": "2026-12-28T15:56:09+00:00",
+        "editorialMembership": {
+          "playlistId": "pl.5f1a74f29d4a406e854f2544319b58aa",
+          "recordingId": "apple_music:1760319233",
+          "recordingUrl": "https://music.apple.com/us/album/i-am-a-poseur/1760319043?i=1760319233",
+          "position": 48,
+          "htmlSha256": "2d0056298091bc16ce2e5d584b28ae6d206dd3be032a1492f3f6c92a711bc5b0",
+          "checkedAt": "2026-12-28T15:43:17+00:00"
+        },
+        "providerMetadata": {
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6a/59/60/6a59603c-2a20-b746-5dae-7f82595c2a48/859753382280.png/600x600bb.jpg",
+          "originalArtworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6a/59/60/6a59603c-2a20-b746-5dae-7f82595c2a48/859753382280.png/100x100bb.jpg",
+          "primaryGenreName": "Alternative",
+          "collectionName": "Germ Free Adolescents"
+        },
+        "previewCheck": {
+          "method": "HEAD",
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "contentLength": 1121768,
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b0/08/da/b008daa9-4868-4468-42f5-69df0a407e97/mzaf_11084845077660206605.plus.aac.p.m4a",
+          "checkedAt": "2026-12-28T15:56:09+00:00"
+        },
+        "coverCheck": {
+          "method": "HEAD",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "contentLength": 97843,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6a/59/60/6a59603c-2a20-b746-5dae-7f82595c2a48/859753382280.png/600x600bb.jpg",
+          "checkedAt": "2026-12-28T15:56:09+00:00"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "punk",
+        "artist": "The Diodes",
+        "song": "Tennis (Again)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/af/62/f4/af62f433-aaf6-219b-ab04-7dc69dc7477a/mzaf_10657580765914985585.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/bb/7e/28/mzi.hwfckquz.jpg/600x600bb.jpg",
+        "release_date": "1998-11-17",
+        "duration_sec": "199",
+        "artist_genre": "punk",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/punk-deep-cuts/pl.5f1a74f29d4a406e854f2544319b58aa",
+        "source_url": "https://music.apple.com/us/album/tennis-again/353784272?i=353784295",
+        "recording_id": "apple_music:353784295",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;editorial_membership_verified;provider_headers_checked;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201",
+        "universe": "rock_metal"
+      },
+      "proof": {
+        "genreBasis": "playlist",
+        "style": "punk",
+        "artist": "The Diodes",
+        "song": "Tennis (Again)",
+        "recordingId": "apple_music:353784295",
+        "recordingUrl": "https://music.apple.com/us/album/tennis-again/353784272?i=353784295",
+        "evidenceUrl": "https://music.apple.com/us/playlist/punk-deep-cuts/pl.5f1a74f29d4a406e854f2544319b58aa",
+        "provider": "apple_music",
+        "appleTrackId": "353784295",
+        "appleCollectionId": "353784272",
+        "artistExternalId": "14866726",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/af/62/f4/af62f433-aaf6-219b-ab04-7dc69dc7477a/mzaf_10657580765914985585.plus.aac.p.m4a",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_headers_checked"
+        ],
+        "checkedAt": "2026-12-28T15:56:10+00:00",
+        "editorialMembership": {
+          "playlistId": "pl.5f1a74f29d4a406e854f2544319b58aa",
+          "recordingId": "apple_music:353784295",
+          "recordingUrl": "https://music.apple.com/us/album/tennis-again/353784272?i=353784295",
+          "position": 50,
+          "htmlSha256": "2d0056298091bc16ce2e5d584b28ae6d206dd3be032a1492f3f6c92a711bc5b0",
+          "checkedAt": "2026-12-28T15:43:17+00:00"
+        },
+        "providerMetadata": {
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/bb/7e/28/mzi.hwfckquz.jpg/600x600bb.jpg",
+          "originalArtworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music/bb/7e/28/mzi.hwfckquz.jpg/100x100bb.jpg",
+          "primaryGenreName": "Pop",
+          "collectionName": "Tired of Waking Up Tired"
+        },
+        "previewCheck": {
+          "method": "HEAD",
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "contentLength": 986616,
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/af/62/f4/af62f433-aaf6-219b-ab04-7dc69dc7477a/mzaf_10657580765914985585.plus.aac.p.m4a",
+          "checkedAt": "2026-12-28T15:56:10+00:00"
+        },
+        "coverCheck": {
+          "method": "HEAD",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "contentLength": 87839,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/bb/7e/28/mzi.hwfckquz.jpg/600x600bb.jpg",
+          "checkedAt": "2026-12-28T15:56:10+00:00"
+        }
+      }
     }
   ],
   "identityAliases": [],

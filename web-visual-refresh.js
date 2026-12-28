@@ -3,9 +3,9 @@
   const doc = root.document;
   let mounted = false;
   const homeCopy = {
-    pt: { title: ["Dê play no", "inesperado."], active: "Descobrir", hint: "Escolha um estilo ou dê play para descobrir uma faixa.", kicker: n => `${n} estilos para explorar`, quick: "Por onde vamos?", subgenres: n => `${n} estilos`, journal: "Jornal Sonic" },
-    en: { title: ["Find your", "next sound."], active: "Discover", hint: "Choose a style or press play to discover a track.", kicker: n => `${n} styles to explore`, quick: "Where shall we go?", subgenres: n => `${n} styles`, journal: "Sonic Journal" },
-    es: { title: ["Escucha algo", "inesperado."], active: "Descubrir", hint: "Elige un estilo o dale al play para descubrir una pista.", kicker: n => `${n} estilos para explorar`, quick: "¿Por dónde vamos?", subgenres: n => `${n} estilos`, journal: "Diario Sonic" }
+    pt: { title: ["Dê play no", "inesperado."], active: "Descobrir", hint: "Deslize para a direita para curtir ou para a esquerda para passar.", kicker: n => `${n} estilos para explorar`, quick: "Por onde vamos?", subgenres: n => `${n} estilos`, journal: "Jornal Sonic" },
+    en: { title: ["Find your", "next sound."], active: "Discover", hint: "Swipe right to like a track or left to pass.", kicker: n => `${n} styles to explore`, quick: "Where shall we go?", subgenres: n => `${n} styles`, journal: "Sonic Journal" },
+    es: { title: ["Escucha algo", "inesperado."], active: "Descubrir", hint: "Desliza a la derecha para dar me gusta o a la izquierda para pasar.", kicker: n => `${n} estilos para explorar`, quick: "¿Por dónde vamos?", subgenres: n => `${n} estilos`, journal: "Diario Sonic" }
   };
   function enabled() {
     const html = doc?.documentElement;
@@ -20,6 +20,7 @@
     dice: ["M4 6.5 15.5 3a2 2 0 0 1 2.5 1.3l3 11.2a2 2 0 0 1-1.4 2.5L8 21a2 2 0 0 1-2.4-1.4L2.5 9A2 2 0 0 1 4 6.5Z", "M7 9h.25m5.9-1.7h.25m-1.6 4.6h.25M9 16.6h.25m6-1.7h.25"],
     discover: ["M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18Z", "m16 8-2.7 5.3L8 16l2.7-5.3L16 8Z"],
     library: ["M5 4v16M9 4v16M13 5l5-1 3 15-5 1-3-15Z"],
+    tv: ["M2 5h20v13H2ZM9 21h6", "M10 9l5 2.5-5 2.5Z"],
     djs: ["M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18Z", "M12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6ZM6 9l2 1m8 4 2 1"],
     news: ["M5 3h14v18H5zM8 7h8M8 11h3M8 15h8M8 18h8M14 10h2v3h-2z"],
     profile: ["M12 3a4 4 0 1 0 0 8 4 4 0 0 0 0-8ZM4 21v-2a8 8 0 0 1 16 0v2"],
@@ -352,6 +353,18 @@
     const canvas = scale.querySelector("canvas");
     const paths = scale.querySelectorAll("path");
     const head = scale.querySelector("i");
+    const disc = card.querySelector(".studio-disc-light");
+    const point = head.querySelector("b");
+    // Share the trace's samples and scheduling. Only two small composited
+    // layers change, with fast attack and a softer release between peaks.
+    let lastLevel = 0;
+    function illuminate(rms) {
+      const level = Math.round(20 * Math.min(1, Math.sqrt(rms * 1.7)));
+      if (lastLevel === level) return;
+      lastLevel = level;
+      if (disc) disc.style.opacity = String(level / 20);
+      if (point) point.style.transform = "scale(" + (level / 20) + ")";
+    }
     // Keep timing independent of layout. ResizeObserver supplies the current
     // seek width even across rotation, split view and opening the filters.
     let seekWidth = 0;
@@ -445,23 +458,28 @@
         // Bound work to one span per display column. Retain both extrema
         // rather than discarding transients when two samples share a pixel.
         ctx.fillStyle = "#ff9973";
-        let last = samples[from] || 0;
+        let last = samples[from] || 0, power = 0;
         for (let i = 0; i < 544; i += 2) {
           const a = samples[from + i] || 0, b = samples[from + i + 1] || 0;
+          power += a * a + b * b;
           const top = Math.round(82 * Math.max(last, a, b));
           const bottom = Math.round(82 * Math.min(last, a, b));
           ctx.fillRect(i * 2, 86 - top, 4, 4 + top - bottom);
           last = b;
         }
+        illuminate(Math.sqrt(power / 544));
       } else if (wave?.rms) {
         // Highlight the measured level at the actual playhead. Seeking and
         // resuming use the same clock as the audio; there is no beat timer.
         const bin = Math.min(wave.rms.length - 1, Math.floor(position * wave.rms.length));
-        const h = Math.round(80 * wave.rms.charCodeAt(bin) / 255);
+        const rms = wave.rms.charCodeAt(bin) / 255;
+        illuminate(rms);
+        const h = Math.round(80 * rms);
         ctx.fillStyle = "#ff9973";
         if (h) ctx.fillRect(Math.floor(bin / 4) * 8 + 1, 88 - h, 6, 2 * h);
       } else {
         // No access to samples. Show only elapsed time, never fake audio.
+        illuminate(0);
         ctx.fillStyle = "#ff654b";
         ctx.fillRect(0, 85, position * canvas.width, 6);
       }
@@ -476,6 +494,7 @@
     }
 
     function stop() {
+      illuminate(0);
       if (frame) root.cancelAnimationFrame(frame);
       frame = 0;
       lastDraw = 0;
@@ -532,12 +551,18 @@
         visible = entries[entries.length - 1].isIntersecting;
         sync();
       }).observe(scale);
+      // A tall phone can show the waveform with the record already offscreen.
+      // Stop the compositor separately without pausing playback or the clock.
+      const sleeve = card.querySelector(".swipe-hero-art");
+      if (sleeve) new root.IntersectionObserver(entries => {
+        sleeve.classList.toggle("studio-offscreen", !entries[entries.length - 1].isIntersecting);
+      }).observe(sleeve);
     }
     motion.addEventListener?.("change", sync);
     doc.addEventListener("visibilitychange", sync);
     root.addEventListener("pagehide", () => { pageOpen = false; stop(); });
     root.addEventListener("pageshow", () => { pageOpen = true; sync(); });
-    return function update(player, id, prime = false) {
+    return function update(player, id) {
       const src = player?.currentSrc;
       if (media !== player || key !== id || src !== source) {
         stop();
@@ -551,13 +576,6 @@
           for (const path of paths) path.removeAttribute("d");
         }
         scale.style.background = waveRuler;
-      }
-      // Safari has no captureStream. Start just the low-priority transfer
-      // on confirmed playback. readWave waits for motion to end before it
-      // reads the body or decodes it. The pending clock owns the first paint.
-      if (prime) {
-        if (playing()) analyze();
-        return;
       }
       sync();
     };
@@ -576,6 +594,14 @@
     const actions = panel.querySelector(".swipe-hero-actions");
     const like = actions?.querySelector(".swipe-like-count-wrap");
     if (!card || !filters || !next || !preview || !status || !play || !like || studio) return;
+    // Keep keyboard and visual order identical. Daily picks stay available below the deck.
+    const djIntro = doc.getElementById("djIntentPanel");
+    const djQuick = doc.getElementById("djIntentSurpriseBtn");
+    const daily = doc.getElementById("dailyDjPanel");
+    const explore = doc.getElementById("djExploreOtherBtn");
+    if (djQuick) djIntro?.prepend(djQuick);
+    if (daily) doc.getElementById("djDiscoveryResults")?.after(daily);
+    if (explore) explore.hidden = false;
     const tools = doc.createElement("div");
     tools.className = "studio-tools";
     const state = doc.createElement("span");
@@ -605,7 +631,7 @@
     const scale = '<svg viewBox="0 0 544 88" preserveAspectRatio="none" aria-hidden="true"><path stroke="currentColor" stroke-width="2.6"/></svg>';
     wave.innerHTML = '<div class="studio-scale">' + scale + scale +
       '<canvas width="1088" height="176" aria-hidden="true"></canvas>' +
-      '<i></i><input class="studio-seek" type="range" min="0" max="1" step="0.1" value="0" disabled /></div>' +
+      '<i aria-hidden="true"><b></b></i><input class="studio-seek" type="range" min="0" max="1" step="0.1" value="0" disabled /></div>' +
       '<div class="studio-clock" aria-hidden="true"><span>00:00</span><b></b><span>--:--</span></div>';
     const seek = wave.querySelector("input");
     const clock = wave.lastElementChild;
@@ -700,25 +726,10 @@
       const moving = root.studioWaveBusy?.() || card.matches(".is-dragging,.is-returning");
       if (moving) {
         if (!pendingClock) pendingClock = root.requestAnimationFrame(() => { pendingClock = 0; draw(); });
-        if (clockKey === currentKey) {
-          if (event?.type === "playing" && currentKey && event.target.dataset.previewTrackKey === currentKey &&
-              preview.dataset.directAudio === "true" && !event.target.captureStream && !event.target.mozCaptureStream) {
-            // Touch playback follows the glide. Desktop play() runs inside
-            // pointerup, so let Safari present the new sleeve before the
-            // extra media reads and CORS request. Recheck after the yield.
-            if (doc.documentElement.classList.contains("ios-swipe-surface")) {
-              updateWave(event.target, currentKey, true);
-            } else {
-              const owner = event.target, key = currentKey;
-              root.requestAnimationFrame(() => root.setTimeout(() => {
-                if (live && !doc.hidden && key === currentKey && owner === audio() &&
-                    owner.dataset.previewTrackKey === key && preview.dataset.directAudio === "true" &&
-                    !card.matches(".is-dragging,.is-returning")) updateWave(owner, key, true);
-              }, 36));
-            }
-          }
-          return;
-        }
+        // The scheduled draw reads only the final owner once motion ends.
+        // In particular do not start another waveform transfer while a
+        // short-lived card is still entering or the user holds a swipe.
+        if (clockKey === currentKey) return;
       } else if (pendingClock) {
         root.cancelAnimationFrame(pendingClock);
         pendingClock = 0;

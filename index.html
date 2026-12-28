@@ -38,7 +38,8 @@
     <link rel="terms-of-service" href="terms.html" />
     <link rel="preload" href="styles.min.css?v=20261208depth2" as="style" />
     <link rel="preload" href="assets/image-bank/png/logos/sonic-search-logo-horizontal-updated.png?v=20260713fluid1" as="image" type="image/png" />
-    <link rel="preload" href="app.min.js?v=20261228evidence77" as="script" />
+    <link rel="preload" href="startup.js?v=20261228adapt84" as="script" />
+    <link rel="preload" href="app.min.js?v=20261228adapt84" as="script" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="preconnect" href="https://w.soundcloud.com" crossorigin />
@@ -85,13 +86,8 @@
     </style>
     <link rel="stylesheet" href="styles.min.css?v=20261208depth2" />
     <link rel="stylesheet" href="privacy-requests.css?v=20260922privacy1" />
-    <link rel="stylesheet" href="user-profile.css?v=20261105profiles1" media="print" data-deferred-css />
-    <link rel="stylesheet" href="friends.css?v=20261201messages1" media="print" data-deferred-css />
-    <link rel="stylesheet" href="universal-discovery.css?v=20261023recovery1" />
-    <link rel="stylesheet" href="daily-djs.css?v=20260902radarcommerce1" />
-    <link rel="stylesheet" href="daily-radar.css?v=20260917radaricons1" />
-    <link rel="stylesheet" href="weekly-recommends.css?v=20261116weekly4" />
-    <link rel="stylesheet" href="discovery-experience.css?v=20261208depth2" />
+    <link rel="stylesheet" href="profiles.css?v=20261228performance80" media="print" data-deferred-css />
+    <link rel="stylesheet" href="panels.css?v=20261228performance80" />
     <script>
       // Render discovery with system fonts while optional styles arrive.
       // Preserve stylesheet order, including on an immediate cache hit.
@@ -319,9 +315,10 @@
       @keyframes studio-press-turn { to { transform: rotate(1turn); } }
       @keyframes studio-press-wave { from { transform: scaleY(.45); } to { transform: scaleY(1.08); } }
     </style>
-    <link rel="stylesheet" href="web-visual-refresh.css?v=20261221palette61" />
-    <link rel="stylesheet" href="web-swipe.css?v=20261227groove71" />
-    <link rel="stylesheet" href="dj-visual-refresh.css?v=20261220studio53c" />
+    <link rel="stylesheet" href="sonic-tv.css?v=20261228adapt84" />
+    <link rel="stylesheet" href="web-visual-refresh.css?v=20261227install1" />
+    <link rel="stylesheet" href="web-swipe.css?v=20261228discovery79" />
+    <link rel="stylesheet" href="dj-visual-refresh.css?v=20261228discovery79" />
     <link rel="stylesheet" href="news-visual-refresh.css?v=20261220studio53c" />
   </head>
   <body>
@@ -524,7 +521,7 @@
             <span id="betaGateDescThree">DJs, selectors e fãs intensos têm prioridade.</span>
           </p>
           <div id="betaGateMetrics" class="beta-gate-metrics" aria-label="Sinais atuais do produto">
-            <span><strong id="betaCatalogTitlesCount" data-catalog-count="21931">21.931</strong> <span id="betaMetricCatalogTitles">faixas catalogadas</span></span>
+            <span><strong id="betaCatalogTitlesCount" data-catalog-count="22088">22.088</strong> <span id="betaMetricCatalogTitles">faixas catalogadas</span></span>
             <span><strong id="betaCatalogStylesCount" data-catalog-count="229">229</strong> <span id="betaMetricStyles">subgêneros</span></span>
           </div>
           <p id="betaCatalogScope" class="muted">Catálogo desta versão. A confirmação de estilo e áudio varia por faixa.</p>
@@ -726,6 +723,62 @@
           <h1 id="usageGuideTitle">Encontre uma boa faixa em poucos toques</h1>
           <p id="usageGuideDesc">Diga o momento, ouça o preview e deixe cada reação afinar o radar.</p>
         </div>
+
+        <details class="home-screen-guide">
+          <summary>
+            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/>
+            </svg>
+            <span lang="pt">Instalar no celular</span>
+            <span lang="en">Install on your phone</span>
+            <span lang="es">Instalar en tu móvil</span>
+          </summary>
+          <div lang="pt">
+            <h2>iPhone · Safari</h2>
+            <ol>
+              <li>Abra <strong>sonicsearch.app</strong> no Safari e toque em <strong>Compartilhar</strong>.</li>
+              <li>Role até <strong>Adicionar à Tela de Início</strong>.</li>
+              <li>Ative <strong>Abrir como App da Web</strong>, se aparecer, e toque em <strong>Adicionar</strong>.</li>
+            </ol>
+            <h2>Android · Chrome</h2>
+            <ol>
+              <li>Abra <strong>sonicsearch.app</strong> no Chrome e toque em <strong>⋮</strong>.</li>
+              <li>Escolha <strong>Instalar e criar atalho</strong> ou <strong>Adicionar à tela inicial</strong>.</li>
+              <li>Toque em <strong>Instalar</strong> e confirme. Se só houver <strong>Criar atalho</strong>, o ícone abrirá o site no Chrome.</li>
+            </ol>
+            <p>Abra pelo ícone do Sonic Search na tela inicial. Para ouvir as prévias, mantenha a conexão com a internet.</p>
+          </div>
+          <div lang="en">
+            <h2>iPhone · Safari</h2>
+            <ol>
+              <li>Open <strong>sonicsearch.app</strong> in Safari and tap <strong>Share</strong>.</li>
+              <li>Scroll to <strong>Add to Home Screen</strong>.</li>
+              <li>Turn on <strong>Open as Web App</strong> if available, then tap <strong>Add</strong>.</li>
+            </ol>
+            <h2>Android · Chrome</h2>
+            <ol>
+              <li>Open <strong>sonicsearch.app</strong> in Chrome and tap <strong>⋮</strong>.</li>
+              <li>Choose <strong>Install and create shortcut</strong> or <strong>Add to Home screen</strong>.</li>
+              <li>Tap <strong>Install</strong> and confirm. If only <strong>Create shortcut</strong> appears, the icon opens the site in Chrome.</li>
+            </ol>
+            <p>Tap Sonic Search on your home screen. Stay online to hear previews.</p>
+          </div>
+          <div lang="es">
+            <h2>iPhone · Safari</h2>
+            <ol>
+              <li>Abre <strong>sonicsearch.app</strong> en Safari y toca <strong>Compartir</strong>.</li>
+              <li>Busca <strong>Añadir a pantalla de inicio</strong>.</li>
+              <li>Activa <strong>Abrir como app web</strong> si aparece y toca <strong>Añadir</strong>.</li>
+            </ol>
+            <h2>Android · Chrome</h2>
+            <ol>
+              <li>Abre <strong>sonicsearch.app</strong> en Chrome y toca <strong>⋮</strong>.</li>
+              <li>Elige <strong>Instalar y crear acceso directo</strong> o <strong>Añadir a pantalla de inicio</strong>.</li>
+              <li>Toca <strong>Instalar</strong> y confirma. Si solo aparece <strong>Crear acceso directo</strong>, el icono abrirá el sitio en Chrome.</li>
+            </ol>
+            <p>Abre Sonic Search desde la pantalla de inicio. Necesitas conexión a internet para escuchar las muestras.</p>
+          </div>
+        </details>
 
         <div class="usage-guide-grid" aria-label="Dicas para descobrir faixas no Sonic Search">
           <article class="usage-guide-item">
@@ -983,6 +1036,7 @@
         <button class="app-tab-btn active" type="button" data-app-tab-target="discover" data-primary-app-tab aria-pressed="true" aria-current="page">Descobrir</button>
         <button class="app-tab-btn" type="button" data-app-tab-target="library" data-primary-app-tab aria-pressed="false">Biblioteca</button>
         <button class="app-tab-btn" type="button" data-app-tab-target="djs" data-primary-app-tab aria-pressed="false">DJs</button>
+        <button class="app-tab-btn" type="button" data-app-tab-target="tv" data-primary-app-tab aria-label="Sonic Search TV" title="Sonic Search TV" aria-pressed="false">TV</button>
         <button class="app-tab-btn" type="button" data-app-tab-target="news" data-primary-app-tab aria-pressed="false">Jornal</button>
         <button class="app-tab-btn hidden" type="button" data-app-tab-target="friends" aria-pressed="false" hidden>Amigos</button>
         <button class="app-tab-btn" type="button" data-app-tab-target="profile" data-primary-app-tab aria-pressed="false">Perfil</button>
@@ -1617,6 +1671,8 @@
             <div class="swipe-hero-art" aria-hidden="true">
               <span class="swipe-stamp swipe-stamp-like">Curti</span>
               <span class="swipe-stamp swipe-stamp-pass">Não curti</span>
+              <canvas id="studioSleeveLight" width="3" height="3" hidden></canvas>
+              <span class="studio-disc-light"></span>
               <canvas id="studioVinylReflection" width="6" height="12" hidden></canvas>
               <img id="topSwipeImage" class="swipe-hero-image hidden" alt="" loading="lazy" />
               <span id="topSwipeFallback" class="swipe-hero-fallback">SS</span>
@@ -1821,6 +1877,53 @@
 
       <section id="weeklyRecommendsPanel" class="panel app-tab-panel" data-app-tab="recommends" aria-labelledby="weeklyRecommendsTitle" aria-hidden="true" hidden></section>
 
+      <section id="sonicTvPanel" class="panel app-tab-panel" data-app-tab="tv" aria-labelledby="tvTitle" aria-hidden="true">
+        <header class="tv-heading">
+          <h2 id="tvTitle">Sonic Search <b>TV</b></h2>
+          <small id="tvPeriod"></small>
+        </header>
+        <div class="tv-layout">
+          <div class="tv-main">
+            <div class="tv-screen">
+              <div id="tvFrame"></div>
+              <button id="tvCover" type="button" aria-label="Assistir ao set no player do YouTube">
+                <img id="tvArt" alt="" decoding="async">
+                <span aria-hidden="true"><svg width="23" height="23" viewBox="0 0 24 24" fill="currentColor"><path d="M6 3v18l15-9z"/></svg></span>
+              </button>
+            </div>
+            <div class="tv-controls">
+              <span id="tvTheme"></span>
+              <button type="button" id="tvNext">Próximo set <svg width="16" height="16" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M3 3v14l11-7ZM15 3h2v14h-2z"/></svg></button>
+            </div>
+            <h3 id="tvName"></h3>
+            <a id="tvLink" target="_blank" rel="noopener"></a>
+            <div class="tv-message">
+              <span id="tvStatus" role="status" aria-live="polite" aria-atomic="true"></span>
+              <button type="button" id="tvResume" hidden>Reproduzir</button>
+            </div>
+          </div>
+          <div class="tv-side">
+            <div class="tv-line"><h3>A seguir</h3><span id="tvCount"></span></div>
+            <ol id="tvQueue"></ol>
+            <details id="tvSchedule">
+              <summary>Programação da semana</summary>
+              <div id="tvDays" role="group" aria-label="Dia da semana"></div>
+              <div id="tvBands"></div>
+              <p>Por período local. A seleção muda na troca de set e pode variar conforme os vídeos restantes.</p>
+            </details>
+            <details id="tvPast">
+              <summary>Já tocou <span id="tvPastCount"></span></summary>
+              <div id="tvRanges" role="group" aria-label="Período do histórico">
+                <button type="button" aria-pressed="true">Hoje</button>
+                <button type="button" aria-pressed="false">Esta semana</button>
+              </div>
+              <ol id="tvHistory"></ol>
+              <p>Reproduções iniciadas na TV neste navegador. A semana começa na segunda.</p>
+            </details>
+            <p id="tvStorage" role="status"></p>
+          </div>
+        </div>
+      </section>
       <section id="djDiscoveryPanel" class="panel dj-discovery-panel app-tab-panel" data-app-tab="djs" aria-labelledby="djDiscoveryTitle">
         <div class="section-head dj-discovery-head">
           <div>
@@ -1885,6 +1988,7 @@
               <strong id="djActiveChoiceLabel">Me surpreenda</strong>
               <small id="djActiveChoiceHint" class="muted" hidden></small>
             </div>
+            <button id="djExploreOtherBtn" type="button" hidden>Outro gênero</button>
             <button id="djChangeIntentBtn" type="button">Trocar estilo</button>
           </div>
 
@@ -1920,7 +2024,7 @@
           </div>
 
           <div class="dj-discovery-grid">
-            <section class="dj-preview-panel" aria-labelledby="djPreviewTitle">
+            <section id="djPreviewPanel" class="dj-preview-panel" aria-labelledby="djPreviewTitle">
               <div class="dj-preview-head">
                 <div>
                   <p id="djPreviewKicker" class="section-kicker">Preview do set</p>
@@ -1944,6 +2048,13 @@
                   <small id="djPreviewRecoveryHint">Você pode tentar novamente ou abrir o set na plataforma.</small>
                 </div>
               </div>
+              <div id="djPreviewSwipe" class="dj-swipe-gesture-hint" aria-hidden="true">
+                <span class="swipe-stamp swipe-stamp-like">Curti</span>
+                <span class="swipe-stamp swipe-stamp-pass">Não curti</span>
+                <span id="djPreviewPass">← Passar</span>
+                <strong id="djPreviewDrag">Arraste aqui</strong>
+                <span id="djPreviewLike">Curtir →</span>
+              </div>
               <button type="button" data-open-discussion="dj-video" class="secondary">Comentários e curtidas do vídeo</button>
               <p id="djPreviewMeta" class="muted dj-preview-meta">O player aparece quando uma carta de DJ estiver ativa.</p>
             </section>
@@ -1959,6 +2070,25 @@
                 <p id="djSwipeKicker" class="swipe-kicker">Set recomendado</p>
                 <h4 id="djSwipeName">Abra um DJ</h4>
                 <p id="djSwipeMeta" class="muted">Seletores com set público, separados do catálogo de produtores.</p>
+                <svg class="dj-contours" aria-hidden="true" viewBox="0 -80 520 220" preserveAspectRatio="none" fill="none">
+                  <defs>
+                    <linearGradient id="djWaveInk" x1="0%" x2="100%">
+                      <stop stop-color="#ff6849" stop-opacity=".12"/>
+                      <stop offset=".38" stop-color="#ff6748"/>
+                      <stop offset=".73" stop-color="#ffb594"/>
+                      <stop offset="1" stop-color="#ff5435"/>
+                    </linearGradient>
+                  </defs>
+                  <path id="djContourPath" stroke="url(#djWaveInk)" stroke-width="1.2"/>
+                </svg>
+                <a id="djSwipeSourceLink" class="dj-source-link" href="#" target="_blank" rel="noopener noreferrer">Abrir set</a>
+              </article>
+              <div class="swipe-actions dj-swipe-actions">
+                <button id="djSwipePassBtn" class="swipe-action-btn pass" type="button" disabled>Passo</button>
+                <button id="djSwipeLikeBtn" class="swipe-action-btn like" type="button" disabled>Curti</button>
+              </div>
+              <details id="djSetInfo">
+                <summary id="djSetInfoLabel">Sobre o set</summary>
                 <div id="djSwipeContext" class="dj-context-list hidden" aria-label="Contexto do set recomendado"></div>
                 <div id="djSwipeBadges" class="swipe-status-badges" aria-label="Sinais do DJ"></div>
                 <p id="djSwipeReason" class="swipe-card-reason hidden"></p>
@@ -1967,13 +2097,8 @@
                   <span id="djSwipeSetChip">Set</span>
                   <span id="djSwipeSourceChip">Fonte</span>
                 </div>
-                <a id="djSwipeSourceLink" class="dj-source-link" href="#" target="_blank" rel="noopener noreferrer">Abrir set</a>
-              </article>
-              <div class="swipe-actions dj-swipe-actions">
-                <button id="djSwipePassBtn" class="swipe-action-btn pass" type="button" disabled>Passo</button>
-                <button id="djSwipeLikeBtn" class="swipe-action-btn like" type="button" disabled>Curti</button>
-              </div>
-              <p id="djSwipeStatus" class="muted swipe-hint">Curadoria por set público, separando DJs/selectors do catálogo de produtores.</p>
+              </details>
+              <p id="djSwipeStatus" role="status" class="muted swipe-hint">Curadoria por set público, separando DJs/selectors do catálogo de produtores.</p>
             </div>
           </div>
           <div class="dj-radar-strip" aria-label="Resumo da curadoria de DJs">
@@ -3841,10 +3966,7 @@
       })();
     </script>
     <script async src="https://w.soundcloud.com/player/api.js"></script>
-    <script defer src="universal-music.js?v=20261207rock2"></script>
-    <script defer src="universal-listening.js?v=20261023recovery1"></script>
-    <script defer src="universal-discovery.js?v=20261023recovery1"></script>
-    <script defer src="universal-discovery-ui.js?v=20261023recovery1"></script>
+    <script defer src="startup.js?v=20261228adapt84"></script>
     <dialog id="socialDiscussionDialog" class="social-discussion-dialog" aria-labelledby="socialCommentsTitle">
         <article id="socialCommentsCard" class="result-card social-comments-card hidden" aria-labelledby="socialCommentsTitle">
           <div class="social-discussion-toolbar">
@@ -3886,21 +4008,12 @@
           <div id="socialCommentsList" class="social-comments-list"></div>
         </article>
     </dialog>
-    <script defer src="user-profile.js?v=20261109weekly3"></script>
-    <script defer src="privacy-requests.js?v=20260922privacy1"></script>
-    <script defer src="web-genres.js?v=20261227scenes70"></script>
-    <script defer src="catalog-runtime.min.js?v=20261228evidence77"></script>
-    <script defer src="daily-djs.js?v=20260911sonicstart1"></script>
-    <script defer src="daily-djs-ui.js?v=20260911sonicstart1"></script>
-    <script defer src="daily-radar.js?v=20260911sonicstart1"></script>
-    <script defer src="daily-radar-ui.js?v=20260917radaricons1"></script>
-    <script defer src="friend-messages.js?v=20261207review1"></script>
-    <script defer src="friends.js?v=20261201messages1"></script>
-    <script defer src="weekly-recommends.js?v=20261116weekly4"></script>
-    <script defer src="web-style-art.js?v=20261227scenes70"></script>
-    <script defer src="web-visual-refresh.js?v=20261226sound67"></script>
+    <script defer src="web-visual-refresh.js?v=20261228adapt84"></script>
     <script defer src="web-style-picker.js?v=20261220fluid54"></script>
     <script defer src="discovery-experience.js?v=20261209mobile4"></script>
-    <script defer src="app.min.js?v=20261228evidence77"></script>
+    <script defer src="sonic-tv-list.js?v=20261228adapt84"></script>
+    <script defer src="sonic-tv-program.js?v=20261228adapt84"></script>
+    <script defer src="sonic-tv.js?v=20261228adapt84"></script>
+    <script defer src="app.min.js?v=20261228adapt84"></script>
   </body>
 </html>

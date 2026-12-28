@@ -2854,6 +2854,558 @@
           "seconds": 3.156024553662842
         }
       }
+    },
+    {
+      "row": {
+        "style": "classic_rock",
+        "artist": "Pink Floyd",
+        "song": "Set the Controls for the Heart of the Sun",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/01/9a/4d/019a4dc9-9302-9b0a-7a2d-3f997b6f46d5/mzaf_14093467796973997824.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f0/2c/b0/f02cb0ae-8373-e540-c961-14aa289d6e71/886445635881.jpg/600x600bb.jpg",
+        "release_date": "1968-06-29",
+        "duration_sec": "328",
+        "artist_genre": "classic_rock",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/classic-rock-deep-cuts/pl.5f3e1fe727d34739a6db6de6133b4f39",
+        "source_url": "https://music.apple.com/us/album/set-the-controls-for-the-heart-of-the-sun/1065974579?i=1065974582",
+        "recording_id": "apple_music:1065974582",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;editorial_membership_verified;provider_headers_checked;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201",
+        "universe": "rock_metal"
+      },
+      "proof": {
+        "genreBasis": "playlist",
+        "style": "classic_rock",
+        "artist": "Pink Floyd",
+        "song": "Set the Controls for the Heart of the Sun",
+        "recordingId": "apple_music:1065974582",
+        "recordingUrl": "https://music.apple.com/us/album/set-the-controls-for-the-heart-of-the-sun/1065974579?i=1065974582",
+        "evidenceUrl": "https://music.apple.com/us/playlist/classic-rock-deep-cuts/pl.5f3e1fe727d34739a6db6de6133b4f39",
+        "provider": "apple_music",
+        "appleTrackId": "1065974582",
+        "appleCollectionId": "1065974579",
+        "artistExternalId": "487143",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/01/9a/4d/019a4dc9-9302-9b0a-7a2d-3f997b6f46d5/mzaf_14093467796973997824.plus.aac.p.m4a",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_headers_checked"
+        ],
+        "checkedAt": "2026-12-28T15:56:17+00:00",
+        "editorialMembership": {
+          "playlistId": "pl.5f3e1fe727d34739a6db6de6133b4f39",
+          "recordingId": "apple_music:1065974582",
+          "recordingUrl": "https://music.apple.com/us/album/set-the-controls-for-the-heart-of-the-sun/1065974579?i=1065974582",
+          "position": 13,
+          "htmlSha256": "1881cd04fe31f381a0e655a907c198bd88aed92aaa20381d74028e99b61db260",
+          "checkedAt": "2026-12-28T15:43:06+00:00"
+        },
+        "providerMetadata": {
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f0/2c/b0/f02cb0ae-8373-e540-c961-14aa289d6e71/886445635881.jpg/600x600bb.jpg",
+          "originalArtworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f0/2c/b0/f02cb0ae-8373-e540-c961-14aa289d6e71/886445635881.jpg/100x100bb.jpg",
+          "primaryGenreName": "Rock",
+          "collectionName": "A Saucerful of Secrets"
+        },
+        "previewCheck": {
+          "method": "HEAD",
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "contentLength": 1081044,
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/01/9a/4d/019a4dc9-9302-9b0a-7a2d-3f997b6f46d5/mzaf_14093467796973997824.plus.aac.p.m4a",
+          "checkedAt": "2026-12-28T15:56:17+00:00"
+        },
+        "coverCheck": {
+          "method": "HEAD",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "contentLength": 201121,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f0/2c/b0/f02cb0ae-8373-e540-c961-14aa289d6e71/886445635881.jpg/600x600bb.jpg",
+          "checkedAt": "2026-12-28T15:56:17+00:00"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "classic_rock",
+        "artist": "Jimi Hendrix",
+        "song": "Dolly Dagger",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/75/d2/08/75d20871-758c-3955-76c7-3b08e724c798/mzaf_16876243336868994077.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/04/85/97/0485973d-6920-b651-f20d-5393755a6665/mzi.uexbwasy.jpg/600x600bb.jpg",
+        "release_date": "1971-10-09",
+        "duration_sec": "284",
+        "artist_genre": "classic_rock",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/classic-rock-deep-cuts/pl.5f3e1fe727d34739a6db6de6133b4f39",
+        "source_url": "https://music.apple.com/us/album/dolly-dagger/344803075?i=344803507",
+        "recording_id": "apple_music:344803507",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;editorial_membership_verified;provider_headers_checked;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201",
+        "universe": "rock_metal"
+      },
+      "proof": {
+        "genreBasis": "playlist",
+        "style": "classic_rock",
+        "artist": "Jimi Hendrix",
+        "song": "Dolly Dagger",
+        "recordingId": "apple_music:344803507",
+        "recordingUrl": "https://music.apple.com/us/album/dolly-dagger/344803075?i=344803507",
+        "evidenceUrl": "https://music.apple.com/us/playlist/classic-rock-deep-cuts/pl.5f3e1fe727d34739a6db6de6133b4f39",
+        "provider": "apple_music",
+        "appleTrackId": "344803507",
+        "appleCollectionId": "344803075",
+        "artistExternalId": "62852",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/75/d2/08/75d20871-758c-3955-76c7-3b08e724c798/mzaf_16876243336868994077.plus.aac.p.m4a",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_headers_checked"
+        ],
+        "checkedAt": "2026-12-28T15:56:18+00:00",
+        "editorialMembership": {
+          "playlistId": "pl.5f3e1fe727d34739a6db6de6133b4f39",
+          "recordingId": "apple_music:344803507",
+          "recordingUrl": "https://music.apple.com/us/album/dolly-dagger/344803075?i=344803507",
+          "position": 15,
+          "htmlSha256": "1881cd04fe31f381a0e655a907c198bd88aed92aaa20381d74028e99b61db260",
+          "checkedAt": "2026-12-28T15:43:06+00:00"
+        },
+        "providerMetadata": {
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/04/85/97/0485973d-6920-b651-f20d-5393755a6665/mzi.uexbwasy.jpg/600x600bb.jpg",
+          "originalArtworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/04/85/97/0485973d-6920-b651-f20d-5393755a6665/mzi.uexbwasy.jpg/100x100bb.jpg",
+          "primaryGenreName": "Rock",
+          "collectionName": "Voodoo Child: The Jimi Hendrix Collection"
+        },
+        "previewCheck": {
+          "method": "HEAD",
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "contentLength": 1087178,
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/75/d2/08/75d20871-758c-3955-76c7-3b08e724c798/mzaf_16876243336868994077.plus.aac.p.m4a",
+          "checkedAt": "2026-12-28T15:56:18+00:00"
+        },
+        "coverCheck": {
+          "method": "HEAD",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "contentLength": 57207,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/04/85/97/0485973d-6920-b651-f20d-5393755a6665/mzi.uexbwasy.jpg/600x600bb.jpg",
+          "checkedAt": "2026-12-28T15:56:18+00:00"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "classic_rock",
+        "artist": "Derek & The Dominos",
+        "song": "Little Wing",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/88/56/42/885642c5-b207-09bb-0962-2d7fee12b5d5/mzaf_14243149580223831944.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/ea/98/9e/ea989e72-4a2c-3d64-2e77-b2f4f72dc925/00600753330449.rgb.jpg/600x600bb.jpg",
+        "release_date": "1970-11-09",
+        "duration_sec": "333",
+        "artist_genre": "classic_rock",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/classic-rock-deep-cuts/pl.5f3e1fe727d34739a6db6de6133b4f39",
+        "source_url": "https://music.apple.com/us/album/little-wing/1422651922?i=1422652311",
+        "recording_id": "apple_music:1422652311",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;editorial_membership_verified;provider_headers_checked;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201",
+        "universe": "rock_metal"
+      },
+      "proof": {
+        "genreBasis": "playlist",
+        "style": "classic_rock",
+        "artist": "Derek & The Dominos",
+        "song": "Little Wing",
+        "recordingId": "apple_music:1422652311",
+        "recordingUrl": "https://music.apple.com/us/album/little-wing/1422651922?i=1422652311",
+        "evidenceUrl": "https://music.apple.com/us/playlist/classic-rock-deep-cuts/pl.5f3e1fe727d34739a6db6de6133b4f39",
+        "provider": "apple_music",
+        "appleTrackId": "1422652311",
+        "appleCollectionId": "1422651922",
+        "artistExternalId": "13632150",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/88/56/42/885642c5-b207-09bb-0962-2d7fee12b5d5/mzaf_14243149580223831944.plus.aac.p.m4a",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_headers_checked"
+        ],
+        "checkedAt": "2026-12-28T15:56:19+00:00",
+        "editorialMembership": {
+          "playlistId": "pl.5f3e1fe727d34739a6db6de6133b4f39",
+          "recordingId": "apple_music:1422652311",
+          "recordingUrl": "https://music.apple.com/us/album/little-wing/1422651922?i=1422652311",
+          "position": 23,
+          "htmlSha256": "1881cd04fe31f381a0e655a907c198bd88aed92aaa20381d74028e99b61db260",
+          "checkedAt": "2026-12-28T15:43:06+00:00"
+        },
+        "providerMetadata": {
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/ea/98/9e/ea989e72-4a2c-3d64-2e77-b2f4f72dc925/00600753330449.rgb.jpg/600x600bb.jpg",
+          "originalArtworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/ea/98/9e/ea989e72-4a2c-3d64-2e77-b2f4f72dc925/00600753330449.rgb.jpg/100x100bb.jpg",
+          "primaryGenreName": "Rock",
+          "collectionName": "Layla and Other Assorted Love Songs (40th Anniversary) [Super Deluxe]"
+        },
+        "previewCheck": {
+          "method": "HEAD",
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "contentLength": 1087908,
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/88/56/42/885642c5-b207-09bb-0962-2d7fee12b5d5/mzaf_14243149580223831944.plus.aac.p.m4a",
+          "checkedAt": "2026-12-28T15:56:19+00:00"
+        },
+        "coverCheck": {
+          "method": "HEAD",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "contentLength": 124450,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/ea/98/9e/ea989e72-4a2c-3d64-2e77-b2f4f72dc925/00600753330449.rgb.jpg/600x600bb.jpg",
+          "checkedAt": "2026-12-28T15:56:19+00:00"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "classic_rock",
+        "artist": "Deep Purple",
+        "song": "Black Night (Single Version)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3a/9a/b1/3a9ab103-cba9-be17-7f0b-43ed20388dd7/mzaf_12363887230533701887.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/7c/4a/f5/7c4af5fe-6de1-8f9a-47e8-bd252d216859/mzi.pvyvgsde.jpg/600x600bb.jpg",
+        "release_date": "1970-06-03",
+        "duration_sec": "207",
+        "artist_genre": "classic_rock",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/classic-rock-deep-cuts/pl.5f3e1fe727d34739a6db6de6133b4f39",
+        "source_url": "https://music.apple.com/us/album/black-night-single-version/419655190?i=419655196",
+        "recording_id": "apple_music:419655196",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;editorial_membership_verified;provider_headers_checked;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201",
+        "universe": "rock_metal"
+      },
+      "proof": {
+        "genreBasis": "playlist",
+        "style": "classic_rock",
+        "artist": "Deep Purple",
+        "song": "Black Night (Single Version)",
+        "recordingId": "apple_music:419655196",
+        "recordingUrl": "https://music.apple.com/us/album/black-night-single-version/419655190?i=419655196",
+        "evidenceUrl": "https://music.apple.com/us/playlist/classic-rock-deep-cuts/pl.5f3e1fe727d34739a6db6de6133b4f39",
+        "provider": "apple_music",
+        "appleTrackId": "419655196",
+        "appleCollectionId": "419655190",
+        "artistExternalId": "135532",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3a/9a/b1/3a9ab103-cba9-be17-7f0b-43ed20388dd7/mzaf_12363887230533701887.plus.aac.p.m4a",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_headers_checked"
+        ],
+        "checkedAt": "2026-12-28T15:56:20+00:00",
+        "editorialMembership": {
+          "playlistId": "pl.5f3e1fe727d34739a6db6de6133b4f39",
+          "recordingId": "apple_music:419655196",
+          "recordingUrl": "https://music.apple.com/us/album/black-night-single-version/419655190?i=419655196",
+          "position": 25,
+          "htmlSha256": "1881cd04fe31f381a0e655a907c198bd88aed92aaa20381d74028e99b61db260",
+          "checkedAt": "2026-12-28T15:43:06+00:00"
+        },
+        "providerMetadata": {
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/7c/4a/f5/7c4af5fe-6de1-8f9a-47e8-bd252d216859/mzi.pvyvgsde.jpg/600x600bb.jpg",
+          "originalArtworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/7c/4a/f5/7c4af5fe-6de1-8f9a-47e8-bd252d216859/mzi.pvyvgsde.jpg/100x100bb.jpg",
+          "primaryGenreName": "Hard Rock",
+          "collectionName": "Deepest Purple: The Very Best of Deep Purple (30th Anniversary Edition)"
+        },
+        "previewCheck": {
+          "method": "HEAD",
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "contentLength": 1106107,
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3a/9a/b1/3a9ab103-cba9-be17-7f0b-43ed20388dd7/mzaf_12363887230533701887.plus.aac.p.m4a",
+          "checkedAt": "2026-12-28T15:56:20+00:00"
+        },
+        "coverCheck": {
+          "method": "HEAD",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "contentLength": 121907,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/7c/4a/f5/7c4af5fe-6de1-8f9a-47e8-bd252d216859/mzi.pvyvgsde.jpg/600x600bb.jpg",
+          "checkedAt": "2026-12-28T15:56:20+00:00"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "classic_rock",
+        "artist": "Buffalo Springfield",
+        "song": "Mr. Soul",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/43/4e/fa/434efa9c-0c62-90a4-7eb0-0816bb70734c/mzaf_11083631346465210183.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/7f/fa/96/mzi.jdzrszgw.jpg/600x600bb.jpg",
+        "release_date": "1967-10-30",
+        "duration_sec": "172",
+        "artist_genre": "classic_rock",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/classic-rock-deep-cuts/pl.5f3e1fe727d34739a6db6de6133b4f39",
+        "source_url": "https://music.apple.com/us/album/mr-soul/384584309?i=384584312",
+        "recording_id": "apple_music:384584312",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;editorial_membership_verified;provider_headers_checked;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201",
+        "universe": "rock_metal"
+      },
+      "proof": {
+        "genreBasis": "playlist",
+        "style": "classic_rock",
+        "artist": "Buffalo Springfield",
+        "song": "Mr. Soul",
+        "recordingId": "apple_music:384584312",
+        "recordingUrl": "https://music.apple.com/us/album/mr-soul/384584309?i=384584312",
+        "evidenceUrl": "https://music.apple.com/us/playlist/classic-rock-deep-cuts/pl.5f3e1fe727d34739a6db6de6133b4f39",
+        "provider": "apple_music",
+        "appleTrackId": "384584312",
+        "appleCollectionId": "384584309",
+        "artistExternalId": "612440",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/43/4e/fa/434efa9c-0c62-90a4-7eb0-0816bb70734c/mzaf_11083631346465210183.plus.aac.p.m4a",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_headers_checked"
+        ],
+        "checkedAt": "2026-12-28T15:56:21+00:00",
+        "editorialMembership": {
+          "playlistId": "pl.5f3e1fe727d34739a6db6de6133b4f39",
+          "recordingId": "apple_music:384584312",
+          "recordingUrl": "https://music.apple.com/us/album/mr-soul/384584309?i=384584312",
+          "position": 29,
+          "htmlSha256": "1881cd04fe31f381a0e655a907c198bd88aed92aaa20381d74028e99b61db260",
+          "checkedAt": "2026-12-28T15:43:06+00:00"
+        },
+        "providerMetadata": {
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/7f/fa/96/mzi.jdzrszgw.jpg/600x600bb.jpg",
+          "originalArtworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music/7f/fa/96/mzi.jdzrszgw.jpg/100x100bb.jpg",
+          "primaryGenreName": "Rock",
+          "collectionName": "Buffalo Springfield Again"
+        },
+        "previewCheck": {
+          "method": "HEAD",
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "contentLength": 1070949,
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/43/4e/fa/434efa9c-0c62-90a4-7eb0-0816bb70734c/mzaf_11083631346465210183.plus.aac.p.m4a",
+          "checkedAt": "2026-12-28T15:56:21+00:00"
+        },
+        "coverCheck": {
+          "method": "HEAD",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "contentLength": 145998,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/7f/fa/96/mzi.jdzrszgw.jpg/600x600bb.jpg",
+          "checkedAt": "2026-12-28T15:56:21+00:00"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "classic_rock",
+        "artist": "Cream",
+        "song": "Those Were the Days",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f1/31/ef/f131efb6-6f6d-a5a5-a2bc-7bc7232ad7fb/mzaf_13641931532541309237.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/3b/00/c3/3b00c3be-7a86-2dfc-4450-b64df12bcab1/00731452375223.rgb.jpg/600x600bb.jpg",
+        "release_date": "1968-06-01",
+        "duration_sec": "174",
+        "artist_genre": "classic_rock",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/classic-rock-deep-cuts/pl.5f3e1fe727d34739a6db6de6133b4f39",
+        "source_url": "https://music.apple.com/us/album/those-were-the-days/1440920886?i=1440921652",
+        "recording_id": "apple_music:1440921652",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;editorial_membership_verified;provider_headers_checked;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201",
+        "universe": "rock_metal"
+      },
+      "proof": {
+        "genreBasis": "playlist",
+        "style": "classic_rock",
+        "artist": "Cream",
+        "song": "Those Were the Days",
+        "recordingId": "apple_music:1440921652",
+        "recordingUrl": "https://music.apple.com/us/album/those-were-the-days/1440920886?i=1440921652",
+        "evidenceUrl": "https://music.apple.com/us/playlist/classic-rock-deep-cuts/pl.5f3e1fe727d34739a6db6de6133b4f39",
+        "provider": "apple_music",
+        "appleTrackId": "1440921652",
+        "appleCollectionId": "1440920886",
+        "artistExternalId": "120593",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f1/31/ef/f131efb6-6f6d-a5a5-a2bc-7bc7232ad7fb/mzaf_13641931532541309237.plus.aac.p.m4a",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_headers_checked"
+        ],
+        "checkedAt": "2026-12-28T15:56:23+00:00",
+        "editorialMembership": {
+          "playlistId": "pl.5f3e1fe727d34739a6db6de6133b4f39",
+          "recordingId": "apple_music:1440921652",
+          "recordingUrl": "https://music.apple.com/us/album/those-were-the-days/1440920886?i=1440921652",
+          "position": 30,
+          "htmlSha256": "1881cd04fe31f381a0e655a907c198bd88aed92aaa20381d74028e99b61db260",
+          "checkedAt": "2026-12-28T15:43:06+00:00"
+        },
+        "providerMetadata": {
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/3b/00/c3/3b00c3be-7a86-2dfc-4450-b64df12bcab1/00731452375223.rgb.jpg/600x600bb.jpg",
+          "originalArtworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/3b/00/c3/3b00c3be-7a86-2dfc-4450-b64df12bcab1/00731452375223.rgb.jpg/100x100bb.jpg",
+          "primaryGenreName": "Rock",
+          "collectionName": "The Very Best of Cream"
+        },
+        "previewCheck": {
+          "method": "HEAD",
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "contentLength": 1030735,
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f1/31/ef/f131efb6-6f6d-a5a5-a2bc-7bc7232ad7fb/mzaf_13641931532541309237.plus.aac.p.m4a",
+          "checkedAt": "2026-12-28T15:56:22+00:00"
+        },
+        "coverCheck": {
+          "method": "HEAD",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "contentLength": 91722,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/3b/00/c3/3b00c3be-7a86-2dfc-4450-b64df12bcab1/00731452375223.rgb.jpg/600x600bb.jpg",
+          "checkedAt": "2026-12-28T15:56:23+00:00"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "classic_rock",
+        "artist": "Steppenwolf",
+        "song": "The Pusher",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ad/ee/a9/adeea921-7869-4af5-0949-a9b447ee5e89/mzaf_5631536773141152738.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ec/b2/63/ecb263f0-55dd-6430-a916-f8c6d14430a6/00602537845194.rgb.jpg/600x600bb.jpg",
+        "release_date": "1968-01-01",
+        "duration_sec": "350",
+        "artist_genre": "classic_rock",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/classic-rock-deep-cuts/pl.5f3e1fe727d34739a6db6de6133b4f39",
+        "source_url": "https://music.apple.com/us/album/the-pusher/1440859623?i=1440860186",
+        "recording_id": "apple_music:1440860186",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;editorial_membership_verified;provider_headers_checked;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201",
+        "universe": "rock_metal"
+      },
+      "proof": {
+        "genreBasis": "playlist",
+        "style": "classic_rock",
+        "artist": "Steppenwolf",
+        "song": "The Pusher",
+        "recordingId": "apple_music:1440860186",
+        "recordingUrl": "https://music.apple.com/us/album/the-pusher/1440859623?i=1440860186",
+        "evidenceUrl": "https://music.apple.com/us/playlist/classic-rock-deep-cuts/pl.5f3e1fe727d34739a6db6de6133b4f39",
+        "provider": "apple_music",
+        "appleTrackId": "1440860186",
+        "appleCollectionId": "1440859623",
+        "artistExternalId": "33600",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ad/ee/a9/adeea921-7869-4af5-0949-a9b447ee5e89/mzaf_5631536773141152738.plus.aac.p.m4a",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_headers_checked"
+        ],
+        "checkedAt": "2026-12-28T15:56:24+00:00",
+        "editorialMembership": {
+          "playlistId": "pl.5f3e1fe727d34739a6db6de6133b4f39",
+          "recordingId": "apple_music:1440860186",
+          "recordingUrl": "https://music.apple.com/us/album/the-pusher/1440859623?i=1440860186",
+          "position": 35,
+          "htmlSha256": "1881cd04fe31f381a0e655a907c198bd88aed92aaa20381d74028e99b61db260",
+          "checkedAt": "2026-12-28T15:43:06+00:00"
+        },
+        "providerMetadata": {
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ec/b2/63/ecb263f0-55dd-6430-a916-f8c6d14430a6/00602537845194.rgb.jpg/600x600bb.jpg",
+          "originalArtworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ec/b2/63/ecb263f0-55dd-6430-a916-f8c6d14430a6/00602537845194.rgb.jpg/100x100bb.jpg",
+          "primaryGenreName": "Rock",
+          "collectionName": "Steppenwolf"
+        },
+        "previewCheck": {
+          "method": "HEAD",
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "contentLength": 1143159,
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ad/ee/a9/adeea921-7869-4af5-0949-a9b447ee5e89/mzaf_5631536773141152738.plus.aac.p.m4a",
+          "checkedAt": "2026-12-28T15:56:23+00:00"
+        },
+        "coverCheck": {
+          "method": "HEAD",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "contentLength": 107371,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ec/b2/63/ecb263f0-55dd-6430-a916-f8c6d14430a6/00602537845194.rgb.jpg/600x600bb.jpg",
+          "checkedAt": "2026-12-28T15:56:24+00:00"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "classic_rock",
+        "artist": "The Who",
+        "song": "Naked Eye",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ba/21/26/ba212643-b178-0d41-1c4f-65c9ed5366ac/mzaf_10895882839691021310.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/6b/7a/ef/6b7aef00-f91f-417f-589d-9864a1c375d4/15UMGIM20321.rgb.jpg/600x600bb.jpg",
+        "release_date": "1974-01-01",
+        "duration_sec": "316",
+        "artist_genre": "classic_rock",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/classic-rock-deep-cuts/pl.5f3e1fe727d34739a6db6de6133b4f39",
+        "source_url": "https://music.apple.com/us/album/naked-eye/985617531?i=985617883",
+        "recording_id": "apple_music:985617883",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;editorial_membership_verified;provider_headers_checked;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201",
+        "universe": "rock_metal"
+      },
+      "proof": {
+        "genreBasis": "playlist",
+        "style": "classic_rock",
+        "artist": "The Who",
+        "song": "Naked Eye",
+        "recordingId": "apple_music:985617883",
+        "recordingUrl": "https://music.apple.com/us/album/naked-eye/985617531?i=985617883",
+        "evidenceUrl": "https://music.apple.com/us/playlist/classic-rock-deep-cuts/pl.5f3e1fe727d34739a6db6de6133b4f39",
+        "provider": "apple_music",
+        "appleTrackId": "985617883",
+        "appleCollectionId": "985617531",
+        "artistExternalId": "61499",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ba/21/26/ba212643-b178-0d41-1c4f-65c9ed5366ac/mzaf_10895882839691021310.plus.aac.p.m4a",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_headers_checked"
+        ],
+        "checkedAt": "2026-12-28T15:56:25+00:00",
+        "editorialMembership": {
+          "playlistId": "pl.5f3e1fe727d34739a6db6de6133b4f39",
+          "recordingId": "apple_music:985617883",
+          "recordingUrl": "https://music.apple.com/us/album/naked-eye/985617531?i=985617883",
+          "position": 40,
+          "htmlSha256": "1881cd04fe31f381a0e655a907c198bd88aed92aaa20381d74028e99b61db260",
+          "checkedAt": "2026-12-28T15:43:06+00:00"
+        },
+        "providerMetadata": {
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/6b/7a/ef/6b7aef00-f91f-417f-589d-9864a1c375d4/15UMGIM20321.rgb.jpg/600x600bb.jpg",
+          "originalArtworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/6b/7a/ef/6b7aef00-f91f-417f-589d-9864a1c375d4/15UMGIM20321.rgb.jpg/100x100bb.jpg",
+          "primaryGenreName": "Rock",
+          "collectionName": "Odds & Sods (Deluxe Edition)"
+        },
+        "previewCheck": {
+          "method": "HEAD",
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "contentLength": 1154515,
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ba/21/26/ba212643-b178-0d41-1c4f-65c9ed5366ac/mzaf_10895882839691021310.plus.aac.p.m4a",
+          "checkedAt": "2026-12-28T15:56:24+00:00"
+        },
+        "coverCheck": {
+          "method": "HEAD",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "contentLength": 159022,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/6b/7a/ef/6b7aef00-f91f-417f-589d-9864a1c375d4/15UMGIM20321.rgb.jpg/600x600bb.jpg",
+          "checkedAt": "2026-12-28T15:56:25+00:00"
+        }
+      }
     }
   ],
   "identityAliases": [],

@@ -1305,3 +1305,31 @@ html.sonic-web-refresh #appContent #libraryPanel #spotifyExportBtn:is(:focus-vis
 @media (max-width: 600px) {
   html.sonic-web-refresh #appContent #libraryPanel #spotifyExportBtn { width: 100%; }
 }
+
+/* Keep installation help in the guide, away from the listening controls. */
+.home-screen-guide, .home-screen-guide [lang] { display: none; }
+@media (display-mode: browser) {
+  html.sonic-web-refresh #usageGuideScreen .home-screen-guide {
+    display: block; min-width: 0; margin: 16px 0; padding: 0 16px; text-align: left;
+    border-radius: 14px; background: #202024; color: #e0dfe2; overflow-wrap: anywhere;
+  }
+}
+html:lang(pt) .home-screen-guide [lang="pt"],
+html:lang(es) .home-screen-guide [lang="es"],
+html:not(:lang(pt)):not(:lang(es)) .home-screen-guide [lang="en"] { display: block; }
+.home-screen-guide summary {
+  display: flex; align-items: center; gap: 10px; min-height: 50px;
+  font: 600 1rem/1.35 "Public Sans", sans-serif; color: #ff9986; cursor: pointer; list-style: none;
+}
+.home-screen-guide summary::-webkit-details-marker { display: none; }
+.home-screen-guide summary::after {
+  content: ""; width: 8px; height: 8px; margin: 0 4px 4px auto;
+  border: solid currentColor; border-width: 0 2px 2px 0; transform: rotate(45deg);
+}
+.home-screen-guide[open] summary::after { transform: rotate(225deg); margin-block: 4px 0; }
+.home-screen-guide summary:focus-visible { outline: 2px solid #ff9986; outline-offset: 2px; }
+#usageGuideScreen .home-screen-guide h2 { margin: 8px 0; color: #faf8f6; font-size: 1.06rem; }
+.home-screen-guide ol { padding-left: 1.4em; margin: 0 0 20px; }
+.home-screen-guide li { margin: 6px 0; line-height: 1.5; }
+.home-screen-guide li::marker { color: #ff9986; }
+#usageGuideScreen .home-screen-guide p { margin: 0; padding: 0 0 16px; font-size: .92rem; line-height: 1.5; color: #ccc9cf; }

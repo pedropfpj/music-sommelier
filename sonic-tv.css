@@ -1,0 +1,81 @@
+/* Keep the six destinations in the same row, including compact Safari windows. */
+@media(max-width:760px) {
+  html.sonic-web-refresh #appContent #appTabBar:has([data-app-tab-target="tv"]:not([hidden])) { grid-template-columns:repeat(6,minmax(0,1fr)) !important }
+  html.sonic-web-refresh #appContent #appTabBar:has([data-app-tab-target="tv"]) .app-tab-btn { font-size:clamp(9px,2.78vw,11px); min-width:0; letter-spacing:-.025em }
+}
+@media(min-width:1141px) {
+  html.sonic-web-refresh #appContent #appTabBar [data-app-tab-target="tv"] span::before { content:"Sonic Search " }
+}
+html #appContent #sonicTvPanel {
+  --tv-accent:#ff846e; --tv-faint:#bdbac0; --tv-line:#38373c;
+  padding:12px 0 0; color:#faf7ef; background:none; box-shadow:none; border:0;
+  font:400 15px/1.5 "Public Sans",system-ui,sans-serif; min-width:0;
+}
+#sonicTvPanel [hidden] { display:none !important }
+#sonicTvPanel :is(h2,h3,p,ol) { padding:0; margin:0; color:inherit; overflow-wrap:anywhere; text-transform:none }
+#sonicTvPanel :is(button,summary) { touch-action:manipulation; cursor:pointer }
+#sonicTvPanel button {
+  min-height:44px; color:inherit; font-weight:600; line-height:1.2; font-family:inherit; font-size:14px;
+  background:#222227; border:1px solid #44434a; border-radius:10px; padding:9px 13px; box-shadow:none;
+}
+#sonicTvPanel button:disabled { cursor:default }
+#sonicTvPanel :is(button,summary,a):focus-visible { outline:2px solid var(--tv-accent); outline-offset:2px }
+#sonicTvPanel .tv-heading, #sonicTvPanel .tv-controls, #sonicTvPanel .tv-line, #tvBands div {
+  display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap;
+}
+#sonicTvPanel .tv-heading { margin-bottom:18px }
+#sonicTvPanel h2 { font:600 clamp(23px,3vw,34px)/1.16 Sora,sans-serif; letter-spacing:-.055em }
+#sonicTvPanel h2 b, #sonicTvPanel #tvBands [aria-current] { color:var(--tv-accent) }
+#sonicTvPanel small, #tvTheme, #tvCount, #tvPastCount { color:var(--tv-faint); font:500 13px/1.5 "Public Sans",sans-serif }
+#sonicTvPanel .tv-layout { display:grid; grid-template-columns:minmax(0,2fr) minmax(282px,1fr); gap:clamp(24px,3.6vw,52px); align-items:start }
+#sonicTvPanel .tv-main, #sonicTvPanel .tv-side { min-width:0 }
+#sonicTvPanel .tv-screen { position:relative; width:100%; aspect-ratio:16/9; min-height:200px; background:#16161a; border-radius:16px; overflow:hidden }
+#sonicTvPanel :is(#tvFrame,#tvFrame iframe,#tvArt,#tvCover) { position:absolute; inset:0; width:100%; height:100%; padding:0; border:0; margin:0; border-radius:0; max-width:none }
+#sonicTvPanel #tvCover { display:grid; place-items:center; background:#1f1d20; outline-offset:-4px }
+#tvArt { object-fit:cover; opacity:.8 }
+#sonicTvPanel #tvCover::after { content:""; position:absolute; inset:0; background:linear-gradient(165deg,#11111405 40%,#100e10ad); pointer-events:none }
+#tvCover span { width:62px; height:62px; display:grid; place-items:center; border-radius:50%; background:#ff694e; color:#151317; z-index:1; box-shadow:0 3px 22px #0006 }
+#tvCover:disabled span { display:none }
+#sonicTvPanel .tv-controls { margin:14px 0 8px }
+#sonicTvPanel #tvTheme,#tvQueue small { font:600 12px/1.5 "Public Sans",sans-serif; color:var(--tv-accent); text-transform:uppercase; letter-spacing:.08em }
+#sonicTvPanel #tvNext { display:flex; align-items:center; gap:8px; font-weight:600 }
+#sonicTvPanel #tvNext:disabled { opacity:.55 }
+#sonicTvPanel h3 { font:500 20px/1.28 Sora,sans-serif; letter-spacing:-.035em }
+#sonicTvPanel #tvName { font-size:clamp(20px,2.2vw,29px); text-wrap:pretty }
+#sonicTvPanel #tvLink { display:inline-flex; align-items:center; min-height:44px; color:var(--tv-faint); text-decoration:none; overflow-wrap:anywhere; max-width:100% }
+#sonicTvPanel .tv-message { display:flex; align-items:center; gap:10px; flex-wrap:wrap; color:var(--tv-faint); font-size:14px; padding:6px 0 }
+#sonicTvPanel #tvResume { color:#151417; background:#ff8068 }
+#sonicTvPanel ol { list-style:none }
+#sonicTvPanel li { display:grid; gap:5px; font-size:15px; padding:17px 0; border-bottom:1px solid var(--tv-line); overflow-wrap:anywhere }
+#sonicTvPanel li strong { font-weight:500; line-height:1.4; display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden }
+#sonicTvPanel details { margin:0; padding:0; border:0; background:none; border-bottom:1px solid var(--tv-line); border-radius:0 }
+#sonicTvPanel summary { display:flex; align-items:center; gap:9px; min-height:58px; list-style:none; font-weight:600; color:#faf7ef }
+#sonicTvPanel summary::-webkit-details-marker { display:none }
+#sonicTvPanel summary::after { content:"+"; margin-left:auto; color:var(--tv-accent); font-size:21px }
+#sonicTvPanel details[open] summary::after { content:"−" }
+#sonicTvPanel #tvDays,#sonicTvPanel #tvRanges { display:flex; padding:3px 0; gap:2px }
+#sonicTvPanel :is(#tvDays,#tvRanges) button { flex:1; min-width:0; background:transparent; border:none; color:#d1cdd3; font-size:13px; padding:6px 0 }
+#sonicTvPanel :is(#tvDays,#tvRanges) button[aria-pressed=true] { background:#ff846e21; color:#ff9987 }
+#tvBands div { padding:7px 0; font-size:14px }
+#sonicTvPanel #tvHistory { max-height:330px; overflow:auto; padding-right:5px }
+#sonicTvPanel p:not(:empty) { color:var(--tv-faint); font-size:13px; padding:12px 0 16px }
+@media(max-width:840px) {
+  #sonicTvPanel .tv-layout { grid-template-columns:minmax(0,1fr) }
+  #sonicTvPanel .tv-heading { margin-bottom:14px }
+}
+@media(prefers-reduced-motion:no-preference) {
+  #sonicTvPanel button:not(:disabled):active { transform:scale(.98) }
+  #sonicTvPanel #tvCover:active { transform:none }
+  #tvCover span { transition:transform .16s ease-out }
+  #tvCover:hover span { transform:scale(1.06) }
+}
+
+/* The frame stays still. Only the new prediction rows ease into place. */
+@media (prefers-reduced-motion:no-preference) {
+  #sonicTvPanel #tvQueue > li { animation: tv-queue-enter 150ms cubic-bezier(.2,.75,.25,1) both }
+  #sonicTvPanel #tvQueue > li + li { animation-delay:25ms }
+  @keyframes tv-queue-enter {
+    from { opacity:.78; transform:translateY(4px) }
+    to { opacity:1; transform:none }
+  }
+}

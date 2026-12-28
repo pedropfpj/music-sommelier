@@ -224,11 +224,13 @@ html.sonic-web-refresh #appContent :is(#topSwipeCard,.web-swipe-exit-ghost) .swi
 }
 html.sonic-web-refresh #appContent :is(#topSwipeCard,.web-swipe-exit-ghost) .swipe-stamp-like,
 html.sonic-web-refresh #topSwipeLikeBtn,
+html.sonic-web-refresh #djSwipeLikeBtn,
 .web-swipe-glide-reaction.swipe-stamp-like {
   --swipe-intent-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='black' stroke-width='1.8' stroke-linejoin='round' d='M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z'/%3E%3C/svg%3E");
 }
 html.sonic-web-refresh #appContent :is(#topSwipeCard,.web-swipe-exit-ghost) .swipe-stamp-pass,
 html.sonic-web-refresh #topSwipePassBtn,
+html.sonic-web-refresh #djSwipePassBtn,
 .web-swipe-glide-reaction.swipe-stamp-pass {
   --swipe-intent-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' d='m6 6 12 12M18 6 6 18'/%3E%3C/svg%3E");
 }
@@ -426,6 +428,33 @@ html.sonic-web-refresh #appContent #swipeStartPanel.studio-live #topSwipeCard { 
 html.sonic-web-refresh #appContent #swipeStartPanel.studio-live :is(#topSwipeCard,.web-swipe-exit-ghost).swipe-hero-card:not(.is-empty) .swipe-hero-art {
   justify-self: start; width: calc(100% / 1.14); max-width: none; margin: 0; isolation: isolate; overflow: visible;
 }
+/* The sleeve casts its own colors through a feathered edge. The small
+   canvas is already downsampled, so no blur filter or screen capture. */
+html.sonic-web-refresh #appContent #swipeStartPanel.studio-live :is(#topSwipeCard,.web-swipe-exit-ghost).has-cover-image :is(#studioSleeveLight,[data-swipe-part="studioSleeveLight"]):not([hidden]) {
+  position: absolute; pointer-events: none; z-index: -3;
+  inset: -12% auto auto -14%; width: 147%; height: 126%; max-width: none;
+  --wash: radial-gradient(ellipse closest-side, #000 52%, #000a 71%, transparent 100%);
+  -webkit-mask-image: var(--wash); mask-image: var(--wash); opacity: .32;
+}
+.studio-disc-light { display: none; }
+@media (prefers-reduced-motion: no-preference) {
+  html.sonic-web-refresh #appContent #swipeStartPanel.studio-live #topSwipeCard.has-cover-image .studio-disc-light {
+    display: block; position: absolute; pointer-events: none; z-index: -1;
+    left: 100%; top: 2%; width: 20%; height: 96%; opacity: 0;
+    clip-path: ellipse(240% 50% at -140% 50%);
+    background:
+      radial-gradient(ellipse 9% 18% at 96% 49%, #ffecd4a1, transparent),
+      conic-gradient(from 52deg at -140% 50%, transparent, #ffded34a 21deg, transparent 25deg,
+        #fff2ce7a 36deg, transparent 41deg, #ff75493b 63deg, transparent 73deg);
+    transition: opacity 140ms ease-out;
+  }
+  html.sonic-web-refresh #appContent #swipeStartPanel.studio-live .studio-scale i b {
+    position: absolute; top: calc(50% - 4px); left: -3.5px;
+    width: 8px; height: 8px; border-radius: 50%; background: #fff8ed;
+    box-shadow: 0 0 0 4px #ff8e6540, 0 0 15px 5px #ff714aa6;
+    transform: scale(0); transition: transform 100ms ease-out;
+  }
+}
 /* A static sleeve reflection under the grooves, clipped to the visible crescent. */
 html.sonic-web-refresh #appContent #swipeStartPanel.studio-live :is(#topSwipeCard,.web-swipe-exit-ghost).has-cover-image :is(#studioVinylReflection,[data-swipe-part="studioVinylReflection"]):not([hidden]) {
   position: absolute; z-index: -2; pointer-events: none;
@@ -470,7 +499,7 @@ html.sonic-web-refresh #appContent #swipeStartPanel.studio-live :is(#topSwipeCar
     rotate: 40deg;
     transition: rotate 400ms cubic-bezier(.33,.66,.67,1);
   }
-  html.sonic-web-refresh #appContent #swipeStartPanel.studio-live #topSwipeCard.is-preview-playing:not(.is-empty) .swipe-hero-art::after {
+  html.sonic-web-refresh #appContent #swipeStartPanel.studio-live #topSwipeCard.is-preview-playing:not(.is-empty) .swipe-hero-art:not(.studio-offscreen)::after {
     animation-play-state: running;
     rotate: 0deg;
   }
@@ -545,6 +574,29 @@ html.sonic-web-refresh #appContent #swipeStartPanel.studio-live #topSwipeCard:no
 }
 html.sonic-web-refresh #appContent #swipeStartPanel.studio-live .swipe-hero-actions #previewPlayBtn[data-playback-state="retry"]::before { display: none; }
 html.sonic-web-refresh #appContent #swipeStartPanel.studio-live .swipe-hero-actions .swipe-like-count-wrap { display: flex; width: 100%; min-width: 0; grid-area: like; }
+/* Echo the actual gesture thresholds. Only the active key lights up,
+   and the sleeve can return through center without committing a vote. */
+html.sonic-web-refresh #appContent #swipeStartPanel.studio-live #topSwipeCard.is-dragging.is-like + .swipe-hero-actions #topSwipeLikeBtn {
+  border-color: #ff896e; color: #ffb39f;
+}
+html.sonic-web-refresh #appContent #swipeStartPanel.studio-live #topSwipeCard.is-dragging.is-pass + .swipe-hero-actions #topSwipePassBtn {
+  border-color: #d2cfd6;
+}
+html.sonic-web-refresh #appContent #swipeStartPanel.studio-live #topSwipeCard.is-dragging.is-ready.is-like + .swipe-hero-actions #topSwipeLikeBtn {
+  background: linear-gradient(#5d302a,#3b201f); color: #fff5ef;
+}
+html.sonic-web-refresh #appContent #swipeStartPanel.studio-live #topSwipeCard.is-dragging.is-ready.is-pass + .swipe-hero-actions #topSwipePassBtn {
+  background: linear-gradient(#505058,#34343a); color: #fff;
+}
+@media (prefers-reduced-motion: no-preference) {
+  html.sonic-web-refresh #appContent #swipeStartPanel.studio-live #topSwipeCard + .swipe-hero-actions :is(#topSwipePassBtn,#topSwipeLikeBtn) {
+    transition: transform 135ms ease-out, border-color 100ms ease-out;
+  }
+  html.sonic-web-refresh #appContent #swipeStartPanel.studio-live #topSwipeCard.is-dragging.is-ready.is-like + .swipe-hero-actions #topSwipeLikeBtn,
+  html.sonic-web-refresh #appContent #swipeStartPanel.studio-live #topSwipeCard.is-dragging.is-ready.is-pass + .swipe-hero-actions #topSwipePassBtn {
+    transform: translateY(-3px);
+  }
+}
 html.sonic-web-refresh #appContent #swipeStartPanel.studio-live .swipe-hero-actions #topSwipePassBtn { grid-area: pass; }
 html.sonic-web-refresh #appContent #swipeStartPanel.studio-live :is(.studio-tools,.swipe-hero-actions) button:active:not(:disabled) { transform: translateY(2px); }
 @media (hover:hover) {
@@ -787,7 +839,7 @@ html.sonic-web-refresh #appContent #swipeStartPanel.studio-live .studio-tools {
     padding-inline: 7px; gap: 5px; font-size: 12px;
   }
 }
-@container studio-tools (max-width: 465px) {
+@container studio-tools (max-width: 532px) {
   html.sonic-web-refresh #appContent #swipeStartPanel.studio-live .studio-tools > span { font-size: 0; gap: 0; }
   html.sonic-web-refresh #appContent #swipeStartPanel .studio-tools #studioSurpriseBtn {
     padding-inline: 9px; gap: 6px; font-size: 12px;
@@ -847,3 +899,135 @@ html.sonic-web-refresh #appContent #webAppHeader #audioVolumeControl .studio-eff
   padding: 0; flex: none; accent-color: #ff7056; cursor: pointer;
 }
 #uiEffectsToggle:focus-visible { outline: 2px solid #ff9783; outline-offset: 3px; }
+
+/* Phones on their side: keep the full sleeve on the left and reserve a
+   stable column for the transport, even after rotating a playing card. */
+@media (min-width: 480px) and (max-height: 520px) and (orientation: landscape) {
+  html.sonic-web-refresh #appContent #swipeStartPanel.studio-live {
+    --space: clamp(14px, 3vw, 44px);
+    --available: calc(100svh - var(--studio-header) - var(--studio-nav));
+    --split: minmax(0,min(42%, 100% - 284px - var(--space), (var(--available) - 18px) * 1.2)) minmax(0,1fr);
+    --breath: 6px;
+    --pad: 46px;
+    --wave: 44px;
+    --wave-gap: 8px;
+    --pad-gap: 8px;
+  }
+  html.sonic-web-refresh #appContent #swipeStartPanel.studio-live .swipe-start-stage {
+    display: grid; width: 100%; align-items: center; gap: 0 var(--space);
+  }
+  html.sonic-web-refresh #appContent #swipeStartPanel.studio-live .studio-tools {
+    align-self: start; margin: 0; gap: 4px;
+  }
+  html.sonic-web-refresh #appContent #swipeStartPanel.studio-live :is(#topSwipeCard,.web-swipe-exit-ghost).swipe-hero-card:not(.is-empty) {
+    grid-template: "art title" auto / var(--split); gap: 0 var(--space); max-height: none;
+  }
+  html.sonic-web-refresh #appContent #swipeStartPanel.studio-live :is(#topSwipeCard,.web-swipe-exit-ghost).swipe-hero-card:not(.is-empty) .swipe-hero-art {
+    width: calc(100% / 1.2); margin: 0;
+  }
+  html.sonic-web-refresh #appContent #swipeStartPanel.studio-live :is(#topSwipeCard,.web-swipe-exit-ghost).swipe-hero-card:not(.is-empty) .swipe-hero-copy {
+    padding: 50px 0 calc(var(--pad) + var(--wave) + var(--wave-gap) + var(--wave-foot) + 10px);
+    min-height: 0; justify-content: center;
+  }
+  html.sonic-web-refresh #appContent #swipeStartPanel.studio-live .swipe-start-stage :is(#topSwipeCard,.web-swipe-exit-ghost).swipe-hero-card:not(.is-empty) .swipe-hero-copy :is(#topSwipeTitle,[data-swipe-part="topSwipeTitle"]) {
+    max-width: 100%; font-size: clamp(19px, 6svh, 30px); line-height: 1.1;
+  }
+  html.sonic-web-refresh #appContent #swipeStartPanel.studio-live :is(#topSwipeCard,.web-swipe-exit-ghost).swipe-hero-card:not(.is-empty) :is(#topSwipeMeta,[data-swipe-part="topSwipeMeta"]) {
+    display: block; font-size: 16px; margin: 3px 0 0;
+  }
+  html.sonic-web-refresh #appContent #swipeStartPanel.studio-live :is(#topSwipeCard,.web-swipe-exit-ghost).swipe-hero-card:not(.is-empty) .swipe-track-signals { margin-top: 4px; }
+  html.sonic-web-refresh #appContent #swipeStartPanel.studio-live #topSwipeCard:not(.is-empty) + .swipe-hero-actions { margin: 0; align-self: end; }
+  html.sonic-web-refresh #appContent #swipeStartPanel.studio-live .listening-platforms { margin-top: 6px; }
+}
+@media (min-width: 480px) and (max-width: 760px) and (max-height: 520px) and (orientation: landscape) {
+  html.sonic-web-refresh #appContent #swipeStartPanel.studio-live {
+    --split: minmax(0,min(42%, 100% - 284px - var(--space), max(150px, var(--available) - 62px) * 1.2)) minmax(0,1fr);
+    --breath: 3px; --wave-foot: 0px; --wave-gap: 4px; --pad: 44px;
+  }
+  html.sonic-web-refresh { --sonic-phone-nav-height: 46px; }
+  html.sonic-web-refresh #appContent #appTabBar .app-tab-btn {
+    flex-direction: row; padding: 0 2px; gap: 4px; font-size: 11px;
+  }
+  html.sonic-web-refresh #appContent #appTabBar .web-nav-icon { width: 18px; height: 18px; }
+  html.sonic-web-refresh #appContent #swipeStartPanel.studio-live :is(#topSwipeCard,.web-swipe-exit-ghost).swipe-hero-card:not(.is-empty) .swipe-hero-copy {
+    padding-block: 46px 96px;
+  }
+  html.sonic-web-refresh #appContent #swipeStartPanel.studio-live .listening-platforms .listen-btn {
+    gap: 3px; padding-block: 3px; min-height: 44px;
+  }
+  html.sonic-web-refresh #appContent #swipeStartPanel.studio-live .listening-platforms .listen-btn svg { width: 20px; height: 20px; }
+  html.sonic-web-refresh #appContent #swipeStartPanel.studio-live .studio-wave {
+    display: grid; grid-template-columns: 1fr auto; gap: 8px;
+  }
+  html.sonic-web-refresh #appContent #swipeStartPanel.studio-live .studio-clock { flex-direction: column; justify-content: center; gap: 4px; font-size: 10px; padding: 0; }
+  html.sonic-web-refresh #appContent #swipeStartPanel.studio-live .studio-clock b { display: none; }
+}
+@media (min-width: 480px) and (max-width: 760px) and (max-height: 346px) {
+  html.sonic-web-refresh #appContent #swipeStartPanel.studio-live .swipe-start-stage :is(#topSwipeCard,.web-swipe-exit-ghost).swipe-hero-card:not(.is-empty) .swipe-hero-copy :is(#topSwipeTitle,[data-swipe-part="topSwipeTitle"]) {
+    -webkit-line-clamp: 1;
+  }
+}
+
+/* DJ sets use the same coordinates and decision intensity as Discovery.
+   Keep the embedded player itself free for its own controls. */
+#djDiscoveryPanel .dj-discovery-grid { overflow-x: clip; }
+#djDiscoveryPanel :is(#djSwipeCard, .dj-swipe-gesture-hint, .dj-preview-head, .dj-preview-meta) {
+  touch-action: pan-y pinch-zoom;
+  cursor: grab;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+#djDiscoveryPanel .dj-swipe-gesture-hint {
+  min-height: 44px; touch-action: pinch-zoom;
+  font-size: clamp(11px, 3vw, 13px); letter-spacing: normal;
+}
+#appContent #djDiscoveryPanel #djPreviewSwipe {
+  position: relative; padding-inline: 12px; border-radius: 12px;
+  background: #25252a !important; color: #d4d2d6;
+}
+#djDiscoveryPanel :is(#djSwipeCard,#djPreviewPanel) {
+  transition: none;
+  transform: translate3d(var(--swipe-x,0px),var(--swipe-y,0px),0) rotate(var(--swipe-rotate,0deg)) scale(var(--swipe-scale,1));
+}
+#djDiscoveryPanel :is(#djSwipeCard,#djPreviewPanel).is-dragging { cursor: grabbing; }
+#djDiscoveryPanel :is(#djSwipeCard,#djPreviewPanel).is-returning {
+  transition: transform 230ms cubic-bezier(.18,.86,.25,1.08);
+}
+#djDiscoveryPanel :is(#djSwipeCard,#djPreviewPanel):is(.is-accepted,.is-rejected) {
+  transform: translate3d(var(--swipe-exit-x),var(--swipe-exit-y),0) rotate(var(--swipe-exit-rotate)) scale(.98);
+  opacity: 0; transition: transform 115ms cubic-bezier(.24,.55,.48,1), opacity 110ms ease-in;
+}
+html.sonic-web-refresh #appContent #djDiscoveryPanel #djSwipeCard {
+  box-shadow: none;
+}
+html.sonic-web-refresh #appContent #djSwipeCard.is-like::after {
+  background: linear-gradient(90deg, #ff71543d, transparent 65%);
+}
+html.sonic-web-refresh #appContent #djSwipeCard.is-pass::after {
+  background: linear-gradient(270deg, #ede9e335, transparent 65%);
+}
+#appContent #djDiscoveryPanel :is(#djSwipeCard,#djPreviewSwipe) > .swipe-stamp {
+  position: absolute; top: 50%; z-index: 3; min-height: 38px;
+  font: 650 15px/1.2 "Public Sans", sans-serif; letter-spacing: 0; text-transform: none;
+  transform: translateY(-50%) scale(calc(.88 + .12 * var(--swipe-progress,0)));
+  box-shadow: 0 4px 18px #0005; backdrop-filter: none; -webkit-backdrop-filter: none;
+  border-width: 1px; transition: none; pointer-events: none;
+}
+#appContent #djDiscoveryPanel :is(#djSwipeCard,#djPreviewSwipe) > .swipe-stamp-like {
+  left: 10px; right: auto; color: #ffad9a; background: #391f1b; opacity: var(--swipe-like-opacity,0);
+}
+#appContent #djDiscoveryPanel :is(#djSwipeCard,#djPreviewSwipe) > .swipe-stamp-pass {
+  right: 10px; left: auto; color: #fff8ef; background: #25252b; opacity: var(--swipe-pass-opacity,0);
+}
+#appContent #djDiscoveryPanel #djPreviewSwipe > .swipe-stamp { min-height: 34px; }
+#appContent #djDiscoveryPanel #djPreviewSwipe > :not(.swipe-stamp) { opacity: calc(1 - var(--swipe-progress,0)); }
+#appContent #djDiscoveryPanel #djPreviewLike { text-align: right; color: var(--studio-accent,#ff836b); }
+html.sonic-web-refresh #appContent #djDiscoveryPanel .dj-swipe-actions {
+  display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 10px;
+}
+@media (prefers-reduced-motion: reduce) {
+  #djDiscoveryPanel :is(#djSwipeCard,#djPreviewPanel):is(.is-dragging,.is-returning,.is-accepted,.is-rejected) {
+    transform: none; transition: none;
+  }
+}

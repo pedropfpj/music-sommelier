@@ -210,3 +210,46 @@ test("recent taste can lift a relevant option over an equally liked but recently
   assert.ok(a.indexOf("techno") < a.indexOf("melodic_techno"));
   assert.ok(b.indexOf("melodic_techno") < b.indexOf("techno"));
 });
+
+test("open discovery takes a short detour only after hearing distinct sibling styles", () => {
+  const { c, tracks } = session();
+  c.swipeUserAnchoredStyle = c.styleEl.value = "";
+  const prefs = c.preparedSwipePreferences();
+  const house = tracks[0];
+  const deep = c.catalog.find(t => t.style === "deep_house");
+  const family = c.familyOf(house.style);
+  const detour = () => !!c.recentSwipeTaste(prefs).detours?.has(family);
+  c.recordStylePass(house, "taste_mismatch");
+  c.recordStylePass(deep, "unheard_pass");
+  assert.equal(detour(), false);
+  c.recordStylePass(deep, "preview_issue");
+  assert.equal(detour(), false);
+  assert.ok(c.recentSwipeTaste(prefs, deep, false).detours.has(family));
+  assert.equal(detour(), false, "predicting a pass does not train the session");
+  c.recordStylePass(deep, "taste_mismatch");
+  assert.equal(detour(), true);
+  assert.equal(c.recentSwipeTaste({ ...prefs, context: "warmup" }).detours, null);
+  assert.equal(c.recentSwipeTaste({ ...prefs, style: "house" }).detours, null);
+  const taste = c.recentSwipeTaste(prefs);
+  c.preparedSwipeScore = (_track, _prefs, score) => score;
+  const score = style => c.preparedSwipeVoteScore({style}, prefs, deep, false, "taste_mismatch", taste);
+  assert.ok(score("uk_garage") > score("techno"));
+  assert.ok(score("techno") > score("house"));
+  c.resetSwipeFamilyPasses("techno");
+  assert.equal(detour(), true);
+  c.resetSwipeFamilyPasses("house");
+  assert.equal(detour(), false);
+  c.recordStylePass(house, "taste_mismatch");
+  c.recordStylePass(deep, "taste_mismatch");
+  assert.equal(detour(), true);
+  for (let i = 0; i < 7; i++) c.registerSwipeStyleExposure("techno");
+  assert.equal(detour(), false);
+});
+
+test("one recording tagged in two subgenres is not a family rejection", () => {
+  const { c, tracks } = session();
+  c.swipeUserAnchoredStyle = c.styleEl.value = "";
+  c.recordStylePass(tracks[0], "taste_mismatch");
+  c.recordStylePass({ ...tracks[0], style: "deep_house" }, "taste_mismatch");
+  assert.equal(c.recentSwipeTaste(c.preparedSwipePreferences()).detours, null);
+});

@@ -61,7 +61,7 @@
     img.dataset.art = src;
     img.alt = "";
     img.draggable = false;
-    img.loading = isGroup || host.id === "dailySubgenre" ? "eager" : "lazy";
+    img.loading = host.dataset.quickGenre || host.id === "dailySubgenre" ? "eager" : "lazy";
     img.decoding = "async";
     img.fetchPriority = host.id === "dailySubgenre" ? "auto" : "low";
     const slot = host.dataset.webPickerStyle === style && !atlasFailed && "srcset" in img

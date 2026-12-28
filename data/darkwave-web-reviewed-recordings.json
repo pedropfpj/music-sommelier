@@ -1799,6 +1799,691 @@
         "checkedAt": "2026-12-14T18:11:51.997Z",
         "originalBindingSha256": "ba6cf0efddfb957dbd302022dcd2d6d9e0d6bb2a9dad8b6d22f63b3dcfbc5bd2"
       }
+    },
+    {
+      "row": {
+        "universe": "electronic",
+        "style": "darkwave",
+        "artist": "The Church",
+        "song": "Reptile",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b4/20/f5/b420f549-155a-0f6f-ac0f-f0a1051d36fd/mzaf_2474043733988322200.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e4/50/b5/e450b50f-afcb-86e2-f4e2-4acb4c1c028e/886445798739.jpg/600x600bb.jpg",
+        "release_date": "1988-02-16",
+        "duration_sec": "297",
+        "artist_genre": "darkwave",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/dark-wave-essentials/pl.408aa52e952943dd8ba9de91ae80d636",
+        "source_url": "https://music.apple.com/us/album/reptile/1131469198?i=1131469444",
+        "recording_id": "apple_music:1131469444",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;editorial_membership_verified;provider_headers_checked;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "darkwave",
+        "artist": "The Church",
+        "song": "Reptile",
+        "recordingId": "apple_music:1131469444",
+        "recordingUrl": "https://music.apple.com/us/album/reptile/1131469198?i=1131469444",
+        "evidenceUrl": "https://music.apple.com/us/playlist/dark-wave-essentials/pl.408aa52e952943dd8ba9de91ae80d636",
+        "provider": "apple_music",
+        "appleTrackId": "1131469444",
+        "appleCollectionId": "1131469198",
+        "artistExternalId": "395041",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b4/20/f5/b420f549-155a-0f6f-ac0f-f0a1051d36fd/mzaf_2474043733988322200.plus.aac.p.m4a",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_headers_checked"
+        ],
+        "checkedAt": "2026-12-28T15:08:56+00:00",
+        "editorialMembership": {
+          "playlistId": "pl.408aa52e952943dd8ba9de91ae80d636",
+          "recordingId": "apple_music:1131469444",
+          "recordingUrl": "https://music.apple.com/us/album/reptile/1131469198?i=1131469444",
+          "position": 39,
+          "htmlSha256": "2b7cb7225480307871cdb13930015d7f68fc3fe8d4d7e02d3826a05f16cf9115",
+          "checkedAt": "2026-12-28T15:03:12+00:00"
+        },
+        "providerMetadata": {
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e4/50/b5/e450b50f-afcb-86e2-f4e2-4acb4c1c028e/886445798739.jpg/600x600bb.jpg",
+          "originalArtworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e4/50/b5/e450b50f-afcb-86e2-f4e2-4acb4c1c028e/886445798739.jpg/100x100bb.jpg",
+          "primaryGenreName": "Rock",
+          "collectionName": "Starfish (Deluxe Edition)"
+        },
+        "previewCheck": {
+          "method": "HEAD",
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "contentLength": 1106371,
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b4/20/f5/b420f549-155a-0f6f-ac0f-f0a1051d36fd/mzaf_2474043733988322200.plus.aac.p.m4a",
+          "checkedAt": "2026-12-28T15:08:55+00:00"
+        },
+        "coverCheck": {
+          "method": "HEAD",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "contentLength": 78357,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e4/50/b5/e450b50f-afcb-86e2-f4e2-4acb4c1c028e/886445798739.jpg/600x600bb.jpg",
+          "checkedAt": "2026-12-28T15:08:56+00:00"
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "electronic",
+        "style": "darkwave",
+        "artist": "The Cure",
+        "song": "Fascination Street (2010 Remaster)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/68/c9/1e/68c91efb-affe-3582-250d-f3c9cbea4db8/mzaf_6106529295729879688.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/93/3c/2c/mzi.ujtdsknz.jpg/600x600bb.jpg",
+        "release_date": "1989-04-18",
+        "duration_sec": "316",
+        "artist_genre": "darkwave",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/dark-wave-essentials/pl.408aa52e952943dd8ba9de91ae80d636",
+        "source_url": "https://music.apple.com/us/album/fascination-street-2010-remaster/372100016?i=372100095",
+        "recording_id": "apple_music:372100095",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;editorial_membership_verified;provider_headers_checked;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "darkwave",
+        "artist": "The Cure",
+        "song": "Fascination Street (2010 Remaster)",
+        "recordingId": "apple_music:372100095",
+        "recordingUrl": "https://music.apple.com/us/album/fascination-street-2010-remaster/372100016?i=372100095",
+        "evidenceUrl": "https://music.apple.com/us/playlist/dark-wave-essentials/pl.408aa52e952943dd8ba9de91ae80d636",
+        "provider": "apple_music",
+        "appleTrackId": "372100095",
+        "appleCollectionId": "372100016",
+        "artistExternalId": "566519",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/68/c9/1e/68c91efb-affe-3582-250d-f3c9cbea4db8/mzaf_6106529295729879688.plus.aac.p.m4a",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_headers_checked"
+        ],
+        "checkedAt": "2026-12-28T15:08:57+00:00",
+        "editorialMembership": {
+          "playlistId": "pl.408aa52e952943dd8ba9de91ae80d636",
+          "recordingId": "apple_music:372100095",
+          "recordingUrl": "https://music.apple.com/us/album/fascination-street-2010-remaster/372100016?i=372100095",
+          "position": 28,
+          "htmlSha256": "2b7cb7225480307871cdb13930015d7f68fc3fe8d4d7e02d3826a05f16cf9115",
+          "checkedAt": "2026-12-28T15:03:12+00:00"
+        },
+        "providerMetadata": {
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/93/3c/2c/mzi.ujtdsknz.jpg/600x600bb.jpg",
+          "originalArtworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music/93/3c/2c/mzi.ujtdsknz.jpg/100x100bb.jpg",
+          "primaryGenreName": "Alternative",
+          "collectionName": "Disintegration (2010 Remaster)"
+        },
+        "previewCheck": {
+          "method": "HEAD",
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "contentLength": 1087469,
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/68/c9/1e/68c91efb-affe-3582-250d-f3c9cbea4db8/mzaf_6106529295729879688.plus.aac.p.m4a",
+          "checkedAt": "2026-12-28T15:08:56+00:00"
+        },
+        "coverCheck": {
+          "method": "HEAD",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "contentLength": 77773,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/93/3c/2c/mzi.ujtdsknz.jpg/600x600bb.jpg",
+          "checkedAt": "2026-12-28T15:08:57+00:00"
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "electronic",
+        "style": "darkwave",
+        "artist": "The Sisters of Mercy",
+        "song": "Dominion / Mother Russia",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/af/7b/07/af7b07d3-9b0e-6122-09b0-6d4071eb1036/mzaf_9150606060908989189.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/50/a7/ee/50a7eebb-d3d8-687e-a0fe-1d4f97fa11e5/825646076215.jpg/600x600bb.jpg",
+        "release_date": "1987-01-01",
+        "duration_sec": "420",
+        "artist_genre": "darkwave",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/dark-wave-essentials/pl.408aa52e952943dd8ba9de91ae80d636",
+        "source_url": "https://music.apple.com/us/album/dominion-mother-russia/1027459890?i=1027459892",
+        "recording_id": "apple_music:1027459892",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;editorial_membership_verified;provider_headers_checked;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "darkwave",
+        "artist": "The Sisters of Mercy",
+        "song": "Dominion / Mother Russia",
+        "recordingId": "apple_music:1027459892",
+        "recordingUrl": "https://music.apple.com/us/album/dominion-mother-russia/1027459890?i=1027459892",
+        "evidenceUrl": "https://music.apple.com/us/playlist/dark-wave-essentials/pl.408aa52e952943dd8ba9de91ae80d636",
+        "provider": "apple_music",
+        "appleTrackId": "1027459892",
+        "appleCollectionId": "1027459890",
+        "artistExternalId": "702929",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/af/7b/07/af7b07d3-9b0e-6122-09b0-6d4071eb1036/mzaf_9150606060908989189.plus.aac.p.m4a",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_headers_checked"
+        ],
+        "checkedAt": "2026-12-28T15:08:58+00:00",
+        "editorialMembership": {
+          "playlistId": "pl.408aa52e952943dd8ba9de91ae80d636",
+          "recordingId": "apple_music:1027459892",
+          "recordingUrl": "https://music.apple.com/us/album/dominion-mother-russia/1027459890?i=1027459892",
+          "position": 35,
+          "htmlSha256": "2b7cb7225480307871cdb13930015d7f68fc3fe8d4d7e02d3826a05f16cf9115",
+          "checkedAt": "2026-12-28T15:03:12+00:00"
+        },
+        "providerMetadata": {
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/50/a7/ee/50a7eebb-d3d8-687e-a0fe-1d4f97fa11e5/825646076215.jpg/600x600bb.jpg",
+          "originalArtworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/50/a7/ee/50a7eebb-d3d8-687e-a0fe-1d4f97fa11e5/825646076215.jpg/100x100bb.jpg",
+          "primaryGenreName": "Pop",
+          "collectionName": "Floodland"
+        },
+        "previewCheck": {
+          "method": "HEAD",
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "contentLength": 1047353,
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/af/7b/07/af7b07d3-9b0e-6122-09b0-6d4071eb1036/mzaf_9150606060908989189.plus.aac.p.m4a",
+          "checkedAt": "2026-12-28T15:08:57+00:00"
+        },
+        "coverCheck": {
+          "method": "HEAD",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "contentLength": 66698,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/50/a7/ee/50a7eebb-d3d8-687e-a0fe-1d4f97fa11e5/825646076215.jpg/600x600bb.jpg",
+          "checkedAt": "2026-12-28T15:08:58+00:00"
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "electronic",
+        "style": "darkwave",
+        "artist": "Dead Can Dance",
+        "song": "A Passage In Time",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e5/d5/6c/e5d56c56-8b00-7494-5a89-1177b68fc3f1/mzaf_2539689070256211502.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f2/af/0c/f2af0cce-4010-f283-f238-e20d476f0368/652637270549.png/600x600bb.jpg",
+        "release_date": "1984-02-27",
+        "duration_sec": "244",
+        "artist_genre": "darkwave",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/dark-wave-essentials/pl.408aa52e952943dd8ba9de91ae80d636",
+        "source_url": "https://music.apple.com/us/album/a-passage-in-time/277713765?i=277713950",
+        "recording_id": "apple_music:277713950",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;editorial_membership_verified;provider_headers_checked;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "darkwave",
+        "artist": "Dead Can Dance",
+        "song": "A Passage In Time",
+        "recordingId": "apple_music:277713950",
+        "recordingUrl": "https://music.apple.com/us/album/a-passage-in-time/277713765?i=277713950",
+        "evidenceUrl": "https://music.apple.com/us/playlist/dark-wave-essentials/pl.408aa52e952943dd8ba9de91ae80d636",
+        "provider": "apple_music",
+        "appleTrackId": "277713950",
+        "appleCollectionId": "277713765",
+        "artistExternalId": "7576985",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e5/d5/6c/e5d56c56-8b00-7494-5a89-1177b68fc3f1/mzaf_2539689070256211502.plus.aac.p.m4a",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_headers_checked"
+        ],
+        "checkedAt": "2026-12-28T15:08:59+00:00",
+        "editorialMembership": {
+          "playlistId": "pl.408aa52e952943dd8ba9de91ae80d636",
+          "recordingId": "apple_music:277713950",
+          "recordingUrl": "https://music.apple.com/us/album/a-passage-in-time/277713765?i=277713950",
+          "position": 45,
+          "htmlSha256": "2b7cb7225480307871cdb13930015d7f68fc3fe8d4d7e02d3826a05f16cf9115",
+          "checkedAt": "2026-12-28T15:03:12+00:00"
+        },
+        "providerMetadata": {
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f2/af/0c/f2af0cce-4010-f283-f238-e20d476f0368/652637270549.png/600x600bb.jpg",
+          "originalArtworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f2/af/0c/f2af0cce-4010-f283-f238-e20d476f0368/652637270549.png/100x100bb.jpg",
+          "primaryGenreName": "Alternative",
+          "collectionName": "Dead Can Dance (Remastered)"
+        },
+        "previewCheck": {
+          "method": "HEAD",
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "contentLength": 1081166,
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e5/d5/6c/e5d56c56-8b00-7494-5a89-1177b68fc3f1/mzaf_2539689070256211502.plus.aac.p.m4a",
+          "checkedAt": "2026-12-28T15:08:58+00:00"
+        },
+        "coverCheck": {
+          "method": "HEAD",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "contentLength": 78019,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f2/af/0c/f2af0cce-4010-f283-f238-e20d476f0368/652637270549.png/600x600bb.jpg",
+          "checkedAt": "2026-12-28T15:08:59+00:00"
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "electronic",
+        "style": "darkwave",
+        "artist": "The Cure",
+        "song": "Charlotte Sometimes (Single Version)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/a4/4e/61/a44e6157-6f4e-8ef6-0917-60376aea8029/mzaf_14406402561955489987.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Features/53/63/98/dj.lpbzctsa.jpg/600x600bb.jpg",
+        "release_date": "2005-04-25",
+        "duration_sec": "253",
+        "artist_genre": "darkwave",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/dark-wave-essentials/pl.408aa52e952943dd8ba9de91ae80d636",
+        "source_url": "https://music.apple.com/us/album/charlotte-sometimes-single-version/189560509?i=189560596",
+        "recording_id": "apple_music:189560596",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;editorial_membership_verified;provider_headers_checked;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "darkwave",
+        "artist": "The Cure",
+        "song": "Charlotte Sometimes (Single Version)",
+        "recordingId": "apple_music:189560596",
+        "recordingUrl": "https://music.apple.com/us/album/charlotte-sometimes-single-version/189560509?i=189560596",
+        "evidenceUrl": "https://music.apple.com/us/playlist/dark-wave-essentials/pl.408aa52e952943dd8ba9de91ae80d636",
+        "provider": "apple_music",
+        "appleTrackId": "189560596",
+        "appleCollectionId": "189560509",
+        "artistExternalId": "566519",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/a4/4e/61/a44e6157-6f4e-8ef6-0917-60376aea8029/mzaf_14406402561955489987.plus.aac.p.m4a",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_headers_checked"
+        ],
+        "checkedAt": "2026-12-28T15:09:00+00:00",
+        "editorialMembership": {
+          "playlistId": "pl.408aa52e952943dd8ba9de91ae80d636",
+          "recordingId": "apple_music:189560596",
+          "recordingUrl": "https://music.apple.com/us/album/charlotte-sometimes-single-version/189560509?i=189560596",
+          "position": 48,
+          "htmlSha256": "2b7cb7225480307871cdb13930015d7f68fc3fe8d4d7e02d3826a05f16cf9115",
+          "checkedAt": "2026-12-28T15:03:12+00:00"
+        },
+        "providerMetadata": {
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Features/53/63/98/dj.lpbzctsa.jpg/600x600bb.jpg",
+          "originalArtworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/53/63/98/dj.lpbzctsa.jpg/100x100bb.jpg",
+          "primaryGenreName": "Rock",
+          "collectionName": "The Gothic Collection"
+        },
+        "previewCheck": {
+          "method": "HEAD",
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "contentLength": 1038798,
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/a4/4e/61/a44e6157-6f4e-8ef6-0917-60376aea8029/mzaf_14406402561955489987.plus.aac.p.m4a",
+          "checkedAt": "2026-12-28T15:08:59+00:00"
+        },
+        "coverCheck": {
+          "method": "HEAD",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "contentLength": 92557,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Features/53/63/98/dj.lpbzctsa.jpg/600x600bb.jpg",
+          "checkedAt": "2026-12-28T15:09:00+00:00"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "darkwave",
+        "artist": "Siouxsie & The Banshees",
+        "song": "Spellbound",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3e/d6/ae/3ed6aeb0-3920-b0a0-7bca-6552df8b62ed/mzaf_15625538826153426032.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/dc/8d/6a/dc8d6a66-5203-80c1-274b-9b19c28fe29b/22UMGIM77039.rgb.jpg/600x600bb.jpg",
+        "release_date": "2022-10-21",
+        "duration_sec": "197",
+        "artist_genre": "darkwave",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/dark-wave-essentials/pl.408aa52e952943dd8ba9de91ae80d636",
+        "source_url": "https://music.apple.com/us/album/spellbound/1650831654?i=1650831673",
+        "recording_id": "apple_music:1650831673",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;editorial_membership_verified;provider_headers_checked;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201",
+        "universe": "electronic"
+      },
+      "proof": {
+        "genreBasis": "playlist",
+        "style": "darkwave",
+        "artist": "Siouxsie & The Banshees",
+        "song": "Spellbound",
+        "recordingId": "apple_music:1650831673",
+        "recordingUrl": "https://music.apple.com/us/album/spellbound/1650831654?i=1650831673",
+        "evidenceUrl": "https://music.apple.com/us/playlist/dark-wave-essentials/pl.408aa52e952943dd8ba9de91ae80d636",
+        "provider": "apple_music",
+        "appleTrackId": "1650831673",
+        "appleCollectionId": "1650831654",
+        "artistExternalId": "92623",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3e/d6/ae/3ed6aeb0-3920-b0a0-7bca-6552df8b62ed/mzaf_15625538826153426032.plus.aac.p.m4a",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_headers_checked"
+        ],
+        "checkedAt": "2026-12-28T15:55:58+00:00",
+        "editorialMembership": {
+          "playlistId": "pl.408aa52e952943dd8ba9de91ae80d636",
+          "recordingId": "apple_music:1650831673",
+          "recordingUrl": "https://music.apple.com/us/album/spellbound/1650831654?i=1650831673",
+          "position": 29,
+          "htmlSha256": "2b7cb7225480307871cdb13930015d7f68fc3fe8d4d7e02d3826a05f16cf9115",
+          "checkedAt": "2026-12-28T15:03:12+00:00"
+        },
+        "providerMetadata": {
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/dc/8d/6a/dc8d6a66-5203-80c1-274b-9b19c28fe29b/22UMGIM77039.rgb.jpg/600x600bb.jpg",
+          "originalArtworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/dc/8d/6a/dc8d6a66-5203-80c1-274b-9b19c28fe29b/22UMGIM77039.rgb.jpg/100x100bb.jpg",
+          "primaryGenreName": "Rock",
+          "collectionName": "All Souls"
+        },
+        "previewCheck": {
+          "method": "HEAD",
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "contentLength": 1010633,
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3e/d6/ae/3ed6aeb0-3920-b0a0-7bca-6552df8b62ed/mzaf_15625538826153426032.plus.aac.p.m4a",
+          "checkedAt": "2026-12-28T15:55:57+00:00"
+        },
+        "coverCheck": {
+          "method": "HEAD",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "contentLength": 69357,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/dc/8d/6a/dc8d6a66-5203-80c1-274b-9b19c28fe29b/22UMGIM77039.rgb.jpg/600x600bb.jpg",
+          "checkedAt": "2026-12-28T15:55:58+00:00"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "darkwave",
+        "artist": "Bauhaus",
+        "song": "Stigmata Martyr",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d9/7b/63/d97b6344-c16d-047a-ddc0-e8bad3881615/mzaf_14543026305458048188.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/52/31/1b/52311bf9-0be0-564c-d532-790f12c259da/652637001389.png/600x600bb.jpg",
+        "release_date": "1980-11-03",
+        "duration_sec": "222",
+        "artist_genre": "darkwave",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/dark-wave-essentials/pl.408aa52e952943dd8ba9de91ae80d636",
+        "source_url": "https://music.apple.com/us/album/stigmata-martyr/1025316248?i=1025316273",
+        "recording_id": "apple_music:1025316273",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;editorial_membership_verified;provider_headers_checked;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201",
+        "universe": "electronic"
+      },
+      "proof": {
+        "genreBasis": "playlist",
+        "style": "darkwave",
+        "artist": "Bauhaus",
+        "song": "Stigmata Martyr",
+        "recordingId": "apple_music:1025316273",
+        "recordingUrl": "https://music.apple.com/us/album/stigmata-martyr/1025316248?i=1025316273",
+        "evidenceUrl": "https://music.apple.com/us/playlist/dark-wave-essentials/pl.408aa52e952943dd8ba9de91ae80d636",
+        "provider": "apple_music",
+        "appleTrackId": "1025316273",
+        "appleCollectionId": "1025316248",
+        "artistExternalId": "93888",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d9/7b/63/d97b6344-c16d-047a-ddc0-e8bad3881615/mzaf_14543026305458048188.plus.aac.p.m4a",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_headers_checked"
+        ],
+        "checkedAt": "2026-12-28T15:55:59+00:00",
+        "editorialMembership": {
+          "playlistId": "pl.408aa52e952943dd8ba9de91ae80d636",
+          "recordingId": "apple_music:1025316273",
+          "recordingUrl": "https://music.apple.com/us/album/stigmata-martyr/1025316248?i=1025316273",
+          "position": 34,
+          "htmlSha256": "2b7cb7225480307871cdb13930015d7f68fc3fe8d4d7e02d3826a05f16cf9115",
+          "checkedAt": "2026-12-28T15:03:12+00:00"
+        },
+        "providerMetadata": {
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/52/31/1b/52311bf9-0be0-564c-d532-790f12c259da/652637001389.png/600x600bb.jpg",
+          "originalArtworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/52/31/1b/52311bf9-0be0-564c-d532-790f12c259da/652637001389.png/100x100bb.jpg",
+          "primaryGenreName": "Alternative",
+          "collectionName": "In the Flat Field"
+        },
+        "previewCheck": {
+          "method": "HEAD",
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "contentLength": 1100355,
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d9/7b/63/d97b6344-c16d-047a-ddc0-e8bad3881615/mzaf_14543026305458048188.plus.aac.p.m4a",
+          "checkedAt": "2026-12-28T15:55:58+00:00"
+        },
+        "coverCheck": {
+          "method": "HEAD",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "contentLength": 41162,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/52/31/1b/52311bf9-0be0-564c-d532-790f12c259da/652637001389.png/600x600bb.jpg",
+          "checkedAt": "2026-12-28T15:55:59+00:00"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "darkwave",
+        "artist": "Ministry",
+        "song": "I'm Falling",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6e/f1/94/6ef19497-a8a6-fbba-f57b-276740a467c2/mzaf_1717839315606326460.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/20/00/4c/20004c1c-7660-022d-6ed7-47ba0540ff26/888608380423.jpg/600x600bb.jpg",
+        "release_date": "2004-10-12",
+        "duration_sec": "265",
+        "artist_genre": "darkwave",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/dark-wave-essentials/pl.408aa52e952943dd8ba9de91ae80d636",
+        "source_url": "https://music.apple.com/us/album/im-falling/804577717?i=804577732",
+        "recording_id": "apple_music:804577732",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;editorial_membership_verified;provider_headers_checked;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201",
+        "universe": "electronic"
+      },
+      "proof": {
+        "genreBasis": "playlist",
+        "style": "darkwave",
+        "artist": "Ministry",
+        "song": "I'm Falling",
+        "recordingId": "apple_music:804577732",
+        "recordingUrl": "https://music.apple.com/us/album/im-falling/804577717?i=804577732",
+        "evidenceUrl": "https://music.apple.com/us/playlist/dark-wave-essentials/pl.408aa52e952943dd8ba9de91ae80d636",
+        "provider": "apple_music",
+        "appleTrackId": "804577732",
+        "appleCollectionId": "804577717",
+        "artistExternalId": "609022",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6e/f1/94/6ef19497-a8a6-fbba-f57b-276740a467c2/mzaf_1717839315606326460.plus.aac.p.m4a",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_headers_checked"
+        ],
+        "checkedAt": "2026-12-28T15:56:00+00:00",
+        "editorialMembership": {
+          "playlistId": "pl.408aa52e952943dd8ba9de91ae80d636",
+          "recordingId": "apple_music:804577732",
+          "recordingUrl": "https://music.apple.com/us/album/im-falling/804577717?i=804577732",
+          "position": 38,
+          "htmlSha256": "2b7cb7225480307871cdb13930015d7f68fc3fe8d4d7e02d3826a05f16cf9115",
+          "checkedAt": "2026-12-28T15:03:12+00:00"
+        },
+        "providerMetadata": {
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/20/00/4c/20004c1c-7660-022d-6ed7-47ba0540ff26/888608380423.jpg/600x600bb.jpg",
+          "originalArtworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/20/00/4c/20004c1c-7660-022d-6ed7-47ba0540ff26/888608380423.jpg/100x100bb.jpg",
+          "primaryGenreName": "Metal",
+          "collectionName": "Early Trax"
+        },
+        "previewCheck": {
+          "method": "HEAD",
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "contentLength": 1019441,
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6e/f1/94/6ef19497-a8a6-fbba-f57b-276740a467c2/mzaf_1717839315606326460.plus.aac.p.m4a",
+          "checkedAt": "2026-12-28T15:55:59+00:00"
+        },
+        "coverCheck": {
+          "method": "HEAD",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "contentLength": 143265,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/20/00/4c/20004c1c-7660-022d-6ed7-47ba0540ff26/888608380423.jpg/600x600bb.jpg",
+          "checkedAt": "2026-12-28T15:56:00+00:00"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "darkwave",
+        "artist": "Cocteau Twins",
+        "song": "Lorelei",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ab/02/25/ab0225dd-facf-5152-45e9-853222a9d9f5/mzaf_18274654215801062162.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/88/93/da/8893da24-c559-a08a-b750-07185eb9960a/652637041200.png/600x600bb.jpg",
+        "release_date": "1984-11-12",
+        "duration_sec": "223",
+        "artist_genre": "darkwave",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/dark-wave-essentials/pl.408aa52e952943dd8ba9de91ae80d636",
+        "source_url": "https://music.apple.com/us/album/lorelei/1027469081?i=1027469102",
+        "recording_id": "apple_music:1027469102",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;editorial_membership_verified;provider_headers_checked;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201",
+        "universe": "electronic"
+      },
+      "proof": {
+        "genreBasis": "playlist",
+        "style": "darkwave",
+        "artist": "Cocteau Twins",
+        "song": "Lorelei",
+        "recordingId": "apple_music:1027469102",
+        "recordingUrl": "https://music.apple.com/us/album/lorelei/1027469081?i=1027469102",
+        "evidenceUrl": "https://music.apple.com/us/playlist/dark-wave-essentials/pl.408aa52e952943dd8ba9de91ae80d636",
+        "provider": "apple_music",
+        "appleTrackId": "1027469102",
+        "appleCollectionId": "1027469081",
+        "artistExternalId": "3029779",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ab/02/25/ab0225dd-facf-5152-45e9-853222a9d9f5/mzaf_18274654215801062162.plus.aac.p.m4a",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_headers_checked"
+        ],
+        "checkedAt": "2026-12-28T15:56:01+00:00",
+        "editorialMembership": {
+          "playlistId": "pl.408aa52e952943dd8ba9de91ae80d636",
+          "recordingId": "apple_music:1027469102",
+          "recordingUrl": "https://music.apple.com/us/album/lorelei/1027469081?i=1027469102",
+          "position": 46,
+          "htmlSha256": "2b7cb7225480307871cdb13930015d7f68fc3fe8d4d7e02d3826a05f16cf9115",
+          "checkedAt": "2026-12-28T15:03:12+00:00"
+        },
+        "providerMetadata": {
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/88/93/da/8893da24-c559-a08a-b750-07185eb9960a/652637041200.png/600x600bb.jpg",
+          "originalArtworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/88/93/da/8893da24-c559-a08a-b750-07185eb9960a/652637041200.png/100x100bb.jpg",
+          "primaryGenreName": "Alternative",
+          "collectionName": "Treasure"
+        },
+        "previewCheck": {
+          "method": "HEAD",
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "contentLength": 1004717,
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ab/02/25/ab0225dd-facf-5152-45e9-853222a9d9f5/mzaf_18274654215801062162.plus.aac.p.m4a",
+          "checkedAt": "2026-12-28T15:56:00+00:00"
+        },
+        "coverCheck": {
+          "method": "HEAD",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "contentLength": 101475,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/88/93/da/8893da24-c559-a08a-b750-07185eb9960a/652637041200.png/600x600bb.jpg",
+          "checkedAt": "2026-12-28T15:56:01+00:00"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "darkwave",
+        "artist": "Depeche Mode",
+        "song": "Shake the Disease",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/00/8b/24/008b24e4-0575-6f05-9786-176a5aa602f2/mzaf_4769661735547814651.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/6f/62/48/6f6248c6-95a1-3d96-5ffb-008547a6fb5f/886449461059.jpg/600x600bb.jpg",
+        "release_date": "1985-04-29",
+        "duration_sec": "289",
+        "artist_genre": "darkwave",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/dark-wave-essentials/pl.408aa52e952943dd8ba9de91ae80d636",
+        "source_url": "https://music.apple.com/us/album/shake-the-disease/1577638904?i=1577639621",
+        "recording_id": "apple_music:1577639621",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;editorial_membership_verified;provider_headers_checked;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201",
+        "universe": "electronic"
+      },
+      "proof": {
+        "genreBasis": "playlist",
+        "style": "darkwave",
+        "artist": "Depeche Mode",
+        "song": "Shake the Disease",
+        "recordingId": "apple_music:1577639621",
+        "recordingUrl": "https://music.apple.com/us/album/shake-the-disease/1577638904?i=1577639621",
+        "evidenceUrl": "https://music.apple.com/us/playlist/dark-wave-essentials/pl.408aa52e952943dd8ba9de91ae80d636",
+        "provider": "apple_music",
+        "appleTrackId": "1577639621",
+        "appleCollectionId": "1577638904",
+        "artistExternalId": "148377",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/00/8b/24/008b24e4-0575-6f05-9786-176a5aa602f2/mzaf_4769661735547814651.plus.aac.p.m4a",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_headers_checked"
+        ],
+        "checkedAt": "2026-12-28T15:56:02+00:00",
+        "editorialMembership": {
+          "playlistId": "pl.408aa52e952943dd8ba9de91ae80d636",
+          "recordingId": "apple_music:1577639621",
+          "recordingUrl": "https://music.apple.com/us/album/shake-the-disease/1577638904?i=1577639621",
+          "position": 47,
+          "htmlSha256": "2b7cb7225480307871cdb13930015d7f68fc3fe8d4d7e02d3826a05f16cf9115",
+          "checkedAt": "2026-12-28T15:03:12+00:00"
+        },
+        "providerMetadata": {
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/6f/62/48/6f6248c6-95a1-3d96-5ffb-008547a6fb5f/886449461059.jpg/600x600bb.jpg",
+          "originalArtworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/6f/62/48/6f6248c6-95a1-3d96-5ffb-008547a6fb5f/886449461059.jpg/100x100bb.jpg",
+          "primaryGenreName": "Alternative",
+          "collectionName": "Black Celebration (Deluxe Edition)"
+        },
+        "previewCheck": {
+          "method": "HEAD",
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "contentLength": 1027288,
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/00/8b/24/008b24e4-0575-6f05-9786-176a5aa602f2/mzaf_4769661735547814651.plus.aac.p.m4a",
+          "checkedAt": "2026-12-28T15:56:01+00:00"
+        },
+        "coverCheck": {
+          "method": "HEAD",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "contentLength": 75334,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/6f/62/48/6f6248c6-95a1-3d96-5ffb-008547a6fb5f/886449461059.jpg/600x600bb.jpg",
+          "checkedAt": "2026-12-28T15:56:02+00:00"
+        }
+      }
     }
   ],
   "identityAliases": [],
