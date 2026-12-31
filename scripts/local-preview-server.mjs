@@ -211,6 +211,19 @@ function handleStatic(req, res, parsedUrl) {
 
 const server = http.createServer(async (req, res) => {
   const parsedUrl = new URL(req.url || "/", `http://${req.headers.host || `${host}:${port}`}`);
+  // YouTube can reject music embeds on a numeric loopback origin. Navigate
+  // the browser itself so both the referrer and player origin are authentic.
+  // Keep callbacks, sessions and unrelated preview URLs on their own origin.
+  if (host === "127.0.0.1" && req.headers.host === `127.0.0.1:${port}` &&
+      ["GET", "HEAD"].includes(req.method) && ["/", "/index.html"].includes(parsedUrl.pathname) &&
+      parsedUrl.searchParams.get("tab") === "tv" &&
+      [...parsedUrl.searchParams.keys()].every(k => ["tab", "lang", "qa", "recommendation"].includes(k))) {
+    send(res, 307, "", {
+      "Location": `http://localhost:${port}${parsedUrl.pathname}${parsedUrl.search}#`,
+      "Cache-Control": "no-store"
+    });
+    return;
+  }
   if (parsedUrl.pathname.startsWith("/api/")) {
     await handleApi(req, res, parsedUrl);
     return;
@@ -221,5 +234,6 @@ const server = http.createServer(async (req, res) => {
 server.listen(port, host, () => {
   const url = `http://${host === "0.0.0.0" ? "localhost" : host}:${port}/`;
   console.log(`Sonic Search local preview: ${url}`);
+  if (host === "127.0.0.1") console.log(`Sonic Search TV: http://localhost:${port}/?tab=tv&lang=pt`);
   console.log(`Root: ${pathToFileURL(staticRoot).href}`);
 });

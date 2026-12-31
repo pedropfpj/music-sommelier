@@ -33159,7 +33159,9 @@ function applyLanguage() {
   renderSwipeStyleRail({ reuse: isWebVisualRefreshEnabled() });
   renderDiscoverGenreResults();
   renderDiscoverTrends();
-  syncQuickSurpriseStyleOptions();
+  // The hidden selector is populated on open. Avoid parsing the full style
+  // list again while mounting the web entry screen.
+  if (!isWebVisualRefreshEnabled() || !quickSurprisePanel?.classList.contains("hidden")) syncQuickSurpriseStyleOptions();
   if (styleInfoCloseBtn) styleInfoCloseBtn.setAttribute("aria-label", t("styleInfoCloseAria"));
   if (!styleEl?.value) {
     if (styleInfoBubble) styleInfoBubble.classList.add("hidden");
@@ -38001,7 +38003,7 @@ function continueFromAuthToDiscover({ showGuide = false, targetTab = "", autoRec
   if (quickSurpriseKnownTracksEl) {
     quickSurpriseKnownTracksEl.value = "";
   }
-  syncQuickSurpriseStyleOptions();
+  if (!isWebVisualRefreshEnabled()) syncQuickSurpriseStyleOptions();
   if (showGuide) {
     showUsageGuideScreen({ returnTo: "discover" });
     return;
@@ -38298,6 +38300,7 @@ async function resumeStoredUserSession() {
   const shouldShowUsageGuide = !hasUsageGuideAcknowledged();
   activateUserSession(storedUser);
   persistUserSession(storedUser);
+  const backgroundSync = isWebVisualRefreshEnabled() && SOCIAL_PROFILE_ENABLED && socialProfileCard;
   let restoredOnline = false;
   if (isOnlineSocialMode(storedUser.mode)) {
     authConfigLoading = true;
@@ -38311,11 +38314,13 @@ async function resumeStoredUserSession() {
         : false;
       if (restoredOnline) {
         ensureOnlineSocialUserSession();
-        await loadSocialProfile({ silent: true });
-        await restoreSocialLikedTracksFromCloud({ silent: true, render: false });
-        await syncSocialLikedTracks({ silent: true, activity: false, force: true, restore: false });
-        updateStats();
-        renderSocialUi({ preserveStatus: true });
+        if (!backgroundSync) {
+          await loadSocialProfile({ silent: true });
+          await restoreSocialLikedTracksFromCloud({ silent: true, render: false });
+          await syncSocialLikedTracks({ silent: true, activity: false, force: true, restore: false });
+          updateStats();
+          renderSocialUi({ preserveStatus: true });
+        }
       }
     } finally {
       authConfigLoading = false;
@@ -38334,6 +38339,9 @@ async function resumeStoredUserSession() {
     ? await maybeShowInitialTasteCalibration({ showGuide: shouldShowUsageGuide })
     : false;
   if (!calibrationShown) continueFromAuthToDiscover({ showGuide: shouldShowUsageGuide });
+  // The same single-flight initializer runs on profile open and on idle.
+  // Start it now, after restoring the active account and onboarding state.
+  if (restoredOnline && backgroundSync) void ensureSocialMvpReady();
 }
 
 async function continueWithoutLogin() {
@@ -59264,8 +59272,12 @@ function loadDjYoutubeIframeApi() {
       if (settled) return;
       settled = true;
       window.clearTimeout(timeoutId);
-      if (error) reject(error);
-      else resolve(value);
+      if (error) {
+        // Let the next explicit attempt fetch the API again after a failed
+        // script load. A failed script left in the DOM will not fire twice.
+        script?.remove();
+        reject(error);
+      } else resolve(value);
     };
     const previousReady = window.onYouTubeIframeAPIReady;
     window.onYouTubeIframeAPIReady = () => {
@@ -72119,7 +72131,7 @@ async function initSocialMvp() {
   if (socialEmailInput && !socialEmailInput.value) socialEmailInput.value = normalizeUserSession(currentAuthUser).email || "";
   if (socialUsernameInput && !socialUsernameInput.value) socialUsernameInput.value = socialSuggestedUsername();
   if (socialDisplayNameInput && !socialDisplayNameInput.value) socialDisplayNameInput.value = socialSuggestedDisplayName();
-  await fetchSocialConfig();
+  if (!socialConfigReady()) await fetchSocialConfig();
   const handledAuthRedirect = await socialHandleAuthRedirect();
   const storedSession = socialLoadStoredSession();
   if (!socialState.session?.access_token && storedSession) socialStoreSession(storedSession);

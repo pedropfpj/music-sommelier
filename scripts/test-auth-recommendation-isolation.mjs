@@ -107,6 +107,8 @@ vm.runInContext(`
   var prioritySwipeCoverUrls = new Set();
   var recentSwipeStyles = [];
   var recentHeardPasses = new Map([["house", { remaining: 6 }]]);
+  var nextPreviewHints = [{ artist: "prior", remaining: 7 }];
+  ${extractFunction("clearDiscoveryHints")}
   var appleCatalogQueue = { active: true };
   var appleCatalogArtistIds = new Set(["prior"]);
   var appleSearchPanel = null;
@@ -200,6 +202,7 @@ assert.notEqual(
 
 context.beginRecommendationSession(googleA);
 assert.equal(context.recentHeardPasses.size, 0);
+assert.equal(context.nextPreviewHints.length, 0);
 assert.equal(context.appleCatalogArtistIds.size, 0);
 assert.equal(context.appleSearchInput.value, "");
 assert.equal(context.appleCatalogQueue, null);
@@ -228,7 +231,11 @@ context.webFeedbackSelections.add("old");
 context.prioritySwipeAudioKeys.add("old");
 context.prioritySwipeCoverUrls.add("old");
 context.recentSwipeStyles = ["house", "house"];
+context.recentHeardPasses.set("house", { remaining: 6 });
+context.nextPreviewHints.push({ artist: "account-a", remaining: 7 });
 context.beginRecommendationSession(googleB);
+assert.equal(context.recentHeardPasses.size, 0, "Heard passes must stay with their account");
+assert.equal(context.nextPreviewHints.length, 0, "Preview hints must not carry over between accounts");
 assert.equal(context.webFeedbackSelections.size, 0);
 assert.equal(context.prioritySwipeAudioKeys.size, 0);
 assert.equal(context.prioritySwipeCoverUrls.size, 0);

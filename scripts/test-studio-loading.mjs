@@ -120,6 +120,7 @@ try {
   await page.setViewportSize(viewport);
   await page.waitForFunction(() => document.querySelector("#webStylePicker summary img") &&
     [...document.querySelectorAll("#webStylePicker summary img, #discoverQuickGenres img, .sonic-credit-logo")]
+      .filter(img => img.loading !== "lazy" || img.getBoundingClientRect().top < innerHeight)
       .every(img => img.complete && img.naturalWidth));
   assert.equal(await page.evaluate(() => scrollY), 0, "Content should be ready before scrolling");
   assert.equal(hits.filter(url => url === "/api/discover-trends").length, 1);
@@ -134,6 +135,15 @@ try {
   });
   assert.deepEqual(ring.slice(0, 4), [true, "rgb(255, 101, 75)", "solid", true]);
   assert.ok(ring[4] >= 2 && ring[5] <= -ring[4], "Keep the focus ring inside the clipped swipe area");
+  // Safari defers distant group art until it approaches the viewport.
+  // Cover every group while scrolling instead of forcing all downloads at boot.
+  for (const img of await page.locator("#webStylePicker summary img").all()) {
+    if (await img.evaluate(el => !el.complete || !el.naturalWidth)) {
+      await img.scrollIntoViewIfNeeded();
+      await page.waitForFunction(el => el.complete && el.naturalWidth > 0, await img.elementHandle());
+    }
+    assert.ok(await img.evaluate(el => el.naturalWidth > 0));
+  }
   if (mobile) await page.evaluate(() => { document.querySelector("#webStylePicker details[data-style-group]").open = true; });
   const icon = page.locator("#webStylePicker button[data-web-picker-style] img").first();
   await icon.scrollIntoViewIfNeeded();
@@ -197,7 +207,7 @@ try {
       await route.fulfill({ json: { ok: true, articles: [] } });
     });
     try {
-      for (const tab of ["library", "djs", "news", "profile", "discover"]) {
+      for (const tab of ["library", "djs", "tv", "news", "profile", "discover"]) {
         const selector = '#appTabBar [data-app-tab-target="' + tab + '"]';
         const control = tabPage.locator(selector);
         if (mobile) await control.tap();
@@ -209,7 +219,9 @@ try {
         assert.ok(panels.length && panels.every(o => o.opacity === "1" && !o.animation.includes("fade-up")), JSON.stringify(panels));
         if (tab === "djs") {
           await tabPage.evaluate(() => setDjPreviewRecovery({ visible: true, tone: "loading" }));
-          assert.equal(await css(tabPage, "#djPreviewRecovery", "backgroundImage"), "none");
+          const back = await css(tabPage, "#djPreviewRecovery", "backgroundImage");
+          if (missing === "dj-visual-refresh.css") assert.equal(back, "none");
+          else assert.match(back, /^radial-gradient\(.*rgb\(80, 41, 32\).*70%\)/);
           assert.equal(await css(tabPage, "#djPreviewRecovery .dj-preview-recovery-pulse", "borderTopColor"), accent);
           await tabPage.evaluate(() => setDjPreviewRecovery({ visible: false }));
         }
@@ -243,7 +255,7 @@ try {
     }
   }
   assert.deepEqual(errors, []);
-  console.log(engine, "PASS: instant/slow/nested searches, Studio colors and focus, real phases, reduced motion, gallery, first-scroll assets, five tabs, pending news and DJ player, login and profile");
+  console.log(engine, "PASS: instant/slow/nested searches, Studio colors and focus, real phases, reduced motion, gallery, first-scroll assets, six tabs, pending news and DJ player, login and profile");
 } finally {
   await browser?.close();
   await server.stop();

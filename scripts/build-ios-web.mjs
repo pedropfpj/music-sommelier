@@ -147,7 +147,7 @@ function buildIosIndexHtml(html) {
   output = output
     .replace(' data-web-audience="true" data-social-v2="false" data-premium-promotion="false" data-public-profiles="false" data-friends="false"', "")
     .replace(/\n[ \t]*<style id="studio-critical">[\s\S]*?<\/style>/, "")
-    .replace(/\n[ \t]*<link rel="stylesheet" href="(?:web-(?:visual-refresh|style-picker|swipe)|(?:dj|news)-visual-refresh)\.css\?[^\"]+" \/>/g, "")
+    .replace(/\n[ \t]*<link rel="stylesheet" href="(?:web-(?:visual-refresh|style-picker|swipe)|(?:dj|news)-visual-refresh)\.css\?[^\"]+"(?: media="print" data-deferred-css)? \/>/g, "")
     .replace(/\n[ \t]*<script defer src="web-(?:visual-refresh|style-picker|style-art)\.js\?[^\"]+"><\/script>/g, "")
     .replace(/&family=Public\+Sans:[^&\"]+/g, "")
     .replace(/&family=Sora:[^&\"]+/g, "")

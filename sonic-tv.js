@@ -7,9 +7,11 @@
   if (!panel) return;
   let active = false, deck, item, key, weekly = false, day, periodKey;
   let player = null, generation = 0, ready = false, started = false, pending = false;
-  let timer, clock, errors = 0, persistent = true, offline = false;
+  let alternateHost = false, resumeAt = 0;
+  let timer, clock, retryable = false, persistent = true, offline = false;
   const demo = window.sonicOfflineLink?.tvDemo;
   const cache = new Map();
+  let updates = [], fetching = false, checkAfter = 0;
   const formats = [];
   let queueKey = null, shownId = "", lastArt = "", entrance = null;
   function revealTitle() {
@@ -33,7 +35,7 @@
   }
   function save() {
     read();
-    try { localStorage.setItem(key,JSON.stringify([...deck.log])); }
+    try { localStorage.setItem(key,JSON.stringify(deck.history())); }
     catch {
       persistent = false;
       el("Storage").textContent = "Histórico só nesta sessão. Um set pode voltar ao reabrir o app.";
@@ -57,31 +59,65 @@
     [...el("Ranges").children].forEach((button,i)=>button.setAttribute("aria-pressed",String(i===Number(weekly))));
     const rows = weekly ? P.recent(deck.log,date,true) : today;
     const format = formats[Number(weekly)] ??= new Intl.DateTimeFormat("pt-BR",{weekday:weekly?"short":undefined,hour:"2-digit",minute:"2-digit"});
-    el("History").replaceChildren(...rows.map(([id,ms])=>entry(deck.byId.get(id),format.format(ms)+" · "+P.themes[deck.byId.get(id).theme])));
+    el("History").replaceChildren(...rows.map(([id,ms])=>{
+      const info = deck.lookup(id);
+      return info ? entry(info,format.format(ms)+" · "+P.themes[info.theme])
+        : entry({title:"Set fora do catálogo atual"},format.format(ms));
+    }));
     if (!rows.length) el("History").append(text("li",weekly?"Nenhum set iniciado nesta semana.":"Nenhum set iniciado hoje."));
   }
   function schedule() {
     if (!el("Schedule").open) return;
-    const current = P.slot(now());
-    [...el("Days").children].forEach((button,i)=>button.setAttribute("aria-pressed",String(i===day)));
-    el("Bands").replaceChildren(...P.week[day].map((theme,i)=>{
-      const row = document.createElement("div");
-      row.append(text("span",P.periods[i]),text("strong",P.themes[theme]));
-      if (current.day===day && current.period===i) row.setAttribute("aria-current","time");
-      return row;
-    }));
+    const date = now(), current = P.slot(date);
+    const selected = day ?? current.day;
+    const genre = el("Genre").value;
+    el("Days").hidden = !!genre;
+    [...el("Days").children].forEach((button,i)=>button.setAttribute("aria-pressed",String(i===selected)));
+    const rows = [];
+    P.guideFor(date).forEach(({bands,show},index)=>{
+      if (!genre && index!==selected) return;
+      for (const entry of [...bands,show]) {
+        if (genre && !entry.genres.includes(genre)) continue;
+        const row = document.createElement(genre?"button":"div");
+        const time = text("span",entry.range);
+        const info = document.createElement("span");
+        const activeNow = current.entry===entry;
+        if (activeNow) row.setAttribute("aria-current","time");
+        if (genre) {
+          row.type = "button";
+          info.append(text("small",P.days[index]),text("strong",entry.name));
+          row.onclick = ()=>{
+            day = index;
+            el("Genre").value = "";
+            schedule();
+            el("Days").children[index].focus();
+          };
+        } else if (entry===show) {
+          row.className = "tv-feature";
+          time.append(text("small","Especial da noite"));
+          info.append(text("strong",entry.name),text("small",entry.genres.map(id=>P.themes[id]).join(" · ")));
+        } else {
+          info.append(text("small",entry.name),text("strong",P.themes[entry.genres[0]]));
+        }
+        if (activeNow) time.append(text("em","Agora"));
+        row.append(time,info);
+        rows.push(row);
+      }
+    });
+    el("Bands").replaceChildren(...rows);
+    el("GuideNote").textContent = genre
+      ? "Horário local. Toque em um resultado para ver a programação do dia."
+      : "Horário local. A grade muda toda segunda. O set atual toca até o fim e o próximo depende dos vídeos disponíveis.";
   }
   function render() {
     const date = now(), band = P.slot(date);
     if (periodKey !== band.key) {
       periodKey = band.key;
-      day = band.day;
-      el("Period").textContent = P.days[day]+" · "+P.periods[band.period];
+      el("Period").textContent = P.days[band.day]+" · "+band.entry.name+" · "+band.entry.range;
       schedule();
     }
     const next = deck.plan(date).filter(set=>set.id!==item?.id).slice(0,2);
-    const left = deck.byId.size - deck.log.size - deck.failed.size - deck.skipped.size - deck.outside;
-    el("Count").textContent = left+" na seleção";
+    el("Count").textContent = deck.left+" na seleção";
     // A PLAYING confirmation usually leaves both predictions intact.
     // Preserve those DOM nodes and any ongoing entrance instead of replaying it.
     const signature = next.length ? next.map(x=>x.id).join("/") : (item?"last":"done");
@@ -93,7 +129,8 @@
     el("Next").disabled = !next.length && started && !deck.outside;
     el("Next").hidden = !item;
     el("Link").hidden = !item || offline || !!demo;
-    el("Cover").hidden = !item || !!player || pending;
+    el("Cover").hidden = !item || !!player;
+    el("Cover").disabled = offline || pending;
     el("Frame").parentElement.hidden = !item;
     if (!player && !pending && item && lastArt!==item.theme) {
       lastArt=item.theme;
@@ -121,6 +158,9 @@
     const old = player;
     player = null;
     pending = ready = started = false;
+    el("Reload").hidden = true;
+    el("Cover").setAttribute("aria-busy","false");
+    el("Cover").disabled = offline;
     try { old?.destroy(); } catch {}
     el("Frame").replaceChildren();
   }
@@ -132,7 +172,16 @@
   function select(play=false) {
     read();
     item = deck.plan(now())[0];
+    // Keep an active sequence going when the last light set ends at lunch.
+    // Browsing before playback still offers the explicit "other styles" choice.
+    if (!item && play && deck.outside) {
+      deck.expand();
+      item = deck.plan(now())[0];
+    }
     started = false;
+    retryable = false;
+    resumeAt = 0;
+    el("Reload").hidden = true;
     clearTimeout(timer);
     if (!item) {
       destroy();
@@ -140,14 +189,15 @@
       if (deck.outside) status("Ainda há sets de outros estilos. Quer ampliar a programação?","Explorar outros estilos");
       else if (deck.skipped.size) status("Você passou pelos outros sets. Quer rever apenas os que pulou?","Ver os pulados");
       else if (deck.failed.size) status("Alguns vídeos não abriram. Os já tocados continuam fora da fila.","Tentar os pendentes");
-      else status("Quando houver novos vídeos, eles aparecerão aqui. Seu histórico foi mantido.");
+      else status("Sem sets inéditos agora. A TV busca novidades enquanto estiver aberta e mantém seu histórico.");
       return;
     }
     if (play && ready) {
-      // Send the switch before doing any DOM work. Never create a second iframe.
-      try { player.loadVideoById(item.id); } catch { failed(); return; }
+      // Reuse the player. Set the loading state first so synchronous failures
+      // cannot be overwritten by a pending timer.
       wait();
       render();
+      try { player.loadVideoById(item.id); } catch { unavailable(); }
     } else {
       render();
       status(demo?"Toque para testar a sequência simulada.":offline?"Prévia local sem conexão ao YouTube. Explore a fila com Próximo set.":
@@ -156,6 +206,7 @@
   }
   function blocked() {
     clearTimeout(timer);
+    el("Reload").hidden = !ready || !!demo;
     status("Se o vídeo não iniciou, toque em Reproduzir ou use o player.","Reproduzir");
   }
   function wait() {
@@ -167,25 +218,32 @@
       else unavailable();
     },12000);
   }
-  function unavailable() {
+  function unavailable(code) {
+    // A playback error is neither a play nor an instruction to consume the
+    // queue. Discard this iframe, including late ENDED and duplicate errors.
+    retryable = true;
     destroy();
     render();
-    status("Não foi possível abrir o player. Confira a conexão ou abra no YouTube.","Tentar novamente");
-  }
-  function failed(code) {
-    if (!ready || !item || ![2,5,100,101,150].includes(code)) return unavailable();
-    if (!started) deck.advance(item.id,"error");
-    if (++errors >= 2) {
-      destroy();
-      select();
-      if (item) status("Dois vídeos não abriram. Toque para continuar com outro set.");
-    } else select(true);
+    const reason = {
+      2:"O YouTube não reconheceu este vídeo.",
+      5:"O player do YouTube não conseguiu reproduzir este vídeo.",
+      100:"Este vídeo foi removido ou está privado.",
+      101:"O YouTube não permite reproduzir este vídeo aqui.",
+      150:"O YouTube não permite reproduzir este vídeo aqui.",
+      153:"O YouTube não conseguiu identificar a origem desta página."
+    }[code] || "Não foi possível abrir o player.";
+    const detail = Number.isInteger(code) ? " (YouTube " + code + ")" : "";
+    status(reason + detail + " Use o link do YouTube ou escolha Próximo set.","Tentar novamente");
   }
   function step() {
     if (!active || !item || el("Next").disabled) return;
-    if (!started) deck.advance(item.id,"skip");
+    const opening = pending || retryable;
+    if (!deck.log.has(item.id)) deck.advance(item.id,"skip");
     if (!ready) destroy();
     select(ready);
+    // A skip during API/iframe startup still belongs to the original play
+    // request. Before the first play, Next should only browse the schedule.
+    if (opening && item) return play();
   }
   function state(event) {
     if (!item || !ready || event.target!==player) return;
@@ -195,9 +253,11 @@
       clearTimeout(timer);
       if (!started) {
         started = true;
-        errors = 0;
-        deck.advance(id,"playing",Date.now());
-        save();
+        if (!deck.log.has(id)) {
+          deck.advance(id,"playing",Date.now());
+          save();
+        }
+        el("Reload").hidden = !!demo;
         render();
       }
       status(demo ? "Simulando a passagem de sets" : "Tocando agora");
@@ -206,13 +266,23 @@
     } else if (event.data===2 && started) status("Pausado");
     else if (event.data===3 && started) status("Carregando vídeo…");
   }
+  function reloadVideo() {
+    if (!active || !item || !ready || pending || demo) return;
+    // PLAYING can still mean audio with a black surface. The parent cannot
+    // inspect cross-origin pixels. Rebuild only on an explicit user request.
+    let seconds;
+    try { seconds = Number(player.getCurrentTime?.()); } catch { /* disconnected iframe */ }
+    if (started) resumeAt = Number.isFinite(seconds) && seconds > 0 ? Math.floor(seconds) : 0;
+    alternateHost = !alternateHost;
+    destroy();
+    return play();
+  }
   async function play() {
     if (!active || pending) return;
     if (!item) {
       if (deck.outside) deck.expand();
       else if (deck.skipped.size) deck.skipped.clear();
       else deck.failed.clear();
-      errors = 0;
       select();
       if (!item) return;
     }
@@ -226,18 +296,25 @@
       return;
     }
     const attempt = ++generation;
+    retryable = false;
     pending = true;
+    el("Cover").disabled = true;
+    el("Cover").setAttribute("aria-busy","true");
     wait();
     const valid = () => active && generation===attempt;
     try {
       const YT = demo || await loadDjYoutubeIframeApi();
       if (!valid()) return;
+      const frame = el("Frame");
+      const initialId = item.id;
       const mount = document.createElement("div");
-      el("Frame").replaceChildren(mount);
+      frame.replaceChildren(mount);
+      el("Cover").setAttribute("aria-busy","false");
       el("Cover").hidden = true;
       player = new YT.Player(mount,{
-        videoId:item.id, width:"100%", height:"100%",
-        playerVars:{playsinline:1,controls:1,autoplay:0,origin:location.origin},
+        videoId:item.id, width:frame.clientWidth || 960, height:frame.clientHeight || 540,
+        host:alternateHost ? "https://www.youtube-nocookie.com" : "https://www.youtube.com",
+        playerVars:{playsinline:1,controls:1,autoplay:0,origin:location.origin,...(resumeAt ? {start:resumeAt} : {})},
         events:{
           onReady(event) {
             if (!valid() || player!==event.target) return;
@@ -249,25 +326,57 @@
           onAutoplayBlocked:()=>{ if (valid() && !started) blocked(); },
           onError:e=>{
             if (!valid() || e.target!==player) return;
-            const id = player.getVideoData?.()?.video_id;
-            if (!id || id===item?.id) failed(e.data);
+            let id;
+            try { id = player.getVideoData?.()?.video_id; } catch { /* iframe not ready */ }
+            if ((id || initialId)===item?.id) unavailable(e.data);
           }
         }
       });
     } catch { if (valid()) unavailable(); }
   }
+  // The static catalog works immediately. A feed failure never replaces it,
+  // clears history, starts playback or advances a running player.
+  async function replenish() {
+    if (demo || offline || fetching || Date.now()<checkAfter || typeof fetch!=="function") return;
+    fetching = true;
+    try {
+      const response = await fetch("/api/music?route=tv-sets",{
+        credentials:"omit",signal:AbortSignal.timeout(12000)
+      });
+      if (!response.ok) throw Error("feed");
+      const {sets} = await response.json();
+      if (!Array.isArray(sets) || !sets.length) throw Error("empty");
+      updates = sets.slice(0,64);
+      checkAfter = Date.now()+6*3600000;
+      if (!active) return;
+      read();
+      if (!deck.add(updates)) return;
+      if (!item) select();
+      else render();
+    } catch {
+      checkAfter = Date.now()+15*60000;
+    } finally { fetching = false; }
+  }
   function refresh() {
     if (!active || document.hidden) return;
     read();
-    if (!player && !pending && (periodKey!==P.slot(now()).key || deck.log.has(item?.id))) select();
+    if (!player && !pending && !retryable && (periodKey!==P.slot(now()).key || deck.log.has(item?.id))) select();
     else if (periodKey!==P.slot(now()).key) render();
+    replenish();
+  }
+  function scheduleTick() {
+    clearTimeout(clock);
+    if (!active) return;
+    // Check on the local minute boundary, regardless of when TV was opened.
+    clock = setTimeout(()=>{ refresh(); scheduleTick(); },60000-Date.now()%60000);
   }
   function setActive(value) {
     if (active===value) return;
     active = value;
-    clearInterval(clock);
+    clearTimeout(clock);
     if (!active) {
       destroy();
+      alternateHost = false;
       entrance?.cancel(); entrance=null;
       shownId=""; item=null;
       return;
@@ -279,13 +388,16 @@
     deck = cache.get(key);
     persistent = true;
     weekly = false;
-    errors = 0;
     periodKey = "";
+    day = undefined;
     el("Past").open = el("Schedule").open = false;
+    el("Genre").value = "";
     el("Cover").disabled = offline;
     el("Cover").setAttribute("aria-label",demo?"Iniciar simulação":offline?"Imagem da programação local":"Assistir ao set no player do YouTube");
+    if (updates.length) { read(); deck.add(updates); }
     select();
-    clock = setInterval(refresh,60000);
+    replenish();
+    scheduleTick();
   }
   P.days.forEach((d,i)=>{
     const button = text("button",d.slice(0,3));
@@ -294,10 +406,20 @@
     button.onclick = ()=>{ day=i; schedule(); };
     el("Days").append(button);
   });
+  Object.entries(P.themes).sort((a,b)=>a[1].localeCompare(b[1],"pt-BR")).forEach(([id,label])=>{
+    const option = text("option",label);
+    option.value = id;
+    el("Genre").append(option);
+  });
+  el("Genre").onchange = schedule;
   [...el("Ranges").children].forEach((button,i)=>{ button.onclick=()=>{weekly=Boolean(i);past();}; });
-  el("Schedule").ontoggle = ()=>{if(active) schedule();};
+  el("Schedule").ontoggle = ()=>{
+    if (!el("Schedule").open) day = undefined;
+    else if (active) { refresh(); schedule(); }
+  };
   el("Past").ontoggle = ()=>{if(active) past();};
   el("Next").onclick = step;
+  el("Reload").onclick = reloadVideo;
   el("Cover").onclick = el("Resume").onclick = play;
   window.addEventListener("storage",e=>{if(active && e.key===key){refresh();render();}});
   window.addEventListener("pagehide",()=>setActive(false));

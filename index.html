@@ -37,9 +37,15 @@
     <link rel="privacy-policy" href="privacy.html" />
     <link rel="terms-of-service" href="terms.html" />
     <link rel="preload" href="styles.min.css?v=20261208depth2" as="style" />
-    <link rel="preload" href="assets/image-bank/png/logos/sonic-search-logo-horizontal-updated.png?v=20260713fluid1" as="image" type="image/png" />
-    <link rel="preload" href="startup.js?v=20261228adapt84" as="script" />
-    <link rel="preload" href="app.min.js?v=20261228adapt84" as="script" />
+    <link rel="preload" href="assets/image-bank/png/logos/sonic-search-logo-horizontal-updated.webp?v=20261231web1" as="image" type="image/webp" />
+    <script defer src="startup.js?v=20261228adapt84"></script>
+    <script defer src="web-visual-refresh.js?v=20261228adapt84"></script>
+    <script defer src="web-style-picker.js?v=20261220fluid54"></script>
+    <script defer src="discovery-experience.js?v=20261209mobile4"></script>
+    <script defer src="sonic-tv-list.js?v=20261231curation1"></script>
+    <script defer src="sonic-tv-program.js?v=20261231curation1"></script>
+    <script defer src="sonic-tv.js?v=20261231rotation1"></script>
+    <script defer src="app.min.js?v=20261231safari2"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="preconnect" href="https://w.soundcloud.com" crossorigin />
@@ -88,14 +94,6 @@
     <link rel="stylesheet" href="privacy-requests.css?v=20260922privacy1" />
     <link rel="stylesheet" href="profiles.css?v=20261228performance80" media="print" data-deferred-css />
     <link rel="stylesheet" href="panels.css?v=20261228performance80" />
-    <script>
-      // Render discovery with system fonts while optional styles arrive.
-      // Preserve stylesheet order, including on an immediate cache hit.
-      for (const link of document.querySelectorAll("link[data-deferred-css]")) {
-        if (link.sheet) link.media = "all";
-        else link.addEventListener("load", () => { link.media = "all"; }, { once: true });
-      }
-    </script>
     <script src="privacy-controls.js?v=20260922privacy1"></script>
     <script>
       window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
@@ -315,11 +313,19 @@
       @keyframes studio-press-turn { to { transform: rotate(1turn); } }
       @keyframes studio-press-wave { from { transform: scaleY(.45); } to { transform: scaleY(1.08); } }
     </style>
-    <link rel="stylesheet" href="sonic-tv.css?v=20261228adapt84" />
+    <link rel="stylesheet" href="sonic-tv.css?v=20261231grade1" />
     <link rel="stylesheet" href="web-visual-refresh.css?v=20261227install1" />
     <link rel="stylesheet" href="web-swipe.css?v=20261228discovery79" />
-    <link rel="stylesheet" href="dj-visual-refresh.css?v=20261228discovery79" />
-    <link rel="stylesheet" href="news-visual-refresh.css?v=20261220studio53c" />
+    <link rel="stylesheet" href="dj-visual-refresh.css?v=20261228discovery79" media="print" data-deferred-css />
+    <link rel="stylesheet" href="news-visual-refresh.css?v=20261220studio53c" media="print" data-deferred-css />
+    <script>
+      // Render discovery with system fonts while optional styles arrive.
+      // Preserve stylesheet order, including on an immediate cache hit.
+      for (const link of document.querySelectorAll("link[data-deferred-css]")) {
+        if (link.sheet) link.media = "all";
+        else link.addEventListener("load", () => { link.media = "all"; }, { once: true });
+      }
+    </script>
   </head>
   <body>
     <!-- The original wordmark supplies the silhouette and waveform on all screens.
@@ -511,7 +517,7 @@
       <div class="beta-gate-shell">
         <div class="beta-gate-copy">
           <div class="beta-gate-logo-wrap" aria-hidden="true">
-            <img class="beta-gate-logo" src="assets/image-bank/png/logos/sonic-search-logo-horizontal-updated.png?v=20260713fluid1" alt="" decoding="async" />
+            <img class="beta-gate-logo" src="assets/image-bank/png/logos/sonic-search-logo-horizontal-updated.webp?v=20261231web1" alt="" decoding="async" />
           </div>
           <p id="betaGateKicker" class="brand-kicker beta-gate-kicker">Beta privado para cena eletrônica</p>
           <h1 id="betaGateTitle">Descoberta eletrônica fora do óbvio.</h1>
@@ -627,7 +633,7 @@
               <span class="intro-glyph glyph-c">⌁</span>
               <span class="intro-glyph glyph-d">◈</span>
               <div class="intro-logo-wrap">
-                <img class="intro-logo-mark" src="assets/image-bank/png/logos/sonic-search-logo-horizontal-updated.png?v=20260713fluid1" alt="" fetchpriority="high" decoding="async" />
+                <img class="intro-logo-mark" src="assets/image-bank/png/logos/sonic-search-logo-horizontal-updated.webp?v=20261231web1" alt="" fetchpriority="high" decoding="async" />
                 <span class="intro-logo-fallback" aria-hidden="true">Sonic Search</span>
               </div>
             </div>
@@ -700,7 +706,7 @@
       <div class="welcome-card language-card">
         <div class="brand-wrap">
           <div class="brand-logo-wrap" aria-hidden="true">
-            <img class="brand-logo" src="assets/image-bank/png/logos/sonic-search-logo-horizontal-updated.png?v=20260713fluid1" alt="" decoding="async" />
+            <img class="brand-logo" src="assets/image-bank/png/logos/sonic-search-logo-horizontal-updated.webp?v=20261231web1" alt="" decoding="async" />
           </div>
           <p id="langKicker" class="brand-kicker">Before you start</p>
           <h1 id="langTitle">Choose your language</h1>
@@ -717,7 +723,7 @@
       <div class="welcome-card usage-guide-card">
         <div class="brand-wrap">
           <div class="brand-logo-wrap" aria-hidden="true">
-            <img class="brand-logo" src="assets/image-bank/png/logos/sonic-search-logo-horizontal-updated.png?v=20260713fluid1" alt="" decoding="async" />
+            <img class="brand-logo" src="assets/image-bank/png/logos/sonic-search-logo-horizontal-updated.webp?v=20261231web1" alt="" decoding="async" />
           </div>
           <p id="usageGuideKicker" class="brand-kicker">Guia rápido</p>
           <h1 id="usageGuideTitle">Encontre uma boa faixa em poucos toques</h1>
@@ -817,7 +823,7 @@
       <div class="welcome-card auth-card auth-entry-card">
         <div class="brand-wrap">
           <div class="brand-logo-wrap" aria-hidden="true">
-            <img class="brand-logo" src="assets/image-bank/png/logos/sonic-search-logo-horizontal-updated.png?v=20260713fluid1" alt="" decoding="async" />
+            <img class="brand-logo" src="assets/image-bank/png/logos/sonic-search-logo-horizontal-updated.webp?v=20261231web1" alt="" decoding="async" />
           </div>
           <p id="authKicker" class="brand-kicker">Acesso rápido</p>
           <h1 id="authTitle">Entre no Sonic Search</h1>
@@ -866,7 +872,7 @@
       <form id="tasteCalibrationForm" class="welcome-card taste-calibration-card" novalidate>
         <header class="taste-calibration-head">
           <div class="brand-logo-wrap" aria-hidden="true">
-            <img class="brand-logo" src="assets/image-bank/png/logos/sonic-search-logo-horizontal-updated.png?v=20260713fluid1" alt="" decoding="async" />
+            <img class="brand-logo" src="assets/image-bank/png/logos/sonic-search-logo-horizontal-updated.webp?v=20261231web1" alt="" decoding="async" />
           </div>
           <p id="tasteCalibrationKicker" class="brand-kicker">CALIBRAR MEU SONIC</p>
           <h1 id="tasteCalibrationTitle">Vamos acertar sua primeira descoberta</h1>
@@ -936,7 +942,7 @@
       <div class="welcome-card">
         <div class="brand-wrap">
           <div class="brand-logo-wrap" aria-hidden="true">
-            <img class="brand-logo" src="assets/image-bank/png/logos/sonic-search-logo-horizontal-updated.png?v=20260713fluid1" alt="" decoding="async" />
+            <img class="brand-logo" src="assets/image-bank/png/logos/sonic-search-logo-horizontal-updated.webp?v=20261231web1" alt="" decoding="async" />
           </div>
           <p id="welcomeKicker" class="brand-kicker">Descoberta eletrônica</p>
           <h1 id="welcomeTitle">SONIC SEARCH</h1>
@@ -987,7 +993,7 @@
       <header id="webAppHeader" class="hero panel">
         <div class="hero-brand">
           <button id="heroLogoBtn" class="hero-logo-wrap hero-logo-btn" type="button" aria-label="Voltar ao início" title="Voltar ao início">
-            <img class="hero-logo-mark" src="assets/image-bank/png/logos/sonic-search-logo-horizontal-updated.png?v=20260713fluid1" alt="" decoding="async" />
+            <img class="hero-logo-mark" src="assets/image-bank/png/logos/sonic-search-logo-horizontal-updated.webp?v=20261231web1" alt="" decoding="async" />
           </button>
           <div>
             <p id="heroKicker" class="brand-kicker">SONIC SEARCH</p>
@@ -1900,6 +1906,7 @@
             <div class="tv-message">
               <span id="tvStatus" role="status" aria-live="polite" aria-atomic="true"></span>
               <button type="button" id="tvResume" hidden>Reproduzir</button>
+              <button type="button" id="tvReload" hidden>Recarregar vídeo</button>
             </div>
           </div>
           <div class="tv-side">
@@ -1907,9 +1914,16 @@
             <ol id="tvQueue"></ol>
             <details id="tvSchedule">
               <summary>Programação da semana</summary>
+              <label class="tv-filter">
+                <svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M2 6h3m4 0h9M2 14h9m4 0h3"/><circle cx="7" cy="6" r="2"/><circle cx="13" cy="14" r="2"/></svg>
+                <select id="tvGenre" aria-label="Filtrar a programação da semana por gênero">
+                  <option value="">Todos os gêneros</option>
+                </select>
+                <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="m3 6 5 5 5-5"/></svg>
+              </label>
               <div id="tvDays" role="group" aria-label="Dia da semana"></div>
-              <div id="tvBands"></div>
-              <p>Por período local. A seleção muda na troca de set e pode variar conforme os vídeos restantes.</p>
+              <div id="tvBands" aria-live="polite"></div>
+              <p id="tvGuideNote"></p>
             </details>
             <details id="tvPast">
               <summary>Já tocou <span id="tvPastCount"></span></summary>
@@ -3966,7 +3980,6 @@
       })();
     </script>
     <script async src="https://w.soundcloud.com/player/api.js"></script>
-    <script defer src="startup.js?v=20261228adapt84"></script>
     <dialog id="socialDiscussionDialog" class="social-discussion-dialog" aria-labelledby="socialCommentsTitle">
         <article id="socialCommentsCard" class="result-card social-comments-card hidden" aria-labelledby="socialCommentsTitle">
           <div class="social-discussion-toolbar">
@@ -4008,12 +4021,5 @@
           <div id="socialCommentsList" class="social-comments-list"></div>
         </article>
     </dialog>
-    <script defer src="web-visual-refresh.js?v=20261228adapt84"></script>
-    <script defer src="web-style-picker.js?v=20261220fluid54"></script>
-    <script defer src="discovery-experience.js?v=20261209mobile4"></script>
-    <script defer src="sonic-tv-list.js?v=20261228adapt84"></script>
-    <script defer src="sonic-tv-program.js?v=20261228adapt84"></script>
-    <script defer src="sonic-tv.js?v=20261228adapt84"></script>
-    <script defer src="app.min.js?v=20261228adapt84"></script>
   </body>
 </html>

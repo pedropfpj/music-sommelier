@@ -20,7 +20,8 @@ assert.match(indexSource, /<a class="skip-link" href="#appContent">/, "App needs
 assert.match(indexSource, /<main id="appContent"[^>]*tabindex="-1"/, "Main content must be a focus target");
 assert.match(indexSource, /<h1 id="heroTitle">/, "Visible app hero must be the main heading");
 const webPrimaryTabs = [...indexSource.matchAll(/<button[^>]*data-app-tab-target="([^"]+)"[^>]*data-primary-app-tab\b/g)].map(([, name]) => name);
-assert.deepEqual(webPrimaryTabs, ["discover", "library", "djs", "news", "profile"], "Web navigation must keep five primary destinations, with saved music directly reachable");
+assert.deepEqual(webPrimaryTabs, ["discover", "library", "djs", "tv", "news", "profile"], "Web navigation must keep six primary destinations, including saved music and TV");
+assert.match(indexSource, /<section[^>]*id="sonicTvPanel"[^>]*data-app-tab="tv"/, "The TV destination must have its own panel");
 assert.match(indexSource, /id="profileFriendsBtn"/, "Friends must stay reachable from Profile");
 assert.match(appSource, /if \(requestedTab === "library" && \(isNativeAppRuntime\(\) \|\| isAppStoreRuntimeMode\(\)\)\) return "profile";/, "Native keeps its existing Profile library");
 assert.match(indexSource, /<section[^>]*id="profileSocialShortcuts"[^>]*data-app-tab="profile"[^>]*>[\s\S]*?<button id="profileMoreBtn"[^>]*>[\s\S]*?<\/section>/, "More must be reachable from the Web Profile");
@@ -37,9 +38,12 @@ assert.match(finalExperienceCss, /grid-template-areas:[\s\S]*?"surprise surprise
 assert.match(finalExperienceCss, /#topSwipeCard\.is-empty \+ \.swipe-hero-actions[\s\S]*?#topSwipePassBtn[\s\S]*?display:\s*none !important/, "Disabled reactions must stay hidden before the first track");
 assert.match(finalExperienceCss, /#audioVolumeSlider,[\s\S]*?\.social-comments-tab,[\s\S]*?min-height:\s*44px/, "Previously undersized controls need 44px targets");
 
-const catalogScriptIndex = indexSource.indexOf("catalog-runtime.min.js");
-const appScriptIndex = indexSource.indexOf("app.min.js");
-assert.ok(catalogScriptIndex >= 0 && catalogScriptIndex < appScriptIndex, "Catalog runtime module must load before the app bundle");
+const startupScriptIndex = indexSource.indexOf('<script defer src="startup.js?');
+const appScriptIndex = indexSource.indexOf('<script defer src="app.min.js?');
+assert.ok(startupScriptIndex >= 0 && startupScriptIndex < appScriptIndex, "Startup must execute before the app bundle");
+const startupSource = await readFile(path.join(rootDir, "startup.js"), "utf8");
+const catalogRuntime = await readFile(path.join(rootDir, "catalog-runtime.min.js"), "utf8");
+assert.ok(catalogRuntime.trim() && startupSource.includes(catalogRuntime.trim()), "Startup must include the shipped catalog runtime");
 assert.match(runtimeSource, /function loadCore\(\)[\s\S]*?function loadStyle\(style/, "Catalog runtime must expose core and style-scoped loading");
 
 const hydrationSource = appSource.slice(
@@ -53,7 +57,7 @@ const firstRecommendationSource = appSource.slice(
   appSource.indexOf("function runInitialRecommendation"),
   appSource.indexOf("async function runPrimaryRecommendationAction")
 );
-const instantDeckAttempt = firstRecommendationSource.indexOf("tryRunInstantPrimaryRecommendation()");
+const instantDeckAttempt = firstRecommendationSource.indexOf("tryRunInstantPrimaryRecommendation(source)");
 assert.ok(
   instantDeckAttempt >= 0 && instantDeckAttempt < firstRecommendationSource.indexOf("await waitForMinimumCatalogReady()"),
   "First recommendation must try the shipped curated deck before waiting for catalog readiness"

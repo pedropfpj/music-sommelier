@@ -29,6 +29,7 @@ const handlers = {
   "spotify-search": require("../lib/api/_spotify-search"),
   "track-insight": require("../lib/api/_track-insight"),
   "track-metadata": require("../lib/api/_track-metadata"),
+  "tv-sets": require("../lib/api/_tv-sets"),
   "universal-catalog": require("../lib/api/_universal-catalog"),
   "user-profile": require("../lib/api/_user-profile"),
   "privacy-requests": require("../lib/api/_privacy-requests"),
