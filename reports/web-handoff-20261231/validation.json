@@ -1,0 +1,62 @@
+{
+  "checkedAt": "2026-12-31T03:42:31.766Z",
+  "sourceCommit": "3ae54eb5b79b32757a6a487cec0540e92aa15bef",
+  "tests": [
+    {
+      "script": "scripts/test-web-audience.mjs",
+      "passed": true,
+      "scope": "Exact shared recording links, no autoplay, stale/cold lookup and clipboard handling"
+    },
+    {
+      "script": "scripts/test-user-profile.mjs",
+      "passed": true,
+      "scope": "Authorization, private defaults, image metadata stripping, ownership and persistence failures"
+    },
+    {
+      "script": "scripts/test-track-video-social.mjs",
+      "passed": true,
+      "scope": "Authenticated reads, trusted identity, likes/comment retry idempotence and ownership"
+    },
+    {
+      "script": "scripts/test-user-profile-privacy-surfaces.mjs",
+      "passed": true,
+      "scope": "No unauthorized photo leakage in profile/comment surfaces"
+    },
+    {
+      "script": "scripts/test-social-profiles-integration.mjs",
+      "passed": true,
+      "scope": "Real local handlers and persistent PostgreSQL fixture; profile save/reopen, image, preferences, uniqueness, isolation, likes, comments; synthetic Auth/Storage adapters, loopback only"
+    },
+    {
+      "script": "scripts/test-recommendation-history.mjs",
+      "passed": true,
+      "scope": "Profile-separated history, collaborations, reload and 12000-entry bound"
+    },
+    {
+      "script": "scripts/test-suggestion-queue-no-repeat.mjs",
+      "passed": true,
+      "scope": "Actual queue selectors with fixtures: stale cards, recording/collaborator deduplication, changed profile, asynchronous preparation and BPM constraints"
+    }
+  ],
+  "visual": {
+    "browser": "Safari desktop",
+    "publicOrigin": "https://sonicsearch.app",
+    "observed": [
+      "Homepage and 229-style selector render",
+      "Profile tab opens with local guest state",
+      "Friends view shows account-required privacy message",
+      "Sign-in view shows Google and Apple buttons without overlap"
+    ],
+    "screenshot": "public-login-safari.png",
+    "realAccountSignInPerformed": false,
+    "profileEdited": false,
+    "externalMediaPlayed": false,
+    "limitedTo": "Desktop guest navigation; authenticated photo editor and full Google/Apple callback not visually exercised"
+  },
+  "limits": [
+    "No external music fetched, played or captured in this review",
+    "No claim that all recordings were auditioned or that metadata routes work permanently",
+    "The historical migration record is preserved; current private account totals were not queried",
+    "No production write or deployment was performed"
+  ]
+}

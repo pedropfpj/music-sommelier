@@ -1,0 +1,320 @@
+{
+  "sourceCommit": "3ae54eb5b79b32757a6a487cec0540e92aa15bef",
+  "results": [
+    {
+      "style": "afro_house",
+      "previousEligibleArtists": 8,
+      "wasInOriginal99": true,
+      "rawRows": 96,
+      "rawArtistCreditGroups": 53,
+      "hydratedRows": 96,
+      "eligibleRows": 96,
+      "eligibleArtistGroups": 54,
+      "readyRouteMetadataRows": 86,
+      "readyRouteArtistGroups": 54,
+      "reviewedRows": 52,
+      "reviewedRowsNotInScopedPool": 0,
+      "reviewedExclusionExamples": [],
+      "rejectedRows": 0,
+      "diagnosticCounts": {
+        "missingFineGenreEvidence": 0,
+        "requestedStyleEvidence": 0,
+        "artistAllowlist": 0,
+        "explicitBpmMismatch": 0,
+        "other": 0
+      },
+      "sequence": {
+        "maximum": 12,
+        "delivered": 12,
+        "violations": [],
+        "trace": [
+          {
+            "artist": "Da Capo",
+            "title": "Umbovukazi",
+            "key": "da capoumbovukazi",
+            "recordingId": "apple_music:1477883624"
+          },
+          {
+            "artist": "Rampa",
+            "title": "Muyè",
+            "key": "rampamuye",
+            "recordingId": "deezer:419089892"
+          },
+          {
+            "artist": "NOAH STAAL",
+            "title": "Makili",
+            "key": "noah staalmakili",
+            "recordingId": "apple_music:1880872794"
+          },
+          {
+            "artist": "Major League Djz",
+            "title": "Agbara Mi",
+            "key": "major league djzagbara mi",
+            "recordingId": "apple_music:1866883617"
+          },
+          {
+            "artist": "THEMBA",
+            "title": "Who Is Themba?",
+            "key": "thembawho is themba",
+            "recordingId": "apple_music:1635184450"
+          },
+          {
+            "artist": "Caiiro",
+            "title": "Shake Shake",
+            "key": "caiiroshake shake",
+            "recordingId": "apple_music:1816442439"
+          },
+          {
+            "artist": "Culoe De Song",
+            "title": "Rambo",
+            "key": "culoe de songrambo",
+            "recordingId": "apple_music:1358894737"
+          },
+          {
+            "artist": "Mosii",
+            "title": "Done To Me",
+            "key": "mosiidone to me",
+            "recordingId": "apple_music:1880872540"
+          },
+          {
+            "artist": "Afrikan Drums, Carpotxa & Mazulu",
+            "title": "Gambeta",
+            "key": "afrikan drums carpotxa  mazulugambeta",
+            "recordingId": "apple_music:1835370817"
+          },
+          {
+            "artist": "Da Africa Deep",
+            "title": "Nachami",
+            "key": "da africa deepnachami",
+            "recordingId": "apple_music:1517432034"
+          },
+          {
+            "artist": "Sebastian Park",
+            "title": "Music Comes Alive",
+            "key": "sebastian parkmusic comes alive",
+            "recordingId": "apple_music:1880872788"
+          },
+          {
+            "artist": "Heavy-K",
+            "title": "Ndibambe",
+            "key": "heavykndibambe",
+            "recordingId": "apple_music:1526844704"
+          }
+        ]
+      },
+      "playbackVerified": false,
+      "elapsedMs": 27450,
+      "hydrationMs": 26110
+    },
+    {
+      "style": "balearic_trance",
+      "previousEligibleArtists": 7,
+      "wasInOriginal99": true,
+      "rawRows": 57,
+      "rawArtistCreditGroups": 30,
+      "hydratedRows": 53,
+      "eligibleRows": 53,
+      "eligibleArtistGroups": 30,
+      "readyRouteMetadataRows": 45,
+      "readyRouteArtistGroups": 30,
+      "reviewedRows": 25,
+      "reviewedRowsNotInScopedPool": 0,
+      "reviewedExclusionExamples": [],
+      "rejectedRows": 0,
+      "diagnosticCounts": {
+        "missingFineGenreEvidence": 0,
+        "requestedStyleEvidence": 0,
+        "artistAllowlist": 0,
+        "explicitBpmMismatch": 0,
+        "other": 0
+      },
+      "sequence": {
+        "maximum": 12,
+        "delivered": 12,
+        "violations": [],
+        "trace": [
+          {
+            "artist": "Lightscape",
+            "title": "Inner Warmth",
+            "key": "lightscapeinner warmth",
+            "recordingId": "apple_music:1892988354"
+          },
+          {
+            "artist": "Chicane",
+            "title": "Église",
+            "key": "chicaneeglise",
+            "recordingId": "apple_music:938821779"
+          },
+          {
+            "artist": "Myk Bee",
+            "title": "The Waves",
+            "key": "myk beethe waves",
+            "recordingId": "apple_music:525836593"
+          },
+          {
+            "artist": "Estuera",
+            "title": "Tales from the South",
+            "key": "estueratales from the south",
+            "recordingId": "apple_music:1892988356"
+          },
+          {
+            "artist": "Dermot Kirby",
+            "title": "Opalescent",
+            "key": "dermot kirbyopalescent",
+            "recordingId": "apple_music:6805690055"
+          },
+          {
+            "artist": "Jjoo",
+            "title": "One Night in Seoul",
+            "key": "jjooone night in seoul",
+            "recordingId": "apple_music:662565900"
+          },
+          {
+            "artist": "Filterheadz",
+            "title": "Yimanya",
+            "key": "filterheadzyimanya",
+            "recordingId": "apple_music:1892988359"
+          },
+          {
+            "artist": "Audien",
+            "title": "The Reach",
+            "key": "audienthe reach",
+            "recordingId": "apple_music:662565902"
+          },
+          {
+            "artist": "Adrian Morton",
+            "title": "No More Silence",
+            "key": "adrian mortonno more silence",
+            "recordingId": "apple_music:6805690056"
+          },
+          {
+            "artist": "Infra",
+            "title": "El Comienzo",
+            "key": "infrael comienzo",
+            "recordingId": "apple_music:190976118"
+          },
+          {
+            "artist": "Frainbreeze & Cari",
+            "title": "Stronger",
+            "key": "frainbreeze  caristronger",
+            "recordingId": "apple_music:1219488782"
+          },
+          {
+            "artist": "Moonforce",
+            "title": "Pacific Moon",
+            "key": "moonforcepacific moon",
+            "recordingId": "apple_music:385326588"
+          }
+        ]
+      },
+      "playbackVerified": false,
+      "elapsedMs": 32062,
+      "hydrationMs": 31747
+    },
+    {
+      "style": "baltimore_club",
+      "previousEligibleArtists": 7,
+      "wasInOriginal99": true,
+      "rawRows": 81,
+      "rawArtistCreditGroups": 31,
+      "hydratedRows": 77,
+      "eligibleRows": 77,
+      "eligibleArtistGroups": 31,
+      "readyRouteMetadataRows": 75,
+      "readyRouteArtistGroups": 30,
+      "reviewedRows": 54,
+      "reviewedRowsNotInScopedPool": 0,
+      "reviewedExclusionExamples": [],
+      "rejectedRows": 0,
+      "diagnosticCounts": {
+        "missingFineGenreEvidence": 0,
+        "requestedStyleEvidence": 0,
+        "artistAllowlist": 0,
+        "explicitBpmMismatch": 0,
+        "other": 0
+      },
+      "sequence": {
+        "maximum": 12,
+        "delivered": 12,
+        "violations": [],
+        "trace": [
+          {
+            "artist": "Rod Lee",
+            "title": "Dance My Pain Away",
+            "key": "rod leedance my pain away",
+            "recordingId": "apple_music:270909520"
+          },
+          {
+            "artist": "Diamond K",
+            "title": "Tear the Club Up Pt 2",
+            "key": "diamond ktear the club up pt 2",
+            "recordingId": "apple_music:278021069"
+          },
+          {
+            "artist": "DJ Class",
+            "title": "Dance Like a Freak (Radio Mix)",
+            "key": "dj classdance like a freak radio mix",
+            "recordingId": "apple_music:327141625"
+          },
+          {
+            "artist": "Miss Tony aka Big Tony",
+            "title": "Pull Ya Gunz Out",
+            "key": "miss tony aka big tonypull ya gunz out",
+            "recordingId": "apple_music:287220438"
+          },
+          {
+            "artist": "Ron Rico",
+            "title": "Miss a song",
+            "key": "ron ricomiss a song",
+            "recordingId": "apple_music:1157080428"
+          },
+          {
+            "artist": "Baltimega",
+            "title": "Uproar Challenge [Edited Version] [Baltimore Club Mix]",
+            "key": "baltimegauproar challenge edited version baltimore club mix",
+            "recordingId": "apple_music:1438465062"
+          },
+          {
+            "artist": "DJ BMore Ben",
+            "title": "Oui (Baltimore Club Mix)",
+            "key": "dj bmore benoui baltimore club mix",
+            "recordingId": "apple_music:1821150059"
+          },
+          {
+            "artist": "Cise PreCise",
+            "title": "Happy Birthday",
+            "key": "cise precisehappy birthday",
+            "recordingId": "apple_music:1482348299"
+          },
+          {
+            "artist": "2 Hyped Brothers & A Dog",
+            "title": "Doo Doo Brown",
+            "key": "2 hyped brothers  a dogdoo doo brown",
+            "recordingId": "apple_music:447837544"
+          },
+          {
+            "artist": "The Brand Wrote It",
+            "title": "The Anthem (Bmore Club MIX)",
+            "key": "the brand wrote itthe anthem bmore club mix",
+            "recordingId": "apple_music:1848048144"
+          },
+          {
+            "artist": "Young Leek",
+            "title": "Jiggle It",
+            "key": "young leekjiggle it",
+            "recordingId": "apple_music:1445291156"
+          },
+          {
+            "artist": "DaveOsBeatz",
+            "title": "Baltimore club beat (Clap Back)",
+            "key": "daveosbeatzbaltimore club beat clap back",
+            "recordingId": "apple_music:1745375518"
+          }
+        ]
+      },
+      "playbackVerified": false,
+      "elapsedMs": 14536,
+      "hydrationMs": 14145
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "checkedAt": "2026-12-31T03:35:51.842Z",
+  "origin": "https://sonicsearch.app",
+  "readOnly": true,
+  "completeOAuthCallbackTested": false,
+  "checks": [
+    {
+      "route": "/api/social-config",
+      "status": 200,
+      "enabled": true,
+      "features": {
+        "publicProfiles": true,
+        "friends": true,
+        "friendMessages": true,
+        "socialV2": true
+      },
+      "providers": [
+        "google",
+        "apple"
+      ]
+    },
+    {
+      "route": "/api/user-profile",
+      "status": 401,
+      "ok": false,
+      "error": "login_required"
+    },
+    {
+      "route": "/api/user-profile?username=sonic_release_qa_20261105",
+      "status": 404,
+      "ok": false,
+      "error": "profile_not_found"
+    },
+    {
+      "route": "/api/comments?targetType=track&targetKey=track%3Asonic_release_qa_20261105",
+      "status": 401,
+      "ok": false
+    },
+    {
+      "route": "/api/social-oauth-url?provider=google",
+      "status": 200,
+      "ok": true,
+      "authorizationHost": "accounts.google.com"
+    },
+    {
+      "route": "/api/social-oauth-url?provider=apple",
+      "status": 200,
+      "ok": true,
+      "authorizationHost": "appleid.apple.com"
+    }
+  ]
+}

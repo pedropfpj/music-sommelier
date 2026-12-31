@@ -1,0 +1,73 @@
+{
+  "checkedAt": "2026-12-31T03:45:22.789Z",
+  "origin": "https://sonicsearch.app",
+  "production": {
+    "appVersion": "20261228adapt84",
+    "sourceCommit": "3ae54eb5b79b32757a6a487cec0540e92aa15bef",
+    "publicFilesMatched": 467,
+    "vercelDeploymentId": "not_queried",
+    "newDeploymentPerformed": false
+  },
+  "historicalDelivery": {
+    "beforeCommit": "0554916f4724dbdc6aaa89852fb010efbc9cbb08",
+    "deliveredCommit": "6e5071df23836fb92b7f6f4aa9fc12e8f0ba4b85",
+    "newRecordings": 352,
+    "rawStyleRowsBefore": 9253,
+    "rawStyleRowsAfter": 9605,
+    "styles": 169,
+    "atLeast10Before": 20,
+    "atLeast10After": 70,
+    "below10Then": 99,
+    "simulatedV24Choices": 675
+  },
+  "currentInventory": {
+    "rawStyleRows": 22778,
+    "normalizedArtistTitlePairsDeclaredByManifest": 22088,
+    "styles": 229,
+    "old99Assessed": 99,
+    "old99EligibleCountAtLeast10": 99,
+    "old99Below10ByCurrentMetadataRules": 0,
+    "minEligibleCreditGroups": 29,
+    "maxEligibleCreditGroups": 116,
+    "minReadyRouteMetadataGroups": 27,
+    "globalAll229EligibilityAssessed": false,
+    "upstreamIdentitiesReverified": false,
+    "allRecordingAudioVerified": false,
+    "overallCoverageGoalCertified": false
+  },
+  "catalogTests": {
+    "selections": 1188,
+    "selectionViolations": 0,
+    "networkRequests": 0,
+    "freshVsFullHydrationSamples": [
+      {
+        "style": "afro_house",
+        "freshPerStyle": 54,
+        "fullHydration": 54
+      },
+      {
+        "style": "balearic_trance",
+        "freshPerStyle": 30,
+        "fullHydration": 30
+      },
+      {
+        "style": "baltimore_club",
+        "freshPerStyle": 31,
+        "fullHydration": 31
+      }
+    ]
+  },
+  "workingTree": {
+    "originalHead": "6e5071df23836fb92b7f6f4aa9fc12e8f0ba4b85",
+    "existingModifiedFilesPreserved": [
+      "README.md",
+      "app.js",
+      "app.min.js",
+      "index.html",
+      "package.json",
+      "scripts/test-niche-recommendation-runtime.mjs"
+    ],
+    "auditBranch": "codex/web-handoff-verification-20261231"
+  },
+  "finalPublicCheckAt": "2026-12-31T03:46:38.471Z"
+}

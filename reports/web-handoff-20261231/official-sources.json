@@ -1,0 +1,48 @@
+{
+  "checkedAt": "2026-12-31T03:42:31.768Z",
+  "method": "Public HTML text through web reader; no players or media fetched",
+  "sources": [
+    {
+      "url": "https://parvati-records.com/karavel-inspiration-ep/",
+      "accessible": true,
+      "findings": [
+        "Release is described as Forest; Artwing/Inspiration/Psychedelic Mantra tracklist includes BPM",
+        "Karavel is a joint project of Elowinz and Del Torto; avoid counting members as independent extra artists"
+      ]
+    },
+    {
+      "url": "https://www.zenonrecords.com/release/hybrid-abstractions",
+      "accessible": true,
+      "findings": [
+        "Description explicitly says dark progressive and links official Bandcamp release",
+        "Template label/date fields conflict with release context; do not infer identities or dates from those fields"
+      ]
+    },
+    {
+      "url": "https://www.zenonrecords.com/artist/neurolabz",
+      "accessible": true,
+      "findings": [
+        "Artist biography describes Dark Progressive",
+        "Neurolabz comprises Naolabz and Neuronod; alias/participant overlap must not inflate variety"
+      ]
+    }
+  ],
+  "historicalAccessLimits": [
+    {
+      "source": "Beatport /track/full-on/19520006",
+      "when": "2026-11-05",
+      "result": "403 challenge; no bypass; not retried in this audit"
+    },
+    {
+      "source": "Ektoplazm /style/forest",
+      "when": "2026-11-05",
+      "result": "Timeout/403; not retried in this audit"
+    },
+    {
+      "source": "Bandcamp discovery API",
+      "when": "Prior collection",
+      "result": "429; collector stopped. This did not establish an outage of direct official release pages."
+    }
+  ],
+  "interpretation": "These are source-specific limits, not evidence that all under-covered genres are inaccessible. Current quantity/eligibility gaps come from catalog-current.json. Adding new metadata still requires per-recording identity and genre evidence."
+}

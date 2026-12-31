@@ -1,0 +1,73 @@
+{
+  "checkedAt": "2026-12-31T03:35:23.971Z",
+  "origin": "https://sonicsearch.app",
+  "referenceCommit": "6e5071df23836fb92b7f6f4aa9fc12e8f0ba4b85",
+  "checks": [
+    {
+      "file": "index.html",
+      "status": 200,
+      "sha256": "0a17c0fbeda7e2a32be48db7523419d2e4136587873fe60ecf461d842a368b0b",
+      "matchesRecordedRelease": false,
+      "matchesCurrentCheckout": false,
+      "appVersion": "20261228adapt84",
+      "matchesLatestMain": true
+    },
+    {
+      "file": "app.min.js",
+      "status": 200,
+      "sha256": "fdfe9c51772be4af48aaf11e4adb0cce2529c51811249b8d15c44d9f5532615b",
+      "matchesRecordedRelease": false,
+      "matchesCurrentCheckout": false,
+      "matchesLatestMain": true
+    },
+    {
+      "file": "catalog-runtime.min.js",
+      "status": 200,
+      "sha256": "49ee79b9ff91bc2225c11c668d38b12a1042c6e2d2c6772363df6f6bced0823e",
+      "matchesRecordedRelease": false,
+      "matchesCurrentCheckout": false,
+      "matchesLatestMain": true
+    },
+    {
+      "file": "discovery-experience.js",
+      "status": 200,
+      "sha256": "d7487e71a0110294466b64186397fe5b1b4a377be5d32be640b6a4f80a7072d7",
+      "matchesRecordedRelease": false,
+      "matchesCurrentCheckout": false,
+      "matchesLatestMain": true
+    },
+    {
+      "file": "data/runtime-catalog-v1/manifest.json",
+      "status": 200,
+      "sha256": "2bf689884fd23894f077cc73b2c05c63e6a99c53a9351d2d35953ae997e3c045",
+      "matchesRecordedRelease": false,
+      "matchesCurrentCheckout": false,
+      "matchesLatestMain": true
+    },
+    {
+      "file": "data/runtime-catalog-v1/core.json",
+      "status": 200,
+      "sha256": "65265576c6dbff57a622f10486830462a4854c41bb009e1a05b8daf98522888f",
+      "matchesRecordedRelease": false,
+      "matchesCurrentCheckout": false,
+      "matchesLatestMain": true
+    },
+    {
+      "file": "data/runtime-catalog-v1/styles/forest_psy.json",
+      "status": 200,
+      "sha256": "48c73d3e4f02cc6a8247425a3ac61a5a23f114301a5adab9ed16986d229322c5",
+      "matchesRecordedRelease": false,
+      "matchesCurrentCheckout": false,
+      "matchesLatestMain": true
+    },
+    {
+      "file": "data/runtime-catalog-v1/styles/dark_progressive.json",
+      "status": 200,
+      "sha256": "764b7e95d4d27038882dc4ef7f8b2bb493d421a23e1f338e0fbe9f900f0b430f",
+      "matchesRecordedRelease": false,
+      "matchesCurrentCheckout": false,
+      "matchesLatestMain": true
+    }
+  ],
+  "latestMainCommit": "3ae54eb5b79b32757a6a487cec0540e92aa15bef"
+}

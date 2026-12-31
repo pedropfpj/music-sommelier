@@ -1,0 +1,53 @@
+{
+  "checkedAt": "2026-11-05T23:50:15.294Z",
+  "origin": "https://sonicsearch.app",
+  "appVersion": "20261105labels25",
+  "commit": "6e5071df23836fb92b7f6f4aa9fc12e8f0ba4b85",
+  "productionDeployment": "8uwzy3WXiTsnHH1D1iiAJj2769GF",
+  "indexVersionMatches": true,
+  "checks": [
+    {
+      "file": "app.min.js",
+      "status": 200,
+      "sha256": "8cba78d307776b19ba051e2c3f0192c4512be94f6f61ce88bbc7366ff5df4ba1",
+      "matchesLocal": true
+    },
+    {
+      "file": "catalog-runtime.min.js",
+      "status": 200,
+      "sha256": "d69439c8b4ad687b9fef9a723759343fc230a95e9b0ae3cec186204f70579f06",
+      "matchesLocal": true
+    },
+    {
+      "file": "discovery-experience.js",
+      "status": 200,
+      "sha256": "24d83ab7c88d301bb6a83b4ad88e9d3658c27de7f4354c966b1869a3eddac85b",
+      "matchesLocal": true
+    },
+    {
+      "file": "data/runtime-catalog-v1/manifest.json",
+      "status": 200,
+      "sha256": "b5326928fe389c7981ccdfa45d2131982fea21b365a59ae970677376fa996588",
+      "matchesLocal": true
+    },
+    {
+      "file": "data/runtime-catalog-v1/core.json",
+      "status": 200,
+      "sha256": "6731313f2e55da1f7759e2cd15a62ca44e91d870dca7ff4e075f9054de0c8146",
+      "matchesLocal": true
+    },
+    {
+      "file": "data/runtime-catalog-v1/styles/forest_psy.json",
+      "status": 200,
+      "sha256": "81478a9769be0765bc0148257a44884ea1109fdd05b4ca46db40210da8daefb3",
+      "matchesLocal": true
+    },
+    {
+      "file": "data/runtime-catalog-v1/styles/dark_progressive.json",
+      "status": 200,
+      "sha256": "dffe1b42f9d74d488603727aca6163366314418e69872980aa0d66f7757c54fe",
+      "matchesLocal": true
+    }
+  ],
+  "passed": true
+}
