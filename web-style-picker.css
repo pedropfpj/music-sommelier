@@ -103,3 +103,66 @@ html[data-web-audience="true"] #appContent #webStylePicker .discover-genre-field
   html[data-web-audience="true"] #appContent #webStylePicker .web-style-picker__head { margin-bottom: 18px; }
 }
 @media (prefers-reduced-motion: reduce) { html[data-web-audience="true"] #appContent #webStylePicker button { transition: none; } }
+
+/* Official players are opt-in. Keep their controls separate from the swipe buttons. */
+html[data-web-audience="true"] #appContent #webStylePicker #independentOpen {
+  display: flex; align-items: center; gap: 6px 12px; flex-wrap: wrap;
+  width: 100%; min-height: 46px; margin: 12px 0 0; padding: 10px 12px;
+  background: var(--studio-surface); color: var(--picker-text); border: 1px solid var(--picker-line);
+  border-radius: 10px; font: 500 13px/1.4 "Public Sans", sans-serif; text-align: left; box-shadow: none;
+}
+#independentOpen strong { margin-right: auto; }
+#independentOpen span { color: var(--picker-muted); font-size: 12px; }
+#independentOpen::after { content: "›"; color: var(--picker-accent); font-size: 22px; line-height: .9; }
+#independentOpen:is(:hover,:focus-visible) strong,
+#independentOpen:not([data-release=""]) strong { color: var(--picker-accent); }
+#independentOpen[aria-busy="true"] { cursor: wait; }
+body:has(#independentDialog[open]) { overflow: hidden; }
+#independentDialog {
+  --line: #3a393f; --subtle: #b8b5bc; --coral: #ff9985;
+  color-scheme: dark; color: #fcf9f7; background: #151518;
+  padding: clamp(16px, 3vw, 26px); margin: auto; border: 1px solid var(--line); border-radius: 16px;
+  width: min(620px, 94vw); max-width: 94vw; max-height: 92vh; max-height: 92dvh;
+  box-shadow: 0 18px 80px #0008; overscroll-behavior: contain; font: 400 14px/1.45 "Public Sans", sans-serif;
+}
+#independentDialog[open] { display: flex; flex-direction: column; gap: 10px; overflow-y: auto; }
+#independentDialog::backdrop { background: #08080ac9; }
+#independentDialog, #independentDialog * { box-sizing: border-box; }
+#independentDialog [hidden] { display: none !important; }
+#independentDialog > * { flex: none; margin: 0; }
+#independentDialog header { display: flex; align-items: center; justify-content: space-between; }
+#independentDialog h2 { font: 600 clamp(18px, 3vw, 24px)/1.15 "Sora", sans-serif; margin: 0; letter-spacing: -.03em; }
+#independentDialog :is(button,select,input) {
+  background: #222226; border: 1px solid var(--line); box-shadow: none; color: inherit;
+  font: inherit; min-height: 44px; padding: 9px 12px; margin: 0; width: 100%; border-radius: 9px;
+}
+#independentDialog button { cursor: pointer; transform: none; }
+#independentDialog :is(button,select,input,a):focus-visible { outline: 2px solid var(--coral); outline-offset: -2px; }
+#independentDialog #independentClose { width: 44px; flex: none; font: 400 28px/1 sans-serif; padding: 0; border-radius: 50%; }
+#independentDialog :is(p,label,small) { font: inherit; font-size: 13px; color: var(--subtle); }
+#independentDialog .independent-fields { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+#independentDialog label { min-width: 0; }
+#independentDialog label span { display: block; margin: 0 0 5px; }
+#independentDialog :is(select,input) { color: #fcf9f7; font-size: 16px; min-width: 0; }
+#independentDialog select { appearance: auto; text-overflow: ellipsis; }
+#independentDialog #independentResults {
+  flex: 1 1 auto; overflow-y: auto; min-height: min(112px, 20vh); max-height: 46vh;
+  scrollbar-color: var(--line) transparent;
+}
+#independentDialog #independentResults button {
+  display: grid; grid-template-columns: minmax(0,1fr) auto; gap: 2px 10px; text-align: left;
+  padding: 12px 9px; background: transparent; border: 0; border-top: 1px solid var(--line);
+  border-radius: 0; overflow-wrap: anywhere; white-space: normal;
+}
+#independentDialog #independentResults button:is(:hover,[aria-pressed="true"]) { background: #272529; }
+#independentDialog #independentResults button[aria-pressed="true"] strong { color: var(--coral); }
+#independentResults button span { grid-column: 1; color: var(--subtle); }
+#independentResults button small { grid-column: 2; grid-row: 1 / 3; align-self: center; }
+#independentPlayer { display: grid; gap: 6px; padding: 10px 0 0; overflow-wrap: anywhere; }
+#independentPlayer iframe { width: 100%; height: 132px; border: 0; display: block; }
+#independentPlayer a { color: var(--coral); justify-self: end; font-size: 13px; padding: 6px; }
+@media (max-width: 500px) {
+  #independentDialog .independent-fields { grid-template-columns: minmax(0,1fr); }
+  #independentDialog:has(#independentPlayer:not([hidden])) #independentNotice { font-size: 12px; }
+  #independentDialog #independentResults { max-height: 37dvh; }
+}

@@ -5,6 +5,14 @@
     en: { title: "Styles and subgenres", hint: "Choose a direction for your next track.", search: "Search styles and subgenres", placeholder: "E.g. Tech House", category: "Genre", all: "All", empty: "No styles found. Try another search or genre.", clear: "Clear", failed: "Could not find the next track. Please try again.", count: (n, total) => `${n} of ${total} styles`, selected: name => `Selected: ${name}` },
     es: { title: "Estilos y subgéneros", hint: "Elige una dirección para la próxima pista.", search: "Buscar estilo o subgénero", placeholder: "Ej.: Tech House", category: "Género", all: "Todos", empty: "No se encontraron estilos. Prueba otra búsqueda o género.", clear: "Borrar", failed: "No se pudo buscar la próxima pista. Inténtalo de nuevo.", count: (n, total) => `${n} de ${total} estilos`, selected: name => `Seleccionado: ${name}` }
   };
+  // Release tags have a separate manual player. They must never be sent
+  // through the automatic preview queue or counted as automatic coverage.
+  const releaseStyles = Object.freeze({
+    atmospheric_techno: "Atmospheric Techno", classic_trance: "Classic Trance",
+    psytechno: "Psytechno", synthpop: "Synthpop", disco: "Disco", grime: "Grime",
+    hyperpop: "Hyperpop", drone: "Drone", industrial: "Industrial"
+  });
+  const releaseKey = value => value.toLowerCase().replace(/[\s_-]+/g, "");
   function webEnabled(doc = root.document) {
     const html = doc?.documentElement;
     if (html?.dataset?.webAudience !== "true" || html.dataset.sonicNativeApp === "true" ||
@@ -76,6 +84,32 @@
     search.setAttribute("aria-describedby", "discoverGenreStatus");
     search.setAttribute("aria-controls", "discoverStyleBrowse discoverGenreResults");
     const status = doc.getElementById("discoverGenreStatus");
+    const independent = element("button", "independent-open");
+    independent.id = "independentOpen";
+    independent.type = "button";
+    independent.setAttribute("aria-haspopup", "dialog");
+    const independentTitle = element("strong");
+    const independentHint = element("span");
+    independent.append(independentTitle, independentHint);
+    toolbar.after(independent);
+    let independentDialog, opening = false;
+    independent.addEventListener("click", async () => {
+      if (opening || destroyed || !webEnabled() || adapter.busy?.()) return;
+      opening = true;
+      independent.setAttribute("aria-busy", "true");
+      const requested = independent.dataset.release || select.value;
+      try {
+        const { createIndependentDialog } = await import("./web-independent.mjs?v=20270101busca1");
+        if (destroyed || !webEnabled() || !independent.getClientRects().length) return;
+        independentDialog ||= createIndependentDialog(select, releaseStyles);
+        independentDialog.open(requested, language());
+      } catch {
+        if (status) status.textContent = c().failed;
+      } finally {
+        opening = false;
+        independent.removeAttribute("aria-busy");
+      }
+    });
     const selected = element("p", "web-style-picker__selected");
     selected.id = "webStylePickerSelected";
     if (status) status.after(selected);
@@ -146,7 +180,13 @@
         results.hidden = count === 0;
       } else results.hidden = true;
       shortcuts.hidden = Boolean(query);
-      if (status) status.textContent = failed ? text.failed : count ? text.count(count, total) : text.empty;
+      const key = releaseKey(query);
+      const release = !category.value && key && Object.keys(releaseStyles).find(id => releaseKey(id) === key);
+      const online = { pt: "Requer internet", en: "Internet required", es: "Requiere internet" }[language()];
+      independent.dataset.release = release || "";
+      independentTitle.textContent = release ? releaseStyles[release] : "Bandcamp + SoundCloud";
+      independentHint.textContent = release ? "Bandcamp · " + online : online;
+      if (status) status.textContent = failed ? text.failed : count ? text.count(count, total) : release ? "" : text.empty;
       const clear = doc.getElementById("discoverGenreClear");
       if (clear) { clear.textContent = text.clear; clear.setAttribute("aria-label", text.clear); clear.hidden = !query; }
       const selectedValue = select.value;
@@ -212,6 +252,11 @@
       event.preventDefault(); event.stopPropagation();
       if (pending || adapter.busy?.()) return;
       const matches = Array.from(results.querySelectorAll("button[data-discover-style]")).filter(button => !button.hidden && !results.hidden);
+      if (independent.dataset.release && !matches.length) {
+        independent.focus();
+        if (event.key === "Enter") independent.click();
+        return;
+      }
       if (!matches.length) return;
       matches[0].focus();
       if (event.key === "Enter" && matches.length === 1) matches[0].click();
@@ -239,6 +284,8 @@
     root.addEventListener("sonic:language-changed", languageChanged);
     root.addEventListener("sonic:profile-changed", profileChanged);
     const controller = { render, count: total, destroy() {
+      independentDialog?.destroy();
+      independent.remove();
       destroyed = true; observer.disconnect(); picker.removeEventListener("click", choose, true); picker.removeEventListener("keydown", searchKeydown, true);
       browse.removeEventListener("toggle", keepListVisible); category.removeEventListener("change", categoryChanged);
       search.removeEventListener("input", searchChanged); select.removeEventListener("change", schedule);
